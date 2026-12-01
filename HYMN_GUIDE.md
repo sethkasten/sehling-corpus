@@ -46,6 +46,8 @@ py hymn_tables/merge_tasbh.py
 py hymn_tables/merge_latvia.py
 py hymn_tables/merge_ingemann.py
 py hymn_tables/merge_hymnals.py
+py hymn_tables/merge_anglican.py
+py hymn_tables/traditions.py         # flags the lists that are not Lutheran; run it last
 ```
 
 The workbook and the book's table follow from the database. Both scripts
@@ -87,14 +89,15 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **8,045 prescriptions** from **76 witnesses**, in two
+The database holds **8,648 prescriptions** from **80 witnesses**, 77 of them Lutheran and three the
+Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
 
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 7,218 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 7,821 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -204,6 +207,10 @@ The hymnals and compilations below are Lutheran too.
 | *Psalmebog for Kirke og Hjem* (Copenhagen, 1905 printing), its table of hymns for the Sundays | 257 | 1 | The hymns it names for each Sunday and holy day under each of the Danish church's two series of Gospels, by number and first line |
 | Landstad, *Kirkesalmebog* (1869-70; Minneapolis printing, 1903), its hymns for the High Mass | 284 | 1 | The hymns it prints for each Sunday and holy day under "Til Høimesse", by number and first line; named by the hymn they translate where the attribution and the text show it |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
+| The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
+| Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
+| Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
+| *The English Hymnal* (1906), its hymns arranged for Sundays and holy days | 61 | 1 | **Anglican.** The first hymn of the Holy Communion of each day, sung before the Gospel, by number |
 
 #### Krusemark, and why only part of it is here
 
@@ -1501,6 +1508,104 @@ Gott* and *Nun bitten wir den Heiligen Geist* on Pentecost Monday, *Allein Gott 
 German Te Deum on Trinity Sunday, *Aus tiefer Not* on Trinity 11 and *Ein feste Burg* at the Reformation.
 It shares 23 references on the same day with the Elberfeld hymnal of 1898. It is a modern witness
 (`MODERN`), which the table of Appendix 8.A does not count.
+
+#### The Finnish Evankeliumikirja (2021)
+
+The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (Kirkkokäsikirja II;
+approved 1999, the revised edition approved 2021; "Hymnal Index/Hymnal PDFs for hotd/Finland 2021.pdf",
+794 pages with a text layer), gives each Sunday and holy day its readings, prayers and hymns. The hymns are
+recommendations ("Virsisuositukset"), by number in the church's hymnal of 1986 (*Virsikirja*), in three
+groups: "A", the opening hymns (*alkuvirsi*); "Pv", the hymns of the day (*päivän virsi*), the chief
+hymn after the readings; and "Lisäksi", further hymns, most of them from the supplement of 2016. Only the
+hymns of the day are loaded: 302 on 79 days, two to five a day, 266 hymns. A few are prescribed with their
+stanzas ("151:8–11"); the book then prints the first line of the first stanza sung, and the row gives the
+hymn's own first line and notes the stanzas. The eves and weekdays (Christmas Eve, New Year's Eve, the
+eve of Pentecost, the weekdays of Holy Week and of Easter week) have no hymn of the day and are not loaded.
+
+The Sundays after Pentecost are counted from Pentecost, so that the 2nd is `Trinity 1`, as LBW's are. The
+Apostles' day, the Transfiguration and the Reformation take the places of the 6th, 8th and 22nd Sundays
+after Pentecost, and are `St Peter and St Paul (29 June)`, `Transfiguration` and `Reformation (31 Oct)`;
+the second Sunday before Advent, the Sunday of watching (the wise and foolish virgins), is `Trinity 27`,
+and the last, Judgment Sunday (Christ the King), `Trinity 26`, as the Church of Ingria's are. The 1st
+Sunday after the Epiphany, the Baptism of Christ, is `Baptism of Christ (Octave of Epiphany)`; Christmas
+night and morning are `Christmas (Midnight)` and `Christmas (Dawn)`; Easter night is `Easter Vigil`.
+Three days are new to the database: `Creation Sunday`, `Family Sunday` and `Independence Day (Finland, 6
+Dec)`. `merge_hymnals.py` loads the 302 as one witness, `Finnish Evankeliumikirja (2021)`, with sources
+such as `Finnish Evankeliumikirja (2021) (via its hymns of the day; item 1, no. 3, PDF p. 15)`.
+
+**Originals.** What each hymn is comes from the church's own account of its hymns at virsikirja.fi, whose
+page for each hymn gives its original's first line ("Virren tarina") and its author, translators and
+revisers; the pages of the 266 hymns were read in December 2026. A hymn is named by the lexicon where its
+original is one of the lexicon's German or Latin hymns (36 rows: Luther's, Gerhardt's *Wie soll ich dich
+empfangen*, the *Victimae paschali laudes*, the *Vexilla regis*), else by the index's row for its original
+(34: German hymns the lexicon lacks, such as Schmolck's *Hosianna! Davids Sohn* and Tersteegen's *Gott ist
+gegenwärtig*, and English ones, such as *How sweet the name of Jesus sounds* and *For all the saints*), else
+by its original's first line (130: Swedish, Danish, Norwegian, Estonian, Hungarian, Dutch, Icelandic,
+Greek, Latin and German hymns that neither has). The other 102 rows are Finnish hymns, named by their own
+first lines, with those whose original the site gives as an older Finnish text. The lexicon's matching of
+titles was checked by hand: Schmolck's *Wachet auf, ihr faulen Christen* (no. 150) is not *Wachet auf, ruft
+uns die Stimme*, Aquinas's *Pange lingua gloriosi corporis mysterium* (no. 221) is not the lexicon's *Pange
+lingua*, which is Fortunatus's, and Schmolck's *Was Gott tut, das ist wohlgetan* (no. 387) is TLH 571's,
+not Rodigast's. Three are probable: no. 107, which joins two Latin hymns (*Jesu nostra redemptio* and
+*Ascendit Christus hodie*); no. 446, Grundtvig's Danish of *Nun bitten wir* (hymn 113); and no. 477, whose
+first stanzas are Lobwasser's and the rest *Mag ich Unglück nicht widerstahn*. It is a modern witness
+(`MODERN`), which the table of Appendix 8.A does not count.
+
+### Lists of other churches
+
+A few lists of the Church of England and the churches in communion with it are loaded for comparison, by
+`merge_anglican.py`, which runs after `merge_hymnals.py`. They are not Lutheran, and are flagged so:
+`traditions.py`, run last, writes the tradition of every witness (`Lutheran`, `Anglican` or `Moravian`)
+into the table `witness_traditions` of hymns.db, from its list `NOT_LUTHERAN`; `export_xlsx.py` shows it in
+the Witnesses sheet's column Tradition, and puts "[Anglican]" after the witness's name in Compare by day
+and the Matrix; and `appendix_8a.py` counts no witness that is not Lutheran, whatever its date.
+
+```sql
+SELECT t.tradition, COUNT(*) FROM hymn_prescriptions p
+JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.tradition;
+```
+
+- **Heber**, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827;
+  downloaded from the Internet Archive): the hymns that Reginald Heber, later bishop of Calcutta, wrote or
+  chose for each Sunday and holy day of the Book of Common Prayer, one to four a day, read in the body of
+  the book against its contents: 86 hymns, 89 rows on 65 days (`Heber_1827_Weekly_Hymns.csv`). A hymn
+  headed for two days ("Sunday after Christmas, or Circumcision"; "Ash Wednesday, or first Sunday in Lent";
+  "Ascension day and Sunday after") is loaded on both. "Lord of mercy and of might" is printed twice, for
+  the Sunday after Christmas and for Quinquagesima. The hymns for other occasions at the end of the book
+  (a day of public thanksgiving, times of distress, a funeral, morning and evening) are not loaded.
+- **Wordsworth**, *The Holy Year* (new edition, 1864): the hymns that its "Calendar of Hymns for Sundays,
+  Holydays, and other Occasions" (pp. xxxi–xxxiv) gives each Sunday and holy day, by page: Christopher
+  Wordsworth's own hymns (nos. 1–106), and those of its Supplement (nos. 122 ff.), from other collections:
+  146 hymns, 151 rows on 87 days (`Wordsworth_1864_Holy_Year.csv`). The calendar's pages are turned into
+  the hymns that begin on them; the book's index of first lines is misnumbered from about no. 78, so the
+  first lines are read in the body. Advent Sunday takes the calendar's three entries for it, "The first
+  Advent", "The second Advent" and "First and second Advent compared"; the occasions that are not days
+  (morning, evening, the sacraments, ember weeks, harvest) are not loaded. St Mark, St Barnabas and St Luke
+  are new to the database (`St Mark (25 April)`, `St Barnabas (11 June)`, `St Luke (18 Oct)`); St Peter's
+  day is `St Peter and St Paul (29 June)`.
+- ***The English Hymnal*** (1906): its table "Hymns arranged for Sundays and Holy Days" (book pp. 913–923;
+  the indexes on IMSLP) gives each day hymns for Mattins, the Holy Communion, Evensong and the procession.
+  Of the Holy Communion's, sung "(1) before the Gospel; (2) at the Offertory; (3) at the Communion; (4)
+  after the Blessing", the first is loaded: the hymn between the Epistle and the Gospel, where the Lutheran
+  orders sing theirs, and where the book often sets the medieval sequence (*Salus aeterna* in Advent,
+  *Laetabundus* at Christmas, *Victimae paschali laudes* at Easter, *Veni sancte Spiritus* at Whitsun): 61
+  days, 36 hymns (`English_Hymnal_1906_Gospel_Hymns.csv`). The "Last Sunday after the Epiphany" is
+  `Epiphany 6`, and the "Last Sunday after Trinity" `Trinity 27`; the days of saints (but Michaelmas and
+  All Saints) and the patronal festival have no hymn of their own and are not loaded.
+
+Their rows give the English first lines. A hymn is named by the lexicon where it translates one of its
+hymns (Cosin's *Come, Holy Ghost, our souls inspire*, Drummond's *O merciful Creator, hear*, Neale's
+*Come, thou holy Paraclete*), else by the Lutheran Hymn Index's title for its row, else by its original's
+title, else by its own first line. An English hymn that is in the index is its row's hymn, 'certain'
+where the first lines agree word for word and 'probable' where a word differs ("Lo, He comes, in clouds
+descending"); one that translates a Latin hymn takes the index's row for that hymn where the index has one
+(Drummond's *To Thee, O Christ, Thy Father's light* is TLH 257's *Tibi, Christe, splendor Patris*),
+else the Latin's title (*Salus aeterna*, *Laetabundus*, *Sponsa Christi*). Dryden's *Creator Spirit, by
+whose aid* keeps the index's own row (LSB 500), not the *Veni creator Spiritus*'s.
+
+No Moravian list is loaded. The Moravian hymnal for Greenland, *Tuksiautit attuagækset illageennut innuit
+nunænnetunnut* (Gnadau, 1818), is arranged by subject, like the German *Brüdergesangbuch*, and has no
+table of hymns for the days; `traditions.py` has the tradition `Moravian` for one that has.
 
 ## Schema
 

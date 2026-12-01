@@ -25,6 +25,13 @@ it after merge_ingemann.py.
   Epistle ("lekcja") of each Sunday and holy day; the first lines are the hymns' own, read in the body
   of the book, and its notes (author; "N." German, "Cz." Czech, "Or." Polish) are kept as printed, the
   birth year always "u." (the book prints "u." or "ur.").
+- The Gospel book of the Evangelical Lutheran Church of Finland, "Evankeliumikirja" (Kirkkokäsikirja II,
+  1999; the revised edition of 2021, "Finland 2021.pdf"): of the hymn recommendations ("Virsisuositukset") of
+  each Sunday and holy day, the hymns of the day ("Pv", päivän virsi), by their numbers in the hymnal of
+  1986 (Virsikirja), some with the stanzas to be sung; the opening hymns ("A") and the further hymns
+  ("Lisäksi") are not loaded, nor the eves and weekdays, which give no hymn of the day. What each hymn is,
+  is taken from the church's own account of it at virsikirja.fi ("Virren tarina": the original's first
+  line, and its author and translators); a Finnish hymn is named by its own first line.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -52,6 +59,8 @@ LISTS = [
     ('Landstad, Kirkesalmebog (1903)', 'Landstad_1903_High_Mass_Hymns.csv', 'its hymns for the High Mass', set()),
     ('Heczko, Kancjonał (1914)', 'Heczko_1914_Sunday_Hymns.csv', 'its hymns for the Gospels and Epistles',
      {'Day of Repentance (Bußtag)'}),
+    ('Finnish Evankeliumikirja (2021)', 'Finland_2021_Hymns_of_the_Day.csv', 'its hymns of the day',
+     {'Creation Sunday', 'Family Sunday', 'Independence Day (Finland, 6 Dec)'}),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')

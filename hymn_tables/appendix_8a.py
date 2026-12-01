@@ -16,7 +16,7 @@ import collections, os, re, sqlite3, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import export_xlsx as X
-import merge_finnish, merge_slovak, merge_zavorka
+import merge_finnish, merge_slovak, merge_zavorka, traditions
 from editorial import EDITORIAL
 from parse_thompson import WITNESS as _TW
 
@@ -25,7 +25,8 @@ BOOK = os.path.join(HERE, '..', 'LITURGICAL_AND_ECCLESIASTICAL_LIFE.md')
 # the witnesses of 1800 onward, which the table leaves out (§8.A.1)
 MODERN = {
  'Augustana Service Book and Hymnal, Supplement (2022)', 'Church of Ingria calendar (2025-26)',
- 'Eckardt, The Lutheran Propers', 'Elberfeld hymnal (1898)', 'Gehrke', 'Heczko, Kancjonał (1914)',
+ 'Eckardt, The Lutheran Propers', 'Elberfeld hymnal (1898)', 'Finnish Evankeliumikirja (2021)', 'Gehrke',
+ 'Heczko, Kancjonał (1914)',
  'Hymn of the Week (SBH, 1965)', 'Icelandic hymnal (1886)', 'Ingemann, Høimesse-Psalmer (1825)', 'Judisch',
  'Krusemark, Even Year', 'Krusemark, Every Year', 'Krusemark, Odd Year', 'Krusemark, Year A',
  'Krusemark, Year B', 'Krusemark, Year C', 'LCMS Synod selections (2016-17)',
@@ -101,6 +102,7 @@ def build(exclude=(), count=()):
     if not _ROWS: _ROWS.extend(X.load())
     for r in _ROWS:
         if r['wit'] in MODERN or r['wit'] in exclude or GENERIC.match(r['ident'] or ''): continue
+        if traditions.tradition(r['wit']) != 'Lutheran': continue     # an Anglican or Moravian list
         if r['wit'] in OTHER_LANGUAGES and r['wit'] not in count: continue
         for d in days_of(r['occ']):
             day_w[d].add(r['wit'])

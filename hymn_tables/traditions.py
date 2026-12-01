@@ -1,0 +1,50 @@
+# -*- coding: utf-8 -*-
+"""The church tradition of each witness of hymns.db. Every witness is Lutheran but those named in
+NOT_LUTHERAN: the lists of the Church of England and the churches in communion with it ('Anglican') and of
+the Moravian Church ('Moravian'), loaded for comparison and flagged so that they are not taken for
+Lutheran ones. export_xlsx.py shows the flag (the Witnesses sheet's Tradition column, and a mark after
+the witness's name in Compare by day and the Matrix), and appendix_8a.py counts no witness that is not
+Lutheran, whatever its date.
+
+    py hymn_tables/traditions.py      writes the flag of every witness into hymns.db (witness_traditions);
+                                      run it last, after the merges
+"""
+import os, sqlite3
+
+# witness (as in hymns.db's sources, before ' (via') -> its tradition
+NOT_LUTHERAN = {
+    'Heber, Hymns for the Weekly Church Service (1827)': 'Anglican',
+    'Wordsworth, The Holy Year (1864)': 'Anglican',
+    'English Hymnal (1906)': 'Anglican',
+}
+
+def tradition(witness):
+    """'Lutheran', 'Anglican' or 'Moravian'"""
+    return NOT_LUTHERAN.get(witness, 'Lutheran')
+
+def label(witness):
+    """the witness's name, with its tradition after it when that is not Lutheran"""
+    t = tradition(witness)
+    return witness if t == 'Lutheran' else f'{witness} [{t}]'
+
+def record(c):
+    """(re)write witness_traditions: one row for every witness of hymn_prescriptions"""
+    c.execute('CREATE TABLE IF NOT EXISTS witness_traditions ('
+              'witness TEXT PRIMARY KEY, tradition TEXT NOT NULL)')
+    c.execute('DELETE FROM witness_traditions')
+    wits = {src.split(' (via')[0] for (src,) in c.execute('SELECT DISTINCT source FROM hymn_prescriptions')}
+    missing = set(NOT_LUTHERAN) - wits
+    if missing:
+        raise SystemExit(f'traditions: no rows for {sorted(missing)}; run the merges first')
+    c.executemany('INSERT INTO witness_traditions VALUES (?,?)', sorted((w, tradition(w)) for w in wits))
+    return {t: sum(1 for w in wits if tradition(w) == t) for t in sorted({tradition(w) for w in wits})}
+
+def main():
+    db = sqlite3.connect(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'hymns.db'))
+    counts = record(db.cursor())
+    db.commit()
+    db.close()
+    print('witness_traditions:', ', '.join(f'{n} {t}' for t, n in counts.items()))
+
+if __name__ == '__main__':
+    main()
