@@ -270,7 +270,9 @@ def main():
          'three for each day, one witness. Psalmebog for Kirke og Hjem (1905): the hymns that the Danish hymnal names for '
          'each Sunday and holy day under each of the two series of Gospels, one witness. Landstad, Kirkesalmebog (1903): '
          'the hymns that Landstad\'s hymnal (1869-70; the Minneapolis printing of 1903) prints for each Sunday and holy day '
-         'under "Til Høimesse", one witness. Their rows give the first lines, '
+         'under "Til Høimesse", one witness. Heczko, Kancjonał (1914): the five hymns for the Gospel and five for the '
+         'Epistle of each Sunday and holy day that the Polish Lutheran hymnal of Cieszyn (1865; the sixteenth edition, '
+         '[1914?]) chooses in its table "Wybór pieśni", one witness. Their rows give the first lines, '
          'with a literal English gloss; a hymn is named by the lexicon, else by the index\'s row for its original, else by '
          'the original\'s title, where the text shows it certainly or probably, else by its own first line. Modern '
          'witnesses.', BODY),

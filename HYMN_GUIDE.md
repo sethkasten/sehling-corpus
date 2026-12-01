@@ -87,14 +87,14 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **7,323 prescriptions** from **75 witnesses**, in two
+The database holds **8,045 prescriptions** from **76 witnesses**, in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
 
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 6,496 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 7,218 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -203,6 +203,7 @@ The hymnals and compilations below are Lutheran too.
 | The Icelandic hymnal, *Sálmabók til kirkju- og heimasöngs* (1886; sixth printing, Reykjavík, 1899), its table of hymns for the holy days | 134 | 1 | Two or three hymns on the Gospel (and Epistle) of each Sunday and holy day, by number; named by the hymn they translate where the text shows it |
 | *Psalmebog for Kirke og Hjem* (Copenhagen, 1905 printing), its table of hymns for the Sundays | 257 | 1 | The hymns it names for each Sunday and holy day under each of the Danish church's two series of Gospels, by number and first line |
 | Landstad, *Kirkesalmebog* (1869-70; Minneapolis printing, 1903), its hymns for the High Mass | 284 | 1 | The hymns it prints for each Sunday and holy day under "Til Høimesse", by number and first line; named by the hymn they translate where the attribution and the text show it |
+| Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 
 #### Krusemark, and why only part of it is here
 
@@ -803,10 +804,10 @@ rows are added to the index), and that row's title; the common English title; an
 
 **Names.** A hymn is named by the lexicon where its first line or its index
 row is a hymn the lexicon has (49 hymns); else by its row in the Lutheran
-Hymn Index (169), found by the German first line, so that the same hymn in
+Hymn Index (175), found by the German first line, so that the same hymn in
 this book and in an American hymnal is one hymn (*Macht hoch die Tür* is
 *Lift Up Your Heads, Ye Mighty Gates*, as in the lists that name their
-hymns by number); else by its first line (92). A first line that only begins
+hymns by number); else by its first line (86). A first line that only begins
 like a hymn of the lexicon is not taken for it: Paul Gerhardt's Psalm 1
 (*Wohl dem Menschen, der nicht wandelt*, no. 265) and his *Ich weiß, daß
 mein Erlöser lebt* (no. 730) are not the older hymns of those openings in
@@ -1404,6 +1405,69 @@ unser Heiland* on Maundy Thursday, *Christ lag in Todesbanden* and *Christ ist e
 probably *Erstanden ist der heilig Christ*), *Komm, Heiliger Geist, Herre Gott* at Pentecost, *Dies sind
 die heilgen zehn Gebot* on Trinity 6 and *Ach Gott, vom Himmel sieh darein* on Trinity 8. It is a modern
 witness (`MODERN`), which the table of Appendix 8.A does not count.
+
+#### Heczko's Kancjonał (1914)
+
+Jerzy Heczko's *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich*, "zatwierdzony przez Synod walny
+ewangelicki augsb. wyzn." (approved by the general synod of the Augsburg Confession), was first published
+at Cieszyn in 1865 for the Polish Lutherans of Austrian Silesia; its preface of January 1865 says that it
+was made so that their Polish services need no longer sing Czech hymns. `Hymnal Index/Hymnal PDFs for
+hotd/Heczko 1865 (1914 reprint).pdf` is the Książnica Cieszyńska's scan (KD I 03656) of the sixteenth
+edition ("Wydanie szesnaste", Cieszyn: Towarzystwo Ewangelickie, [1914?]), with a text layer; its hymns
+are numbered 1-776.
+
+Its table "Wybór pieśni na niedzielę i święta podług ewangelij i lekcyj" (PDF pp. 691-693), a choice of
+hymns for the Sundays and holy days by the Gospels and the lessons, gives for each of 72 days five hymn
+numbers under "E." (*ewangelja*, the Gospel) and five under "L." (*lekcja*, the Epistle); Easter Day has
+six for its Epistle and the second Sunday after Easter six for its Gospel: 722 references to 519 hymns.
+The days run from Advent 1 to Trinity 27, with St Stephen's day, the Sundays after Christmas and after
+the New Year, the New Year, the Epiphany, the Purification, the Annunciation, Maundy Thursday, Good
+Friday, Easter and Pentecost Monday, the Ascension, St Peter and St Paul, the Reformation, the harvest
+festival (*Święto żniwowe*, labelled `Thanksgiving`) and the day of repentance (*Dzień pokutny*), which is
+new to the database as `Day of Repentance (Bußtag)`. The book does not say where in the service the hymns
+are sung. `merge_hymnals.py` loads the 722 references as one witness, `Heczko, Kancjonał (1914)`, with
+sources such as `Heczko, Kancjonał (1914) (via its hymns for the Gospels and Epistles; item 2, Gospel,
+no. 100, PDF p. 691)`.
+
+`hymn_tables/Heczko_1914_Sunday_Hymns.csv` has a row for each reference: the day as the table prints it,
+the reading, the number, the PDF page of the table and of the hymn, the first line, the note printed at the
+foot of the hymn, a literal English gloss, the original, its language and how sure the identification is,
+the day's label, the lexicon's hymn, the original's row in the Lutheran Hymn Index (`index_ref`) and that
+row's title, and a note. The book's note names the author, with his years, and the language the hymn comes
+from: "N." German, "Cz." Czech, "Or." or "Oryg." a Polish original ("dawny", old), "Staropolska" old
+Polish, "Przekł. z łac." translated from the Latin. It is given as printed, except that the birth year is
+always "u." (*urodzony*), which the book prints "u." or "ur.", and the dagger is restored; no. 503 (Psalm
+121) has none. Its dates are as printed, misprints and all (Neander "u. 1610" for 1650; Zofia Oleśnicka
+"około r. 1506" for c. 1556).
+
+The first lines are the hymns' own, read in the body of the book from its text layer, against the book's
+register of first lines (PDF pp. 694-704) and, where the two disagree, against the page images. The text
+layer drops each hymn's large initial ("ak pięknie jest" for "Jak pięknie jest"), which the register
+restores, and misses the numbers of some hymns, which were found by their first lines. Where two of the
+hymns begin alike the first line runs on into the second or third line of the verse (nos. 422 and 521,
+*Usłysz prośby moje*; nos. 506 and 507, *Ufam Bogu w mem nieszczęściu*; nos. 511 and 603, *Wszystko
+dobre, co Bóg czyni!*).
+
+**Originals.** 113 of the 519 hymns are identified, 104 certainly and 9 probably: 111 German and two
+Latin (*Conditor alme siderum*, *Veni creator Spiritus*). Most are known by the note, which names the
+German author, and the text, which follows the German line for line: Luther's (*Gelobet seist du*, *Christ
+lag in Todesbanden*, *Es spricht der Unweisen Mund wohl*, and his German Te Deum, *Herr Gott, dich loben
+wir*), and Gerhardt's, Heermann's, Rist's, Neumark's, Rodigast's and others'. A hymn is named by the
+lexicon (61 rows), else by the index's row for its original (79), else by the original's first line (14).
+The index's row for *Wer weiß, wie nahe mir mein Ende* is not used, as for Landstad. Rodigast's *Was Gott
+tut, das ist wohlgetan* (no. 511) and Schmolck's harvest hymn of the same opening (no. 603) are two hymns,
+as the index has them. The hymns from the Czech (some of them Juraj Tranovský's, whom the notes call
+Jerzy Trzanowski), the Polish originals and most of the eighteenth- and nineteenth-century German hymns
+(Gellert's, Diterich's, Schmolck's) are not identified, and are named by their Polish first lines.
+
+**What it shows.** Heczko's choice is a nineteenth-century one: 95 of its 519 hymns are hymns that
+another witness has, in 133 of its 722 references, and only 24 references, on 17 days, give a hymn that an
+old witness gives on the same day: *Nun komm, der Heiden Heiland* on Advent 2, *Vom Himmel hoch* and *Vom
+Himmel kam der Engel Schar* at Christmas, *Christ ist erstanden* at Easter, *Komm, Heiliger Geist, Herre
+Gott* and *Nun bitten wir den Heiligen Geist* on Pentecost Monday, *Allein Gott in der Höh sei Ehr* and the
+German Te Deum on Trinity Sunday, *Aus tiefer Not* on Trinity 11 and *Ein feste Burg* at the Reformation.
+It shares 23 references on the same day with the Elberfeld hymnal of 1898. It is a modern witness
+(`MODERN`), which the table of Appendix 8.A does not count.
 
 ## Schema
 

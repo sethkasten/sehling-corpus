@@ -1,0 +1,723 @@
+seq,day_printed,reading,number,pdf_page,hymn_page,first_line,author,literal_english,original,original_language,confidence,day,lexicon,index_ref,index_title,note
+1,Adwent. Niedziela I.,Gospel,124,691,109,Wszyscy wierni chrześcijanie,Oryg. nowy,All faithful Christians,,,,Advent 1,,,,
+2,Adwent. Niedziela I.,Gospel,100,691,89,Jak mam powitać ciebie,"Paweł Gerhard, u. 1606, † 1676. N.",How shall I greet you,Wie soll ich dich empfangen,German,certain,Advent 1,Wie soll ich dich empfangen,,,Gerhardt's
+3,Adwent. Niedziela I.,Gospel,103,691,92,Mocny niebios stworzycielu,Ambroży. (Przekł. z łac.),Mighty creator of the heavens,Conditor alme siderum,Latin,certain,Advent 1,Conditor alme siderum,,,the Latin hymn the note ascribes to Ambrose
+4,Adwent. Niedziela I.,Gospel,108,691,95,O podnieścież bramy wyżej,"Jerzy Weissel, u. 1590, † 1635. N.",O lift up the gates higher,"Macht hoch die Tür, die Tor macht weit",German,certain,Advent 1,,TLH 73,"Lift Up Your Heads, Ye Mighty Gates",Weissel's
+5,Adwent. Niedziela I.,Gospel,112,691,99,"Panie Jezu Chryste, przez twoje wcielenie",Staropolska,"Lord Jesus Christ, through your incarnation",,,,Advent 1,,,,
+6,Adwent. Niedziela I.,Epistle,105,691,93,"Nuże, duszo, do radości","Filip Zesen, u. 1619, † 1689. N.","Up, soul, to joy",,,,Advent 1,,,,
+7,Adwent. Niedziela I.,Epistle,107,691,94,Oj czas zacny przyszedł,Cz.,"O, a noble time has come",,,,Advent 1,,,,
+8,Adwent. Niedziela I.,Epistle,98,691,88,"Czas, byśmy ze snu powstali",Stanisław Jachowicz,It is time that we rose from sleep,,,,Advent 1,,,,
+9,Adwent. Niedziela I.,Epistle,113,691,99,"Pilnie, ludzcy synowie","Thilo, u. 1607, † 1662. N.","Diligently, sons of men","Mit Ernst, o Menschenkinder",German,certain,Advent 1,,TLH 75,"Arise, O Christian People",Thilo's
+10,Adwent. Niedziela I.,Epistle,126,691,111,Zbawca idzie! zaśpiewajcie,"Diterich, u. 1721, † 1797. N.",The Saviour comes! Sing,,,,Advent 1,,,,
+11,Adwent. Niedziela II.,Gospel,121,691,106,Wesoło śpiewajmy,Cz.,Let us sing joyfully,,,,Advent 2,,,,
+12,Adwent. Niedziela II.,Gospel,99,691,88,"Godzieneś jest tego, Panie",Staropolska,"You are worthy of this, Lord",,,,Advent 2,,,,
+13,Adwent. Niedziela II.,Gospel,119,691,105,"Raduj się, córko Syońska",Tłum. podług Bartł. Gesiusa. N.,"Rejoice, daughter of Zion",,,,Advent 2,,,,
+14,Adwent. Niedziela II.,Gospel,111,691,98,Pan Chrystus w swem przyjściu pierwszem,Staropolska,The Lord Christ in his first coming,,,,Advent 2,,,,
+15,Adwent. Niedziela II.,Gospel,109,691,96,Otoś nam życzliwy,Staropolska,"Behold, you are gracious to us",,,,Advent 2,,,,
+16,Adwent. Niedziela II.,Epistle,96,691,86,Bóg obietnic wiele czynił,Cz.,God made many promises,,,,Advent 2,,,,
+17,Adwent. Niedziela II.,Epistle,117,691,103,Przyjdź narodów zbawienie,Karol Kuzmany z wieku 19. Cz.,"Come, salvation of the nations","Nun komm, der Heiden Heiland",German,probable,Advent 2,"Nun komm, der Heiden Heiland",,,"the Advent hymn of the nations' Saviour, through Kuzmány's Czech"
+18,Adwent. Niedziela II.,Epistle,97,691,87,Chwała Bogu wszechmocnemu,"Mich. Weisse, † 1540. N.",Glory to almighty God,Lob sei dem allmächtigen Gott,German,certain,Advent 2,Lob sei dem allmächtigen Gott,,,Weisse's: 'Za zesłanie Syna swego' is its 'gesandt sein allerliebsten Sohn'
+19,Adwent. Niedziela II.,Epistle,101,691,90,Jako o tem prorocy,Oryg.,As the prophets [spoke] of this,,,,Advent 2,,,,
+20,Adwent. Niedziela II.,Epistle,95,691,85,Z upadku Adamowego,Przekład daw. z niem.,From Adam's fall,,,,Advent 2,,,,
+21,Adwent. Niedziela III.,Gospel,104,691,92,Niech świat Bogu dziękuje,"Henryk Held, około r. 1640. N.",Let the world thank God,Gott sei Dank durch alle Welt,German,certain,Advent 3,,LSB 352,Let the Earth Now Praise the Lord,Held's: 'Co słowa dotrzymuje' is its 'der sein Wort beständig hält'
+22,Adwent. Niedziela III.,Gospel,106,691,94,Nuże wszyscy chrześcijanie,Oryg. dawny,"Up, all Christians",,,,Advent 3,,,,
+23,Adwent. Niedziela III.,Gospel,115,691,101,"Powstańcież, o chrześcijanie","Jan Rist, u. 1607, † 1667. N.","Arise, O Christians","Auf, auf, ihr Reichsgenossen",German,probable,Advent 3,,TLH 69,"Arise, Sons of the Kingdom",Rist's Advent hymn: 'Oto król wasz blisko' is its 'eu'r König kommt heran'
+24,Adwent. Niedziela III.,Gospel,123,691,108,Witaj Jezu Chryste,"Przeł. z czesk. Walenty Brzozowski, † około r. 1570.","Hail, Jesus Christ",,,,Advent 3,,,,
+25,Adwent. Niedziela III.,Gospel,93,691,83,"Jezus, źródło szczęśliwości","Angelus, u. 1624, † 1677. N.","Jesus, source of happiness",,,,Advent 3,,,,
+26,Adwent. Niedziela III.,Epistle,118,691,104,"Przyjdź, o Królu Boskiej chwały","Jan Frank, u. 1618, † 1677. N.","Come, O King of divine glory",,,,Advent 3,,,,
+27,Adwent. Niedziela III.,Epistle,120,691,106,Syn Boży z górnego,"Dawny przekł. z niem. Mich. Weisse, † 1540",The Son of God from the heavenly [land above],Gottes Sohn ist kommen,German,probable,Advent 3,Gottes Sohn ist kommen,,,"Weisse's, as the note says"
+28,Adwent. Niedziela III.,Epistle,122,691,107,Wierzymy w jednego Boga,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",We believe in one God,,,,Advent 3,,,,
+29,Adwent. Niedziela III.,Epistle,113,691,99,"Pilnie, ludzcy synowie","Thilo, u. 1607, † 1662. N.","Diligently, sons of men","Mit Ernst, o Menschenkinder",German,certain,Advent 3,,TLH 75,"Arise, O Christian People",Thilo's
+30,Adwent. Niedziela III.,Epistle,91,691,82,"Bóg wszechmogący, Ojciec nasz niebieski",Oryg. dawny,"Almighty God, our heavenly Father",,,,Advent 3,,,,
+31,Adwent. Niedziela IV.,Gospel,109,691,96,Otoś nam życzliwy,Staropolska,"Behold, you are gracious to us",,,,Advent 4,,,,
+32,Adwent. Niedziela IV.,Gospel,116,691,102,Przeczżebyś miał stać na dworze,"Paweł Gerhard, u. 1606, † 1676. N.",Why should you stand outside,Warum willst du draußen stehen,German,certain,Advent 4,,WELS12 114,Warum Willt Du Draußen Stehen,Gerhardt's
+33,Adwent. Niedziela IV.,Gospel,102,691,91,Moc Boża dziwna,Przekład dawny z czes.,God's wondrous might,,,,Advent 4,,,,
+34,Adwent. Niedziela IV.,Gospel,100,691,89,Jak mam powitać ciebie,"Paweł Gerhard, u. 1606, † 1676. N.",How shall I greet you,Wie soll ich dich empfangen,German,certain,Advent 4,Wie soll ich dich empfangen,,,Gerhardt's
+35,Adwent. Niedziela IV.,Gospel,92,691,82,Dobrorzeczmyż Panu Bogu,Cz.,Let us bless the Lord God,,,,Advent 4,,,,
+36,Adwent. Niedziela IV.,Epistle,110,691,97,Pan Bóg wszechmogący,"Przeł. z łacin. Walenty Brzozowski, † około r. 1570",The Lord God almighty,,,,Advent 4,,,,
+37,Adwent. Niedziela IV.,Epistle,114,691,100,"Pobożni, sławcie Pana",N.,"You devout, glorify the Lord",,,,Advent 4,,,,
+38,Adwent. Niedziela IV.,Epistle,125,691,111,Wykrzykujcie z radości,"Michał Schirmer, u. 1606, † 1675. N.",Shout for joy,"Nun jauchzet, all ihr Frommen",German,certain,Advent 4,,KELG 448,"Rejoice, All Ye God-Fearing",Schirmer's Advent hymn: 'W czasie łaski Bożej' is its 'zu dieser Gnadenzeit'
+39,Adwent. Niedziela IV.,Epistle,126,691,111,Zbawca idzie! zaśpiewajcie,"Diterich, u. 1721, † 1797. N.",The Saviour comes! Sing,,,,Advent 4,,,,
+40,Adwent. Niedziela IV.,Epistle,112,691,99,"Panie Jezu Chryste, przez twoje wcielenie",Staropolska,"Lord Jesus Christ, through your incarnation",,,,Advent 4,,,,
+41,Narodzenie Pańskie.,Gospel,127,691,112,Anieli z nieba zstąpili,"Luter, u. 1483, † 1546. N.",Angels came down from heaven,Vom Himmel kam der Engel Schar,German,certain,Christmas,Vom Himmel kam der Engel Schar,,,Luther's
+42,Narodzenie Pańskie.,Gospel,132,691,116,Chrystus się narodził,Cz.,Christ is born,,,,Christmas,,,,
+43,Narodzenie Pańskie.,Gospel,133,691,117,"Chrystus, Syn Boży",Cz.,"Christ, the Son of God",,,,Christmas,,,,
+44,Narodzenie Pańskie.,Gospel,139,691,121,"Czas radości, wesołości",Cz.,"Time of joy, of gladness",,,,Christmas,,,,
+45,Narodzenie Pańskie.,Gospel,143,691,124,Już wzeszło jasne słońce,Przekład dawny. Cz.,Now the bright sun has risen,,,,Christmas,,,,
+46,Narodzenie Pańskie.,Epistle,128,691,113,"Aniołowie, cni posłowie",Cz.,"Angels, noble messengers",,,,Christmas,,,,
+47,Narodzenie Pańskie.,Epistle,135,691,118,"Chwała Bogu w wysokości, Ludziom pokój w tej niskości","Jerzy Trzanowski, u. 1591, † 1637. Cz.","Glory to God in the highest, peace to men here below",,,,Christmas,,,,
+48,Narodzenie Pańskie.,Epistle,138,691,120,Chwalmy pieśnią radości,Staropolska.,Let us praise with a song of joy,,,,Christmas,,,,
+49,Narodzenie Pańskie.,Epistle,153,691,132,Syn Boży się nam narodzi,Cz.,The Son of God is born to us,,,,Christmas,,,,
+50,Narodzenie Pańskie.,Epistle,161,691,138,Z nieba idę wysokiego,"Luter, u. 1483, † 1546. N.",I come from heaven on high,Vom Himmel hoch da komm ich her,German,certain,Christmas,Vom Himmel hoch da komm ich her,,,Luther's
+51,Dzień ś. Szczepana.,Gospel,134,691,118,"Chwała Bogu w wysokości, Że nam dał Syna z miłości",N.,"Glory to God in the highest, that he gave us his Son out of love",,,,St Stephen (26 Dec),,,,
+52,Dzień ś. Szczepana.,Gospel,140,691,122,Cześć Bogu na wysokości,Staropolska.,Honour to God in the highest,,,,St Stephen (26 Dec),,,,
+53,Dzień ś. Szczepana.,Gospel,144,691,124,Narodził się Chrystus Pan,Staropolska,Christ the Lord is born,,,,St Stephen (26 Dec),,,,
+54,Dzień ś. Szczepana.,Gospel,146,691,125,"Noc to jest, w której zajaśniała","Nachtenhöfer, u. 1624, † 1685. N.",This is the night in which [the grace of God] shone forth,"Dies ist die Nacht, da mir erschienen",German,certain,St Stephen (26 Dec),,TLH 88,This Night a Wondrous Revelation,Nachtenhöfer's
+55,Dzień ś. Szczepana.,Gospel,163,691,140,Z wysokości do niskości,Or.,From on high to the depths below,,,,St Stephen (26 Dec),,,,
+56,Dzień ś. Szczepana.,Epistle,137,691,120,"Chwalcie Boga, o chrześcijanie","Mikoł. Hermann, † 1561. N.","Praise God, O Christians","Lobt Gott, ihr Christen, allzugleich",German,certain,St Stephen (26 Dec),"Lobt Gott, ihr Christen, allzugleich",,,Nikolaus Herman's
+57,Dzień ś. Szczepana.,Epistle,142,691,123,"Jezu, prawdziwa światłości","Jan Hermann, u. 1585, † 1647. N.","Jesus, true light","O Jesu Christe, wahres Licht",German,certain,St Stephen (26 Dec),,TLH 512,"O Christ, Our True and Only Light",Heermann's
+58,Dzień ś. Szczepana.,Epistle,148,691,126,Ojca niebieskiego,Staropolska,The heavenly Father,,,,St Stephen (26 Dec),,,,
+59,Dzień ś. Szczepana.,Epistle,281,691,245,Panie wielkiej mocy wiecznie,Cz.,Lord of great might eternally,,,,St Stephen (26 Dec),,,,
+60,Dzień ś. Szczepana.,Epistle,274,691,239,Grodem mocnym jest Bóg wieczny,"Luter, u. 1483, † 1546. N.",A mighty fortress is the eternal God,Ein feste Burg ist unser Gott,German,certain,St Stephen (26 Dec),Ein feste Burg ist unser Gott,,,Luther's
+61,Niedz. po Narod. Pańskiem.,Gospel,129,691,114,"Bądź pochwalon, Jezu Chryste","Luter, u. 1483, † 1546. N.","Praised be you, Jesus Christ","Gelobet seist du, Jesu Christ",German,certain,Sunday after Christmas,"Gelobet seist du, Jesu Christ",,,'Narodzony z panny czystej W ludzkiem ciele' is its 'dass du Mensch geboren bist von einer Jungfrau'
+62,Niedz. po Narod. Pańskiem.,Gospel,141,691,122,Ej cna panna Pana przemiłego,Cz.,"Ah, the noble virgin [bore us] the most dear Lord",,,,Sunday after Christmas,,,,
+63,Niedz. po Narod. Pańskiem.,Gospel,159,691,136,Wesołym głosem śpiewajmy,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",Let us sing with joyful voice,,,,Sunday after Christmas,,,,
+64,Niedz. po Narod. Pańskiem.,Gospel,131,691,116,"Chryste, zbawco duszy mojej",Oryg.,"Christ, saviour of my soul",,,,Sunday after Christmas,,,,
+65,Niedz. po Narod. Pańskiem.,Gospel,585,691,505,"Bez powrotu, Boże, giną",N.,"Without return, God, [our days] pass away",,,,Sunday after Christmas,,,,
+66,Niedz. po Narod. Pańskiem.,Epistle,136,691,119,"Chwała tobie, uwielbiony",N.,"Glory to you, adored one",,,,Sunday after Christmas,,,,
+67,Niedz. po Narod. Pańskiem.,Epistle,149,691,128,"Pan Bóg wszechmogący, królując od wieka",Oryg. dawny.,"The Lord God almighty, reigning from of old",,,,Sunday after Christmas,,,,
+68,Niedz. po Narod. Pańskiem.,Epistle,147,691,126,"Nuż usilnie, wszyscy pilnie",Staropolska,"Now earnestly, all diligently",,,,Sunday after Christmas,,,,
+69,Niedz. po Narod. Pańskiem.,Epistle,152,691,130,"Słuchajcie, wierni, nowiny",Cz.,"Hear, you faithful, the news",,,,Sunday after Christmas,,,,
+70,Niedz. po Narod. Pańskiem.,Epistle,151,691,130,Radośnie śpiewajmy,Oryg. dawny,Let us sing joyfully,,,,Sunday after Christmas,,,,
+71,Nowy rok.,Gospel,587,691,506,"Chwała tobie, wieczny Panie",Staropolska.,"Glory to you, eternal Lord",,,,New Year (Circumcision),,,,
+72,Nowy rok.,Gospel,589,691,508,Już rok dobiegł do końca,"Chr. Aug. Bähr, u. 1795, † 1846. N.",The year has already run to its end,,,,New Year (Circumcision),,,,
+73,Nowy rok.,Gospel,591,691,510,Nowy rok wesoły nastał,Or. dawny.,The joyful new year has come,,,,New Year (Circumcision),,,,
+74,Nowy rok.,Gospel,586,691,505,Bóg słońce i księżyc stworzył,"Gellert, u. 1715, † 1769. N.",God created the sun and moon,,,,New Year (Circumcision),,,,
+75,Nowy rok.,Gospel,585,691,505,"Bez powrotu, Boże, giną",N.,"Without return, God, [our days] pass away",,,,New Year (Circumcision),,,,
+76,Nowy rok.,Epistle,588,691,507,Chwalmy Boga za to szczerze,Or. dawny.,Let us praise God sincerely for this,,,,New Year (Circumcision),,,,
+77,Nowy rok.,Epistle,590,691,509,Pójdźmy z podziękowaniem,"Paweł Gerhardt, u. 1606, † 1676. N.",Let us go with thanksgiving,Nun lasst uns gehn und treten,German,certain,New Year (Circumcision),,TLH 122,Now Let Us Come Before Him,Gerhardt's: 'Z modlitwą i śpiewaniem' is its 'mit Singen und mit Beten'
+78,Nowy rok.,Epistle,592,691,510,Rok stary minął zaiste,"Steuerlein, u. 1546, † 1613. N.",The old year has truly passed,Das alte Jahr vergangen ist,German,certain,New Year (Circumcision),Das alte Jahr vergangen ist,,,"Steuerlein's: 'Chwalimy cię, Jezu Chryste' is its 'wir danken dir, Herr Jesu Christ'"
+79,Nowy rok.,Epistle,593,691,511,"Teraz, gdy dokonywa","Jan Malina, † 1672.","Now, when [the sun] completes [its course]",,,,New Year (Circumcision),,,,
+80,Nowy rok.,Epistle,594,691,512,"Tobie bądź chwała, Panie wszego świata",Staropolska.,"Glory be to you, Lord of all the world",,,,New Year (Circumcision),,,,
+81,Niedziela po Nowym roku,Gospel,145,691,125,Narodził się nam Zbawiciel,Cz.,A Saviour is born to us,,,,Sunday after New Year,,,,
+82,Niedziela po Nowym roku,Gospel,171,691,147,Pan Chrystus przykład zostawił,Staropolska,The Lord Christ left an example,,,,Sunday after New Year,,,,
+83,Niedziela po Nowym roku,Gospel,82,691,73,"Bóg opatrzy, synu drogi",Cz.,"God will provide, dear son",,,,Sunday after New Year,,,,
+84,Niedziela po Nowym roku,Gospel,87,691,78,Panie! jakże bardzo błądzą,Bockshammer. Or.,"Lord, how greatly they err",,,,Sunday after New Year,,,,
+85,Niedziela po Nowym roku,Gospel,146,691,125,"Noc to jest, w której zajaśniała","Nachtenhöfer, u. 1624, † 1685. N.",This is the night in which [the grace of God] shone forth,"Dies ist die Nacht, da mir erschienen",German,certain,Sunday after New Year,,TLH 88,This Night a Wondrous Revelation,Nachtenhöfer's
+86,Niedziela po Nowym roku,Epistle,162,691,139,Zwiastuję wam radość,Cz.,I proclaim to you joy,,,,Sunday after New Year,,,,
+87,Niedziela po Nowym roku,Epistle,154,691,132,Tak Pan Bóg świat umiłował,Podług Heckera. N.,God so loved the world,,,,Sunday after New Year,,,,
+88,Niedziela po Nowym roku,Epistle,403,691,352,"Daj mi, Boże, pamiętać",Oryg.,"Grant me, God, to remember",,,,Sunday after New Year,,,,
+89,Niedziela po Nowym roku,Epistle,277,691,242,Mówią ludzie nierozumni,"Luter, u. 1483, † 1546. N.",Foolish people say,Es spricht der Unweisen Mund wohl,German,certain,Sunday after New Year,Es spricht der Unweisen Mund wohl,,,Luther's Psalm 14: 'Że prawego Boga znają' is its 'den rechten Gott wir meinen'; the note gives it to Luther
+90,Niedziela po Nowym roku,Epistle,409,691,359,Kto z Chrystusem nie chodził,Oryg.,Whoever has not walked with Christ,,,,Sunday after New Year,,,,
+91,Dzień Trzech królów.,Gospel,158,691,135,Toć prawdziwy czas radości,"Paweł Gerhard, u. 1606, † 1676. N.",This is the true time of joy,,,,Epiphany,,,,
+92,Dzień Trzech królów.,Gospel,142,691,123,"Jezu, prawdziwa światłości","Jan Hermann, u. 1585, † 1647. N.","Jesus, true light","O Jesu Christe, wahres Licht",German,certain,Epiphany,,TLH 512,"O Christ, Our True and Only Light",Heermann's
+93,Dzień Trzech królów.,Gospel,88,691,79,Szczęście nie zależy na tem,Około r. 1676. N.,Happiness does not depend on this,,,,Epiphany,,,,
+94,Dzień Trzech królów.,Gospel,62,691,55,O Boże niebios i tej ziemi,N.,O God of heaven and of this earth,,,,Epiphany,,,,
+95,Dzień Trzech królów.,Gospel,78,691,69,Stworzycielu wszechmogący,Staropolska,Almighty Creator,,,,Epiphany,,,,
+96,Dzień Trzech królów.,Epistle,156,691,134,Tenci to dzień wesołości,"Thilo, u. 1607, † 1662. N.",This is the day of gladness,,,,Epiphany,,,,
+97,Dzień Trzech królów.,Epistle,157,691,134,"Tobie to, Emanuelu",Oryg.,"To you, Emmanuel",,,,Epiphany,,,,
+98,Dzień Trzech królów.,Epistle,89,691,80,"Tobie, nieśmiertelny Panie","Jan Kochanowski, u. 1530, † 1584","To you, immortal Lord",,,,Epiphany,,,,
+99,Dzień Trzech królów.,Epistle,297,691,259,"Panie Boże wieczny, dobrotliwy",Staropolska,"Lord God, eternal and kind",,,,Epiphany,,,,
+100,Dzień Trzech królów.,Epistle,483,691,429,"Duszo moja, niech Bóg rządzi","Maurycy Kramer, u. 1646","My soul, let God rule",,,,Epiphany,,,,
+101,Niedz. I po Trzech królach.,Gospel,155,691,133,Tenci dzień od Boga dany,"Gellert, u. 1715, † 1769. N.",This is the day given by God,"Dies ist der Tag, den Gott gemacht",German,certain,Epiphany 1,,WELS12 131,"Dies Ist Der Tag, Den Gott Gemacht",Gellert's
+102,Niedz. I po Trzech królach.,Gospel,20,691,29,Każdy myślą nabożną,Staropolska,"Each one, with devout thought",,,,Epiphany 1,,,,
+103,Niedz. I po Trzech królach.,Gospel,550,691,480,Kto da swym dziatkom dobre wychowanie,Or.,Whoever gives his children a good upbringing,,,,Epiphany 1,,,,
+104,Niedz. I po Trzech królach.,Gospel,382,691,333,"Gdzieżeś, ukochany",Cz.,"Where are you, beloved",,,,Epiphany 1,,,,
+105,Niedz. I po Trzech królach.,Gospel,38,691,41,Sławę twoją wyśpiewują,"Jan Jerzy Pfranger, u. 1745, † 1790. N.",They sing out your glory,,,,Epiphany 1,,,,
+106,Niedz. I po Trzech królach.,Epistle,373,691,324,O błogosławiony człowiek,Cz.,O blessed man,,,,Epiphany 1,,,,
+107,Niedz. I po Trzech królach.,Epistle,387,691,337,Miałem Jezusa w sercu kochanego,Oryg.,I had my beloved Jesus in my heart,,,,Epiphany 1,,,,
+108,Niedz. I po Trzech królach.,Epistle,470,691,417,"Pomóż mi, Jezu, miłować bliźniego","G. Hofmann, u. 1658, † 1712. N.","Help me, Jesus, to love my neighbour",,,,Epiphany 1,,,,
+109,Niedz. I po Trzech królach.,Epistle,415,691,365,"Odnów mię, wieczna światłości","Ruopp, † 1708. N.","Renew me, eternal light","Erneure mich, o ewigs Licht",German,certain,Epiphany 1,,LSB 704,"Renew Me, O Eternal Light",Ruopp's
+110,Niedz. I po Trzech królach.,Epistle,138,691,120,Chwalmy pieśnią radości,Staropolska.,Let us praise with a song of joy,,,,Epiphany 1,,,,
+111,Niedz. II po Trzech królach.,Gospel,544,691,476,Kto się Pana Boga boi,Or.,Whoever fears the Lord God,,,,Epiphany 2,,,,
+112,Niedz. II po Trzech królach.,Gospel,547,691,478,"Jak pięknie jest, Jezu Chryste","Paweł Gerhardt, u. 1606, † 1676. N.","How lovely it is, Jesus Christ, [the pure life of marriage]","Wie schön ist's doch, Herr Jesu Christ",German,certain,Epiphany 2,,KELG 482,Oh Jesus Christ! How Bright and Fair,Gerhardt's hymn for a wedding: 'Gdzie twe błogosławieństwo' is its 'da dein Segen ist'
+113,Niedz. II po Trzech królach.,Gospel,59,691,53,Chwalcie Stworzyciela swego,"Sam. Tomaszek, z wieku 19. Cz.",Praise your Creator,,,,Epiphany 2,,,,
+114,Niedz. II po Trzech królach.,Gospel,480,691,426,"Czemuż się tak, serce moje, dręczysz","Jan Sachs, u. 1494, † 1576. N.","Why do you so torment yourself, my heart","Warum betrübst du dich, mein Herz",German,certain,Epiphany 2,"Warum betrübst du dich, mein Herz",,,"ascribed to Hans Sachs, as the note says"
+115,Niedz. II po Trzech królach.,Gospel,149,691,128,"Pan Bóg wszechmogący, królując od wieka",Oryg. dawny.,"The Lord God almighty, reigning from of old",,,,Epiphany 2,,,,
+116,Niedz. II po Trzech królach.,Epistle,157,691,134,"Tobie to, Emanuelu",Oryg.,"To you, Emmanuel",,,,Epiphany 2,,,,
+117,Niedz. II po Trzech królach.,Epistle,457,691,406,Bóg nasz jest Bóg miłości,Cz.,Our God is the God of love,,,,Epiphany 2,,,,
+118,Niedz. II po Trzech królach.,Epistle,490,691,435,Kto w ufności i w miłości,"Mühlmann, u. 1573",Whoever in trust and love,,,,Epiphany 2,,,,
+119,Niedz. II po Trzech królach.,Epistle,496,691,441,Oczy moje na Pana,"Krzysztof Brauer, u. 1674. Or.",My eyes [look] to the Lord,,,,Epiphany 2,,,,
+120,Niedz. II po Trzech królach.,Epistle,421,691,370,"Ty, co myślisz sprawiedliwie","Karol Kuzmany, z wieku 19.",You who think justly,,,,Epiphany 2,,,,
+121,Niedz. III po Trzech królach.,Gospel,484,691,429,Gdyśmy w największej przykrości,Paweł Eber,When we are in the greatest distress,Wenn wir in höchsten Nöten sein,German,certain,Epiphany 3,Wenn wir in höchsten Nöten sein,,,Eber's
+122,Niedz. III po Trzech królach.,Gospel,489,691,434,Kto tak na Bogu swym spolega,"Jerzy Neumark, u. 1621, † 1681. N.",Whoever so relies on his God,Wer nur den lieben Gott lässt walten,German,certain,Epiphany 3,,LSB 750,If Thou but Trust in God to Guide Thee,Neumark's
+123,Niedz. III po Trzech królach.,Gospel,503,691,446,Tęsknie oczy swe podnoszę,,Longingly I lift up my eyes,,,,Epiphany 3,,,,
+124,Niedz. III po Trzech królach.,Gospel,90,691,81,Tyśto godzien czci i sławy,"Ch. F. Gellert, u. 1715, † 1769. N.",You are worthy of honour and glory,,,,Epiphany 3,,,,
+125,Niedz. III po Trzech królach.,Gospel,364,691,317,Strzeż mię od zdania mylnego,Or.,Keep me from the false opinion,,,,Epiphany 3,,,,
+126,Niedz. III po Trzech królach.,Epistle,359,691,311,Doświadczajcie sami,"Breithaupt, około r. 1687. N.",Examine yourselves,,,,Epiphany 3,,,,
+127,Niedz. III po Trzech królach.,Epistle,334,691,291,Ach mój niebieski Panie,"Andrzej Trzecieski, † 1584",Ah my heavenly Lord,,,,Epiphany 3,,,,
+128,Niedz. III po Trzech królach.,Epistle,473,691,420,"Wszystkim, co nie odpuszczają",N.,All who do not forgive,,,,Epiphany 3,,,,
+129,Niedz. III po Trzech królach.,Epistle,135,691,118,"Chwała Bogu w wysokości, Ludziom pokój w tej niskości","Jerzy Trzanowski, u. 1591, † 1637. Cz.","Glory to God in the highest, peace to men here below",,,,Epiphany 3,,,,
+130,Niedz. III po Trzech królach.,Epistle,411,691,361,Mało ludzi na tym świecie,"Maciej Czerwonka, u. 1521",Few people in this world,,,,Epiphany 3,,,,
+131,Niedz. IV po Trzech królach.,Gospel,61,691,54,"Niedalekiś od nas, Panie","C. C. Sturm, u. 1740, † 1786. N.","You are not far from us, Lord",,,,Epiphany 4,,,,
+132,Niedz. IV po Trzech królach.,Gospel,79,691,70,"Wszechmocny Panie, wiekuisty Boże","Jan Kochanowski, u. 1530, † 1584.","Almighty Lord, everlasting God",,,,Epiphany 4,,,,
+133,Niedz. IV po Trzech królach.,Gospel,80,691,71,Będę ja zawsze wielbił,Staropolska.,I will always magnify [my Lord],,,,Epiphany 4,,,,
+134,Niedz. IV po Trzech królach.,Gospel,288,691,252,"Zostań z nami, Jezu, Panie","Mik. Selnecker, u. 1532","Stay with us, Jesus, Lord","Ach bleib bei uns, Herr Jesu Christ",German,certain,Epiphany 4,"Ach bleib bei uns, Herr Jesu Christ",,,Selnecker's: 'Oto wieczór już nastanie' is its 'weil es nun Abend worden ist'
+135,Niedz. IV po Trzech królach.,Gospel,138,691,120,Chwalmy pieśnią radości,Staropolska.,Let us praise with a song of joy,,,,Epiphany 4,,,,
+136,Niedz. IV po Trzech królach.,Epistle,435,691,385,We dnie i w nocy Bóg nad nami czuje,Oryg.,By day and night God watches over us,,,,Epiphany 4,,,,
+137,Niedz. IV po Trzech królach.,Epistle,462,691,410,Kto mówi: Boga miłuję,"Chr. F. Gellert, u. 1715, † 1769. N.","Whoever says, 'I love God'",,,,Epiphany 4,,,,
+138,Niedz. IV po Trzech królach.,Epistle,458,691,407,Broń od niesprawiedliwości,N.,Guard from injustice,,,,Epiphany 4,,,,
+139,Niedz. IV po Trzech królach.,Epistle,402,691,351,"Boże, wierny Boże","Jan Heermann, u. 1585, † 1647. N.","God, faithful God","O Gott, du frommer Gott",German,certain,Epiphany 4,"O Gott, du frommer Gott",,,Heermann's: 'Zdroju wszego dobrego' is its 'du Brunnquell guter Gaben'
+140,Niedz. IV po Trzech królach.,Epistle,44,691,44,Ojcze nasz! przez ducha swego,Oryg. dawny.,"Our Father, by your Spirit",,,,Epiphany 4,,,,
+141,Niedz. V po Trzech królach.,Gospel,290,691,254,"Ach Boże, spraw to z miłości",Cz.,"Ah God, grant out of love",,,,Epiphany 5,,,,
+142,Niedz. V po Trzech królach.,Gospel,154,691,132,Tak Pan Bóg świat umiłował,Podług Heckera. N.,God so loved the world,,,,Epiphany 5,,,,
+143,Niedz. V po Trzech królach.,Gospel,289,691,252,Z ochotnem sercem ciebie,"Zofja Oleśnicka, około r. 1506.",With a willing heart [we praise] you,,,,Epiphany 5,,,,
+144,Niedz. V po Trzech królach.,Gospel,306,691,267,"Prosimy cię, co mieszkasz",Staropolska,"We pray you, who dwell [in high heaven]",,,,Epiphany 5,,,,
+145,Niedz. V po Trzech królach.,Gospel,71,691,63,W sercu nie trap się myślami,N.,Do not torment your heart with thoughts,,,,Epiphany 5,,,,
+146,Niedz. V po Trzech królach.,Epistle,24,691,31,"O Boże, z łaski swojej",Oryg.,"O God, of your grace",,,,Epiphany 5,,,,
+147,Niedz. V po Trzech królach.,Epistle,170,691,146,O najlepszy zbawicielu,"Jan Hus, u. 1373, † 1415. Cz.",O best of saviours,,,,Epiphany 5,,,,
+148,Niedz. V po Trzech królach.,Epistle,374,691,325,Pan błogosławi niewinne,Cz.,The Lord blesses the innocent,,,,Epiphany 5,,,,
+149,Niedz. V po Trzech królach.,Epistle,333,691,290,Ach mój Jezu! serce moje,L. A. Gotter,"Ah my Jesus, my heart",,,,Epiphany 5,,,,
+150,Niedz. V po Trzech królach.,Epistle,466,691,413,"Mój Zbawicielu, któryś cierpiał dla mnie","J. S. Diterich, u. 1721, † 1797. N.","My Saviour, who suffered for me",,,,Epiphany 5,,,,
+151,Dzień Oczyszczenia P. M.,Gospel,130,691,115,"Bądź pochwalon, Ojcze niewysłownej łaski cudownej","Jerzy Trzanowski, u. 1591, † 1637. Cz.","Praised be you, Father of ineffable, wondrous grace",,,,Purification of Mary (2 Feb),,,,
+152,Dzień Oczyszczenia P. M.,Gospel,133,691,117,"Chrystus, Syn Boży",Cz.,"Christ, the Son of God",,,,Purification of Mary (2 Feb),,,,
+153,Dzień Oczyszczenia P. M.,Gospel,150,691,129,"Puść, o puść już z świata, Panie",Cz.,"Let [your servant] depart now from the world, O Lord",,,,Purification of Mary (2 Feb),,,,
+154,Dzień Oczyszczenia P. M.,Gospel,299,691,261,Słowo twe nauką prawą,N.,"Your word, the true teaching",,,,Purification of Mary (2 Feb),,,,
+155,Dzień Oczyszczenia P. M.,Gospel,296,691,258,Pan Bóg teraz z swej miłości,Staropolska,"The Lord God now, of his love",,,,Purification of Mary (2 Feb),,,,
+156,Dzień Oczyszczenia P. M.,Epistle,157,691,134,"Tobie to, Emanuelu",Oryg.,"To you, Emmanuel",,,,Purification of Mary (2 Feb),,,,
+157,Dzień Oczyszczenia P. M.,Epistle,4,691,16,A na ziemi niechże będzie,Cz.,And on earth let there be [peace],,,,Purification of Mary (2 Feb),,,,
+158,Dzień Oczyszczenia P. M.,Epistle,416,691,365,"Ojcze, podobać się tobie","Karol Braxatoris, z wieku 19.","Father, to please you",,,,Purification of Mary (2 Feb),,,,
+159,Dzień Oczyszczenia P. M.,Epistle,401,691,350,Boże! który znasz drogi,Cz.,"God, who know the ways",,,,Purification of Mary (2 Feb),,,,
+160,Dzień Oczyszczenia P. M.,Epistle,22,691,30,Niechże już od wszech ludzi,"Stare rękopismo, znalezione w bibljotece akad. w Krakowie",Now let [our God] by all people [be blessed],,,,Purification of Mary (2 Feb),,,,
+161,Niedz. VI po Trzech królach.,Gospel,396,691,346,"Pójdźcie do mnie wszyscy, pójdźcie",N.,"Come to me, all of you, come",,,,Epiphany 6,,,,
+162,Niedz. VI po Trzech królach.,Gospel,398,691,347,Tak nas woła sam Syn Boży,"Bart. Ringwalt, u. 1558. N.",Thus the Son of God himself calls us,,,,Epiphany 6,,,,
+163,Niedz. VI po Trzech królach.,Gospel,92,691,82,Dobrorzeczmyż Panu Bogu,Cz.,Let us bless the Lord God,,,,Epiphany 6,,,,
+164,Niedz. VI po Trzech królach.,Gospel,76,691,67,"Każdy duchu, chwal Pana",Przekład dawny. Cz.,"Every spirit, praise the Lord",,,,Epiphany 6,,,,
+165,Niedz. VI po Trzech królach.,Gospel,285,691,249,Przez obietnice prawdziwe,Staropolska,Through the true promises,,,,Epiphany 6,,,,
+166,Niedz. VI po Trzech królach.,Epistle,7,691,18,Bogu chwała w wysokości,"Decius, około r. 1524. N.",Glory to God in the highest,Allein Gott in der Höh sei Ehr,German,certain,Epiphany 6,Allein Gott in der Höh sei Ehr,,,Decius's
+167,Niedz. VI po Trzech królach.,Epistle,34,691,39,Panu wszyscy zaśpiewajcie,Oryg.,"Sing, all, to the Lord",,,,Epiphany 6,,,,
+168,Niedz. VI po Trzech królach.,Epistle,53,691,47,Bóg jest miłość sama,N.,God is love itself,,,,Epiphany 6,,,,
+169,Niedz. VI po Trzech królach.,Epistle,60,691,53,Gdziebymkolwiek pojrzał,"Jan Kollar, z wieku 19. Cz.",Wherever I might look,,,,Epiphany 6,,,,
+170,Niedz. VI po Trzech królach.,Epistle,280,691,244,"O nie zwątp, stadeczko małe","Fabricius, u. 1593, † 1654. N.","O do not despair, little flock","Verzage nicht, du Häuflein klein",German,certain,Epiphany 6,,LSB 666,"O Little Flock, Fear Not the Foe","ascribed to Fabricius, as the note says"
+171,Niedziela starozapustna.,Gospel,376,691,327,Słuchajmy z ust Pana swego,Cz.,Let us hear from our Lord's mouth,,,,Septuagesima,,,,
+172,Niedziela starozapustna.,Gospel,380,691,331,Bóg Ojciec z szczerej miłości,Staropolska,"God the Father, of pure love",,,,Septuagesima,,,,
+173,Niedziela starozapustna.,Gospel,495,691,439,"Obacz, człowiecze, wszystkie",Oryg. dawny.,"Consider, O man, all [the comforts of this life]",,,,Septuagesima,,,,
+174,Niedziela starozapustna.,Gospel,569,691,490,"Boże, dobroć twoja",Or.,"God, your goodness",,,,Septuagesima,,,,
+175,Niedziela starozapustna.,Gospel,568,691,489,Idź wesół w Bożem imieniu,"Spitta, u. 1801. N.",Go joyful in God's name,,,,Septuagesima,,,,
+176,Niedziela starozapustna.,Epistle,402,691,351,"Boże, wierny Boże","Jan Heermann, u. 1585, † 1647. N.","God, faithful God","O Gott, du frommer Gott",German,certain,Septuagesima,"O Gott, du frommer Gott",,,Heermann's: 'Zdroju wszego dobrego' is its 'du Brunnquell guter Gaben'
+177,Niedziela starozapustna.,Epistle,168,691,144,"Jezu, żaden nauczyciel","J. J. Rambach, u. 1693, † 1735. N.","Jesus, no teacher [can equal you]",,,,Septuagesima,,,,
+178,Niedziela starozapustna.,Epistle,423,691,373,"Walczcie mężnie, gdyż nas wzywa","J. J. Winkler, u. 1670, † 1722. N.","Fight bravely, for [God's grace] calls us","Ringe recht, wenn Gottes Gnade",German,certain,Septuagesima,,WELS12 416,Strive Aright When God Doth Call Thee,Winkler's: 'gdyż nas wzywa Łaska Boża' is its 'wenn Gottes Gnade dich nun ziehet'
+179,Niedziela starozapustna.,Epistle,414,691,364,Nic nie baczy umysł ziemski,"Fil. Fr. Hiller, u. 1699, † 1769",The earthly mind heeds nothing,,,,Septuagesima,,,,
+180,Niedziela starozapustna.,Epistle,342,691,297,O Boże nasz miłosierny,Cz.,O our merciful God,,,,Septuagesima,,,,
+181,Niedziela mięsopustna,Gospel,294,691,256,"My ludzie za słabi, Panie","Dawid Denicke, u. 1603, † 1680","We men are too weak, Lord","Wir Menschen sind zu dem, o Gott",German,certain,Sexagesima,,KELG 178,"We Men, O God, Are All Unsound",Denicke's
+182,Niedziela mięsopustna,Gospel,295,691,257,O wszechmogący Panie,Staropolska,O almighty Lord,,,,Sexagesima,,,,
+183,Niedziela mięsopustna,Gospel,300,691,261,"Wierny Mistrzu, twoje słowa","Angelus, u. 1624, † 1677. N.","Faithful Master, your words",,,,Sexagesima,,,,
+184,Niedziela mięsopustna,Gospel,15,691,25,"Dobroty, łaski pełny",Cz.,Full of goodness and grace,,,,Sexagesima,,,,
+185,Niedziela mięsopustna,Gospel,47,691,45,"Baranku Boży, Chryste",Cz.,"Lamb of God, Christ",,,,Sexagesima,,,,
+186,Niedziela mięsopustna,Epistle,278,691,243,Na apostołów wspomnijmy,Staropolska,Let us remember the apostles,,,,Sexagesima,,,,
+187,Niedziela mięsopustna,Epistle,419,691,369,"Powstań, chrześcijański człowiecze","Angelus, u. 1624, † 1677","Arise, Christian man",,,,Sexagesima,,,,
+188,Niedziela mięsopustna,Epistle,477,691,423,Boże stworzycielu,Cz.,God the Creator,,,,Sexagesima,,,,
+189,Niedziela mięsopustna,Epistle,424,691,373,Cokolwiek mam dobrego,"Gellert, u. 1715, † 1769. N.",Whatever good I have,,,,Sexagesima,,,,
+190,Niedziela mięsopustna,Epistle,23,691,30,Nuż Bogu dziękujmy,"Marcin Rinckart, u. 1586, † 1649. N.",Now let us thank God,Nun danket alle Gott,German,certain,Sexagesima,,LSB 895,Now Thank We All Our God,Rinckart's
+191,Niedziela zapustna.,Gospel,15,691,25,"Dobroty, łaski pełny",Cz.,Full of goodness and grace,,,,Quinquagesima (Estomihi),,,,
+192,Niedziela zapustna.,Gospel,91,691,82,"Bóg wszechmogący, Ojciec nasz niebieski",Oryg. dawny,"Almighty God, our heavenly Father",,,,Quinquagesima (Estomihi),,,,
+193,Niedziela zapustna.,Gospel,381,691,332,Choćby wszyscy odpadli,"Novalis, u. 1772",Though all should fall away,Wenn alle untreu werden,German,certain,Quinquagesima (Estomihi),,,,Novalis's
+194,Niedziela zapustna.,Gospel,386,691,337,"Kogóżbym, Boże, oprócz ciebie","Benj. Schmolck, u. 1672, † 1737","Whom would I have, God, but you",,,,Quinquagesima (Estomihi),,,,
+195,Niedziela zapustna.,Gospel,357,691,310,Zmiłuj się i zlituj się,Cz.,Have mercy and pity,,,,Quinquagesima (Estomihi),,,,
+196,Niedziela zapustna.,Epistle,461,691,409,Jakże jest luba i Bogu przyjemna,Oryg.,How lovely and pleasing to God is,,,,Quinquagesima (Estomihi),,,,
+197,Niedziela zapustna.,Epistle,468,691,416,"Nie ofiary, nie dary","Jan Rothen, u. 1805. N.","Not sacrifices, not gifts",,,,Quinquagesima (Estomihi),,,,
+198,Niedziela zapustna.,Epistle,447,691,397,Krynico mądrości,N.,Fountain of wisdom,,,,Quinquagesima (Estomihi),,,,
+199,Niedziela zapustna.,Epistle,349,691,303,"Serce czyste stwórz mi, Panie","Ludmiła Elżb., hrabina Schwarzburg-Rudolstadzka, u. 1640, † 1672. N.","Create in me a clean heart, Lord",,,,Quinquagesima (Estomihi),,,,
+200,Niedziela zapustna.,Epistle,553,691,482,"Dziecinny wieku, czasie wiosnowy",Or.,"Age of childhood, springtime",,,,Quinquagesima (Estomihi),,,,
+201,Post. Niedziela I.,Gospel,190,692,166,"I za mnieś umarł, Jezusie mój miły",Karol Kuzmany z 19. wieku. Cz.,"And for me you died, my dear Jesus",,,,Lent 1 (Invocavit),,,,
+202,Post. Niedziela I.,Gospel,187,692,163,"Jezu, twe głębokie rany","Jan Heermann, u. 1585, † 1647. N.","Jesus, your deep wounds","Jesu, deine tiefen Wunden",German,certain,Lent 1 (Invocavit),,LSB 421,"Jesus, Grant That Balm and Healing",Heermann's
+203,Post. Niedziela I.,Gospel,203,692,179,Podziękujmyż Chrystu Panu,Cz.,Let us thank Christ the Lord,,,,Lent 1 (Invocavit),,,,
+204,Post. Niedziela I.,Gospel,479,692,425,"Czemu się, duszo, trwożysz",Przeł. Bockshammer. Ch. F. Gellert,"Why are you troubled, soul",,,,Lent 1 (Invocavit),,,,
+205,Post. Niedziela I.,Gospel,485,692,430,Ja składam w Bogu wszystką nadzieję,Cz.,I place all my hope in God,,,,Lent 1 (Invocavit),,,,
+206,Post. Niedziela I.,Epistle,175,692,151,Bądź tysiąckroć pozdrowiony,"Paweł Gerhardt, u. 1606, † 1676. N.",Be greeted a thousand times,Sei mir tausendmal gegrüßet,German,certain,Lent 1 (Invocavit),,KELG 91,Thousand Times by Me Be Greeted,Gerhardt's
+207,Post. Niedziela I.,Epistle,185,692,161,"Jezu, duszy światłości","Henryk Held, około r. 1640. N.","Jesus, light of the soul",,,,Lent 1 (Invocavit),,,,
+208,Post. Niedziela I.,Epistle,213,692,188,"Zdrów bądź, Jezu nasz przedrogi",Cz.,"Hail, our most dear Jesus",,,,Lent 1 (Invocavit),,,,
+209,Post. Niedziela I.,Epistle,476,692,422,"Boże, który wiesz każdą",Staropolska,"God, who know every [thought of our heart]",,,,Lent 1 (Invocavit),,,,
+210,Post. Niedziela I.,Epistle,493,692,437,Na woli Pańskiej spolegam,"Jan Malina, † 1672",I rely on the Lord's will,,,,Lent 1 (Invocavit),,,,
+211,Post. Niedziela II.,Gospel,186,692,162,"Jezu, mój Jezu, me kochanie",Oryg.,"Jesus, my Jesus, my love",,,,Lent 2 (Reminiscere),,,,
+212,Post. Niedziela II.,Gospel,209,692,185,"Ty, coś cierpiał za nas","Jerzy Trzanowski, u. 1591, † 1637. Cz.",You who suffered for us,,,,Lent 2 (Reminiscere),,,,
+213,Post. Niedziela II.,Gospel,197,692,173,O miłości mej miłości,"Angelus, u. 1624, † 1677. N.",O love of my love,,,,Lent 2 (Reminiscere),,,,
+214,Post. Niedziela II.,Gospel,464,692,411,Litościwy jest miły Syn Boży,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",Merciful is the dear Son of God,,,,Lent 2 (Reminiscere),,,,
+215,Post. Niedziela II.,Gospel,469,692,416,O ty istotna miłości,"F. F. Hiller, u. 1699, † 1769. N.",O you who are love itself,,,,Lent 2 (Reminiscere),,,,
+216,Post. Niedziela II.,Epistle,177,692,153,Chryste! tyś ukrzyżowany,Staropolska,"Christ, you were crucified",,,,Lent 2 (Reminiscere),,,,
+217,Post. Niedziela II.,Epistle,180,692,156,"Duchem swym, Jezu, nauczaj mię pilnie",E. C. G. Langbecker. N.,"By your Spirit, Jesus, teach me diligently",,,,Lent 2 (Reminiscere),,,,
+218,Post. Niedziela II.,Epistle,192,692,168,Mądrość Ojca niebieskiego,Staropolska,Wisdom of the heavenly Father,,,,Lent 2 (Reminiscere),,,,
+219,Post. Niedziela II.,Epistle,436,692,386,"Ach strzeż, Panie",N.,"Ah, guard [us], Lord",,,,Lent 2 (Reminiscere),,,,
+220,Post. Niedziela II.,Epistle,440,692,390,"Bóg mówi, że zbawionymi",N.,God says that [they are] saved,,,,Lent 2 (Reminiscere),,,,
+221,Post. Niedziela III.,Gospel,188,692,164,"Jezu, życie życia mego","E. Chr. Homburg, u. 1605, † 1681","Jesus, life of my life","Jesu, meines Lebens Leben",German,certain,Lent 3 (Oculi),,LSB 420,"Christ, the Life of All the Living",Homburg's
+222,Post. Niedziela III.,Gospel,191,692,167,Któż był tak niewinny,"Karol Kuzmany, z wieku 19. Cz.",Who was so innocent,,,,Lent 3 (Oculi),,,,
+223,Post. Niedziela III.,Gospel,179,692,155,"Cożeś uczynił, Jezusie kochany","Jan Heermann, u. 1585, † 1646. N.","What have you done, beloved Jesus","Herzliebster Jesu, was hast du verbrochen",German,certain,Lent 3 (Oculi),,LSB 439,"O Dearest Jesus, What Law Hast Thou Broken",Heermann's
+224,Post. Niedziela III.,Gospel,338,692,294,Dokądże uciec mam,"Jan Heermann, u. 1585, † 1647. N.",Where shall I flee,Wo soll ich fliehen hin,German,certain,Lent 3 (Oculi),,SSB03 190,"Oh, Whither Shall I Flee",Heermann's: 'Gdy ciężar grzechów sam Dźwigać muszę' is its 'weil ich beschweret bin mit viel und großen Sünden'; the note gives it to Heermann
+225,Post. Niedziela III.,Gospel,387,692,337,Miałem Jezusa w sercu kochanego,Oryg.,I had my beloved Jesus in my heart,,,,Lent 3 (Oculi),,,,
+226,Post. Niedziela III.,Epistle,175,692,151,Bądź tysiąckroć pozdrowiony,"Paweł Gerhardt, u. 1606, † 1676. N.",Be greeted a thousand times,Sei mir tausendmal gegrüßet,German,certain,Lent 3 (Oculi),,KELG 91,Thousand Times by Me Be Greeted,Gerhardt's
+227,Post. Niedziela III.,Epistle,181,692,158,Dziękuję ci za śmierć twoją,"Angelus Silesius, u. 1624, † 1677. N.",I thank you for your death,,,,Lent 3 (Oculi),,,,
+228,Post. Niedziela III.,Epistle,189,692,165,Już się wszystko dobrze stało,"Laurentius Laurenti, u. 1660, † 1722. N.",Now all has been done well,,,,Lent 3 (Oculi),,,,
+229,Post. Niedziela III.,Epistle,341,692,296,Ludzie czasu ostatniego,Staropolska,People of the last times,,,,Lent 3 (Oculi),,,,
+230,Post. Niedziela III.,Epistle,360,692,312,"Jezu, dawco żywota",Oryg.,"Jesus, giver of life",,,,Lent 3 (Oculi),,,,
+231,Post. Niedziela IV.,Gospel,178,692,154,"Chrystus, nasze zbawienie",Podług łacińsk.,"Christ, our salvation","Christus, der uns selig macht",German,certain,Lent 4 (Laetare),"Christus, der uns selig macht",,,'Dla nas jako złoczyńca W nocy był pojmany' is its 'der ward für uns zur Mitternacht als ein Dieb gefangen'; the note: after the Latin (Patris sapientia)
+232,Post. Niedziela IV.,Gospel,200,692,176,Pan Chrystus rzekł bliski skonania,"Karol Kuzmany, z wieku 19. Cz.","The Lord Christ said, near death",,,,Lent 4 (Laetare),,,,
+233,Post. Niedziela IV.,Gospel,208,692,184,Spojrzyj na Jezusa Pana,Oryg.,Look on Jesus the Lord,,,,Lent 4 (Laetare),,,,
+234,Post. Niedziela IV.,Gospel,377,692,328,"Szczęśliw, kto na ziemi","Karol Kuzmany, z wieku 19. Cz.",Happy he who on earth [walks your way],,,,Lent 4 (Laetare),,,,
+235,Post. Niedziela IV.,Gospel,533,692,467,Nigdy Bóg sprawiedliwego,Cz.,Never [will] God [let] the righteous [go from his heart],,,,Lent 4 (Laetare),,,,
+236,Post. Niedziela IV.,Epistle,194,692,170,"Napełń serce moje, Panie",Oryg.,"Fill my heart, Lord",,,,Lent 4 (Laetare),,,,
+237,Post. Niedziela IV.,Epistle,204,692,180,Pokój niech będzie na ziemi,"Michał Hodża, z wieku 19.",Let there be peace on earth,,,,Lent 4 (Laetare),,,,
+238,Post. Niedziela IV.,Epistle,202,692,179,Pięć jest studni,N.,There are five wells,,,,Lent 4 (Laetare),,,,
+239,Post. Niedziela IV.,Epistle,91,692,82,"Bóg wszechmogący, Ojciec nasz niebieski",Oryg. dawny,"Almighty God, our heavenly Father",,,,Lent 4 (Laetare),,,,
+240,Post. Niedziela IV.,Epistle,164,692,140,"Chryste, Synu kochany",Podług Elżb. Creutziger. N.,"Christ, beloved Son","Herr Christ, der einig Gotts Sohn",German,certain,Lent 4 (Laetare),"Herr Christ, der einig Gotts Sohn",,,"after Elisabeth Cruciger, as the note says"
+241,Post. Niedziela V.,Gospel,198,692,174,"Oto na krzyżu, świecie","Paweł Gerhardt, u. 1606, † 1676. N.","Behold, O world, on the cross","O Welt, sieh hier dein Leben",German,certain,Lent 5 (Judica),,LSB 453,Upon the Cross Extended,"Gerhardt's: 'Oto na krzyżu, świecie, Twoje umiera życie' is its 'O Welt, sieh hier dein Leben am Stamm des Kreuzes schweben'; the note gives it to Gerhardt"
+242,Post. Niedziela V.,Gospel,191,692,167,Któż był tak niewinny,"Karol Kuzmany, z wieku 19. Cz.",Who was so innocent,,,,Lent 5 (Judica),,,,
+243,Post. Niedziela V.,Gospel,399,692,348,Tyś to sam świata Zbawiciel,"Karol Kuzmany, z wieku 19. Cz.",You alone are the Saviour of the world,,,,Lent 5 (Judica),,,,
+244,Post. Niedziela V.,Gospel,293,692,255,Już po wszystkim świecie,Staropolska,Now throughout the whole world,,,,Lent 5 (Judica),,,,
+245,Post. Niedziela V.,Gospel,406,692,355,"Jak święte twe imię, Boże",Oryg.,"How holy is your name, God",,,,Lent 5 (Judica),,,,
+246,Post. Niedziela V.,Epistle,203,692,179,Podziękujmyż Chrystu Panu,Cz.,Let us thank Christ the Lord,,,,Lent 5 (Judica),,,,
+247,Post. Niedziela V.,Epistle,209,692,185,"Ty, coś cierpiał za nas","Jerzy Trzanowski, u. 1591, † 1637. Cz.",You who suffered for us,,,,Lent 5 (Judica),,,,
+248,Post. Niedziela V.,Epistle,16,692,25,"Duszo moja, chwalże Pana","Mich. Weisse, około r. 1540. N.","My soul, praise the Lord",,,,Lent 5 (Judica),,,,
+249,Post. Niedziela V.,Epistle,292,692,254,"Jezu Chryste, któryś śmiercią srogą",Staropolska,"Jesus Christ, who by a cruel death",,,,Lent 5 (Judica),,,,
+250,Post. Niedziela V.,Epistle,284,692,248,Przeciwnicy krzyża twego,"Münter, u. 1735",The enemies of your cross,,,,Lent 5 (Judica),,,,
+251,Zwiastowanie Jezusa (P. M.),Gospel,110,692,97,Pan Bóg wszechmogący,"Przeł. z łacin. Walenty Brzozowski, † około r. 1570",The Lord God almighty,,,,Annunciation (25 March),,,,
+252,Zwiastowanie Jezusa (P. M.),Gospel,97,692,87,Chwała Bogu wszechmocnemu,"Mich. Weisse, † 1540. N.",Glory to almighty God,Lob sei dem allmächtigen Gott,German,certain,Annunciation (25 March),Lob sei dem allmächtigen Gott,,,Weisse's: 'Za zesłanie Syna swego' is its 'gesandt sein allerliebsten Sohn'
+253,Zwiastowanie Jezusa (P. M.),Gospel,434,692,384,Ufaj! światem Bóg kieruje,"J. A. Schlegel, u. 1669, † 1745. N.",Trust! God rules the world,,,,Annunciation (25 March),,,,
+254,Zwiastowanie Jezusa (P. M.),Gospel,63,692,56,O wszechmocny mój Panie,Oryg. dawny.,O my almighty Lord,,,,Annunciation (25 March),,,,
+255,Zwiastowanie Jezusa (P. M.),Gospel,492,692,437,"Na Boga, nie na mą radę","Gellert, u. 1715, † 1769. N.","On God, not on my own counsel","Auf Gott, und nicht auf meinen Rat",German,certain,Annunciation (25 March),,,,Gellert's
+256,Zwiastowanie Jezusa (P. M.),Epistle,101,692,90,Jako o tem prorocy,Oryg.,As the prophets [spoke] of this,,,,Annunciation (25 March),,,,
+257,Zwiastowanie Jezusa (P. M.),Epistle,114,692,100,"Pobożni, sławcie Pana",N.,"You devout, glorify the Lord",,,,Annunciation (25 March),,,,
+258,Zwiastowanie Jezusa (P. M.),Epistle,176,692,152,Baranek już niesie winy,"Paweł Gerhardt, u. 1606, † 1676. N.",The Lamb now bears the guilt,Ein Lämmlein geht und trägt die Schuld,German,certain,Annunciation (25 March),Ein Lämmlein geht und trägt die Schuld,,,Gerhardt's
+259,Zwiastowanie Jezusa (P. M.),Epistle,94,692,83,"Radujmy się, o chrześcijanie","Przekład dawny. Luter, u. 1483, † 1546. N.","Let us rejoice, O Christians","Nun freut euch, lieben Christen gmein",German,certain,Annunciation (25 March),"Nun freut euch, lieben Christen gmein",,,"Luther's, as the note says"
+260,Zwiastowanie Jezusa (P. M.),Epistle,363,692,315,Przyszłoć upadłym zbawienie,"Speratus, u. 1484, † 1554. N.",Salvation has come to the fallen,Es ist das Heil uns kommen her,German,certain,Annunciation (25 March),Es ist das Heil uns kommen her,,,Speratus's: 'Z szczerej Bożej miłości' is its 'von Gnad und lauter Güte'
+261,Niedziela kwietnia.,Gospel,167,692,143,"Jezu, tyś jest pobożności",N.,"Jesus, you are [the most perfect pattern] of godliness",,,,Palm Sunday,,,,
+262,Niedziela kwietnia.,Gospel,192,692,168,Mądrość Ojca niebieskiego,Staropolska,Wisdom of the heavenly Father,,,,Palm Sunday,,,,
+263,Niedziela kwietnia.,Gospel,210,692,185,Umęczenie Jezusa,Przekład dawny. Cz.,The passion of Jesus,,,,Palm Sunday,,,,
+264,Niedziela kwietnia.,Gospel,408,692,357,Kto jest miły Bogu,Klem. Bosak. Cz.,Whoever is dear to God,,,,Palm Sunday,,,,
+265,Niedziela kwietnia.,Gospel,370,692,321,"Boże, niechże na baczeniu","Jan Mockowczak, z wieku 19.","God, let us keep in mind",,,,Palm Sunday,,,,
+266,Niedziela kwietnia.,Epistle,165,692,141,"Chrystus, przykład pokory",Łukasz Stary. Cz.,"Christ, the pattern of humility",,,,Palm Sunday,,,,
+267,Niedziela kwietnia.,Epistle,206,692,182,Rozpominaj każdy wierny,Staropolska,Let every believer remember,,,,Palm Sunday,,,,
+268,Niedziela kwietnia.,Epistle,104,692,92,Niech świat Bogu dziękuje,"Henryk Held, około r. 1640. N.",Let the world thank God,Gott sei Dank durch alle Welt,German,certain,Palm Sunday,,LSB 352,Let the Earth Now Praise the Lord,Held's: 'Co słowa dotrzymuje' is its 'der sein Wort beständig hält'
+269,Niedziela kwietnia.,Epistle,404,692,353,"Drogą wązką, drogą trudną",Oryg.,"By a narrow way, a hard way",,,,Palm Sunday,,,,
+270,Niedziela kwietnia.,Epistle,372,692,323,Jeden skarb bym ja mieć chciał,"Michał Hodża, z wieku 19.",One treasure I would have,,,,Palm Sunday,,,,
+271,Wielki czwartek.,Gospel,201,692,177,"Pan nasz, wtóry Adam z nieba",Staropolska,"Our Lord, the second Adam from heaven",,,,Maundy Thursday,,,,
+272,Wielki czwartek.,Gospel,400,692,349,Za mną! wódz nasz Chrystus mówi,"Angelus, u. 1624, † 1677. N.",'Follow me!' says Christ our leader,"Mir nach, spricht Christus, unser Held",German,certain,Maundy Thursday,"Mir nach, spricht Christus, unser Held",,,Scheffler's
+273,Wielki czwartek.,Gospel,324,692,282,Panie! tyś stół osobliwy,"Kasp. Neumann, u. 1648, † 1715","Lord, you [have prepared] a special table",,,,Maundy Thursday,,,,
+274,Wielki czwartek.,Gospel,437,692,386,"Bądź gotowy, duchu mój","Jan Burch. Freistein, † 1720. N.","Be ready, my spirit","Mache dich, mein Geist, bereit",German,certain,Maundy Thursday,,LSB 663,"Rise, My Soul, to Watch and Pray","'Czuwaj, proś' is its 'wache, fleh und bete'; the note gives it to Freystein"
+275,Wielki czwartek.,Gospel,332,692,289,Ach mój Boże,"Rutilius, u. 1550, † 1618. N.",Ah my God,Ach Gott und Herr,German,certain,Maundy Thursday,Ach Gott und Herr,,,"Rutilius's, in its metre"
+276,Wielki czwartek.,Epistle,328,692,286,"Twoja cześć, chwała, nasz wieczny Panie",Staropolska,"Your honour and glory, our eternal Lord",,,,Maundy Thursday,,,,
+277,Wielki czwartek.,Epistle,316,692,274,"Jezus Chrystus, który swego",Staropolska,"Jesus Christ, who [bore] his [Father's anger]",,,,Maundy Thursday,,,,
+278,Wielki czwartek.,Epistle,441,692,391,Boże! tobie serca mego,"Schade, u. 1666, † 1698. N.","God, to you [I bring the offering] of my heart",,,,Maundy Thursday,,,,
+279,Wielki czwartek.,Epistle,340,692,295,"Jakem żywy, tak Bóg twierdzi",Jan Heermann,"As I live, so God declares","So wahr ich lebe, spricht dein Gott",German,certain,Maundy Thursday,,SSB03 307,"Yea, as I Live, Thy Maker Saith",Heermann's
+280,Wielki czwartek.,Epistle,174,692,150,Żywot Chrystusa naszego,"Mich. Tamm, † 1571. N.",The life of our Christ,,,,Maundy Thursday,,,,
+281,Wielki piątek.,Gospel,205,692,181,"Rozmyślajmyż dziś, my wierni chrześcijanie",Przekład dawny. Cz.,"Let us meditate today, we faithful Christians",,,,Good Friday,,,,
+282,Wielki piątek.,Gospel,184,692,160,"Jezu Chryste, Panie miły",Michał Grodzki,"Jesus Christ, dear Lord",,,,Good Friday,,,,
+283,Wielki piątek.,Gospel,183,692,159,Gdy Pan Jezus cierpiał wiele,Winc. Schmuck. N.,When the Lord Jesus suffered much,,,,Good Friday,,,,
+284,Wielki piątek.,Gospel,196,692,172,O głowo poraniona,"Paweł Gerhardt, u. 1606, † 1676. N.",O wounded head,O Haupt voll Blut und Wunden,German,certain,Good Friday,,TLH 172,"O Sacred Head, Now Wounded",Gerhardt's
+285,Wielki piątek.,Gospel,195,692,171,Na spocznienie W grobu cienie,"Sal. Frank, u. 1669, † 1725. N.","To rest, into the shadow of the grave","So ruhest du, o meine Ruh",German,probable,Good Friday,,KELG 93,"So Rest, My Rest","Salomo Franck's hymn on the burial of Jesus, in the metre of 'O Traurigkeit'"
+286,Wielki piątek.,Epistle,207,692,183,Smutny czas niniejszy,Cz.,This present time of sorrow,,,,Good Friday,,,,
+287,Wielki piątek.,Epistle,199,692,176,O żałości! O gorzkości,"Jan [Rist], u. 1607, † 1667","O sorrow, O bitterness","O Traurigkeit, o Herzeleid",German,certain,Good Friday,"O Traurigkeit, o Herzeleid",,,Rist's
+288,Wielki piątek.,Epistle,209,692,185,"Ty, coś cierpiał za nas","Jerzy Trzanowski, u. 1591, † 1637. Cz.",You who suffered for us,,,,Good Friday,,,,
+289,Wielki piątek.,Epistle,212,692,188,W mękach krzyża okrutnego,Oryg.,In the torments of the cruel cross,,,,Good Friday,,,,
+290,Wielki piątek.,Epistle,182,692,158,Gdy Pan Jezus był pochowan,Cz.,When the Lord Jesus was buried,,,,Good Friday,,,,
+291,Wielkanoc.,Gospel,215,692,190,Bóg nasz wszechmogący,Staroczeska,Our almighty God,,,,Easter,,,,
+292,Wielkanoc.,Gospel,219,692,193,Dziś nam nastał dzień wspaniały,Mik. Herrmann,Today a glorious day has dawned for us,Erschienen ist der herrlich Tag,German,certain,Easter,Erschienen ist der herrlich Tag,,,Nikolaus Herman's
+293,Wielkanoc.,Gospel,226,692,199,Nastał nam czas przeradosny,Cz.,A most joyful time has come to us,,,,Easter,,,,
+294,Wielkanoc.,Gospel,227,692,200,Nuże wielkanocne chwały,Cz.,"Up, Easter praises",,,,Easter,,,,
+295,Wielkanoc.,Gospel,234,692,206,Trzeciego dnia wstał zbawiciel,Cz.,On the third day the Saviour rose,,,,Easter,,,,
+296,Wielkanoc.,Epistle,214,692,189,Baranek nasz wielkanocny,Oryg. dawny,Our Easter Lamb,,,,Easter,,,,
+297,Wielkanoc.,Epistle,217,692,192,Chrystus Pan wstał z martwych,Dawny kościół,Christ the Lord has risen from the dead,Christ ist erstanden,German,certain,Easter,Christ ist erstanden,,,'Po swych mękach twardych ... Chrystus nasze pocieszenie' is its 'von der Marter alle ... Christ will unser Trost sein'
+298,Wielkanoc.,Epistle,220,692,194,Dziś Syn Boży tryumfuje,"Bazyli Förtsch, † 1629. N.",Today the Son of God triumphs,Heut triumphieret Gottes Sohn,German,certain,Easter,Heut triumphieret Gottes Sohn,,,Förtsch's
+299,Wielkanoc.,Epistle,228,692,201,O zwycięzco zmartwychwstały,"Böhmer, u. 1674, † 1749. N.",O risen victor,O auferstandner Siegesfürst,German,certain,Easter,,TLHy 336,"O Risen Lord, O Conquering King",Böhmer's
+300,Wielkanoc.,Epistle,232,692,204,"Raniuczko, gdy słońce wschodzi","Jan Herrmann, u. 1585, † 1647. N.","Early in the morning, when the sun rises","Frühmorgens, da die Sonn aufgeht",German,certain,Easter,,KELG 105,"Lo, with This Morning's Dawning Ray",Heermann's
+301,Wielkanoc.,Epistle,240,692,212,"Wpuść, o słońce wielkanocne","Benj. Schmolck, u. 1672, † 1737. N.","Let in, O Easter sun",,,,Easter,,,,
+302,Poniedziałek wielkanocny.,Gospel,218,692,192,"Chwała Bogu w wysokości, Dawcy wszelakiej radości","Jerzy Trzanowski, u. 1591, † 1637. Cz.","Glory to God in the highest, the giver of all joy",,,,Easter Monday,,,,
+303,Poniedziałek wielkanocny.,Gospel,223,692,197,"Jezus Chrystus, nasz zbawiciel",N.,"Jesus Christ, our Saviour","Jesus Christus, unser Heiland, der den Tod überwand",German,certain,Easter Monday,"Jesus Christus, unser Heiland, der den Tod überwand",,,Luther's Easter hymn: 'Śmierci zwyciężyciel' is its 'der den Tod überwand'
+304,Poniedziałek wielkanocny.,Gospel,229,692,202,Powstał z martwych Pan chwały,Staropolska,The Lord of glory has risen from the dead,,,,Easter Monday,,,,
+305,Poniedziałek wielkanocny.,Gospel,231,692,203,"Radujmy się, o chrześcijanie! Przez wesołe zaśpiewanie",Staropolska,"Let us rejoice, O Christians, with joyful singing",,,,Easter Monday,,,,
+306,Poniedziałek wielkanocny.,Gospel,235,692,207,Ucieszny dzień nam się zjawił,Cz.,A joyful day has appeared to us,,,,Easter Monday,,,,
+307,Poniedziałek wielkanocny.,Epistle,221,692,194,"Jezu Chryste, wykupicielu",Cz.,"Jesus Christ, redeemer",,,,Easter Monday,,,,
+308,Poniedziałek wielkanocny.,Epistle,222,692,195,Jezusa Nazareńskiego,Przekład dawny. Jan Taborski. Cz.,Jesus of Nazareth,,,,Easter Monday,,,,
+309,Poniedziałek wielkanocny.,Epistle,233,692,205,Sławne Pańskie zmartwychwstanie,Przekład dawny. Cz.,The Lord's glorious resurrection,,,,Easter Monday,,,,
+310,Poniedziałek wielkanocny.,Epistle,236,692,208,Wesel się serdecznie,Staropolska,Rejoice heartily,,,,Easter Monday,,,,
+311,Poniedziałek wielkanocny.,Epistle,238,692,210,"Witaj do nas, święta Wielkanocy",Staropolska,"Welcome to us, holy Easter",,,,Easter Monday,,,,
+312,Niedz. I po Wielkienocy.,Gospel,237,692,209,Wesołyć nam to dzień nastał,Przekład dawny. Cz.,A joyful day has dawned for us,,,,Easter 1 (Quasimodogeniti),,,,
+313,Niedz. I po Wielkienocy.,Gospel,239,692,211,"Witajże, bohaterze",Benj. Schmolck,"Hail, hero","Willkommen, Held im Streite",German,certain,Easter 1 (Quasimodogeniti),,,,Schmolck's
+314,Niedz. I po Wielkienocy.,Gospel,365,692,317,"Synu Boży, Jezu Chryste","Denicke, u. 1603","Son of God, Jesus Christ",,,,Easter 1 (Quasimodogeniti),,,,
+315,Niedz. I po Wielkienocy.,Gospel,18,692,28,"Jezu! Jezu, me ufanie",Oryg. dawny,"Jesus, Jesus, my trust",,,,Easter 1 (Quasimodogeniti),,,,
+316,Niedz. I po Wielkienocy.,Gospel,272,692,238,"Dzierż nas, Panie, przy swem słowie","Zwrotka 1—3 od Lutra, 4 od Jonasa","Keep us, Lord, by your word","Erhalt uns, Herr, bei deinem Wort",German,certain,Easter 1 (Quasimodogeniti),"Erhalt uns, Herr, bei deinem Wort",,,"Luther's and Jonas's, as the note says"
+317,Niedz. I po Wielkienocy.,Epistle,224,692,197,"Jezus żyje, a ja z nim",Chr. F. Gellert,"Jesus lives, and I with him","Jesus lebt, mit ihm auch ich",German,certain,Easter 1 (Quasimodogeniti),,TLHy 331,Jesus Lives! Thy Terrors Now,Gellert's
+318,Niedz. I po Wielkienocy.,Epistle,241,692,212,Wstał z martwych Chrystus zbawiciel,Cz.,Christ the Saviour rose from the dead,,,,Easter 1 (Quasimodogeniti),,,,
+319,Niedz. I po Wielkienocy.,Epistle,367,692,319,"Wiemci, w kogo ja wierzę","E. M. Arndt, u. 1769, † 1861. N.",I know in whom I believe,"Ich weiß, woran ich glaube",German,certain,Easter 1 (Quasimodogeniti),,,,E. M. Arndt's
+320,Niedz. I po Wielkienocy.,Epistle,5,692,17,Bądź cześć dobru najwyższemu,"Jan Schütz, u. 1640, † 1690. N.",Honour be to the highest good,Sei Lob und Ehr dem höchsten Gut,German,certain,Easter 1 (Quasimodogeniti),Sei Lob und Ehr dem höchsten Gut,,,Schütz's
+321,Niedz. I po Wielkienocy.,Epistle,267,692,235,"Ach Boże, racz spojrzeć z nieba","Luter, u. 1483, † 1546","Ah God, deign to look down from heaven","Ach Gott, vom Himmel sieh darein",German,certain,Easter 1 (Quasimodogeniti),"Ach Gott, vom Himmel sieh darein",,,Luther's
+322,Niedz. II po Wielkiejnocy.,Gospel,230,692,202,Radując się z Pana swego,Cz.,Rejoicing in our Lord,,,,Easter 2 (Misericordias Domini),,,,
+323,Niedz. II po Wielkiejnocy.,Gospel,282,692,246,"Pasterzu niebieski, Jezusie Chryste",Staropolska,"Heavenly Shepherd, Jesus Christ",,,,Easter 2 (Misericordias Domini),,,,
+324,Niedz. II po Wielkiejnocy.,Gospel,283,692,247,"Pójdźcie z radością, chrześcijanie","Jan Chr. Arnschwanger, u. 1625, † 1695. N.","Come with joy, Christians",,,,Easter 2 (Misericordias Domini),,,,
+325,Niedz. II po Wielkiejnocy.,Gospel,502,692,445,Sam Pan Bóg raczy być pasterzem moim,Or.,The Lord God himself deigns to be my shepherd,,,,Easter 2 (Misericordias Domini),,,,
+326,Niedz. II po Wielkiejnocy.,Gospel,1,692,14,"Ach Boże, mój Boże",Oryginał,"Ah God, my God",,,,Easter 2 (Misericordias Domini),,,,
+327,Niedz. II po Wielkiejnocy.,Gospel,17,692,27,"Jezu Chryste, Boże wieczny a niebieski Panie",Klem. Bosak. Cz.,"Jesus Christ, eternal God and heavenly Lord",,,,Easter 2 (Misericordias Domini),,,,
+328,Niedz. II po Wielkiejnocy.,Epistle,19,692,28,"Jezu, przybądź ku pomocy",Cz.,"Jesus, come to my help",,,,Easter 2 (Misericordias Domini),,,,
+329,Niedz. II po Wielkiejnocy.,Epistle,401,692,350,Boże! który znasz drogi,Cz.,"God, who know the ways",,,,Easter 2 (Misericordias Domini),,,,
+330,Niedz. II po Wielkiejnocy.,Epistle,407,692,356,"Jezu, słońce żywota","L. A. Gotter, u. 1661, † 1735. N.","Jesus, sun of life",,,,Easter 2 (Misericordias Domini),,,,
+331,Niedz. II po Wielkiejnocy.,Epistle,466,692,413,"Mój Zbawicielu, któryś cierpiał dla mnie","J. S. Diterich, u. 1721, † 1797. N.","My Saviour, who suffered for me",,,,Easter 2 (Misericordias Domini),,,,
+332,Niedz. II po Wielkiejnocy.,Epistle,539,692,472,Pan Bóg jest mą siłą,Cz.,The Lord God is my strength,,,,Easter 2 (Misericordias Domini),,,,
+333,Niedz. III po Wielkiejnocy,Gospel,225,692,198,Mój Jezus żyw,"Benj. Schmolck, u. 1672, † 1737",My Jesus lives,,,,Easter 3 (Jubilate),,,,
+334,Niedz. III po Wielkiejnocy,Gospel,432,692,381,"Nie obruszaj się, że kto niewstydliwie","Jan Kochanowski, u. 1530, † 1584",Do not be indignant that one shamelessly,,,,Easter 3 (Jubilate),,,,
+335,Niedz. III po Wielkiejnocy,Gospel,481,692,427,Dla czego się tak smucisz,"Jan Heermann, u. 1585, † 1647. N.",Why are you so sad,Was willst du dich betrüben,German,certain,Easter 3 (Jubilate),,KELG 378,"My Soul, Why Such Affliction",Heermann's
+336,Niedz. III po Wielkiejnocy,Gospel,488,692,433,Komu Pan Bóg wesołego,Cz.,To whom the Lord God [has given] a joyful [spirit],,,,Easter 3 (Jubilate),,,,
+337,Niedz. III po Wielkiejnocy,Gospel,83,692,74,"Chwalcie Pana, chwalcie",Oryg.,"Praise the Lord, praise",,,,Easter 3 (Jubilate),,,,
+338,Niedz. III po Wielkiejnocy,Epistle,2,692,15,Ach nieśmiertelny Boże,Oryg. dawny,Ah immortal God,,,,Easter 3 (Jubilate),,,,
+339,Niedz. III po Wielkiejnocy,Epistle,536,692,469,Dokądże się uciekę,Or. dawny.,Where shall I flee,,,,Easter 3 (Jubilate),,,,
+340,Niedz. III po Wielkiejnocy,Epistle,475,692,422,"Błogo temu, kto się może",Cz.,Blessed is he who can [rely on his God],,,,Easter 3 (Jubilate),,,,
+341,Niedz. III po Wielkiejnocy,Epistle,494,692,438,"Nie daj, o Boże, tych na pohańbienie","Jan Heermann, u. 1585, † 1647. N.","Do not, O God, [give] to shame those [who call on you]",,,,Easter 3 (Jubilate),,,,
+342,Niedz. III po Wielkiejnocy,Epistle,405,692,354,"Ja chcę, o Boże, wolę twoją czynić",Cz.,"I will, O God, do your will",,,,Easter 3 (Jubilate),,,,
+343,Niedz. IV po Wielkiejnocy.,Gospel,216,692,191,Chrystus był w więzy śmierci,"Luter, u. 1483, † 1546. N.",Christ was [given] into the bonds of death,Christ lag in Todesbanden,German,certain,Easter 4 (Cantate),Christ lag in Todesbanden,,,Luther's
+344,Niedz. IV po Wielkiejnocy.,Gospel,229,692,202,Powstał z martwych Pan chwały,Staropolska,The Lord of glory has risen from the dead,,,,Easter 4 (Cantate),,,,
+345,Niedz. IV po Wielkiejnocy.,Gospel,30,692,35,"Wspomnij na mnie, Panie","Wilh. Biarowski, u. 1814. N.","Remember me, Lord",,,,Easter 4 (Cantate),,,,
+346,Niedz. IV po Wielkiejnocy.,Gospel,443,692,393,"Człowiecze miły, miej w obrzydliwości","Karol Kuzmany, z wieku 19. Cz.","Dear man, hold in abhorrence",,,,Easter 4 (Cantate),,,,
+347,Niedz. IV po Wielkiejnocy.,Gospel,681,692,579,Bogum oddał sprawę moją,"Jan Pappus, u. 1549, † 1610. N.",To God I have given over my cause,Ich hab mein Sach Gott heimgestellt,German,certain,Easter 4 (Cantate),Ich hab mein Sach Gott heimgestellt,,,"Pappus's: 'Niech wykona wolę swoją' is its 'er mach's mit mir, wie's ihm gefällt'"
+348,Niedz. IV po Wielkiejnocy.,Epistle,78,692,69,Stworzycielu wszechmogący,Staropolska,Almighty Creator,,,,Easter 4 (Cantate),,,,
+349,Niedz. IV po Wielkiejnocy.,Epistle,16,692,25,"Duszo moja, chwalże Pana","Mich. Weisse, około r. 1540. N.","My soul, praise the Lord",,,,Easter 4 (Cantate),,,,
+350,Niedz. IV po Wielkiejnocy.,Epistle,53,692,47,Bóg jest miłość sama,N.,God is love itself,,,,Easter 4 (Cantate),,,,
+351,Niedz. IV po Wielkiejnocy.,Epistle,417,692,366,"Pamiętaj, człowiecze",Cz.,"Remember, O man",,,,Easter 4 (Cantate),,,,
+352,Niedz. IV po Wielkiejnocy.,Epistle,27,692,33,"Panie Boże, niechże będzie",Cz.,"Lord God, let there be [praise to you]",,,,Easter 4 (Cantate),,,,
+353,Niedz. V po Wielkiejnocy.,Gospel,303,692,264,"Byś nie utracił, człowiecze, zbawienia",Oryg.,"That you may not lose salvation, O man",,,,Easter 5 (Rogate),,,,
+354,Niedz. V po Wielkiejnocy.,Gospel,305,692,266,"Ojcze nasz, któryś jest w niebie","Luter, u. 1483, † 1546. N.","Our Father, who are in heaven",Vater unser im Himmelreich,German,certain,Easter 5 (Rogate),Vater unser im Himmelreich,,,Luther's: 'byśmy jak bracia' is its 'Brüder sein'
+355,Niedz. V po Wielkiejnocy.,Gospel,767,692,648,O jakże niewysłowione,Podług Schmolka. N.,"Oh, how inexpressible [is the happiness]",,,,Easter 5 (Rogate),,,,
+356,Niedz. V po Wielkiejnocy.,Gospel,695,692,592,O świata przewrotnego,Or. dawny.,O [deceitful vanity] of the perverse world,,,,Easter 5 (Rogate),,,,
+357,Niedz. V po Wielkiejnocy.,Gospel,275,692,240,Jako jeleń szuka zdroju,"Maciej Rybiński, u. 1579, † 1612.",As the hart seeks the spring,,,,Easter 5 (Rogate),,,,
+358,Niedz. V po Wielkiejnocy.,Epistle,294,692,256,"My ludzie za słabi, Panie","Dawid Denicke, u. 1603, † 1680","We men are too weak, Lord","Wir Menschen sind zu dem, o Gott",German,certain,Easter 5 (Rogate),,KELG 178,"We Men, O God, Are All Unsound",Denicke's
+359,Niedz. V po Wielkiejnocy.,Epistle,295,692,257,O wszechmogący Panie,Staropolska,O almighty Lord,,,,Easter 5 (Rogate),,,,
+360,Niedz. V po Wielkiejnocy.,Epistle,298,692,260,"Słowo twe jest rosą, Panie","K. B. Garve, u. 1763, † 1841","Your word is dew, Lord",,,,Easter 5 (Rogate),,,,
+361,Niedz. V po Wielkiejnocy.,Epistle,35,692,39,"Pomocą bądź naszą, wieczny Panie",Oryg.,"Be our help, eternal Lord",,,,Easter 5 (Rogate),,,,
+362,Niedz. V po Wielkiejnocy.,Epistle,33,692,38,"Ojcze nasz, miły Panie",Klem. Bosak. Cz.,"Our Father, dear Lord",,,,Easter 5 (Rogate),,,,
+363,Wniebowstąpienie Pańskie.,Gospel,234,692,206,Trzeciego dnia wstał zbawiciel,Cz.,On the third day the Saviour rose,,,,Ascension,,,,
+364,Wniebowstąpienie Pańskie.,Gospel,29,692,35,Pan nasz króluje,Oryg.,Our Lord reigns,,,,Ascension,,,,
+365,Wniebowstąpienie Pańskie.,Gospel,250,692,220,Wstąpił Pan Chrystus dnia tego,Staropolska,The Lord Christ ascended on this day,,,,Ascension,,,,
+366,Wniebowstąpienie Pańskie.,Gospel,248,692,218,"Radujmy się wszyscy, o chrześcijanie",Staropolska,"Let us all rejoice, O Christians",,,,Ascension,,,,
+367,Wniebowstąpienie Pańskie.,Gospel,245,692,216,Dziś zbawiciel nasz jedyny,Oryg.,Today our only Saviour,,,,Ascension,,,,
+368,Wniebowstąpienie Pańskie.,Epistle,246,692,216,Gdy się dzień czterdziesty zjawił,"Mik. Herrmann, † 1561",When the fortieth day appeared,Als vierzig Tag nach Ostern warn,German,certain,Ascension,,,,Nikolaus Herman's
+369,Wniebowstąpienie Pańskie.,Epistle,247,692,217,"Panie, cierpię na tym świecie",Kaspar Neumann,"Lord, I suffer in this world",,,,Ascension,,,,
+370,Wniebowstąpienie Pańskie.,Epistle,371,692,322,Czemuż zapominacie,"Sam. Czerniański, z wieku 19.",Why do you forget,,,,Ascension,,,,
+371,Wniebowstąpienie Pańskie.,Epistle,384,692,335,"Jam jest twoim, Jezu Chryste",Adolf Zwetsin. Cz.,"I am yours, Jesus Christ",,,,Ascension,,,,
+372,Wniebowstąpienie Pańskie.,Epistle,770,692,651,"Wiemć ja, że w niebie",Cz.,I know that in heaven,,,,Ascension,,,,
+373,Niedz. po Wniebowst. Pańsk.,Gospel,268,692,236,"Brońże nas, Panie, na wieki",Staropolska,"Defend us, Lord, for ever",,,,Sunday after Ascension (Exaudi),,,,
+374,Niedz. po Wniebowst. Pańsk.,Gospel,280,692,244,"O nie zwątp, stadeczko małe","Fabricius, u. 1593, † 1654. N.","O do not despair, little flock","Verzage nicht, du Häuflein klein",German,certain,Sunday after Ascension (Exaudi),,LSB 666,"O Little Flock, Fear Not the Foe","ascribed to Fabricius, as the note says"
+375,Niedz. po Wniebowst. Pańsk.,Gospel,287,692,250,"Uspokój się, o Syonie",Cz.,"Be at peace, O Zion",,,,Sunday after Ascension (Exaudi),,,,
+376,Niedz. po Wniebowst. Pańsk.,Gospel,521,692,460,"Usłysz prośby moje, Boże litościwy","Jan Kochanowski, u. 1530, † 1584.","Hear my prayers, merciful God",,,,Sunday after Ascension (Exaudi),,,,
+377,Niedz. po Wniebowst. Pańsk.,Gospel,34,692,39,Panu wszyscy zaśpiewajcie,Oryg.,"Sing, all, to the Lord",,,,Sunday after Ascension (Exaudi),,,,
+378,Niedz. po Wniebowst. Pańsk.,Epistle,3,692,15,Ach zostań z twą miłością,"Jozua Stegmann, u. 1588, † 1631. N.","Ah, stay with your love",Ach bleib mit deiner Gnade,German,certain,Sunday after Ascension (Exaudi),,LSB 919,"Abide, O Dearest Jesus",Stegmann's
+379,Niedz. po Wniebowst. Pańsk.,Epistle,302,692,263,"Boże, który mię miłujesz",N.,"God, who love me",,,,Sunday after Ascension (Exaudi),,,,
+380,Niedz. po Wniebowst. Pańsk.,Epistle,460,692,408,"Daj mi, Boże, serce","Chr. F. Gellert, u. 1715, † 1769. N.","Give me, God, a heart",,,,Sunday after Ascension (Exaudi),,,,
+381,Niedz. po Wniebowst. Pańsk.,Epistle,459,692,408,Coś w ostatniej jeszcze nocy,"Zinzendorf, u. 1700, † 1760. N.",You who on the last night,,,,Sunday after Ascension (Exaudi),,,,
+382,Niedz. po Wniebowst. Pańsk.,Epistle,369,692,321,Błogosławiony człowiek,Jędrzej Trzecieski,Blessed is the man,,,,Sunday after Ascension (Exaudi),,,,
+383,Zielone świątki.,Gospel,253,692,223,Dziś się jawnie wypełniło,Cz.,Today it was openly fulfilled,,,,Pentecost,,,,
+384,Zielone świątki.,Gospel,255,692,225,"Nawiedź nas, Duchu święty",Grzegorz. Łac.,"Visit us, Holy Spirit",Veni creator Spiritus,Latin,probable,Pentecost,Veni creator Spiritus,,,"ascribed to Gregory, as the note says: 'Nawiedź' is its 'visita'"
+385,Zielone świątki.,Gospel,258,692,227,O bądź chwała w wysokości,Cz.,O glory be in the highest,,,,Pentecost,,,,
+386,Zielone świątki.,Gospel,260,692,229,Poprośmyż Ducha świętego,Paweł Dryanek. Cz.,Let us pray to the Holy Spirit,,,,Pentecost,,,,
+387,Zielone świątki.,Gospel,251,692,221,"Boże, tyś w swym Synu mię","Kasp. Neumann, u. 1648, † 1715. N.","God, you have in your Son [loved] me",,,,Pentecost,,,,
+388,Zielone świątki.,Epistle,252,692,222,Ducha świętego zesłanie,Staropolska,The sending of the Holy Spirit,,,,Pentecost,,,,
+389,Zielone świątki.,Epistle,256,692,226,Nie bierz nam Ducha swego,Staropolska,Do not take your Spirit from us,,,,Pentecost,,,,
+390,Zielone świątki.,Epistle,259,692,228,O przenajsłodsza radości,N.,O sweetest joy,O du allersüßste Freude,German,certain,Pentecost,,ELH 20,"Holy Ghost, Dispel Our Sadness",Gerhardt's
+391,Zielone świątki.,Epistle,262,692,231,"Przyjdź, ach przyjdź, Duchu żywota",Joach. Neander. N.,"Come, ah come, Spirit of life","Komm, o komm, du Geist des Lebens",German,certain,Pentecost,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit","ascribed to Neander, as the note says"
+392,Zielone świątki.,Epistle,410,692,360,"Ludu Pański, w doczesności","Preiswerk, u. 1799. N.","People of the Lord, in this present life",,,,Pentecost,,,,
+393,Poniedziałek świątkowy.,Gospel,254,692,224,Jak czerstwych wód jeleń żąda,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",As the hart desires fresh waters,,,,Pentecost Monday,,,,
+394,Poniedziałek świątkowy.,Gospel,257,692,226,Nie o marne świata tego,"Chr. Fr. Neander, u. 1723, † 1802",Not for the vain [goods] of this world,,,,Pentecost Monday,,,,
+395,Poniedziałek świątkowy.,Gospel,263,692,232,"Przyjdź, o Boże, Duchu święty",Luter,"Come, O God, Holy Spirit","Komm, Gott Schöpfer, Heiliger Geist",German,probable,Pentecost Monday,"Komm, Gott Schöpfer, Heiliger Geist",,,"Luther's, as the note says; his Veni Creator, in its metre"
+396,Poniedziałek świątkowy.,Gospel,266,692,234,Żądajmyż od Ducha świętego,"Luter, u. 1483, † 1546. N.",Let us ask of the Holy Spirit,Nun bitten wir den Heiligen Geist,German,certain,Pentecost Monday,Nun bitten wir den Heiligen Geist,,,Luther's: 'Daru wiary' is its 'um den rechten Glauben'
+397,Poniedziałek świątkowy.,Gospel,8,692,19,"Boże, nie opuść mię","Sal. Frank, u. 1669, † 1725. N.","God, do not forsake me","Ach Gott, verlass mich nicht",German,certain,Pentecost Monday,,LSB 731,"O God, Forsake Me Not",Salomo Franck's
+398,Poniedziałek świątkowy.,Epistle,261,692,230,"Przybądź do nas, gościu wzięty",Staropolska,"Come to us, honoured guest",,,,Pentecost Monday,,,,
+399,Poniedziałek świątkowy.,Epistle,264,692,233,"Przyjdź, o wieczny Duchu, Panie",Przekład dawny. Luter,"Come, O eternal Spirit, Lord","Komm, Heiliger Geist, Herre Gott",German,probable,Pentecost Monday,"Komm, Heiliger Geist, Herre Gott",,,"Luther's, as the note says: 'Napełń wiernych twych zebranie' is its 'erfüll mit deiner Gnaden Gut deiner Gläubigen Herz'"
+400,Poniedziałek świątkowy.,Epistle,12,692,21,"Chwalże Pana, duszo ma, z wdzięczności",Cz.,"Praise the Lord, my soul, in gratitude",,,,Pentecost Monday,,,,
+401,Poniedziałek świątkowy.,Epistle,166,692,142,Jezus Chrystus miłosierny,Oryg. dawny,Merciful Jesus Christ,,,,Pentecost Monday,,,,
+402,Poniedziałek świątkowy.,Epistle,413,692,364,"Mój Boże, naucz mię poznawać",N.,"My God, teach me to recognize",,,,Pentecost Monday,,,,
+403,Niedziela Trójcy św.,Gospel,4,692,16,A na ziemi niechże będzie,Cz.,And on earth let there be [peace],,,,Trinity Sunday,,,,
+404,Niedziela Trójcy św.,Gospel,65,692,58,Pochwalmyż Boga naszego,Cz.,Let us praise our God,,,,Trinity Sunday,,,,
+405,Niedziela Trójcy św.,Gospel,73,692,65,Źle nie myślisz ty z nami,"Dr. Löscher, u. 1673, † 1749. N.",You do not mean us ill,,,,Trinity Sunday,,,,
+406,Niedziela Trójcy św.,Gospel,334,692,291,Ach mój niebieski Panie,"Andrzej Trzecieski, † 1584",Ah my heavenly Lord,,,,Trinity Sunday,,,,
+407,Niedziela Trójcy św.,Gospel,13,692,22,"Cię, Boże, chwalimy","Dr. Marcin Luter, u. 1483, † 1546. N.","You, God, we praise","Herr Gott, dich loben wir",German,certain,Trinity Sunday,"Herr Gott, dich loben wir",,,"Luther's German Te Deum, as the note says: 'Ciebie, Ojcze od wieczności, Świat wysławia' is its 'Dich, Vater in Ewigkeit, ehrt die Welt weit und breit'"
+408,Niedziela Trójcy św.,Epistle,6,692,18,Błogosław swój lud wybrany,Oryg.,Bless your chosen people,,,,Trinity Sunday,,,,
+409,Niedziela Trójcy św.,Epistle,58,692,52,Chwała bądź naszemu Bogu,N.,Glory be to our God,,,,Trinity Sunday,,,,
+410,Niedziela Trójcy św.,Epistle,7,692,18,Bogu chwała w wysokości,"Decius, około r. 1524. N.",Glory to God in the highest,Allein Gott in der Höh sei Ehr,German,certain,Trinity Sunday,Allein Gott in der Höh sei Ehr,,,Decius's
+411,Niedziela Trójcy św.,Epistle,72,692,64,Wszechmocny Pan Bóg święty,Staropolska.,"The almighty, holy Lord God",,,,Trinity Sunday,,,,
+412,Niedziela Trójcy św.,Epistle,379,692,330,Boga chcę mieć w pamięci,Benj. Schmolck,I will keep God in mind,,,,Trinity Sunday,,,,
+413,Niedz. I po Trójcy św.,Gospel,482,692,428,Dokąd mię chcesz zapomnieć,Jan Kochanowski,How long will you forget me,,,,Trinity 1,,,,
+414,Niedz. I po Trójcy św.,Gospel,491,692,436,Na Boga miłego,"Zygm. Weingärtner, około r. 1609. N.",On dear God [alone I rely],Auf meinen lieben Gott,German,certain,Trinity 1,Auf meinen lieben Gott,,,Weingärtner's
+415,Niedz. I po Trójcy św.,Gospel,534,692,468,O Boże mój miłościwy,Cz.,O my gracious God,,,,Trinity 1,,,,
+416,Niedz. I po Trójcy św.,Gospel,692,692,589,"O człowiecze, wspomnij sobie",Staropolska.,"O man, remember",,,,Trinity 1,,,,
+417,Niedz. I po Trójcy św.,Gospel,762,692,645,Gdy się w sławie Pan ukaże,Staropolska.,When the Lord appears in glory,,,,Trinity 1,,,,
+418,Niedz. I po Trójcy św.,Epistle,67,692,60,"Wielkiś ty, Panie, w miłości",Oryg.,"Great are you, Lord, in love",,,,Trinity 1,,,,
+419,Niedz. I po Trójcy św.,Epistle,74,692,65,"Źródło życia, uciech celu","Kublicki, † 1809.","Source of life, goal of delights",,,,Trinity 1,,,,
+420,Niedz. I po Trójcy św.,Epistle,386,692,337,"Kogóżbym, Boże, oprócz ciebie","Benj. Schmolck, u. 1672, † 1737","Whom would I have, God, but you",,,,Trinity 1,,,,
+421,Niedz. I po Trójcy św.,Epistle,388,692,339,"Miłości, coś mię stworzyła","Angelus, u. 1624, † 1677","Love, who created me","Liebe, die du mich zum Bilde",German,certain,Trinity 1,,TLH 397,"O Love, Who Madest Me to Wear",Scheffler's (Angelus Silesius)
+422,Niedz. I po Trójcy św.,Epistle,462,692,410,Kto mówi: Boga miłuję,"Chr. F. Gellert, u. 1715, † 1769. N.","Whoever says, 'I love God'",,,,Trinity 1,,,,
+423,Niedz. II po Trójcy św.,Gospel,343,692,297,O królu niebieskiej sławy,Joach. Beust. Łac.,O king of heavenly glory,,,,Trinity 2,,,,
+424,Niedz. II po Trójcy św.,Gospel,353,692,307,"Wzywam, Panie, na pomoc",Staropolska,"I call, Lord, for help",,,,Trinity 2,,,,
+425,Niedz. II po Trójcy św.,Gospel,301,692,262,Zachowaj nas przy swem słowie,Cz.,Keep us by your word,,,,Trinity 2,,,,
+426,Niedz. II po Trójcy św.,Gospel,317,692,275,"Jezu, ludzi przyjacielu","Lavater, u. 1741, † 1801. N.","Jesus, friend of men",,,,Trinity 2,,,,
+427,Niedz. II po Trójcy św.,Gospel,391,692,341,"Nie puszczę cię, Jezu mój","Chr. Keymann, u. 1607, † 1662. N.","I will not let you go, my Jesus",Meinen Jesum lass ich nicht,German,certain,Trinity 2,,TLH 365,"Jesus, I Will Never Leave",Keymann's
+428,Niedz. II po Trójcy św.,Epistle,460,692,408,"Daj mi, Boże, serce","Chr. F. Gellert, u. 1715, † 1769. N.","Give me, God, a heart",,,,Trinity 2,,,,
+429,Niedz. II po Trójcy św.,Epistle,421,692,370,"Ty, co myślisz sprawiedliwie","Karol Kuzmany, z wieku 19.",You who think justly,,,,Trinity 2,,,,
+430,Niedz. II po Trójcy św.,Epistle,348,692,302,"Przebudźmyż się, chrześcijanie",Oryg.,"Let us awake, Christians",,,,Trinity 2,,,,
+431,Niedz. II po Trójcy św.,Epistle,377,692,328,"Szczęśliw, kto na ziemi","Karol Kuzmany, z wieku 19. Cz.",Happy he who on earth [walks your way],,,,Trinity 2,,,,
+432,Niedz. II po Trójcy św.,Epistle,350,692,304,To słuszna z wiernych każdemu,"Tomasz Sokołowicz, z wieku 16.",It is right for each of the faithful,,,,Trinity 2,,,,
+433,Niedz. III po Trójcy św.,Gospel,335,692,292,Ach słodkich słów dla ludzi grzesznych,"Benj. Schmolck, u. 1672, † 1737","Ah, what sweet words for sinful men",,,,Trinity 3,,,,
+434,Niedz. III po Trójcy św.,Gospel,337,692,293,"Boże, Ojcze niebieski",Oryg.,"God, heavenly Father",,,,Trinity 3,,,,
+435,Niedz. III po Trójcy św.,Gospel,352,692,306,"Wszyscy ludzie, którzy śpicie",Wilhelm Latobor. Cz.,All you people who sleep,,,,Trinity 3,,,,
+436,Niedz. III po Trójcy św.,Gospel,474,692,421,Acz jest me serce smutne,Eliasz Lani. Cz.,Though my heart is sad,,,,Trinity 3,,,,
+437,Niedz. III po Trójcy św.,Gospel,54,692,48,Bóg jest wierny,"Liebich, u. 1713, † 1780. N.",God is faithful,"Gott ist getreu, sein Herz, sein Vaterherz",German,certain,Trinity 3,,WELS12 64,"Gott Ist Getreu, Sein Herz, Sein Vaterherz",Liebich's: 'Serce Ojca tego Swoich nie opuści' is its 'sein Vaterherz verlässt die Seinen nie'
+438,Niedz. III po Trójcy św.,Epistle,86,692,78,Pan Bóg ma pieczę,Cz.,The Lord God takes care,,,,Trinity 3,,,,
+439,Niedz. III po Trójcy św.,Epistle,499,692,443,Pan ogniem swojej światłości,"Jan Kochanowski, u. 1530, † 1584.","The Lord, with the fire of his light, [lights up my darkness]",,,,Trinity 3,,,,
+440,Niedz. III po Trójcy św.,Epistle,501,692,444,Porzuć swe troski! Bógci ma staranie,"Szym. Bornmeister, u. 1632, † 1688. N.",Cast off your cares! God takes care [of you],,,,Trinity 3,,,,
+441,Niedz. III po Trójcy św.,Epistle,436,692,386,"Ach strzeż, Panie",N.,"Ah, guard [us], Lord",,,,Trinity 3,,,,
+442,Niedz. III po Trójcy św.,Epistle,487,692,432,"Im większy krzyż, tem bliższe niebo",N.,"The greater the cross, the nearer heaven",,,,Trinity 3,,,,
+443,Niedz. IV po Trójcy św.,Gospel,470,692,417,"Pomóż mi, Jezu, miłować bliźniego","G. Hofmann, u. 1658, † 1712. N.","Help me, Jesus, to love my neighbour",,,,Trinity 4,,,,
+444,Niedz. IV po Trójcy św.,Gospel,473,692,420,"Wszystkim, co nie odpuszczają",N.,All who do not forgive,,,,Trinity 4,,,,
+445,Niedz. IV po Trójcy św.,Gospel,9,692,20,"Boże, twoja dobroć sięga","Gellert, u. 1715, † 1769. N.","God, your goodness reaches","Gott, deine Güte reicht so weit",German,certain,Trinity 4,,,,Gellert's
+446,Niedz. IV po Trójcy św.,Gospel,173,692,149,"Zbawco, twoja miłość ludzi","Rambach, u. 1693, † 1735. N.","Saviour, your love of men",,,,Trinity 4,,,,
+447,Niedz. IV po Trójcy św.,Gospel,21,692,29,"Na wszystkich drogach, Panie",N.,"On all our ways, Lord",,,,Trinity 4,,,,
+448,Niedz. IV po Trójcy św.,Epistle,10,692,20,Boże wielki od wieczności,"K. Neumann, u. 1648, † 1715. N.","God, great from eternity",Großer Gott von alten Zeiten,German,certain,Trinity 4,,WELS12 337,Großer Gott Von Alten Zeiten,Kaspar Neumann's
+449,Niedz. IV po Trójcy św.,Epistle,509,692,451,"Wszyscy, co składają",Cz.,All who place [their trust in the Lord],,,,Trinity 4,,,,
+450,Niedz. IV po Trójcy św.,Epistle,511,692,452,"Wszystko dobre, co Bóg czyni! Święta jest wola jego","M. Sam. Rodigast, u. 1649, † 1708. N.",All is good that God does! Holy is his will,"Was Gott tut, das ist wohlgetan, es bleibt gerecht sein Wille",German,certain,Trinity 4,,LSB 760,What God Ordains Is Always Good,Rodigast's: 'Święta jest wola jego' is its 'es bleibt gerecht sein Wille'
+451,Niedz. IV po Trójcy św.,Epistle,761,692,644,"Dość mam, dosyć tego świata",Cz.,"I have enough, enough of this world",,,,Trinity 4,,,,
+452,Niedz. IV po Trójcy św.,Epistle,760,692,644,"Chryste, z miłosierdzia twego",Staropolska.,"Christ, of your mercy",,,,Trinity 4,,,,
+453,Niedz. V po Trójcy św.,Gospel,14,692,24,"Czego chcesz po nas, Panie","Jan Kochanowski, u. 1530, † 1584.","What do you want of us, Lord",,,,Trinity 5,,,,
+454,Niedz. V po Trójcy św.,Gospel,5,692,17,Bądź cześć dobru najwyższemu,"Jan Schütz, u. 1640, † 1690. N.",Honour be to the highest good,Sei Lob und Ehr dem höchsten Gut,German,certain,Trinity 5,Sei Lob und Ehr dem höchsten Gut,,,Schütz's
+455,Niedz. V po Trójcy św.,Gospel,16,692,25,"Duszo moja, chwalże Pana","Mich. Weisse, około r. 1540. N.","My soul, praise the Lord",,,,Trinity 5,,,,
+456,Niedz. V po Trójcy św.,Gospel,389,692,340,Na Panu Jezusie,Oryg.,On the Lord Jesus,,,,Trinity 5,,,,
+457,Niedz. V po Trójcy św.,Gospel,504,692,446,Ufaj Bogu swemu,Jer. Lednicki. Cz.,Trust in your God,,,,Trinity 5,,,,
+458,Niedz. V po Trójcy św.,Epistle,380,692,331,Bóg Ojciec z szczerej miłości,Staropolska,"God the Father, of pure love",,,,Trinity 5,,,,
+459,Niedz. V po Trójcy św.,Epistle,475,692,422,"Błogo temu, kto się może",Cz.,Blessed is he who can [rely on his God],,,,Trinity 5,,,,
+460,Niedz. V po Trójcy św.,Epistle,497,692,441,"Odwróć, o Boże, od nas ukaranie",Cz.,"Turn away, O God, punishment from us",,,,Trinity 5,,,,
+461,Niedz. V po Trójcy św.,Epistle,297,692,259,"Panie Boże wieczny, dobrotliwy",Staropolska,"Lord God, eternal and kind",,,,Trinity 5,,,,
+462,Niedz. V po Trójcy św.,Epistle,304,692,265,"Od ciebie, wierny Boże, z nieba",N.,"From you, faithful God, from heaven",,,,Trinity 5,,,,
+463,Niedz. VI po Trójcy św.,Gospel,405,692,354,"Ja chcę, o Boże, wolę twoją czynić",Cz.,"I will, O God, do your will",,,,Trinity 6,,,,
+464,Niedz. VI po Trójcy św.,Gospel,417,692,366,"Pamiętaj, człowiecze",Cz.,"Remember, O man",,,,Trinity 6,,,,
+465,Niedz. VI po Trójcy św.,Gospel,418,692,367,"Patrz, Boże! nieprzyjaciele",D. J. J. Breithaupt,"See, God, the enemies",,,,Trinity 6,,,,
+466,Niedz. VI po Trójcy św.,Gospel,425,692,374,Człowiecze na świecie żywy,Oryg.,O man living in the world,,,,Trinity 6,,,,
+467,Niedz. VI po Trójcy św.,Gospel,467,692,415,"Nie daj, żebyśmy zeszli",Oryg.,Do not let us stray,,,,Trinity 6,,,,
+468,Niedz. VI po Trójcy św.,Epistle,309,692,269,"Twoim jestem wiecznie, Boże miłosierny",Oryg.,"I am yours for ever, merciful God",,,,Trinity 6,,,,
+469,Niedz. VI po Trójcy św.,Epistle,310,692,270,Który masz upodobanie,Cz.,You who take delight,,,,Trinity 6,,,,
+470,Niedz. VI po Trójcy św.,Epistle,169,692,145,O latom nie podległy,Staropolska,O you who are not subject to the years,,,,Trinity 6,,,,
+471,Niedz. VI po Trójcy św.,Epistle,172,692,148,"Panie nasz, Jezu Chryste",Cz.,"Our Lord, Jesus Christ",,,,Trinity 6,,,,
+472,Niedz. VI po Trójcy św.,Epistle,174,692,150,Żywot Chrystusa naszego,"Mich. Tamm, † 1571. N.",The life of our Christ,,,,Trinity 6,,,,
+473,Niedz. VII po Trójcy św.,Gospel,510,693,451,Wszystkie sprawy me kładę,"Paweł Flemming, u. 1609, † 1640. N.",All my affairs I lay [before the counsel of the Most High],In allen meinen Taten,German,certain,Trinity 7,,KELG 329,"In All My Plans, Thou Highest",Fleming's: 'Na Najwyższego radę' is its 'lass ich den Höchsten raten'
+474,Niedz. VII po Trójcy św.,Gospel,64,693,57,Pan jest Bogiem a nie inny,"Cramer, u. 1723, † 1788. N.",The Lord is God and no other,,,,Trinity 7,,,,
+475,Niedz. VII po Trójcy św.,Gospel,23,693,30,Nuż Bogu dziękujmy,"Marcin Rinckart, u. 1586, † 1649. N.",Now let us thank God,Nun danket alle Gott,German,certain,Trinity 7,,LSB 895,Now Thank We All Our God,Rinckart's
+476,Niedz. VII po Trójcy św.,Gospel,20,693,29,Każdy myślą nabożną,Staropolska,"Each one, with devout thought",,,,Trinity 7,,,,
+477,Niedz. VII po Trójcy św.,Gospel,579,693,499,"Niemasz wierniejszej nad twą radę, Panie!",Or.,"There is no counsel more faithful than yours, Lord!",,,,Trinity 7,,,,
+478,Niedz. VII po Trójcy św.,Epistle,535,693,468,Zacna wszędy chwała twa,Staropolska.,Worthy everywhere is your praise,,,,Trinity 7,,,,
+479,Niedz. VII po Trójcy św.,Epistle,537,693,470,Rozgniewał się mój Pan miły,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",My dear Lord is angered,,,,Trinity 7,,,,
+480,Niedz. VII po Trójcy św.,Epistle,56,693,50,"Boże, sprawiedliwy Boże",Oryg.,"God, righteous God",,,,Trinity 7,,,,
+481,Niedz. VII po Trójcy św.,Epistle,331,693,288,Ach cóż grzeszny mam uczynić,"Jan Flitner, u. 1618, † 1678. N.","Ah, what am I, a sinner, to do","Ach, was soll ich Sünder machen",German,certain,Trinity 7,,,,Flittner's
+482,Niedz. VII po Trójcy św.,Epistle,336,693,292,"Boże mój, racz się nademną zmiłować",Staropolska,"My God, have mercy on me",,,,Trinity 7,,,,
+483,Niedz. VIII po Trójcy św.,Gospel,342,693,297,O Boże nasz miłosierny,Cz.,O our merciful God,,,,Trinity 8,,,,
+484,Niedz. VIII po Trójcy św.,Gospel,346,693,300,Powolny światu złemu,Oryg.,Yielding to the evil world,,,,Trinity 8,,,,
+485,Niedz. VIII po Trójcy św.,Gospel,413,693,364,"Mój Boże, naucz mię poznawać",N.,"My God, teach me to recognize",,,,Trinity 8,,,,
+486,Niedz. VIII po Trójcy św.,Gospel,373,693,324,O błogosławiony człowiek,Cz.,O blessed man,,,,Trinity 8,,,,
+487,Niedz. VIII po Trójcy św.,Gospel,759,693,643,Byśmy sobie wspominali,Podług czesk.,If we would remember [what awaits us],,,,Trinity 8,,,,
+488,Niedz. VIII po Trójcy św.,Epistle,339,693,295,Ja człowiek grzeszny i ubogi,"Chr. Titius, u. 1641, † 1703","I, a sinful and poor man","Ich armer Mensch, ich armer Sünder",German,certain,Trinity 8,,KELG 218,A Wretched Man and Wretched Debtor,Titius's
+489,Niedz. VIII po Trójcy św.,Epistle,351,693,305,"Wspomnij, o Dawco żywota",Staropolska,"Remember, O giver of life",,,,Trinity 8,,,,
+490,Niedz. VIII po Trójcy św.,Epistle,392,693,342,O Jezusie! zbaw mą duszę,Oryg.,"O Jesus, save my soul",,,,Trinity 8,,,,
+491,Niedz. VIII po Trójcy św.,Epistle,77,693,68,"Stworzycielu nasz, Boże wielkiej mocy",Staropolska,"Our Creator, God of great might",,,,Trinity 8,,,,
+492,Niedz. VIII po Trójcy św.,Epistle,84,693,75,Ja sercem i usty śpiewam,"Paweł Gerhardt, u. 1606, † 1676. N.",I sing with heart and mouth,Ich singe dir mit Herz und Mund,German,certain,Trinity 8,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",Gerhardt's
+493,Niedz. IX po Trójcy św.,Gospel,31,693,36,"W tobiem ufał, o mój Boże","Reussner, u. 1471, † 1563. N.","In you I have trusted, O my God","In dich hab ich gehoffet, Herr",German,certain,Trinity 9,"In dich hab ich gehoffet, Herr",,,Reusner's
+494,Niedz. IX po Trójcy św.,Gospel,18,693,28,"Jezu! Jezu, me ufanie",Oryg. dawny,"Jesus, Jesus, my trust",,,,Trinity 9,,,,
+495,Niedz. IX po Trójcy św.,Gospel,3,693,15,Ach zostań z twą miłością,"Jozua Stegmann, u. 1588, † 1631. N.","Ah, stay with your love",Ach bleib mit deiner Gnade,German,certain,Trinity 9,,LSB 919,"Abide, O Dearest Jesus",Stegmann's
+496,Niedz. IX po Trójcy św.,Gospel,451,693,401,"Otóż serce me weź, Panie",N.,"Here, take my heart, Lord",,,,Trinity 9,,,,
+497,Niedz. IX po Trójcy św.,Gospel,453,693,403,"Panie, z twej mam litości",N.,"Lord, of your mercy I have",,,,Trinity 9,,,,
+498,Niedz. IX po Trójcy św.,Epistle,344,693,298,"Pokutę czyńmy, bo czas krótki mamy",Cz.,"Let us repent, for we have little time",,,,Trinity 9,,,,
+499,Niedz. IX po Trójcy św.,Epistle,345,693,299,"Pośpiesz, pośpiesz do pokutowania",Cz.,"Hasten, hasten to repentance",,,,Trinity 9,,,,
+500,Niedz. IX po Trójcy św.,Epistle,420,693,370,"Sam, Panie Boże, mną rządź",Cz.,"You yourself, Lord God, rule me",,,,Trinity 9,,,,
+501,Niedz. IX po Trójcy św.,Epistle,438,693,387,"Bez przestanku, bez zwłoki",N.,"Without ceasing, without delay",,,,Trinity 9,,,,
+502,Niedz. IX po Trójcy św.,Epistle,393,693,343,"Rzuć, człowiecze, marny świat",Oryg.,"Cast off, O man, the vain world",,,,Trinity 9,,,,
+503,Niedz. X po Trójcy św.,Gospel,505,693,447,"Ufaj w Bogu, kiedy groźną","Józef Melcer, z wieku 19. N.",Trust in God when [you see] a threatening [storm],,,,Trinity 10,,,,
+504,Niedz. X po Trójcy św.,Gospel,412,693,363,Mój Boże i Ojcze,Or.,My God and Father,,,,Trinity 10,,,,
+505,Niedz. X po Trójcy św.,Gospel,357,693,310,Zmiłuj się i zlituj się,Cz.,Have mercy and pity,,,,Trinity 10,,,,
+506,Niedz. X po Trójcy św.,Gospel,358,693,310,"Znamy, Ojcze w wysokości",Staropolska,"We know, Father on high",,,,Trinity 10,,,,
+507,Niedz. X po Trójcy św.,Gospel,164,693,140,"Chryste, Synu kochany",Podług Elżb. Creutziger. N.,"Christ, beloved Son","Herr Christ, der einig Gotts Sohn",German,certain,Trinity 10,"Herr Christ, der einig Gotts Sohn",,,"after Elisabeth Cruciger, as the note says"
+508,Niedz. X po Trójcy św.,Epistle,570,693,491,Szczodra ręka twa rozdaje,N.,Your generous hand gives out,,,,Trinity 10,,,,
+509,Niedz. X po Trójcy św.,Epistle,85,693,77,"Kiedy, Stwórco, wszechmoc twoję","Ch. F. Gellert, u. 1715, † 1769. N.","When, Creator, [I consider] your almighty power","Wenn ich, o Schöpfer, deine Macht",German,certain,Trinity 10,,,,Gellert's
+510,Niedz. X po Trójcy św.,Epistle,55,693,49,"Boże, przed którego twarzą","I. C. Zimmermann, u. 1702, † 1783. N.","God, before whose face",,,,Trinity 10,,,,
+511,Niedz. X po Trójcy św.,Epistle,385,693,336,"Jezu, ma radości","Jan Frank, u. 1618, † 1677. N.","Jesus, my joy","Jesu, meine Freude",German,certain,Trinity 10,"Jesu, meine Freude",,,Johann Franck's
+512,Niedz. X po Trójcy św.,Epistle,390,693,340,Nie mówcie mi o skarbach złocie,"Angelus, u. 1624, † 1677. N.",Do not tell me of treasures of gold,,,,Trinity 10,,,,
+513,Niedz. XI po Trójcy św.,Gospel,307,693,268,"Rozpal mię twem ogniem, Panie","Albertini, u. 1769, † 1831. N.","Kindle me with your fire, Lord",,,,Trinity 11,,,,
+514,Niedz. XI po Trójcy św.,Gospel,355,693,308,Z głębokości nędzy srogiej,"Dr. Marcin Luter, u. 1483, † 1546. N.",From the depths of cruel misery,Aus tiefer Not schrei ich zu dir,German,certain,Trinity 11,Aus tiefer Not schrei ich zu dir,,,Luther's
+515,Niedz. XI po Trójcy św.,Gospel,354,693,308,"Żal mi, żem kiedy zgrzeszył","Jan Amos Komeński, u. 1592, † 1671",I am sorry that I ever sinned,,,,Trinity 11,,,,
+516,Niedz. XI po Trójcy św.,Gospel,426,693,375,"Jakoż przed tobą, wszechmogący Boże",Bockshammer. Or.,"How before you, almighty God",,,,Trinity 11,,,,
+517,Niedz. XI po Trójcy św.,Gospel,170,693,146,O najlepszy zbawicielu,"Jan Hus, u. 1373, † 1415. Cz.",O best of saviours,,,,Trinity 11,,,,
+518,Niedz. XI po Trójcy św.,Epistle,71,693,63,W sercu nie trap się myślami,N.,Do not torment your heart with thoughts,,,,Trinity 11,,,,
+519,Niedz. XI po Trójcy św.,Epistle,66,693,59,Uwielbienia godny,"Jan Jak. Rambach, u. 1693, † 1735. N.",Worthy of adoration,,,,Trinity 11,,,,
+520,Niedz. XI po Trójcy św.,Epistle,332,693,289,Ach mój Boże,"Rutilius, u. 1550, † 1618. N.",Ah my God,Ach Gott und Herr,German,certain,Trinity 11,Ach Gott und Herr,,,"Rutilius's, in its metre"
+521,Niedz. XI po Trójcy św.,Epistle,276,693,241,Jezu! z prośbą idziemy,N.,"Jesus, we come with a plea",,,,Trinity 11,,,,
+522,Niedz. XI po Trójcy św.,Epistle,293,693,255,Już po wszystkim świecie,Staropolska,Now throughout the whole world,,,,Trinity 11,,,,
+523,Niedz. XII po Trójcy św.,Gospel,511,693,452,"Wszystko dobre, co Bóg czyni! Święta jest wola jego","M. Sam. Rodigast, u. 1649, † 1708. N.",All is good that God does! Holy is his will,"Was Gott tut, das ist wohlgetan, es bleibt gerecht sein Wille",German,certain,Trinity 12,,LSB 760,What God Ordains Is Always Good,Rodigast's: 'Święta jest wola jego' is its 'es bleibt gerecht sein Wille'
+524,Niedz. XII po Trójcy św.,Gospel,514,693,455,"W ucisku moim do ciebie, mój Panie",Or. dawny.,"In my affliction, to you, my Lord, [I raise my cry]",,,,Trinity 12,,,,
+525,Niedz. XII po Trójcy św.,Gospel,507,693,449,"Ufam Bogu w mem nieszczęściu, Że mię on pocieszy, Mnie smutnemu w przykrej doli",Cz.,"I trust in God in my misfortune, that he will comfort me, me, sad in a hard lot",,,,Trinity 12,,,,
+526,Niedz. XII po Trójcy św.,Gospel,477,693,423,Boże stworzycielu,Cz.,God the Creator,,,,Trinity 12,,,,
+527,Niedz. XII po Trójcy św.,Gospel,576,693,496,Kto zdrowiem obdarzony,"Paweł Gerhardt, u. 1606, † 1676. N.",Whoever is blessed with health,Wer wohlauf ist und gesund,German,certain,Trinity 12,,,,Gerhardt's: 'Niech serce podnosi' is its 'hebe sein Gemüte'
+528,Niedz. XII po Trójcy św.,Epistle,84,693,75,Ja sercem i usty śpiewam,"Paweł Gerhardt, u. 1606, † 1676. N.",I sing with heart and mouth,Ich singe dir mit Herz und Mund,German,certain,Trinity 12,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",Gerhardt's
+529,Niedz. XII po Trójcy św.,Epistle,76,693,67,"Każdy duchu, chwal Pana",Przekład dawny. Cz.,"Every spirit, praise the Lord",,,,Trinity 12,,,,
+530,Niedz. XII po Trójcy św.,Epistle,26,693,32,"O mój Jezusie, coś mocnym Panem",Cz.,"O my Jesus, who are the mighty Lord",,,,Trinity 12,,,,
+531,Niedz. XII po Trójcy św.,Epistle,301,693,262,Zachowaj nas przy swem słowie,Cz.,Keep us by your word,,,,Trinity 12,,,,
+532,Niedz. XII po Trójcy św.,Epistle,449,693,399,Na mądrości nam schodzi,N.,We lack wisdom,,,,Trinity 12,,,,
+533,Niedz. XIII po Trójcy św.,Gospel,452,693,402,Panie! duszy mej zbawienia,"J. S. Diterich, u. 1721, † 1797. N.","Lord, [let me seek] my soul's salvation",,,,Trinity 13,,,,
+534,Niedz. XIII po Trójcy św.,Gospel,450,693,400,Ocućcie się ze snu swego,"Jan Chałupka, z wieku 19. Cz.",Rouse yourselves from your sleep,,,,Trinity 13,,,,
+535,Niedz. XIII po Trójcy św.,Gospel,446,693,396,"Krótki wiek twój, śmiertelny człowiecze","Jan Chałupka, z wieku 19. Cz.","Your life is short, mortal man",,,,Trinity 13,,,,
+536,Niedz. XIII po Trójcy św.,Gospel,464,693,411,Litościwy jest miły Syn Boży,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",Merciful is the dear Son of God,,,,Trinity 13,,,,
+537,Niedz. XIII po Trójcy św.,Gospel,577,693,497,"Komuż, Boże! winienem",Or.,"To whom, God, do I owe [the gift of my good fortune]",,,,Trinity 13,,,,
+538,Niedz. XIII po Trójcy św.,Epistle,54,693,48,Bóg jest wierny,"Liebich, u. 1713, † 1780. N.",God is faithful,"Gott ist getreu, sein Herz, sein Vaterherz",German,certain,Trinity 13,,WELS12 64,"Gott Ist Getreu, Sein Herz, Sein Vaterherz",Liebich's: 'Serce Ojca tego Swoich nie opuści' is its 'sein Vaterherz verlässt die Seinen nie'
+539,Niedz. XIII po Trójcy św.,Epistle,95,693,85,Z upadku Adamowego,Przekład daw. z niem.,From Adam's fall,,,,Trinity 13,,,,
+540,Niedz. XIII po Trójcy św.,Epistle,83,693,74,"Chwalcie Pana, chwalcie",Oryg.,"Praise the Lord, praise",,,,Trinity 13,,,,
+541,Niedz. XIII po Trójcy św.,Epistle,362,693,314,Oj błogosławiony,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",O blessed [is he],,,,Trinity 13,,,,
+542,Niedz. XIII po Trójcy św.,Epistle,366,693,318,Wiara stałą jest ufnością,"Gotter, u. 1661, † 1735. N.",Faith is a steadfast trust,,,,Trinity 13,,,,
+543,Niedz. XIV po Trójcy św.,Gospel,12,693,21,"Chwalże Pana, duszo ma, z wdzięczności",Cz.,"Praise the Lord, my soul, in gratitude",,,,Trinity 14,,,,
+544,Niedz. XIV po Trójcy św.,Gospel,428,693,377,Kto się w opiekę poda Panu swemu,Jan Kochanowski,Whoever commits himself to the care of his Lord,,,,Trinity 14,,,,
+545,Niedz. XIV po Trójcy św.,Gospel,424,693,373,Cokolwiek mam dobrego,"Gellert, u. 1715, † 1769. N.",Whatever good I have,,,,Trinity 14,,,,
+546,Niedz. XIV po Trójcy św.,Gospel,506,693,448,"Ufam Bogu w mem nieszczęściu, Że mnie on pocieszy, I w tym ciężkim żalu moim",Or. dawny.,"I trust in God in my misfortune, that he will comfort me, and in this heavy grief of mine",,,,Trinity 14,,,,
+547,Niedz. XIV po Trójcy św.,Gospel,23,693,30,Nuż Bogu dziękujmy,"Marcin Rinckart, u. 1586, † 1649. N.",Now let us thank God,Nun danket alle Gott,German,certain,Trinity 14,,LSB 895,Now Thank We All Our God,Rinckart's
+548,Niedz. XIV po Trójcy św.,Epistle,408,693,357,Kto jest miły Bogu,Klem. Bosak. Cz.,Whoever is dear to God,,,,Trinity 14,,,,
+549,Niedz. XIV po Trójcy św.,Epistle,415,693,365,"Odnów mię, wieczna światłości","Ruopp, † 1708. N.","Renew me, eternal light","Erneure mich, o ewigs Licht",German,certain,Trinity 14,,LSB 704,"Renew Me, O Eternal Light",Ruopp's
+550,Niedz. XIV po Trójcy św.,Epistle,439,693,388,"Błogo tym, którzy miłują",N.,Blessed are those who love,,,,Trinity 14,,,,
+551,Niedz. XIV po Trójcy św.,Epistle,440,693,390,"Bóg mówi, że zbawionymi",N.,God says that [they are] saved,,,,Trinity 14,,,,
+552,Niedz. XIV po Trójcy św.,Epistle,445,693,395,Kim jestem? ważneć to pytanie,"Diterich, u. 1721, † 1797. N.",Who am I? An important question,,,,Trinity 14,,,,
+553,Niedz. XV po Trójcy św.,Gospel,501,693,444,Porzuć swe troski! Bógci ma staranie,"Szym. Bornmeister, u. 1632, † 1688. N.",Cast off your cares! God takes care [of you],,,,Trinity 15,,,,
+554,Niedz. XV po Trójcy św.,Gospel,448,693,398,Najbogatszym na ziemi z ludzi,N.,[I am] the richest of men on earth,,,,Trinity 15,,,,
+555,Niedz. XV po Trójcy św.,Gospel,444,693,394,"Dość, dosyć mam",Cz.,"Enough, I have enough",,,,Trinity 15,,,,
+556,Niedz. XV po Trójcy św.,Gospel,386,693,337,"Kogóżbym, Boże, oprócz ciebie","Benj. Schmolck, u. 1672, † 1737","Whom would I have, God, but you",,,,Trinity 15,,,,
+557,Niedz. XV po Trójcy św.,Gospel,429,693,378,Ma dusza się nie puści,"M. Ludw. Helmbold, u. 1532, † 1598. N.",My soul will not let go,Von Gott will ich nicht lassen,German,certain,Trinity 15,Von Gott will ich nicht lassen,,,Helmbold's: 'Bo on też nie wypuści' is its 'denn er lässt nicht von mir'
+558,Niedz. XV po Trójcy św.,Epistle,472,693,419,Szukaszli przyprawić,"L. Paulmann, u. 1728, † 1810. N.",If you seek to deprive,,,,Trinity 15,,,,
+559,Niedz. XV po Trójcy św.,Epistle,359,693,311,Doświadczajcie sami,"Breithaupt, około r. 1687. N.",Examine yourselves,,,,Trinity 15,,,,
+560,Niedz. XV po Trójcy św.,Epistle,416,693,365,"Ojcze, podobać się tobie","Karol Braxatoris, z wieku 19.","Father, to please you",,,,Trinity 15,,,,
+561,Niedz. XV po Trójcy św.,Epistle,698,693,595,Słuszna to pamiętać zawsze o tem,Jan Sylwan. Cz.,It is right always to remember this,,,,Trinity 15,,,,
+562,Niedz. XV po Trójcy św.,Epistle,683,693,581,Cóż się wiele staramy,Cz.,Why do we strive so much,,,,Trinity 15,,,,
+563,Niedz. XVI po Trójcy św.,Gospel,478,693,424,"Co mój Bóg chce, niech się stanie","Wojciech, margr. w Brandenb. Kulmbach, u. 1522","What my God wills, let it be done","Was mein Gott will, das gscheh allzeit",German,certain,Trinity 16,"Was mein Gott will, das gscheh allzeit",,,Albrecht of Brandenburg-Kulmbach's
+564,Niedz. XVI po Trójcy św.,Gospel,500,693,444,"Pomóż, Pomocniku wierny","Marcin Moller, u. 1547, † 1606 N.","Help, faithful Helper","Hilf, Helfer, hilf in Angst und Not",German,certain,Trinity 16,,KELG 362,"Help, Helper, Help in Fear and Need",Moller's: 'Wszakem ja twe miłe dziecię' is its 'ich bin ja doch dein liebes Kind'
+565,Niedz. XVI po Trójcy św.,Gospel,682,693,580,Cóż człowieku to pomoże,Cz.,What will it profit a man,,,,Trinity 16,,,,
+566,Niedz. XVI po Trójcy św.,Gospel,687,693,584,"Jezu, wiem, że umrzeć muszę",N.,"Jesus, I know that I must die",,,,Trinity 16,,,,
+567,Niedz. XVI po Trójcy św.,Gospel,689,693,587,Marność w świecie nad wsze marności,Cz.,Vanity in the world above all vanities,,,,Trinity 16,,,,
+568,Niedz. XVI po Trójcy św.,Epistle,60,693,53,Gdziebymkolwiek pojrzał,"Jan Kollar, z wieku 19. Cz.",Wherever I might look,,,,Trinity 16,,,,
+569,Niedz. XVI po Trójcy św.,Epistle,65,693,58,Pochwalmyż Boga naszego,Cz.,Let us praise our God,,,,Trinity 16,,,,
+570,Niedz. XVI po Trójcy św.,Epistle,427,693,376,Ja przestawam na woli Bożej,Eliasz Mlinarow. Cz.,I rest content in the will of God,,,,Trinity 16,,,,
+571,Niedz. XVI po Trójcy św.,Epistle,430,693,379,"Mój Boże, jak ty chcesz","Benj. Schmolck, u. 1672, † 1737. N.","My God, as you will","Mein Jesu, wie du willst",German,probable,Trinity 16,,TLH 420,"My Jesus, as Thou Wilt","Schmolck's: 'jak ty chcesz, Niech też będzie me chcenie' is its 'wie du willst, so lass mich allzeit wollen'"
+572,Niedz. XVI po Trójcy św.,Epistle,390,693,340,Nie mówcie mi o skarbach złocie,"Angelus, u. 1624, † 1677. N.",Do not tell me of treasures of gold,,,,Trinity 16,,,,
+573,Niedz. XVII po Trójcy św.,Gospel,506,693,448,"Ufam Bogu w mem nieszczęściu, Że mnie on pocieszy, I w tym ciężkim żalu moim",Or. dawny.,"I trust in God in my misfortune, that he will comfort me, and in this heavy grief of mine",,,,Trinity 17,,,,
+574,Niedz. XVII po Trójcy św.,Gospel,509,693,451,"Wszyscy, co składają",Cz.,All who place [their trust in the Lord],,,,Trinity 17,,,,
+575,Niedz. XVII po Trójcy św.,Gospel,431,693,380,Na dół Chrystus idzie,"Ingolstetter, u. 1633, † 1711. N.",Christ goes down,,,,Trinity 17,,,,
+576,Niedz. XVII po Trójcy św.,Gospel,433,693,382,Porucz Bogu swe drogi,"Paweł Gerhardt, u. 1606, † 1676. N.",Commit your ways to God,Befiehl du deine Wege,German,certain,Trinity 17,,LSB 754,Entrust Your Days and Burdens,Gerhardt's: 'I wszystkie trapienia' is its 'und was dein Herze kränkt'
+577,Niedz. XVII po Trójcy św.,Gospel,463,693,411,"Któryś sam jest prawdą, Chryste","Garve, u. 1763, † 1841. N.","You who are the truth itself, Christ",,,,Trinity 17,,,,
+578,Niedz. XVII po Trójcy św.,Epistle,469,693,416,O ty istotna miłości,"F. F. Hiller, u. 1699, † 1769. N.",O you who are love itself,,,,Trinity 17,,,,
+579,Niedz. XVII po Trójcy św.,Epistle,568,693,489,Idź wesół w Bożem imieniu,"Spitta, u. 1801. N.",Go joyful in God's name,,,,Trinity 17,,,,
+580,Niedz. XVII po Trójcy św.,Epistle,309,693,269,"Twoim jestem wiecznie, Boże miłosierny",Oryg.,"I am yours for ever, merciful God",,,,Trinity 17,,,,
+581,Niedz. XVII po Trójcy św.,Epistle,57,693,51,Boże! z dzieł twej mądrości,"C. F. Gellert, u. 1715, † 1769. N.","God, from the works of your wisdom",,,,Trinity 17,,,,
+582,Niedz. XVII po Trójcy św.,Epistle,68,693,60,Wierzmyż w Boga Ojca,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",Let us believe in God the Father,,,,Trinity 17,,,,
+583,Niedz. XVIII po Trójcy św.,Gospel,461,693,409,Jakże jest luba i Bogu przyjemna,Oryg.,How lovely and pleasing to God is,,,,Trinity 18,,,,
+584,Niedz. XVIII po Trójcy św.,Gospel,379,693,330,Boga chcę mieć w pamięci,Benj. Schmolck,I will keep God in mind,,,,Trinity 18,,,,
+585,Niedz. XVIII po Trójcy św.,Gospel,569,693,490,"Boże, dobroć twoja",Or.,"God, your goodness",,,,Trinity 18,,,,
+586,Niedz. XVIII po Trójcy św.,Gospel,167,693,143,"Jezu, tyś jest pobożności",N.,"Jesus, you are [the most perfect pattern] of godliness",,,,Trinity 18,,,,
+587,Niedz. XVIII po Trójcy św.,Gospel,1,693,14,"Ach Boże, mój Boże",Oryginał,"Ah God, my God",,,,Trinity 18,,,,
+588,Niedz. XVIII po Trójcy św.,Epistle,365,693,317,"Synu Boży, Jezu Chryste","Denicke, u. 1603","Son of God, Jesus Christ",,,,Trinity 18,,,,
+589,Niedz. XVIII po Trójcy św.,Epistle,371,693,322,Czemuż zapominacie,"Sam. Czerniański, z wieku 19.",Why do you forget,,,,Trinity 18,,,,
+590,Niedz. XVIII po Trójcy św.,Epistle,389,693,340,Na Panu Jezusie,Oryg.,On the Lord Jesus,,,,Trinity 18,,,,
+591,Niedz. XVIII po Trójcy św.,Epistle,8,693,19,"Boże, nie opuść mię","Sal. Frank, u. 1669, † 1725. N.","God, do not forsake me","Ach Gott, verlass mich nicht",German,certain,Trinity 18,,LSB 731,"O God, Forsake Me Not",Salomo Franck's
+592,Niedz. XVIII po Trójcy św.,Epistle,768,693,649,Tam w górze nad gwiazdami,"Karol Plank, około r. 1830. N.","There, above the stars",,,,Trinity 18,,,,
+593,Niedz. XIX po Trójcy św.,Gospel,512,693,453,"W uciskach, w krzyżu i w wielkiem strapieniu",Cz.,"In afflictions, in the cross and in great distress",,,,Trinity 19,,,,
+594,Niedz. XIX po Trójcy św.,Gospel,513,693,454,Wielkie nieszczęście cierpię,Or. dawny.,I suffer great misfortune,,,,Trinity 19,,,,
+595,Niedz. XIX po Trójcy św.,Gospel,26,693,32,"O mój Jezusie, coś mocnym Panem",Cz.,"O my Jesus, who are the mighty Lord",,,,Trinity 19,,,,
+596,Niedz. XIX po Trójcy św.,Gospel,361,693,313,Jezus grzesznych przyjmuje,Erdmann Neumeister,Jesus receives sinners,Jesus nimmt die Sünder an,German,certain,Trinity 19,,LSB 609,Jesus Sinners Doth Receive,Neumeister's
+597,Niedz. XIX po Trójcy św.,Gospel,342,693,297,O Boże nasz miłosierny,Cz.,O our merciful God,,,,Trinity 19,,,,
+598,Niedz. XIX po Trójcy św.,Epistle,454,693,404,"Serce czyste stwórz mi, Panie, Grzechy zapędź precz w otchłanię","Henryk Jerzy Neuss, u. 1654, † 1716. N.","Create in me a clean heart, Lord, drive sins away into the abyss",,,,Trinity 19,,,,
+599,Niedz. XIX po Trójcy św.,Epistle,455,693,404,Zgromadzać tu na ziemi,"Hiller, u. 1699, † 1769. N.",To gather here on earth,,,,Trinity 19,,,,
+600,Niedz. XIX po Trójcy św.,Epistle,456,693,405,Z tobą idę do dzieła mego,N.,With you I go to my work,,,,Trinity 19,,,,
+601,Niedz. XIX po Trójcy św.,Epistle,471,693,418,"Spraw to, abym stał się, Boże","J. S. Diterich, u. 1721, † 1797. N.","Grant, God, that I may become",,,,Trinity 19,,,,
+602,Niedz. XIX po Trójcy św.,Epistle,458,693,407,Broń od niesprawiedliwości,N.,Guard from injustice,,,,Trinity 19,,,,
+603,Niedz. XX po Trójcy św.,Gospel,322,693,280,"Ozdóbże się, duszo miła","Jan Frank, u. 1618, † 1677. N.","Adorn yourself, dear soul","Schmücke dich, o liebe Seele",German,certain,Trinity 20,,LSB 636,"Soul, Adorn Yourself with Gladness",Johann Franck's
+604,Niedz. XX po Trójcy św.,Gospel,330,693,287,Ach biednem stworzenie,Adam Plintowicz. Cz.,"Ah, I am a poor creature",,,,Trinity 20,,,,
+605,Niedz. XX po Trójcy św.,Gospel,372,693,323,Jeden skarb bym ja mieć chciał,"Michał Hodża, z wieku 19.",One treasure I would have,,,,Trinity 20,,,,
+606,Niedz. XX po Trójcy św.,Gospel,381,693,332,Choćby wszyscy odpadli,"Novalis, u. 1772",Though all should fall away,Wenn alle untreu werden,German,certain,Trinity 20,,,,Novalis's
+607,Niedz. XX po Trójcy św.,Gospel,396,693,346,"Pójdźcie do mnie wszyscy, pójdźcie",N.,"Come to me, all of you, come",,,,Trinity 20,,,,
+608,Niedz. XX po Trójcy św.,Epistle,443,693,393,"Człowiecze miły, miej w obrzydliwości","Karol Kuzmany, z wieku 19. Cz.","Dear man, hold in abhorrence",,,,Trinity 20,,,,
+609,Niedz. XX po Trójcy św.,Epistle,449,693,399,Na mądrości nam schodzi,N.,We lack wisdom,,,,Trinity 20,,,,
+610,Niedz. XX po Trójcy św.,Epistle,446,693,396,"Krótki wiek twój, śmiertelny człowiecze","Jan Chałupka, z wieku 19. Cz.","Your life is short, mortal man",,,,Trinity 20,,,,
+611,Niedz. XX po Trójcy św.,Epistle,16,693,25,"Duszo moja, chwalże Pana","Mich. Weisse, około r. 1540. N.","My soul, praise the Lord",,,,Trinity 20,,,,
+612,Niedz. XX po Trójcy św.,Epistle,256,693,226,Nie bierz nam Ducha swego,Staropolska,Do not take your Spirit from us,,,,Trinity 20,,,,
+613,Niedz. XXI po Trójcy św.,Gospel,479,693,425,"Czemu się, duszo, trwożysz",Przeł. Bockshammer. Ch. F. Gellert,"Why are you troubled, soul",,,,Trinity 21,,,,
+614,Niedz. XXI po Trójcy św.,Gospel,428,693,377,Kto się w opiekę poda Panu swemu,Jan Kochanowski,Whoever commits himself to the care of his Lord,,,,Trinity 21,,,,
+615,Niedz. XXI po Trójcy św.,Gospel,493,693,437,Na woli Pańskiej spolegam,"Jan Malina, † 1672",I rely on the Lord's will,,,,Trinity 21,,,,
+616,Niedz. XXI po Trójcy św.,Gospel,485,693,430,Ja składam w Bogu wszystką nadzieję,Cz.,I place all my hope in God,,,,Trinity 21,,,,
+617,Niedz. XXI po Trójcy św.,Gospel,491,693,436,Na Boga miłego,"Zygm. Weingärtner, około r. 1609. N.",On dear God [alone I rely],Auf meinen lieben Gott,German,certain,Trinity 21,Auf meinen lieben Gott,,,Weingärtner's
+618,Niedz. XXI po Trójcy św.,Epistle,419,693,369,"Powstań, chrześcijański człowiecze","Angelus, u. 1624, † 1677","Arise, Christian man",,,,Trinity 21,,,,
+619,Niedz. XXI po Trójcy św.,Epistle,423,693,373,"Walczcie mężnie, gdyż nas wzywa","J. J. Winkler, u. 1670, † 1722. N.","Fight bravely, for [God's grace] calls us","Ringe recht, wenn Gottes Gnade",German,certain,Trinity 21,,WELS12 416,Strive Aright When God Doth Call Thee,Winkler's: 'gdyż nas wzywa Łaska Boża' is its 'wenn Gottes Gnade dich nun ziehet'
+620,Niedz. XXI po Trójcy św.,Epistle,274,693,239,Grodem mocnym jest Bóg wieczny,"Luter, u. 1483, † 1546. N.",A mighty fortress is the eternal God,Ein feste Burg ist unser Gott,German,certain,Trinity 21,Ein feste Burg ist unser Gott,,,Luther's
+621,Niedz. XXI po Trójcy św.,Epistle,267,693,235,"Ach Boże, racz spojrzeć z nieba","Luter, u. 1483, † 1546","Ah God, deign to look down from heaven","Ach Gott, vom Himmel sieh darein",German,certain,Trinity 21,"Ach Gott, vom Himmel sieh darein",,,Luther's
+622,Niedz. XXI po Trójcy św.,Epistle,269,693,236,"Chryste, obrońco zboru krzyżowego","M. A. Löwenstern, u. 1594, † 1648. N.","Christ, defender of the church under the cross","Christe, du Beistand deiner Kreuzgemeine",German,certain,Trinity 21,,LSB 659,Lord of Our Life,"Löwenstern's: 'Śpiesz się na pomoc' is its 'eile, mit Hilf und Rettung uns erscheine'"
+623,Niedz. XXII po Trójcy św.,Gospel,362,693,314,Oj błogosławiony,"Jerzy Trzanowski, u. 1591, † 1637. Cz.",O blessed [is he],,,,Trinity 22,,,,
+624,Niedz. XXII po Trójcy św.,Gospel,473,693,420,"Wszystkim, co nie odpuszczają",N.,All who do not forgive,,,,Trinity 22,,,,
+625,Niedz. XXII po Trójcy św.,Gospel,468,693,416,"Nie ofiary, nie dary","Jan Rothen, u. 1805. N.","Not sacrifices, not gifts",,,,Trinity 22,,,,
+626,Niedz. XXII po Trójcy św.,Gospel,763,693,646,Gdy ten przyjdzie przesrogi dzień,Cz.,When that most dreadful day comes,,,,Trinity 22,,,,
+627,Niedz. XXII po Trójcy św.,Gospel,358,693,310,"Znamy, Ojcze w wysokości",Staropolska,"We know, Father on high",,,,Trinity 22,,,,
+628,Niedz. XXII po Trójcy św.,Epistle,32,693,37,Za wszystkimi ludźmi w świecie,Cz.,For all people in the world,,,,Trinity 22,,,,
+629,Niedz. XXII po Trójcy św.,Epistle,28,693,33,"Panie Boże, zmiłuj się",Cz.,"Lord God, have mercy",,,,Trinity 22,,,,
+630,Niedz. XXII po Trójcy św.,Epistle,298,693,260,"Słowo twe jest rosą, Panie","K. B. Garve, u. 1763, † 1841","Your word is dew, Lord",,,,Trinity 22,,,,
+631,Niedz. XXII po Trójcy św.,Epistle,59,693,53,Chwalcie Stworzyciela swego,"Sam. Tomaszek, z wieku 19. Cz.",Praise your Creator,,,,Trinity 22,,,,
+632,Niedz. XXII po Trójcy św.,Epistle,55,693,49,"Boże, przed którego twarzą","I. C. Zimmermann, u. 1702, † 1783. N.","God, before whose face",,,,Trinity 22,,,,
+633,Niedz. XXIII po Trójcy św.,Gospel,583,693,503,Królu wysokiego nieba,Staropolska.,King of high heaven,,,,Trinity 23,,,,
+634,Niedz. XXIII po Trójcy św.,Gospel,463,693,411,"Któryś sam jest prawdą, Chryste","Garve, u. 1763, † 1841. N.","You who are the truth itself, Christ",,,,Trinity 23,,,,
+635,Niedz. XXIII po Trójcy św.,Gospel,373,693,324,O błogosławiony człowiek,Cz.,O blessed man,,,,Trinity 23,,,,
+636,Niedz. XXIII po Trójcy św.,Gospel,435,693,385,We dnie i w nocy Bóg nad nami czuje,Oryg.,By day and night God watches over us,,,,Trinity 23,,,,
+637,Niedz. XXIII po Trójcy św.,Gospel,412,693,363,Mój Boże i Ojcze,Or.,My God and Father,,,,Trinity 23,,,,
+638,Niedz. XXIII po Trójcy św.,Epistle,352,693,306,"Wszyscy ludzie, którzy śpicie",Wilhelm Latobor. Cz.,All you people who sleep,,,,Trinity 23,,,,
+639,Niedz. XXIII po Trójcy św.,Epistle,349,693,303,"Serce czyste stwórz mi, Panie","Ludmiła Elżb., hrabina Schwarzburg-Rudolstadzka, u. 1640, † 1672. N.","Create in me a clean heart, Lord",,,,Trinity 23,,,,
+640,Niedz. XXIII po Trójcy św.,Epistle,39,693,41,"Wszyscy, którzy po ziemi chodzicie","Jan Kochanowski, u. 1530, † 1584",All you who walk upon the earth,,,,Trinity 23,,,,
+641,Niedz. XXIII po Trójcy św.,Epistle,679,693,577,"Ach jak biedny, ach jak marny","Michał Frank, u. 1609, † 1667. N.","Ah, how poor, ah, how vain","Ach wie flüchtig, ach wie nichtig",German,certain,Trinity 23,,,,Franck's: 'Jako mgła się prędko składa' is its 'wie ein Nebel bald entstehet'
+642,Niedz. XXIII po Trójcy św.,Epistle,684,693,582,Jak prędko czas życia znika,"Joach. Neander, u. 1610, † 1680. N.",How quickly the time of life vanishes,Wie fleucht dahin der Menschen Zeit,German,certain,Trinity 23,,,,Neander's: 'Wieczność do nas się pomyka' is its 'wie eilet man zur Ewigkeit'; the note's 1610 is for 1650
+643,Niedz. XXIV po Trójcy św.,Gospel,496,693,441,Oczy moje na Pana,"Krzysztof Brauer, u. 1674. Or.",My eyes [look] to the Lord,,,,Trinity 24,,,,
+644,Niedz. XXIV po Trójcy św.,Gospel,82,693,73,"Bóg opatrzy, synu drogi",Cz.,"God will provide, dear son",,,,Trinity 24,,,,
+645,Niedz. XXIV po Trójcy św.,Gospel,63,693,56,O wszechmocny mój Panie,Oryg. dawny.,O my almighty Lord,,,,Trinity 24,,,,
+646,Niedz. XXIV po Trójcy św.,Gospel,89,693,80,"Tobie, nieśmiertelny Panie","Jan Kochanowski, u. 1530, † 1584","To you, immortal Lord",,,,Trinity 24,,,,
+647,Niedz. XXIV po Trójcy św.,Gospel,269,693,236,"Chryste, obrońco zboru krzyżowego","M. A. Löwenstern, u. 1594, † 1648. N.","Christ, defender of the church under the cross","Christe, du Beistand deiner Kreuzgemeine",German,certain,Trinity 24,,LSB 659,Lord of Our Life,"Löwenstern's: 'Śpiesz się na pomoc' is its 'eile, mit Hilf und Rettung uns erscheine'"
+648,Niedz. XXIV po Trójcy św.,Epistle,391,693,341,"Nie puszczę cię, Jezu mój","Chr. Keymann, u. 1607, † 1662. N.","I will not let you go, my Jesus",Meinen Jesum lass ich nicht,German,certain,Trinity 24,,TLH 365,"Jesus, I Will Never Leave",Keymann's
+649,Niedz. XXIV po Trójcy św.,Epistle,404,693,353,"Drogą wązką, drogą trudną",Oryg.,"By a narrow way, a hard way",,,,Trinity 24,,,,
+650,Niedz. XXIV po Trójcy św.,Epistle,422,693,371,"Usłysz prośby moje I przyjmij je, mój Panie",N.,"Hear my prayers and accept them, my Lord",,,,Trinity 24,,,,
+651,Niedz. XXIV po Trójcy św.,Epistle,407,693,356,"Jezu, słońce żywota","L. A. Gotter, u. 1661, † 1735. N.","Jesus, sun of life",,,,Trinity 24,,,,
+652,Niedz. XXIV po Trójcy św.,Epistle,302,693,263,"Boże, który mię miłujesz",N.,"God, who love me",,,,Trinity 24,,,,
+653,Niedz. XXV po Trójcy św.,Gospel,299,693,261,Słowo twe nauką prawą,N.,"Your word, the true teaching",,,,Trinity 25,,,,
+654,Niedz. XXV po Trójcy św.,Gospel,481,693,427,Dla czego się tak smucisz,"Jan Heermann, u. 1585, † 1647. N.",Why are you so sad,Was willst du dich betrüben,German,certain,Trinity 25,,KELG 378,"My Soul, Why Such Affliction",Heermann's
+655,Niedz. XXV po Trójcy św.,Gospel,489,693,434,Kto tak na Bogu swym spolega,"Jerzy Neumark, u. 1621, † 1681. N.",Whoever so relies on his God,Wer nur den lieben Gott lässt walten,German,certain,Trinity 25,,LSB 750,If Thou but Trust in God to Guide Thee,Neumark's
+656,Niedz. XXV po Trójcy św.,Gospel,26,693,32,"O mój Jezusie, coś mocnym Panem",Cz.,"O my Jesus, who are the mighty Lord",,,,Trinity 25,,,,
+657,Niedz. XXV po Trójcy św.,Gospel,509,693,451,"Wszyscy, co składają",Cz.,All who place [their trust in the Lord],,,,Trinity 25,,,,
+658,Niedz. XXV po Trójcy św.,Epistle,680,693,578,Ach kiedyżto śmierć ma przyjdzie?,"Kasp. Neumann, u. 1648, † 1715. N.","Ah, when will my death come?","Liebster Gott, wenn werd ich sterben",German,probable,Trinity 25,,WELS12 668,"Lieber Gott, Wann Werd Ich Sterben?","Caspar Neumann's: 'Boże mój, czas uchodzi' is its 'meine Zeit läuft immer hin'"
+659,Niedz. XXV po Trójcy św.,Epistle,691,693,588,"O Boże, racz się zmiłować","Wojciech Henczel, u. 1631, † 1686. Or.","O God, deign to have mercy",,,,Trinity 25,,,,
+660,Niedz. XXV po Trójcy św.,Epistle,694,693,591,O przecudnie piękny świecie,"Jan Frank, u. 1618, † 1677. N.",O wondrously beautiful world,"Du, o schönes Weltgebäude",German,certain,Trinity 25,,,,"Johann Franck's: 'Podobaj się komu chcesz' is its 'magst gefallen, wem du willst'"
+661,Niedz. XXV po Trójcy św.,Epistle,769,693,650,"Wieczności, zacna myśli","Jan E. Schmidt, u. 1669, † 1745. N.","Eternity, noble thought",,,,Trinity 25,,,,
+662,Niedz. XXV po Trójcy św.,Epistle,766,693,648,O jakeście wy błogosławieni,"Sym. Dach, u. 1605, † 1659. N.","Oh, how blessed you are","O wie selig seid ihr doch, ihr Frommen",German,certain,Trinity 25,,LSB 679,"Oh, How Blest Are They",Dach's: 'Coście przez śmierć w niebo przeniesieni' is its 'die ihr durch den Tod zu Gott gekommen'
+663,Niedz. XXVI po Trójcy św.,Gospel,686,693,583,"Jezu, jedyna żądości!",Or. dawny.,"Jesus, my only desire!",,,,Trinity 26,,,,
+664,Niedz. XXVI po Trójcy św.,Gospel,688,693,585,"Kto wie, jak blisko me skonanie","Emilja Julianna, hrabina z Schwarzburg-Rudolstadtu, u. 1637, † 1706. N.",Who knows how near my death is,"Wer weiß, wie nahe mir mein Ende",German,certain,Trinity 26,,,,"Ämilie Juliane's; the index's row for it is not used, since it takes its title from LSB 598, 'Once in the Blest Baptismal Waters'"
+665,Niedz. XXVI po Trójcy św.,Gospel,696,693,593,"Panie, jak chcesz, niech się dzieje","Kasp. Bienemann, u. 1540, † 1591. N.","Lord, as you will, let it be done","Herr, wie du willst, so schick's mit mir",German,certain,Trinity 26,,TLH 406,"Lord, as Thou Wilt, Deal Thou with Me",Bienemann's
+666,Niedz. XXVI po Trójcy św.,Gospel,765,693,647,"Królu królów, mój Chryste","Angelus, u. 1624, † 1677. N.","King of kings, my Christ",,,,Trinity 26,,,,
+667,Niedz. XXVI po Trójcy św.,Gospel,767,693,648,O jakże niewysłowione,Podług Schmolka. N.,"Oh, how inexpressible [is the happiness]",,,,Trinity 26,,,,
+668,Niedz. XXVI po Trójcy św.,Epistle,277,693,242,Mówią ludzie nierozumni,"Luter, u. 1483, † 1546. N.",Foolish people say,Es spricht der Unweisen Mund wohl,German,certain,Trinity 26,Es spricht der Unweisen Mund wohl,,,Luther's Psalm 14: 'Że prawego Boga znają' is its 'den rechten Gott wir meinen'; the note gives it to Luther
+669,Niedz. XXVI po Trójcy św.,Epistle,280,693,244,"O nie zwątp, stadeczko małe","Fabricius, u. 1593, † 1654. N.","O do not despair, little flock","Verzage nicht, du Häuflein klein",German,certain,Trinity 26,,LSB 666,"O Little Flock, Fear Not the Foe","ascribed to Fabricius, as the note says"
+670,Niedz. XXVI po Trójcy św.,Epistle,281,693,245,Panie wielkiej mocy wiecznie,Cz.,Lord of great might eternally,,,,Trinity 26,,,,
+671,Niedz. XXVI po Trójcy św.,Epistle,348,693,302,"Przebudźmyż się, chrześcijanie",Oryg.,"Let us awake, Christians",,,,Trinity 26,,,,
+672,Niedz. XXVI po Trójcy św.,Epistle,341,693,296,Ludzie czasu ostatniego,Staropolska,People of the last times,,,,Trinity 26,,,,
+673,Niedz. XXVII po Trójcy św.,Gospel,335,693,292,Ach słodkich słów dla ludzi grzesznych,"Benj. Schmolck, u. 1672, † 1737","Ah, what sweet words for sinful men",,,,Trinity 27,,,,
+674,Niedz. XXVII po Trójcy św.,Gospel,333,693,290,Ach mój Jezu! serce moje,L. A. Gotter,"Ah my Jesus, my heart",,,,Trinity 27,,,,
+675,Niedz. XXVII po Trójcy św.,Gospel,25,693,32,O który mieszkasz na wysokiem niebie,"Jan Kochanowski, u. 1530, † 1584",O you who dwell in high heaven,,,,Trinity 27,,,,
+676,Niedz. XXVII po Trójcy św.,Gospel,392,693,342,O Jezusie! zbaw mą duszę,Oryg.,"O Jesus, save my soul",,,,Trinity 27,,,,
+677,Niedz. XXVII po Trójcy św.,Gospel,404,693,353,"Drogą wązką, drogą trudną",Oryg.,"By a narrow way, a hard way",,,,Trinity 27,,,,
+678,Niedz. XXVII po Trójcy św.,Epistle,30,693,35,"Wspomnij na mnie, Panie","Wilh. Biarowski, u. 1814. N.","Remember me, Lord",,,,Trinity 27,,,,
+679,Niedz. XXVII po Trójcy św.,Epistle,56,693,50,"Boże, sprawiedliwy Boże",Oryg.,"God, righteous God",,,,Trinity 27,,,,
+680,Niedz. XXVII po Trójcy św.,Epistle,338,693,294,Dokądże uciec mam,"Jan Heermann, u. 1585, † 1647. N.",Where shall I flee,Wo soll ich fliehen hin,German,certain,Trinity 27,,SSB03 190,"Oh, Whither Shall I Flee",Heermann's: 'Gdy ciężar grzechów sam Dźwigać muszę' is its 'weil ich beschweret bin mit viel und großen Sünden'; the note gives it to Heermann
+681,Niedz. XXVII po Trójcy św.,Epistle,764,693,647,"Idzie, idzie Bóg prawdziwy",Staropolska.,"He comes, the true God comes",,,,Trinity 27,,,,
+682,Niedz. XXVII po Trójcy św.,Epistle,403,693,352,"Daj mi, Boże, pamiętać",Oryg.,"Grant me, God, to remember",,,,Trinity 27,,,,
+683,Dzień św. Piotra i Pawła.,Gospel,278,693,243,Na apostołów wspomnijmy,Staropolska,Let us remember the apostles,,,,St Peter and St Paul (29 June),,,,
+684,Dzień św. Piotra i Pawła.,Gospel,282,693,246,"Pasterzu niebieski, Jezusie Chryste",Staropolska,"Heavenly Shepherd, Jesus Christ",,,,St Peter and St Paul (29 June),,,,
+685,Dzień św. Piotra i Pawła.,Gospel,383,693,334,Jak pięknie świeci jutrzenka,"Fil. Nikolai, u. 1556, † 1608. N.",How beautifully the morning star shines,Wie schön leuchtet der Morgenstern,German,certain,St Peter and St Paul (29 June),Wie schön leuchtet der Morgenstern,,,Nicolai's
+686,Dzień św. Piotra i Pawła.,Gospel,368,693,320,"Wiem dobrze, w kogo uwierzyłem",Or.,I know well in whom I have believed,,,,St Peter and St Paul (29 June),,,,
+687,Dzień św. Piotra i Pawła.,Gospel,365,693,317,"Synu Boży, Jezu Chryste","Denicke, u. 1603","Son of God, Jesus Christ",,,,St Peter and St Paul (29 June),,,,
+688,Dzień św. Piotra i Pawła.,Epistle,281,693,245,Panie wielkiej mocy wiecznie,Cz.,Lord of great might eternally,,,,St Peter and St Paul (29 June),,,,
+689,Dzień św. Piotra i Pawła.,Epistle,284,693,248,Przeciwnicy krzyża twego,"Münter, u. 1735",The enemies of your cross,,,,St Peter and St Paul (29 June),,,,
+690,Dzień św. Piotra i Pawła.,Epistle,82,693,73,"Bóg opatrzy, synu drogi",Cz.,"God will provide, dear son",,,,St Peter and St Paul (29 June),,,,
+691,Dzień św. Piotra i Pawła.,Epistle,90,693,81,Tyśto godzien czci i sławy,"Ch. F. Gellert, u. 1715, † 1769. N.",You are worthy of honour and glory,,,,St Peter and St Paul (29 June),,,,
+692,Dzień św. Piotra i Pawła.,Epistle,487,693,432,"Im większy krzyż, tem bliższe niebo",N.,"The greater the cross, the nearer heaven",,,,St Peter and St Paul (29 June),,,,
+693,Święto reformacji.,Gospel,271,693,237,"Dzięka ci, Boże",Cz.,"Thanks to you, God",,,,Reformation (31 Oct),,,,
+694,Święto reformacji.,Gospel,274,693,239,Grodem mocnym jest Bóg wieczny,"Luter, u. 1483, † 1546. N.",A mighty fortress is the eternal God,Ein feste Burg ist unser Gott,German,certain,Reformation (31 Oct),Ein feste Burg ist unser Gott,,,Luther's
+695,Święto reformacji.,Gospel,289,693,252,Z ochotnem sercem ciebie,"Zofja Oleśnicka, około r. 1506.",With a willing heart [we praise] you,,,,Reformation (31 Oct),,,,
+696,Święto reformacji.,Gospel,293,693,255,Już po wszystkim świecie,Staropolska,Now throughout the whole world,,,,Reformation (31 Oct),,,,
+697,Święto reformacji.,Gospel,296,693,258,Pan Bóg teraz z swej miłości,Staropolska,"The Lord God now, of his love",,,,Reformation (31 Oct),,,,
+698,Święto reformacji.,Epistle,272,693,238,"Dzierż nas, Panie, przy swem słowie","Zwrotka 1—3 od Lutra, 4 od Jonasa","Keep us, Lord, by your word","Erhalt uns, Herr, bei deinem Wort",German,certain,Reformation (31 Oct),"Erhalt uns, Herr, bei deinem Wort",,,"Luther's and Jonas's, as the note says"
+699,Święto reformacji.,Epistle,286,693,249,Tobie cześć wzdawamy,Oryg. dawny,To you we give honour,,,,Reformation (31 Oct),,,,
+700,Święto reformacji.,Epistle,287,693,250,"Uspokój się, o Syonie",Cz.,"Be at peace, O Zion",,,,Reformation (31 Oct),,,,
+701,Święto reformacji.,Epistle,295,693,257,O wszechmogący Panie,Staropolska,O almighty Lord,,,,Reformation (31 Oct),,,,
+702,Święto reformacji.,Epistle,301,693,262,Zachowaj nas przy swem słowie,Cz.,Keep us by your word,,,,Reformation (31 Oct),,,,
+703,Święto żniwowe.,Gospel,598,693,515,"Chwalmyż Boga, o chrześcijanie","Jerzy Trzanowski, u. 1591, † 1637. Cz.","Let us praise God, O Christians",,,,Thanksgiving,,,,
+704,Święto żniwowe.,Gospel,603,693,520,"Wszystko dobre, co Bóg czyni! Tak myślą dzieci Boże","Benj. Schmolk, u. 1672, † 1737. N.",All is good that God does! So think the children of God,"Was Gott tut, das ist wohlgetan, so denken Gottes Kinder",German,certain,Thanksgiving,,TLH 571,What Our Father Does Is Well,"Schmolck's hymn for the harvest, not Rodigast's (no. 511): 'Tak myślą dzieci Boże' is its 'so denken Gottes Kinder'"
+705,Święto żniwowe.,Gospel,84,693,75,Ja sercem i usty śpiewam,"Paweł Gerhardt, u. 1606, † 1676. N.",I sing with heart and mouth,Ich singe dir mit Herz und Mund,German,certain,Thanksgiving,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",Gerhardt's
+706,Święto żniwowe.,Gospel,600,693,517,"O Boże, który wszystko dawasz","Kasp. Neumann, u. 1648, † 1715. N.","O God, who give everything",,,,Thanksgiving,,,,
+707,Święto żniwowe.,Gospel,424,693,373,Cokolwiek mam dobrego,"Gellert, u. 1715, † 1769. N.",Whatever good I have,,,,Thanksgiving,,,,
+708,Święto żniwowe.,Epistle,602,693,519,"Tyś, o Boże, żniwo hojne",Or.,"You, O God, [have given us] a rich harvest",,,,Thanksgiving,,,,
+709,Święto żniwowe.,Epistle,604,693,521,Boże! moc twa opatruje,"B. Münter, u. 1735, † 1793. N.","God, your power provides for",,,,Thanksgiving,,,,
+710,Święto żniwowe.,Epistle,14,693,24,"Czego chcesz po nas, Panie","Jan Kochanowski, u. 1530, † 1584.","What do you want of us, Lord",,,,Thanksgiving,,,,
+711,Święto żniwowe.,Epistle,88,693,79,Szczęście nie zależy na tem,Około r. 1676. N.,Happiness does not depend on this,,,,Thanksgiving,,,,
+712,Święto żniwowe.,Epistle,23,693,30,Nuż Bogu dziękujmy,"Marcin Rinckart, u. 1586, † 1649. N.",Now let us thank God,Nun danket alle Gott,German,certain,Thanksgiving,,LSB 895,Now Thank We All Our God,Rinckart's
+713,Dzień pokutny.,Gospel,28,693,33,"Panie Boże, zmiłuj się",Cz.,"Lord God, have mercy",,,,Day of Repentance (Bußtag),,,,
+714,Dzień pokutny.,Gospel,341,693,296,Ludzie czasu ostatniego,Staropolska,People of the last times,,,,Day of Repentance (Bußtag),,,,
+715,Dzień pokutny.,Gospel,347,693,301,"Powstań, powstań z nieprawości",Cz.,"Arise, arise from iniquity",,,,Day of Repentance (Bußtag),,,,
+716,Dzień pokutny.,Gospel,340,693,295,"Jakem żywy, tak Bóg twierdzi",Jan Heermann,"As I live, so God declares","So wahr ich lebe, spricht dein Gott",German,certain,Day of Repentance (Bußtag),,SSB03 307,"Yea, as I Live, Thy Maker Saith",Heermann's
+717,Dzień pokutny.,Gospel,354,693,308,"Żal mi, żem kiedy zgrzeszył","Jan Amos Komeński, u. 1592, † 1671",I am sorry that I ever sinned,,,,Day of Repentance (Bußtag),,,,
+718,Dzień pokutny.,Epistle,339,693,295,Ja człowiek grzeszny i ubogi,"Chr. Titius, u. 1641, † 1703","I, a sinful and poor man","Ich armer Mensch, ich armer Sünder",German,certain,Day of Repentance (Bußtag),,KELG 218,A Wretched Man and Wretched Debtor,Titius's
+719,Dzień pokutny.,Epistle,352,693,306,"Wszyscy ludzie, którzy śpicie",Wilhelm Latobor. Cz.,All you people who sleep,,,,Day of Repentance (Bußtag),,,,
+720,Dzień pokutny.,Epistle,332,693,289,Ach mój Boże,"Rutilius, u. 1550, † 1618. N.",Ah my God,Ach Gott und Herr,German,certain,Day of Repentance (Bußtag),Ach Gott und Herr,,,"Rutilius's, in its metre"
+721,Dzień pokutny.,Epistle,349,693,303,"Serce czyste stwórz mi, Panie","Ludmiła Elżb., hrabina Schwarzburg-Rudolstadzka, u. 1640, † 1672. N.","Create in me a clean heart, Lord",,,,Day of Repentance (Bußtag),,,,
+722,Dzień pokutny.,Epistle,357,693,310,Zmiłuj się i zlituj się,Cz.,Have mercy and pity,,,,Day of Repentance (Bußtag),,,,

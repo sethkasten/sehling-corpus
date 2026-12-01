@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Fold into hymns.db the hymns that nineteenth-century Scandinavian hymnals give for the Sundays and
-holy days, as transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
+"""Fold into hymns.db the hymns that nineteenth-century Scandinavian hymnals, and a Polish Lutheran
+hymnal of Cieszyn Silesia, give for the Sundays and holy days, as transcribed in the CSVs of LISTS. Run
+it after merge_ingemann.py.
 
 - The Icelandic hymnal of 1886, "Sálmabók til kirkju- og heimasöngs" (sixth printing, Reykjavík:
   Prestaekknasjóðurinn, 1899; "Hymnal Index/Hymnal PDFs for hotd/Sálmabók til kirkju- og heimasöngs
@@ -18,6 +19,12 @@ holy days, as transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   of the High Mass after the Creed (its order of service: "8. Høimessesalme") was taken. The hymns it
   only names there, by first line and number, are not loaded; a hymn on a page missing from the scan
   takes its first line from the book's register, and one whose section the scan cannot show is left out.
+- Jerzy Heczko's "Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich" (Cieszyn, 1865; the sixteenth
+  edition, [1914?], "Heczko 1865 (1914 reprint).pdf"): its table "Wybór pieśni na niedzielę i święta
+  podług ewangelij i lekcyj" (PDF pp. 691-693), five hymns, by number, for the Gospel and five for the
+  Epistle ("lekcja") of each Sunday and holy day; the first lines are the hymns' own, read in the body
+  of the book, and its notes (author; "N." German, "Cz." Czech, "Or." Polish) are kept as printed, the
+  birth year always "u." (the book prints "u." or "ur.").
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -40,6 +47,8 @@ LISTS = [
     ('Icelandic hymnal (1886)', 'Salmabok_1886_Holy_Day_Hymns.csv', 'its table of hymns for the holy days', set()),
     ('Psalmebog for Kirke og Hjem (1905)', 'PfKoH_1905_Sunday_Hymns.csv', 'its table of hymns for the Sundays', set()),
     ('Landstad, Kirkesalmebog (1903)', 'Landstad_1903_High_Mass_Hymns.csv', 'its hymns for the High Mass', set()),
+    ('Heczko, Kancjonał (1914)', 'Heczko_1914_Sunday_Hymns.csv', 'its hymns for the Gospels and Epistles',
+     {'Day of Repentance (Bußtag)'}),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
@@ -49,6 +58,7 @@ def entries(path):
 
 def source(witness, via, e):
     series = f'series {e["series"]}, ' if e.get('series') else ''
+    series += f'{e["reading"]}, ' if e.get('reading') else ''
     page = f'PDF p. {e["pdf_page"]}' if e['pdf_page'] else 'page missing from the scan'
     return f'{witness} (via {via}; item {e["seq"]}, {series}no. {e["number"]}, {page})'
 

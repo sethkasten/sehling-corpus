@@ -25,7 +25,7 @@ BOOK = os.path.join(HERE, '..', 'LITURGICAL_AND_ECCLESIASTICAL_LIFE.md')
 # the witnesses of 1800 onward, which the table leaves out (§8.A.1)
 MODERN = {
  'Augustana Service Book and Hymnal, Supplement (2022)', 'Church of Ingria calendar (2025-26)',
- 'Eckardt, The Lutheran Propers', 'Elberfeld hymnal (1898)', 'Gehrke',
+ 'Eckardt, The Lutheran Propers', 'Elberfeld hymnal (1898)', 'Gehrke', 'Heczko, Kancjonał (1914)',
  'Hymn of the Week (SBH, 1965)', 'Icelandic hymnal (1886)', 'Ingemann, Høimesse-Psalmer (1825)', 'Judisch',
  'Krusemark, Even Year', 'Krusemark, Every Year', 'Krusemark, Odd Year', 'Krusemark, Year A',
  'Krusemark, Year B', 'Krusemark, Year C', 'LCMS Synod selections (2016-17)',
