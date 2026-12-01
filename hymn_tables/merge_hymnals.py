@@ -12,6 +12,12 @@ holy days, as transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   its table "Psalmer til Søn- og Helligdags-Evangeliernes første (I.) og anden (II.) Tekstrække" (PDF
   pp. 721-736), the hymns named for each Sunday and holy day under each of the Danish church's two
   series of Gospels; the further numbers each series gives bare, without a first line, are not loaded.
+- Landstad's "Kirkesalmebog" (1869-70; the Minneapolis printing of 1903, "Landstads Kirkesalmebog
+  1903.pdf"): the hymns it prints for each Sunday and holy day under "Til Høimesse" ("Til Ottesang og
+  Høimesse" on Christmas Day, Easter Day, the general day of prayer and Pentecost), from which the hymn
+  of the High Mass after the Creed (its order of service: "8. Høimessesalme") was taken. The hymns it
+  only names there, by first line and number, are not loaded; a hymn on a page missing from the scan
+  takes its first line from the book's register, and one whose section the scan cannot show is left out.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -33,6 +39,7 @@ from merge_sources import provenance
 LISTS = [
     ('Icelandic hymnal (1886)', 'Salmabok_1886_Holy_Day_Hymns.csv', 'its table of hymns for the holy days', set()),
     ('Psalmebog for Kirke og Hjem (1905)', 'PfKoH_1905_Sunday_Hymns.csv', 'its table of hymns for the Sundays', set()),
+    ('Landstad, Kirkesalmebog (1903)', 'Landstad_1903_High_Mass_Hymns.csv', 'its hymns for the High Mass', set()),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
@@ -42,7 +49,8 @@ def entries(path):
 
 def source(witness, via, e):
     series = f'series {e["series"]}, ' if e.get('series') else ''
-    return f'{witness} (via {via}; item {e["seq"]}, {series}no. {e["number"]}, PDF p. {e["pdf_page"]})'
+    page = f'PDF p. {e["pdf_page"]}' if e['pdf_page'] else 'page missing from the scan'
+    return f'{witness} (via {via}; item {e["seq"]}, {series}no. {e["number"]}, {page})'
 
 _BY_SOURCE = {}
 def _entry(src):

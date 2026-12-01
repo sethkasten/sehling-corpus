@@ -268,7 +268,9 @@ def main():
         ('Icelandic hymnal (1886): the hymns on the Gospels (and Epistles) of the holy days that the Icelandic hymnal of '
          '1886 (Sálmabók til kirkju- og heimasöngs, sixth printing, 1899) lists in its table "Tilvísun til sálma", two or '
          'three for each day, one witness. Psalmebog for Kirke og Hjem (1905): the hymns that the Danish hymnal names for '
-         'each Sunday and holy day under each of the two series of Gospels, one witness. Their rows give the first lines, '
+         'each Sunday and holy day under each of the two series of Gospels, one witness. Landstad, Kirkesalmebog (1903): '
+         'the hymns that Landstad\'s hymnal (1869-70; the Minneapolis printing of 1903) prints for each Sunday and holy day '
+         'under "Til Høimesse", one witness. Their rows give the first lines, '
          'with a literal English gloss; a hymn is named by the lexicon, else by the index\'s row for its original, else by '
          'the original\'s title, where the text shows it certainly or probably, else by its own first line. Modern '
          'witnesses.', BODY),
