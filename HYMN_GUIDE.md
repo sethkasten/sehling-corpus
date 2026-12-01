@@ -89,7 +89,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **8,648 prescriptions** from **80 witnesses**, 77 of them Lutheran and three the
+The database holds **8,968 prescriptions** from **82 witnesses**, 77 of them Lutheran and five the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -97,7 +97,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 7,821 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 8,141 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -210,6 +210,8 @@ The hymnals and compilations below are Lutheran too.
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
 | Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
+| *A Selection of Psalms and Hymns for every Sunday and principal festival*, Diocese of Quebec (Toronto, 1834), its general index | 64 | 1 | **Anglican.** The hymn its index gives each Sunday and festival beside three psalms, by number |
+| *The New Mitre Hymnal* (1875), its arrangement of hymns for every Sunday | 256 | 1 | **Anglican.** Four or more hymns for each Sunday and holy day, by number |
 | *The English Hymnal* (1906), its hymns arranged for Sundays and holy days | 61 | 1 | **Anglican.** The first hymn of the Holy Communion of each day, sung before the Gospel, by number |
 
 #### Krusemark, and why only part of it is here
@@ -1583,6 +1585,19 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   (morning, evening, the sacraments, ember weeks, harvest) are not loaded. St Mark, St Barnabas and St Luke
   are new to the database (`St Mark (25 April)`, `St Barnabas (11 June)`, `St Luke (18 Oct)`); St Peter's
   day is `St Peter and St Paul (29 June)`.
+- ***A Selection of Psalms and Hymns for every Sunday and principal festival throughout the year***, for
+  the congregations of the Diocese of Quebec (Toronto, 1834; the Internet Archive's copy): its "General
+  Index" (pp. 211–218, read from the page images) gives each Sunday and festival three psalms of the New
+  Version and one hymn, three on Christmas Day and two at Easter and Whitsun; the hymns are loaded, 57
+  hymns, 64 rows on 60 days (`Quebec_1834_Psalms_and_Hymns.csv`), the psalms not. The "2d Sunday (also
+  Circumcision)" is loaded on `Christmas 2` and `New Year (Circumcision)`. Its revision for the dioceses of
+  Quebec and Toronto, *A Selection of Psalms, Hymns and Anthems* (1842; cihm_42387), gives every day the
+  same hymn, by the same number, and is not a witness of its own.
+- ***The New Mitre Hymnal*** (1875): "An arrangement of hymns for every Sunday throughout the year,
+  exclusive of morning, evening, and sacramental hymns" (p. viii), four or more hymns to a day, of which the
+  first two are those the book prints for that Sunday ("the plan of adapting two hymns to each Sunday"):
+  152 hymns, 256 rows on 57 days (`New_Mitre_Hymnal_1875.csv`). The table and the book's index of first
+  lines were read from the page images, since the text layer of this book with music is unusable.
 - ***The English Hymnal*** (1906): its table "Hymns arranged for Sundays and Holy Days" (book pp. 913–923;
   the indexes on IMSLP) gives each day hymns for Mattins, the Holy Communion, Evensong and the procession.
   Of the Holy Communion's, sung "(1) before the Gospel; (2) at the Offertory; (3) at the Communion; (4)

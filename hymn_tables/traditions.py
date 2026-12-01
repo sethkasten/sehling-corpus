@@ -15,6 +15,8 @@ import os, sqlite3
 NOT_LUTHERAN = {
     'Heber, Hymns for the Weekly Church Service (1827)': 'Anglican',
     'Wordsworth, The Holy Year (1864)': 'Anglican',
+    'Quebec, Psalms and Hymns (1834)': 'Anglican',
+    'New Mitre Hymnal (1875)': 'Anglican',
     'English Hymnal (1906)': 'Anglican',
 }
 
