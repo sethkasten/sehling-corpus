@@ -6,8 +6,9 @@ from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bridge
-import merge_elberfeld, merge_finnish, merge_ingria, merge_krusemark, merge_lbw, merge_sbh, merge_slovak
-import merge_tasbh, merge_te_laudamus, merge_zavorka
+import merge_elberfeld, merge_finnish, merge_hymnals, merge_ingemann, merge_ingria, merge_krusemark, merge_latvia
+import merge_lbw
+import merge_sbh, merge_slovak, merge_tasbh, merge_te_laudamus, merge_zavorka
 from resolve import by_occasion
 from editorial import EDITORIAL
 
@@ -68,7 +69,10 @@ def load():
         # unnamed keeps its Finnish or Czech title. The Elberfeld hymnal's rows are named by the
         # lexicon, else by the index's title for the hymn's row, else by the German first line; the
         # Ingrian calendar's the same way, else by the original's title, else by the Russian first line;
-        # Závorka's Rubryka's by the lexicon, else by the original's title, else by the Czech title
+        # the Latvian Proprium's the same way, else by the Latvian first line; Závorka's Rubryka's by the
+        # lexicon, else by the original's title, else by the Czech title; Ingemann's hymns, none of
+        # which the lexicon has, by their Danish first lines; the nineteenth-century Scandinavian
+        # hymnals' as the Latvian Proprium's, else by their own first lines
         by_number, name = False, None
         if not ident and wit in merge_finnish.WITNESSES:
             ident, by_number = merge_finnish.canonical(src), True
@@ -85,6 +89,14 @@ def load():
             if not ident: name = merge_zavorka.name(src)
         elif not ident and wit == merge_tasbh.WITNESS:
             ident, by_number = merge_tasbh.canonical(src), True
+        elif not ident and wit == merge_latvia.WITNESS:
+            ident, by_number = merge_latvia.canonical(src), True
+            if not ident: name = merge_latvia.name(src)
+        elif not ident and wit == merge_ingemann.WITNESS:
+            ident, by_number = merge_ingemann.canonical(src), True
+        elif not ident and wit in merge_hymnals.WITNESSES:
+            ident, by_number = merge_hymnals.canonical(src), True
+            if not ident: name = merge_hymnals.name(src)
         elif not ident and src.startswith(merge_te_laudamus.WITNESS + ' (via'):
             ident, by_number = merge_te_laudamus.canonical(src), True
         elif not ident and src.startswith(merge_lbw.WITNESS + ' (via'):
@@ -155,6 +167,10 @@ _ALIAS_SRC = {
  # the Cithara Sanctorum's (1674) hymn for the 1st Sunday after Trinity, cut short in Ruščin's
  # table, which Závorka's Rubryka (1602-06) gives on the same Sunday in full
  'Slušiť na to každý č.':                    'Slušíť na to každý čas',
+ # one Czech hymn in two spellings of the Slovak lists (Ruščin's table), which Heczko's Polish
+ # hymnal has too: B III-107's longer line, and the Cithara's spelling of it on Trinity 22
+ 'Odvrať ó Bože hněv svůj':                  'Odvrať ó Bože, hněv',
+ 'Probuďmež se křestiané':                   'Probuďmež se křesťané',
 }
 # keyed through the same normaliser the lookup uses, or nothing would ever match
 ALIAS = {bridge.keyify(k): v for k, v in _ALIAS_SRC.items()}
@@ -211,8 +227,8 @@ def main():
         ('Thompson: the chief hymns of four lists he transcribes in his dissertation (Antwerp 1567, Annaberg 1579, Eler 1588, '
          'Magdeburg 1632) are four witnesses. Krusemark\'s Thompson column, which tallies these lists with others, is not '
          'loaded, so they are not counted twice.', BODY),
-        ('Finnish handbooks (1614, 1629, 1694): the gradual hymns of three Finnish church handbooks, sung between the '
-         'Epistle and the Gospel, three witnesses. Their rows give the Finnish titles as printed, with a literal English '
+        ('Finnish handbooks (1614, 1629, 1669, 1694): the gradual hymns of four Finnish church handbooks, sung between '
+         'the Epistle and the Gospel, four witnesses. Their rows give the Finnish titles as printed, with a literal English '
          'gloss; a hymn is named by the German or Latin hymn it translates where the transcription judges the identity '
          'certain or probable, and otherwise by its Finnish title. The Transfiguration takes the 7th Sunday after '
          'Trinity. They are old witnesses, but Appendix 8.A of the book, a table of the German orders and hymnals, '
@@ -245,6 +261,26 @@ def main():
          'days. Its rows give the first lines as the review gives them; a hymn is identified by the number of the same '
          'text in another hymnal (TLH 95) in the Lutheran Hymn Index, or, where the index lacks it, by the lexicon. A '
          'modern witness.', BODY),
+        ('Latvian Lutheran Proprium (2006): the Sunday hymn ("Dziesma", sung before the Gospel) that the book of propers '
+         'of the Lutheran churches of Latvia and of the Latvians abroad (Riga, 2006) gives on 28 days from Advent 1 to '
+         'Trinity Sunday, one witness. Its rows give the Latvian first lines, with a literal English gloss; a hymn is named '
+         'by the lexicon, else by the index\'s row for its original, where the first line shows the original certainly or '
+         'probably, else by its Latvian first line. A modern witness.', BODY),
+        ('Ingemann, Høimesse-Psalmer (1825): B. S. Ingemann\'s cycle of hymns for the High Mass of each Sunday and holy '
+         'day of the Danish church year, 73 hymns, one witness. They are his own, none a translation, and each is named '
+         'by its Danish first line, with a literal English gloss. A modern witness.', BODY),
+        ('Icelandic hymnal (1886): the hymns on the Gospels (and Epistles) of the holy days that the Icelandic hymnal of '
+         '1886 (Sálmabók til kirkju- og heimasöngs, sixth printing, 1899) lists in its table "Tilvísun til sálma", two or '
+         'three for each day, one witness. Psalmebog for Kirke og Hjem (1905): the hymns that the Danish hymnal names for '
+         'each Sunday and holy day under each of the two series of Gospels, one witness. Landstad, Kirkesalmebog (1903): '
+         'the hymns that Landstad\'s hymnal (1869-70; the Minneapolis printing of 1903) prints for each Sunday and holy day '
+         'under "Til Høimesse", one witness. Heczko, Kancjonał (1914): the five hymns for the Gospel and five for the '
+         'Epistle of each Sunday and holy day that the Polish Lutheran hymnal of Cieszyn (1865; the sixteenth edition, '
+         '[1914?]) chooses in its table "Wybór pieśni", one witness. Their rows give the first lines, '
+         'with a literal English gloss; a hymn is named by the lexicon, else by the index\'s row for its original, else by '
+         'the original\'s title, where the text shows it certainly or probably, else by its own first line. Heczko\'s '
+         'hymns from the Czech are named by the Czech first line as the Slovak lists or Závorka\'s Rubryka print it, '
+         'where those lists have them, so that they group. Modern witnesses.', BODY),
         ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day the old witnesses leave open '
          '(Quasimodogeniti, Easter Monday, Pentecost Monday) or divide too widely to choose (Quinquagesima, where it is the '
          'hymn with the most witnesses). It is not a witness and is not counted.', BODY),

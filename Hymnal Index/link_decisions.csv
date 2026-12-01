@@ -108,7 +108,7 @@ TLHy,548,"Come, Thou Bright and Morning Star",match,TLHy has two translations of
 TLHy,548,Jesus Sun of Righteousness,match,TLHy has two translations of 'Morgenglanz der Ewigkeit' (KELG 478): 22 and 548
 TLHy,552,Stay with Us,no match,"LSB 879 is 'Stay with Us' (the master's 878 is 'Abide with Me'), fixed in master_corrections.csv"
 TLHy,574,Master of Eager Youth,match,ELH 183 lists 'Master of eager youth' and 'Shepherd of tender youth' as one hymn (Clement of Alexandria)
-TLHy,579,Once in the Blest Baptismal Waters,match,"a very loose translation, nearly a reimagining, of 'Wer weiß, wie nahe mir mein Ende' (per the project owner)"
+TLHy,579,Who Knows when Death May Overtake Me,match,"Aemilie Juliane's 'Wer weiß, wie nahe mir mein Ende' in another translation, 'Who knows how near my life's expended'; LSB 598's 'Once in the Blest Baptismal Waters', a very loose translation of it, nearly a reimagining (per the project owner), has a row of its own"
 TLHy,580,I Would Not Live Alway I Ask Not to Stay,match,same hymn; one title is the start of the other
 TLHy,608,The Clouds of Judgment Gather,no match,"a separate cento of Bernard's 'De contemptu mundi' with its own row; ELH 534 combines them, TLH and TLHy don't"
 TLHy,608,The World Is Very Evil,no match,"a separate cento of Bernard's 'De contemptu mundi' with its own row; ELH 534 combines them, TLH and TLHy don't"
@@ -338,7 +338,7 @@ ALH,136,All Mankind Fell in Adam's Fall,match,Lazarus Spengler's 'Durch Adams Fa
 ALH,222,One Thing's Needful Lord This Treasure,match,J. H. Schröder's 'Eins ist not' in another translation (tune ONE THING NEEDFUL)
 ALH,262,O Happy Home Where Thou art Loved Most Dearly,match,"Spitta's 'O selig Haus, wo man dich aufgenommen' in another translation"
 ALH,283,"Jesus, Lead Thou On",match,"Zinzendorf's 'Jesu, geh voran' in another translation"
-ALH,301,Once in the Blest Baptismal Waters,match,"Aemilie Juliane's 'Wer weiß, wie nahe mir mein Ende' (this row's KELG 429, TLH 598) in another translation (tune RUDOLSTADT)"
+ALH,301,Who Knows when Death May Overtake Me,match,"Aemilie Juliane's 'Wer weiß, wie nahe mir mein Ende' (this row's KELG 429, TLH 598) in another translation (tune RUDOLSTADT)"
 ALH,331,We Sing Immanuel Thy Praise,match,"Paul Gerhardt's 'Wir singen dir, Immanuel' in another translation"
 ALH,396,A Lamb Goes Uncomplaining Forth,match,Paul Gerhardt's 'Ein Lämmlein geht und trägt die Schuld' in another translation
 ALH,413,"O Dearest Jesus, What Law Hast Thou Broken",match,Johann Heermann's 'Herzliebster Jesu' in another translation
@@ -440,7 +440,7 @@ ELHal,382b,"Stand, soldier of the cross",no match,Watts's 'Am I a soldier of the
 ELHal,404,"Blest by Thy love, dear Lord",match,"John Austin's 'Blest be Thy love, dear Lord'; the ELHB index's 'by' is a slip"
 ELHal,416,"O God, my days are dark indeed",match,"the row's German hymn (KELG 352) as 'Ah God, my days are dark indeed'"
 ELHal,418,If Thou But Trust in God to Guide Thee,match,Georg Neumark's 'Wer nur den lieben Gott läßt walten' in the form 'If thou but suffer God to guide thee'
-ELHal,430,Once in the Blest Baptismal Waters,match,"'Wer weiß, wie nahe mir mein Ende' with its tune (RUDOLSTADT), the row's 'Who knows how near my life's expended' (Hymnary: 'expanded')"
+ELHal,430,Who Knows when Death May Overtake Me,match,"'Wer weiß, wie nahe mir mein Ende' with its tune (RUDOLSTADT), the row's 'Who knows how near my life's expended' (Hymnary: 'expanded')"
 ELHal,436,"O world, I now must leave thee",match,"'O Welt, ich muß dich lassen' (KELG 423); 'I must now'"
 ELHal,447,Tender Shepherd Thou hast Stilled,match,"Meinhold's 'Guter Hirt, du hast gestillt', 'Gentle Shepherd'"
 ELHal,452,Let Thoughtless Thousands Choose the Road,match,the same hymn; Hymnary's 'chose' is a slip
@@ -786,7 +786,7 @@ TBW07,455,Now from the altar of our hearts,match,John Mason's hymn (Hymnary's 'm
 TBW07,497,Lamb of God,no match,"Charles Wesley's 'Lamb of God, I look to Thee', another hymn than CW21 403"
 TBW07,497,"Your Only Son, No Sin To Hide",no match,"Charles Wesley's 'Lamb of God, I look to Thee', not Twila Paris's 'Lamb of God'"
 TBW07,501,"I lift my heart to Thee, Savior divine",match,"Charles E. Mudie's hymn, as TLHy 398"
-TBW07,517,Once in the Blest Baptismal Waters,match,"Aemilie Juliane's 'Wer weiß, wie nahe mir mein Ende' in another translation, 'Who knows how near my end may be'"
+TBW07,517,Who Knows when Death May Overtake Me,match,"Aemilie Juliane's 'Wer weiß, wie nahe mir mein Ende' in another translation, 'Who knows how near my end may be'"
 TBW07,527,Great King of kings,match,"the same hymn as TLHy 605, 'Great King of kings, why dost thou stay'"
 TBW07,543,For Thee O Dear Dear Country,no match,"'Brief life is here our portion', another cento of Bernard of Cluny's 'Hora novissima' (Neale)"
 TBW07,543,The Clouds of Judgment Gather,no match,"'Brief life is here our portion', another cento of Bernard of Cluny's 'Hora novissima' (Neale)"
