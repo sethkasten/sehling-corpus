@@ -746,8 +746,8 @@ Jonas's *Wo Gott der Herr nicht bei uns hält*, the commoner of the two
 German Psalm 124 hymns on that day, by the editor's rule for the Finnish
 Psalm 124 hymn.
 
-**What they show.** 25 of the register's 99 hymns are identified as certain
-or probable, 19 of them hymns of the lexicon, and many of them are the
+**What they show.** 27 of the register's 99 hymns are identified as certain
+or probable, 21 of them hymns of the lexicon, and many of them are the
 German hymns of the day in Czech. On 12 of its 25 Sundays the register gives
 a hymn that the German witnesses give for the same day, and on 5 the
 leading hymn of Appendix 8.A: *Es war einmal ein reicher Mann* on Trinity 1,
@@ -756,7 +756,10 @@ leading hymn of Appendix 8.A: *Es war einmal ein reicher Mann* on Trinity 1,
 Trinity 23. *Warum betrübst du dich, mein Herz* (Trinity 15), *Dies sind die
 heilgen zehn Gebot* (Trinity 18) and *Aus tiefer Not* (Trinity 19) are
 among the other hymns the table shows for their days. Of the manuscript's
-40 songs, 5 are identified as certain or probable.
+40 songs, 6 are identified as certain or probable. Three identifications
+rest on Heczko's Polish hymnal (1914), which has these Czech hymns in
+Polish with their authors' names (*Má duše se nespouštěj*, *V tebeť sem ó
+můj Bože*, *Zachovej nás při svém*; see *Heczko's Kancjonał (1914)*).
 
 **Appendix 8.A.** Like the Finnish handbooks, the Slovak lists are old
 witnesses in another language than German, and Appendix 8.A does not count
@@ -1004,7 +1007,8 @@ same Sunday, which Ruščin's table cuts to *Slušiť na to každý č.*. An ali
 `export_xlsx.py` makes them one hymn, and the Slovak row's gloss reads "č." as
 *čas*; it had read *člověk*. The morning songs, not loaded, share more with
 the register: *Pamatuj, člověče* is the Rubryka's morning song and a hymn of
-the register on Trinity 11.
+the register on Trinity 11. Heczko's Polish hymnal (1914) has *Slušíť na to
+každý čas* too, as Jan Silván's (no. 698).
 
 **What it shows.** Of the 65 days of Appendix 8.A for which it gives hymns, it
 gives on three a hymn that the old German witnesses give for the day, each a
@@ -1435,7 +1439,8 @@ no. 100, PDF p. 691)`.
 the reading, the number, the PDF page of the table and of the hymn, the first line, the note printed at the
 foot of the hymn, a literal English gloss, the original, its language and how sure the identification is,
 the day's label, the lexicon's hymn, the original's row in the Lutheran Hymn Index (`index_ref`) and that
-row's title, and a note. The book's note names the author, with his years, and the language the hymn comes
+row's title, the title of the same hymn in a Czech list of the database where that, not an original, names
+it (`same_as`), and a note. The book's note names the author, with his years, and the language the hymn comes
 from: "N." German, "Cz." Czech, "Or." or "Oryg." a Polish original ("dawny", old), "Staropolska" old
 Polish, "Przekł. z łac." translated from the Latin. It is given as printed, except that the birth year is
 always "u." (*urodzony*), which the book prints "u." or "ur.", and the dagger is restored; no. 503 (Psalm
@@ -1450,21 +1455,47 @@ hymns begin alike the first line runs on into the second or third line of the ve
 *Usłysz prośby moje*; nos. 506 and 507, *Ufam Bogu w mem nieszczęściu*; nos. 511 and 603, *Wszystko
 dobre, co Bóg czyni!*).
 
-**Originals.** 113 of the 519 hymns are identified, 104 certainly and 9 probably: 111 German and two
-Latin (*Conditor alme siderum*, *Veni creator Spiritus*). Most are known by the note, which names the
-German author, and the text, which follows the German line for line: Luther's (*Gelobet seist du*, *Christ
-lag in Todesbanden*, *Es spricht der Unweisen Mund wohl*, and his German Te Deum, *Herr Gott, dich loben
-wir*), and Gerhardt's, Heermann's, Rist's, Neumark's, Rodigast's and others'. A hymn is named by the
-lexicon (61 rows), else by the index's row for its original (80), else by the original's first line (13).
-*Wer weiß, wie nahe mir mein Ende* is named by the index's row for TLH 598, as for Landstad. Rodigast's *Was Gott
-tut, das ist wohlgetan* (no. 511) and Schmolck's harvest hymn of the same opening (no. 603) are two hymns,
-as the index has them. The hymns from the Czech (some of them Juraj Tranovský's, whom the notes call
-Jerzy Trzanowski), the Polish originals and most of the eighteenth- and nineteenth-century German hymns
-(Gellert's, Diterich's, Schmolck's) are not identified, and are named by their Polish first lines.
+**Originals.** 135 of the 519 hymns are identified, 116 certainly and 19 probably: 112 from the German,
+19 from the Czech and two from the Latin (*Conditor alme siderum*, *Veni creator Spiritus*), and two as
+hymns of a Czech list. Most of the German are known by the note, which names the German author, and the
+text, which follows the German line for line: Luther's (*Gelobet seist du*, *Christ lag in Todesbanden*,
+*Es spricht der Unweisen Mund wohl*, and his German Te Deum, *Herr Gott, dich loben wir*), and Gerhardt's,
+Heermann's, Rist's, Neumark's, Rodigast's and others'. A hymn is named by the lexicon (62 rows), else by
+the index's row for its original (80), else by the original's first line (45), else by the title of the
+same hymn in a Czech list (3, `same_as`). *Wer weiß, wie nahe mir mein Ende* is named by the index's row
+for TLH 598, as for Landstad. Rodigast's *Was Gott tut, das ist wohlgetan* (no. 511) and Schmolck's
+harvest hymn of the same opening (no. 603) are two hymns, as the index has them. The other hymns from the
+Czech, the Polish originals and most of the eighteenth- and nineteenth-century German hymns (Gellert's,
+Diterich's, Schmolck's) are not identified, and are named by their Polish first lines.
 
-**What it shows.** Heczko's choice is a nineteenth-century one: 95 of its 519 hymns are hymns that
-another witness has, in 133 of its 722 references, and only 24 references, on 17 days, give a hymn that an
-old witness gives on the same day: *Nun komm, der Heiden Heiland* on Advent 2, *Vom Himmel hoch* and *Vom
+**The Czech lists.** The hymns from the Czech, whose Polish keeps the Czech nearly word for word, were
+set beside the Czech lists of the database: the two Slovak lists of Ruščin's table (the *Cithara
+Sanctorum*'s register of 1674 and the manuscript B III-107) and Závorka's Rubryka. 19 of them are the
+hymns of those lists, and are named by the Czech first line as the list prints it, so that they group:
+*O Boże mój miłościwy* is the Cithara's *Ó Bože můj milostivý*, both on Trinity 1; Tranovský's
+*Litościwy jest miły Syn Boży* (no. 464), whom the notes call Jerzy Trzanowski, is the Cithara's
+*Lítostivý jest milý*; Silván's *Słuszna to pamiętać zawsze o tem* (no. 698) is *Slušíť na to každý čas*,
+the Rubryka's and the Cithara's hymn for Trinity 1. Two more are the same hymns as the Cithara's though
+their notes give them another source, Beust's Latin (no. 343, *O królu niebieskiej sławy*) and a Polish
+original (no. 348, *Przebudźmyż się, chrześcijanie*), and are named by its title (`same_as`). *Tak nas
+woła sam Syn Boży* (no. 398) is the Cithara's *Taktoť volá sám Syn Boží*, which the Slovak list takes for
+Grünwald's *Kommt her zu mir*, and is named so too. Heczko's hymns in turn settle three of the Slovak
+lists': *Má duše se nespouštěj* (the Cithara on Trinity 5 and 15, B III-107 on Trinity 15) is Helmbold's
+*Von Gott will ich nicht lassen*, whose Polish, *Ma dusza się nie puści*, follows the Czech line and comes
+with Helmbold's name, on Trinity 15; *V tebeť sem ó můj Bože* (Trinity 17) is now taken as probably, not
+possibly, Reusner's *In dich hab ich gehoffet*, which Heczko's Polish opens the same way, *W tobiem ufał,
+o mój Boże*, "o mój Boże" and all; and *Zachovej nás při svém* (Trinity 4) is only possibly Luther's *Erhalt uns*, since Heczko's no.
+301, from the Czech, is another hymn of that opening (*Zachowaj nas przy swem słowie, Które nas do wiary
+zowie*), and the Cithara has Tranovský's *Erhalt uns* as *Chraň nás Pane při svém slovu*. Two aliases in
+`export_xlsx.py` join the Slovak lists' two spellings of one Czech line (*Odvrať ó Bože hněv svůj*,
+*Probuďmež se křestiané*). So 33 of Heczko's hymns, in 51 references, are hymns of the Czech lists, three
+on the same Sunday: *Ó Bože můj milostivý* on Trinity 1, *Von Gott will ich nicht lassen* on Trinity 15
+and Tranovský's Psalm 32, *Aj blahoslavený, kterémuž*, on Trinity 22.
+
+**What it shows.** Heczko's choice is a nineteenth-century one: 117 of its 519 hymns are hymns that
+another witness has, in 169 of its 722 references, and only 27 references, on 20 days, give a hymn that an
+old witness gives on the same day, the three of the Slovak lists above among them, and *Nun komm, der
+Heiden Heiland* on Advent 2, *Vom Himmel hoch* and *Vom
 Himmel kam der Engel Schar* at Christmas, *Christ ist erstanden* at Easter, *Komm, Heiliger Geist, Herre
 Gott* and *Nun bitten wir den Heiligen Geist* on Pentecost Monday, *Allein Gott in der Höh sei Ehr* and the
 German Te Deum on Trinity Sunday, *Aus tiefer Not* on Trinity 11 and *Ein feste Burg* at the Reformation.

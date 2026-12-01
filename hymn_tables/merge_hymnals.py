@@ -33,7 +33,10 @@ hymns; else by the Lutheran Hymn Index's title for the original's row (index_ref
 it); else by the original's title; else by its own first line. A Danish hymn that is its own original
 is named the same way, so that the Icelandic translation of it and the Danish lists group together:
 Ingemann's hymns by their first lines as printed in his Høimesse-Psalmer (1825), others by the Danish
-book's first line or the index's title for it.
+book's first line or the index's title for it. Heczko's hymns from the Czech are named the same way:
+those that are hymns of the Czech lists (the Slovak lists of merge_slovak.py and Závorka's Rubryka) by
+the Czech first line as that list prints it, so that they group; and a hymn that is the same as one of
+theirs, though the Czech is not shown to be its original, by that list's title for it (same_as).
 """
 import csv, os, sqlite3, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -77,11 +80,14 @@ def canonical(src):
     return e['lexicon'] if e['lexicon'] and e['confidence'] in NAMED else None
 
 def name(src):
-    """the index's title for the original's row, else the original's title, or None"""
+    """the index's title for the original's row, else the original's title, else the title of the same
+    hymn in another list (same_as), or None"""
     e = _entry(src)
     if e['index_title']:
         return e['index_title']
-    return e['original'] if e['original'] and e['confidence'] in NAMED else None
+    if e['confidence'] not in NAMED:
+        return None
+    return e['original'] or e.get('same_as') or None
 
 def check(witness, es, known, new_days):
     names = {e[0] for e in lexicon.L} | set(lexicon.LATIN_EN)
@@ -91,7 +97,7 @@ def check(witness, es, known, new_days):
             raise SystemExit(f'{where}: no such day {e["day"]!r}')
         if e['lexicon'] and e['lexicon'] not in names:
             raise SystemExit(f'{where}: {e["lexicon"]!r} is not in the lexicon')
-        if (e['lexicon'] or e['index_ref'] or e['original']) and e['confidence'] not in NAMED:
+        if (e['lexicon'] or e['index_ref'] or e['original'] or e.get('same_as')) and e['confidence'] not in NAMED:
             raise SystemExit(f'{where}: an identification that is not certain or probable names the hymn')
         if e['index_ref']:
             hid = index_titles.row(e['index_ref'])
@@ -137,7 +143,9 @@ def main():
         print(f'{w:<36}: {len(mine)} on {len({r[0] for r, _e in mine})} occasions')
         print(f'  named by the lexicon  : {sum(1 for e in named if e["lexicon"])}')
         print(f'  by the index          : {sum(1 for e in named if e["index_ref"] and not e["lexicon"])}')
-        print(f'  by the original       : {sum(1 for e in named if not e["index_ref"] and not e["lexicon"])}')
+        print(f'  by the original       : {sum(1 for e in named if e["original"] and not e["index_ref"] and not e["lexicon"])}')
+        if any(e.get('same_as') for e in named):
+            print(f'  as the same hymn      : {sum(1 for e in named if e.get("same_as"))}')
     print(f'  days new to the db    : {sorted({r[0] for r in rs} - known)}')
     print(f'  hymns new to the db   : {len(new)}  {new}')
     print(f'  total rows now        : {c.execute("SELECT COUNT(*) FROM hymn_prescriptions").fetchone()[0]}')

@@ -167,6 +167,10 @@ _ALIAS_SRC = {
  # the Cithara Sanctorum's (1674) hymn for the 1st Sunday after Trinity, cut short in Ruščin's
  # table, which Závorka's Rubryka (1602-06) gives on the same Sunday in full
  'Slušiť na to každý č.':                    'Slušíť na to každý čas',
+ # one Czech hymn in two spellings of the Slovak lists (Ruščin's table), which Heczko's Polish
+ # hymnal has too: B III-107's longer line, and the Cithara's spelling of it on Trinity 22
+ 'Odvrať ó Bože hněv svůj':                  'Odvrať ó Bože, hněv',
+ 'Probuďmež se křestiané':                   'Probuďmež se křesťané',
 }
 # keyed through the same normaliser the lookup uses, or nothing would ever match
 ALIAS = {bridge.keyify(k): v for k, v in _ALIAS_SRC.items()}
@@ -274,8 +278,9 @@ def main():
          'Epistle of each Sunday and holy day that the Polish Lutheran hymnal of Cieszyn (1865; the sixteenth edition, '
          '[1914?]) chooses in its table "Wybór pieśni", one witness. Their rows give the first lines, '
          'with a literal English gloss; a hymn is named by the lexicon, else by the index\'s row for its original, else by '
-         'the original\'s title, where the text shows it certainly or probably, else by its own first line. Modern '
-         'witnesses.', BODY),
+         'the original\'s title, where the text shows it certainly or probably, else by its own first line. Heczko\'s '
+         'hymns from the Czech are named by the Czech first line as the Slovak lists or Závorka\'s Rubryka print it, '
+         'where those lists have them, so that they group. Modern witnesses.', BODY),
         ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day the old witnesses leave open '
          '(Quasimodogeniti, Easter Monday, Pentecost Monday) or divide too widely to choose (Quinquagesima, where it is the '
          'hymn with the most witnesses). It is not a witness and is not counted.', BODY),
