@@ -1800,7 +1800,7 @@ witnesses.
 #### <a id="repo-hymn-index"></a>The Lutheran Hymn Index (`Hymnal Index/hymnal.db`)
 
 The folder `Hymnal Index` holds the Lutheran Hymn Index, a concordance of the hymnals of the
-English-speaking Lutheran churches. Its database, `hymnal.db`, has a row for each hymn, 6,067 in
+English-speaking Lutheran churches. Its database, `hymnal.db`, has a row for each hymn, 6,068 in
 all, with the hymn's number in each of 40 books: the hymnals and supplements of those churches,
 from *A Collection of Hymns and a Liturgy* (1827) to *Te Laudamus* (2024); the Norwegian Synod's
 Danish-Norwegian hymnals (1870 and 1903) and the Wisconsin Synod's German hymnal (1912);

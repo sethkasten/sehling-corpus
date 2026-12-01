@@ -1383,16 +1383,18 @@ Danish, 4 Latin, 4 Norwegian and one Swedish (Olaus Petri's *O Fader vår, barmh
 attribution names the author, and the text shows the original: Luther's hymns (*Kom, du Folke-Frelser
 sand*, *Den Herre Krist i Dødsens Baand*, *Kom hid, og hør de ti Bud-Ord*), and Gerhardt's, Heermann's,
 Nicolai's and others'. A hymn is named by the lexicon (29 rows), else by the index's row for its original
-(48), else by the original's first line (29). Danish hymns that *Psalmebog for Kirke og Hjem* or the
+(49), else by the original's first line (28). Danish hymns that *Psalmebog for Kirke og Hjem* or the
 Icelandic hymnal give are named as those books name them, though Landstad spells them otherwise (Kingo's
 *Hvad er det for en Snekke* is *Hvad er det for en Snække*), so that the lists group together. Danish and
 Norwegian hymns that the index has, Landstad's own among them (*Jeg veed mig en Søvn i Jesu Navn*), are
 named by its title. Each of the rest, most of them Kingo's, Brorson's, Grundtvig's and Landstad's, is
 named by its first line. Four are taken, probably, as PfKoH's hymns of the same day with another first
 line: Søren Kjær's *Løft Hoved op, al Kristendom* (PfKoH's *Rejs op dit Hoved, al Kristenhed*), Grundtvig's *Kvinde, se din Tro er stor* (PfKoH's *Kvindelil, din Tro er stor*), and Kingo's *Min
-Sol, min Lyst, min Glæde* and *O Gud, hvor jammerlig* (an older form of *Din Kirke-Mark, o Gud*). The
-index's row for *Wer weiß, wie nahe mir mein Ende* (TLH 598) takes its English title from LSB 598, *Once
-in the Blest Baptismal Waters*, another text set to the same melody, and is not used. PfKoH's no. 553,
+Sol, min Lyst, min Glæde* and *O Gud, hvor jammerlig* (an older form of *Din Kirke-Mark, o Gud*).
+Ämilie Juliane's *Wer weiß, wie nahe mir mein Ende* is named by the index's row for TLH 598, *Who Knows
+When Death May Overtake Me*; the index once kept it on the row of LSB 598, *Once in the Blest Baptismal
+Waters*, a very loose version of it, nearly a reimagining, and named it by that baptismal hymn, until the
+two were given rows of their own (`Hymnal Index/README.md`, step 15). PfKoH's no. 553,
 Liebenberg's *Jesus, Herre, paa dit Ord*, is named by the index's row for Landstad's no. 482, the same
 hymn on the same Sunday.
 
@@ -1453,8 +1455,8 @@ Latin (*Conditor alme siderum*, *Veni creator Spiritus*). Most are known by the 
 German author, and the text, which follows the German line for line: Luther's (*Gelobet seist du*, *Christ
 lag in Todesbanden*, *Es spricht der Unweisen Mund wohl*, and his German Te Deum, *Herr Gott, dich loben
 wir*), and Gerhardt's, Heermann's, Rist's, Neumark's, Rodigast's and others'. A hymn is named by the
-lexicon (61 rows), else by the index's row for its original (79), else by the original's first line (14).
-The index's row for *Wer weiß, wie nahe mir mein Ende* is not used, as for Landstad. Rodigast's *Was Gott
+lexicon (61 rows), else by the index's row for its original (80), else by the original's first line (13).
+*Wer weiß, wie nahe mir mein Ende* is named by the index's row for TLH 598, as for Landstad. Rodigast's *Was Gott
 tut, das ist wohlgetan* (no. 511) and Schmolck's harvest hymn of the same opening (no. 603) are two hymns,
 as the index has them. The hymns from the Czech (some of them Juraj Tranovský's, whom the notes call
 Jerzy Trzanowski), the Polish originals and most of the eighteenth- and nineteenth-century German hymns
