@@ -29,6 +29,12 @@ LISTS = [
     ('New Mitre Hymnal (1875)', 'New_Mitre_Hymnal_1875.csv', 'its arrangement of hymns for every Sunday', set()),
     ('Common Praise (1893)', 'Common_Praise_1893_Sunday_Hymns.csv', 'its hymns appropriate for particular Sundays', set()),
     ('English Hymnal (1906)', 'English_Hymnal_1906_Gospel_Hymns.csv', 'its hymns before the Gospel', set()),
+    ('Layman, A Selection of Psalms and Hymns (1829)', 'Layman_1829_Morning_Hymns.csv',
+     'its morning hymn of each Sunday and holy day', set()),
+    ('Stretton, Church Hymns (1850)', 'Stretton_1850_Church_Hymns.csv',
+     'its hymns for the Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)',
+      'St Luke (18 Oct)'}),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')

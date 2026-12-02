@@ -30,7 +30,8 @@ THIN     = Side(style='thin', color='BFBFBF')
 SEASON = ['Advent','Christmas Eve','Christmas','Sunday after Christmas','New Year',
           'Sunday after New Year','Epiphany','Baptism','Transfiguration','Septuagesima',
           'Sexagesima','Quinquagesima','Ash Wednesday','Lent','Passiontide','Palm Sunday',
-          'Holy Week','Maundy Thursday','Good Friday','Holy Saturday','Easter Vigil','Easter',
+          'Holy Week','Holy Monday','Holy Tuesday','Holy Wednesday','Maundy Thursday','Good Friday',
+          'Holy Saturday','Easter Vigil','Easter',
           'Ascension','Sunday after Ascension','Pentecost','Trinity Sunday','Trinity']
 def sort_key(occ):
     for i, s in enumerate(SEASON):
@@ -306,8 +307,10 @@ def main():
          'church\'s own account of each hymn (virsikirja.fi) gives the original, else by its Finnish first line. A '
          'modern witness.', BODY),
         ('Anglican lists, for comparison (flagged [Anglican]): Heber\'s Hymns for the weekly church service of the '
-         'year (1827), his hymns for each Sunday and holy day; the hymns of the calendar of Wordsworth\'s The Holy Year '
-         '(1864); the hymn of each Sunday and festival of the Quebec Selection of Psalms and Hymns (1834); the four or '
+         'year (1827), his hymns for each Sunday and holy day; the morning hymn of each Sunday and holy day of A '
+         'Selection of Psalms and Hymns, by a Layman (1829); the hymn of each Sunday and festival of the Quebec Selection '
+         'of Psalms and Hymns (1834); the hymns of each Sunday and holy day of Stretton\'s Church Hymns (1850); the '
+         'hymns of the calendar of Wordsworth\'s The Holy Year (1864); the four or '
          'more hymns of each Sunday of the New Mitre Hymnal (1875); the seven hymns that Common Praise (twelfth edition, 1893) finds '
          'appropriate for each Sunday; and the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
          'Gospel. Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '

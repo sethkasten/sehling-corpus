@@ -28,7 +28,8 @@ _COMPILED = [(c, [re.compile(p) for p in pats], lit, com, alt)
 PRE = [
  (r'^\s*vel ante Lectionem(?: Capituli)?\s*:\s*', ''),   # rubric prefix
  (r'^\s*Introitus vel ante Lectionem Capituli\s*:\s*', ''),
- (r'^[b¡\^0]\s*(?=[A-Za-zÄÖÜ])', ''),                     # stray OCR sigla
+ (r'^(?:(?-i:b(?=\s|[A-ZÄÖÜ]))|[¡\^0])\s*(?=[A-Za-zÄÖÜ])', ''),  # stray OCR sigla: a lower-case b
+                                                          # before a space or a capital (not Beata's B)
  (r'^.*?Lobwa[ßs]+er den \d+\.? Psalm\s*:\s*', ''),        # Lobwasser psalter reference
  (r'\s*etc\s*A?\s*$', ''),
  (r',\s*die (ander|annder|erst)e? melodi\s*$', ''),        # "the other tune"

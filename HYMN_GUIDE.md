@@ -89,7 +89,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **9,775 prescriptions** from **84 witnesses**, 78 of them Lutheran and six the
+The database holds **10,028 prescriptions** from **86 witnesses**, 78 of them Lutheran and eight the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -97,7 +97,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 8,948 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 9,201 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -215,6 +215,8 @@ The hymnals and compilations below are Lutheran too.
 | *The New Mitre Hymnal* (1875), its arrangement of hymns for every Sunday | 256 | 1 | **Anglican.** Four or more hymns for each Sunday and holy day, by number |
 | *Common Praise* (twelfth edition, 1893), its hymns appropriate for particular Sundays | 427 | 1 | **Anglican.** Seven hymns for each Sunday and the chief holy days, by number |
 | *The English Hymnal* (1906), its hymns arranged for Sundays and holy days | 61 | 1 | **Anglican.** The first hymn of the Holy Communion of each day, sung before the Gospel, by number |
+| *A Selection of Psalms and Hymns, adapted in portions, for every Sunday and festival of the Church of England*, by a Layman (London, 1829) | 58 | 1 | **Anglican.** The morning hymn of each Sunday and holy day, by first line |
+| Stretton, *Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical Year* (London, 1850) | 195 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to three, by first line |
 
 #### Krusemark, and why only part of it is here
 
@@ -1670,6 +1672,46 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   days, 36 hymns (`English_Hymnal_1906_Gospel_Hymns.csv`). The "Last Sunday after the Epiphany" is
   `Epiphany 6`, and the "Last Sunday after Trinity" `Trinity 27`; the days of saints (but Michaelmas and
   All Saints) and the patronal festival have no hymn of their own and are not loaded.
+- ***A Selection of Psalms and Hymns, adapted in portions, for every Sunday and festival of the Church of
+  England***, "by a Layman" (London: C. and J. Rivington, 1829; `A_selection_of_Psalms_and_hymns_adapted.pdf`
+  in `Hymnal Index/Hymnal PDFs for hotd`, a Google scan): for each Sunday and holy day a metrical psalm and
+  a hymn for the morning and the same for the evening. The morning hymn is taken as the day's chief hymn,
+  from the editor's transcription (`A_selection_of_Psalms_and_hymns_adapted_hotd.csv`): 58 hymns, 58 rows
+  on 58 days (`Layman_1829_Morning_Hymns.csv`). Each first line is found in the text layer of the body,
+  which gives its page (the book's page is the PDF's less 25); the book's index of first lines, at the
+  end, is not used. The appendix of hymns for other occasions (the king and the people, a charitable
+  purpose, charity-school children, seasons of distress or scarcity) is not loaded. Three of the morning
+  hymns paraphrase canticles of the Prayer Book: the Te Deum, in two parts, on Sexagesima and
+  Quinquagesima (named by the lexicon's *Te Deum laudamus*, on LW 8's row); "Thou, God, all glory,
+  honour, pow'r", the *Dignus est Agnus*, on the third Sunday in Lent; and "To God be glory, peace on
+  earth", the Gloria in excelsis, on the fourth. The index has a hymn of that first line (ELH 21), but
+  the line is the Gloria's own opening, which any paraphrase of it may share, so the row is not taken.
+  The "Last Sunday after Trinity" is `Trinity 27`, as in the English Hymnal.
+- ***Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical Year, as
+  observed in the Church of England***, compiled by Henry Stretton, perpetual curate of Hixon (London:
+  Francis and John Rivington, 1850; `Church_hymns_or_Hymns_for_the_Sundays_fe.pdf`, a Google scan): one
+  to three hymns for each Sunday and holy day, from the editor's transcription
+  (`Church_hymns_or_Hymns_for_the_Sundays_fe_hotd.csv`). A rubric lets a day's hymns serve for the days
+  after it ("Either of the two hymns next preceding will serve for the second hymn until Christmas Eve"),
+  and the transcription gives them on those days too: 113 hymns, 195 rows on 93 days
+  (`Stretton_1850_Church_Hymns.csv`). The pages are the book's; the scan repeats pp. 44–45 (PDF pp.
+  81–82) and garbles PDF pp. 73–74, so the book's page is the PDF's less 25, then 27, then 29. Not loaded:
+  the hymns for Evensong (Christmas, Palm Sunday, Good Friday, Easter, the first and third Sundays after
+  Easter, Ascension Day, Whitsunday and Trinity Sunday), for the eve of the Ascension and for the holy days
+  of our Lord in general, and those for occasions (confirmation, ordination, the national days of
+  humiliation and of thanksgiving, the laying of a church's first stone, its consecration, church
+  building, missions at home and abroad, church schools). The Monday, Tuesday and Wednesday of Holy Week
+  are new to the database (`Holy Monday`, `Holy Tuesday`, `Holy Wednesday`; `export_xlsx.py` sorts them
+  after `Holy Week`), and so, for this list, are St Mark, St Barnabas and St Luke, which Wordsworth's
+  list also has. The book heads many of its second hymns with their Latin titles (*Creator alme
+  siderum*, *Vexilla regis*), many of them hymns of the Roman and Paris breviaries.
+
+The first lines of these two lists are the editor's, checked against the text layer; five slips are
+mended from the page: "behold form far" ("Sons of men, behold from far") and "Sina's brow" in the
+Layman's book, and "Holy Love toward", "Here has Thou" and "Now the hours" ("Holy Love towards her foes",
+"Here hast Thou, Lord, Thy children set", "Now the hour is drawing near") in Stretton's. A Latin title
+is spelt as Julian's *Dictionary* spells it, the editor's slips mended (*Conditor* for "Creator alme
+siderum", *Dies irae* for "Dier Irae", *gaudia*, *erant*, *aulae*).
 
 Their rows give the English first lines. A hymn is named by the lexicon where it translates one of its
 hymns (Cosin's *Come, Holy Ghost, our souls inspire*, Drummond's *O merciful Creator, hear*, Neale's
@@ -1679,7 +1721,26 @@ where the first lines agree word for word and 'probable' where a word differs ("
 descending"); one that translates a Latin hymn takes the index's row for that hymn where the index has one
 (Drummond's *To Thee, O Christ, Thy Father's light* is TLH 257's *Tibi, Christe, splendor Patris*),
 else the Latin's title (*Salus aeterna*, *Laetabundus*, *Sponsa Christi*). Dryden's *Creator Spirit, by
-whose aid* keeps the index's own row (LSB 500), not the *Veni creator Spiritus*'s.
+whose aid* keeps the index's own row (LSB 500), not the *Veni creator Spiritus*'s, in Heber's, Wordsworth's
+and Stretton's lists alike.
+
+Stretton's Latin titles name his hymns so: by the index's row for the Latin hymn where it has one (*Dies
+irae*, TLH 607; *Splendor paternae gloriae*, ELH 487; *Christe, sanctorum decus angelorum*, LH 80; Thomas
+Aquinas's *Pange lingua gloriosi corporis mysterium*, LSB 630), else by the lexicon (*Conditor alme
+siderum*, *A solis ortus cardine*, *Audi benigne conditor*, *Vexilla regis prodeunt*, *Veni creator
+Spiritus*, *Beata nobis gaudia*), else by the Latin title (*Quicumque Christum quaeritis*, *Supreme motor
+cordium* and twenty-nine more). Several are the recasts of the Roman Breviary of 1632, and are taken for
+the hymns they recast, as 'probable': *Crudelis Herodes* for Sedulius's *Hostis Herodes impie* (the
+lexicon's), *Ad regis agni dapes* for *Ad coenam agni providi* (LSB 633), *Te splendor et virtus Patris*
+for *Tibi, Christe, splendor Patris* (TLH 257), *Quem terra, pontus, sidera* for Fortunatus's *Quem
+terra, pontus, aethera* (LH 79) and *Coelestis urbs Jerusalem* for *Urbs beata Jerusalem* (SBH 245a).
+*Aurora coelum purpurat*, the recast of *Aurora lucis rutilat*, keeps its own title, since neither the
+lexicon nor the index has the older hymn. Two fixes came with these lists. The index records the Latin of
+Thomas's hymn (LSB 630) only as far as it opens like Fortunatus's *Pange lingua gloriosi*, so
+`index_rows.hymn` took the row for the lexicon's hymn; `NOT_ITS_ORIGINAL` now keeps it apart (*Hymn
+identity across languages*, below). And `resolve.py` had read the B of *Beata nobis gaudia* as a stray
+OCR siglum, which it strips from the front of a title; it now takes for one only a lower-case b before a
+space or a capital. Neither fix changes a row that was in `hymns.db` before.
 
 No Moravian list is loaded. The Moravian hymnal for Greenland, *Tuksiautit attuagækset illageennut innuit
 nunænnetunnut* (Gnadau, 1818), is arranged by subject, like the German *Brüdergesangbuch*, and has no
@@ -1810,9 +1871,12 @@ in all of them:
   lebt*, the opening of the older German hymn of the Magdeburg list of 1632,
   and the German of Tobias Clausnitzer's *We All Believe in One True God,
   Father* (TLH 252, LSB 953), his hymn on the Apostles' Creed, only as far as
-  it opens like Luther's creed hymn. No list in `hymns.db` cites Medley's
-  row; Reuning's Reformation hymn and the Augustana Supplement's Trinity
-  Sunday and Trinity 19 cite Clausnitzer's.
+  it opens like Luther's creed hymn, and the Latin of Thomas Aquinas's
+  *Now, My Tongue, the Mystery Telling* (LSB 630) only as far as it opens
+  like Fortunatus's *Pange lingua gloriosi*. No list in `hymns.db` cites
+  Medley's row; Reuning's Reformation hymn and the Augustana Supplement's
+  Trinity Sunday and Trinity 19 cite Clausnitzer's, and Stretton's Anglican
+  list cites Thomas's.
   `export_xlsx.py` names *Te Laudamus*'s, LBW's, the SBH list's, the
   Augustana Supplement's and Krusemark's rows so. A row the
   lexicon lacks is named by the index's title for it, and is not then taken

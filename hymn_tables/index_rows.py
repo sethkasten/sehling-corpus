@@ -35,6 +35,7 @@ CODES = {'WH': 'KELG'}
 NOT_ITS_ORIGINAL = {
  'TLH 200': "Medley's English hymn, not a translation",
  'TLH 252': "Clausnitzer's hymn on the Apostles' Creed, which opens as Luther's creed hymn does",
+ 'LSB 630': "Thomas Aquinas's hymn of the Body of Christ, which opens as Fortunatus's Pange lingua gloriosi does",
 }
 _not_its_original = None
 def not_its_original():
