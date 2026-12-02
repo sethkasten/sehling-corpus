@@ -89,7 +89,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **9,761 prescriptions** from **84 witnesses**, 78 of them Lutheran and six the
+The database holds **9,775 prescriptions** from **84 witnesses**, 78 of them Lutheran and six the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -97,7 +97,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 8,934 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 8,948 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -208,7 +208,7 @@ The hymnals and compilations below are Lutheran too.
 | Landstad, *Kirkesalmebog* (1869-70; Minneapolis printing, 1903), its hymns for the High Mass | 303 | 1 | The hymns it prints for each Sunday and holy day under "Til Høimesse", by number and first line; named by the hymn they translate where the attribution and the text show it |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
-| *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 347 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, by number; each is its own row of the Lutheran Hymn Index |
+| *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
 | Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
 | *A Selection of Psalms and Hymns for every Sunday and principal festival*, Diocese of Quebec (Toronto, 1834), its general index | 64 | 1 | **Anglican.** The hymn its index gives each Sunday and festival beside three psalms, by number |
@@ -1582,16 +1582,17 @@ gathers its hymns under the Sundays and holy days, as Landstad's book does: each
 headed by its day ("Fourth Sunday in Advent"), and a hymn that opens a day on a left-hand page, whose head
 is "The Church Year", names the day in its own heading. The text layer has lost most of these small
 headings, so the days were read from the page heads in the images, page by page. `merge_hymnals.py`
-loads them as one witness, `The Lutheran Hymnary (1913)`: 347 hymns on 65 days, from Advent 1 to the
-twenty-sixth Sunday after Trinity, with Christmas Eve, New Year's Eve, the Sunday after New Year, Holy
+loads them as one witness, `The Lutheran Hymnary (1913)`: 361 hymns on 65 days and the season of
+Lent, from Advent 1 to the twenty-sixth Sunday after Trinity, with Christmas Eve, New Year's Eve, the Sunday after New Year, Holy
 Thursday and All Saints' Day, which stands between Trinity 21 and 22 as in Landstad
 (`TLHy_1913_Church_Year_Hymns.csv`). The book does not say which of a day's hymns is to be the hymn of
 the day; a day has from one hymn (New Year's Eve) to twenty-two (Christmas). Its general hymns for "Lent
-and Passion Week" (nos. 296-309) belong to no day and are not loaded.
+and Passion Week" (nos. 296-309), between Palm Sunday and Holy Thursday, are loaded on the season, `Lent`,
+as the seasonal hymns of other lists are (Advent, Lent, Christmas season and so on).
 
 Each hymn is its own row of the index, by its TLHy number, and is named by it, by the lexicon where the
-row is one of its hymns (37 rows). The first line is the index's (`tlhy_index`), and the original is
-given where the index's table of TLHy originals confirms it (107 rows). The page is the hymn's first, or
+row is one of its hymns (39 rows). The first line is the index's (`tlhy_index`), and the original is
+given where the index's table of TLHy originals confirms it (111 rows). The page is the hymn's first, or
 the range of pages it begins in where it begins within a page. Notes:
 
 - The index puts TLHy 384 on two rows, both of Gerhardt's *Ich singe dir mit Herz und Mund*; it is taken

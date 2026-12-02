@@ -39,7 +39,8 @@ it after merge_ingemann.py.
   ("Hymnal Index/Hymnary Tables and PDFs/TLHy/TLHy.pdf"): the hymns of its section "The Church Year" (nos.
   157-517) under each Sunday and holy day, as the page heads give them (each right-hand page is headed by
   its day; a hymn that opens a day on a left-hand page names the day in its own heading). Its general hymns
-  for "Lent and Passion Week" (nos. 296-309) belong to no day and are not loaded. Each hymn is its own row
+  for "Lent and Passion Week" (nos. 296-309) are loaded on the season, 'Lent', as other lists' seasonal
+  hymns are. Each hymn is its own row
   of the Lutheran Hymn Index (its TLHy number), and is named by it.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it

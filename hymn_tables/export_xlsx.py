@@ -297,7 +297,7 @@ def main():
          'where those lists have them, so that they group. Modern witnesses.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
-         'Lent and Passion Week are not loaded. Each is named by its own row of the Lutheran Hymn Index. A modern '
+         'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '
          'witness.', BODY),
         ('Finnish Evankeliumikirja (2021): the hymns of the day ("Pv", päivän virsi) that the Gospel book of the '
          'Evangelical Lutheran Church of Finland recommends for each Sunday and holy day, two to five, by number in the '

@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 9,761 prescriptions from 84 witnesses, in two layers that must be kept apart.
+The database holds 9,775 prescriptions from 84 witnesses, in two layers that must be kept apart.
 Five of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Five of the witnesses are Anglican lists, loaded for comparison and flagged so; 
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 8,934 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 8,948 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - Selnecker's own account of the scheme he kept;
@@ -1773,7 +1773,8 @@ Five of the witnesses are Anglican lists, loaded for comparison and flagged so; 
     *Evankeliumikirja* (1999; revised edition, 2021), recommends for each Sunday and holy day, in
     Finnish, named by the hymn they translate as the church's own account of each hymn gives it;
   - the hymns that *The Lutheran Hymnary* (Minneapolis, 1913), the English hymnal of the Norwegian
-    Lutheran synods in America, gathers under each Sunday and holy day of its church year;
+    Lutheran synods in America, gathers under each Sunday and holy day of its church year, and for
+    Lent and Passion Week;
   - for comparison, six Anglican lists, flagged as such: Reginald Heber's *Hymns, written and
     adapted to the weekly church service of the year* (New York, 1827), the hymns of the Sundays and
     festivals of the Diocese of Quebec's *Selection of Psalms and Hymns* (Toronto, 1834), the calendar
