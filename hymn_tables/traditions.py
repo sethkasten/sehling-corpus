@@ -19,6 +19,8 @@ NOT_LUTHERAN = {
     'New Mitre Hymnal (1875)': 'Anglican',
     'Common Praise (1893)': 'Anglican',
     'English Hymnal (1906)': 'Anglican',
+    'Layman, A Selection of Psalms and Hymns (1829)': 'Anglican',
+    'Stretton, Church Hymns (1850)': 'Anglican',
 }
 
 def tradition(witness):
