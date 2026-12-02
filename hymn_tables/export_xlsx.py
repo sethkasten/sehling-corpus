@@ -312,8 +312,10 @@ def main():
          'of Psalms and Hymns (1834); the hymns of each Sunday and holy day of Stretton\'s Church Hymns (1850); the '
          'hymns of the calendar of Wordsworth\'s The Holy Year (1864); the four or '
          'more hymns of each Sunday of the New Mitre Hymnal (1875); the seven hymns that Common Praise (twelfth edition, 1893) finds '
-         'appropriate for each Sunday; and the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
-         'Gospel. Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
+         'appropriate for each Sunday; the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
+         'Gospel; and the Sequence hymns, sung between the Epistle and the Gospel, of the "Notes on the New Hymnal" that Winfred '
+         'Douglas wrote for The Living Church (1921-22), by number in the Episcopal Hymnal of 1916. '
+         'Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line. Appendix 8.A does not count them.', BODY),
         ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day the old witnesses leave open '
