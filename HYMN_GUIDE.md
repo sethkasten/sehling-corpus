@@ -89,7 +89,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **9,395 prescriptions** from **83 witnesses**, 77 of them Lutheran and six the
+The database holds **9,761 prescriptions** from **84 witnesses**, 78 of them Lutheran and six the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -97,7 +97,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 8,568 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 8,934 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -205,9 +205,10 @@ The hymnals and compilations below are Lutheran too.
 | Ingemann, *Høimesse-Psalmer til Kirkeaarets Helligdage* (Copenhagen, 1825) | 73 | 1 | One poet's hymns for the High Mass of each Sunday and holy day of the Danish church year, by first line |
 | The Icelandic hymnal, *Sálmabók til kirkju- og heimasöngs* (1886; sixth printing, Reykjavík, 1899), its table of hymns for the holy days | 134 | 1 | Two or three hymns on the Gospel (and Epistle) of each Sunday and holy day, by number; named by the hymn they translate where the text shows it |
 | *Psalmebog for Kirke og Hjem* (Copenhagen, 1905 printing), its table of hymns for the Sundays | 257 | 1 | The hymns it names for each Sunday and holy day under each of the Danish church's two series of Gospels, by number and first line |
-| Landstad, *Kirkesalmebog* (1869-70; Minneapolis printing, 1903), its hymns for the High Mass | 284 | 1 | The hymns it prints for each Sunday and holy day under "Til Høimesse", by number and first line; named by the hymn they translate where the attribution and the text show it |
+| Landstad, *Kirkesalmebog* (1869-70; Minneapolis printing, 1903), its hymns for the High Mass | 303 | 1 | The hymns it prints for each Sunday and holy day under "Til Høimesse", by number and first line; named by the hymn they translate where the attribution and the text show it |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
+| *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 347 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, by number; each is its own row of the Lutheran Hymn Index |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
 | Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
 | *A Selection of Psalms and Hymns for every Sunday and principal festival*, Diocese of Quebec (Toronto, 1834), its general index | 64 | 1 | **Anglican.** The hymn its index gives each Sunday and festival beside three psalms, by number |
@@ -1354,7 +1355,7 @@ elsewhere ("O Krist, du sande Lys og Vei. Nr. 193", "Salmerne paa 2den Søndag e
 "Til Aftensang", for evensong. Christmas Eve, New Year's Eve and the Passion have no hymns for the High
 Mass. The book's order of the High Mass (*Form for Høimesse-Gudstjenesten*, PDF pp. 724-728) sings the
 hymn of the day after the Creed, before the sermon ("8. Høimessesalme"), and the day's hymns are the
-choice for it. `merge_hymnals.py` loads the hymns printed under "Til Høimesse", 284 on 67 days, as one
+choice for it. `merge_hymnals.py` loads the hymns printed under "Til Høimesse", 303 on 67 days, as one
 witness, `Landstad, Kirkesalmebog (1903)`, with sources such as `Landstad, Kirkesalmebog (1903) (via its
 hymns for the High Mass; item 3, no. 97, PDF p. 102)`, the PDF page being the hymn's first. The hymns
 only named, the hymns for evensong, and the two hymns the general day of prayer has "Til Tolvprædiken"
@@ -1374,17 +1375,35 @@ and its text is Google's reading of the Fraktur. The first lines were read from 
 against the book's alphabetical register (PDF pp. 24-38), whose numbers were paired with their lines by
 the places of the words on the page, and against the page images where the two disagree. The text drops
 a large initial O ("store Konge, Davids Søn"), which the register's alphabetical order restores, and
-reads the Fraktur J as F or I; the attributions are given with J. So:
+reads the Fraktur J as F or I; the attributions are given with J.
 
-- 18 hymns of the lists begin on a missing page. Their first lines are the register's, and their PDF
-  page is empty.
-- Nos. 198 (Epiphany 1) and 350 (Easter) are on missing pages and missing from the register too, whose
-  page from "Guds Engle sang i Stjernetal" to "Hvor To og Tre forsamlet er" the scan lacks. They are not
-  loaded.
+**The Bergen printing of 1899.** `Landstads Kirkesalmebog 1899.pdf` (Bergen: E. B. Giertsen, 1899;
+HathiTrust's copy, umn.31951m01432797c, with a text layer) is the same book, hymn for hymn and number
+for number (the hymns of the third Sunday in Advent, nos. 115-118, stand on the same day in both), and
+fills what the 1903 scan lacks. The CSV's `pdf_page_1899` gives the page in it, and a row's note says
+what it was read for. So:
+
+- 18 hymns of the lists begin on a missing page. Their first lines are the register's, checked in the
+  1899 printing (the register's "Den signede Dag er os nu ted", no. 139, is the book's reading); their
+  PDF page is empty.
+- Nos. 198 (Epiphany 1, "Hvor gaar du hen, o søde Himmel-Søn") and 350 (Easter, Birgitte Boye's "Han er
+  opstanden! store Bud") are on missing pages and missing from the register too, whose page from "Guds
+  Engle sang i Stjernetal" to "Hvor To og Tre forsamlet er" the scan lacks. They are read in the 1899
+  printing.
 - Next to a missing page the scan cannot always show where the hymns for the High Mass end and those for
-  evensong begin. The 37 hymns so placed (nos. 119-120, 175-182, 230-235, 251-253, 266, 272, 290-293,
-  403, 431-438, 454 and 462-463) are left out.
-- The attribution of 24 hymns is on a missing or blurred page, and their `author` is empty.
+  evensong begin. Of the 37 hymns so placed (nos. 119-120, 175-182, 230-235, 251-253, 266, 272, 290-293,
+  403, 431-438, 454 and 462-463), 17 stand before the day's "Til Aftensang" in the 1899 printing and are
+  loaded: nos. 175-179 (New Year), 230-231 (Epiphany 5), 253 (Sexagesima), 266 (Lent 1, Luther's *Ein
+  feste Burg*), 290 (Laetare), 403 (Rogate), 431-434 (Pentecost), 454 (Trinity 1) and 462 (Trinity 2).
+  The other 20 belong to evensong. The 1899 text reads the heading on New Year's Day and on the fifth
+  Sunday after Epiphany as "Til Astensang" (the long s as s); the page images show it, at the top of the
+  page before nos. 180 and 232. Where both texts miss a heading, the other printing's supplies it (that
+  before no. 270 on Lent 1 in 1903, that before no. 463 on Trinity 2 in 1899).
+- The attribution of 24 hymns is on a missing or blurred page. All but nos. 197 and 198 take it from the
+  1899 printing's register of authors (PDF pp. 1027 ff.), which names the author and, for a translation,
+  the language and the translator ("Tysk ... Oversat af Brorson"); it is given in English ("J. H. Böhmer
+  (German); tr. Brorson"). For no. 434 the 1903 scan's line ("M. B. Landstad") is kept, and the
+  register's "Grundtvig, after the old day-song" is noted.
 - The text misreads the number of no. 362; the page shows it among the hymns for the High Mass of Easter
   Monday.
 
@@ -1392,12 +1411,12 @@ reads the Fraktur J as F or I; the attributions are given with J. So:
 the general day of prayer (Store Bededag) between Easter 3 and 4, and All Saints ("Alle Helgens Dag.
 Reformationsfest") between Trinity 21 and 22. It has no Trinity 27.
 
-**Originals.** 106 of the 284 hymns are identified, 95 certainly and 11 probably: 54 German, 43
-Danish, 4 Latin, 4 Norwegian and one Swedish (Olaus Petri's *O Fader vår, barmhärtig och god*). The
+**Originals.** 112 of the 303 hymns are identified, 101 certainly and 11 probably: 56 German, 46
+Danish, 5 Norwegian, 4 Latin and one Swedish (Olaus Petri's *O Fader vår, barmhärtig och god*). The
 attribution names the author, and the text shows the original: Luther's hymns (*Kom, du Folke-Frelser
 sand*, *Den Herre Krist i Dødsens Baand*, *Kom hid, og hør de ti Bud-Ord*), and Gerhardt's, Heermann's,
-Nicolai's and others'. A hymn is named by the lexicon (29 rows), else by the index's row for its original
-(49), else by the original's first line (28). Danish hymns that *Psalmebog for Kirke og Hjem* or the
+Nicolai's and others'. A hymn is named by the lexicon (30 rows), else by the index's row for its original
+(54), else by the original's first line (28). Danish hymns that *Psalmebog for Kirke og Hjem* or the
 Icelandic hymnal give are named as those books name them, though Landstad spells them otherwise (Kingo's
 *Hvad er det for en Snekke* is *Hvad er det for en Snække*), so that the lists group together. Danish and
 Norwegian hymns that the index has, Landstad's own among them (*Jeg veed mig en Søvn i Jesu Navn*), are
@@ -1553,6 +1572,35 @@ not Rodigast's. Three are probable: no. 107, which joins two Latin hymns (*Jesu 
 *Ascendit Christus hodie*); no. 446, Grundtvig's Danish of *Nun bitten wir* (hymn 113); and no. 477, whose
 first stanzas are Lobwasser's and the rest *Mag ich Unglück nicht widerstahn*. It is a modern witness
 (`MODERN`), which the table of Appendix 8.A does not count.
+
+#### The Lutheran Hymnary (1913)
+
+*The Lutheran Hymnary* (Minneapolis: Augsburg Publishing House, 1913), published by authority of the
+three Norwegian Lutheran synods in America, is in the Lutheran Hymn Index already (`TLHy`; the scan is
+`Hymnal Index/Hymnary Tables and PDFs/TLHy/TLHy.pdf`). Its section "The Church Year" (nos. 157-517)
+gathers its hymns under the Sundays and holy days, as Landstad's book does: each right-hand page is
+headed by its day ("Fourth Sunday in Advent"), and a hymn that opens a day on a left-hand page, whose head
+is "The Church Year", names the day in its own heading. The text layer has lost most of these small
+headings, so the days were read from the page heads in the images, page by page. `merge_hymnals.py`
+loads them as one witness, `The Lutheran Hymnary (1913)`: 347 hymns on 65 days, from Advent 1 to the
+twenty-sixth Sunday after Trinity, with Christmas Eve, New Year's Eve, the Sunday after New Year, Holy
+Thursday and All Saints' Day, which stands between Trinity 21 and 22 as in Landstad
+(`TLHy_1913_Church_Year_Hymns.csv`). The book does not say which of a day's hymns is to be the hymn of
+the day; a day has from one hymn (New Year's Eve) to twenty-two (Christmas). Its general hymns for "Lent
+and Passion Week" (nos. 296-309) belong to no day and are not loaded.
+
+Each hymn is its own row of the index, by its TLHy number, and is named by it, by the lexicon where the
+row is one of its hymns (37 rows). The first line is the index's (`tlhy_index`), and the original is
+given where the index's table of TLHy originals confirms it (107 rows). The page is the hymn's first, or
+the range of pages it begins in where it begins within a page. Notes:
+
+- The index puts TLHy 384 on two rows, both of Gerhardt's *Ich singe dir mit Herz und Mund*; it is taken
+  as that of TLH 569.
+- The page heads leave open whether no. 336 closes Easter or opens the first Sunday after Easter, whose
+  head stands over its last stanza; it is taken as Easter, since its heading names no day, as that of
+  every other hymn that opens a day on a left-hand page does.
+
+It is a modern witness, and Appendix 8.A does not count it.
 
 ### Lists of other churches
 
