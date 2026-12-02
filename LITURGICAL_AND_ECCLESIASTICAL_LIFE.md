@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 8,968 prescriptions from 82 witnesses, in two layers that must be kept apart.
+The database holds 9,395 prescriptions from 83 witnesses, in two layers that must be kept apart.
 Five of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Five of the witnesses are Anglican lists, loaded for comparison and flagged so; 
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 8,141 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 8,568 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - Selnecker's own account of the scheme he kept;
@@ -1771,11 +1771,12 @@ Five of the witnesses are Anglican lists, loaded for comparison and flagged so; 
   - the hymns of the day that the Gospel book of the Evangelical Lutheran Church of Finland,
     *Evankeliumikirja* (1999; revised edition, 2021), recommends for each Sunday and holy day, in
     Finnish, named by the hymn they translate as the church's own account of each hymn gives it;
-  - for comparison, five Anglican lists, flagged as such: Reginald Heber's *Hymns, written and
+  - for comparison, six Anglican lists, flagged as such: Reginald Heber's *Hymns, written and
     adapted to the weekly church service of the year* (New York, 1827), the hymns of the Sundays and
     festivals of the Diocese of Quebec's *Selection of Psalms and Hymns* (Toronto, 1834), the calendar
     of hymns of Christopher Wordsworth's *The Holy Year* (1864), the arrangement of hymns for every
-    Sunday of *The New Mitre Hymnal* (1875), and the hymn that *The English Hymnal* (1906) sets before
+    Sunday of *The New Mitre Hymnal* (1875), the seven hymns that *Common Praise* (1893) finds
+    appropriate for each Sunday, and the hymn that *The English Hymnal* (1906) sets before
     the Gospel of each Sunday and holy day.
 
 An order commands what shall be sung. A hymnal records what was sung, sometimes long after.
@@ -34501,7 +34502,7 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 82 witnesses in [`hymns.db`](#repo-hymns), 36 are counted as old.
+Of the 83 witnesses in [`hymns.db`](#repo-hymns), 36 are counted as old.
 
 | Group | Witnesses |
 |---|---|
@@ -34511,8 +34512,8 @@ Of the 82 witnesses in [`hymns.db`](#repo-hymns), 36 are counted as old.
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
-The other 46 witnesses are **not counted**: 34 modern lists, four Finnish church handbooks, two
-Slovak lists, a Czech hymnal and five Anglican lists. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
+The other 47 witnesses are **not counted**: 34 modern lists, four Finnish church handbooks, two
+Slovak lists, a Czech hymnal and six Anglican lists. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
 The modern witnesses are:
 
 - Krusemark's own series: Years A, B and C, and, on the days the three-year series does not
@@ -34555,9 +34556,10 @@ where the translation is certain or probable, and the rest by their own titles
 (`HYMN_GUIDE.md`). This table, of the German orders and hymnals, leaves them out.
 [§8.A.4](#s8-a-4) notes what they would change.
 
-The five Anglican lists, Heber's hymns for the Sundays and holy days (New York, 1827), the Quebec
+The six Anglican lists, Heber's hymns for the Sundays and holy days (New York, 1827), the Quebec
 *Selection of Psalms and Hymns* (1834), the calendar of hymns of Wordsworth's *The Holy Year* (1864),
-*The New Mitre Hymnal* (1875) and the hymns that *The English Hymnal* (1906) sets before the Gospel,
+*The New Mitre Hymnal* (1875), the hymns that *Common Praise* (1893) finds appropriate for each Sunday
+and the hymns that *The English Hymnal* (1906) sets before the Gospel,
 are in `hymns.db` for comparison only. They are not Lutheran, and the table counts
 none of them, whatever its date.
 

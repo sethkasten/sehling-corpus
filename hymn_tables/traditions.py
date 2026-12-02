@@ -17,6 +17,7 @@ NOT_LUTHERAN = {
     'Wordsworth, The Holy Year (1864)': 'Anglican',
     'Quebec, Psalms and Hymns (1834)': 'Anglican',
     'New Mitre Hymnal (1875)': 'Anglican',
+    'Common Praise (1893)': 'Anglican',
     'English Hymnal (1906)': 'Anglican',
 }
 

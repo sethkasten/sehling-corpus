@@ -89,7 +89,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **8,968 prescriptions** from **82 witnesses**, 77 of them Lutheran and five the
+The database holds **9,395 prescriptions** from **83 witnesses**, 77 of them Lutheran and six the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -97,7 +97,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 8,141 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 8,568 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -212,6 +212,7 @@ The hymnals and compilations below are Lutheran too.
 | Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
 | *A Selection of Psalms and Hymns for every Sunday and principal festival*, Diocese of Quebec (Toronto, 1834), its general index | 64 | 1 | **Anglican.** The hymn its index gives each Sunday and festival beside three psalms, by number |
 | *The New Mitre Hymnal* (1875), its arrangement of hymns for every Sunday | 256 | 1 | **Anglican.** Four or more hymns for each Sunday and holy day, by number |
+| *Common Praise* (twelfth edition, 1893), its hymns appropriate for particular Sundays | 427 | 1 | **Anglican.** Seven hymns for each Sunday and the chief holy days, by number |
 | *The English Hymnal* (1906), its hymns arranged for Sundays and holy days | 61 | 1 | **Anglican.** The first hymn of the Holy Communion of each day, sung before the Gospel, by number |
 
 #### Krusemark, and why only part of it is here
@@ -1598,6 +1599,19 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   first two are those the book prints for that Sunday ("the plan of adapting two hymns to each Sunday"):
   152 hymns, 256 rows on 57 days (`New_Mitre_Hymnal_1875.csv`). The table and the book's index of first
   lines were read from the page images, since the text layer of this book with music is unusable.
+- ***Common Praise; Psalms, Hymns, and Spiritual Songs, for use in the Church of England*** (London: Church
+  of England Book Society; the twelfth edition, 1893, whose preface to the first edition is dated July
+  1879): its tables "Hymns appropriate for particular Sundays" (PDF pp. 22–23),
+  which "may afford some assistance to Clergymen in selecting suitable hymns for the Sundays throughout the
+  year", seven hymns by number for each Sunday and for Christmas Day, the Epiphany, Ash Wednesday, Good
+  Friday and Ascension Day: 406 hymns, 427 rows on 61 days (`Common_Praise_1893_Sunday_Hymns.csv`; the
+  Internet Archive's `commonpraisepsal00unknuoft`). Hymns for the Holy Communion and for seasons such as
+  harvest, it says, "could not be included in a general table". The first lines are read
+  from the page images of the index of first lines and checked against the hymns themselves in the text
+  layer of the body, which also gives the numbers that the scan of two index pages cuts off. The book
+  numbers its metrical psalms (1–150) apart from its hymns; the table names hymns only. On the
+  twenty-fifth Sunday after Trinity the last digit of the third number is damaged in the scan, and is
+  read as 665 (noted in the row).
 - ***The English Hymnal*** (1906): its table "Hymns arranged for Sundays and Holy Days" (book pp. 913–923;
   the indexes on IMSLP) gives each day hymns for Mattins, the Holy Communion, Evensong and the procession.
   Of the Holy Communion's, sung "(1) before the Gospel; (2) at the Offertory; (3) at the Communion; (4)

@@ -303,7 +303,8 @@ def main():
         ('Anglican lists, for comparison (flagged [Anglican]): Heber\'s Hymns for the weekly church service of the '
          'year (1827), his hymns for each Sunday and holy day; the hymns of the calendar of Wordsworth\'s The Holy Year '
          '(1864); the hymn of each Sunday and festival of the Quebec Selection of Psalms and Hymns (1834); the four or '
-         'more hymns of each Sunday of the New Mitre Hymnal (1875); and the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
+         'more hymns of each Sunday of the New Mitre Hymnal (1875); the seven hymns that Common Praise (twelfth edition, 1893) finds '
+         'appropriate for each Sunday; and the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
          'Gospel. Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line. Appendix 8.A does not count them.', BODY),
