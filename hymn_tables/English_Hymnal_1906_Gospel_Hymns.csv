@@ -1,0 +1,62 @@
+seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_language,confidence,day,lexicon,index_ref,index_title,note
+1,Advent Sunday,before the Gospel,10,,3,Saviour eternal,,Salus aeterna,Latin,certain,Advent 1,,,,"the Sarum sequence of Advent, set before the Gospel as the sequence"
+2,Advent II,before the Gospel,10,,3,Saviour eternal,,Salus aeterna,Latin,certain,Advent 2,,,,"the Sarum sequence of Advent, set before the Gospel as the sequence"
+3,Advent III,before the Gospel,10,,3,Saviour eternal,,Salus aeterna,Latin,certain,Advent 3,,,,"the Sarum sequence of Advent, set before the Gospel as the sequence"
+4,Advent IV,before the Gospel,10,,3,Saviour eternal,,Salus aeterna,Latin,certain,Advent 4,,,,"the Sarum sequence of Advent, set before the Gospel as the sequence"
+5,Christmas Day,before the Gospel,22,,4,Come rejoicing,,Laetabundus,Latin,certain,Christmas,,,,"the Christmas sequence (the book: ""Sequence""), not TLH 82's ""Come rejoicing, praises voicing"""
+6,Christmas I,before the Gospel,22,,4,Come rejoicing,,Laetabundus,Latin,certain,Sunday after Christmas,,,,"the Christmas sequence (the book: ""Sequence""), not TLH 82's ""Come rejoicing, praises voicing"""
+7,The Epiphany,before the Gospel,19,,4,A great and mighty wonder,,,,certain,Epiphany,,LSB 383,A Great and Mighty Wonder,
+8,Epiphany I,before the Gospel,19,,4,A great and mighty wonder,,,,certain,Epiphany 1,,LSB 383,A Great and Mighty Wonder,
+9,Epiphany II (if not the last Sunday),before the Gospel,20,,4,Behold the great Creator makes,,,,,Epiphany 2,,,,
+10,Epiphany III (if not the last Sunday),before the Gospel,419 (Pt. 1),,4,"Jesu, the very thought of thee",,"Jesu, dulcis memoria",Latin,certain,Epiphany 3,,TLH 350,"Jesus, the Very Thought of Thee",part 1 of Caswall's translation
+11,Epiphany IV (if not the last Sunday),before the Gospel,419 (Pt. 2),,4,"O Jesu, King most wonderful",,"Iesu, Rex admirabilis",Latin,certain,Epiphany 4,,LSB 554,"O Jesus, King Most Wonderful",part 2 of Caswall's translation of Jesu dulcis memoria
+12,Epiphany V (if not the last Sunday),before the Gospel,419 (Pt. 3),,5,"O Jesu, thou the beauty art",,"Jesu, dulcis memoria",Latin,certain,Epiphany 5,,,,"part 3 of Caswall's translation (Jesu, decus angelicum)"
+13,Last Sunday after the Epiphany,before the Gospel,238 (Pt. 1 and 3),,5,Jesu!—the very thought is sweet,,"Jesu, dulcis memoria",Latin,probable,Epiphany 6,,TLH 350,"Jesus, the Very Thought of Thee","parts 1 and 3; the index's line is ""Jesus, the very thought is sweet""; the book's Last Sunday after the Epiphany, the Sunday before Septuagesima, whatever its number"
+14,Septuagesima,before the Gospel,64,,5,"Maker of earth, to thee alone",,,,,Septuagesima,,,,
+15,Sexagesima,before the Gospel,64,,5,"Maker of earth, to thee alone",,,,,Sexagesima,,,,
+16,Quinquagesima,before the Gospel,64,,5,"Maker of earth, to thee alone",,,,,Quinquagesima (Estomihi),,,,
+17,Ash Wednesday,before the Gospel,74,,5,"Have mercy, Lord, on me",,,,,Ash Wednesday,,,,
+18,Lent I,before the Gospel,92,,5,"When, rising from the bed of death",,,,certain,Lent 1 (Invocavit),,CHL 243,"When, Rising from the Bed of Death",
+19,Lent II,before the Gospel,92,,5,"When, rising from the bed of death",,,,certain,Lent 2 (Reminiscere),,CHL 243,"When, Rising from the Bed of Death",
+20,Lent III,before the Gospel,92,,6,"When, rising from the bed of death",,,,certain,Lent 3 (Oculi),,CHL 243,"When, Rising from the Bed of Death",
+21,Refreshment Sunday,before the Gospel,367,,6,As pants the hart for cooling streams,,,,certain,Lent 4 (Laetare),,TLH 525,As Pants the Hart for Cooling Streams,
+22,Passion Sunday,before the Gospel,98,,6,"Drop, drop, slow tears",,,,,Lent 5 (Judica),,,,
+23,Palm Sunday,before the Gospel,98,,6,"Drop, drop, slow tears",,,,,Palm Sunday,,,,
+24,Easter-Day,before the Gospel,130,,6,"Christians, to the Paschal Victim",,Victimae paschali laudes,Latin,certain,Easter,Victimae paschali laudes,LSB 460,"Christians, to the Paschal Victim",the Easter sequence
+25,Easter I,before the Gospel,130,,6,"Christians, to the Paschal Victim",,Victimae paschali laudes,Latin,certain,Easter 1 (Quasimodogeniti),Victimae paschali laudes,LSB 460,"Christians, to the Paschal Victim",the Easter sequence
+26,Easter II,before the Gospel,130,,7,"Christians, to the Paschal Victim",,Victimae paschali laudes,Latin,certain,Easter 2 (Misericordias Domini),Victimae paschali laudes,LSB 460,"Christians, to the Paschal Victim",the Easter sequence
+27,Easter III,before the Gospel,130,,7,"Christians, to the Paschal Victim",,Victimae paschali laudes,Latin,certain,Easter 3 (Jubilate),Victimae paschali laudes,LSB 460,"Christians, to the Paschal Victim",the Easter sequence
+28,Easter IV,before the Gospel,130,,7,"Christians, to the Paschal Victim",,Victimae paschali laudes,Latin,certain,Easter 4 (Cantate),Victimae paschali laudes,LSB 460,"Christians, to the Paschal Victim",the Easter sequence
+29,Rogation Sunday,before the Gospel,475,,7,"Rejoice, O land, in God thy might",,,,,Easter 5 (Rogate),,,,
+30,Ascension Day,before the Gospel,148,,7,The Lord ascendeth up on high,,,,certain,Ascension,,TLHy 362,The Lord Ascendeth Up on High,
+31,Ascension I,before the Gospel,149,,7,Thou art gone up on high,,,,certain,Sunday after Ascension (Exaudi),,TLHy 368,Thou Art Gone Up on High,
+32,Whitsunday,before the Gospel,155,,7,"Come, thou holy Paraclete",,"Veni, sancte Spiritus",Latin,certain,Pentecost,Veni sancte Spiritus,,,the Whitsun sequence
+33,Trinity Sunday,before the Gospel,163,,8,O Unity of threefold light,,,,,Trinity Sunday,,,,
+34,Trinity I,before the Gospel,312,,8,"Here, O my Lord, I see thee face to face",,,,certain,Trinity 1,,LSB 631,"Here, O My Lord, I See Thee Face to Face",
+35,Trinity II,before the Gospel,312,,8,"Here, O my Lord, I see thee face to face",,,,certain,Trinity 2,,LSB 631,"Here, O My Lord, I See Thee Face to Face",
+36,Trinity III,before the Gospel,463,,8,O thou in all thy might so far,,,,certain,Trinity 3,,SBH 480a,O Thou in All Thy Might So Far,
+37,Trinity IV,before the Gospel,472,,8,Pray that Jerusalem may have,,,,,Trinity 4,,,,
+38,Trinity V,before the Gospel,428,,8,Let saints on earth in concert sing,,,,,Trinity 5,,,,
+39,Trinity VI,before the Gospel,472,,8,Pray that Jerusalem may have,,,,,Trinity 6,,,,
+40,Trinity VII,before the Gospel,443,,8,My spirit longs for thee,,,,,Trinity 7,,,,
+41,Trinity VIII,before the Gospel,443,,9,My spirit longs for thee,,,,,Trinity 8,,,,
+42,Trinity IX,before the Gospel,598,,9,"Jesu, good above all other",,,,,Trinity 9,,,,
+43,Trinity X,before the Gospel,453,,9,"O Holy Spirit, Lord of grace",,"O fons amoris, Spiritus",Latin,certain,Trinity 10,,,,"Coffin's hymn, as the book's index of originals gives it"
+44,Trinity XI,before the Gospel,300,,9,According to thy gracious word,,,,certain,Trinity 11,,TLHy 151,According to Thy Gracious Word,
+45,Trinity XII,before the Gospel,453,,9,"O Holy Spirit, Lord of grace",,"O fons amoris, Spiritus",Latin,certain,Trinity 12,,,,"Coffin's hymn, as the book's index of originals gives it"
+46,Trinity XIII,before the Gospel,333,,9,"Victim Divine, thy grace we claim",,,,certain,Trinity 13,,SBH 274a,"Victim Divine, Your Grace We Claim",
+47,Trinity XIV,before the Gospel,238 (Pt. 1 and 3),,9,Jesu!—the very thought is sweet,,"Jesu, dulcis memoria",Latin,probable,Trinity 14,,TLH 350,"Jesus, the Very Thought of Thee","parts 1 and 3; the index's line is ""Jesus, the very thought is sweet"""
+48,Trinity XV,before the Gospel,457,,10,"O Lord, how happy should we be",,,,,Trinity 15,,,,
+49,Trinity XVI,before the Gospel,387,,10,"Father of heaven, whose love profound",,,,certain,Trinity 16,,TLH 242,"Father of Heaven, Whose Love Profound",
+50,Trinity XVII,before the Gospel,453,,10,"O Holy Spirit, Lord of grace",,"O fons amoris, Spiritus",Latin,certain,Trinity 17,,,,"Coffin's hymn, as the book's index of originals gives it"
+51,Trinity XVIII,before the Gospel,463,,10,O thou in all thy might so far,,,,certain,Trinity 18,,SBH 480a,O Thou in All Thy Might So Far,
+52,Trinity XIX,before the Gospel,320,,10,"My God, and is thy Table spread",,,,certain,Trinity 19,,ELH 323,"My God, and Is Thy Table Spread",
+53,Trinity XX,before the Gospel,475,,10,"Rejoice, O land, in God thy might",,,,,Trinity 20,,,,
+54,Trinity XXI,before the Gospel,454,,10,O King enthroned on high,,,,,Trinity 21,,,,
+55,Trinity XXII,before the Gospel,419 (Pt. 1),,10,"Jesu, the very thought of thee",,"Jesu, dulcis memoria",Latin,certain,Trinity 22,,TLH 350,"Jesus, the Very Thought of Thee",part 1 of Caswall's translation
+56,Trinity XXIII,before the Gospel,238 (Pt. 1 and 3),,11,Jesu!—the very thought is sweet,,"Jesu, dulcis memoria",Latin,probable,Trinity 23,,TLH 350,"Jesus, the Very Thought of Thee","parts 1 and 3; the index's line is ""Jesus, the very thought is sweet"""
+57,Trinity XXIV,before the Gospel,238 (Pt. 1 and 3),,11,Jesu!—the very thought is sweet,,"Jesu, dulcis memoria",Latin,probable,Trinity 24,,TLH 350,"Jesus, the Very Thought of Thee","parts 1 and 3; the index's line is ""Jesus, the very thought is sweet"""
+58,Last Sunday after Trinity,before the Gospel,447,,11,"O God of Bethel, by whose hand",,,,certain,Trinity 27,,TLHy 286,"O God of Bethel, by Whose Hand","the book's Last Sunday after Trinity, the Sunday next before Advent, placed on the last Sunday of the church year"
+59,Dedication Festival and Octave,before the Gospel,172,,11,Sion's daughters,,,,,Church Dedication,,,,
+60,Michaelmas,before the Gospel,246,,12,"They come, God's messengers of love",,,,certain,St Michael (29 Sept),,CSB 253,"They Come, God's Messengers of Love",
+61,All Saints,before the Gospel,253,,12,"Spouse of Christ, in arms contending",,"Sponsa Christi, quae per orbem",Latin,probable,All Saints (1 Nov),,,,the All Saints sequence

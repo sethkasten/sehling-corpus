@@ -1,0 +1,65 @@
+seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_language,confidence,day,lexicon,index_ref,index_title,note
+1,"Advent, 1st Sunday",,1,,215,Hark the glad sound! the Saviour comes,,,,certain,Advent 1,,LSB 349,Hark the Glad Sound,
+2,2d Sunday,,2,,215,"Lo, he comes! in clouds descending",,,,probable,Advent 2,,LSB 336,Lo! He Comes with Clouds Descending,"the index's first line has ""with clouds"""
+3,3d Sunday,,3,,215,Whene'er the angry passions rise,,,,certain,Advent 3,,TBW67 71,Whene'er the Angry Passions Rise,
+4,4th Sunday,,4,,215,Praise the Lord! ye heav'ns adore him,,,,certain,Advent 4,,ELH 64,"Praise the Lord, Ye Heavens Adore Him",
+5,Christmas Day,,5,,215,"Hark, the herald angels sing",,,,certain,Christmas,,LSB 380,Hark! the Herald Angels Sing,
+6,Christmas Day,,6,,215,High let us swell our tuneful notes,,,,certain,Christmas,,CHL 98,High Let Us Swell Our Tuneful Notes,
+7,Christmas Day,,7,,215,While shepherds watched their flocks by night,,,,certain,Christmas,,TLH 109,While Shepherds Watched Their Flocks by Night,
+8,1st Sunday after Christmas Day,,8,,215,"When all thy mercies, O my God",,,,certain,Sunday after Christmas,,TLH 31,"When All Thy Mercies, O My God",
+9,2d Sunday (also Circumcision),,9,,215,"The God of life, whose constant care",,,,,Christmas 2,,,,"the index's ""2d Sunday (also Circumcision)"""
+10,2d Sunday (also Circumcision),,9,,215,"The God of life, whose constant care",,,,,New Year (Circumcision),,,,"the index's ""2d Sunday (also Circumcision)"""
+11,"After Epiphany, 1st Sunday",,10,,215,"O God, who by thy star didst lead",,,,,Epiphany 1,,,,"the body heads the hymn ""Epiphany"""
+12,2d Sunday after Epiphany,,11,,216,How beauteous are their feet,,,,certain,Epiphany 2,,TLH 487,How Beauteous Are Their Feet,
+13,3d Sunday,,12,,216,"The Lord shall reign, where'er the sun",,,,probable,Epiphany 3,,LSB 832,Jesus Shall Reign,"Watts's ""Jesus shall reign where'er the sun"", with ""The Lord"" for ""Jesus"""
+14,4th Sunday,,13,,216,O God of Bethel! by whose hand,,,,certain,Epiphany 4,,TLHy 286,"O God of Bethel, by Whose Hand",
+15,5th Sunday,,14,,216,"The angel comes, he comes to reap",,,,certain,Epiphany 5,,CHL 694,"The Angel Comes, He Comes to Reap",
+16,6th Sunday,,2,,216,"Lo, he comes! in clouds descending",,,,probable,Epiphany 6,,LSB 336,Lo! He Comes with Clouds Descending,"the index's first line has ""with clouds"""
+17,Septuagesima,,15,,216,The spacious firmament on high,,,,certain,Septuagesima,,SBH 442,The Spacious Firmament on High,
+18,Sexagesima,,16,,216,O God! by whom the seed is giv'n,,,,,Sexagesima,,,,
+19,Quinquagesima,,17,,216,Welcome news the gospel brings,,,,,Quinquagesima (Estomihi),,,,
+20,Ash Wednesday,,18,,217,"O Lord, turn not thy face away",,,,certain,Ash Wednesday,,TLHy 470,"O Lord, Turn Not Thy Face Away",
+21,"In Lent, 1st Sunday",,19,,217,When rising from the bed of death,,,,certain,Lent 1 (Invocavit),,CHL 243,"When, Rising from the Bed of Death",
+22,2d Sunday,,20,,217,"Oh, help us, Lord! each hour of need",,,,certain,Lent 2 (Reminiscere),,CHL 584,"O Help Us, Lord! Each Hour of Need",
+23,3d Sunday,,21,,217,"O Thou, to whose all searching sight",,,,certain,Lent 3 (Oculi),,TLHy 246,"O Thou, to Whose All-Searching Sight",
+24,4th Sunday,,22,,217,How sweet the name of Jesus sounds,,,,certain,Lent 4 (Laetare),,LSB 524,How Sweet the Name of Jesus Sounds,
+25,5th Sunday,,23,,217,"O Thou, whom neither time nor space",,,,,Lent 5 (Judica),,,,
+26,Sun. bef. Easter or Palm Sunday,,24,,217,"Dark was the night, and cold the ground",,,,,Palm Sunday,,,,
+27,Good Friday,,25,,217,When I survey the wondrous cross,,,,certain,Good Friday,,LSB 425,When I Survey the Wondrous Cross,
+28,Easter Day,,26,,218,Jesus Christ is risen to-day,,,,certain,Easter,,LSB 457,Jesus Christ Is Risen Today,
+29,Easter Day,,27,,218,The Sun of Righteousness appears,,,,,Easter,,,,
+30,"After Easter, 1st Sunday",,28,,218,Ye faithful souls who Jesus know,,,,certain,Easter 1 (Quasimodogeniti),,CHL 557,"Ye Faithful Souls, Who Jesus Know",
+31,2d Sunday,,29,,218,The Lord my pasture shall prepare,,,,certain,Easter 2 (Misericordias Domini),,TLH 368,The Lord My Pasture Shall Prepare,
+32,3d Sunday,,30,,218,God moves in a mysterious way,,,,certain,Easter 3 (Jubilate),,LSB 765,God Moves in a Mysterious Way,
+33,4th Sunday,,31,,218,"Come, holy spirit, heav'nly dove",,,,certain,Easter 4 (Cantate),,ELHB 255,"Come, Holy Spirit, Heavenly Dove",
+34,5th Sunday,,32,,218,O for a heart to praise my God,,,,certain,Easter 5 (Rogate),,SBH 389,O for a Heart to Praise My God,
+35,Ascension Day,,33,,218,Our Lord is risen from the dead,,,,certain,Ascension,,ELHB 232,Our Lord Is Risen from the Dead,
+36,Sunday after Ascension,,34,,218,How glorious is the King to-day!,,,,,Sunday after Ascension (Exaudi),,,,
+37,Whit-Sunday,,36,,219,"Come, Holy Ghost, Creator! come",,"Veni, Creator Spiritus",Latin,certain,Pentecost,Veni creator Spiritus,,,Tate and Brady's version
+38,Whit-Sunday,,35,,219,Spirit of Truth! on this thy day,,,,certain,Pentecost,,CHL 566,"Spirit of Truth, on This Thy Day",
+39,Trinity Sunday,,37,,219,Father of Heav'n! whose love profound,,,,certain,Trinity Sunday,,TLH 242,"Father of Heaven, Whose Love Profound",
+40,"After Trinity, 1st Sunday",,38,,219,When sinners utter boasting words,,,,,Trinity 1,,,,
+41,"After Trinity, 2d Sunday",,39,,219,Father of Mercies! in thy word,,,,certain,Trinity 2,,TLH 284,"Father of Mercies, in Thy Word",
+42,"After Trinity, 3d Sunday",,40,,219,"To thee, we come, our God, to thee",,,,,Trinity 3,,,,
+43,"After Trinity, 4th Sunday",,41,,219,Alas! what hourly dangers rise,,,,certain,Trinity 4,,CHL 586,Alas! What Hourly Dangers Rise,
+44,"After Trinity, 5th Sunday",,42,,219,Creator of the rolling flood!,,,,,Trinity 5,,,,
+45,"After Trinity, 6th Sunday",,43,,219,"How David, when by sin deceiv'd",,,,,Trinity 6,,,,
+46,"After Trinity, 7th Sunday",,13,,220,O God of Bethel! by whose hand,,,,certain,Trinity 7,,TLHy 286,"O God of Bethel, by Whose Hand",
+47,"After Trinity, 8th Sunday",,8,,220,"When all thy mercies, O my God",,,,certain,Trinity 8,,TLH 31,"When All Thy Mercies, O My God",
+48,"After Trinity, 9th Sunday",,22,,220,How sweet the name of Jesus sounds,,,,certain,Trinity 9,,LSB 524,How Sweet the Name of Jesus Sounds,
+49,"After Trinity, 10th Sunday",,44,,220,"Jesus, refuge of my soul",,,,probable,Trinity 10,,TLH 345,"Jesus, Lover of My Soul","Wesley's ""Jesus, lover of my soul"", altered"
+50,"After Trinity, 11th Sunday",,18,,220,"O Lord, turn not thy face away",,,,certain,Trinity 11,,TLHy 470,"O Lord, Turn Not Thy Face Away",
+51,"After Trinity, 12th Sunday",,45,,220,What various hindrances we meet,,,,certain,Trinity 12,,CHL 638,What Various Hindrances We Meet,
+52,"After Trinity, 13th Sunday",,46,,220,Blest is the man whose soft'ning heart,,,,certain,Trinity 13,,TBW67 224,Blest Is the Man Whose Softening Heart,
+53,"After Trinity, 14th Sunday",,47,,220,"Saviour, source of every blessing",,,,certain,Trinity 14,,LSB 686,"Come, Thou Fount of Every Blessing","Robinson's ""Come, thou fount of every blessing"", in another form, which the index records"
+54,"After Trinity, 15th Sunday",,48,,221,Almighty Father of mankind,,,,,Trinity 15,,,,
+55,"After Trinity, 16th Sunday",,49,,221,There is a land of pure delight,,,,certain,Trinity 16,,TLHy 611,There Is a Land of Pure Delight,
+56,"After Trinity, 17th Sunday",,3,,221,Whene'er the angry passions rise,,,,certain,Trinity 17,,TBW67 71,Whene'er the Angry Passions Rise,
+57,"After Trinity, 18th Sunday",,50,,221,"The law commands, and makes us know",,,,certain,Trinity 18,,TLH 289,The Law Commands and Makes Us Know,
+58,"After Trinity, 19th Sunday",,51,,221,"Holy Ghost, dispel our sadness",,,,certain,Trinity 19,,ELH 20,"Holy Ghost, Dispel Our Sadness",Toplady's translation of Gerhardt's O du allersüsste Freude
+59,"After Trinity, 20th Sunday",,52,,221,"Lord, have mercy, and remove us",,,,,Trinity 20,,,,
+60,"After Trinity, 21st Sunday",,53,,221,"Soldiers of Christ, arise",,,,certain,Trinity 21,,TLH 450,"Soldiers of Christ, Arise",
+61,"After Trinity, 22d Sunday",,54,,221,Blest is the tie that binds,,,,probable,Trinity 22,,LSB 649,Blest Be the Tie That Binds,"the index's first line has ""Blest be the tie"""
+62,"After Trinity, 23d Sunday",,55,,222,Oh! for a closer walk with God,,,,certain,Trinity 23,,TLHy 501,O for a Closer Walk with God,
+63,"After Trinity, 24th Sunday",,56,,222,"Come ye, that love the Lord",,,,certain,Trinity 24,,LSB 669,"Come, We That Love the Lord",
+64,"After Trinity, 25th Sunday",,57,,222,With one consent let all the earth,,,,certain,Trinity 25,,TBW67 9,With One Consent Let All the Earth,

@@ -7,10 +7,11 @@ from openpyxl.utils import get_column_letter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bridge
 import merge_elberfeld, merge_finnish, merge_hymnals, merge_ingemann, merge_ingria, merge_krusemark, merge_latvia
-import merge_lbw
+import merge_anglican, merge_lbw
 import merge_sbh, merge_slovak, merge_tasbh, merge_te_laudamus, merge_zavorka
 from resolve import by_occasion
 from editorial import EDITORIAL
+import traditions
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB  = os.path.join(HERE, '..', 'hymns.db')
@@ -72,7 +73,7 @@ def load():
         # the Latvian Proprium's the same way, else by the Latvian first line; Závorka's Rubryka's by the
         # lexicon, else by the original's title, else by the Czech title; Ingemann's hymns, none of
         # which the lexicon has, by their Danish first lines; the nineteenth-century Scandinavian
-        # hymnals' as the Latvian Proprium's, else by their own first lines
+        # hymnals' as the Latvian Proprium's, else by their own first lines; the Anglican lists' the same way
         by_number, name = False, None
         if not ident and wit in merge_finnish.WITNESSES:
             ident, by_number = merge_finnish.canonical(src), True
@@ -97,6 +98,9 @@ def load():
         elif not ident and wit in merge_hymnals.WITNESSES:
             ident, by_number = merge_hymnals.canonical(src), True
             if not ident: name = merge_hymnals.name(src)
+        elif not ident and wit in merge_anglican.WITNESSES:
+            ident, by_number = merge_anglican.canonical(src), True
+            if not ident: name = merge_anglican.name(src)
         elif not ident and src.startswith(merge_te_laudamus.WITNESS + ' (via'):
             ident, by_number = merge_te_laudamus.canonical(src), True
         elif not ident and src.startswith(merge_lbw.WITNESS + ' (via'):
@@ -187,6 +191,9 @@ def main():
     rows = load()
     occasions = sorted({r['occ'] for r in rows}, key=sort_key)
     witnesses = sorted({r['wit'] for r in rows})
+    by_trad = collections.Counter(traditions.tradition(w) for w in witnesses)
+    others = ''.join(f', {n} of them {t}' for t, n in sorted(by_trad.items()) if t != 'Lutheran')
+    others = f' ({others[2:]})' if others else ''
     wb = Workbook()
 
     # ---------------- Read me ----------------
@@ -194,7 +201,7 @@ def main():
     notes = [
         ('Sehling Corpus — chief hymn (Hauptlied) prescriptions', TITLE),
         ('', BODY),
-        (f'{len(rows):,} prescriptions · {len(occasions)} occasions · {len(witnesses)} witnesses', BOLD),
+        (f'{len(rows):,} prescriptions · {len(occasions)} occasions · {len(witnesses)} witnesses{others}', BOLD),
         ('Generated from hymns.db. Rebuild with hymn_tables/export_xlsx.py.', BODY),
         ('Counts are computed at export time, not by live formulas — re-run the exporter after changing the database.', BODY),
         ('', BODY),
@@ -202,11 +209,17 @@ def main():
         ('Compare by day — every hymn proposed for each day, with how many witnesses back it. Start here.', BODY),
         ('Matrix — one row per day, one column per witness.', BODY),
         ('All prescriptions — the full table, one row per prescription, with autofilter.', BODY),
-        ('Witnesses — who each witness is, and which document they were read from.', BODY),
+        ('Witnesses — who each witness is, which document they were read from, and its church tradition.', BODY),
         ('', BODY),
         ('Two layers of evidence — do not flatten them', BOLD),
         ('Sehling rows are 16th-c. churches ORDERING what shall be sung.', BODY),
         ('Hymnal and compilation rows are books RECORDING what was sung, sometimes a century later.', BODY),
+        ('', BODY),
+        ('Not every witness is Lutheran', BOLD),
+        ('A few lists of the Church of England and the churches in communion with it, and of the Moravian Church, '
+         'are loaded for comparison. They are flagged: the Witnesses sheet gives each witness\'s tradition, and '
+         'Compare by day and the Matrix put [Anglican] or [Moravian] after the name. Count them apart from the '
+         'Lutheran witnesses; Appendix 8.A of the book does not count them.', BODY),
         ('', BODY),
         ('Things that will bite you', BOLD),
         ('Counting is by WITNESS, not by document. Selnecker is attested by three compilations and counted once.', BODY),
@@ -274,13 +287,32 @@ def main():
          'three for each day, one witness. Psalmebog for Kirke og Hjem (1905): the hymns that the Danish hymnal names for '
          'each Sunday and holy day under each of the two series of Gospels, one witness. Landstad, Kirkesalmebog (1903): '
          'the hymns that Landstad\'s hymnal (1869-70; the Minneapolis printing of 1903) prints for each Sunday and holy day '
-         'under "Til Høimesse", one witness. Heczko, Kancjonał (1914): the five hymns for the Gospel and five for the '
+         'under "Til Høimesse", one witness; what the scan of that printing lacks is read in the Bergen printing of 1899, '
+         'the same book number for number. Heczko, Kancjonał (1914): the five hymns for the Gospel and five for the '
          'Epistle of each Sunday and holy day that the Polish Lutheran hymnal of Cieszyn (1865; the sixteenth edition, '
          '[1914?]) chooses in its table "Wybór pieśni", one witness. Their rows give the first lines, '
          'with a literal English gloss; a hymn is named by the lexicon, else by the index\'s row for its original, else by '
          'the original\'s title, where the text shows it certainly or probably, else by its own first line. Heczko\'s '
          'hymns from the Czech are named by the Czech first line as the Slovak lists or Závorka\'s Rubryka print it, '
          'where those lists have them, so that they group. Modern witnesses.', BODY),
+        ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
+         'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
+         'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '
+         'witness.', BODY),
+        ('Finnish Evankeliumikirja (2021): the hymns of the day ("Pv", päivän virsi) that the Gospel book of the '
+         'Evangelical Lutheran Church of Finland recommends for each Sunday and holy day, two to five, by number in the '
+         'hymnal of 1986, one witness. Its rows give the Finnish first lines, with a literal English gloss; a hymn is '
+         'named by the lexicon, else by the index\'s row for its original, else by the original\'s title, as the '
+         'church\'s own account of each hymn (virsikirja.fi) gives the original, else by its Finnish first line. A '
+         'modern witness.', BODY),
+        ('Anglican lists, for comparison (flagged [Anglican]): Heber\'s Hymns for the weekly church service of the '
+         'year (1827), his hymns for each Sunday and holy day; the hymns of the calendar of Wordsworth\'s The Holy Year '
+         '(1864); the hymn of each Sunday and festival of the Quebec Selection of Psalms and Hymns (1834); the four or '
+         'more hymns of each Sunday of the New Mitre Hymnal (1875); the seven hymns that Common Praise (twelfth edition, 1893) finds '
+         'appropriate for each Sunday; and the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
+         'Gospel. Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
+         'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
+         'first line. Appendix 8.A does not count them.', BODY),
         ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day the old witnesses leave open '
          '(Quasimodogeniti, Easter Monday, Pentecost Monday) or divide too widely to choose (Quinquagesima, where it is the '
          'hymn with the most witnesses). It is not a witness and is not counted.', BODY),
@@ -331,7 +363,7 @@ def main():
             # writes them with no cached value -- they would read as blank everywhere
             # except Excel itself.
             ws.cell(row=rownum, column=4, value=len(wits))
-            ws.cell(row=rownum, column=5, value='; '.join(sorted(wits)))
+            ws.cell(row=rownum, column=5, value='; '.join(traditions.label(w) for w in sorted(wits)))
             if (occ, ident) in edit:
                 ws.cell(row=rownum, column=6, value='Assigned')
             for col in range(1, 7):
@@ -349,7 +381,7 @@ def main():
 
     # ---------------- Matrix ----------------
     ws = wb.create_sheet('Matrix', 2)
-    ws.append(['Occasion', 'Witnesses'] + witnesses)
+    ws.append(['Occasion', 'Witnesses'] + [traditions.label(w) for w in witnesses])
     cells = collections.defaultdict(list)
     for r in rows:
         if r['ident'] not in cells[(r['occ'], r['wit'])]:
@@ -373,7 +405,7 @@ def main():
 
     # ---------------- Witnesses ----------------
     ws = wb.create_sheet('Witnesses', 4)
-    heads = ['Witness','Prescriptions','Read from (compilation)','Layer']
+    heads = ['Witness','Prescriptions','Read from (compilation)','Layer','Tradition']
     ws.append(heads)
     meta = {}
     for r in rows:
@@ -385,11 +417,12 @@ def main():
         ws.cell(row=i, column=2, value=sum(1 for r in rows if r['wit'] == w)).font = BODY
         ws.cell(row=i, column=3, value=' | '.join(sorted(meta[w]))).font = BODY
         ws.cell(row=i, column=4, value=layer).font = BODY
+        ws.cell(row=i, column=5, value=traditions.tradition(w)).font = BODY
         ws.cell(row=i, column=3).alignment = Alignment(wrap_text=True, vertical='top')
     style_header(ws, len(heads))
-    for w_, col in zip([46, 14, 72, 22], 'ABCD'):
+    for w_, col in zip([46, 14, 72, 22, 12], 'ABCDE'):
         ws.column_dimensions[col].width = w_
-    ws.auto_filter.ref = f'A1:D{ws.max_row}'
+    ws.auto_filter.ref = f'A1:E{ws.max_row}'
 
     wb.save(OUT)
     print('wrote', OUT)
