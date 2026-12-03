@@ -1729,9 +1729,10 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   Index (two 'probable', the index's hymnals altering the first words: "Come, pure hearts, in sweetest
   measures" is TLH 282, "For thy dear saints, O Lord" TLH 468), one is the lexicon's *Veni sancte
   Spiritus* (Caswall's "Come, thou Holy Spirit, come"), and 14 English hymns the index lacks keep their
-  own first lines. A lead for the index: it puts Samuel Longfellow's "Holy Spirit, truth divine" (LBW
-  257, SBH 130, ELW 398) on the row of Andrew Reed's "Holy Ghost, with light divine" (LSB 496, TLH 234),
-  and Douglas's two rows of it take that row.
+  own first lines. Samuel Longfellow's "Holy Spirit, truth divine" (LBW 257, SBH 130, ELW 398), which the
+  index had kept on the row of Andrew Reed's "Holy Ghost, with light divine" (LSB 496, TLH 234), now has
+  a row of its own (`Hymnal Index/README.md`), and Douglas's two rows of it take it, as does the SBH Hymn
+  of the Week's Trinity 13.
 
 The first lines of these two lists are the editor's, checked against the text layer; five slips are
 mended from the page: "behold form far" ("Sons of men, behold from far") and "Sina's brow" in the
