@@ -89,7 +89,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **10,028 prescriptions** from **86 witnesses**, 78 of them Lutheran and eight the
+The database holds **10,134 prescriptions** from **87 witnesses**, 78 of them Lutheran and nine the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -97,7 +97,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 9,201 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 9,307 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -217,6 +217,7 @@ The hymnals and compilations below are Lutheran too.
 | *The English Hymnal* (1906), its hymns arranged for Sundays and holy days | 61 | 1 | **Anglican.** The first hymn of the Holy Communion of each day, sung before the Gospel, by number |
 | *A Selection of Psalms and Hymns, adapted in portions, for every Sunday and festival of the Church of England*, by a Layman (London, 1829) | 58 | 1 | **Anglican.** The morning hymn of each Sunday and holy day, by first line |
 | Stretton, *Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical Year* (London, 1850) | 195 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to three, by first line |
+| Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 
 #### Krusemark, and why only part of it is here
 
@@ -1705,6 +1706,33 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   after `Holy Week`), and so, for this list, are St Mark, St Barnabas and St Luke, which Wordsworth's
   list also has. The book heads many of its second hymns with their Latin titles (*Creator alme
   siderum*, *Vexilla regis*), many of them hymns of the Roman and Paris breviaries.
+- **Douglas**, "Notes on the New Hymnal", second series (I–LIV), in the weekly *The Living Church*
+  (Milwaukee), 3 December 1921 to 16 December 1922 (each issue at
+  `d7u3dh9x9blzp.cloudfront.net/<year>/<m>.<d>.<year>.pdf`): Winfred Douglas, musical editor of the
+  Episcopal Church's Hymnal of 1916 ("the New Hymnal"), suggests for the Holy Communion of each Sunday
+  and holy day, a week or so ahead, an Introit, a Sequence, an Offertory, a Communion and a Final hymn,
+  by number in that hymnal and first line, often with a second choice ("or"). The Sequence, sung between
+  the Epistle and the Gospel, as the English Hymnal's first hymn is, is loaded with his alternatives
+  (20): 106 rows on 82 days from 53 issues (`Douglas_1921_22_Sequence_Hymns.csv`). They are read in the
+  issues' text layers; the doubtful ones (Septuagesima, Ash Wednesday, the Annunciation, the ninth,
+  thirteenth, sixteenth and twenty-third Sundays after Trinity, St Michael, the Third Sunday in Advent
+  and a few others) on the page images. The series begins at Christmas 1921 (its first note gives the
+  hymns of the Midnight Mass, its third those of the early and the late Eucharist) and reaches the Fourth
+  Sunday in Advent 1922, so its Advent is that of 1922; the note of 16 December 1922 then gives the
+  Midnight Mass of 1921 again, which is not loaded twice. There is no note for Whitsunday (the issue of
+  27 May 1922 has none, nor has that of 10 December 1921), and Good Friday has hymns for the Three Hours,
+  not for a Communion. The Sixth Sunday after the Epiphany has two lists, "at the close of the
+  Epiphany-tide" (`Epiphany 6`) and for its service at the close of Trinity-tide (not loaded); the
+  Twenty-first Sunday after Trinity has two, on the Epistle and on the Gospel (both loaded); the
+  Twenty-fourth Sunday after Trinity and "the Sunday next before Advent" (`Trinity 27`, as the English
+  Hymnal's last Sunday) each have their own. Of the 95 first lines, 80 are rows of the Lutheran Hymn
+  Index (two 'probable', the index's hymnals altering the first words: "Come, pure hearts, in sweetest
+  measures" is TLH 282, "For thy dear saints, O Lord" TLH 468), one is the lexicon's *Veni sancte
+  Spiritus* (Caswall's "Come, thou Holy Spirit, come"), and 14 English hymns the index lacks keep their
+  own first lines. Samuel Longfellow's "Holy Spirit, truth divine" (LBW 257, SBH 130, ELW 398), which the
+  index had kept on the row of Andrew Reed's "Holy Ghost, with light divine" (LSB 496, TLH 234), now has
+  a row of its own (`Hymnal Index/README.md`), and Douglas's two rows of it take it, as does the SBH Hymn
+  of the Week's Trinity 13.
 
 The first lines of these two lists are the editor's, checked against the text layer; five slips are
 mended from the page: "behold form far" ("Sons of men, behold from far") and "Sina's brow" in the
@@ -1726,21 +1754,22 @@ and Stretton's lists alike.
 
 Stretton's Latin titles name his hymns so: by the index's row for the Latin hymn where it has one (*Dies
 irae*, TLH 607; *Splendor paternae gloriae*, ELH 487; *Christe, sanctorum decus angelorum*, LH 80; Thomas
-Aquinas's *Pange lingua gloriosi corporis mysterium*, LSB 630), else by the lexicon (*Conditor alme
-siderum*, *A solis ortus cardine*, *Audi benigne conditor*, *Vexilla regis prodeunt*, *Veni creator
-Spiritus*, *Beata nobis gaudia*), else by the Latin title (*Quicumque Christum quaeritis*, *Supreme motor
-cordium* and twenty-nine more). Several are the recasts of the Roman Breviary of 1632, and are taken for
-the hymns they recast, as 'probable': *Crudelis Herodes* for Sedulius's *Hostis Herodes impie* (the
-lexicon's), *Ad regis agni dapes* for *Ad coenam agni providi* (LSB 633), *Te splendor et virtus Patris*
-for *Tibi, Christe, splendor Patris* (TLH 257), *Quem terra, pontus, sidera* for Fortunatus's *Quem
-terra, pontus, aethera* (LH 79) and *Coelestis urbs Jerusalem* for *Urbs beata Jerusalem* (SBH 245a).
-*Aurora coelum purpurat*, the recast of *Aurora lucis rutilat*, keeps its own title, since neither the
-lexicon nor the index has the older hymn. Two fixes came with these lists. The index records the Latin of
-Thomas's hymn (LSB 630) only as far as it opens like Fortunatus's *Pange lingua gloriosi*, so
-`index_rows.hymn` took the row for the lexicon's hymn; `NOT_ITS_ORIGINAL` now keeps it apart (*Hymn
-identity across languages*, below). And `resolve.py` had read the B of *Beata nobis gaudia* as a stray
-OCR siglum, which it strips from the front of a title; it now takes for one only a lower-case b before a
-space or a capital. Neither fix changes a row that was in `hymns.db` before.
+Aquinas's *Pange lingua gloriosi corporis mysterium*, LSB 630; Prudentius's *O sola magnarum urbium*, LW
+76, whose row the index does not mark with its Latin, found through Douglas's list), else by the lexicon
+(*Conditor alme siderum*, *A solis ortus cardine*, *Audi benigne conditor*, *Vexilla regis prodeunt*,
+*Veni creator Spiritus*, *Beata nobis gaudia*), else by the Latin title (*Quicumque Christum quaeritis*,
+*Supreme motor cordium* and twenty-eight more). Several are the recasts of the Roman Breviary of 1632,
+and are taken for the hymns they recast, as 'probable': *Crudelis Herodes* for Sedulius's *Hostis Herodes
+impie* (the lexicon's), *Ad regis agni dapes* for *Ad coenam agni providi* (LSB 633), *Te splendor et
+virtus Patris* for *Tibi, Christe, splendor Patris* (TLH 257), *Quem terra, pontus, sidera* for
+Fortunatus's *Quem terra, pontus, aethera* (LH 79) and *Coelestis urbs Jerusalem* for *Urbs beata
+Jerusalem* (SBH 245a). *Aurora coelum purpurat*, the recast of *Aurora lucis rutilat*, keeps its own
+title, since neither the lexicon nor the index has the older hymn. Two fixes came with these lists. The
+index records the Latin of Thomas's hymn (LSB 630) only as far as it opens like Fortunatus's *Pange
+lingua gloriosi*, so `index_rows.hymn` took the row for the lexicon's hymn; `NOT_ITS_ORIGINAL` now keeps
+it apart (*Hymn identity across languages*, below). And `resolve.py` had read the B of *Beata nobis
+gaudia* as a stray OCR siglum, which it strips from the front of a title; it now takes for one only a
+lower-case b before a space or a capital. Neither fix changes a row that was in `hymns.db` before.
 
 No Moravian list is loaded. The Moravian hymnal for Greenland, *Tuksiautit attuagækset illageennut innuit
 nunænnetunnut* (Gnadau, 1818), is arranged by subject, like the German *Brüdergesangbuch*, and has no

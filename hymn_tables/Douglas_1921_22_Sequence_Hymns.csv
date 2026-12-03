@@ -1,0 +1,107 @@
+seq,issue,day_printed,use,number,page,pdf_page,first_line,author,original,original_language,confidence,day,lexicon,index_ref,index_title,note
+1,"The Living Church, 3 December 1921",Christmas Day: for the Midnight Mass,at the Midnight Mass,78,,6,O little town of Bethlehem,,,,certain,Christmas,,LSB 361,O Little Town of Bethlehem,
+2,"The Living Church, 17 December 1921",Christmas Day: hymns at the early Eucharist,at the early Eucharist,73,,5,Hark! the herald angels sing,,,,certain,Christmas,,LSB 380,Hark! the Herald Angels Sing,
+3,"The Living Church, 17 December 1921",Christmas Day: hymns at the late Eucharist,at the late Eucharist,74,,6,Of the Father's love begotten,,,,certain,Christmas,Corde natus ex parentis,LSB 384,Of the Father's Love Begotten,
+4,"The Living Church, 24 December 1921",St. Stephen's Day,,413,,7,Asleep in Jesus,,,,certain,St Stephen (26 Dec),,TLH 587,Asleep in Jesus! Blessed Sleep,"three, possibly four stanzas"
+5,"The Living Church, 24 December 1921",St. John Evangelist's Day,,139,,7,Just as I am,,,,certain,St John the Evangelist (27 Dec),,LSB 570,"Just as I Am, Without One Plea","""Note the relationship to the Epistle"""
+6,"The Living Church, 24 December 1921",Holy Innocents' Day,,302,,7,How bright these glorious spirits shine,,,,,Holy Innocents (28 Dec),,,,
+7,"The Living Church, 24 December 1921",The Circumcision of Christ,,88,,7,The ancient law departs,,,,certain,New Year (Circumcision),,LSB 898,The Ancient Law Departs,
+8,"The Living Church, 31 December 1921",The Epiphany,,93,,5,Earth has many a noble city,,,,certain,Epiphany,,LW 76,"O Chief of Cities, Bethlehem",
+9,"The Living Church, 31 December 1921",The First Sunday after the Epiphany,,4,,5,"Christ, whose glory fills the skies",,,,certain,Epiphany 1,,LSB 873,"Christ, Whose Glory Fills the Skies",
+10,"The Living Church, 7 January 1922",The First Sunday after the Epiphany,an additional hymn,351,,6,By cool Siloam's shady rill,,,,certain,Epiphany 1,,ELHal 355,By Cool Siloam's Shady Rill,"""an additional hymn for the First Sunday after the Epiphany, suggested by the Gospel""; its third and fourth stanzas omitted"
+11,"The Living Church, 7 January 1922",The Second Sunday after the Epiphany,,96,,6,Songs of thankfulness and praise,,,,certain,Epiphany 2,,LSB 394,Songs of Thankfulness and Praise,"the first, second and fifth stanzas"
+12,"The Living Church, 14 January 1922",The Third Sunday after the Epiphany,,137,,5,"Heal me, O my Saviour, heal",,,,,Epiphany 3,,,,
+13,"The Living Church, 14 January 1922",The Conversion of Saint Paul,,272,,5,"Lord, who fulfillest thus anew",,,,,Conversion of St Paul (25 Jan),,,,
+14,"The Living Church, 21 January 1922",The Fourth Sunday after the Epiphany,,416,,6,Fierce was the wild billow,,,,certain,Epiphany 4,,CSB 48,Fierce Was the Wild Billow,
+15,"The Living Church, 21 January 1922",The Fourth Sunday after the Epiphany,alternative,223,,6,"Jesus, Lover of my soul",,,,certain,Epiphany 4,,TLH 345,"Jesus, Lover of My Soul",
+16,"The Living Church, 21 January 1922",The Purification of St. Mary the Virgin,,274,,6,Hail to the Lord who comes,,,,,Purification of Mary (2 Feb),,,,
+17,"The Living Church, 28 January 1922",The Fifth Sunday after the Epiphany,,421,,5,"Come, ye thankful people, come",,,,certain,Epiphany 5,,LSB 892,"Come, Ye Thankful People, Come","stanzas 2 and 3 (""All the world is God's own field""), as he prints it"
+18,"The Living Church, 28 January 1922",The Fifth Sunday after the Epiphany,alternative,256,,5,Songs of praise the angels sang,,,,certain,Epiphany 5,,TLH 35,Songs of Praise the Angels Sang,
+19,"The Living Church, 28 January 1922",The Sixth Sunday after the Epiphany: at the close of the Epiphany-tide,,103,,5,Hark! the song of jubilee,,,,certain,Epiphany 6,,ALH 168,Hark! the Song of Jubilee,his list for the day when it closes the Epiphany season; that for its service at the close of Trinity-tide is not loaded
+20,"The Living Church, 4 February 1922",Septuagesima,,113,,6,Fight the good fight,,,,certain,Septuagesima,,LSB 664,Fight the Good Fight,
+21,"The Living Church, 11 February 1922",Sexagesima,,117,,5,He who would valiant be,,,,certain,Sexagesima,,LW 383,All Who Would Valiant Be,
+22,"The Living Church, 11 February 1922",Saint Matthias,,493,,5,"O Master, let me walk with thee",,,,certain,St Matthias (24 Feb),,SBH 537,"O Master, Let Me Walk with You",
+23,"The Living Church, 18 February 1922",Quinquagesima,,121,,5,"Gracious Spirit, Holy Ghost",,,,certain,Quinquagesima (Estomihi),,TLHy 498,"Gracious Spirit, Holy Ghost",
+24,"The Living Church, 18 February 1922",Ash Wednesday,,124,,5,"Lord, when we bend before thy throne",,,,certain,Ash Wednesday,,TLH 22,"Lord, When We Bend Before Thy Throne",
+25,"The Living Church, 25 February 1922",First Sunday in Lent,,123,,6,Forty days and forty nights,,,,certain,Lent 1 (Invocavit),,THOS 85,Forty Days and Forty Nights,
+26,"The Living Church, 4 March 1922",The Second Sunday in Lent,,373,,7,"Holy Spirit, Truth divine",,,,certain,Lent 2 (Reminiscere),,LBW 257,"Holy Spirit, Truth Divine",
+27,"The Living Church, 4 March 1922",The Second Sunday in Lent,alternative,,,7,"Lord Jesus, think on me",,,,certain,Lent 2 (Reminiscere),,LSB 610,"Lord Jesus, Think on Me",printed without its number (393 in his other lists)
+28,"The Living Church, 11 March 1922",The Third Sunday in Lent,,63,,6,Hark! a thrilling voice is sounding,,,,certain,Lent 3 (Oculi),,LSB 345,Hark! a Thrilling Voice Is Sounding,
+29,"The Living Church, 11 March 1922",Annunciation of the Blessed Virgin Mary,,276,,6,Praise we the Lord this day,,,,certain,Annunciation (25 March),,TLH 274,Praise We the Lord This Day,
+30,"The Living Church, 18 March 1922",Fourth Sunday in Lent,,510,,6,"O mother dear, Jerusalem",,,,certain,Lent 4 (Laetare),,CSB 525,"O Mother Dear, Jerusalem",
+31,"The Living Church, 25 March 1922",Fifth Sunday in Lent,,162,,6,Glory be to Jesus,,,,certain,Lent 5 (Judica),,LSB 433,Glory Be to Jesus,
+32,"The Living Church, 1 April 1922",Palm Sunday,,152,,8,In the cross of Christ I glory,,,,certain,Palm Sunday,,LSB 427,In the Cross of Christ I Glory,
+33,"The Living Church, 1 April 1922",Palm Sunday,alternative,528,,8,At the Name of Jesus,,,,certain,Palm Sunday,,LSB 512,At the Name of Jesus,four stanzas
+34,"The Living Church, 1 April 1922",Maundy Thursday,,335,,8,"By Christ redeemed, in Christ restored",,,,,Maundy Thursday,,,,
+35,"The Living Church, 8 April 1922",Easter Even,,166,,7,The grave itself a garden is,,,,,Holy Saturday,,,,
+36,"The Living Church, 8 April 1922",Easter Day,,171,,7,The day of resurrection,,,,certain,Easter,,LSB 478,The Day of Resurrection,
+37,"The Living Church, 15 April 1922",The First Sunday after Easter,,178,,5,At the Lamb's high feast we sing,,,,certain,Easter 1 (Quasimodogeniti),Ad coenam agni providi,LSB 633,At the Lamb's High Feast We Sing,
+38,"The Living Church, 15 April 1922",The First Sunday after Easter,alternative,176,,5,Jesus lives! thy terrors now,,,,certain,Easter 1 (Quasimodogeniti),,TLHy 331,Jesus Lives! Thy Terrors Now,
+39,"The Living Church, 15 April 1922",St. Mark,,288,,5,"Come, pure hearts, in sweetest measures",,,,probable,St Mark (25 April),,TLH 282,"Christians, Come, in Sweetest Measures","the same hymn as TLH 282, whose first words are 'Christians, come, in sweetest measures'"
+40,"The Living Church, 22 April 1922",The Second Sunday after Easter,,357,,6,"Faithful Shepherd, feed me",,,,,Easter 2 (Misericordias Domini),,,,
+41,"The Living Church, 22 April 1922",Saint Philip and Saint James' Day,,279,,6,Thou art the Way: to thee alone,,,,certain,Ss Philip and James (1 May),,LSB 526,You Are the Way; Through You Alone,
+42,"The Living Church, 29 April 1922",The Third Sunday after Easter,,171,,6,The day of resurrection,,,,certain,Easter 3 (Jubilate),,LSB 478,The Day of Resurrection,
+43,"The Living Church, 29 April 1922",The Third Sunday after Easter,alternative,328,,6,"Jesus, thou Joy of loving hearts",,,,certain,Easter 3 (Jubilate),,ELH 318,"Jesus, Thou Joy of Loving Hearts",
+44,"The Living Church, 6 May 1922",The Fourth Sunday after Easter,,59,,6,"Lord, thy word abideth",,,,certain,Easter 4 (Cantate),,TLHy 140,"Lord, Thy Word Abideth",
+45,"The Living Church, 13 May 1922",The Fifth Sunday after Easter,,493,,6,"O Master, let me walk with thee",,,,certain,Easter 5 (Rogate),,SBH 537,"O Master, Let Me Walk with You",
+46,"The Living Church, 13 May 1922",The Fifth Sunday after Easter,alternative,500,,6,"Master, no offering costly and sweet",,,,certain,Easter 5 (Rogate),,THOS 662,"Master, No Offering",
+47,"The Living Church, 20 May 1922",The Ascension-Day,,522,,5,See the Conqueror mounts in triumph,,,,certain,Ascension,,LSB 494,"See, the Lord Ascends in Triumph",
+48,"The Living Church, 20 May 1922",Sunday after Ascension-Day,,262,,5,Praise the Lord through every nation,,,,certain,Sunday after Ascension (Exaudi),,TLHy 364,Praise the Lord Through Every Nation,
+49,"The Living Church, 3 June 1922",Trinity Sunday,,207,,5,Round the Lord in glory seated,,,,certain,Trinity Sunday,,ELH 408,Round the Lord in Glory Seated,
+50,"The Living Church, 3 June 1922",St. Barnabas the Apostle,,267,,5,From all thy saints in warfare,,,,certain,St Barnabas (11 June),,LSB 517,By All Your Saints in Warfare,stanzas 1 and 11
+51,"The Living Church, 10 June 1922",The First Sunday after Trinity,,354,,6,"Saviour, teach me, day by day",,,,certain,Trinity 1,,SBH 528,"Savior, Teach Me, Day by Day",
+52,"The Living Church, 10 June 1922",St. John Baptist's Day,,355,,6,"Saviour, like a shepherd lead us",,,,certain,St John the Baptist (24 June),,LSB 711,"Savior, Like a Shepherd Lead Us",
+53,"The Living Church, 10 June 1922",St. John Baptist's Day,alternative,106,,6,"Watchman, tell us of the night",,,,certain,St John the Baptist (24 June),,TLH 71,"Watchman, Tell Us of the Night",
+54,"The Living Church, 17 June 1922",The Second Sunday after Trinity,,232,,6,How sweet the Name of Jesus sounds,,,,certain,Trinity 2,,LSB 524,How Sweet the Name of Jesus Sounds,
+55,"The Living Church, 17 June 1922",St. Peter's Day,,291,,6,Around the throne of God a band,,,,certain,St Peter and St Paul (29 June),,TLH 256,Around the Throne of God a Band,
+56,"The Living Church, 24 June 1922",The Third Sunday after Trinity,,260,,5,O for a heart to praise my God,,,,certain,Trinity 3,,SBH 389,O for a Heart to Praise My God,
+57,"The Living Church, 1 July 1922",The Fourth Sunday after Trinity,,507,,6,"Light's abode, celestial Salem",,,,certain,Trinity 4,,TLHy 250,"Light's Abode, Celestial Salem",
+58,"The Living Church, 1 July 1922",The Fourth Sunday after Trinity,alternative,516,,6,For ever with the Lord,,,,certain,Trinity 4,,TLH 616,Forever with the Lord,
+59,"The Living Church, 8 July 1922",The Fifth Sunday after Trinity,,212,,6,"How firm a foundation, ye saints of the Lord",,,,certain,Trinity 5,,LSB 728,How Firm a Foundation,
+60,"The Living Church, 15 July 1922",The Sixth Sunday after Trinity,,218,,7,"Jesus, I live to thee",,,,certain,Trinity 6,,TLH 591,"Jesus, I Live to Thee",
+61,"The Living Church, 15 July 1922",Saint James the Apostle,,267,,7,From all thy saints in warfare,,,,certain,St James (25 July),,LSB 517,By All Your Saints in Warfare,"stanzas 1, 14, 19 and 20"
+62,"The Living Church, 22 July 1922",The Seventh Sunday after Trinity,,167,,7,"O Paradise, O Paradise",,,,certain,Trinity 7,,TLHy 616,"O Paradise, O Paradise",
+63,"The Living Church, 29 July 1922",The Transfiguration of Christ,,286,,5,"Lord, it is good for us to be",,,,certain,Transfiguration,,THOS 204,"Lord, It Is Good for Us to Be",
+64,"The Living Church, 29 July 1922",The Eighth Sunday after Trinity,,393,,5,"Lord Jesus, think on me",,,,certain,Trinity 8,,LSB 610,"Lord Jesus, Think on Me",
+65,"The Living Church, 5 August 1922",The Ninth Sunday after Trinity,,424,,6,We come unto our fathers' God,,,,,Trinity 9,,,,two stanzas only
+66,"The Living Church, 5 August 1922",The Ninth Sunday after Trinity,alternative,118,,6,"My soul, be on thy guard",,,,certain,Trinity 9,,TLH 449,"My Soul, Be on Thy Guard",
+67,"The Living Church, 12 August 1922",The Tenth Sunday after Trinity,,373,,6,"Holy Spirit, Truth divine",,,,certain,Trinity 10,,LBW 257,"Holy Spirit, Truth Divine",
+68,"The Living Church, 12 August 1922",St. Bartholomew's Day,,400,,6,"O Love divine, that stooped to share",,,,,St Bartholomew (24 Aug),,,,
+69,"The Living Church, 19 August 1922",The Eleventh Sunday after Trinity,,271,,5,We sing the glorious conquest,,,,,Trinity 11,,,,
+70,"The Living Church, 19 August 1922",The Eleventh Sunday after Trinity,alternative,219,,5,"Christ, of all my hopes the ground",,,,,Trinity 11,,,,
+71,"The Living Church, 26 August 1922",The Twelfth Sunday after Trinity,,97,,6,O One with God the Father,,,,certain,Trinity 12,,TLHy 259,"O One with God, the Father",
+72,"The Living Church, 26 August 1922",The Twelfth Sunday after Trinity,alternative,196,,6,"Come, thou Holy Spirit, come",,Veni sancte Spiritus,Latin,certain,Trinity 12,Veni sancte Spiritus,,,Caswall's translation of the sequence
+73,"The Living Church, 2 September 1922",The Thirteenth Sunday after Trinity,,253,,6,The God of Abraham praise,,,,certain,Trinity 13,,LSB 798,The God of Abraham Praise,
+74,"The Living Church, 9 September 1922",St. Matthew's Day,,312,,5,"God of mercy, God of grace",,,,certain,St Matthew (21 Sept),,TLH 20,"God of Mercy, God of Grace",
+75,"The Living Church, 9 September 1922",St. Matthew's Day,alternative,100,,5,Light of those whose dreary dwelling,,,,certain,St Matthew (21 Sept),,TBW07 98,Light of Those Whose Dreary Dwelling,
+76,"The Living Church, 9 September 1922",The Fourteenth Sunday after Trinity,,227,,5,"Thou hidden love of God, whose height",,,,certain,Trinity 14,,TLHy 476,Thou Hidden Love of God,three stanzas
+77,"The Living Church, 16 September 1922",The Fifteenth Sunday after Trinity,,108,,5,How beauteous were the marks divine,,,,,Trinity 15,,,,
+78,"The Living Church, 16 September 1922",The Fifteenth Sunday after Trinity,alternative,152,,5,In the cross of Christ I glory,,,,certain,Trinity 15,,LSB 427,In the Cross of Christ I Glory,
+79,"The Living Church, 16 September 1922",St. Michael and All Angels,,289,,5,Stars of the morning,,,,certain,St Michael (29 Sept),,LSB 520,"Stars of the Morning, So Gloriously Bright",
+80,"The Living Church, 23 September 1922",The Sixteenth Sunday after Trinity,,389,,5,"Hark, my soul! it is the Lord",,,,,Trinity 16,,,,
+81,"The Living Church, 23 September 1922",The Sixteenth Sunday after Trinity,alternative,240,,5,There's a wideness in God's mercy,,,,certain,Trinity 16,,SBH 493a,There's a Wideness in God's Mercy,
+82,"The Living Church, 23 September 1922",The Sixteenth Sunday after Trinity,alternative,263,,5,O could I speak the matchless worth,,,,certain,Trinity 16,,CSB 309,O Could I Speak the Matchless Worth,
+83,"The Living Church, 30 September 1922",The Seventeenth Sunday after Trinity,with a sermon on grace,345,,5,O let the children come to me,,,,certain,Trinity 17,,THOS 232,'O Let the Children Come to Me',"stanzas 2 and 3, ""By water and the Spirit thou"", by which he cites it"
+84,"The Living Church, 7 October 1922",The Eighteenth Sunday after Trinity,,379,,6,"O Jesus, I have promised",,,,certain,Trinity 18,,TLHy 372,"O Jesus, I Have Promised",
+85,"The Living Church, 7 October 1922","St. Luke, the Evangelist",,288,,6,"Come, pure hearts, in sweetest measures",,,,probable,St Luke (18 Oct),,TLH 282,"Christians, Come, in Sweetest Measures","the same hymn as TLH 282, whose first words are 'Christians, come, in sweetest measures'"
+86,"The Living Church, 14 October 1922",The Nineteenth Sunday after Trinity,,125,,5,"Lord, as to thy dear cross we flee",,,,certain,Trinity 19,,TLHy 392,"Lord, as to Thy Dear Cross We Flee",
+87,"The Living Church, 14 October 1922","St. Simon and St. Jude, Apostles",,293,,5,"For thy dear saints, O Lord",,,,probable,Ss Simon and Jude (28 Oct),,TLH 468,"For All Thy Saints, O Lord","the same hymn as TLH 468, whose first words are 'For all thy saints, O Lord'"
+88,"The Living Church, 21 October 1922",The Twentieth Sunday after Trinity,,256,,5,Songs of praise the angels sang,,,,certain,Trinity 20,,TLH 35,Songs of Praise the Angels Sang,
+89,"The Living Church, 21 October 1922",All Saints' Day,,296,,5,Who are these like stars appearing,,,,certain,All Saints (1 Nov),,TLHy 493,Who Are These Like Stars Appearing,
+90,"The Living Church, 21 October 1922",All Saints' Day,alternative,298,,5,Who are these in bright array,,,,certain,All Saints (1 Nov),,CHL 698,What Are These in Bright Array,
+91,"The Living Church, 28 October 1922",The Twenty-first Sunday after Trinity,on the Epistle,128,,5,"Christian, seek not yet repose",,,,certain,Trinity 21,,ALH 240,"Christian, Seek Not Yet Repose",
+92,"The Living Church, 28 October 1922",The Twenty-first Sunday after Trinity,on the Gospel,115,,5,"Soldiers of the cross, arise",,,,certain,Trinity 21,,TLH 501,"Soldiers of the Cross, Arise",
+93,"The Living Church, 4 November 1922",The Twenty-second Sunday after Trinity,,121,,5,"Gracious Spirit, Holy Ghost",,,,certain,Trinity 22,,TLHy 498,"Gracious Spirit, Holy Ghost",
+94,"The Living Church, 4 November 1922",The Twenty-second Sunday after Trinity,alternative,235,,5,O Love that casts out fear,,,,certain,Trinity 22,,CW93 604,O Love That Casts Out Fear,
+95,"The Living Church, 4 November 1922",Thanksgiving Day,,422,,5,Now thank we all our God,,,,certain,Thanksgiving,,LSB 895,Now Thank We All Our God,
+96,"The Living Church, 11 November 1922",The Twenty-third Sunday after Trinity,,507,,5,"Light's abode, celestial Salem",,,,certain,Trinity 23,,TLHy 250,"Light's Abode, Celestial Salem","his list for a sermon on ""our position as colonists of the Eternal Kingdom""; for one on earthly citizenship he names national hymns without a place in the service"
+97,"The Living Church, 11 November 1922",The Twenty-fourth Sunday after Trinity,,541,,5,Ten thousand times ten thousand,,,,certain,Trinity 24,,TLH 476,Ten Thousand Times Ten Thousand,
+98,"The Living Church, 18 November 1922",The Sunday next before Advent,,105,,6,"Thy kingdom come, O God",,,,certain,Trinity 27,,SBH 329,"Thy Kingdom Come, O God",
+99,"The Living Church, 18 November 1922",The Sunday next before Advent,alternative,70,,6,The King shall come when morning dawns,,,,certain,Trinity 27,,LSB 348,The King Shall Come When Morning Dawns,
+100,"The Living Church, 18 November 1922",St. Andrew's Day,,268,,6,Jesus calls us; o'er the tumult,,,,certain,St Andrew (30 Nov),,TLH 270,Jesus Calls Us; O'er the Tumult,
+101,"The Living Church, 25 November 1922",The First Sunday in Advent,,62,,6,"Wake, awake, for night is flying",,,,certain,Advent 1,"Wachet auf, ruft uns die Stimme",LSB 516,"Wake, Awake, for Night Is Flying",stanzas 1 and 2
+102,"The Living Church, 2 December 1922",The Second Sunday in Advent,,59,,7,"Lord, thy word abideth",,,,certain,Advent 2,,TLHy 140,"Lord, Thy Word Abideth",
+103,"The Living Church, 9 December 1922",The Third Sunday in Advent,,450,,6,"Lord, pour thy Spirit from on high",,,,certain,Advent 3,,TLH 490,Pour Out Thy Spirit from on High,
+104,"The Living Church, 9 December 1922",The Third Sunday in Advent,alternative,492,,6,"Rise up, O men of God",,,,certain,Advent 3,,SBH 541,"Rise Up, O Men of God",
+105,"The Living Church, 9 December 1922",St. Thomas the Apostle,,269,,6,"O thou who didst, with love untold",,,,,St Thomas (21 Dec),,,,
+106,"The Living Church, 16 December 1922",The Fourth Sunday in Advent,,56,,6,Thy kingdom come! on bended knee,,,,certain,Advent 4,,SBH 331,Thy Kingdom Come! on Bended Knee,

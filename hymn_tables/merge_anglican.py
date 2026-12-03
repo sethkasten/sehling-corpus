@@ -35,6 +35,9 @@ LISTS = [
      'its hymns for the Sundays and holy days',
      {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)',
       'St Luke (18 Oct)'}),
+    ('Douglas, Notes on the New Hymnal (1921-22)', 'Douglas_1921_22_Sequence_Hymns.csv',
+     'his Sequence hymns for the Sundays and holy days',
+     {'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
@@ -44,6 +47,9 @@ def entries(path):
 
 def source(witness, via, e):
     use = f'{e["use"]}, ' if e.get('use') else ''
+    if e.get('issue'):          # a weekly's column: the hymn's number in the hymnal, the issue and its PDF page
+        no = f'no. {e["number"]}, ' if e['number'] else ''
+        return f'{witness} (via {via}; item {e["seq"]}, {use}{no}{e["issue"]}, PDF p. {e["pdf_page"]})'
     where = f'no. {e["number"]}' if e['number'] else f'p. {e["page"]}'
     return f'{witness} (via {via}; item {e["seq"]}, {use}{where}, PDF p. {e["pdf_page"]})'
 
