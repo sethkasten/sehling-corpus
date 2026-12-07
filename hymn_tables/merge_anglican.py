@@ -41,6 +41,9 @@ LISTS = [
     ('Lowrie, A Yearly Table of Hymns (1917)', 'Lowrie_1917_Yearly_Table_of_Hymns.csv',
      'its hymns for the church year, the morning hymn before the sermon',
      set()),
+    ('Ken, Hymns for all the Festivals of the Year (1721)', 'Ken_1721_Festival_Hymns.csv',
+     'his hymns for the Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')

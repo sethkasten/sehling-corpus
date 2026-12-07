@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **10,644 prescriptions** from **90 witnesses**, 80 of them Lutheran and ten the
+The database holds **10,735 prescriptions** from **91 witnesses**, 80 of them Lutheran and eleven the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 9,817 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 9,908 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -220,6 +220,7 @@ The hymnals and compilations below are Lutheran too.
 | *The English Hymnal* (1906), its hymns arranged for Sundays and holy days | 61 | 1 | **Anglican.** The first hymn of the Holy Communion of each day, sung before the Gospel, by number |
 | *A Selection of Psalms and Hymns, adapted in portions, for every Sunday and festival of the Church of England*, by a Layman (London, 1829) | 58 | 1 | **Anglican.** The morning hymn of each Sunday and holy day, by first line |
 | Stretton, *Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical Year* (London, 1850) | 195 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to three, by first line |
+| Ken, *Hymns for all the Festivals of the Year* (1721), in *Bishop Ken's Christian Year* (London, 1868) | 91 | 1 | **Anglican.** His poem for each Sunday and holy day, by first line; devotional verse, not hymns for congregational singing |
 | Lowrie, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* (Milwaukee, 1917) | 66 | 1 | **Anglican.** The morning hymn before the sermon of each Sunday and holy day, by number in the Hymnal of 1892 and first line |
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 
@@ -1863,6 +1864,20 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   index had kept on the row of Andrew Reed's "Holy Ghost, with light divine" (LSB 496, TLH 234), now has
   a row of its own (`Hymnal Index/README.md`), and Douglas's two rows of it take it, as does the SBH Hymn
   of the Week's Trinity 13.
+- **Ken**, *Hymns for all the Festivals of the Year*, first printed in his *Works* (1721), read in the
+  edition *Bishop Ken's Christian Year, or Hymns and Poems for the Holy Days and Festivals of the Church*
+  (London: Pickering, 1868; `Hymnal Index/Hymnal PDFs for hotd/Ken (1721).pdf`): Thomas Ken, bishop of Bath
+  and Wells, wrote a poem for each Sunday and holy day of the Prayer Book year, Advent Sunday to the 25th
+  Sunday after Trinity and the saints' days, many with a title (*Days Numbered*, *Judgment*) and a text from
+  the day's Epistle or Gospel. They are devotional verse, not hymns for congregational singing, and are loaded
+  as a historical witness: one row to each day, 91 in all (`Ken_1721_Festival_Hymns.csv`), by first line (long
+  s made s); the morning, evening and midnight hymns that open the book, and the poems for the occasional
+  offices (Baptism to Matrimony), are not loaded. The days and their pages are the contents' (pp. ix-xii; PDF
+  page = page + 16); where the binding cuts a page number off, the poem was found by its opening, whose
+  first word the edition prints in capitals, and every first line was read on the page image (St John's
+  Day's "Faith, hope, and tear" is as printed, where the sense asks "fear"). None is a row of the Lutheran
+  Hymn Index, and all keep their own first lines. Monday, Tuesday and Wednesday before Easter are
+  `Holy Monday`, `Holy Tuesday`, `Holy Wednesday`, as in Stretton's list.
 - **Lowrie**, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* for 1917
   (Milwaukee: The Young Churchman Company), pp. 56–60
   (`Hymnal Index/Hymnal PDFs for hotd/The_Living_Church_Annual_and_Churchman_s.pdf`): Walter Lowrie,
