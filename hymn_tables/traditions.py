@@ -23,6 +23,7 @@ NOT_LUTHERAN = {
     'Stretton, Church Hymns (1850)': 'Anglican',
     'Douglas, Notes on the New Hymnal (1921-22)': 'Anglican',
     'Lowrie, A Yearly Table of Hymns (1917)': 'Anglican',
+    'Ken, Hymns for all the Festivals of the Year (1721)': 'Anglican',
 }
 
 def tradition(witness):
