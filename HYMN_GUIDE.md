@@ -45,6 +45,7 @@ py hymn_tables/merge_zavorka.py
 py hymn_tables/merge_tasbh.py
 py hymn_tables/merge_latvia.py
 py hymn_tables/merge_ingemann.py
+py hymn_tables/merge_eperjes.py
 py hymn_tables/merge_hymnals.py
 py hymn_tables/merge_anglican.py
 py hymn_tables/traditions.py         # flags the lists that are not Lutheran; run it last
@@ -89,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **10,200 prescriptions** from **88 witnesses**, 78 of them Lutheran and ten the
+The database holds **10,480 prescriptions** from **89 witnesses**, 79 of them Lutheran and ten the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -97,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 9,373 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 9,653 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -200,6 +201,7 @@ The hymnals and compilations below are Lutheran too.
 | *Gesangbuch für die Evangelisch-Lutherische Kirche* (Elberfeld, 1898), its Liedertafel | 462 | 1 | Three hymns against the Epistle and three against the Gospel of each Sunday and festival, by number |
 | The liturgical calendar of the Church of Ingria (Russian Lutheran Church), 2025-26 | 79 | 1 | The hymn between the Epistle and the Gospel of each Sunday and feast of 2026, with its alternatives, by its number in the church's Russian hymnal |
 | Závorka, *Písně chval božských* (Prague, 1602-06), its Rubryka | 209 | 1 | The hymns of the High Mass of each Sunday and feast, in Czech: the sequence or the hymn in its place, and the hymns after the Gospel and after the sermon |
+| The Eperjes Gradual (1635), ed. Ferenczi (Budapest, 1988), its Cantiones | 280 | 1 | The songs named at the end of the liturgy of each Sunday and feast, in Hungarian: the incipit as the edition completes it, the title and a literal English gloss |
 | *Augustana Service Book and Hymnal*, Supplement (2022), its Office Hymns as a review lists them | 77 | 1 | The chief hymn of each Sunday and feast of the one-year series and of some saints' days, by first line, found through the same text's number in another hymnal |
 | The Latvian Lutheran Proprium (Riga, 2006), its Sunday hymns | 29 | 1 | The hymn before the Gospel on 28 days from Advent 1 to Trinity Sunday, in Latvian, by first line and hymnal number, named by the hymn it translates where the first line shows it |
 | Ingemann, *Høimesse-Psalmer til Kirkeaarets Helligdage* (Copenhagen, 1825) | 73 | 1 | One poet's hymns for the High Mass of each Sunday and holy day of the Danish church year, by first line |
@@ -692,10 +694,10 @@ on Trinity 10.
 
 **Appendix 8.A.** The handbooks are old witnesses, but Appendix 8.A, a
 table of the German orders and hymnals, does not count them, nor the Slovak
-lists and Závorka's Czech hymnal below (`OTHER_LANGUAGES` in `appendix_8a.py`;
+lists, Závorka's Czech hymnal and the Eperjes Gradual below (`OTHER_LANGUAGES` in `appendix_8a.py`;
 the book's §8.A.1). `appendix_8a.py --other-languages` prints the table with
 all of them counted, and `--stats` names the days whose hymns would change,
-for each group and for all three. The four Finnish handbooks would change 18
+for each group and for all four. The four Finnish handbooks would change 18
 days: Advent 4 would gain *Christ, unser Herr, zum Jordan kam*, Jubilate *Ich
 ruf zu dir*, Pentecost *Komm, Gott Schöpfer*, Trinity 17 *Dies sind die
 heilgen zehn Gebot* and Trinity 19 *Nun lob, mein Seel*, and Trinity 22 would
@@ -1036,6 +1038,65 @@ the table does not count (`CZECH`, in `OTHER_LANGUAGES` of `appendix_8a.py`).
 Counted alone, it would change no day. Counted with the Finnish and Slovak
 lists, it would take *Warum betrübst du dich, mein Herz* from Laetare (7 of
 29).
+
+#### The Eperjes Gradual (1635)
+
+The *Graduale Ecclesiae Hungaricae Epperiensis* is the manuscript gradual of
+the Hungarian Lutheran congregation of Eperjes (Prešov), compiled by its
+cantor Dániel Banszki of Breznóbánya and finished, by his colophon, on 9
+October 1635 (some items were added in 1642, 1650 and 1652). It is read in
+Ilona Ferenczi's edition, *Graduale Ecclesiae Hungaricae Epperiensis 1635*
+(Musicalia Danubiana 9, Budapest, 1988), whose second volume prints the
+gradual in transcription, with a text layer (`Hymnal Index/Hymnal PDFs for
+hotd/Eperjes 1635.2.pdf`); the first, the study, is `Eperjes (1635).pdf`.
+At the end of the liturgy of a Sunday or feast, after its antiphon and
+psalm, a rubric "Cantiones" names the songs for the day by their first
+words, often after a psalm (`Psal: 24 Ad te Domine levavi: p.775`). The
+editor completes the incipits in square brackets and gives the leaf where
+the manuscript writes a song out (`Ebregyél fel világ büneid[bül; f 374v]`).
+
+`merge_eperjes.py` loads, after `merge_ingemann.py`, every song these
+rubrics name, as one witness, `Eperjes Gradual (1635)`, with sources such as
+`Eperjes Gradual (1635) (via its Cantiones, ed. Ferenczi; item 1, p. 27, PDF
+p. 29)` (the edition's page and the PDF's): 280 rows on 48 days, from the
+First Sunday in Advent to the 25th after Trinity, of 126 songs
+(`hymn_tables/Eperjes_1635_Cantiones.csv`). The rubrics were read in the
+text layer and checked line by line against the page images; the psalms are
+not loaded. Christmas, Good Friday, Easter, Ascension and Whitsunday have no
+rubric, since their songs are written out in sections of their own
+("Seqvuntur Cantiones de Nativitate"). Quasimodogeniti's says only
+"Cantiones sint de Resurrectione Domini"; Misericordias Domini, Jubilate,
+Exaudi, the Sunday after the Circumcision and the 21st, 26th and 27th
+Sundays after Trinity have none. Palm Sunday is referred to the First Sunday
+in Advent ("Dominica Palmarum: vide Dominicam 1 Adventus") and takes its two
+songs. The 6th Sunday after Trinity has two lists side by side, "Cantiones"
+and "Cantiones pro VI", both loaded; the 4th is headed "Dominica III" a
+second time, between the Third and the Fifth; on the 20th one song is named
+twice and loaded once. The notes of Epiphany 1 and 2 ("Vel: de Nativitate":
+or the Christmas songs) and Invocavit ("Ab hac dominica mane Litaniam
+Majorem. Vel: de Passione cantiones accipiuntur") are in the rows' notes.
+
+Each row gives the incipit as the edition prints it, the song's title (one
+spelling for all its incipits, from the fullest of them) and a literal
+English gloss. Incipits that differ only in spelling are one song ("Hogy
+panaszolkodik", "Hogy panaszolkodgyék", "Hogy panaszolkodék"); those that
+differ in a word are kept apart ("Halat adok néked" and "Halat adunk néked
+mindenhato irgalmas Ur Isten"; "Boldog az ollyan ember ez világon", "… ö
+lelkében" and "… az Istenben"), and so are incipits too short to place
+("Halat adunk tenéked", "Boldog az illen ember"). Two songs are named by the
+lexicon, both 'certain': "Jm az magos menybül jövek" (the Circumcision),
+which the edition writes out at f 57v-58 and whose stanzas are Luther's *Vom
+Himmel hoch* ("Ha é világ nagyob volna, arany s-gyönyböl rákot volna" is
+"Und wär die Welt vielmal so weit"), and "Erös varunk nekünk az Isten"
+(Invocavit), *Ein feste Burg*. The others, Hungarian songs and psalm
+paraphrases, keep their Hungarian titles.
+
+**Appendix 8.A.** It is an old witness in another language than German,
+which the table does not count (`HUNGARIAN`, in `OTHER_LANGUAGES` of
+`appendix_8a.py`). Counted alone, it would change no day. Counted with the
+Finnish, Slovak and Czech lists, it would take *Allein zu dir, Herr Jesu
+Christ* from Epiphany 3 (6 of 25) and *Es wolle Gott uns gnädig sein* from
+Trinity 2 (9 of 37), adding to those days a witness that names neither.
 
 #### The Augustana Service Book and Hymnal's Supplement (2022)
 
