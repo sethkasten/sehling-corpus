@@ -28,7 +28,7 @@ ALT_FILL = PatternFill('solid', fgColor='F2F5FA')
 THIN     = Side(style='thin', color='BFBFBF')
 
 # ---- liturgical ordering ---------------------------------------------------
-SEASON = ['Advent','Christmas Eve','Christmas','Sunday after Christmas','New Year',
+SEASON = ['Advent','Christmas Eve','Christmas','Sunday after Christmas',"New Year's Eve",'New Year',
           'Sunday after New Year','Epiphany','Baptism','Transfiguration','Septuagesima',
           'Sexagesima','Quinquagesima','Ash Wednesday','Lent','Passiontide','Palm Sunday',
           'Holy Week','Holy Monday','Holy Tuesday','Holy Wednesday','Maundy Thursday','Good Friday',
@@ -308,6 +308,11 @@ def main():
          'the original\'s title, where the text shows it certainly or probably, else by its own first line. Heczko\'s '
          'hymns from the Czech are named by the Czech first line as the Slovak lists or Závorka\'s Rubryka print it, '
          'where those lists have them, so that they group. Modern witnesses.', BODY),
+        ('Guldberg, Psalme-Bog (1778): the hymns that the Danish hymnal of 1778 puts under the feasts and seasons in its '
+         'second register, "Register over de Materier", from Advent to the Trinity, by first line and by the page of the '
+         'book, one witness, on the season or feast. The book has no list for the Sundays. Its rows give the first lines '
+         'with a literal English gloss, named as the other hymnals\' are. An old witness, which Appendix 8.A does not '
+         'count, as it does not the other old lists in other languages than German.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
          'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '
