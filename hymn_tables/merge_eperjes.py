@@ -10,7 +10,11 @@ second volume prints the gradual in transcription ("Eperjes 1635.2.pdf"; the fir
 "Cantiones" names the songs for the day by their first words, often after a psalm; the editor completes
 the incipits in square brackets and gives the leaf where a song is written out in the manuscript ("f 374v").
 These rubrics, on 48 days from the First Sunday in Advent to the 25th after Trinity, are loaded as one
-witness; the psalms are not.
+witness; the psalms are not. So are the songs written out in the gradual's feast chapters (list "feast
+chapter"): every item that the alphabetic index of the edition's first volume marks as a cantio ("C") and
+whose number falls in the chapter of Advent (on 'Advent'), of Christmas and New Year ('Christmas season'), of
+the Passion with the Lamentations ('Passiontide'), of the Resurrection ('Easter season'), of the Ascension
+('Ascension') or of the Holy Spirit ('Pentecost'): 58 songs. The chapter of the Trinity has none.
 
 Christmas, Good Friday, Easter, Ascension and Whitsunday have no rubric: their songs are written out in
 sections of their own ("Seqvuntur Cantiones de Nativitate"). Quasimodogeniti's rubric says only "Cantiones
@@ -20,9 +24,12 @@ Dominicam 1 Adventus") and takes its songs. The 6th Sunday after Trinity has two
 "Cantiones" and "Cantiones pro VI", both loaded; the 4th is headed "Dominica III" a second time.
 
 Each row gives the incipit as the edition prints it, the song's title (one spelling for all its incipits)
-and a literal English gloss. Two songs are named by the lexicon: "Jm az magos menybül jövek", whose stanzas,
-written out at f 57v-58, are Luther's Vom Himmel hoch, and "Erös varunk nekünk az Isten", Ein feste Burg.
-The others, Hungarian songs and psalm paraphrases, keep their own titles.
+and a literal English gloss; a song in both a rubric and a feast chapter has the rubric's title. Songs are
+named by the lexicon where their stanzas, written out in the edition, are the original's ('certain':
+Vom Himmel hoch, A solis ortus cardine, Puer natus in Bethlehem, Christus der uns selig macht, Christ lag in
+Todesbanden; Ein feste Burg by its incipit) or where an incipit and a stanza agree ('probable': a second Vom
+Himmel hoch, Da Jesus an dem Kreuze stund, Jesus Christus unser Heiland, Komm Heiliger Geist Herre Gott, Nun
+bitten wir den Heiligen Geist). The others, Hungarian songs and psalm paraphrases, keep their own titles.
 """
 import csv, os, sqlite3, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -56,7 +63,7 @@ def canonical(src):
     return e['lexicon'] if e['lexicon'] and e['confidence'] in NAMED else None
 
 def check(es, known):
-    names = {e[0] for e in lexicon.L}
+    names = {e[0] for e in lexicon.L} | set(lexicon.LATIN_EN)
     for e in es:
         where = f'merge_eperjes: item {e["seq"]} ({e["title"]})'
         if e['day'] not in known:
@@ -92,7 +99,7 @@ def main():
     for t in new:
         canon, lit, com, _alt, ok = resolve(t)
         assert ok and canon == t, t
-        c.execute('INSERT INTO hymns VALUES (?,?,?,?)', (t, lit, com, 'German'))
+        c.execute('INSERT INTO hymns VALUES (?,?,?,?)', (t, lit, com, 'Latin' if t in lexicon.LATIN_EN else 'German'))
     c.executemany('INSERT INTO translation_candidates VALUES (?,?,?,?,?)', provenance(new))
     db.commit()
     print(f'{WITNESS:<40}: {len(rs)} on {len({r[0] for r in rs})} occasions, {len({e["title"] for e in loaded})} songs')

@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 10,480 prescriptions from 89 witnesses, in two layers that must be kept apart.
+The database holds 10,538 prescriptions from 89 witnesses, in two layers that must be kept apart.
 Ten of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Ten of the witnesses are Anglican lists, loaded for comparison and flagged so; t
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 9,653 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 9,711 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - Selnecker's own account of the scheme he kept;
@@ -1747,8 +1747,9 @@ Ten of the witnesses are Anglican lists, loaded for comparison and flagged so; t
     or a hymn in its place, and the hymns after the gospel and after the sermon, named by the
     Latin hymn the book heads them with where they translate it;
   - the songs ("Cantiones") that the gradual of the Hungarian Lutheran congregation of Eperjes
-    (Prešov), finished in 1635, names at the end of the liturgy of each Sunday and feast, in Ilona
-    Ferenczi's edition (Budapest, 1988), two of them Luther's in Hungarian;
+    (Prešov), finished in 1635, names at the end of the liturgy of each Sunday and feast, and those
+    it writes out in its feast chapters, in Ilona Ferenczi's edition (Budapest, 1988), a few of them
+    Luther's and the Latin hymns' in Hungarian;
   - the chief hymns of the Supplement (2022) of the *Augustana Service Book and Hymnal*, the
     hymnal the Evangelical Lutheran Diocese of North America is preparing, one to each Sunday and
     feast of the one-year series and to some saints' days, as a review of it lists them, each
@@ -34897,8 +34898,9 @@ old witnesses that do give this hymn.
   Counted with the Finnish and Slovak lists, it would take *Warum betrübst du dich, mein Herz*
   from Laetare (7 of 29).
 
-  The Eperjes gradual, whose songs are Hungarian and only two of them Luther's (*Ein feste Burg*
-  on Invocavit, *Vom Himmel hoch* at the Circumcision), would change no day. Counted with the
+  The Eperjes gradual, whose songs are Hungarian and few of them the German or Latin hymns' (on
+  its Sundays and feasts only *Ein feste Burg* on Invocavit and *Vom Himmel hoch* at the
+  Circumcision), would change no day. Counted with the
   Finnish, Slovak and Czech lists, it would take *Allein zu dir, Herr Jesu Christ* from Epiphany 3
   (6 of 25) and *Es wolle Gott uns gnädig sein* from Trinity 2 (9 of 37).
 - **What the table shows.**
