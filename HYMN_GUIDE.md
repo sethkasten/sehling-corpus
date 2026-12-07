@@ -89,7 +89,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **10,134 prescriptions** from **87 witnesses**, 78 of them Lutheran and nine the
+The database holds **10,200 prescriptions** from **88 witnesses**, 78 of them Lutheran and ten the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -97,7 +97,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 9,307 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 9,373 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -217,6 +217,7 @@ The hymnals and compilations below are Lutheran too.
 | *The English Hymnal* (1906), its hymns arranged for Sundays and holy days | 61 | 1 | **Anglican.** The first hymn of the Holy Communion of each day, sung before the Gospel, by number |
 | *A Selection of Psalms and Hymns, adapted in portions, for every Sunday and festival of the Church of England*, by a Layman (London, 1829) | 58 | 1 | **Anglican.** The morning hymn of each Sunday and holy day, by first line |
 | Stretton, *Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical Year* (London, 1850) | 195 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to three, by first line |
+| Lowrie, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* (Milwaukee, 1917) | 66 | 1 | **Anglican.** The morning hymn before the sermon of each Sunday and holy day, by number in the Hymnal of 1892 and first line |
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 
 #### Krusemark, and why only part of it is here
@@ -1733,6 +1734,25 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   index had kept on the row of Andrew Reed's "Holy Ghost, with light divine" (LSB 496, TLH 234), now has
   a row of its own (`Hymnal Index/README.md`), and Douglas's two rows of it take it, as does the SBH Hymn
   of the Week's Trinity 13.
+- **Lowrie**, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* for 1917
+  (Milwaukee: The Young Churchman Company), pp. 56–60
+  (`Hymnal Index/Hymnal PDFs for hotd/The_Living_Church_Annual_and_Churchman_s.pdf`): Walter Lowrie,
+  rector of St Paul's Church in Rome, prints the table of hymns he and his choirmaster had used there for
+  years (dated Rome, October 1915), chosen above all for familiarity. Its "Hymns for the Church Year"
+  (p. 60, PDF p. 71) gives each Sunday and holy day five hymns for the morning service (Pro., Int., B.S.,
+  A.S., Rec.: processional, introit, before sermon, after sermon, recessional) and five for the evening,
+  by number in the Church Hymnal of 1892 ("the 679 hymns of our Church Hymnal"); his essay calls the
+  services Morning and Evening Prayer. The morning hymn before the sermon (`B.S.`) is loaded: 66 rows on
+  66 days (`Lowrie_1917_Yearly_Table_of_Hymns.csv`; New Year's Eve has evening hymns only, and ditto
+  marks in the day column are written out). Outside the festivals and seasons the table applies his
+  "Table of Ninety Hymns for General Use" (p. 59), six columns of fifteen hymns whose horizontal lines
+  each furnish a service, so the 66 days have only 27 hymns, and the fifteen of its Before Sermon column
+  come round again through the Trinity season. The numbers are resolved to first lines by the index of
+  Hutchins's *Church Hymnal* (1915), which keeps the numbers of 1892 (archive.org `lrevi00hutc`), and
+  the fifteen general hymns are checked against p. 59. 25 of the 27 are rows of the Lutheran Hymn Index
+  (Dryden's "Creator Spirit, by whose aid" takes LSB 500's own row); "O gracious God, in whom I live"
+  (338) and "Eternal God! we look to Thee" (435) keep their own first lines. Sunday before Advent is
+  `Trinity 27`, as in the other lists.
 
 The first lines of these two lists are the editor's, checked against the text layer; five slips are
 mended from the page: "behold form far" ("Sons of men, behold from far") and "Sina's brow" in the

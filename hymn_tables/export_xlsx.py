@@ -313,8 +313,10 @@ def main():
          'hymns of the calendar of Wordsworth\'s The Holy Year (1864); the four or '
          'more hymns of each Sunday of the New Mitre Hymnal (1875); the seven hymns that Common Praise (twelfth edition, 1893) finds '
          'appropriate for each Sunday; the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
-         'Gospel; and the Sequence hymns, sung between the Epistle and the Gospel, of the "Notes on the New Hymnal" that Winfred '
-         'Douglas wrote for The Living Church (1921-22), by number in the Episcopal Hymnal of 1916. '
+         'Gospel; the morning hymn before the sermon in Walter Lowrie\'s "Yearly Table of Hymns" in The Living Church Annual '
+         'for 1917, by number in the Episcopal Hymnal of 1892; and the Sequence hymns, sung between the Epistle and the Gospel, '
+         'of the "Notes on the New Hymnal" that Winfred Douglas wrote for The Living Church (1921-22), by number in the '
+         'Episcopal Hymnal of 1916. '
          'Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line. Appendix 8.A does not count them.', BODY),

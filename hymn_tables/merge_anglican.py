@@ -38,6 +38,9 @@ LISTS = [
     ('Douglas, Notes on the New Hymnal (1921-22)', 'Douglas_1921_22_Sequence_Hymns.csv',
      'his Sequence hymns for the Sundays and holy days',
      {'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
+    ('Lowrie, A Yearly Table of Hymns (1917)', 'Lowrie_1917_Yearly_Table_of_Hymns.csv',
+     'its hymns for the church year, the morning hymn before the sermon',
+     set()),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
