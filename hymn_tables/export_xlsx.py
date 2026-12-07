@@ -9,6 +9,7 @@ import bridge
 import merge_elberfeld, merge_finnish, merge_hymnals, merge_ingemann, merge_ingria, merge_krusemark, merge_latvia
 import merge_anglican, merge_lbw
 import merge_sbh, merge_slovak, merge_tasbh, merge_te_laudamus, merge_zavorka
+import merge_eperjes
 from resolve import by_occasion
 from editorial import EDITORIAL
 import traditions
@@ -89,6 +90,8 @@ def load():
         elif not ident and wit == merge_zavorka.WITNESS:
             ident, by_number = merge_zavorka.canonical(src), True
             if not ident: name = merge_zavorka.name(src)
+        elif not ident and wit == merge_eperjes.WITNESS:
+            ident, by_number = merge_eperjes.canonical(src), True
         elif not ident and wit == merge_tasbh.WITNESS:
             ident, by_number = merge_tasbh.canonical(src), True
         elif not ident and wit == merge_latvia.WITNESS:
@@ -269,6 +272,15 @@ def main():
          'by the lexicon, else by the Latin original\'s title where the book heads it with the Latin and the text is its '
          'translation, else by its Czech title. An old witness, which Appendix 8.A does not count, as it does not the '
          'Finnish and Slovak lists.', BODY),
+        ('Eperjes Gradual (1635): the songs ("Cantiones") that the gradual of the Hungarian Lutheran congregation of '
+         'Eperjes (Prešov), finished by its cantor Dániel Banszki on 9 October 1635, names at the end of the liturgy of '
+         'each Sunday and feast, read in Ilona Ferenczi\'s edition (Musicalia Danubiana 9, Budapest, 1988): 48 days from '
+         'Advent to the 25th Sunday after Trinity, one witness, with the songs written out in its feast chapters (on Advent, '
+         'Christmas season, Passiontide, Easter season, Ascension and Pentecost). Its rows give the incipits as the edition prints them, '
+         'the editor\'s completions in square brackets, with the song\'s title and a literal English gloss; a hymn is named '
+         'by the lexicon where its original is certain or probable (Vom Himmel hoch, Ein feste Burg, Christ lag in Todesbanden), '
+         'else by its Hungarian title. '
+         'An old witness, which Appendix 8.A does not count, as it does not the Finnish, Slovak and Czech lists.', BODY),
         ('Augustana Service Book and Hymnal, Supplement (2022): the chief hymns of the Supplement of the hymnal of the '
          'Evangelical Lutheran Diocese of North America (ELDoNA), one witness, as a review of it lists them (A Fort Made of '
          'Books, Tacky Hymns 103, 2023): one hymn for each Sunday and feast of the one-year series, and for some saints\' '
