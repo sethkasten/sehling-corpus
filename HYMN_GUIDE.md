@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **10,538 prescriptions** from **89 witnesses**, 79 of them Lutheran and ten the
+The database holds **10,644 prescriptions** from **90 witnesses**, 80 of them Lutheran and ten the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 9,711 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 9,817 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -208,6 +208,7 @@ The hymnals and compilations below are Lutheran too.
 | The Icelandic hymnal, *Sálmabók til kirkju- og heimasöngs* (1886; sixth printing, Reykjavík, 1899), its table of hymns for the holy days | 134 | 1 | Two or three hymns on the Gospel (and Epistle) of each Sunday and holy day, by number; named by the hymn they translate where the text shows it |
 | *Psalmebog for Kirke og Hjem* (Copenhagen, 1905 printing), its table of hymns for the Sundays | 257 | 1 | The hymns it names for each Sunday and holy day under each of the Danish church's two series of Gospels, by number and first line |
 | Landstad, *Kirkesalmebog* (1869-70; Minneapolis printing, 1903), its hymns for the High Mass | 303 | 1 | The hymns it prints for each Sunday and holy day under "Til Høimesse", by number and first line; named by the hymn they translate where the attribution and the text show it |
+| Guldberg, *Psalme-Bog* (Copenhagen, 1778), its register of subjects | 106 | 1 | The hymns it puts under the feasts and seasons, Advent to the Trinity, by first line and page, with a literal English gloss; the book has no list for the Sundays |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
@@ -694,10 +695,10 @@ on Trinity 10.
 
 **Appendix 8.A.** The handbooks are old witnesses, but Appendix 8.A, a
 table of the German orders and hymnals, does not count them, nor the Slovak
-lists, Závorka's Czech hymnal and the Eperjes Gradual below (`OTHER_LANGUAGES` in `appendix_8a.py`;
+lists, Závorka's Czech hymnal, the Eperjes Gradual and Guldberg's Danish hymnal below (`OTHER_LANGUAGES` in `appendix_8a.py`;
 the book's §8.A.1). `appendix_8a.py --other-languages` prints the table with
 all of them counted, and `--stats` names the days whose hymns would change,
-for each group and for all four. The four Finnish handbooks would change 18
+for each group and for all five. The four Finnish handbooks would change 18
 days: Advent 4 would gain *Christ, unser Herr, zum Jordan kam*, Jubilate *Ich
 ruf zu dir*, Pentecost *Komm, Gott Schöpfer*, Trinity 17 *Dies sind die
 heilgen zehn Gebot* and Trinity 19 *Nun lob, mein Seel*, and Trinity 22 would
@@ -1529,6 +1530,49 @@ unser Heiland* on Maundy Thursday, *Christ lag in Todesbanden* and *Christ ist e
 probably *Erstanden ist der heilig Christ*), *Komm, Heiliger Geist, Herre Gott* at Pentecost, *Dies sind
 die heilgen zehn Gebot* on Trinity 6 and *Ach Gott, vom Himmel sieh darein* on Trinity 8. It is a modern
 witness (`MODERN`), which the table of Appendix 8.A does not count.
+
+#### Guldberg's Psalme-Bog (1778)
+
+Ove Høegh-Guldberg's *Psalme-Bog, eller En Samling af gamle og nye Psalmer* (Copenhagen, 1778), the
+hymnal of the Danish church from 1778, is `Hymnal Index/Hymnal PDFs for hotd/Guldberg 1778/` (two files,
+the book's pp. 1-350 and 351-649, with a poor text layer). It has no list for the Sundays: its registers
+are of first lines, of subjects and of the hymns whose tunes are not all known, and its Collects, Epistles
+and Gospels for the year print the readings alone. Its second register, "Register over de Materier,
+hvortil Psalmerne kan henføres" (second file, PDF pp. 97-100), opens with the feasts and seasons in the
+order of the year, and these headings are loaded, each hymn by its first line and the page of the book it
+begins on (the register gives pages, not the hymns' numbers: it gives hymn 412, "Nat! som Evighed
+besynger", as p. 394, its page): `Om Christi Tilkommelse i Kiødet eller Advents-Sange` (3, `Advent`), `Om
+Christi Fødsel eller Jule-Sange` (11, `Christmas season`), `Nyt-Aars Psalmer` (4, `New Year
+(Circumcision)`), `Ved Aarets Slutning` (1, `New Year's Eve`, new to the database; `export_xlsx.py` sorts
+it before New Year), `Om Jesu Lidelse og Død eller Passions-Psalmer` (42, `Passiontide`), `Om Christi
+Begravelse` (2, `Holy Saturday`), `Om Christi Opstandelse eller Paaske-Psalmer` (11, `Easter season`), `Om
+Christi Himmelfart` (7, `Ascension`), `Om den Hellig Aands Gaver og Virkninger eller Pindse-Psalmer` (13,
+`Pentecost`) and `Om den Tree-eenige Guds Væsen, Egenskaber og Velgierninger` (12, `Trinity Sunday`): 106
+rows on 10 days (`hymn_tables/Guldberg_1778_Feast_Hymns.csv`), loaded by `merge_hymnals.py` as the witness
+`Guldberg, Psalme-Bog (1778)`, with sources such as `Guldberg, Psalme-Bog (1778) (via its register of
+subjects; item 1, p. 39, PDF p. 97)`. The Trinity's heading is the Triune God's being, attributes and
+benefits, and has hymns of creation among its own (*Siig stolte Hav*); it stands where Trinity Sunday
+stands in the year. The headings after it, from God's grace and creation on, and the names and offices of
+Jesus between New Year and the Passion, are not loaded. The register was read on the page images; the
+first letters the binding cuts off were read on the hymns' own pages ("Vilde Adam sig tilegnet", p. 409;
+"Trællende din Siel den stræber", p. 410). Some hymns are the short pieces of the liturgy at the front of
+the book (pp. 2-9), which the register also puts under the feasts.
+
+Each row gives the first line, a literal English gloss and what the hymn is, where that can be told, as
+the other hymnals' rows do. The hymns also in Landstad's list take its identifications (*Hvorledes skal jeg
+møde*, *Wie soll ich dich empfangen*; *Fryd dig du Christi Brud!*, TLH 57; *Naglet til et Kors paa Jorden*,
+the *Stabat mater*, 'probable'; *O seyerrige Frelsermand!*, *Ach wundergroßer Siegesheld*; and others).
+Luther's and the old hymns in Danish are named by the lexicon (*O Lamm Gottes, unschuldig*, *Nun bitten wir
+den Heiligen Geist*, *Allein Gott in der Höh sei Ehr*, *Wir glauben all an einen Gott*; *Komm, Gott
+Schöpfer*, 'probable'), and later German hymns by their titles (*Jesu, deine tiefen Wunden*, *Wenn mich die
+Sünden kränken*; *Herzliebster Jesu*, *O Haupt voll Blut und Wunden* and *Komm, o komm, du Geist des
+Lebens*, 'probable'). The rest, Danish hymns, many of them Guldberg's own or revised by him, keep their
+first lines.
+
+**Appendix 8.A.** It is an old witness in another language than German, which the table does not count
+(`DANISH`, in `OTHER_LANGUAGES` of `appendix_8a.py`). Counted alone, it would put *Nun bitten wir den
+Heiligen Geist* at the head of Pentecost (27 of 30), above *Komm, Heiliger Geist, Herre Gott* (26); counted
+with the Finnish, Slovak, Czech and Hungarian lists, it would change nothing they do not.
 
 #### Heczko's Kancjonał (1914)
 

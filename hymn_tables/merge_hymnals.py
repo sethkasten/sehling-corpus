@@ -35,6 +35,13 @@ it after merge_ingemann.py.
   ("Lisäksi") are not loaded, nor the eves and weekdays, which give no hymn of the day. What each hymn is,
   is taken from the church's own account of it at virsikirja.fi ("Virren tarina": the original's first
   line, and its author and translators); a Finnish hymn is named by its own first line.
+- Ove Høegh-Guldberg's "Psalme-Bog" (Copenhagen, 1778), the hymnal of the Danish church from 1778 ("Guldberg
+  1778", two files): the hymns its second register, "Register over de Materier, hvortil Psalmerne kan henføres"
+  (second file, PDF pp. 97-100), puts under the feasts and seasons, Advent to the Trinity, by first line and by
+  the page of the book (not the hymn's number), loaded on the season or feast ('Advent', 'Christmas season',
+  'New Year (Circumcision)', "New Year's Eve", 'Passiontide', 'Holy Saturday' for Christ's burial, 'Easter
+  season', 'Ascension', 'Pentecost', 'Trinity Sunday'). Its other headings, from the names and offices of
+  Jesus on, are not loaded. The book has no list for the Sundays.
 - "The Lutheran Hymnary" (Minneapolis, 1913), the English hymnal of the Norwegian Lutheran synods in America
   ("Hymnal Index/Hymnary Tables and PDFs/TLHy/TLHy.pdf"): the hymns of its section "The Church Year" (nos.
   157-517) under each Sunday and holy day, as the page heads give them (each right-hand page is headed by
@@ -72,7 +79,9 @@ LISTS = [
     ('Finnish Evankeliumikirja (2021)', 'Finland_2021_Hymns_of_the_Day.csv', 'its hymns of the day',
      {'Creation Sunday', 'Family Sunday', 'Independence Day (Finland, 6 Dec)'}),
     ('The Lutheran Hymnary (1913)', 'TLHy_1913_Church_Year_Hymns.csv', 'its hymns for the church year', set()),
+    ('Guldberg, Psalme-Bog (1778)', 'Guldberg_1778_Feast_Hymns.csv', 'its register of subjects', {"New Year's Eve"}),
 ]
+GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
 
@@ -88,7 +97,8 @@ def source(witness, via, e):
         page = f'page missing from the scan; 1899 printing, PDF p. {e["pdf_page_1899"]}'
     else:
         page = 'page missing from the scan'
-    return f'{witness} (via {via}; item {e["seq"]}, {series}no. {e["number"]}, {page})'
+    where = f'no. {e["number"]}' if e['number'] else f'p. {e["page"]}'     # Guldberg's register gives pages
+    return f'{witness} (via {via}; item {e["seq"]}, {series}{where}, {page})'
 
 _BY_SOURCE = {}
 def _entry(src):

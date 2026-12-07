@@ -2,13 +2,13 @@
 """Make the table of Appendix 8.A of LITURGICAL_AND_ECCLESIASTICAL_LIFE.md from hymns.db.
 
 The rules are those of §8.A.2. Only the old witnesses are counted, and of them not the lists in
-other languages than German, the Finnish, the Slovak, the Czech and the Hungarian (§8.A.1); one hymn is one row, with the identities of the Compare by day sheet
+other languages than German, the Finnish, the Slovak, the Czech, the Hungarian and the Danish (§8.A.1); one hymn is one row, with the identities of the Compare by day sheet
 of hymns.xlsx; grouped entries are shared out; a season counts only for the feast at its head;
 and a hymn is shown when it has at least three witnesses, three fifths of the leading hymn's and
 a quarter of the day's. Like export_xlsx.py, it needs openpyxl.
 
     py hymn_tables/appendix_8a.py            print the table as Markdown
-    py hymn_tables/appendix_8a.py --other-languages   the same, counting the Finnish, Slovak, Czech and Hungarian lists
+    py hymn_tables/appendix_8a.py --other-languages   the same, counting the Finnish, Slovak, Czech, Hungarian and Danish lists
     py hymn_tables/appendix_8a.py --check    compare it with the table in the book
     py hymn_tables/appendix_8a.py --stats    the figures that §8.A.4 quotes
 """
@@ -16,7 +16,7 @@ import collections, os, re, sqlite3, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import export_xlsx as X
-import merge_eperjes, merge_finnish, merge_slovak, merge_zavorka, traditions
+import merge_eperjes, merge_finnish, merge_hymnals, merge_slovak, merge_zavorka, traditions
 from editorial import EDITORIAL
 from parse_thompson import WITNESS as _TW
 
@@ -38,11 +38,11 @@ MODERN = {
  'Stuckwisch (sword-in-hat list)', 'Te Laudamus (2024)', 'Zion'}
 # the old lists in other languages than German: the Finnish church handbooks of 1614, 1629, 1669 and
 # 1694, the Slovak lists of 1674 and c. 1674-1720, in Czech, and the Rubryka of Závorka's Czech
-# hymnal (Prague, 1602-06), and the Hungarian gradual of Eperjes (1635). The table is of the German
-# orders and hymnals (§8.A.1); --other-languages and --stats show them counted
+# hymnal (Prague, 1602-06), the Hungarian gradual of Eperjes (1635) and Guldberg's Danish hymnal (1778).
+# The table is of the German orders and hymnals (§8.A.1); --other-languages and --stats show them counted
 FINNISH, SLOVAK = set(merge_finnish.WITNESSES), set(merge_slovak.WITNESSES)
-CZECH, HUNGARIAN = {merge_zavorka.WITNESS}, {merge_eperjes.WITNESS}
-OTHER_LANGUAGES = FINNISH | SLOVAK | CZECH | HUNGARIAN
+CZECH, HUNGARIAN, DANISH = {merge_zavorka.WITNESS}, {merge_eperjes.WITNESS}, {merge_hymnals.GULDBERG}
+OTHER_LANGUAGES = FINNISH | SLOVAK | CZECH | HUNGARIAN | DANISH
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 
@@ -159,7 +159,7 @@ def stats(table):
         print(f'   {d}: loses {lose}, gains {gain}')
     for label, group in (('the Finnish handbooks', FINNISH), ('the Slovak lists', SLOVAK),
                          ('Závorka\'s hymnal', CZECH), ('the Eperjes gradual', HUNGARIAN),
-                         ('all four', OTHER_LANGUAGES)):
+                         ('Guldberg\'s hymnal', DANISH), ('all five', OTHER_LANGUAGES)):
         counted, _ = build(count=group)
         c = {d: (shown, total) for d, shown, total in counted}
         print(f'counting {label}:')
