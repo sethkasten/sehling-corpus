@@ -313,6 +313,13 @@ def main():
          'book, one witness, on the season or feast. The book has no list for the Sundays. Its rows give the first lines '
          'with a literal English gloss, named as the other hymnals\' are. An old witness, which Appendix 8.A does not '
          'count, as it does not the other old lists in other languages than German.', BODY),
+        ('Vopelius, Neu Leipziger Gesangbuch (1682): the hymns that the "Kirchen-Ordnung" at the head of the first register '
+         'of the Leipzig hymnal of 1682 gives for each Sunday and feast of the Leipzig churches, Advent to the 27th Sunday '
+         'after Trinity, with the feasts of Mary, St John the Baptist, St Michael and the Apostles, by first line and the page '
+         'of the book, one witness; a list for two Sundays, or for Easter Day and the four Sundays after it, on each day, and '
+         'its lists for Christmastide, Lent and the weeks after the Purification on the season. Each hymn is named by the '
+         'lexicon, else by the Lutheran Hymn Index\'s row, else by another old list\'s spelling of it, else by its own first '
+         'line. An old German witness, which Appendix 8.A counts.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
          'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '
@@ -345,8 +352,9 @@ def main():
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line. Appendix 8.A does not count them.', BODY),
         ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day the old witnesses leave open '
-         '(Quasimodogeniti, Easter Monday, Pentecost Monday) or divide too widely to choose (Quinquagesima, where it is the '
-         'hymn with the most witnesses). It is not a witness and is not counted.', BODY),
+         '(Easter Monday, Pentecost Monday), or left open or divided until Vopelius\'s list was counted (Quasimodogeniti, '
+         'Quinquagesima, where Appendix 8.A now shows the hymn of the day\'s witnesses). It is not a witness and is not '
+         'counted.', BODY),
         ('', BODY),
         ('See HYMN_GUIDE.md in the repository for the full account.', BODY),
     ]

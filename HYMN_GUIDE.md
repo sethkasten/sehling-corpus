@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **10,885 prescriptions** from **93 witnesses**, 80 of them Lutheran and thirteen the
+The database holds **11,218 prescriptions** from **94 witnesses**, 81 of them Lutheran and thirteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,058 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,391 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -209,6 +209,7 @@ The hymnals and compilations below are Lutheran too.
 | *Psalmebog for Kirke og Hjem* (Copenhagen, 1905 printing), its table of hymns for the Sundays | 257 | 1 | The hymns it names for each Sunday and holy day under each of the Danish church's two series of Gospels, by number and first line |
 | Landstad, *Kirkesalmebog* (1869-70; Minneapolis printing, 1903), its hymns for the High Mass | 303 | 1 | The hymns it prints for each Sunday and holy day under "Til Høimesse", by number and first line; named by the hymn they translate where the attribution and the text show it |
 | Guldberg, *Psalme-Bog* (Copenhagen, 1778), its register of subjects | 106 | 1 | The hymns it puts under the feasts and seasons, Advent to the Trinity, by first line and page, with a literal English gloss; the book has no list for the Sundays |
+| Vopelius, *Neu Leipziger Gesangbuch* (Leipzig, 1682), its *Kirchen-Ordnung* | 333 | 1 | The hymns of the Leipzig churches for each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line and page; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
@@ -683,15 +684,15 @@ day do for any witness. The days take this database's labels:
 
 **What they show.** The handbooks sing many of the German *de tempore* hymns
 in Finnish on the same days. Of the 60 days of Appendix 8.A for which it
-gives a hymn, the 1614 handbook gives on 18 a hymn that the German witnesses
+gives a hymn, the 1614 handbook gives on 19 a hymn that the German witnesses
 give for the day, and on 8 the table's leading hymn: *Wohl dem, der in
 Gottes Furcht steht* on Epiphany 2, *Wär Gott nicht mit uns* on Epiphany 4,
 *Ein feste Burg* on Invocavit, *Ich ruf zu dir* on Reminiscere, *Vater
 unser* on Rogate, *Komm, Heiliger Geist* at Pentecost, *Ach Gott, vom
 Himmel* on Trinity 8 and *Nun lob, mein Seel* on St Michael's Day. The 1629
-handbook agrees on 17 days and has the same 8 leading hymns, and the 1669
-handbook, whose hymns are those of 1614, on the same 18 days with the same
-8; the 1694 handbook agrees on 37 of 62, and has the leading hymn on 15.
+handbook agrees on 18 days and has the same 8 leading hymns, and the 1669
+handbook, whose hymns are those of 1614, on the same 19 days with the same
+8; the 1694 handbook agrees on 37 of 62, and has the leading hymn on 17.
 Many of the other Finnish hymns follow the day's Gospel: *Weisatcam nyt
 rickast miehest* (Luke 16) on Trinity 1, *Jerusalem pyhä caupungi* (Luke 19)
 on Trinity 10.
@@ -701,13 +702,12 @@ table of the German orders and hymnals, does not count them, nor the Slovak
 lists, Závorka's Czech hymnal, the Eperjes Gradual and Guldberg's Danish hymnal below (`OTHER_LANGUAGES` in `appendix_8a.py`;
 the book's §8.A.1). `appendix_8a.py --other-languages` prints the table with
 all of them counted, and `--stats` names the days whose hymns would change,
-for each group and for all five. The four Finnish handbooks would change 18
+for each group and for all five. The four Finnish handbooks would change 13
 days: Advent 4 would gain *Christ, unser Herr, zum Jordan kam*, Jubilate *Ich
-ruf zu dir*, Pentecost *Komm, Gott Schöpfer*, Trinity 17 *Dies sind die
-heilgen zehn Gebot* and Trinity 19 *Nun lob, mein Seel*, and Trinity 22 would
-have *Erbarm dich mein* at its head; but Lent 5 and Palm Sunday would lose
-their hymns, since none would then have a quarter of the day's witnesses, and
-Quinquagesima would still need its assignment (*Durch Adams Fall*, 5 of 21).
+ruf zu dir*, Pentecost *Komm, Gott Schöpfer*, Trinity 17 *Wär Gott nicht mit
+uns diese Zeit* and Trinity 19 *Nun lob, mein Seel*, and Trinity 22 would
+have *Erbarm dich mein* at its head; but Lent 5 would lose its hymns, since
+none would then have a quarter of the day's witnesses.
 
 `merge_finnish.py` loads the four lists after `merge_sbh.py`, with sources
 such as `Finnish handbook (1694) (via its gradual hymns; item 47, PDF p.
@@ -784,9 +784,9 @@ můj Bože*, *Zachovej nás při svém*; see *Heczko's Kancjonał (1914)*).
 
 **Appendix 8.A.** Like the Finnish handbooks, the Slovak lists are old
 witnesses in another language than German, and Appendix 8.A does not count
-them. Counted alone, they would change two days: Trinity 1 would have *Es
-war einmal ein reicher Mann* alone, and Trinity 20 would gain *Wie schön
-leuchtet der Morgenstern*.
+them. Counted alone, they would change two days: Trinity 20 would gain *Wie
+schön leuchtet der Morgenstern*, and Trinity 23 would lose *Wär Gott nicht mit
+uns diese Zeit*.
 
 #### The Elberfeld hymnal (1898)
 
@@ -855,7 +855,7 @@ give hymns for those days.
 The Gospel for Estomihi is printed "Luk. 18, 31—48", for 31–43.
 
 **What it shows.** 92 of its 310 hymns are found in another witness. Of the
-68 days of Appendix 8.A for which it gives hymns, it gives on 29 a hymn that
+68 days of Appendix 8.A for which it gives hymns, it gives on 30 a hymn that
 the old German witnesses give for the day, and on 7 the table's leading
 hymn: *Gelobet seist du, Jesu Christ* on Christmas Day, *Ich ruf zu dir* on
 Epiphany 3, *Mit Fried und Freud* at the Purification, *Es ist das Heil uns
@@ -933,9 +933,11 @@ series' days by their Gospels: the third from the end (Matthew 24:15-27) is
 Judgment Sunday (Matthew 25:31-46), `Trinity 26`.
 
 **What it shows.** Of the 55 days of Appendix 8.A for which it gives hymns, it
-gives on two a hymn that the old German witnesses give for the day, *Nun
-komm, der Heiden Heiland* on Advent 4 and *Erhalt uns, Herr, bei deinem Wort*
-on Sexagesima, and on none the table's leading hymn.
+gives on three a hymn that the old German witnesses give for the day, *Nun
+komm, der Heiden Heiland* on Advent 4, *Erhalt uns, Herr, bei deinem Wort* on
+Sexagesima and *Jesus Christus, unser Heiland, der den Tod überwand* on
+Quasimodogeniti (one of Vopelius's Easter hymns), and on none the table's
+leading hymn.
 
 **Appendix 8.A.** It is a modern witness, which the table leaves out (`MODERN`
 in `appendix_8a.py`).
@@ -1039,9 +1041,10 @@ none does it give a hymn the table shows.
 
 **Appendix 8.A.** It is an old witness in another language than German, which
 the table does not count (`CZECH`, in `OTHER_LANGUAGES` of `appendix_8a.py`).
-Counted alone, it would change no day. Counted with the Finnish and Slovak
-lists, it would take *Warum betrübst du dich, mein Herz* from Laetare (7 of
-29).
+Counted alone, it would leave Lent 5, where *Christus, der uns selig macht*
+and *Wo Gott der Herr* have five witnesses each, with no hymn (5 of 21).
+Counted with the Finnish and Slovak lists, it would change nothing they do
+not.
 
 #### The Eperjes Gradual (1635)
 
@@ -1121,10 +1124,12 @@ titles.
 
 **Appendix 8.A.** It is an old witness in another language than German,
 which the table does not count (`HUNGARIAN`, in `OTHER_LANGUAGES` of
-`appendix_8a.py`). Counted alone, it would change no day. Counted with the
-Finnish, Slovak and Czech lists, it would take *Allein zu dir, Herr Jesu
-Christ* from Epiphany 3 (6 of 25) and *Es wolle Gott uns gnädig sein* from
-Trinity 2 (9 of 37), adding to those days a witness that names neither.
+`appendix_8a.py`). Counted alone, it would change three days, adding to each
+a witness that names none of their lesser hymns: Invocavit would lose
+*Christe, der du bist Tag und Licht*, Easter Day *Erstanden ist der heilige
+Christ*, and Lent 5 would have no hymn. Counted with the Finnish, Slovak and
+Czech lists, it would take *Erstanden ist der heilige Christ* from Easter Day
+(15 of 38) and leave Trinity 9 with no hymn (9 of 37).
 
 #### The Augustana Service Book and Hymnal's Supplement (2022)
 
@@ -1574,8 +1579,63 @@ first lines.
 
 **Appendix 8.A.** It is an old witness in another language than German, which the table does not count
 (`DANISH`, in `OTHER_LANGUAGES` of `appendix_8a.py`). Counted alone, it would put *Nun bitten wir den
-Heiligen Geist* at the head of Pentecost (27 of 30), above *Komm, Heiliger Geist, Herre Gott* (26); counted
-with the Finnish, Slovak, Czech and Hungarian lists, it would change nothing they do not.
+Heiligen Geist* at the head of Pentecost (28 of 31), above *Komm, Heiliger Geist, Herre Gott* (27), and add
+*Komm, Gott Schöpfer, Heiliger Geist* (17); counted with the Finnish, Slovak, Czech and Hungarian lists, it
+would change nothing they do not.
+
+#### Vopelius's Neu Leipziger Gesangbuch (1682)
+
+Gottfried Vopelius's *Neu Leipziger Gesangbuch* (Leipzig, 1682), the Leipzig hymnal of the generation
+before Bach, is `Hymnal Index/Hymnal PDFs for hotd/Vopelius 1682/` (four files, pp. 1-295, 296-590, 591-884
+and 885-1179 of the whole scan, without a text layer). At the head of its first register it prints a
+"Kirchen-Ordnung dieser Christlichen Lieder, auff die Jahrs-Fest und Sontage gerichtet" (fourth file, PDF
+pp. 264-275), the hymns for each Sunday and feast of the Leipzig churches from Advent to the 27th Sunday
+after Trinity, with the Purification, the Annunciation, St John the Baptist, the Visitation, St Michael and
+the feasts of the Apostles (`Common of Apostles`), each by first line and the page of the book. It was read
+on the page images: 333 rows on 69 days (`hymn_tables/Vopelius_1682_Kirchen_Ordnung.csv`), loaded by
+`merge_hymnals.py` as the witness `Vopelius, Neu Leipziger Gesangbuch (1682)`, with sources such as
+`Vopelius, Neu Leipziger Gesangbuch (1682) (via its Kirchen-Ordnung; item 1, p. 6, PDF p. 1148)` (the PDF
+page is the whole scan's: the fourth file's page + 884).
+
+Where the order gives one list for two Sundays (Advent 3 and 4, Reminiscere and Oculi, Laetare and Judica),
+the list is loaded on each; so is its Easter list, which is for Easter Day "wie auch an denen nachfolgenden
+Sontagen Quasimodogeniti, Misericordias Domini, Jubilate, Cantate". Its lists for Christmastide ("In der
+heiligen Weynacht-Zeit"), for Lent ("In der Fasten-Zeit bis auff Palmarum") and for the weeks after the
+Purification (*Dies absoluti praetereunt*) are on the seasons, `Christmas season`, `Lent` and `Purification
+to Septuagesima`, which Appendix 8.A counts for Christmas Day, for no day and for the Purification. Not
+loaded: its generic entries ("und die andere Advends-Lieder", "Nechst den Passions-Liedern", "Item: Vom
+Creutz, Verfolgung", with page ranges), the responsory and the preface it names for each feast, the
+Passions it sets on Palm Sunday and Good Friday ("secundum Matthaeum", "secundum Johannem"), and the
+hymns for the Communion, morning, evening and meals that follow the year.
+
+Each row gives the first line as printed, a literal English gloss and the hymn. `resolve.py` names 273 rows
+by the lexicon; where it erred, the CSV gives the right hymn: *Gloria, laus et
+honor* (the resolver took the "Rex Christe" of its first line for *Rex Christe factor omnium*), Luther's
+Communion hymn on Maundy Thursday ("JEsus Christus unser Heyland, der von uns") and his Easter hymn on
+Easter Day, *Als Jesus geboren war* at Epiphany ("zu Herodes Zeiten"), but not the Christmas *Als Christus
+gebohren war*, and two hymns it had taken for others of like opening (*Als Jesus Christus in der Nacht*, *O
+Heiliger Geist, o heiliger Gott*). Twelve rows (ten hymns) are named by the
+Lutheran Hymn Index (*Laßt uns alle fröhlich sein*, LSB 390; Keymann's *Freuet euch, ihr Christen alle*,
+TLH 96; *Hilf, Herr Jesu, laß gelingen*, TLH 120; *Wo soll ich fliehen hin*; Heermann's *Als Jesus
+Christus in der Nacht*; *O Heiliger Geist, o heiliger Gott*; *Fit porta Christi pervia*; *Haec est dies*;
+*Ermuntre dich, mein schwacher Geist*; Behm's "O Jesu Christ, meins Lebens Licht", 'probable', as TLH 148's
+*Herr Jesu Christ, meins Lebens Licht*). Sixteen rows (eight hymns) take the spelling of another list that has the same hymn,
+so that they group (`same_as`: Ludecus's *Quem pastores laudauere*, *Surrexit Christus hodiè Alleluia*,
+*Ascendit Christus hodiè Alleluia*, *Sündiger Mensch schaw wer du*, *Aus tieffer not last vns zu Gott*;
+*Victimae paschali laudes*; Elberfeld's *Nun ist es Zeit, zu singen hell* and *Verzage nicht, o frommer
+Christ*), and 32 rows keep their own first lines (*Als der gütige Gott*, *Mittit ad virginem*, *Heut sind die
+lieben Engelein*, *Ex legis observantia*, *Dicimus grates tibi*, and others).
+
+**Appendix 8.A.** It is an old German witness, and the table counts it (the book's §8.A.1, among the
+single orders and schemes). Counting it changed the hymns shown on 13 days: Septuagesima, Trinity 1, 2, 3
+and 17 each lose a lesser hymn (*Es spricht der Unweisen Mund wohl*, *Nun hört zu, ihr Christenleute*, *Es
+wolle Gott uns gnädig sein*, *Nun freut euch, lieben Christen gmein*, *Wär Gott nicht mit uns diese Zeit*);
+Easter Day gains *Erstanden ist der heilige Christ*, Trinity 6 *Durch Adams Fall*, Trinity 18 *Nun freut
+euch*, Trinity 23 *Wär Gott nicht mit uns*, the last Sundays *Es ist gewisslich an der Zeit*, and the
+apostles' days *Herr Gott, dich loben wir*; Sexagesima's two hymns are now level (9 of 27 each), and
+Quasimodogeniti, which the old witnesses had left open, now has *Christ lag in Todesbanden* (3 of 8) in
+place of its assignment. Quinquagesima keeps its hymn, *Durch Adams Fall*, but as the witnesses' (5 of 18),
+not the editor's.
 
 #### Heczko's Kancjonał (1914)
 
@@ -2027,10 +2087,15 @@ Five rows: the hymn the editor of the corpus assigns to Quinquagesima
 (*Durch Adams Fall ist ganz verderbt*), Quasimodogeniti (*O filii et
 filiae*), Easter Monday (*Ach bleib bei uns, Herr Jesu Christ* and *Christ
 ist erstanden*) and Pentecost Monday (*Komm, Heiliger Geist, Herre Gott*).
-On Quasimodogeniti and the two Mondays no hymn has three old witnesses. On
-Quinquagesima the old witnesses are divided and no hymn has a quarter of
-them, and the hymn assigned is the one with the most (4 of 17). The
-assignments come from `hymn_tables/editorial.py`. They are **not
+On the two Mondays no hymn has three old witnesses. On Quasimodogeniti and
+Quinquagesima none had three, or a quarter, until Vopelius's Leipzig
+*Kirchen-Ordnung* (1682) was counted: it gives Quasimodogeniti the hymns of
+Easter, and *Christ lag in Todesbanden* has three old witnesses of eight
+(Weissenfels 1578, Annaberg 1579, Vopelius); on Quinquagesima *Durch Adams
+Fall*, the hymn assigned, has five of eighteen, a quarter. Appendix 8.A now
+gives these two days the hymn of their witnesses, and their assignments stay
+in the table but are not shown there. The assignments come from
+`hymn_tables/editorial.py`. They are **not
 prescriptions**: they are not in `hymn_prescriptions` and are never counted
 as witnesses. The workbook's Compare by day sheet flags them "Assigned".
 Maundy Thursday had an assignment too, Luther's Communion hymn, until

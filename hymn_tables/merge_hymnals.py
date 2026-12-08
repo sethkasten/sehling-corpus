@@ -49,6 +49,16 @@ it after merge_ingemann.py.
   for "Lent and Passion Week" (nos. 296-309) are loaded on the season, 'Lent', as other lists' seasonal
   hymns are. Each hymn is its own row
   of the Lutheran Hymn Index (its TLHy number), and is named by it.
+- Gottfried Vopelius's "Neu Leipziger Gesangbuch" (Leipzig, 1682; "Vopelius 1682", four files): its "Kirchen-Ordnung
+  dieser Christlichen Lieder, auff die Jahrs-Fest und Sontage gerichtet", at the head of its first register (fourth
+  file, PDF pp. 264-275; the rows give the page of the whole scan, 1148-1159), the hymns for each Sunday and feast of
+  the Leipzig churches, Advent to the 27th Sunday after Trinity, with the feasts of Mary, St John the Baptist, St
+  Michael and the Apostles, by first line and the page of the book. Where it gives one list for two Sundays
+  (Advent 3 and 4, Reminiscere and Oculi, Laetare and Judica) or for Easter Day "as also" the four Sundays after
+  it, the list is loaded on each day; its lists for Christmastide ('Christmas season'), Lent ('Lent') and the
+  weeks after the Purification ('Purification to Septuagesima') on the season. Its generic entries ("und die
+  andere Advends-Lieder", "Item: Vom Creutz", page ranges), the responsories and prefaces of the feasts and the
+  Passions are not loaded. It is an old German witness, which Appendix 8.A counts.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -80,6 +90,7 @@ LISTS = [
      {'Creation Sunday', 'Family Sunday', 'Independence Day (Finland, 6 Dec)'}),
     ('The Lutheran Hymnary (1913)', 'TLHy_1913_Church_Year_Hymns.csv', 'its hymns for the church year', set()),
     ('Guldberg, Psalme-Bog (1778)', 'Guldberg_1778_Feast_Hymns.csv', 'its register of subjects', {"New Year's Eve"}),
+    ('Vopelius, Neu Leipziger Gesangbuch (1682)', 'Vopelius_1682_Kirchen_Ordnung.csv', 'its Kirchen-Ordnung', set()),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 WITNESSES = {w for w, _c, _v, _n in LISTS}
