@@ -55,6 +55,11 @@ Sources
                                          title or first line ('alternate' for a first line the index
                                          gives beside a title), from its index of hymn titles and
                                          first lines (ReClaimHymnal-ListofHymns.pdf)
+  boh_index.csv                          the Wisconsin Synod's first English hymnal, its Book of Hymns
+                                         (1920): number, first line, stanzas, the hymn's credit line,
+                                         the index page and the hymn's page, from the book's index of
+                                         first lines (pp. vii-xvii) checked against its hymns; its
+                                         doxologies (11-27) are left out
   ssb70_originals.csv                    what each SSB70 hymn is (researched, laid out like
                                          tlhy_originals.csv): a Danish or Norwegian hymn, by its
                                          own first line, or a translation, by its original's
@@ -233,6 +238,10 @@ FOREIGN_HYMNALS = ("SSB70", "SSB03")
 # ReClaim Hymnal (2006), whose index gives a hymn's title and, in italics, a first line that differs.
 HYMNARY_CSVS["HCSS"] = HERE / "hcss_index.csv"
 HYMNARY_CSVS["RCH"] = HERE / "rch_index.csv"
+# The Wisconsin Synod's first English hymnal, its Book of Hymns (1920), from its own index of first lines
+# (the HathiTrust scan's text), each line checked against the hymn and taken from it where the index's is
+# cut short; the short doxologies it numbers 11-27 are left out, as HCSS's and TBW07's are.
+HYMNARY_CSVS["BOH"] = HERE / "boh_index.csv"
 LINK_DECISIONS_CSV = HERE / "link_decisions.csv"  # human decisions on review items
 SAME_HYMN_CSV = HERE / "same_hymn_decisions.csv"  # which master-index rows are one hymn
 MASTER_CORRECTIONS_CSV = HERE / "master_corrections.csv"  # wrong numbers and titles in the master index
@@ -285,6 +294,7 @@ HYMNALS = {
     # from the books' own indexes
     "HCSS#": ("HCSS", "Hymnal for Churches and Sunday-schools of the Augustana Synod", 1899),
     "RCH#": ("RCH", "ReClaim Hymnal for Church and Home", 2006),
+    "BOH#": ("BOH", "Book of Hymns for the Evangelical Lutheran Joint Synod of Wisconsin and Other States", 1920),
 }
 
 # KELG 'Sheet 1' layout: each hymnal is a (number, title, verses) column triple.
