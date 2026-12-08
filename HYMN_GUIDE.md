@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **11,221 prescriptions** from **94 witnesses**, 81 of them Lutheran and thirteen the
+The database holds **11,296 prescriptions** from **95 witnesses**, 82 of them Lutheran and thirteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,394 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,469 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -210,6 +210,7 @@ The hymnals and compilations below are Lutheran too.
 | Landstad, *Kirkesalmebog* (1869-70; Minneapolis printing, 1903), its hymns for the High Mass | 303 | 1 | The hymns it prints for each Sunday and holy day under "Til Høimesse", by number and first line; named by the hymn they translate where the attribution and the text show it |
 | Guldberg, *Psalme-Bog* (Copenhagen, 1778), its register of subjects | 106 | 1 | The hymns it puts under the feasts and seasons, Advent to the Trinity, by first line and page, with a literal English gloss; the book has no list for the Sundays |
 | Vopelius, *Neu Leipziger Gesangbuch* (Leipzig, 1682), its *Kirchen-Ordnung* | 333 | 1 | The hymns of the Leipzig churches for each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line and page; an old German witness, which Appendix 8.A counts |
+| Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
@@ -699,10 +700,10 @@ on Trinity 10.
 
 **Appendix 8.A.** The handbooks are old witnesses, but Appendix 8.A, a
 table of the German orders and hymnals, does not count them, nor the Slovak
-lists, Závorka's Czech hymnal, the Eperjes Gradual and Guldberg's Danish hymnal below (`OTHER_LANGUAGES` in `appendix_8a.py`;
+lists, Závorka's Czech hymnal, the Eperjes Gradual, Guldberg's Danish hymnal and Guðbrandur's Icelandic *Vísnabók* below (`OTHER_LANGUAGES` in `appendix_8a.py`;
 the book's §8.A.1). `appendix_8a.py --other-languages` prints the table with
 all of them counted, and `--stats` names the days whose hymns would change,
-for each group and for all five. The four Finnish handbooks would change 13
+for each group and for all six. The four Finnish handbooks would change 13
 days: Advent 4 would gain *Christ, unser Herr, zum Jordan kam*, Jubilate *Ich
 ruf zu dir*, Pentecost *Komm, Gott Schöpfer*, Trinity 17 *Wär Gott nicht mit
 uns diese Zeit* and Trinity 19 *Nun lob, mein Seel*, and Trinity 22 would
@@ -1636,6 +1637,45 @@ apostles' days *Herr Gott, dich loben wir*; Sexagesima's two hymns are now level
 Quasimodogeniti, which the old witnesses had left open, now has *Christ lag in Todesbanden* (3 of 8), and
 its assignment, *O filii et filiae*, has been withdrawn. Quinquagesima keeps its hymn, *Durch Adams Fall*, but as the witnesses' (5 of 18),
 not the editor's.
+
+#### Guðbrandur's Vísnabók (1612)
+
+Guðbrandur Þorláksson's *Vísnabók* (*Ein Ny Wiisna Bok*, Hólar, 1612), the bishop of Hólar's book of
+spiritual verse, is `Hymnal Index/Hymnal PDFs for hotd/Guðbrands (1612).pdf` (the Internet Archive's scan,
+without a text layer). Its first part, "Sunnudaga Gudspiöll/j Psalma snuen Aared vm kring/med ymsu Psalma og
+Hymna Lage" (the Sunday Gospels turned into psalms the year round, to various psalm and hymn tunes; PDF pp.
+13-81, the book's pp. 1-69), gives a psalm on the Gospel of each Sunday and feast from Advent to the 27th
+Sunday after Trinity: with Christmas night ("A Jolanottena", Luke 2) and Christmas Day ("annad Euangelium",
+John 1), the second and third days of Christmas (St Stephen's and St John's Gospels), the Innocents, the
+Sunday after Christmas, New Year and Epiphany, the Purification, the Annunciation, St John the Baptist, the
+Visitation, St Michael and All Saints, Maundy Thursday and Good Friday ("Psalmur af Pijnunne Herrans
+Christi"), and the second and third days of Easter and of Pentecost. Each heading names the psalm's tune
+("Med Lag/...", "Med Ton/...", "Med Hymna lag"), and a short *Vísan* (or *Nokkrar Vísur*) follows the psalm.
+It was read on the page images: 75 rows on 75 days (`hymn_tables/Visnabok_1612_Gospel_Psalms.csv`), loaded
+by `merge_hymnals.py` as the witness `Guðbrandur, Vísnabók (1612)`, with sources such as `Guðbrandur,
+Vísnabók (1612) (via its psalms on the Sunday Gospels; item 1, p. 1, PDF p. 13)`; the book's page is the PDF
+page less 12. The *Vísur* are not loaded.
+
+Each row gives the first line as printed, to the first virgule, with the printer's contractions written out
+(*þm̄* "þeim", *hm̄* "hönum", *sm̄* "sem"), a literal English gloss, and in the note the tune the heading
+names (where it says "Med sama Lag", the tune of the psalm before). The psalms are Icelandic paraphrases of
+the Gospels, and each keeps its own first line: none is, by its first line, a hymn of the other witnesses,
+though some begin as a German Gospel hymn of the same day does, from the same verse (Epiphany's "Þa Barned
+Jesus bored var j Betlehem" and *Als Jesus geboren war*; Epiphany 2's "Þad so til bar ad Brudkaup var" and
+*Am dritten Tag ein Hochzeit war*). Some of the tunes are German
+hymns' in Icelandic: "Ouinnanleg Borg er vor Gud" (*Ein feste Burg*) on Trinity Sunday, "Fader vor sem a
+Himnum ert" (*Vater unser*) and "Vere nu Gud oss ecke hia" (*Wär Gott nicht mit uns diese Zeit*). Two psalms
+are on other Gospels than the German orders give: Quinquagesima's ("Sunnudagen j Föstu jnngang") is on
+Matthew 3, Christ's baptism, and is printed before Sexagesima's; the 27th Sunday after Trinity's is on
+Matthew 17, the Transfiguration. Palm Sunday's tune line was not read with certainty, and the row says so.
+
+**Appendix 8.A.** It is an old witness in another language than German, which the table does not count
+(`ICELANDIC`, in `OTHER_LANGUAGES` of `appendix_8a.py`). Since none of its psalms is another witness's
+hymn, counting it would only add a witness to each of its days: on Lent 5, where *Christus, der uns selig
+macht* and *Wo Gott der Herr* have five witnesses each, no hymn would then have a quarter of them (5 of
+21). Counted with the other five groups, it would also leave Palm Sunday without a hymn of its witnesses
+(*Christus, der uns selig macht*, 7 of 29), and Quinquagesima's *Durch Adams Fall* (6 of 25) under a
+quarter, so that the table would show it as the editor's assignment.
 
 #### Heczko's Kancjonał (1914)
 

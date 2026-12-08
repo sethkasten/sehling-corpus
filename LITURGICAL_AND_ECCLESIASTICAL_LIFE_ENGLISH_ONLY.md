@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 11,221 prescriptions from 94 witnesses, in two layers that must be kept apart.
+The database holds 11,296 prescriptions from 95 witnesses, in two layers that must be kept apart.
 Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,7 +1717,7 @@ Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged 
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 10,394 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 10,469 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the *Kirchen-Ordnung* (church order) of Gottfried Vopelius's *Neu Leipziger Gesangbuch* (Leipzig, 1682), the
@@ -1776,6 +1776,9 @@ Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged 
     with what that scan lacks read in the Bergen printing of 1899;
   - the hymns that Ove Høegh-Guldberg's Danish *Psalme-Bog* (Copenhagen, 1778), which has no list for
     the Sundays, puts under the feasts and seasons in its register of subjects, Advent to the Trinity;
+  - the psalm on the Gospel of each Sunday and feast in the first part of Guðbrandur Þorláksson's
+    *Vísnabók* (Hólar, 1612), "the Sunday Gospels turned into psalms the year round", one to each
+    day, in Icelandic, each named by its own first line;
   - the five hymns for the Gospel and five for the Epistle of each Sunday and holy day that Jerzy
     Heczko's *Kancjonał* (Cieszyn, 1865; sixteenth edition, [1914?]), the hymnal of the Polish
     Lutherans of Cieszyn Silesia, chooses in its table, in Polish, named by the hymn they translate
@@ -27449,7 +27452,7 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 94 witnesses in [`hymns.db`](#repo-hymns), 37 are counted as old.
+Of the 95 witnesses in [`hymns.db`](#repo-hymns), 37 are counted as old.
 
 | Group | Witnesses |
 |---|---|
@@ -27459,8 +27462,9 @@ Of the 94 witnesses in [`hymns.db`](#repo-hymns), 37 are counted as old.
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
-The other 57 witnesses are **not counted**: 35 modern lists, four Finnish church handbooks, two
-Slovak lists, a Czech hymnal, a Hungarian gradual, a Danish hymnal and thirteen Anglican lists. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
+The other 58 witnesses are **not counted**: 35 modern lists, four Finnish church handbooks, two
+Slovak lists, a Czech hymnal, a Hungarian gradual, a Danish hymnal, an Icelandic book of verse and
+thirteen Anglican lists. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
 The modern witnesses are:
 
 - Krusemark's own series: Years A, B and C, and, on the days the three-year series does not
@@ -27502,7 +27506,9 @@ each Sunday and feast the sequence or a hymn in its place, a hymn after the gosp
 the sermon. So is the gradual of the Hungarian Lutheran congregation of Eperjes (Prešov),
 finished in 1635, whose cantor names at the end of the liturgy of each Sunday and feast the songs
 to be sung. So is Ove Høegh-Guldberg's Danish hymnal of 1778, whose register of subjects puts its
-hymns under the feasts and seasons. But their hymns are in Finnish, in Czech, in Hungarian and in Danish, and fewer than half of them can be
+hymns under the feasts and seasons. So is Guðbrandur Þorláksson's *Vísnabók* (Hólar, 1612), which turns
+the Gospel of each Sunday and feast into an Icelandic psalm. But their hymns are in Finnish, in Czech, in
+Hungarian, in Danish and in Icelandic, and fewer than half of them can be
 matched with a German or Latin hymn: `hymns.db` names a hymn by its original only
 where the translation is certain or probable, and the rest by their own titles
 (`HYMN_GUIDE.md`). This table, of the German orders and hymnals, leaves them out.
@@ -27855,6 +27861,12 @@ is the number of old witnesses that do give this hymn.
   that hymn at the head of the day (28 of 31), above *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) (27),
   and add *Komm, Gott Schöpfer, Heiliger Geist* (17). Counted with the Finnish, Slovak, Czech
   and Hungarian lists, it would change nothing they do not.
+
+  Guðbrandur's *Vísnabók*, whose Gospel psalms are Icelandic and none another witness's hymn, would
+  only add a witness to each day: on Lent 5 no hymn would have a quarter of the witnesses (5 of 21).
+  Counted with the Finnish, Slovak, Czech, Hungarian and Danish lists, it would also leave Palm Sunday
+  without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29), and Quinquagesima's
+  *Durch Adams Fall* (All Mankind Fell in Adam's Fall; 6 of 25) under a quarter, shown as the editor's assignment.
 - **What the table shows.**
   - The core of the old *de tempore* (of the season) scheme is very stable. On 29 of the 68 days whose hymn the
     witnesses choose, one hymn has at least two thirds of the day's witnesses. Examples:

@@ -320,6 +320,12 @@ def main():
          'its lists for Christmastide, Lent and the weeks after the Purification on the season. Each hymn is named by the '
          'lexicon, else by the Lutheran Hymn Index\'s row, else by another old list\'s spelling of it, else by its own first '
          'line. An old German witness, which Appendix 8.A counts.', BODY),
+        ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
+         'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
+         'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
+         'literal English gloss and the tune the heading names; the psalms are Icelandic, and each is named by its own '
+         'first line. An old witness, which Appendix 8.A does not count, as it does not the other old '
+         'lists in other languages than German.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
          'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '
