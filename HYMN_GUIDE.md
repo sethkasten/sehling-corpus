@@ -2068,8 +2068,8 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   *Altissimu, onnipotente bon Signore*, "Most High, omnipotent, good Lord"). Three are 'probable': "He is
   risen, he is risen!" (HCH 171, whose tune Hymnary's table of HCH leaves unnamed), Mant's altered "For
   thy dear saints, O Lord" (TLH 468) and "Come, pure hearts, in sweetest measures" (TLH 282, as in
-  Douglas's list). "O bless the Lord, my soul!" (293) takes the row of CSB 299, Watts's or Montgomery's
-  Psalm 103, which Hymnary's table cannot tell apart. 16 keep their own first lines ("Book of books, our
+  Douglas's list). "O bless the Lord, my soul!" (293) is Montgomery's Psalm 103, not Watts's of the same
+  opening (the project owner's check), on the row of ELH 369 and TLHy 65. 16 keep their own first lines ("Book of books, our
   people's strength", "Behold a Sower! from afar", "City not made with hands", ...).
 - **The Book of Common Praise**, the hymnal of the Church of England in Canada (revised edition, 1938;
   `Hymnal Index/Hymnal PDFs for hotd/TBOC1938/TBOC (1938).pdf`): its table of hymns for the Sundays and
