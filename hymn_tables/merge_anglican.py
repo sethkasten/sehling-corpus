@@ -44,6 +44,8 @@ LISTS = [
     ('Ken, Hymns for all the Festivals of the Year (1721)', 'Ken_1721_Festival_Hymns.csv',
      'his hymns for the Sundays and holy days',
      {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
+    ('Wither, The Hymnes and Songs of the Church (1623)', 'Wither_1623_Hymnes_and_Songs.csv',
+     'its songs for the holy days', {'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
     ('Woodd, Select Psalms and Hymns, according to the Sundays and Holidays (1821)', 'Woodd_1821_Sunday_Hymns.csv',
      'its hymns for the Sundays and holy days',
      {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),

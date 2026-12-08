@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **10,851 prescriptions** from **92 witnesses**, 80 of them Lutheran and twelve the
+The database holds **10,885 prescriptions** from **93 witnesses**, 80 of them Lutheran and thirteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,024 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,058 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -222,6 +222,7 @@ The hymnals and compilations below are Lutheran too.
 | Stretton, *Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical Year* (London, 1850) | 195 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to three, by first line |
 | Ken, *Hymns for all the Festivals of the Year* (1721), in *Bishop Ken's Christian Year* (London, 1868) | 91 | 1 | **Anglican.** His poem for each Sunday and holy day, by first line; devotional verse, not hymns for congregational singing |
 | Woodd, *A New Metrical Version of the Psalms of David; with an Appendix of Select Psalms and Hymns* (new edition, 1821; first printed 1794), Part II, "Select Psalms and Hymns, according to the Sundays, Holidays, &c." | 116 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to six, by first line; the psalms of his metrical psalter that it names for each day (the introits) are left out |
+| Wither, *The Hymnes and Songs of the Church* (London, 1623), the second part's songs for the feasts and saints' days | 34 | 1 | **Anglican.** One song to each feast and saint's day (two at Christmas), by number and first line; the song for every Sunday and those for other solemnities are left out |
 | Lowrie, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* (Milwaukee, 1917) | 66 | 1 | **Anglican.** The morning hymn before the sermon of each Sunday and holy day, by number in the Hymnal of 1892 and first line |
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 
@@ -1909,6 +1910,20 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   bliss" shows, not the Easter sequence of the same opening; Easter 3's "Glory to God on high! Let earth
   and skies reply" is ALH 597, and Trinity Sunday's "Glory to God on high, The God of love and pow'r" is
   another hymn, which keeps its own first line.
+- **Wither**, *The Hymnes and Songs of the Church* (London, 1623; `Hymnal Index/Hymnal PDFs for hotd/George
+  Wither (1623).pdf`): George Wither's hymnal, with tunes by Orlando Gibbons, which James I ordered annexed to
+  every metrical psalter. Its first part (songs 1-44) is the canticles and other scripture songs, with the
+  creeds and the Veni Creator; its second, "Spirituall Songs, appropriated to those Times, in which are
+  commemorated the principall Mysteries of Christian Religion", gives a song to each feast, Advent to Trinity
+  Sunday (45-59, two at Christmas), and to each saint's day of the Prayer Book, St Andrew to All Saints
+  (61-79), each after a short prose preface on the day. These 34 are loaded, one row each
+  (`Wither_1623_Hymnes_and_Songs.csv`), by number and first line read on the page images (the songs are
+  in black letter, which the PDF's text layer cannot read; long s made s, and u/v and i/j as printed); the
+  song for every Sunday (60) and those for other solemnities (80-90: Rogation week, St George, public
+  deliverances, the Communion, Ember weeks, weather, plenty, peace, victory, sickness, the King) are not.
+  The song for the first day of Lent is `Ash Wednesday`, for Thursday before Easter `Maundy Thursday`. None
+  is a row of the Lutheran Hymn Index: the Easter song, "This is the Day the Lord hath made", is Wither's
+  own, not Watts's of the same opening, and all keep their own first lines.
 - **Lowrie**, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* for 1917
   (Milwaukee: The Young Churchman Company), pp. 56–60
   (`Hymnal Index/Hymnal PDFs for hotd/The_Living_Church_Annual_and_Churchman_s.pdf`): Walter Lowrie,
