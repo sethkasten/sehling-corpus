@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **11,383 prescriptions** from **96 witnesses**, 82 of them Lutheran and fourteen the
+The database holds **11,473 prescriptions** from **97 witnesses**, 82 of them Lutheran and fifteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,556 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,646 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -228,6 +228,7 @@ The hymnals and compilations below are Lutheran too.
 | Lowrie, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* (Milwaukee, 1917) | 66 | 1 | **Anglican.** The morning hymn before the sermon of each Sunday and holy day, by number in the Hymnal of 1892 and first line |
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 | *The Hymnal 1940* (Protestant Episcopal Church in the U.S.A.), its Liturgical Index | 87 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, "for the place of the ancient Gradual and Sequence in the Holy Communion", by number, with Hymnary.org's first line |
+| *The Book of Common Praise* (Church of England in Canada, revised 1938), its table of hymns for the Sundays and holy days | 90 | 1 | **Anglican.** The morning service's "Praise (Sequence)" hymn of each Sunday and holy day, by number, with Hymnary.org's first line; a second number in a cell too |
 
 #### Krusemark, and why only part of it is here
 
@@ -1828,7 +1829,7 @@ and Passion Week" (nos. 296-309), between Palm Sunday and Holy Thursday, are loa
 as the seasonal hymns of other lists are (Advent, Lent, Christmas season and so on).
 
 Each hymn is its own row of the index, by its TLHy number, and is named by it, by the lexicon where the
-row is one of its hymns (39 rows). The first line is the index's (`tlhy_index`), and the original is
+row is one of its hymns (38 rows; TLHy 334 is Weisse's *Christus ist erstanden*, not the Leise, below). The first line is the index's (`tlhy_index`), and the original is
 given where the index's table of TLHy originals confirms it (111 rows). The page is the hymn's first, or
 the range of pages it begins in where it begins within a page. Notes:
 
@@ -2070,6 +2071,30 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   Douglas's list). "O bless the Lord, my soul!" (293) takes the row of CSB 299, Watts's or Montgomery's
   Psalm 103, which Hymnary's table cannot tell apart. 16 keep their own first lines ("Book of books, our
   people's strength", "Behold a Sower! from afar", "City not made with hands", ...).
+- **The Book of Common Praise**, the hymnal of the Church of England in Canada (revised edition, 1938;
+  `Hymnal Index/Hymnal PDFs for hotd/TBOC1938/TBOC (1938).pdf`): its table of hymns for the Sundays and
+  holy days (pp. 780–786, PDF pp. 1592–1598), printed sideways, gives each day hymns for the morning
+  service (opening, general, of the season, "Praise (Sequence)", offertory, Communion, closing) and for
+  the evening (opening, general, of the season, praise, at the collection, closing), with an office hymn,
+  hymns for the young, for missions and service, an evangelistic hymn and an anthem. The Sequence is
+  loaded: 90 rows on 80 days (`Book_of_Common_Praise_1938_Sequence_Hymns.csv`), read from the page images,
+  since the text layer cannot read the turned table: Advent to the Sunday next before Advent (`Trinity
+  27`), with the saints' days, the Ember Days of the four seasons (`Ember weeks`), Holy Week, the
+  Rogation days, the Transfiguration, the Dedication (`Church Dedication`), a row for the feasts of the
+  Virgin (`Feasts of the Virgin Mary`; the Purification has its own), one for the Apostles or Evangelists
+  (`Common of Apostles`) and one for "Memorials or Remembrance Day" (`Remembrance Day (11 Nov)`, new to
+  the database). Where a cell gives two numbers both are loaded, the second noted (Advent III and IV,
+  Christmas, Good Friday, Trinity Sunday, All Saints); Lent IV's second is on the line of "Mothering
+  Sunday". "New Year or Sunday after", beside the Circumcision's own row, is `Sunday after New Year`. The
+  numbers are resolved by Hymnary.org's table of the book (TBOC1.html ... TBOC14.html), which lists some
+  hymns only under one tune's letter (60a, 61b). Of the 90 rows, 80 name the hymn: seven by the lexicon
+  (*Veni sancte Spiritus*, as in Douglas's list, *Corde natus ex parentis*, *O filii et filiae*), 73 by
+  the Lutheran Hymn Index's row, among them Tersteegen's *Gott ist gegenwärtig* in another translation
+  ("God reveals his presence", the row of LSB 907) and Weisse's *Christus ist erstanden* in Winkworth's
+  "Christ the Lord is risen again" (TLH 190's row, not the Leise's: see `NOT_ITS_ORIGINAL`, below). Ten
+  keep their own first lines: "Lord of the lands, beneath thy bending skies" (to O CANADA), "O Praise ye
+  the Lord!" (neither of the index's two hymns of that opening), "Come, ye faithful, raise the anthem"
+  (not "... the strain"), and others.
 
 The first lines of these two lists are the editor's, checked against the text layer; five slips are
 mended from the page: "behold form far" ("Sons of men, behold from far") and "Sina's brow" in the
@@ -2245,10 +2270,14 @@ in all of them:
   Father* (TLH 252, LSB 953), his hymn on the Apostles' Creed, only as far as
   it opens like Luther's creed hymn, and the Latin of Thomas Aquinas's
   *Now, My Tongue, the Mystery Telling* (LSB 630) only as far as it opens
-  like Fortunatus's *Pange lingua gloriosi*. No list in `hymns.db` cites
-  Medley's row; Reuning's Reformation hymn and the Augustana Supplement's
-  Trinity Sunday and Trinity 19 cite Clausnitzer's, and Stretton's Anglican
-  list cites Thomas's.
+  like Fortunatus's *Pange lingua gloriosi*, and Michael Weisse's Easter hymn of the
+  Bohemian Brethren (1531), *Christus ist erstanden, von des Todes Banden*, in Catherine
+  Winkworth's *Christ the Lord Is Risen Again* (TLH 190, TLHy 334), resolved to the Easter
+  Leise, *Christ ist erstanden*, until the Book of Common Praise's list (1938) showed it. No
+  list in `hymns.db` cites Medley's row; Reuning's Reformation hymn and the Augustana
+  Supplement's Trinity Sunday and Trinity 19 cite Clausnitzer's, Stretton's Anglican list
+  cites Thomas's, and the Lutheran Hymnary's Easter and the Book of Common Praise's Jubilate
+  cite Weisse's, none of them counted in Appendix 8.A.
   `export_xlsx.py` names *Te Laudamus*'s, LBW's, the SBH list's, the
   Augustana Supplement's and Krusemark's rows so. A row the
   lexicon lacks is named by the index's title for it, and is not then taken

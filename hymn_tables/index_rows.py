@@ -31,10 +31,13 @@ CODES = {'WH': 'KELG'}
 # weiß, daß mein Erlöser lebt", the opening of the older German hymn of the Magdeburg list of 1632;
 # "We All Believe in One True God, Father" (TLH 252, LSB 953) is Tobias Clausnitzer's hymn on the
 # Apostles' Creed (1668), "Wir glauben all an einen Gott, Vater", whose German the index records
-# only as far as it opens like Luther's creed hymn, "Wir gläuben all' an einen Gott" (TLH 251)
+# only as far as it opens like Luther's creed hymn, "Wir gläuben all' an einen Gott" (TLH 251); "Christ the Lord
+# Is Risen Again" (TLH 190, TLHy 334) is Michael Weisse's Easter hymn of the Bohemian Brethren (1531), "Christus ist
+# erstanden, von des Todes Banden", in Catherine Winkworth's version, not the Easter Leise, "Christ ist erstanden"
 NOT_ITS_ORIGINAL = {
  'TLH 200': "Medley's English hymn, not a translation",
  'TLH 252': "Clausnitzer's hymn on the Apostles' Creed, which opens as Luther's creed hymn does",
+ 'TLH 190': "Weisse's Christus ist erstanden (1531), which opens as the Easter Leise does",
  'LSB 630': "Thomas Aquinas's hymn of the Body of Christ, which opens as Fortunatus's Pange lingua gloriosi does",
 }
 _not_its_original = None
