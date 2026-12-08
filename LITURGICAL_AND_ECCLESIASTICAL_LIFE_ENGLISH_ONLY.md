@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 11,218 prescriptions from 94 witnesses, in two layers that must be kept apart.
+The database holds 11,221 prescriptions from 94 witnesses, in two layers that must be kept apart.
 Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,7 +1717,7 @@ Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged 
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 10,391 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 10,394 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the *Kirchen-Ordnung* (church order) of Gottfried Vopelius's *Neu Leipziger Gesangbuch* (Leipzig, 1682), the
@@ -1786,8 +1786,8 @@ Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged 
   - the hymns that *The Lutheran Hymnary* (Minneapolis, 1913), the English hymnal of the Norwegian
     Lutheran synods in America, gathers under each Sunday and holy day of its church year, and for
     Lent and Passion Week;
-  - for comparison, thirteen Anglican lists, flagged as such: George Wither's songs for the feasts
-    and saints' days (*The Hymnes and Songs of the Church*, 1623), Thomas Ken's poems for the Sundays and
+  - for comparison, thirteen Anglican lists, flagged as such: George Wither's songs for the feasts,
+    the saints' days, Rogation and the Ember weeks (*The Hymnes and Songs of the Church*, 1623), Thomas Ken's poems for the Sundays and
     holy days (*Hymns for all the Festivals of the Year*, 1721), the hymns for each Sunday and holy day
     of Basil Woodd's *Select Psalms and Hymns*, the second part of his *New Metrical Version of the
     Psalms of David* (1821; first printed 1794), without the metrical psalms it names for the day,
@@ -27508,7 +27508,8 @@ where the translation is certain or probable, and the rest by their own titles
 (`HYMN_GUIDE.md`). This table, of the German orders and hymnals, leaves them out.
 [§8.A.4](#s8-a-4) notes what they would change.
 
-The thirteen Anglican lists, Wither's songs for the feasts and saints' days (1623), Ken's poems for the
+The thirteen Anglican lists, Wither's songs for the feasts, saints' days, Rogation and the Ember weeks
+(1623), Ken's poems for the
 Sundays and holy days (1721), Woodd's hymns for the
 Sundays and holy days (1821; first printed 1794), Heber's hymns for the
 Sundays and holy days (New York, 1827), the morning
@@ -27612,11 +27613,12 @@ Some of the old witnesses add nothing, or little, to the table, for these reason
   witnesses. For these two days the table gives the hymn assigned by the editor of the corpus,
   marked ‡, with the number of old witnesses that do give it. The assignments are kept in a
   table of their own in [`hymns.db`](#repo-hymns), and flagged "Assigned" in the Compare by day
-  sheet. They are not prescriptions and are not counted as witnesses. The editor also assigned
-  hymns to Quasimodogeniti and Quinquagesima, which the old witnesses left open or divided until
-  Vopelius's Leipzig *Kirchen-Ordnung* (1682) was counted. Those assignments stay in the
-  database, but the table now gives each of these days the hymn of its own witnesses
-  ([§8.A.4](#s8-a-4)).
+  sheet. They are not prescriptions and are not counted as witnesses. The editor also assigned a
+  hymn to Quinquagesima, whose old witnesses were divided until Vopelius's Leipzig
+  *Kirchen-Ordnung* (1682) was counted. The assignment stays in the database, but the table now
+  gives the day the hymn of its own witnesses, the same hymn ([§8.A.4](#s8-a-4)). The assignment
+  of *O filii et filiae* (O Sons and Daughters of the King) to Quasimodogeniti was withdrawn when Vopelius gave that day a hymn of
+  its witnesses.
 - **Titles.**
   - **Original title:** the hymn's standard spelling from the `hymns` lexicon.
   - **Literal English:** a word-for-word rendering of the incipit.
@@ -27787,8 +27789,8 @@ is the number of old witnesses that do give this hymn.
   *Kirchen-Ordnung* (1682) does the same but names them, giving its Easter hymns for Easter Day
   "as also" Quasimodogeniti, Misericordias Domini, Jubilate and Cantate. With it *Christ lag in
   Todesbanden* (Christ Jesus Lay in Death's Strong Bands) has three old witnesses of eight (Weissenfels 1578, Annaberg 1579 and Vopelius),
-  just enough to be shown. The editor had assigned *O filii et filiae* (O Sons and Daughters of the King), which has no old witness
-  but is the usual choice of the modern lists; the assignment stays in the database.
+  just enough to be shown. The editor's assignment of *O filii et filiae* (O Sons and Daughters of the King), which has no old
+  witness but is the usual choice of the modern lists, has been withdrawn.
   Quinquagesima has eighteen old witnesses, and they are divided, but *Durch Adams Fall ist ganz
   verderbt* (All Mankind Fell in Adam's Fall), the hymn the editor assigned, now has five of them, a quarter; *Nun freut euch,
   lieben Christen gmein* (Dear Christians, One and All, Rejoice) and *Herr Jesu Christ, wahr Mensch und Gott* (Lord Jesus Christ, True Man and God) have three each. Maundy
@@ -27806,8 +27808,8 @@ is the number of old witnesses that do give this hymn.
   - the apostles' days (seven witnesses in all).
 - **Thompson's lists.** The four lists from Thompson's dissertation give hymns for most days of
   the table. Without them the leading hymn would change on three days: Lent 5 would have *Wo
-  Gott der Herr* (If God Were Not upon Our Side) alone at its head, Quasimodogeniti would go back to its assignment, and St Mary
-  Magdalene would have no hymn of its witnesses. The hymns shown would change on 13 more days.
+  Gott der Herr* (If God Were Not upon Our Side) alone at its head, and Quasimodogeniti and St Mary Magdalene would have no hymn
+  of their witnesses. The hymns shown would change on 13 more days.
   For example:
   - Advent 2 would gain *Es wird schier der letzte Tag herkommen* (The last day will soon be coming);
   - Sexagesima would gain *Kommt her zu mir, spricht Gottes Sohn* (Come Hither, Saith the Son of God);

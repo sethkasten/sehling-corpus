@@ -338,7 +338,8 @@ def main():
          'more hymns of each Sunday of the New Mitre Hymnal (1875); the seven hymns that Common Praise (twelfth edition, 1893) finds '
          'appropriate for each Sunday; the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
          'Gospel; the songs of George Wither\'s "Hymnes and Songs of the Church" (1623) for the feasts and saints\' days, '
-         'one to each (two at Christmas), its songs for every Sunday and for other solemnities left out; '
+         'Rogation week, St George\'s day and the Ember weeks, one to each (two at Christmas), its song for every Sunday '
+         'and those for other occasions left out; '
          'the poems of Thomas Ken\'s "Hymns for all the Festivals of the Year" (1721), one to each Sunday and holy day, '
          'as the edition of 1868 ("Bishop Ken\'s Christian Year") prints them, devotional verse rather than hymns for singing; '
          'the hymns that Basil Woodd\'s "Select Psalms and Hymns, according to the Sundays, Holidays, &c." (the second part of '
@@ -352,9 +353,8 @@ def main():
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line. Appendix 8.A does not count them.', BODY),
         ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day the old witnesses leave open '
-         '(Easter Monday, Pentecost Monday), or left open or divided until Vopelius\'s list was counted (Quasimodogeniti, '
-         'Quinquagesima, where Appendix 8.A now shows the hymn of the day\'s witnesses). It is not a witness and is not '
-         'counted.', BODY),
+         '(Easter Monday, Pentecost Monday), or divided until Vopelius\'s list was counted (Quinquagesima, where Appendix 8.A '
+         'now shows the witnesses\' hymn, the same one). It is not a witness and is not counted.', BODY),
         ('', BODY),
         ('See HYMN_GUIDE.md in the repository for the full account.', BODY),
     ]

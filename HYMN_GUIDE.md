@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **11,218 prescriptions** from **94 witnesses**, 81 of them Lutheran and thirteen the
+The database holds **11,221 prescriptions** from **94 witnesses**, 81 of them Lutheran and thirteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,391 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,394 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -223,7 +223,7 @@ The hymnals and compilations below are Lutheran too.
 | Stretton, *Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical Year* (London, 1850) | 195 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to three, by first line |
 | Ken, *Hymns for all the Festivals of the Year* (1721), in *Bishop Ken's Christian Year* (London, 1868) | 91 | 1 | **Anglican.** His poem for each Sunday and holy day, by first line; devotional verse, not hymns for congregational singing |
 | Woodd, *A New Metrical Version of the Psalms of David; with an Appendix of Select Psalms and Hymns* (new edition, 1821; first printed 1794), Part II, "Select Psalms and Hymns, according to the Sundays, Holidays, &c." | 116 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to six, by first line; the psalms of his metrical psalter that it names for each day (the introits) are left out |
-| Wither, *The Hymnes and Songs of the Church* (London, 1623), the second part's songs for the feasts and saints' days | 34 | 1 | **Anglican.** One song to each feast and saint's day (two at Christmas), by number and first line; the song for every Sunday and those for other solemnities are left out |
+| Wither, *The Hymnes and Songs of the Church* (London, 1623), the second part's songs for the feasts, saints' days, Rogation and Ember weeks | 37 | 1 | **Anglican.** One song to each feast and saint's day (two at Christmas), to Rogation week, St George's day and the Ember weeks, by number and first line; the song for every Sunday and those for other occasions are left out |
 | Lowrie, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* (Milwaukee, 1917) | 66 | 1 | **Anglican.** The morning hymn before the sermon of each Sunday and holy day, by number in the Hymnal of 1892 and first line |
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 
@@ -1633,8 +1633,8 @@ wolle Gott uns gnädig sein*, *Nun freut euch, lieben Christen gmein*, *Wär Got
 Easter Day gains *Erstanden ist der heilige Christ*, Trinity 6 *Durch Adams Fall*, Trinity 18 *Nun freut
 euch*, Trinity 23 *Wär Gott nicht mit uns*, the last Sundays *Es ist gewisslich an der Zeit*, and the
 apostles' days *Herr Gott, dich loben wir*; Sexagesima's two hymns are now level (9 of 27 each), and
-Quasimodogeniti, which the old witnesses had left open, now has *Christ lag in Todesbanden* (3 of 8) in
-place of its assignment. Quinquagesima keeps its hymn, *Durch Adams Fall*, but as the witnesses' (5 of 18),
+Quasimodogeniti, which the old witnesses had left open, now has *Christ lag in Todesbanden* (3 of 8), and
+its assignment, *O filii et filiae*, has been withdrawn. Quinquagesima keeps its hymn, *Durch Adams Fall*, but as the witnesses' (5 of 18),
 not the editor's.
 
 #### Heczko's Kancjonał (1914)
@@ -1976,11 +1976,14 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   creeds and the Veni Creator; its second, "Spirituall Songs, appropriated to those Times, in which are
   commemorated the principall Mysteries of Christian Religion", gives a song to each feast, Advent to Trinity
   Sunday (45-59, two at Christmas), and to each saint's day of the Prayer Book, St Andrew to All Saints
-  (61-79), each after a short prose preface on the day. These 34 are loaded, one row each
-  (`Wither_1623_Hymnes_and_Songs.csv`), by number and first line read on the page images (the songs are
-  in black letter, which the PDF's text layer cannot read; long s made s, and u/v and i/j as printed); the
-  song for every Sunday (60) and those for other solemnities (80-90: Rogation week, St George, public
-  deliverances, the Communion, Ember weeks, weather, plenty, peace, victory, sickness, the King) are not.
+  (61-79), each after a short prose preface on the day. Of the songs "fitted for other Solemnities"
+  (80-90), those of the church year are loaded with them: Rogation week (80, `Rogation days`), St
+  George's day (81, `St George (23 April)`, new to the database) and the Ember weeks (84, `Ember weeks`,
+  new; the song begins on p. 59, the table giving p. 58, where its preface begins). These 37 are loaded,
+  one row each (`Wither_1623_Hymnes_and_Songs.csv`), by number and first line read on the page images (the
+  songs are in black letter, which the PDF's text layer cannot read; long s made s, and u/v and i/j as
+  printed); the song for every Sunday (60) and those for other occasions (public deliverances, the
+  Communion, weather, plenty, peace, victory, sickness, the King) are not.
   The song for the first day of Lent is `Ash Wednesday`, for Thursday before Easter `Maundy Thursday`. None
   is a row of the Lutheran Hymn Index: the Easter song, "This is the Day the Lord hath made", is Wither's
   own, not Watts's of the same opening, and all keep their own first lines.
@@ -2083,24 +2086,25 @@ a hymn and need all its spellings.
 
 ### `editorial_assignments` — hymns assigned to days the witnesses leave open
 
-Five rows: the hymn the editor of the corpus assigns to Quinquagesima
-(*Durch Adams Fall ist ganz verderbt*), Quasimodogeniti (*O filii et
-filiae*), Easter Monday (*Ach bleib bei uns, Herr Jesu Christ* and *Christ
-ist erstanden*) and Pentecost Monday (*Komm, Heiliger Geist, Herre Gott*).
-On the two Mondays no hymn has three old witnesses. On Quasimodogeniti and
-Quinquagesima none had three, or a quarter, until Vopelius's Leipzig
-*Kirchen-Ordnung* (1682) was counted: it gives Quasimodogeniti the hymns of
-Easter, and *Christ lag in Todesbanden* has three old witnesses of eight
-(Weissenfels 1578, Annaberg 1579, Vopelius); on Quinquagesima *Durch Adams
-Fall*, the hymn assigned, has five of eighteen, a quarter. Appendix 8.A now
-gives these two days the hymn of their witnesses, and their assignments stay
-in the table but are not shown there. The assignments come from
+Four rows: the hymn the editor of the corpus assigns to Quinquagesima
+(*Durch Adams Fall ist ganz verderbt*), Easter Monday (*Ach bleib bei uns,
+Herr Jesu Christ* and *Christ ist erstanden*) and Pentecost Monday (*Komm,
+Heiliger Geist, Herre Gott*). On the two Mondays no hymn has three old
+witnesses. On Quinquagesima the old witnesses are divided, and no hymn had a
+quarter of them until Vopelius's Leipzig *Kirchen-Ordnung* (1682) was
+counted: *Durch Adams Fall*, the hymn assigned, now has five of eighteen,
+and Appendix 8.A gives the day the witnesses' hymn, the same; the assignment
+stays in the table but is not shown there. The assignments come from
 `hymn_tables/editorial.py`. They are **not
 prescriptions**: they are not in `hymn_prescriptions` and are never counted
 as witnesses. The workbook's Compare by day sheet flags them "Assigned".
 Maundy Thursday had an assignment too, Luther's Communion hymn, until
 Thompson's lists of Annaberg 1579 and Magdeburg 1632 gave it the third and
 fourth old witnesses for that hymn, after Carpzov and Selnecker.
+Quasimodogeniti had one too, *O filii et filiae*, the usual choice of the
+modern lists, until Vopelius gave the day the hymns of Easter and *Christ lag
+in Todesbanden* three old witnesses of eight (Weissenfels 1578, Annaberg
+1579, Vopelius); it was then withdrawn.
 
 ### `translation_candidates` — where each English title comes from
 
