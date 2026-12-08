@@ -1,0 +1,88 @@
+seq,day_printed,use,number,page,image,first_line,author,original,original_language,confidence,day,lexicon,index_ref,index_title,note
+1,Advent I,Sequence,8,804,HOTD1.png,"O Word, that goest forth on high",,,,certain,Advent 1,,TL 312a,"O Heavenly Word, Eternal Light","tune VERBUM SUPERNUM; the Advent office hymn Verbum supernum prodiens, a Patre olim exiens"
+2,Advent II,Sequence,403,804,HOTD1.png,"Book of books, our people's strength",,,,,Advent 2,,,,tune LIEBSTER JESU
+3,Advent III,Sequence,256,804,HOTD1.png,O Spirit of the living God,,,,certain,Advent 3,,TLH 504,O Spirit of the Living God,tune MELCOMBE
+4,Ember Days,Sequence,131,804,HOTD1.png,"God, deigning man to be",,,,,Ember weeks,,,,tune LITTLE CORNARD
+5,Advent IV,Sequence,4,804,HOTD1.png,"Rejoice, rejoice, believers!",,,,certain,Advent 4,,LSB 515,"Rejoice, Rejoice, Believers",tune GREENLAND
+6,Christmas Eve,Sequence,25,804,HOTD1.png,"Break forth, O beauteous heav'nly light",,,,certain,Christmas Eve,,LSB 378,"Break Forth, O Beauteous Heavenly Light",tune SCHOP
+7,Christmas Day,Sequence,14,804,HOTD1.png,Now yield we thanks and praise,,,,,Christmas,,,,tune DARMSTADT
+8,St. Stephen's Day,Sequence,135,804,HOTD1.png,Blessed feasts of blessed martyrs,,,,certain,St Stephen (26 Dec),,HS91 755,Blessed Feasts of Blessed Martyrs,tune ALTA TRINITA BEATA
+9,St. John Evangelist,Sequence,134,804,HOTD1.png,"Come, pure hearts, in sweetest measures",,,,probable,St John the Evangelist (27 Dec),,TLH 282,"Christians, Come, in Sweetest Measures","tune COBB; Robert Campbell's 'Come, pure hearts, in sweetest measures' (Adam of St Victor's Jucundare plebs fidelis), as Douglas's list has it"
+10,Holy Innocents,Sequence,34,804,HOTD1.png,Unto us a boy is born!,,Puer nobis nascitur,Latin,certain,Holy Innocents (28 Dec),,,,tune PUER NOBIS NASCITUR; the carol
+11,1st after Christmas,Sequence,14,804,HOTD1.png,Now yield we thanks and praise,,,,,Sunday after Christmas,,,,tune DARMSTADT
+12,The Circumcision,Sequence,342,804,HOTD1.png,"Jesus, Name all names above",,,,certain,New Year (Circumcision),,TLHy 307,"Jesus, Name All Names Above","tune ST. THEOCTISTUS; ""St."" printed under the number, without stanzas"
+13,2nd Christmas,Sequence,500,804,HOTD1.png,"Son of God, eternal Saviour",,,,certain,Christmas 2,,LSB 842,"Son of God, Eternal Savior","tune SUPPLICATION; stanzas 1, 2, 5"
+14,The Epiphany,Sequence,48,804,HOTD1.png,Earth has many a noble city,,,,certain,Epiphany,,LW 76,"O Chief of Cities, Bethlehem",tune STUTTGART
+15,Epiphany I,Sequence,331,804,HOTD1.png,When Jesus left his Father's throne,,,,certain,Epiphany 1,,HS91 799,When Jesus Left His Father's Throne,tune KINGSFOLD; stanza 1
+16,Epiphany II,Sequence,10,805,HOTD2.png,On Jordan's bank the Baptist's cry,,,,certain,Epiphany 2,,LSB 344,On Jordan's Bank the Baptist's Cry,tune WINCHESTER NEW
+17,Epiphany III,Sequence,495,805,HOTD2.png,Blest be the tie that binds,,,,certain,Epiphany 3,,LSB 649,Blest Be the Tie That Binds,tune BOYLSTON
+18,Epiphany IV,Sequence,517,805,HOTD2.png,"Thine arm, O Lord, in days of old",,,,certain,Epiphany 4,,LSB 846,"Your Hand, O Lord, in Days of Old",tune ST. MATTHEW
+19,Epiphany V,Sequence,362,805,HOTD2.png,Master of eager youth,,,,certain,Epiphany 5,,LSB 864,Shepherd of Tender Youth,"tune MONKS GATE; stanzas 1, 3, 5; Clement of Alexandria's hymn, in F. Bland Tucker's version"
+20,Epiphany VI,Sequence,10,805,HOTD2.png,On Jordan's bank the Baptist's cry,,,,certain,Epiphany 6,,LSB 344,On Jordan's Bank the Baptist's Cry,tune WINCHESTER NEW
+21,Septuagesima,Sequence,524,805,HOTD2.png,God of grace and God of glory,,,,certain,Septuagesima,,LSB 850,God of Grace and God of Glory,tune MANNHEIM
+22,Sexagesima,Sequence,401,805,HOTD2.png,Behold a Sower! from afar,,,,,Sexagesima,,,,tune WEYMOUTH
+23,Quinquagesima,Sequence,73,805,HOTD2.png,"O thou, who through this holy week",,,,certain,Quinquagesima (Estomihi),,CSB 89,"O Thou, Who Through This Holy Week",tune WETHERBY; stanza 1 omitted
+24,Ash Wednesday,Sequence,60,805,HOTD2.png,With broken heart and contrite sigh,,,,certain,Ash Wednesday,,TLH 323,With Broken Heart and Contrite Sigh,tune BABYLON'S STREAMS
+25,Lent I,Sequence,55,805,HOTD2.png,Forty days and forty nights,,,,certain,Lent 1 (Invocavit),,THOS 85,Forty Days and Forty Nights,tune HEINLEIN
+26,Lent II,Sequence,449,805,HOTD2.png,My faith looks up to thee,,,,certain,Lent 2 (Reminiscere),,LSB 702,My Faith Looks Up to Thee,"tune OLIVET; stanzas 1, 2"
+27,Lent III,Sequence,161,805,HOTD2.png,"O God of truth, O Lord of might",,,,certain,Lent 3 (Oculi),,LH 7,"O God of Truth, O Lord of Might",tune NUNC SANCTE
+28,Lent IV,Sequence,584,805,HOTD2.png,"O mother dear, Jerusalem",,,,certain,Lent 4 (Laetare),,CSB 525,"O Mother Dear, Jerusalem",tune SOUTHWELL
+29,Lent V,Sequence,338,805,HOTD2.png,Behold the Lamb of God!,,,,certain,Lent 5 (Judica),,TLH 165,Behold the Lamb of God,tune WIGAN; stanza 4
+30,Palm Sunday,Sequence,342,805,HOTD2.png,"Jesus, Name all names above",,,,certain,Palm Sunday,,TLHy 307,"Jesus, Name All Names Above",tune ST. THEOCTISTUS
+31,Maundy Thursday,Sequence,193,805,HOTD2.png,"Sion, praise thy Saviour singing",,,,certain,Maundy Thursday,,ELH 321,"Zion, to Thy Savior Singing","tune LAUDA SION; Lauda Sion Salvatorem, the row of its other translation"
+32,Easter Day,Sequence,97,805,HOTD2.png,"Christians, to the Paschal victim",,Victimae paschali laudes,Latin,certain,Easter,Victimae paschali laudes,LSB 460,"Christians, to the Paschal Victim",tune VICTIMAE PASCHALI; the first of the two lines the table gives Easter Day
+33,Easter Day,Sequence,90,805,HOTD2.png,"He is risen, he is risen!",,,,probable,Easter,,HCH 171,"He Is Risen, He Is Risen","tune NEANDER; the second of the two lines the table gives Easter Day; Cecil Frances Alexander's, as HCH 171 opens; Hymnary's table of HCH names no tune"
+34,Easter I,Sequence,537,805,HOTD2.png,Christ for the world we sing,,,,certain,Easter 1 (Quasimodogeniti),,SBH 311a,Christ for the World We Sing,tune MOSCOW
+35,Easter II,Sequence,345,805,HOTD2.png,The King of love my shepherd is,,,,certain,Easter 2 (Misericordias Domini),,LSB 709,The King of Love My Shepherd Is,tune ST. COLUMBA
+36,Easter III,Sequence,351,805,HOTD2.png,Praise the Lord through ev'ry nation,,,,certain,Easter 3 (Jubilate),,TLHy 364,Praise the Lord Through Every Nation,"tune SLEEPERS, WAKE; stanza 1; Feith's 'Looft den Koning, alle volken' in Montgomery's version"
+37,Easter IV,Sequence,134,805,HOTD2.png,"Come, pure hearts, in sweetest measures",,,,probable,Easter 4 (Cantate),,TLH 282,"Christians, Come, in Sweetest Measures","tune COBB; Robert Campbell's 'Come, pure hearts, in sweetest measures' (Adam of St Victor's Jucundare plebs fidelis), as Douglas's list has it"
+38,Easter V,Sequence,497,805,HOTD2.png,"O God of Bethel, by whose hand",,,,certain,Easter 5 (Rogate),,TLHy 286,"O God of Bethel, by Whose Hand",tune DUNDEE
+39,Ascension Day,Sequence,354,805,HOTD2.png,And have the bright immensities,,,,certain,Ascension,,LBW 391,And Have the Bright Immensities,tune TREGARON
+40,Sunday after Ascension,Sequence,498,805,HOTD2.png,Where cross the crowded ways of life,,,,certain,Sunday after Ascension (Exaudi),,SBH 351,Where Cross the Crowded Years of Life,tune GARDINER
+41,Whitsunday,Sequence,109,805,HOTD2.png,"Come, thou Holy Spirit, come!",,Veni sancte Spiritus,Latin,certain,Pentecost,Veni sancte Spiritus,,,tune THE GOLDEN SEQUENCE
+42,Trinity Sunday,Sequence,269,805,HOTD2.png,Round the Lord in glory seated,,,,certain,Trinity Sunday,,ELH 408,Round the Lord in Glory Seated,tune MOULTRIE
+43,Trinity I,Sequence,500,805,HOTD2.png,"Son of God, eternal Saviour",,,,certain,Trinity 1,,LSB 842,"Son of God, Eternal Savior","tune SUPPLICATION; stanzas 3, 4, 5"
+44,Trinity II,Sequence,582,805,HOTD2.png,For the brave of ev'ry race,,,,,Trinity 2,,,,tune ANIMA CHRISTI
+45,Trinity III,Sequence,405,805,HOTD2.png,"I sought the Lord, and afterward I knew",,,,certain,Trinity 3,,SBH 473,"I Sought the Lord, and Afterward I Knew",tune ARTAVIA
+46,Trinity IV,Sequence,372,805,HOTD2.png,"O Holy Spirit, God",,,,,Trinity 4,,,,tune VENICE
+47,Trinity V,Sequence,564,805,HOTD2.png,"How firm a foundation, ye saints of the Lord",,,,certain,Trinity 5,,LSB 728,How Firm a Foundation,tune LYONS
+48,Trinity VI,Sequence,524,805,HOTD2.png,God of grace and God of glory,,,,certain,Trinity 6,,LSB 850,God of Grace and God of Glory,tune MANNHEIM
+49,Trinity VII,Sequence,293,805,HOTD2.png,"O bless the Lord, my soul!",,,,certain,Trinity 7,,CSB 299,"O Bless the Lord, My Soul","tune DONCASTER; Watts's or Montgomery's Psalm 103, which share their first line; Hymnary's table doesn't tell which (the row of CSB 299)"
+50,Trinity VIII,Sequence,463,805,HOTD2.png,O thou who camest from above,,,,,Trinity 8,,,,tune HEREFORD
+51,Trinity IX,Sequence,343,805,HOTD2.png,Praise to the Holiest in the height,,,,certain,Trinity 9,,SBH 411,Praise to the Holiest in the Height,"tune NEWMAN; stanzas 1, 4"
+52,Trinity X,Sequence,510,805,HOTD2.png,All labor gained new dignity,,,,,Trinity 10,,,,tune LABOR
+53,Trinity XI,Sequence,134,805,HOTD2.png,"Come, pure hearts, in sweetest measures",,,,probable,Trinity 11,,TLH 282,"Christians, Come, in Sweetest Measures","tune COBB; Robert Campbell's 'Come, pure hearts, in sweetest measures' (Adam of St Victor's Jucundare plebs fidelis), as Douglas's list has it"
+54,Trinity XII,Sequence,540,805,HOTD2.png,Through north and south and east and west,,,,,Trinity 12,,,,tune OLD HUNDREDTH
+55,Trinity XIII,Sequence,299,805,HOTD2.png,"Sing praise to God, who spoke through man",,,,,Trinity 13,,,,tune ELBING
+56,Trinity XIV,Sequence,380,805,HOTD2.png,Put forth O God thy Spirit's might,,,,certain,Trinity 14,,SBH 243a,"Put Forth, O God, Thy Spirit's Might",tune CHELSEA SQUARE
+57,Trinity XV,Sequence,337,805,HOTD2.png,When I survey the wondrous cross,,,,certain,Trinity 15,,LSB 425,When I Survey the Wondrous Cross,tune ROCKINGHAM
+58,Trinity XVI,Sequence,366,805,HOTD2.png,"All praise to Thee, for thou, O King divine",,,,certain,Trinity 16,,LSB 815,"All Praise to Thee, for Thou, O King Divine",tune ENGELBERG
+59,Trinity XVII,Sequence,307,806,HOTD3.png,"Most High, omnipotent, good Lord",,"Altissimu, onnipotente bon Signore",Italian,certain,Trinity 17,,,,"tune ASSISI; stanzas 1, 8; St Francis of Assisi's Canticle of the Sun"
+60,Trinity XVIII,Sequence,545,806,HOTD3.png,Hail to the Lord's Anointed,,,,certain,Trinity 18,,LSB 398,Hail to the Lord's Anointed,tune WOODBIRD
+61,Trinity XIX,Sequence,413,806,HOTD3.png,"Lord, as to Thy dear cross we flee",,,,certain,Trinity 19,,TLHy 392,"Lord, as to Thy Dear Cross We Flee",tune ST. BERNARD
+62,Trinity XX,Sequence,292,806,HOTD3.png,Songs of praise the angels sang,,,,certain,Trinity 20,,TLH 35,Songs of Praise the Angels Sang,tune RILEY
+63,Trinity XXI,Sequence,551,806,HOTD3.png,A mighty fortress is our God,,,,certain,Trinity 21,Ein feste Burg ist unser Gott,LSB 656,A Mighty Fortress Is Our God,"tune EIN' FESTE BURG; stanzas 1, 2"
+64,Trinity XXII,Sequence,362,806,HOTD3.png,Master of eager youth,,,,certain,Trinity 22,,LSB 864,Shepherd of Tender Youth,"tune MONKS GATE; stanzas 3, 4; Clement of Alexandria's hymn, in F. Bland Tucker's version"
+65,Trinity XXIII,Sequence,491,806,HOTD3.png,City not made with hands,,,,,Trinity 23,,,,tune OLD HUNDRED TWENTIETH
+66,Trinity XXIV,Sequence,124,806,HOTD3.png,"For thy dear saints, O Lord",,,,probable,Trinity 24,,TLH 468,"For All Thy Saints, O Lord","tune ST. GEORGE; Mant's 'For all thy saints, O Lord', altered"
+67,Sunday next before Advent,Sequence,329,806,HOTD3.png,How bright appears the Morning Star,,,,certain,Trinity 27,Wie schön leuchtet der Morgenstern,LSB 395,"O Morning Star, How Fair and Bright",tune FRANKFORT; stanza 1
+68,St. Andrew's Day,Sequence,260,806,HOTD3.png,"How wondrous and great Thy works, God of praise!",,,,certain,St Andrew (30 Nov),,CHL 522,"How Wondrous and Great Thy Works, God of Praise",tune OLD HUNDRED FOURTH
+69,St. Thomas' Day,Sequence,129,806,HOTD3.png,Joy and triumph everlasting,,,,,St Thomas (21 Dec),,,,tune BOURGEOIS; stanzas 1-4
+70,Conversion St. Paul,Sequence,599,806,HOTD3.png,Ye watchers and ye holy ones,,,,certain,Conversion of St Paul (25 Jan),,LSB 670,Ye Watchers and Ye Holy Ones,"tune VIGILES ET SANCTI; stanzas 2, 4"
+71,The Purification,Sequence,479,806,HOTD3.png,"Love divine, all loves excelling",,,,certain,Purification of Mary (2 Feb),,LSB 700,"Love Divine, All Loves Excelling","tune HYFRYDOL; stanzas 1, 2"
+72,St. Matthias,Sequence,583,806,HOTD3.png,Sing Alleluia forth in duteous praise,,,,certain,St Matthias (24 Feb),,HS91 838,Sing Alleluia Forth in Duteous Praise,tune MARTINS
+73,The Annunciation,Sequence,418,806,HOTD3.png,Blest are the pure in heart,,,,certain,Annunciation (25 March),,TLHy 469,Blest Are the Pure in Heart,tune FRANCONIA
+74,St. Mark,Sequence,403,806,HOTD3.png,"Book of books, our people's strength",,,,,St Mark (25 April),,,,tune LIEBSTER JESU
+75,St. Philip & St. James,Sequence,129,806,HOTD3.png,Joy and triumph everlasting,,,,,Ss Philip and James (1 May),,,,tune BOURGEOIS
+76,St. Barnabas,Sequence,260,806,HOTD3.png,"How wondrous and great Thy works, God of praise!",,,,certain,St Barnabas (11 June),,CHL 522,"How Wondrous and Great Thy Works, God of Praise",tune OLD HUNDRED FOURTH
+77,St. John Baptist,Sequence,345,806,HOTD3.png,The King of love my shepherd is,,,,certain,St John the Baptist (24 June),,LSB 709,The King of Love My Shepherd Is,tune ST. COLUMBA
+78,St. Peter,Sequence,350,806,HOTD3.png,"Rejoice, the Lord is King!",,,,certain,St Peter and St Paul (29 June),,ELH 376,"Rejoice, the Lord Is King",tune JUBILATE
+79,St. James,Sequence,130,806,HOTD3.png,Who are these like stars appearing,,,,certain,St James (25 July),,TLHy 493,Who Are These Like Stars Appearing,tune ALL SAINTS
+80,The Transfiguration,Sequence,571,806,HOTD3.png,Not always on the mount may we,,,,certain,Transfiguration,,SBH 535a,Not Always on the Mount May We,tune MONT RICHARD
+81,St. Bartholomew,Sequence,135,806,HOTD3.png,Blessed feasts of blessed martyrs,,,,certain,St Bartholomew (24 Aug),,HS91 755,Blessed Feasts of Blessed Martyrs,tune ALTA TRINITA BEATA
+82,St. Matthew,Sequence,134,806,HOTD3.png,"Come, pure hearts, in sweetest measures",,,,probable,St Matthew (21 Sept),,TLH 282,"Christians, Come, in Sweetest Measures","tune COBB; Robert Campbell's 'Come, pure hearts, in sweetest measures' (Adam of St Victor's Jucundare plebs fidelis), as Douglas's list has it"
+83,St. Michael & All Angels,Sequence,123,806,HOTD3.png,Christ the fair glory of the holy angels,,,,certain,St Michael (29 Sept),,LH 80,"Christ, Holy Angels' Crown and Adoration","tune CHRISTE SANCTORUM; Rabanus Maurus's Christe, sanctorum decus angelorum"
+84,St. Luke,Sequence,400,806,HOTD3.png,"Lamp of our feet, whereby we trace",,,,certain,St Luke (18 Oct),,TLH 291,Lamp of Our Feet Whereby We Trace,tune GRAEFENBERG
+85,St. Simon & St. Jude,Sequence,132,806,HOTD3.png,The eternal gifts of Christ the King,,,,certain,Ss Simon and Jude (28 Oct),,LH 85,The Eternal Gifts of Christ the King,tune AETERNA CHRISTI MUNERA
+86,All Saints,Sequence,397,806,HOTD3.png,Let saints on earth in concert sing,,,,,All Saints (1 Nov),,,,tune DUNDEE
+87,Thanksgiving Day,Sequence,308,806,HOTD3.png,Let us with a gladsome mind,,,,certain,Thanksgiving,,SBH 405,Let Us with a Gladsome Mind,tune MONKLAND

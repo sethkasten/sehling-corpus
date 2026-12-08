@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **11,296 prescriptions** from **95 witnesses**, 82 of them Lutheran and thirteen the
+The database holds **11,383 prescriptions** from **96 witnesses**, 82 of them Lutheran and fourteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,469 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,556 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -227,6 +227,7 @@ The hymnals and compilations below are Lutheran too.
 | Wither, *The Hymnes and Songs of the Church* (London, 1623), the second part's songs for the feasts, saints' days, Rogation and Ember weeks | 37 | 1 | **Anglican.** One song to each feast and saint's day (two at Christmas), to Rogation week, St George's day and the Ember weeks, by number and first line; the song for every Sunday and those for other occasions are left out |
 | Lowrie, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* (Milwaukee, 1917) | 66 | 1 | **Anglican.** The morning hymn before the sermon of each Sunday and holy day, by number in the Hymnal of 1892 and first line |
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
+| *The Hymnal 1940* (Protestant Episcopal Church in the U.S.A.), its Liturgical Index | 87 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, "for the place of the ancient Gradual and Sequence in the Holy Communion", by number, with Hymnary.org's first line |
 
 #### Krusemark, and why only part of it is here
 
@@ -2046,6 +2047,29 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   (Dryden's "Creator Spirit, by whose aid" takes LSB 500's own row); "O gracious God, in whom I live"
   (338) and "Eternal God! we look to Thee" (435) keep their own first lines. Sunday before Advent is
   `Trinity 27`, as in the other lists.
+- **The Hymnal 1940** of the Protestant Episcopal Church in the U.S.A. (`Hymnal Index/Hymnal PDFs for
+  hotd/THPEC1940/`: its appendix, pp. 804–806, as three page images from Google Books, HOTD1-3.png): the
+  "Liturgical Index. Hymns Suggested for the Services of the Church Year" gives each Sunday and holy day
+  hymns for Morning and Evening Prayer (opening, general, closing) and for the Holy Communion (opening,
+  Sequence, general, Communion, in place of the *Gloria in excelsis*, closing). "Sequence hymns have been
+  suggested for the place of the ancient Gradual and Sequence in the Holy Communion": the Sequence hymn is
+  loaded, 87 rows on 86 days (`Hymnal_1940_Sequence_Hymns.csv`; Easter Day has two lines, 97 and 90, and
+  Easter Even none), Advent to the Sunday next before Advent (`Trinity 27`, as in the other lists), with
+  the Ember Days (`Ember weeks`), Christmas Eve, the saints' days, the Transfiguration and Thanksgiving
+  Day. The table's marks of stanzas (*St. 1, 2, 5*; *O St. 1*, the first omitted) are in the notes. The
+  numbers are resolved to first lines by Hymnary.org's table of the book (THPEC1940-1.html ... -9.html),
+  and each row's source gives the book's page and the image, not a PDF page (`no. 8, p. 804,
+  HOTD1.png`). Of the 87 rows, 71 name the hymn: four by the lexicon (*Victimae paschali laudes*, *Veni
+  sancte Spiritus*, *Ein feste Burg*, *Wie schön leuchtet der Morgenstern*), 65 by the Lutheran Hymn
+  Index's row, among them the Latin hymns' (*Verbum supernum prodiens*, TL 312a; *Christe, sanctorum decus
+  angelorum*, LH 80, as in Stretton's list; *Aeterna Christi munera*, LH 85; *Rector potens*, LH 7; *Lauda
+  Sion*, ELH 321's row), and two by their originals' titles (*Puer nobis nascitur*; St Francis's
+  *Altissimu, onnipotente bon Signore*, "Most High, omnipotent, good Lord"). Three are 'probable': "He is
+  risen, he is risen!" (HCH 171, whose tune Hymnary's table of HCH leaves unnamed), Mant's altered "For
+  thy dear saints, O Lord" (TLH 468) and "Come, pure hearts, in sweetest measures" (TLH 282, as in
+  Douglas's list). "O bless the Lord, my soul!" (293) takes the row of CSB 299, Watts's or Montgomery's
+  Psalm 103, which Hymnary's table cannot tell apart. 16 keep their own first lines ("Book of books, our
+  people's strength", "Behold a Sower! from afar", "City not made with hands", ...).
 
 The first lines of these two lists are the editor's, checked against the text layer; five slips are
 mended from the page: "behold form far" ("Sons of men, behold from far") and "Sina's brow" in the

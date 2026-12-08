@@ -50,6 +50,8 @@ LISTS = [
     ('Woodd, Select Psalms and Hymns, according to the Sundays and Holidays (1821)', 'Woodd_1821_Sunday_Hymns.csv',
      'its hymns for the Sundays and holy days',
      {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
+    ('The Hymnal 1940 (Episcopal Church)', 'Hymnal_1940_Sequence_Hymns.csv', 'its Liturgical Index, the Sequence hymns',
+     {'Ember weeks', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
@@ -62,6 +64,8 @@ def source(witness, via, e):
     if e.get('issue'):          # a weekly's column: the hymn's number in the hymnal, the issue and its PDF page
         no = f'no. {e["number"]}, ' if e['number'] else ''
         return f'{witness} (via {via}; item {e["seq"]}, {use}{no}{e["issue"]}, PDF p. {e["pdf_page"]})'
+    if e.get('image'):          # a table read from page images (Google Books), not a PDF: the book's page and the image
+        return f'{witness} (via {via}; item {e["seq"]}, {use}no. {e["number"]}, p. {e["page"]}, {e["image"]})'
     where = f'no. {e["number"]}' if e['number'] else f'p. {e["page"]}'
     return f'{witness} (via {via}; item {e["seq"]}, {use}{where}, PDF p. {e["pdf_page"]})'
 
