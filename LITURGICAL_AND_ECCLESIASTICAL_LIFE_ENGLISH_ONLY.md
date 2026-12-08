@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 11,542 prescriptions from 99 witnesses, in two layers that must be kept apart.
+The database holds 11,539 prescriptions from 99 witnesses, in two layers that must be kept apart.
 Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,12 +1717,12 @@ Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged s
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 10,715 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 10,712 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
-    Low German hymnal that grew with it until 1567: the sequences of its Mass for Christmas, Palm
-    Sunday, Easter, the Ascension, Pentecost and Trinity Sunday, and its songs for Christmas;
+    Low German hymnal that grew with it until 1567: the songs its hymnal gives for Christmas, Easter
+    and the Ascension;
   - the *Kirchen-Ordnung* (church order) of Gottfried Vopelius's *Neu Leipziger Gesangbuch* (Leipzig, 1682), the
     hymns of the Leipzig churches for each Sunday and feast, Advent to the 27th Sunday after Trinity;
   - Selnecker's own account of the scheme he kept;
@@ -27465,7 +27465,7 @@ Of the 99 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
 |---|---|
 | Sehling church orders (12) | Naumburg 1537/38; Heilbronn 1543; Nördlingen 1544/1555; Anhalt 1551; Pirna 1555–1569; Pfalz-Zweibrücken 1565; Pomerania, *Agenda*, 1569; Weissenfels 1578; Nördlingen 1579; Mansfeld 1580; Hof 1592; Hohenlohe 1596 |
 | Hymnals collated in Liliencron's *de tempore* (of the season) concordance (15) | Spangenberg 1545; Keuchenthal 1573; Selnecker; Gesius 1601; Leipzig *Geistliche Lieder* 1605; Stiphelius 1607; Augsburg 1619; Liegnitz 1625–30; Helmstedt 1626; Schein 1627; Erhardi, Frankfurt 1659; Schleswig-Holstein 1665; Darmstadt 1687; Goslar 1687; Leipzig *Kirchenandachten* 1694 |
-| Other single orders and schemes (6) | Ludecus, *Ordo cantionum Germanicarum*, 1589; Riga, church order, 1592 (the sequences of its Mass and its songs for Christmas); Vopelius, *Neu Leipziger Gesangbuch*, 1682 (its *Kirchen-Ordnung* of the hymns for the Sundays and feasts); Carpzov (the hymns on which he preached); the *de tempore* plan of c. 1700 printed by Graff; Bach's Leipzig usage (the chorales of his Sunday and festival cantatas) |
+| Other single orders and schemes (6) | Ludecus, *Ordo cantionum Germanicarum*, 1589; Riga, church order, 1592 (the songs of its hymnal for Christmas, Easter and the Ascension); Vopelius, *Neu Leipziger Gesangbuch*, 1682 (its *Kirchen-Ordnung* of the hymns for the Sundays and feasts); Carpzov (the hymns on which he preached); the *de tempore* plan of c. 1700 printed by Graff; Bach's Leipzig usage (the chorales of his Sunday and festival cantatas) |
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
@@ -27691,13 +27691,12 @@ Some of the old witnesses add nothing, or little, to the table, for these reason
 |  | *Warum betrübst du dich, mein Herz* (Why art thou troubled, my heart) | Why art thou troubled, my heart | Why Art Thou Thus Cast Down, My Heart | 7 of 25 |
 | **Lent 5 (Judica)** | *Christus, der uns selig macht* (Christ, who makes us blessed) | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 5 of 20 |
 |  | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 5 of 20 |
-| **Palm Sunday** | *Christus, der uns selig macht* | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 7 of 23 |
+| **Palm Sunday** | *Christus, der uns selig macht* | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 7 of 22 |
 | **Maundy Thursday** | *Jesus Christus, unser Heiland* (Jesus Christ, Our Blessed Savior) | Jesus Christ, our Savior | Jesus Christ, Our Blessed Savior | 5 of 7 |
 | **Good Friday** | *Da Jesus an dem Kreuze stund* (Our Blessed Savior Seven Times Spoke) | When Jesus on the cross stood | Our Blessed Savior Seven Times Spoke | 13 of 15 |
-| **Easter Day** | *Christ lag in Todesbanden* (Christ Jesus Lay in Death's Strong Bands) | Christ lay in death's bonds | Christ Jesus Lay in Death's Strong Bands | 25 of 33 |
-|  | *Christ ist erstanden* (Christ Is Arisen) | Christ is risen | Christ Is Arisen | 22 of 33 |
-|  | *Jesus Christus, unser Heiland, der den Tod überwand* (Jesus Christ, Who Came, Us to Save) | Jesus Christ, our Saviour, who overcame death | Jesus Christ, Who Came, Us to Save † | 20 of 33 |
-|  | *Erstanden ist der heilige Christ* (The holy Christ is risen) | The holy Christ is risen | — | 15 of 33 |
+| **Easter Day** | *Christ lag in Todesbanden* (Christ Jesus Lay in Death's Strong Bands) | Christ lay in death's bonds | Christ Jesus Lay in Death's Strong Bands | 26 of 33 |
+|  | *Christ ist erstanden* (Christ Is Arisen) | Christ is risen | Christ Is Arisen | 23 of 33 |
+|  | *Jesus Christus, unser Heiland, der den Tod überwand* (Jesus Christ, Who Came, Us to Save) | Jesus Christ, our Saviour, who overcame death | Jesus Christ, Who Came, Us to Save † | 21 of 33 |
 | **Easter Monday** | *Ach bleib bei uns, Herr Jesu Christ* (Lord Jesus Christ, with Us Abide) | Abide with us, Lord Jesus Christ | Lord Jesus Christ, with Us Abide | 1 of 2 ‡ |
 |  | *Christ ist erstanden* | Christ is risen | Christ Is Arisen | 1 of 2 ‡ |
 | **Easter 1 (Quasimodogeniti)** | *Christ lag in Todesbanden* | Christ lay in death's bonds | Christ Jesus Lay in Death's Strong Bands | 3 of 8 |
@@ -27706,14 +27705,13 @@ Some of the old witnesses add nothing, or little, to the table, for these reason
 |  | *Mag ich Unglück nicht widerstahn* (If I cannot withstand misfortune) | If I cannot withstand misfortune | May I My Fate No More Withstand † | 8 of 17 |
 | **Easter 4 (Cantate)** | *Nun freut euch, lieben Christen gmein* (Dear Christians, One and All, Rejoice) | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 12 of 17 |
 | **Easter 5 (Rogate)** | *Vater unser im Himmelreich* | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 20 of 21 |
-| **Ascension** | *Christ fuhr gen Himmel* (Christ Rose to Heaven) | Christ went up to heaven | Christ Rose to Heaven † | 21 of 31 |
+| **Ascension** | *Christ fuhr gen Himmel* (Christ Rose to Heaven) | Christ went up to heaven | Christ Rose to Heaven † | 22 of 31 |
 |  | *Nun freut euch, lieben Christen gmein* | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 16 of 31 |
-|  | *Nun freut euch, Gottes Kinder, all* (O Children of Your God, Rejoice) | Now rejoice, all ye children of God | O Children of Your God, Rejoice † | 13 of 31 |
 | **Sunday after Ascension (Exaudi)** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 14 of 18 |
-| **Pentecost** | *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 27 of 31 |
-|  | *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray) | Now we pray to the Holy Spirit | To God the Holy Spirit Let Us Pray | 27 of 31 |
+| **Pentecost** | *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 27 of 30 |
+|  | *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray) | Now we pray to the Holy Spirit | To God the Holy Spirit Let Us Pray | 27 of 30 |
 | **Pentecost Monday** | *Komm, Heiliger Geist, Herre Gott* | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 2 of 3 ‡ |
-| **Trinity Sunday** | *Gott der Vater wohn uns bei* | God the Father, dwell with us | Triune God, Be Thou Our Stay | 26 of 30 |
+| **Trinity Sunday** | *Gott der Vater wohn uns bei* | God the Father, dwell with us | Triune God, Be Thou Our Stay | 26 of 29 |
 | **Trinity 1** | *Es war einmal ein reicher Mann* (There was once a rich man) | There was once a rich man | There Was a Rich and Wealthy Man † | 12 of 27 |
 |  | *Kommt her zu mir, spricht Gottes Sohn* | Come here to me, says God's Son | Come Hither, Saith the Son of God † | 8 of 27 |
 | **Trinity 2** | *Es spricht der Unweisen Mund wohl* | The mouth of the unwise says indeed | The Mouth of Fools Doth God Confess | 16 of 30 |
@@ -27823,7 +27821,7 @@ is the number of old witnesses that do give this hymn.
 - **Thompson's lists.** The four lists from Thompson's dissertation give hymns for most days of
   the table. Without them the leading hymn would change on three days: Lent 5 would have *Wo
   Gott der Herr* (If God Were Not upon Our Side) alone at its head, and Quasimodogeniti and St Mary Magdalene would have no hymn
-  of their witnesses. The hymns shown would change on 13 more days.
+  of their witnesses. The hymns shown would change on 15 more days.
   For example:
   - Advent 2 would gain *Es wird schier der letzte Tag herkommen* (The last day will soon be coming);
   - Sexagesima would gain *Kommt her zu mir, spricht Gottes Sohn* (Come Hither, Saith the Son of God);
@@ -27858,23 +27856,22 @@ is the number of old witnesses that do give this hymn.
 
   The Eperjes gradual, whose songs are Hungarian and few of them the German or Latin hymns' (on
   its Sundays and feasts only *Ein feste Burg* on Invocavit and *Vom Himmel hoch* [From Heaven Above to Earth I Come] at the
-  Circumcision), would change four days: Invocavit would lose *Christe, der du bist Tag und
-  Licht*, Easter Day *Erstanden ist der heilige Christ* (The holy Christ is risen), Lent 5 would have no hymn of its
-  witnesses, and on Christmas Day *Vom Himmel hoch* would rise above *Christum wir sollen loben
-  schon* (From East to West, from Shore to Shore; 22 of 36, to 21). Counted with the Finnish, Slovak and Czech lists, it would take *Erstanden ist der
-  heilige Christ* from Easter Day (15 of 39) and leave Trinity 9, where *Dies sind die heilgen
+  Circumcision), would change three days: Invocavit would lose *Christe, der du bist Tag und
+  Licht*, Lent 5 would have no hymn of its witnesses, and on Christmas Day *Vom Himmel hoch*
+  would rise above *Christum wir sollen loben schon* (From East to West, from Shore to Shore; 22 of 36, to 21). Counted with the
+  Finnish, Slovak and Czech lists, it would also leave Trinity 9, where *Dies sind die heilgen
   zehn Gebot* (These Are the Holy Ten Commands) and *Es wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) have nine witnesses each, with no hymn (9 of
   37).
 
   Guldberg's hymnal, which puts *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray) under Pentecost, would set
-  that hymn at the head of the day (28 of 32), above *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) (27),
+  that hymn at the head of the day (28 of 31), above *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) (27),
   and add *Komm, Gott Schöpfer, Heiliger Geist* (17). Counted with the Finnish, Slovak, Czech
   and Hungarian lists, it would change nothing they do not.
 
   Guðbrandur's *Vísnabók*, whose Gospel psalms are Icelandic and none another witness's hymn, would
   only add a witness to each day: on Lent 5 no hymn would have a quarter of the witnesses (5 of 21).
   Counted with the Finnish, Slovak, Czech, Hungarian and Danish lists, it would also leave Palm Sunday
-  without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 30), and Quinquagesima's
+  without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29), and Quinquagesima's
   *Durch Adams Fall* (All Mankind Fell in Adam's Fall; 6 of 25) under a quarter, shown as the editor's assignment.
 - **What the table shows.**
   - The core of the old *de tempore* (of the season) scheme is very stable. On 29 of the 68 days whose hymn the

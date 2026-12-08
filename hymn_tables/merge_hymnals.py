@@ -69,16 +69,18 @@ it after merge_ingemann.py.
   The psalms are Icelandic paraphrases of the Gospels, each named by its own first line; none is, by its first
   line, a hymn of the other witnesses. An old witness in Icelandic, which Appendix 8.A does not count.
 - The church order of Riga in its seventh edition (Riga, 1592) of Briesmann's order of 1530, with the hymnal that
-  grew with it until 1567 ("Riga KO 1592", two files of 80 and 81 pages, each page of the scan a two-page
-  spread; the rows give the spread's number in the whole scan, 1-161, and the leaf of the book, which is numbered
-  by leaves): the sequences of its Mass, sung after the Epistle and its Alleluia, for Christmas, Palm Sunday,
-  Easter (with "de löfflike Gesanck", Cum rex gloriae, after it), the Ascension, Pentecost (two) and Trinity
-  Sunday (fols. 45r-60v), each on its day; and the first section of its "Psalmen vnd andere Geistlike senge, de
-  na gelegenheit der tydt gesungen werden", the "Gesenge vp Wynachten" (fols. 107r-113v), on the season
-  ('Christmas season'). The scan starts at fol. 15 and lacks fols. 114-121, where the songs for the other seasons
-  stood (the register gives them: Christ is erstanden, fol. 116, Christ lach in Dodes Banden, 117, Christ vur vp
-  tho Hemmel, 119, ...); they are not loaded. Its Low German is German: an old German witness, which Appendix 8.A
-  counts.
+  grew with it until 1567 ("Riga KO 1592", two files of 80 and 81 pages, each page of the scan a two-page spread;
+  the rows give the spread's number in the whole scan, 1-161, and the leaf of the book, which is numbered by
+  leaves): the songs of its "Psalmen vnd andere Geistlike senge, de na gelegenheit der tydt gesungen werden" for
+  the seasons. The "Gesenge vp Wynachten" (fols. 107r-113v) are on the season ('Christmas season'). The leaves after
+  them (fols. 114-121) are lost from this copy, but the register gives the hymns that stood there by leaf, and
+  those whose season is plain are loaded on it: Magnum nomen Domini (fol. 114) on 'Christmas season', Christ is
+  erstanden (116), Christ lach in Dodes Banden and Jesus Christus "vp Ostern" (117) on 'Easter season', and
+  Christ vur vp tho Hemmel (119) on 'Ascension'. The sequences of its Mass are its proper, not chief hymns, and
+  are not loaded. Sehling (5, pp. 11-17) prints the order of 1530 without its hymnal, and its rubric naming
+  German hymns after the Alleluia (p. 16) is on the leaves this copy lacks (fols. 1-16, replaced by handwritten
+  leaves that refer to "der hochteutschen Ausgabe"), so nothing here repeats Sehling. Its Low German is German:
+  an old German witness, which Appendix 8.A counts.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -112,7 +114,7 @@ LISTS = [
     ('Guldberg, Psalme-Bog (1778)', 'Guldberg_1778_Feast_Hymns.csv', 'its register of subjects', {"New Year's Eve"}),
     ('Vopelius, Neu Leipziger Gesangbuch (1682)', 'Vopelius_1682_Kirchen_Ordnung.csv', 'its Kirchen-Ordnung', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
-    ('Riga church order (1592)', 'Riga_1592_Sequences_and_Christmas_Songs.csv', 'its sequences and its Christmas songs', set()),
+    ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
