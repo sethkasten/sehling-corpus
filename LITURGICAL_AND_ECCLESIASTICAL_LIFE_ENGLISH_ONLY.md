@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 11,539 prescriptions from 99 witnesses, in two layers that must be kept apart.
+The database holds 11,543 prescriptions from 99 witnesses, in two layers that must be kept apart.
 Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,12 +1717,15 @@ Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged s
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 10,712 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 10,716 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
     Low German hymnal that grew with it until 1567: the songs its hymnal gives for Christmas, Easter
-    and the Ascension;
+    and the Ascension, and, from the order of 1530 that it reprints (Sehling 5, p. 16), the German
+    hymns its Mass names after the Alleluia: *Fröhlich wolln wir Halleluja singen* on the ordinary
+    Sundays, *Danksagen wir alle Gott* (Let us all give thanks to God) at Christmas, *Christ lag in Todesbanden* (Christ Jesus Lay in Death's Strong Bands) at Easter and *Komm,
+    Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost) at Pentecost;
   - the *Kirchen-Ordnung* (church order) of Gottfried Vopelius's *Neu Leipziger Gesangbuch* (Leipzig, 1682), the
     hymns of the Leipzig churches for each Sunday and feast, Advent to the 27th Sunday after Trinity;
   - Selnecker's own account of the scheme he kept;
@@ -27465,7 +27468,7 @@ Of the 99 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
 |---|---|
 | Sehling church orders (12) | Naumburg 1537/38; Heilbronn 1543; Nördlingen 1544/1555; Anhalt 1551; Pirna 1555–1569; Pfalz-Zweibrücken 1565; Pomerania, *Agenda*, 1569; Weissenfels 1578; Nördlingen 1579; Mansfeld 1580; Hof 1592; Hohenlohe 1596 |
 | Hymnals collated in Liliencron's *de tempore* (of the season) concordance (15) | Spangenberg 1545; Keuchenthal 1573; Selnecker; Gesius 1601; Leipzig *Geistliche Lieder* 1605; Stiphelius 1607; Augsburg 1619; Liegnitz 1625–30; Helmstedt 1626; Schein 1627; Erhardi, Frankfurt 1659; Schleswig-Holstein 1665; Darmstadt 1687; Goslar 1687; Leipzig *Kirchenandachten* 1694 |
-| Other single orders and schemes (6) | Ludecus, *Ordo cantionum Germanicarum*, 1589; Riga, church order, 1592 (the songs of its hymnal for Christmas, Easter and the Ascension); Vopelius, *Neu Leipziger Gesangbuch*, 1682 (its *Kirchen-Ordnung* of the hymns for the Sundays and feasts); Carpzov (the hymns on which he preached); the *de tempore* plan of c. 1700 printed by Graff; Bach's Leipzig usage (the chorales of his Sunday and festival cantatas) |
+| Other single orders and schemes (6) | Ludecus, *Ordo cantionum Germanicarum*, 1589; Riga, church order, 1592 (the hymns its Mass names after the Alleluia, from the order of 1530 that it reprints, and the songs of its hymnal for Christmas, Easter and the Ascension); Vopelius, *Neu Leipziger Gesangbuch*, 1682 (its *Kirchen-Ordnung* of the hymns for the Sundays and feasts); Carpzov (the hymns on which he preached); the *de tempore* plan of c. 1700 printed by Graff; Bach's Leipzig usage (the chorales of his Sunday and festival cantatas) |
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
@@ -27708,8 +27711,9 @@ Some of the old witnesses add nothing, or little, to the table, for these reason
 | **Ascension** | *Christ fuhr gen Himmel* (Christ Rose to Heaven) | Christ went up to heaven | Christ Rose to Heaven † | 22 of 31 |
 |  | *Nun freut euch, lieben Christen gmein* | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 16 of 31 |
 | **Sunday after Ascension (Exaudi)** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 14 of 18 |
-| **Pentecost** | *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 27 of 30 |
-|  | *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray) | Now we pray to the Holy Spirit | To God the Holy Spirit Let Us Pray | 27 of 30 |
+| **Pentecost** | *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 27 of 31 |
+|  | *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray) | Now we pray to the Holy Spirit | To God the Holy Spirit Let Us Pray | 27 of 31 |
+|  | *Komm, Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost) | Come, God Creator, Holy Spirit | Come, God, Creator, Holy Ghost | 17 of 31 |
 | **Pentecost Monday** | *Komm, Heiliger Geist, Herre Gott* | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 2 of 3 ‡ |
 | **Trinity Sunday** | *Gott der Vater wohn uns bei* | God the Father, dwell with us | Triune God, Be Thou Our Stay | 26 of 29 |
 | **Trinity 1** | *Es war einmal ein reicher Mann* (There was once a rich man) | There was once a rich man | There Was a Rich and Wealthy Man † | 12 of 27 |
@@ -27821,17 +27825,15 @@ is the number of old witnesses that do give this hymn.
 - **Thompson's lists.** The four lists from Thompson's dissertation give hymns for most days of
   the table. Without them the leading hymn would change on three days: Lent 5 would have *Wo
   Gott der Herr* (If God Were Not upon Our Side) alone at its head, and Quasimodogeniti and St Mary Magdalene would have no hymn
-  of their witnesses. The hymns shown would change on 15 more days.
+  of their witnesses. The hymns shown would change on 14 more days.
   For example:
   - Advent 2 would gain *Es wird schier der letzte Tag herkommen* (The last day will soon be coming);
   - Sexagesima would gain *Kommt her zu mir, spricht Gottes Sohn* (Come Hither, Saith the Son of God);
-  - Pentecost would gain *Komm, Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost);
   - the apostles' days would have *O Herre Gott, dein göttlich Wort* (O God, Our Lord, Your Holy Word) alone.
 - **The lists in other languages.** Counted, the four Finnish handbooks would change the hymns
-  shown on 13 days. Where they sing a German hymn of the day, they add it or raise it:
+  shown on 12 days. Where they sing a German hymn of the day, they add it or raise it:
   - Advent 4 would gain *Christ, unser Herr, zum Jordan kam* (To Jordan Came the Christ, Our Lord);
   - Jubilate would gain *Ich ruf zu dir, Herr Jesu Christ* (Lord, Hear the Voice of My Complaint);
-  - Pentecost would gain *Komm, Gott Schöpfer, Heiliger Geist*;
   - Trinity 17 would gain *Wär Gott nicht mit uns diese Zeit* (If God Had Not Been on Our Side);
   - Trinity 19 would gain *Nun lob, mein Seel, den Herren* (My Soul, Now Praise Your Maker);
   - Trinity 22 would have *Erbarm dich mein, o Herre Gott* (Have mercy on me, O Lord God) at its head, above *Aus tiefer Not* (From Depths of Woe I Cry to Thee).
@@ -27864,8 +27866,8 @@ is the number of old witnesses that do give this hymn.
   37).
 
   Guldberg's hymnal, which puts *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray) under Pentecost, would set
-  that hymn at the head of the day (28 of 31), above *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) (27),
-  and add *Komm, Gott Schöpfer, Heiliger Geist* (17). Counted with the Finnish, Slovak, Czech
+  that hymn at the head of the day (28 of 32), above *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) (27),
+  and raise *Komm, Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost) to 18. Counted with the Finnish, Slovak, Czech
   and Hungarian lists, it would change nothing they do not.
 
   Guðbrandur's *Vísnabók*, whose Gospel psalms are Icelandic and none another witness's hymn, would

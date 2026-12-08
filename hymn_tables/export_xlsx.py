@@ -332,8 +332,11 @@ def main():
          'leaves this copy lacks (fols. 114-121) whose season is plain, Magnum nomen Domini on the Christmas season, '
          'Christ ist erstanden, Christ lag in Todesbanden and Jesus Christus "vp Ostern" on the Easter season, and Christ '
          'fuhr gen Himmel on the Ascension. The sequences of its Mass are its proper, not chief hymns, and are not '
-         'loaded. Each is named by the lexicon, else by its own first line. An old German witness, which Appendix 8.A '
-         'counts.', BODY),
+         'loaded. From the order of 1530 that it reprints, on leaves this copy lacks, as Sehling prints it (5, p. 16): '
+         'the German hymns its Mass names after the Alleluia, Fröhlich wolln wir Halleluja singen on the ordinary '
+         'Sundays (as an example), Danksagen wir alle Gott at Christmas, Christ lag in Todesbanden at Easter and Komm, '
+         'Gott Schöpfer at Pentecost. Each is named by the lexicon, else by its own first line. An old German witness, '
+         'which Appendix 8.A counts.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
          'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '

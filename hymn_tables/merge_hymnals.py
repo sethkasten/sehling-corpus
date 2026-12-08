@@ -77,10 +77,14 @@ it after merge_ingemann.py.
   those whose season is plain are loaded on it: Magnum nomen Domini (fol. 114) on 'Christmas season', Christ is
   erstanden (116), Christ lach in Dodes Banden and Jesus Christus "vp Ostern" (117) on 'Easter season', and
   Christ vur vp tho Hemmel (119) on 'Ascension'. The sequences of its Mass are its proper, not chief hymns, and
-  are not loaded. Sehling (5, pp. 11-17) prints the order of 1530 without its hymnal, and its rubric naming
-  German hymns after the Alleluia (p. 16) is on the leaves this copy lacks (fols. 1-16, replaced by handwritten
-  leaves that refer to "der hochteutschen Ausgabe"), so nothing here repeats Sehling. Its Low German is German:
-  an old German witness, which Appendix 8.A counts.
+  are not loaded. Its copy lacks the order's first sixteen leaves (handwritten leaves that refer to "der
+  hochteutschen Ausgabe" take their place), and with them the rubric of the Mass that names the German hymns
+  sung after the Alleluia; a second file gives that rubric as Sehling prints the order of 1530 (5, p. 16):
+  "Frölich woll wir haleluia singen" as the example for the Sundays that are not feasts ('Ordinary Sundays', new
+  to the database), "Danck sag wir nu dem herrn got" (to the notes of Grates nunc omnes) at Christmas, "Christ lag
+  in todes banden" at Easter and "Kom gott schepper heiliger geist" at Pentecost. Sehling prints the order
+  without its hymnal, and hymns.db has no other rows from it. Its Low German is German: an old German witness,
+  which Appendix 8.A counts.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -115,6 +119,9 @@ LISTS = [
     ('Vopelius, Neu Leipziger Gesangbuch (1682)', 'Vopelius_1682_Kirchen_Ordnung.csv', 'its Kirchen-Ordnung', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
+    # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
+    ('Riga church order (1592)', 'Riga_1530_Mass_Rubric.csv', 'the Mass of the order of 1530 it reprints',
+     {'Ordinary Sundays'}),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
@@ -127,6 +134,8 @@ def entries(path):
 def source(witness, via, e):
     series = f'series {e["series"]}, ' if e.get('series') else ''
     series += f'{e["reading"]}, ' if e.get('reading') else ''
+    if e.get('sehling'):                     # a part its scan lacks, as Sehling prints it (Riga's order of 1530)
+        return f'{witness} (via {via}; item {e["seq"]}, {series}Sehling {e["sehling"]})'
     if e['pdf_page']:
         page = f'PDF p. {e["pdf_page"]}'
     elif e.get('pdf_page_1899'):
@@ -213,7 +222,7 @@ def main():
                   (t, lit, com, 'Latin' if t in lexicon.LATIN_EN else 'German'))
     c.executemany('INSERT INTO translation_candidates VALUES (?,?,?,?,?)', provenance(new))
     db.commit()
-    for w, _path, _via, _n in LISTS:
+    for w in dict.fromkeys(w for w, _path, _via, _n in LISTS):     # a witness may have two files (Riga)
         mine = [(r, e) for r, (ww, e) in zip(rs, loaded) if ww == w]
         named = [e for _r, e in mine if e['confidence'] in NAMED]
         print(f'{w:<36}: {len(mine)} on {len({r[0] for r, _e in mine})} occasions')

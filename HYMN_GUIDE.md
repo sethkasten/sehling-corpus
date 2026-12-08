@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **11,539 prescriptions** from **99 witnesses**, 83 of them Lutheran and sixteen the
+The database holds **11,543 prescriptions** from **99 witnesses**, 83 of them Lutheran and sixteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,712 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,716 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -211,7 +211,7 @@ The hymnals and compilations below are Lutheran too.
 | Guldberg, *Psalme-Bog* (Copenhagen, 1778), its register of subjects | 106 | 1 | The hymns it puts under the feasts and seasons, Advent to the Trinity, by first line and page, with a literal English gloss; the book has no list for the Sundays |
 | Vopelius, *Neu Leipziger Gesangbuch* (Leipzig, 1682), its *Kirchen-Ordnung* | 333 | 1 | The hymns of the Leipzig churches for each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line and page; an old German witness, which Appendix 8.A counts |
 | Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
-| The church order of Riga (1592), its songs for the seasons | 15 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; Low German and Latin; an old German witness, which Appendix 8.A counts |
+| The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
@@ -707,9 +707,9 @@ table of the German orders and hymnals, does not count them, nor the Slovak
 lists, Závorka's Czech hymnal, the Eperjes Gradual, Guldberg's Danish hymnal and Guðbrandur's Icelandic *Vísnabók* below (`OTHER_LANGUAGES` in `appendix_8a.py`;
 the book's §8.A.1). `appendix_8a.py --other-languages` prints the table with
 all of them counted, and `--stats` names the days whose hymns would change,
-for each group and for all six. The four Finnish handbooks would change 13
+for each group and for all six. The four Finnish handbooks would change 12
 days: Advent 4 would gain *Christ, unser Herr, zum Jordan kam*, Jubilate *Ich
-ruf zu dir*, Pentecost *Komm, Gott Schöpfer*, Trinity 17 *Wär Gott nicht mit
+ruf zu dir*, Trinity 17 *Wär Gott nicht mit
 uns diese Zeit* and Trinity 19 *Nun lob, mein Seel*, and Trinity 22 would
 have *Erbarm dich mein* at its head; but Lent 5 would lose its hymns, since
 none would then have a quarter of the day's witnesses.
@@ -1587,8 +1587,8 @@ first lines.
 
 **Appendix 8.A.** It is an old witness in another language than German, which the table does not count
 (`DANISH`, in `OTHER_LANGUAGES` of `appendix_8a.py`). Counted alone, it would put *Nun bitten wir den
-Heiligen Geist* at the head of Pentecost (28 of 31), above *Komm, Heiliger Geist, Herre Gott* (27), and add
-*Komm, Gott Schöpfer, Heiliger Geist* (17); counted with the Finnish, Slovak, Czech and Hungarian lists, it
+Heiligen Geist* at the head of Pentecost (28 of 32), above *Komm, Heiliger Geist, Herre Gott* (27), and raise
+*Komm, Gott Schöpfer, Heiliger Geist* to 18; counted with the Finnish, Slovak, Czech and Hungarian lists, it
 would change nothing they do not.
 
 #### Vopelius's Neu Leipziger Gesangbuch (1682)
@@ -1713,9 +1713,15 @@ and spread 100 fol. 122. Its register ("Dat Register", spreads 141-145) lists th
 names hymns in one place, the Mass (p. 16): after the Epistle an Alleluia "gereimet auf den deutschen
 psalmen", such as *Frölich woll wir Haleluia singen*, and on the feasts German songs: at Christmas *Danck sag
 wir nu dem herrn Got*, to the notes of *Grates nunc omnes*, at Easter *Christ lag in Todesbanden*, at
-Pentecost *Kom Gott Schepper Heiliger Geist*. That page is on the leaves this copy lacks. hymns.db has no
-Riga rows from Sehling, whose layer is the twelve orders that carry a table of hymns, so the rows below
-repeat nothing in it.
+Pentecost *Kom Gott Schepper Heiliger Geist*. That page is on the leaves this copy lacks, so the witness
+takes these four from Sehling (`hymn_tables/Riga_1530_Mass_Rubric.csv`, sources such as `Riga church order
+(1592) (via the Mass of the order of 1530 it reprints; item 1, Sehling 5, p. 16)`): *Fröhlich wolln wir
+Halleluja singen* on `Ordinary Sundays` (new to the database, which Appendix 8.A does not count; the order
+gives it as an example, "als"), *Danksagen wir alle Gott* (its "Danck sag wir nu dem herrn got", the German
+of *Grates nunc omnes*) at Christmas, *Christ lag in Todesbanden* at Easter and *Komm, Gott Schöpfer,
+Heiliger Geist* at Pentecost. hymns.db has no other rows from the Riga order: Sehling's layer is the twelve
+orders that carry a table of hymns, and Sehling prints the order without its hymnal, so the rows of the
+hymnal below repeat nothing in it.
 
 **What is loaded.** "Hyr na volgen nu etlike Psalmen vnd andere Geistlike senge, de na gelegenheit der tydt
 gesungen werden" (fol. 107r): the songs the hymnal prints for the seasons. Its first section, "Gesenge vp
@@ -1749,13 +1755,17 @@ literal English gloss and the hymn. Eleven rows are named by the lexicon; four k
 nomen Domini*.
 
 **Appendix 8.A.** It is an old German witness, which the table counts (the book's §8.A.1, among the single
-orders and schemes). Its seasons count for the feasts at their heads. Christmas Day gains a witness, and its
+orders and schemes). Its seasons count for the feasts at their heads, and a witness counts once for a day (its *Christ lag in
+Todesbanden* is both in the rubric and among its Easter hymns). Christmas Day gains a witness, and its
 songs raise *Gelobet seist du* (30 of 35), *Vom Himmel hoch* (21), *Der Tag, der ist so freudenreich* (20)
 and *Vom Himmel kam der Engel Schar* (19) by one each. Easter Day gains one: *Christ lag in Todesbanden* has
 26 of 33, *Christ ist erstanden* 23 and *Jesus Christus, unser Heiland* 21, and *Erstanden ist der heilige
 Christ* (15), which Vopelius had added, falls below three fifths of the leading hymn and is no longer shown.
 The Ascension gains one: *Christ fuhr gen Himmel* has 22 of 31, and *Nun freut euch, Gottes Kinder, all* (13)
-falls below the line. The table has 132 rows, two fewer. Without Thompson's lists both would be shown again.
+falls below the line. Pentecost gains one: its *Komm, Gott Schöpfer, Heiliger Geist* (17 of 31) is now
+shown, beside *Komm, Heiliger Geist, Herre Gott* and *Nun bitten wir den Heiligen Geist* (27 each). The
+table has 133 rows, one fewer than before. Without Thompson's lists, Easter Day and the Ascension would show
+their lesser hymns again.
 
 #### Heczko's Kancjonał (1914)
 
