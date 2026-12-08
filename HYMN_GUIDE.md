@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **10,735 prescriptions** from **91 witnesses**, 80 of them Lutheran and eleven the
+The database holds **10,851 prescriptions** from **92 witnesses**, 80 of them Lutheran and twelve the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 9,908 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,024 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -221,6 +221,7 @@ The hymnals and compilations below are Lutheran too.
 | *A Selection of Psalms and Hymns, adapted in portions, for every Sunday and festival of the Church of England*, by a Layman (London, 1829) | 58 | 1 | **Anglican.** The morning hymn of each Sunday and holy day, by first line |
 | Stretton, *Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical Year* (London, 1850) | 195 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to three, by first line |
 | Ken, *Hymns for all the Festivals of the Year* (1721), in *Bishop Ken's Christian Year* (London, 1868) | 91 | 1 | **Anglican.** His poem for each Sunday and holy day, by first line; devotional verse, not hymns for congregational singing |
+| Woodd, *A New Metrical Version of the Psalms of David; with an Appendix of Select Psalms and Hymns* (new edition, 1821; first printed 1794), Part II, "Select Psalms and Hymns, according to the Sundays, Holidays, &c." | 116 | 1 | **Anglican.** The hymns it gives each Sunday and holy day, one to six, by first line; the psalms of his metrical psalter that it names for each day (the introits) are left out |
 | Lowrie, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* (Milwaukee, 1917) | 66 | 1 | **Anglican.** The morning hymn before the sermon of each Sunday and holy day, by number in the Hymnal of 1892 and first line |
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 
@@ -1878,6 +1879,36 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   Day's "Faith, hope, and tear" is as printed, where the sense asks "fear"). None is a row of the Lutheran
   Hymn Index, and all keep their own first lines. Monday, Tuesday and Wednesday before Easter are
   `Holy Monday`, `Holy Tuesday`, `Holy Wednesday`, as in Stretton's list.
+- **Woodd**, *A New Metrical Version of the Psalms of David; with an Appendix of Select Psalms and Hymns*
+  (new edition, 1821; `Hymnal Index/Hymnal PDFs for hotd/Woodd (1794_1821).pdf`), first printed in 1794 as
+  *The Psalms of David, and other portions of the Sacred Scriptures*: Basil Woodd's Part I is a metrical
+  psalter, Psalms 1-150; Part II, "Select Psalms and Hymns, according to the Sundays, Holidays, &c.
+  throughout the year" (pp. 162-277), gives each Sunday and holy day of the Prayer Book year, Advent Sunday
+  to the 25th Sunday after Trinity and the saints' days, one hymn or more (Easter Day has six), each under a
+  text of Scripture: "where the subject of the day is determinate, the selection is made accordingly: in
+  other cases it is generally adapted to the Epistle and Gospel for the day" (contents). At the head of each
+  day it names a psalm of Part I (*Psalm xiv.*) and at the foot cites others (*Psalm xcv—ciii—cxiii.*): these
+  are the day's metrical psalms, the introits, and are not loaded, nor are the hymns for the offices that
+  follow (Holy Communion to Public Worship, pp. 278-319) and the Appendix. 116 hymns on 90 days
+  (`Woodd_1821_Sunday_Hymns.csv`), by first line read on the page images; the book prints no authors. The
+  pages are the book's own, as its contents and index give them; the new edition sets two old pages on one
+  at places ("175 & 176") and keeps the old numbers, so each row gives the PDF page too. Passion Week (pp.
+  196-199) has a hymn for each of Monday to Thursday before Easter (`Holy Monday`, `Holy Tuesday`,
+  `Holy Wednesday`, `Maundy Thursday`), and p. 212 is headed Tuesday in Easter Week, though the contents
+  name Easter Monday only. Three of the hymns paraphrase a psalm, as their headings give (Epiphany 4,
+  Psalm 149; Trinity 7, Psalm 8; Trinity 9, Psalm 132.7-9); they stand as the day's hymn, apart from the
+  psalms cited for it, and are kept. Of the 116 first lines, 41 are rows of the Lutheran Hymn Index, five of
+  them 'probable' where Woodd alters the index's opening ("My helper God! I bless His name" for "Our
+  Helper, God! we bless Thy Name!", "My blest Redeemer and my Lord" for Watts's "My dear Redeemer", "Prostrate,
+  blest Saviour, at Thy feet" for Stennett's "Prostrate, dear Jesus", "Mighty God, while angels praise Thee"
+  for Robinson's "... bless Thee", and Wednesday before Easter's "Arise, my soul: with wonder see", Watts's
+  "When I survey the wondrous cross" under a new opening stanza, LSB 425); two are the lexicon's *Veni
+  creator Spiritus* (Cosin's "Come, Holy Ghost, our souls inspire", "extracted from the Ordination Office",
+  and the New Version's "Come, Holy Ghost, Creator, come"); and 73 keep their own first lines. Easter Day's
+  "Christ the Lord is ris'n to-day" is Wesley's (LSB 469's row), as its stanza "King of glory! soul of
+  bliss" shows, not the Easter sequence of the same opening; Easter 3's "Glory to God on high! Let earth
+  and skies reply" is ALH 597, and Trinity Sunday's "Glory to God on high, The God of love and pow'r" is
+  another hymn, which keeps its own first line.
 - **Lowrie**, "A Yearly Table of Hymns", in *The Living Church Annual and Churchman's Almanac* for 1917
   (Milwaukee: The Young Churchman Company), pp. 56–60
   (`Hymnal Index/Hymnal PDFs for hotd/The_Living_Church_Annual_and_Churchman_s.pdf`): Walter Lowrie,

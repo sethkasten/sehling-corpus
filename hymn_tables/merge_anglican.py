@@ -44,6 +44,9 @@ LISTS = [
     ('Ken, Hymns for all the Festivals of the Year (1721)', 'Ken_1721_Festival_Hymns.csv',
      'his hymns for the Sundays and holy days',
      {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
+    ('Woodd, Select Psalms and Hymns, according to the Sundays and Holidays (1821)', 'Woodd_1821_Sunday_Hymns.csv',
+     'its hymns for the Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
