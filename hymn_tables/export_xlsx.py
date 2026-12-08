@@ -356,7 +356,9 @@ def main():
          'of the "Notes on the New Hymnal" that Winfred Douglas wrote for The Living Church (1921-22), by number in the '
          'Episcopal Hymnal of 1916; and the Sequence hymn of each Sunday and holy day in the Liturgical Index of The Hymnal '
          '1940 of the Episcopal Church, by number, with Hymnary.org\'s first line; and the Sequence hymn that the table of the '
-         'Canadian Book of Common Praise (1938) gives each Sunday and holy day, by number, with a second number in a cell too. '
+         'Canadian Book of Common Praise (1938) gives each Sunday and holy day, by number, with a second number in a cell too; '
+         'and the hymn that Songs of Praise (enlarged edition, 1931) marks (G), for the Gospel, under the Communion of each '
+         'Sunday, the great days marking none. '
          'Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line. Appendix 8.A does not count them.', BODY),

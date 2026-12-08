@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **11,473 prescriptions** from **97 witnesses**, 82 of them Lutheran and fifteen the
+The database holds **11,524 prescriptions** from **98 witnesses**, 82 of them Lutheran and sixteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,646 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 10,697 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -229,6 +229,7 @@ The hymnals and compilations below are Lutheran too.
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 | *The Hymnal 1940* (Protestant Episcopal Church in the U.S.A.), its Liturgical Index | 87 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, "for the place of the ancient Gradual and Sequence in the Holy Communion", by number, with Hymnary.org's first line |
 | *The Book of Common Praise* (Church of England in Canada, revised 1938), its table of hymns for the Sundays and holy days | 90 | 1 | **Anglican.** The morning service's "Praise (Sequence)" hymn of each Sunday and holy day, by number, with Hymnary.org's first line; a second number in a cell too |
+| *Songs of Praise*, enlarged edition (London, 1931), its hymns arranged for Sundays and other days | 51 | 1 | **Anglican.** The hymn of each day marked (G), the Gospel's, under the Communion, by number, with Hymnary.org's first line; the great days mark none |
 
 #### Krusemark, and why only part of it is here
 
@@ -2095,6 +2096,28 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   keep their own first lines: "Lord of the lands, beneath thy bending skies" (to O CANADA), "O Praise ye
   the Lord!" (neither of the index's two hymns of that opening), "Come, ye faithful, raise the anthem"
   (not "... the strain"), and others.
+- **Songs of Praise**, enlarged edition (London: Oxford University Press, 1931), Percy Dearmer's, Ralph Vaughan
+  Williams's and Martin Shaw's hymnal of the Church of England (`Hymnal Index/Hymnal PDFs for hotd/SOP1931/`:
+  pp. 853–868 as sixteen page images of the archive.org copy, HOTD1-16.png): its "Hymns arranged for Sundays
+  and other days throughout the year" gives each day a subject ("Preparation for the Kingdom"; from Trinity I a
+  sequence of special subjects, "The Kingdom of God and its Instruments" to "The Christian's Strength") and
+  hymns for Mattins (M.), the Communion (C.), a recessional (R.), a doxology (D.) and Evensong (E.), with
+  alternatives; the marks (G), (E) and (L) tie a hymn to the day's Gospel, Epistle or a lesson. The hymn
+  marked (G) is loaded: 51 rows on 48 days (`Songs_of_Praise_1931_Gospel_Hymns.csv`), Advent Sunday to the
+  Last Sunday after Trinity (`Trinity 27`), three of them among a day's "Alternatives" (Epiphany VI, Trinity I
+  and Trinity XV). The great days mark none and are not in the list: Christmas Day and the Sunday after, the
+  Epiphany with Epiphany I, Quinquagesima (only an Epistle hymn, "Gracious Spirit, Holy Ghost (E)"), Ash
+  Wednesday, Palm Sunday, Holy Week, Easter Day, Ascension Day, Whitsunday, Trinity Sunday and the saints'
+  days. Mothering Sunday is Lent IV, Little Easter Day (Low Sunday) Easter I, Shepherd Sunday Easter II and
+  Rogation Sunday Easter V. The numbers are resolved to first lines by Hymnary.org's table of the book
+  (SOP1.html ... SOP7.html); 575, which the table lacks, is Hosmer's "Made lowly wise, we pray no more", and
+  633, which the list cites as "Ring out the grief", Tennyson's *In Memoriam* CVI from its third stanza (the
+  table gives the poem's opening). 20 of the 51 rows are rows of the Lutheran Hymn Index (Bowie's "Lord
+  Christ, when first thou cam'st to men" 'probable', as LBW 421 prints it modernized); the other 31 keep
+  their own first lines, among them Whittier's "All as God wills, who wisely heeds", Bunyan's "He that is down
+  needs fear no fall", Blake's "To Mercy, Pity, Peace and Love" and Bridges's "Happy are they, they that love
+  God". "Sing praise to God who spoke through man" (Trinity VIII) is the hymn of the Hymnal 1940's Sequence
+  on Trinity XIII, and the two group.
 
 The first lines of these two lists are the editor's, checked against the text layer; five slips are
 mended from the page: "behold form far" ("Sons of men, behold from far") and "Sina's brow" in the

@@ -54,6 +54,8 @@ LISTS = [
      {'Ember weeks', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
     ('Book of Common Praise (1938)', 'Book_of_Common_Praise_1938_Sequence_Hymns.csv',
      'its table of hymns for the Sundays and holy days, the Sequence hymns', {'Ember weeks', 'Remembrance Day (11 Nov)'}),
+    ('Songs of Praise (1931)', 'Songs_of_Praise_1931_Gospel_Hymns.csv',
+     'its hymns arranged for Sundays, the Gospel hymn (G)', set()),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
