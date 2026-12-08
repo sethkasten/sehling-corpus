@@ -24,6 +24,8 @@ NOT_LUTHERAN = {
     'Douglas, Notes on the New Hymnal (1921-22)': 'Anglican',
     'Lowrie, A Yearly Table of Hymns (1917)': 'Anglican',
     'Ken, Hymns for all the Festivals of the Year (1721)': 'Anglican',
+    'Woodd, Select Psalms and Hymns, according to the Sundays and Holidays (1821)': 'Anglican',
+    'Wither, The Hymnes and Songs of the Church (1623)': 'Anglican',
 }
 
 def tradition(witness):

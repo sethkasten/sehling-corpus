@@ -313,6 +313,19 @@ def main():
          'book, one witness, on the season or feast. The book has no list for the Sundays. Its rows give the first lines '
          'with a literal English gloss, named as the other hymnals\' are. An old witness, which Appendix 8.A does not '
          'count, as it does not the other old lists in other languages than German.', BODY),
+        ('Vopelius, Neu Leipziger Gesangbuch (1682): the hymns that the "Kirchen-Ordnung" at the head of the first register '
+         'of the Leipzig hymnal of 1682 gives for each Sunday and feast of the Leipzig churches, Advent to the 27th Sunday '
+         'after Trinity, with the feasts of Mary, St John the Baptist, St Michael and the Apostles, by first line and the page '
+         'of the book, one witness; a list for two Sundays, or for Easter Day and the four Sundays after it, on each day, and '
+         'its lists for Christmastide, Lent and the weeks after the Purification on the season. Each hymn is named by the '
+         'lexicon, else by the Lutheran Hymn Index\'s row, else by another old list\'s spelling of it, else by its own first '
+         'line. An old German witness, which Appendix 8.A counts.', BODY),
+        ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
+         'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
+         'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
+         'literal English gloss and the tune the heading names; the psalms are Icelandic, and each is named by its own '
+         'first line. An old witness, which Appendix 8.A does not count, as it does not the other old '
+         'lists in other languages than German.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
          'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '
@@ -330,8 +343,14 @@ def main():
          'hymns of the calendar of Wordsworth\'s The Holy Year (1864); the four or '
          'more hymns of each Sunday of the New Mitre Hymnal (1875); the seven hymns that Common Praise (twelfth edition, 1893) finds '
          'appropriate for each Sunday; the English Hymnal (1906), the first hymn of the Holy Communion of each day, sung before the '
-         'Gospel; the poems of Thomas Ken\'s "Hymns for all the Festivals of the Year" (1721), one to each Sunday and holy day, '
+         'Gospel; the songs of George Wither\'s "Hymnes and Songs of the Church" (1623) for the feasts and saints\' days, '
+         'Rogation week, St George\'s day and the Ember weeks, one to each (two at Christmas), its song for every Sunday '
+         'and those for other occasions left out; '
+         'the poems of Thomas Ken\'s "Hymns for all the Festivals of the Year" (1721), one to each Sunday and holy day, '
          'as the edition of 1868 ("Bishop Ken\'s Christian Year") prints them, devotional verse rather than hymns for singing; '
+         'the hymns that Basil Woodd\'s "Select Psalms and Hymns, according to the Sundays, Holidays, &c." (the second part of '
+         'his New Metrical Version of the Psalms, 1821; first printed 1794) gives each Sunday and holy day, one to six, '
+         'without the psalms of his metrical psalter that it names for the day; '
          'the morning hymn before the sermon in Walter Lowrie\'s "Yearly Table of Hymns" in The Living Church Annual '
          'for 1917, by number in the Episcopal Hymnal of 1892; and the Sequence hymns, sung between the Epistle and the Gospel, '
          'of the "Notes on the New Hymnal" that Winfred Douglas wrote for The Living Church (1921-22), by number in the '
@@ -340,8 +359,8 @@ def main():
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line. Appendix 8.A does not count them.', BODY),
         ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day the old witnesses leave open '
-         '(Quasimodogeniti, Easter Monday, Pentecost Monday) or divide too widely to choose (Quinquagesima, where it is the '
-         'hymn with the most witnesses). It is not a witness and is not counted.', BODY),
+         '(Easter Monday, Pentecost Monday), or divided until Vopelius\'s list was counted (Quinquagesima, where Appendix 8.A '
+         'now shows the witnesses\' hymn, the same one). It is not a witness and is not counted.', BODY),
         ('', BODY),
         ('See HYMN_GUIDE.md in the repository for the full account.', BODY),
     ]
