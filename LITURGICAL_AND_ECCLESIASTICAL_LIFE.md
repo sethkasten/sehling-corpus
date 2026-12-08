@@ -1706,15 +1706,15 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 11,296 prescriptions from 95 witnesses, in two layers that must be kept apart.
-Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
+The database holds 11,524 prescriptions from 98 witnesses, in two layers that must be kept apart.
+Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
   1555–1569, Pfalz-Zweibrücken 1565, Pomerania 1569, Weissenfels 1578, Nördlingen 1579,
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 10,469 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 10,697 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the *Kirchen-Ordnung* of Gottfried Vopelius's *Neu Leipziger Gesangbuch* (Leipzig, 1682), the
@@ -1786,7 +1786,7 @@ Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged 
   - the hymns that *The Lutheran Hymnary* (Minneapolis, 1913), the English hymnal of the Norwegian
     Lutheran synods in America, gathers under each Sunday and holy day of its church year, and for
     Lent and Passion Week;
-  - for comparison, thirteen Anglican lists, flagged as such: George Wither's songs for the feasts,
+  - for comparison, sixteen Anglican lists, flagged as such: George Wither's songs for the feasts,
     the saints' days, Rogation and the Ember weeks (*The Hymnes and Songs of the Church*, 1623), Thomas Ken's poems for the Sundays and
     holy days (*Hymns for all the Festivals of the Year*, 1721), the hymns for each Sunday and holy day
     of Basil Woodd's *Select Psalms and Hymns*, the second part of his *New Metrical Version of the
@@ -1801,8 +1801,12 @@ Thirteen of the witnesses are Anglican lists, loaded for comparison and flagged 
     Sunday of *The New Mitre Hymnal* (1875), the seven hymns that *Common Praise* (1893) finds
     appropriate for each Sunday, the hymn that *The English Hymnal* (1906) sets before
     the Gospel of each Sunday and holy day, the morning hymn before the sermon in Walter Lowrie's
-    "Yearly Table of Hymns" in *The Living Church Annual* (1917), and the Sequence hymns that Winfred
-    Douglas suggested for each Sunday and holy day in *The Living Church* (1921–22).
+    "Yearly Table of Hymns" in *The Living Church Annual* (1917), the Sequence hymns that Winfred
+    Douglas suggested for each Sunday and holy day in *The Living Church* (1921–22), the Sequence
+    hymn of each Sunday and holy day in the Liturgical Index of *The Hymnal 1940* of the Episcopal
+    Church, the Sequence hymn that the table of the Canadian *Book of Common Praise* (1938) gives
+    each Sunday and holy day, and the hymn that *Songs of Praise* (1931) marks for the Gospel of each
+    Sunday.
 
 An order commands what shall be sung. A hymnal records what was sung, sometimes long after.
 
@@ -34527,7 +34531,7 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 95 witnesses in [`hymns.db`](#repo-hymns), 37 are counted as old.
+Of the 98 witnesses in [`hymns.db`](#repo-hymns), 37 are counted as old.
 
 | Group | Witnesses |
 |---|---|
@@ -34537,9 +34541,9 @@ Of the 95 witnesses in [`hymns.db`](#repo-hymns), 37 are counted as old.
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
-The other 58 witnesses are **not counted**: 35 modern lists, four Finnish church handbooks, two
+The other 61 witnesses are **not counted**: 35 modern lists, four Finnish church handbooks, two
 Slovak lists, a Czech hymnal, a Hungarian gradual, a Danish hymnal, an Icelandic book of verse and
-thirteen Anglican lists. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
+sixteen Anglican lists. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
 The modern witnesses are:
 
 - Krusemark's own series: Years A, B and C, and, on the days the three-year series does not
@@ -34589,7 +34593,7 @@ where the translation is certain or probable, and the rest by their own titles
 (`HYMN_GUIDE.md`). This table, of the German orders and hymnals, leaves them out.
 [§8.A.4](#s8-a-4) notes what they would change.
 
-The thirteen Anglican lists, Wither's songs for the feasts, saints' days, Rogation and the Ember weeks
+The sixteen Anglican lists, Wither's songs for the feasts, saints' days, Rogation and the Ember weeks
 (1623), Ken's poems for the
 Sundays and holy days (1721), Woodd's hymns for the
 Sundays and holy days (1821; first printed 1794), Heber's hymns for the
@@ -34599,9 +34603,10 @@ Hymns* (1834), Stretton's *Church Hymns* (London, 1850), the calendar of hymns o
 Year* (1864),
 *The New Mitre Hymnal* (1875), the hymns that *Common Praise* (1893) finds appropriate for each Sunday,
 the hymns that *The English Hymnal* (1906) sets before the Gospel, the morning hymns before the sermon
-of Walter Lowrie's table in *The Living Church Annual* (1917) and the Sequence hymns of Winfred
-Douglas's notes in *The Living Church* (1921–22),
-are in `hymns.db` for comparison only. They are not Lutheran, and the table counts
+of Walter Lowrie's table in *The Living Church Annual* (1917), the Sequence hymns of Winfred
+Douglas's notes in *The Living Church* (1921–22), those of the Liturgical Index of *The Hymnal 1940* and
+of the table of the *Book of Common Praise* (1938), and the Gospel hymns of *Songs of Praise* (1931), are in
+`hymns.db` for comparison only. They are not Lutheran, and the table counts
 none of them, whatever its date.
 
 Some of the old witnesses reach `hymns.db` through modern compilations. Carpzov, Bach and the

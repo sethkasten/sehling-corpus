@@ -61,7 +61,9 @@ Usage: python3 write_back.py [--add CODE] [--arrange] [--merge-kelg N,N,...]
      nothing matched it, not even a link left for review; TL numbers sharing
      a title share a row: '202, 203', and so do a Hymnary.org hymnal's numbers
      sharing an English first line: WS69's parts of one hymn, '718a, 718b', or
-     SBH's text printed with two tunes, '20a, 20b'). A Hymnary.org hymn's row
+     SBH's text printed with two tunes, '20a, 20b'; so do several hymnals'
+     hymns that are new to the master index together and share one: the
+     doxologies of HCSS's and TBW07's doxology sections). A Hymnary.org hymn's row
      is titled with its English first line (an SSB hymn's with its
      Danish-Norwegian one, with its original, where known, in Original Title);
    - with --merge-kelg, merges each listed KELG hymn's own row (titled in
@@ -145,7 +147,7 @@ ALT_WIDTH = 34  # the 'Alternative English Title N' columns
 # WS'69, LW, HS'98 and LSB, with LH; the Norwegian Synod's Danish-Norwegian SSB'70
 # and SSB'03, then TLHy, the English hymnary it shared with two other Norwegian
 # synods (1913), and the ELS's ELH; the Wisconsin Synod's WELS'12 (its German
-# hymnal), CW'93, CWS, CW'21 and CW'21's psalter CWP; the CLC's WS'00; TL; the
+# hymnal), BOH (its first English hymnal, 1920), CW'93, CWS, CW'21 and CW'21's psalter CWP; the CLC's WS'00; TL; the
 # AFLC's AH; RCH, the ReClaim Hymnal (ReClaim Resources, 2006; now Sola
 # Publishing's); the hymnals of the bodies that became the LCA, with the Augustana
 # Synod's HCSS (1899) before CSB, and of those that became the ALC; and the ELCA's
@@ -156,7 +158,7 @@ COLUMN_COLOURS = (  # (fill, the columns that have it)
     (("theme", "6", "0.39997558519241921"),  # Accent 3 (green), lighter 40%
      ("SSB'70#", "SSB'03#", "TLHy#", "ELH#")),
     (("theme", "7", "0.39997558519241921"),  # Accent 4 (purple), lighter 40%
-     ("WELS'12#", "CW'93#", "CWS#", "CW'21#", "CWP#")),
+     ("WELS'12#", "BOH#", "CW'93#", "CWS#", "CW'21#", "CWP#")),
     (("theme", "8", "0.59999389629810485"), ("WS'00#",)),  # Accent 5 (aqua), lighter 60%
     (("theme", "5", "0.39997558519241921"), ("TL#",)),  # Accent 2 (red), lighter 40%
     (("theme", "4", "0.59999389629810485"), ("AH#",)),  # Accent 1 (blue), lighter 60%
@@ -548,6 +550,9 @@ def plan(con, layout, merge_kelg=()):
     # '[Let the heavens rejoice]'): psalms open alike, and so do a psalm and a
     # metrical version of it. A row's title then says which: 'Sing to the LORD a
     # new song (Psalm 96)', 'God is our refuge and strength (EIN FESTE BURG)'.
+    # Hymnals whose hymns new to the master index share a title share the row,
+    # titled as the first of them has it.
+    made = {}  # a new row's title (match_key) -> the row
     for code in HYMNARY_CSVS:
         if code not in COL:
             continue
@@ -577,7 +582,12 @@ def plan(con, layout, merge_kelg=()):
             which += [tune] if tune and len(kinds[psalm, key]) > 1 else []
             if which:
                 title = f"{title} ({', '.join(which)})"
-            new_rows.append(new_row(title, code, numbers, hymnary_originals.get(code, {})))
+            row = new_row(title, code, numbers, hymnary_originals.get(code, {}))
+            same = made.setdefault(match_key(title), row)
+            if same is row:
+                new_rows.append(row)
+            else:
+                same.update((col, value) for col, value in row.items() if col not in same)
 
     # English translations of KELG hymns WH lacks, on their rows.
     other_done = {h for (h,) in con.execute("SELECT id FROM hymns WHERE other_english_title IS NOT NULL")}

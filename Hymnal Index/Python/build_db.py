@@ -50,11 +50,19 @@ Sources
   hcss_index.csv                         the Augustana Synod's Hymnal for Churches and Sunday-schools
                                          (1899): number, first line, translator, the index page and
                                          the hymn's page, transcribed from the book's own index
-                                         (HCSS.pdf pp. 410-420) and checked against its hymns
+                                         (HCSS.pdf pp. 410-420) and checked against its hymns; then
+                                         its 24 doxologies, numbered apart (D1-D24, pp. 404-409),
+                                         from the page images, each with its metre in the note
   rch_index.csv                          the ReClaim Hymnal for Church and Home (2006): number,
                                          title or first line ('alternate' for a first line the index
                                          gives beside a title), from its index of hymn titles and
                                          first lines (ReClaimHymnal-ListofHymns.pdf)
+  boh_index.csv                          the Wisconsin Synod's first English hymnal, its Book of Hymns
+                                         (1920): number, first line, stanzas, the hymn's credit line,
+                                         the index page and the hymn's page, from the book's index of
+                                         first lines (pp. vii-xvii) checked against its hymns, and its
+                                         doxologies (11-27, which the index leaves out) from the
+                                         hymn pages, each with its metre in the note
   ssb70_originals.csv                    what each SSB70 hymn is (researched, laid out like
                                          tlhy_originals.csv): a Danish or Norwegian hymn, by its
                                          own first line, or a translation, by its original's
@@ -233,6 +241,10 @@ FOREIGN_HYMNALS = ("SSB70", "SSB03")
 # ReClaim Hymnal (2006), whose index gives a hymn's title and, in italics, a first line that differs.
 HYMNARY_CSVS["HCSS"] = HERE / "hcss_index.csv"
 HYMNARY_CSVS["RCH"] = HERE / "rch_index.csv"
+# The Wisconsin Synod's first English hymnal, its Book of Hymns (1920), from its own index of first lines
+# (the HathiTrust scan's text), each line checked against the hymn and taken from it where the index's is
+# cut short, and the one-stanza doxologies it numbers 11-27 from the hymn pages.
+HYMNARY_CSVS["BOH"] = HERE / "boh_index.csv"
 LINK_DECISIONS_CSV = HERE / "link_decisions.csv"  # human decisions on review items
 SAME_HYMN_CSV = HERE / "same_hymn_decisions.csv"  # which master-index rows are one hymn
 MASTER_CORRECTIONS_CSV = HERE / "master_corrections.csv"  # wrong numbers and titles in the master index
@@ -285,6 +297,7 @@ HYMNALS = {
     # from the books' own indexes
     "HCSS#": ("HCSS", "Hymnal for Churches and Sunday-schools of the Augustana Synod", 1899),
     "RCH#": ("RCH", "ReClaim Hymnal for Church and Home", 2006),
+    "BOH#": ("BOH", "Book of Hymns for the Evangelical Lutheran Joint Synod of Wisconsin and Other States", 1920),
 }
 
 # KELG 'Sheet 1' layout: each hymnal is a (number, title, verses) column triple.
@@ -331,6 +344,9 @@ ELHB_TITLE_FIXES = {
     324: "Nearer, my God, to Thee, through Word and Sacrament",
     572: "My soul doth magnify the Lord",
     585: "Thee, Eternal God most high",
+    # its doxologies that open as Bonar's hymn (268) does (see HYMNARY_FIXES)
+    592: "Glory be to God the Father (doxology)",
+    594: "Glory be to God the Father (doxology)",
 }
 
 # Typing errors in Hymnary.org's first lines, fixed in hymnary_index (so in the titles
@@ -445,6 +461,11 @@ HYMNARY_FIXES = {
     ("SSB70", "426"): ('Ingen Høiihed, ingen Ære', 'Ingen Høihed, ingen Ære'),
     ("SSB70", "445"): ('Gud har fra Evighed givet sin os til Herre', 'Gud har fra Evighed givet sin Søn os til Herre'),
     ("SSB70", "461"): ('Jeg længes i Jorden i en Ble', 'Jeg lægges i Jorden i en Ble'),
+    # Doxologies that open as a full hymn does (Bonar's 'Glory be to God the Father') are
+    # marked as such (DOXOLOGY_MARK), so that they keep a row of their own (BOH's and
+    # HCSS's are marked in their own tables, ELHB's in ELHB_TITLE_FIXES).
+    ("TBW07", "D23"): ('Glory be to God the Father', 'Glory be to God the Father (doxology)'),
+    ("THOS", "666"): ('Glory be to God the Father', 'Glory be to God the Father (doxology)'),
 }
 
 # Master-index column holding each row's German title(s): KELG's, or for a hymn of
@@ -771,16 +792,26 @@ CREATE TABLE links (
 );
 """
 
-NUMBER_RE = re.compile(r"^(\d+)([a-zA-Z]?)$")
+# A hymn number: 241, a lettered 157a (see link_number), or a doxology's D7: one of a book's
+# own doxology section, numbered apart (HCSS, TBW07, TBW67, TCSSH).
+NUMBER_RE = re.compile(r"^(D?\d+)([a-zA-Z]?)$")
+DOXOLOGY_ORDER = 100000  # number_order puts a book's doxologies (D1, D2, ...) after its hymns
+# A doxology that opens as a full hymn does is marked so after its first line (HYMNARY_FIXES).
+DOXOLOGY_MARK = " (doxology)"
+
+
+def number_value(text):
+    """'241' -> 241; a doxology's 'D7' stays 'D7'."""
+    return int(text) if text.isdigit() else text
 
 
 def parse_cell(raw):
     """Split a hymn-number cell into [(number, suffix, is_page)].
 
     Handles '123', '656-657', '982-982a', '649, 975', '361/362', '569 + 535',
-    '333\\n336', 'p. 7,17', 'p 198'. Ranges in these sheets only ever span two
-    adjacent numbers, so a range yields its two endpoints. A trailing '?'
-    (uncertain number) is dropped.
+    '333\\n336', 'p. 7,17', 'p 198', 'D7' (a doxology, see NUMBER_RE). Ranges in
+    these sheets only ever span two adjacent numbers, so a range yields its two
+    endpoints. A trailing '?' (uncertain number) is dropped.
     """
     text = raw.strip().rstrip("?").strip()
     is_page = bool(re.match(r"p\.?\s*\d", text, re.I))
@@ -792,7 +823,7 @@ def parse_cell(raw):
         m = NUMBER_RE.match(part)
         if not m:
             raise ValueError(f"unparseable hymn number {raw!r}")
-        out.append((int(m.group(1)), m.group(2), int(is_page)))
+        out.append((number_value(m.group(1)), m.group(2), int(is_page)))
     return out
 
 
@@ -803,17 +834,17 @@ def link_number(number, suffix=""):
 
 
 def parse_number(text):
-    """'241' -> 241, '157a' -> '157a'."""
+    """'241' -> 241, '157a' -> '157a', 'D7' -> 'D7'."""
     m = NUMBER_RE.match(text.strip())
     if not m:
         raise ValueError(f"unparseable hymn number {text!r}")
-    return link_number(int(m.group(1)), m.group(2))
+    return link_number(number_value(m.group(1)), m.group(2))
 
 
 def number_order(n):
-    """Sort key for link numbers, lettered or not."""
-    m = re.match(r"(\d+)(.*)", str(n))
-    return int(m.group(1)), m.group(2)
+    """Sort key for link numbers, lettered or not: a doxology's D7 after the hymns."""
+    m = re.match(r"(D?)(\d+)(.*)", str(n))
+    return int(m.group(2)) + (DOXOLOGY_ORDER if m.group(1) else 0), m.group(3)
 
 
 def cell_text(value):
@@ -1195,11 +1226,12 @@ def hymnary_parts(first_line, split=True):
     the other language. A comma gets its
     space ('Come,ye thankful people'), and a line loses a comma or colon at its
     end ('Onward, Christian soldiers,'). Not `split`, a parenthesis is part of the
-    line (LH's 'Upon the Lord's birthday bright (II)')."""
+    line (LH's 'Upon the Lord's birthday bright (II)'), as a doxology's mark always is
+    ('Glory be to God the Father (doxology)', DOXOLOGY_MARK)."""
     text = " ".join(re.sub(r"\[[^\]]*\]", " ", first_line).split())
     text = re.sub(r"\s+([,;:!?.])", r"\1", text)
     text = re.sub(r",(?=[^\W\d_])", ", ", text)
-    m = split and re.fullmatch(r"(.*?)\s*\(([^()]*)\)?\s*", text)
+    m = split and not text.endswith(DOXOLOGY_MARK) and re.fullmatch(r"(.*?)\s*\(([^()]*)\)?\s*", text)
     if m and m.group(1):
         a, b = (re.sub(r"[,;:]+$", "", part.strip()) for part in m.groups())
         share_a, share_b = english_share(a), english_share(b)
@@ -1214,8 +1246,9 @@ def hymnary_parts(first_line, split=True):
 
 
 def load_hymnary(con):
-    """The Hymnary.org tables. Numbers outside the book's numbering are left out: the
-    doxologies of a book's own doxology section (TBW07's D1-D28)."""
+    """The Hymnary.org tables. The doxologies of a book's own doxology section keep their
+    numbers (TBW07's D1-D28); other numbers outside the book's numbering are left out
+    (CSB's A34, ...)."""
     unused = dict(HYMNARY_FIXES)
     for code, path in HYMNARY_CSVS.items():
         for r in read_csv(path):

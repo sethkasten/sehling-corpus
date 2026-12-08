@@ -1,0 +1,91 @@
+seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_language,confidence,day,lexicon,index_ref,index_title,note
+1,Advent I,Praise (Sequence),60,780,1592,Lo! he comes with clouds descending,,,,certain,Advent 1,,LSB 336,Lo! He Comes with Clouds Descending,tune HELMSLEY
+2,Advent II,Praise (Sequence),61,780,1592,Jesus came - the heavens adoring,,,,certain,Advent 2,,LSB 353,"Jesus Came, the Heavens Adoring",tune ST. THOMAS (TANTUM ERGO)
+3,Advent III,Praise (Sequence),392,780,1592,"Rejoice, the Lord is King",,,,certain,Advent 3,,ELH 376,"Rejoice, the Lord Is King",tune GOPSAL
+4,Advent III,Praise (Sequence),396,780,1592,Hail to the Lord's Anointed,,,,certain,Advent 3,,LSB 398,Hail to the Lord's Anointed,tune CRÜGER; the second number in the cell
+5,Ember Days,Praise (Sequence),397,780,1592,Alleluia! sing to Jesus!,,,,certain,Ember weeks,,LSB 821,Alleluia! Sing to Jesus,tune HYFRYDOL; the Ember Days of Advent
+6,Advent IV,Praise (Sequence),280,780,1592,"Hark, creation's Alleluia",,,,,Advent 4,,,,tune AUSTRIA
+7,Advent IV,Praise (Sequence),359,780,1592,"Come, ye faithful, raise the anthem",,,,,Advent 4,,,,"tune UNSER HERRSCHER (NEANDER); the second number in the cell; not 'Come, ye faithful, raise the strain' (LSB 487)"
+8,Christmas Eve,Praise (Sequence),79,780,1592,Of the Father's love begotten,,,,certain,Christmas Eve,Corde natus ex parentis,LSB 384,Of the Father's Love Begotten,tune DIVINUM MYSTERIUM (CORDE NATUS)
+9,Christmas,Praise (Sequence),79,780,1592,Of the Father's love begotten,,,,certain,Christmas,Corde natus ex parentis,LSB 384,Of the Father's Love Begotten,tune DIVINUM MYSTERIUM (CORDE NATUS)
+10,Christmas,Praise (Sequence),76,780,1592,While shepherds watched their flocks by night,,,,certain,Christmas,,TLH 109,While Shepherds Watched Their Flocks by Night,tune WINCHESTER OLD; the second number in the cell
+11,St. Stephen,Praise (Sequence),218,780,1592,Hark! The sound of holy voices,,,,certain,St Stephen (26 Dec),,TLH 471,Hark! the Sound of Holy Voices,tune DEERHURST
+12,St. John,Praise (Sequence),185,780,1592,"From all thy saints in warfare, for all thy saints at rest",,,,certain,St John the Evangelist (27 Dec),,LSB 517,By All Your Saints in Warfare,tune MUNICH (BREMEN)
+13,Innocents,Praise (Sequence),79,780,1592,Of the Father's love begotten,,,,certain,Holy Innocents (28 Dec),Corde natus ex parentis,LSB 384,Of the Father's Love Begotten,tune DIVINUM MYSTERIUM (CORDE NATUS)
+14,Sunday after Christmas,Praise (Sequence),750,780,1592,The first Nowell the angel did say,,,,certain,Sunday after Christmas,,SBH 40,The First Noel the Angel Did Say,tune THE FIRST NOWELL
+15,New Year or Sunday after,Praise (Sequence),384,780,1592,Praise to the Holiest in the height,,,,certain,Sunday after New Year,,SBH 411,Praise to the Holiest in the Height,"tune RICHMOND; the New Year, kept on the day or the Sunday after; the Circumcision has its own row"
+16,Circumcision,Praise (Sequence),492,781,1593,To the Name of our salvation,,,,certain,New Year (Circumcision),,TLH 116,To the Name of Our Salvation,tune ORIEL
+17,Epiphany,Praise (Sequence),352,781,1593,From all that dwell below the skies,,,,certain,Epiphany,,LSB 816,From All That Dwell Below the Skies,tune LASST UNS ERFREUEN (COLOGNE)
+18,First Sunday after Epiphany,Praise (Sequence),96,781,1593,Songs of thankfulness and praise,,,,certain,Epiphany 1,,LSB 394,Songs of Thankfulness and Praise,tune ST. EDMUND
+19,Second after Epiphany,Praise (Sequence),280,781,1593,"Hark, creation's Alleluia",,,,,Epiphany 2,,,,tune AUSTRIA
+20,Third after Epiphany,Praise (Sequence),396,781,1593,Hail to the Lord's Anointed,,,,certain,Epiphany 3,,LSB 398,Hail to the Lord's Anointed,tune CRÜGER
+21,Fourth after Epiphany,Praise (Sequence),359,781,1593,"Come, ye faithful, raise the anthem",,,,,Epiphany 4,,,,"tune UNSER HERRSCHER (NEANDER); not 'Come, ye faithful, raise the strain' (LSB 487)"
+22,Fifth after Epiphany,Praise (Sequence),399,781,1593,All creatures of our God and King,,,,certain,Epiphany 5,,LW 436,All Creatures of Our God and King,tune LASST UNS ERFREUEN
+23,Sixth after Epiphany,Praise (Sequence),100,781,1593,"Alleluia, song of sweetness",,,,certain,Epiphany 6,,LSB 417,"Alleluia, Song of Gladness",tune ALLELUIA DULCE CARMEN (TANTUM ERGO)
+24,Septuagesima,Praise (Sequence),102,781,1593,Let us with a gladsome mind,,,,certain,Septuagesima,,SBH 405,Let Us with a Gladsome Mind,tune MONKLAND
+25,Sexagesima,Praise (Sequence),384,781,1593,Praise to the Holiest in the height,,,,certain,Sexagesima,,SBH 411,Praise to the Holiest in the Height,tune RICHMOND
+26,Quinquagesima,Praise (Sequence),402,781,1593,How shall I sing that Majesty,,,,certain,Quinquagesima (Estomihi),,ACS 1095,How Shall I Sing That Majesty,tune OLD 137TH
+27,Ash Wednesday,Praise (Sequence),596,781,1593,My song is love unknown,,,,certain,Ash Wednesday,,LSB 430,My Song Is Love Unknown,tune LOVE UNKNOWN
+28,Lent I,Praise (Sequence),401,781,1593,"Immortal, invisible, God only wise",,,,certain,Lent 1 (Invocavit),,LSB 802,"Immortal, Invisible, God Only Wise",tune ST. DENIO (JOANNA)
+29,Ember Days,Praise (Sequence),373,782,1594,Ye servants of God,,,,certain,Ember weeks,,SBH 446,"You Servants of God, Your Master Proclaim",tune ST. IGNATIUS; the Ember Days of Lent
+30,Lent II,Praise (Sequence),594,782,1594,We sing the praise of him who died,,,,certain,Lent 2 (Reminiscere),,LSB 429,We Sing the Praise of Him Who Died,tune BRESLAU
+31,Lent III,Praise (Sequence),383,782,1594,Who is this so weak and helpless,,,,,Lent 3 (Oculi),,,,tune EBENEZER (TON-Y-BOTEL)
+32,Lent IV,Praise (Sequence),145,782,1594,At the Cross her station keeping,,,,certain,Lent 4 (Laetare),,SBH 84,"At the Cross, Her Station Keeping",tune STABAT MATER
+33,Lent IV: Mothering Sunday,Praise (Sequence),393,782,1594,"Praise to the Lord, the Almighty, the King of creation",,,,certain,Lent 4 (Laetare),,LSB 790,"Praise to the Lord, the Almighty","tune LOBE DEN HERREN (HAST DU DENN, JESU); on the line of ""Mothering Sunday"""
+34,Lent V: Passion Sunday,Praise (Sequence),588,782,1594,In the Cross of Christ I glory,,,,certain,Lent 5 (Judica),,LSB 427,In the Cross of Christ I Glory,tune CROSS OF JESUS
+35,Lent VI: Palm Sunday,Praise (Sequence),492,782,1594,To the Name of our salvation,,,,certain,Palm Sunday,,TLH 116,To the Name of Our Salvation,tune ORIEL
+36,Holy Week,Praise (Sequence),138,782,1594,Glory be to Jesus,,,,certain,Holy Week,,LSB 433,Glory Be to Jesus,tune CASWALL (BEMERTON)
+37,Maundy Thursday,Praise (Sequence),225,782,1594,Twas on that night when doomed to know,,,,,Maundy Thursday,,,,tune ROCKINGHAM
+38,Good Friday,Praise (Sequence),145,782,1594,At the Cross her station keeping,,,,certain,Good Friday,,SBH 84,"At the Cross, Her Station Keeping",tune STABAT MATER
+39,Good Friday,Praise (Sequence),133,782,1594,In the Lord's atoning grief,,,,,Good Friday,,,,tune REDHEAD NO. 47.; the second number in the cell
+40,Holy Saturday,Praise (Sequence),613,782,1594,O what their joy and their glory be,,,,certain,Holy Saturday,,LSB 675,"Oh, What Their Joy",tune REGNATOR ORBIS (O QUANTA QUALIA)
+41,Easter Day,Praise (Sequence),163,783,1595,"The strife is o'er, the battle done",,,,certain,Easter,,LSB 464,"The Strife Is O'er, the Battle Done",tune VICTORY
+42,First Sunday after Easter,Praise (Sequence),162,783,1595,"O sons and daughters, let us sing!",,,,certain,Easter 1 (Quasimodogeniti),O filii et filiae,LSB 470,O Sons and Daughters of the King,tune O FILII ET FILIAE
+43,Second Sunday after Easter,Praise (Sequence),398,783,1595,Ye watchers and ye holy ones,,,,certain,Easter 2 (Misericordias Domini),,LSB 670,Ye Watchers and Ye Holy Ones,tune LASST UNS ERFREUEN
+44,Third Sunday after Easter,Praise (Sequence),155,783,1595,Christ the Lord is risen again,,,,certain,Easter 3 (Jubilate),,TLH 190,Christ the Lord Is Risen Again,"tune WÜRTEMBURG; Weisse's Christus ist erstanden in Winkworth's version (tune WÜRTEMBURG), not Grundtvig's (RCH 153)"
+45,Fourth Sunday after Easter,Praise (Sequence),606,783,1595,Jesus lives! thy terrors now,,,,certain,Easter 4 (Cantate),,TLHy 331,Jesus Lives! Thy Terrors Now,tune CHRISTUS IST ERSTANDEN
+46,Fifth Sunday after Easter,Praise (Sequence),399,783,1595,All creatures of our God and King,,,,certain,Easter 5 (Rogate),,LW 436,All Creatures of Our God and King,tune LASST UNS ERFREUEN
+47,Rogation Days,Praise (Sequence),372,783,1595,O Praise ye the Lord!,,,,,Rogation days,,,,"tune LAUDATE DOMINUM; the index's two hymns of this opening (CHL 8, CHL 523) are other psalms"
+48,Ascension Day,Praise (Sequence),174,783,1595,Hail the day that sees him rise,,,,certain,Ascension,,TLH 213,Hail the Day That Sees Him Rise,tune ASCENSION
+49,First Sunday after Ascension,Praise (Sequence),235,783,1595,"Lord, enthroned in heavenly splendour",,,,certain,Sunday after Ascension (Exaudi),,LSB 534,"Lord, Enthroned in Heavenly Splendor",tune ST. OSMUND
+50,Whitsunday,Praise (Sequence),481,783,1595,"Come, thou Holy Spirit, come",,Veni sancte Spiritus,Latin,certain,Pentecost,Veni sancte Spiritus,,,tune VENI SANCTE SPIRITUS
+51,Ember Days,Praise (Sequence),481,783,1595,"Come, thou Holy Spirit, come",,Veni sancte Spiritus,Latin,certain,Ember weeks,Veni sancte Spiritus,,,tune VENI SANCTE SPIRITUS; the Ember Days of Whitsuntide
+52,Trinity Sunday,Praise (Sequence),468,783,1595,God reveals his presence,,,,certain,Trinity Sunday,,LSB 907,God Himself Is Present,"tune ARNSBERG; Tersteegen's Gott ist gegenwärtig in another translation, the row of LSB 907"
+53,Trinity Sunday,Praise (Sequence),393,783,1595,"Praise to the Lord, the Almighty, the King of creation",,,,certain,Trinity Sunday,,LSB 790,"Praise to the Lord, the Almighty","tune LOBE DEN HERREN (HAST DU DENN, JESU); the second number in the cell"
+54,First Sunday after Trinity,Praise (Sequence),351,783,1595,Before Jehovah's awful throne,,,,certain,Trinity 1,,TLH 13,Before Jehovah's Awefull Throne,tune OLD HUNDREDTH
+55,Second Sunday after Trinity,Praise (Sequence),358,784,1596,Christ is our Corner-stone,,,,certain,Trinity 2,,LSB 912,Christ Is Our Cornerstone,tune GOPSAL
+56,Third,Praise (Sequence),365,784,1596,"Saviour, blessed Saviour",,,,certain,Trinity 3,,SBH 425,"Saviour, Blessèd Saviour",tune PRINCETHORPE
+57,Fourth,Praise (Sequence),370,784,1596,"My God, how wonderful thou art",,,,certain,Trinity 4,,TLHy 64,My God! How Wonderful Thou Art,tune WESTMINSTER
+58,Fifth,Praise (Sequence),374,784,1596,Ye boundless realms of joy,,,,,Trinity 5,,,,tune CROFT'S 136TH
+59,Sixth,Praise (Sequence),375,784,1596,Ye holy angels bright,,,,certain,Trinity 6,,SBH 409,Ye Holy Angels Bright,tune DARWALL
+60,Seventh,Praise (Sequence),381,784,1596,"When all thy mercies, O my God",,,,certain,Trinity 7,,TLH 31,"When All Thy Mercies, O My God",tune NEWBURY
+61,Eighth,Praise (Sequence),389,784,1596,"Look, ye saints! the sight is glorious!",,,,certain,Trinity 8,,LSB 495,"Look, Ye Saints, the Sight Is Glorious",tune TRIUMPH
+62,Ninth,Praise (Sequence),394,784,1596,"Angel-voices, ever singing",,,,certain,Trinity 9,,SBH 240,Angel Voices Ever Singing,tune ANGEL VOICES
+63,Tenth,Praise (Sequence),325,784,1596,"Lord of the lands, beneath thy bending skies",,,,,Trinity 10,,,,tune O CANADA
+64,Eleventh,Praise (Sequence),524,784,1596,"Father, again in Jesus' Name we meet",,,,certain,Trinity 11,,AH 228,"Father, Again in Jesus' Name We Meet",tune ALL SOULS
+65,Twelfth,Praise (Sequence),523,784,1596,"Jesus, thy Blood and righteousness",,,,certain,Trinity 12,,LSB 563,"Jesus, Thy Blood and Righteousness",tune WALTON
+66,Thirteenth,Praise (Sequence),427,785,1597,He who would valiant be,,,,certain,Trinity 13,,LW 383,All Who Would Valiant Be,tune MONKS GATE
+67,Fourteenth,Praise (Sequence),403,785,1597,"Joyful, joyful, we adore thee",,,,certain,Trinity 14,,LSB 803,Joyful Joyful We Adore Thee,tune HYMN TO JOY
+68,Fifteenth,Praise (Sequence),398,785,1597,Ye watchers and ye holy ones,,,,certain,Trinity 15,,LSB 670,Ye Watchers and Ye Holy Ones,tune LASST UNS ERFREUEN
+69,Sixteenth,Praise (Sequence),721,785,1597,Each little flower that opens,,,,certain,Trinity 16,,AH 373,Each Little Flower That Opens,tune ROYAL OAK
+70,Seventeenth,Praise (Sequence),428,785,1597,"Lead on, O King Eternal",,,,certain,Trinity 17,,SBH 550,"Lead on, O King Eternal",tune LANCASHIRE
+71,Eighteenth,Praise (Sequence),462,785,1597,How beauteous are their feet,,,,certain,Trinity 18,,TLH 487,How Beauteous Are Their Feet,tune CAMBERWELL (CAMBRIDGE)
+72,Nineteenth,Praise (Sequence),401,785,1597,"Immortal, invisible, God only wise",,,,certain,Trinity 19,,LSB 802,"Immortal, Invisible, God Only Wise",tune ST. DENIO (JOANNA)
+73,Twentieth,Praise (Sequence),412,785,1597,"Onward, Christian soldiers",,,,certain,Trinity 20,,LSB 662,"Onward, Christian Soldiers",tune ST. GERTRUDE
+74,Twenty-first,Praise (Sequence),307,785,1597,"Come, ye thankful people, come",,,,certain,Trinity 21,,LSB 892,"Come, Ye Thankful People, Come",tune ST. GEORGE
+75,Twenty-second,Praise (Sequence),308,785,1597,We plough the fields and scatter,,,,certain,Trinity 22,,SBH 364,We Plow the Fields and Scatter,tune WIR PFLÜGEN
+76,Twenty-third,Praise (Sequence),563,785,1597,The Church's one foundation,,,,certain,Trinity 23,,LSB 644,The Church's One Foundation,tune LLANFYLLIN
+77,Twenty-fourth,Praise (Sequence),380,785,1597,"Hail, thou once despised Jesus",,,,certain,Trinity 24,,LSB 531,"Hail, Thou Once Despised Jesus",tune HOPE
+78,Sunday next before Advent,Praise (Sequence),384,785,1597,Praise to the Holiest in the height,,,,certain,Trinity 27,,SBH 411,Praise to the Holiest in the Height,tune RICHMOND
+79,St. Andrew,Praise (Sequence),209,785,1597,For all the saints who from their labours rest,,,,certain,St Andrew (30 Nov),,LSB 677,For All the Saints,tune SINE NOMINE
+80,Purification of B.V.M.,Praise (Sequence),79,785,1597,Of the Father's love begotten,,,,certain,Purification of Mary (2 Feb),Corde natus ex parentis,LSB 384,Of the Father's Love Begotten,tune DIVINUM MYSTERIUM (CORDE NATUS)
+81,Blessed Virgin Mary,Praise (Sequence),398,786,1598,Ye watchers and ye holy ones,,,,certain,Feasts of the Virgin Mary,,LSB 670,Ye Watchers and Ye Holy Ones,tune LASST UNS ERFREUEN
+82,Apostles or Evangelists,Praise (Sequence),218,786,1598,Hark! The sound of holy voices,,,,certain,Common of Apostles,,TLH 471,Hark! the Sound of Holy Voices,tune DEERHURST; for the Apostles or the Evangelists
+83,St. John the Baptist,Praise (Sequence),60,786,1598,Lo! he comes with clouds descending,,,,certain,St John the Baptist (24 June),,LSB 336,Lo! He Comes with Clouds Descending,tune HELMSLEY
+84,Transfiguration,Praise (Sequence),61,786,1598,Jesus came - the heavens adoring,,,,certain,Transfiguration,,LSB 353,"Jesus Came, the Heavens Adoring",tune ST. THOMAS (TANTUM ERGO)
+85,Embertide in September,Praise (Sequence),353,786,1598,"Praise, my soul, the King of heaven",,,,certain,Ember weeks,,LSB 793,"Praise, My Soul, the King of Heaven","tune PRAISE, MY SOUL"
+86,Michaelmas,Praise (Sequence),398,786,1598,Ye watchers and ye holy ones,,,,certain,St Michael (29 Sept),,LSB 670,Ye Watchers and Ye Holy Ones,tune LASST UNS ERFREUEN
+87,All Saints,Praise (Sequence),209,786,1598,For all the saints who from their labours rest,,,,certain,All Saints (1 Nov),,LSB 677,For All the Saints,tune SINE NOMINE
+88,All Saints,Praise (Sequence),398,786,1598,Ye watchers and ye holy ones,,,,certain,All Saints (1 Nov),,LSB 670,Ye Watchers and Ye Holy Ones,tune LASST UNS ERFREUEN; the second number in the cell
+89,Memorials or Remembrance Day,Praise (Sequence),70,786,1598,Day of wrath! O day of mourning!,,,,certain,Remembrance Day (11 Nov),,TLH 607,"Day of Wrath, Oh, Day of Mourning",tune DIES IRAE; for memorial services or Remembrance Day
+90,Dedication,Praise (Sequence),398,786,1598,Ye watchers and ye holy ones,,,,certain,Church Dedication,,LSB 670,Ye Watchers and Ye Holy Ones,tune LASST UNS ERFREUEN

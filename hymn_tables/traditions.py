@@ -25,6 +25,9 @@ NOT_LUTHERAN = {
     'Lowrie, A Yearly Table of Hymns (1917)': 'Anglican',
     'Ken, Hymns for all the Festivals of the Year (1721)': 'Anglican',
     'Woodd, Select Psalms and Hymns, according to the Sundays and Holidays (1821)': 'Anglican',
+    'The Hymnal 1940 (Episcopal Church)': 'Anglican',
+    'Book of Common Praise (1938)': 'Anglican',
+    'Songs of Praise (1931)': 'Anglican',
     'Wither, The Hymnes and Songs of the Church (1623)': 'Anglican',
 }
 
