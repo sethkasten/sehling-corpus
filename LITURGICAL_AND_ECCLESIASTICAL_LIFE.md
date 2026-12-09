@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 11,543 prescriptions from 99 witnesses, in two layers that must be kept apart.
+The database holds 12,158 prescriptions from 100 witnesses, in two layers that must be kept apart.
 Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged s
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 10,716 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 11,331 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1786,6 +1786,10 @@ Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged s
     Heczko's *Kancjonał* (Cieszyn, 1865; sixteenth edition, [1914?]), the hymnal of the Polish
     Lutherans of Cieszyn Silesia, chooses in its table, in Polish, named by the hymn they translate
     where the book's note and the text show it;
+  - the hymns that the *Kancyonał* of the Polish Lutherans of Prussian Silesia (Brzeg, 1880), in
+    Robert Fiedler's revision, names in its register for the Gospel and the Epistle of each Sunday
+    and feast, in Polish, named by the German hymn that its register of hymns translated from the
+    German gives for them, where that can be told;
   - the hymns of the day that the Gospel book of the Evangelical Lutheran Church of Finland,
     *Evankeliumikirja* (1999; revised edition, 2021), recommends for each Sunday and holy day, in
     Finnish, named by the hymn they translate as the church's own account of each hymn gives it;
@@ -34537,7 +34541,7 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 99 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
+Of the 100 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
 
 | Group | Witnesses |
 |---|---|
@@ -34547,7 +34551,7 @@ Of the 99 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
-The other 61 witnesses are **not counted**: 35 modern lists, four Finnish church handbooks, two
+The other 62 witnesses are **not counted**: 36 modern lists, four Finnish church handbooks, two
 Slovak lists, a Czech hymnal, a Hungarian gradual, a Danish hymnal, an Icelandic book of verse and
 sixteen Anglican lists. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
 The modern witnesses are:
@@ -34574,7 +34578,8 @@ The modern witnesses are:
 - Landstad's *Kirkesalmebog* (1869–70; Minneapolis printing, 1903), the hymns it prints for the High
   Mass of each Sunday and holy day of the Norwegian church year;
 - Heczko's *Kancjonał* (Cieszyn, 1865; sixteenth edition, [1914?]), whose table gives five hymns for
-  the Gospel and five for the Epistle of each Sunday and holy day, in Polish;
+  the Gospel and five for the Epistle of each Sunday and holy day, in Polish, and Fiedler's *Kancyonał*
+  (Brzeg, 1880), whose register names hymns for the Gospel and the Epistle of each Sunday and feast;
 - the Finnish *Evankeliumikirja* (1999; revised edition, 2021), the hymns of the day it recommends
   for each Sunday and holy day;
 - *The Lutheran Hymnary* (Minneapolis, 1913), the hymns it gathers under each Sunday and holy day of

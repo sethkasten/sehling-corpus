@@ -1,0 +1,616 @@
+seq,day_printed,day,reading,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,1. N. Adw.,Advent 1,Epistle,,679,811,"Ocućcie się, wszyscy ludzie","Awake, all people",,,,,,,,
+2,1. N. Adw.,Advent 1,Epistle,,579,811,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+3,2. N. Adw.,Advent 2,Gospel,,81,811,Wesoło śpiewajmy,Let us sing joyfully,"Menschenkind, merk eben",German,probable,"Menschenkind, merk eben",,,,as the register of German hymns gives it; Heczko's Kancjonał has the hymn from the Czech
+4,2. N. Adw.,Advent 2,Gospel,,445,811,Świecka cześć i majętność,Worldly honour and wealth,Weltlich Ehr und zeitlich Gut,German,certain,Weltlich Ehr und zeitlich Gut,,,,
+5,2. N. Adw.,Advent 2,Epistle,,387,811,Jako rzecz piękna,How fair a thing,,,,,,,,Psalm 133
+6,2. N. Adw.,Advent 2,Epistle,,249,811,Prośmy już Ducha Świętego,Let us now pray the Holy Spirit,Nun bitten wir den Heiligen Geist,German,certain,Nun bitten wir den Heiligen Geist,,,,
+7,3. N. Adw.,Advent 3,Gospel,,430,812,"Chryste, Synu kochany","Christ, beloved Son","Herr Christ, der einig Gotts Sohn",German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+8,3. N. Adw.,Advent 3,Gospel,,343,812,"Ach, Boże, toć w tej niskości","Ah God, in this lowliness","Ach Gott, wie manches Herzeleid",German,probable,,KELG 352,"O God, My Days Are Dark Indeed",,
+9,3. N. Adw.,Advent 3,Gospel,,4,812,Dziękujęć Królu mocny,"I thank you, mighty King","Ich dank dir, lieber Herre",German,probable,"Ich danke dir, lieber Herre",,,,stanza 6
+10,3. N. Adw.,Advent 3,Gospel,,284,812,"Rządź nas słowem twojem, Panie","Rule us by your word, Lord",,,,,,,,
+11,3. N. Adw.,Advent 3,Gospel,,252,812,"Przyjdź Duchu święty, napełń nas","Come, Holy Spirit, fill us","Komm, Heiliger Geist, Herre Gott",German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+12,3. N. Adw.,Advent 3,Epistle,,645,812,"W tobie, ufam, o moj Panie","In you I trust, O my Lord","In dich hab ich gehoffet, Herr",German,certain,"In dich hab ich gehoffet, Herr",,,,
+13,3. N. Adw.,Advent 3,Epistle,,404,812,W mocy w mądrości znacznego,"Great in might, in wisdom",,,,,,,,
+14,4. N. Adw.,Advent 4,Gospel,,439,812,"Ktoż Panie, w przybytkach","Who, Lord, in [your] dwellings","Herr, wer wird in der Hütten dein",German,probable,,,,,Psalm 15
+15,4. N. Adw.,Advent 4,Gospel,,368,812,"Zawitaj, wieczna jasności","Welcome, eternal brightness",,,,,,,,
+16,4. N. Adw.,Advent 4,Epistle,,349,812,Jezu duszy mej radości,"Jesus, joy of my soul","Jesu, meiner Seelen Wonne",German,certain,,,,,
+17,4. N. Adw.,Advent 4,Epistle,,345,812,"Bóg Ojciec, z szczerej miłości","God the Father, of pure love",,,certain,,,,Bóg Ojciec z szczerej miłości,
+18,4. N. Adw.,Advent 4,Epistle,,344,812,"Ach, Boże, toć w tej niskości","Ah God, in this lowliness","Ach Gott, wie manches Herzeleid",German,probable,,KELG 352,"O God, My Days Are Dark Indeed",,stanzas 14 ff.
+19,4. N. Adw.,Advent 4,Epistle,,437,812,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+20,Na Święto Narodz. J. C.,Christmas,Gospel and Epistle,,254,812,"Tak Pan Bóg świat umiłował, że",The Lord God so loved the world that,,,probable,,,,Tak Pan Bóg świat umiłował,
+21,Na II. Św.,"Christmas (Second Day, 26 Dec)",Gospel,,402,813,Winnicę z łaski swojej,"[His] vineyard, of his grace",,,,,,,,"on the other Gospel, Matt. 23:34-39 (St Stephen)"
+22,Na II. Św.,"Christmas (Second Day, 26 Dec)",Gospel,,388,813,Kto tu chce Bogu służyć,Whoever here would serve God,,,,,,,,"on the other Gospel, Matt. 23:34-39 (St Stephen)"
+23,Na II. Św.,"Christmas (Second Day, 26 Dec)",Gospel,,401,813,Pasterzu twych zborow wierny,Faithful Shepherd of your flocks,Treuer Hirte deiner Herde,German,certain,,WELS12 234,Treuer Hirte Deiner Herde,,"on the other Gospel, Matt. 23:34-39 (St Stephen)"
+24,Na II. Św.,"Christmas (Second Day, 26 Dec)",Epistle,,440,813,Nie chcę temu nigdy szkodzić,I will never seek to harm him,Nicht will ich dem zu schaden suchen,German,certain,,,,,"on the Epistle of St Stephen, Acts 6-7"
+25,Na II. Św.,"Christmas (Second Day, 26 Dec)",Epistle,,615,813,Wszystkich co nie odpuszczają,All who do not forgive,"Allen, welche nicht vergeben",German,certain,,,,,"on the Epistle of St Stephen, Acts 6-7"
+26,Na II. Św.,"Christmas (Second Day, 26 Dec)",Epistle,,467,813,Kiedy z tąd mam odstąpić,When I must depart from here,Wenn ich einmal soll scheiden,German,probable,,,,,"on the Epistle of St Stephen, Acts 6-7"
+27,Na III Św.,"Christmas (Third Day, 27 Dec)",Epistle,,75,813,Otoś nam życzliwy,"Behold, you are gracious to us",,,,,,,,
+28,Na III Św.,"Christmas (Third Day, 27 Dec)",Epistle,,198,813,Ojciec niebieski dał swego Syna,The heavenly Father gave his Son,,,,,,,,stanza 19; Lamentacya 2 (no. 165)
+29,Na III Św.,"Christmas (Third Day, 27 Dec)",Epistle,,368,813,"Zawitaj, wieczna jasności","Welcome, eternal brightness",,,,,,,,
+30,Niedz. po Ś. Narodz.,Sunday after Christmas,Gospel,,144,813,Panie przedwiecznej czci,Lord of honour before all ages,,,,,,,,
+31,Niedz. po Ś. Narodz.,Sunday after Christmas,Epistle,,75,813,Otoś nam życzliwy,"Behold, you are gracious to us",,,,,,,,
+32,Niedz. po Ś. Narodz.,Sunday after Christmas,Epistle,,72,813,Moc Boża dziwna,God's wondrous might,,,,,,,,
+33,Niedz. po Ś. Narodz.,Sunday after Christmas,Epistle,,91,813,Boskim i Pannyś Synem,You are the Son of God and of the Virgin,Gottes und Marien Sohn,German,certain,,WELS12 143,Gottes Und Marien Sohn,,
+34,Niedz. po Ś. Narodz.,Sunday after Christmas,Epistle,,130,813,Pomożcie mi wysławiać,Help me to extol,Helft mir Gottes Güte preisen,German,certain,Helft mir Gotts Güte preisen,,,,
+35,Na nowy Rok.,New Year (Circumcision),Epistle,,583,813,"We wszem nas wspomagaj, Panie","Help us in all things, Lord","Hilf uns, Herr, in allen Dingen",German,certain,,WELS12 52,"Help Us, Lord, in Each Endeavor",,
+36,Niedz. po N. Roku.,Sunday after New Year,Gospel,,141,813,O Bogu przyjemne kwiatki,O flowers pleasing to God,,,,,,,,
+37,Niedz. po N. Roku.,Sunday after New Year,Epistle,,339,814,Wzbij się do Boga twego,Soar up to your God,Schwing dich auf zu deinem Gott,German,certain,,KELG 370,Look Up to Thy God Again,,
+38,Niedz. po N. Roku.,Sunday after New Year,Epistle,,388,814,Kto tu chce Bogu służyć,Whoever here would serve God,,,,,,,,
+39,Na S. Objaw.,Epiphany,Gospel and Epistle,,133,814,"Teraz, gdy dokonywa","Now, when [the sun] completes [its course]",,,,,,,,the register of German hymns gives 'Nachdem die Sonn beschlossen' at p. 133; Heczko's Kancjonał ascribes the hymn to Jan Malina
+40,1. N. po 3. Królach.,Epiphany 1,Gospel,,395,814,O jak są miłe twe przybytki,O how lovely are your dwellings,,,,,,,,Psalm 84
+41,1. N. po 3. Królach.,Epiphany 1,Gospel,,128,814,Pochwalmy wszyscy społem,Let us all praise together,,,,,,,,"stanzas 8, 9"
+42,1. N. po 3. Królach.,Epiphany 1,Gospel,,760,814,"Boże, którego ręka wszechmocna","God, whose almighty hand",,,,,,,,
+43,1. N. po 3. Królach.,Epiphany 1,Gospel,,761,814,Jakże ja byłem szczęśliwy,How happy I was,,,,,,,,
+44,1. N. po 3. Królach.,Epiphany 1,Epistle,,428,814,"Boże, tobie serca mego","God, to you [I bring the offering] of my heart","Mein Gott, das Herze bring ich dir",German,certain,,LPC 44,My God! I Bring My Heart to Thee,,"Schade's, as Heczko's Kancjonał also says"
+45,1. N. po 3. Królach.,Epiphany 1,Epistle,,354,814,"Jezu, Jezu, moj żywocie","Jesus, Jesus, my life","Jesu, Jesu, du mein Leben",German,certain,,WELS12 408,"Jesu, Jesu, Du Mein Leben",,
+46,2. N. po 3. K.,Epiphany 2,Gospel,,344,814,"Ach, Boże, toć w tej niskości","Ah God, in this lowliness","Ach Gott, wie manches Herzeleid",German,probable,,KELG 352,"O God, My Days Are Dark Indeed",,
+47,2. N. po 3. K.,Epiphany 2,Gospel,,137,814,Herodzie przecz się Judzkiego,"Herod, why [do you fear] the Judean [king]","Was fürchtst du, Feind Herodes, sehr",German,certain,"Was fürchtst du, Feind Herodes, sehr",,,,"stanzas 5, 6"
+48,2. N. po 3. K.,Epiphany 2,Gospel,,590,814,"Wszystko dobrze, co Bóg czyni",All is well that God does,"Was Gott tut, das ist wohlgetan",German,certain,,,,,"Rodigast's or Schmolck's, which share the first line"
+49,2. N. po 3. K.,Epiphany 2,Gospel,,379,814,Bóg gdy niebo ubudował,When God built heaven,,,,,,,,
+50,2. N. po 3. K.,Epiphany 2,Gospel,,311,814,Zdaj na Pana swe drogi,Commit your ways to the Lord,Befiehl du deine Wege,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+51,2. N. po 3. K.,Epiphany 2,Gospel,,416,814,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,stanza 11
+52,2. N. po 3. K.,Epiphany 2,Epistle,,574,814,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+53,2. N. po 3. K.,Epiphany 2,Epistle,,578,814,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+54,2. N. po 3. K.,Epiphany 2,Epistle,,321,814,Kto się tylko na Boga zdaje,Whoever leaves himself only to God,Wer nur den lieben Gott läßt walten,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,stanza 7
+55,2. N. po 3. K.,Epiphany 2,Epistle,,437,815,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+56,3. N. po 3. K.,Epiphany 3,Gospel,,474,815,O jak żałosny czas mamy,O what a sorrowful time we have,Ach wie elend ist unsre Zeit,German,certain,,,,,
+57,3. N. po 3. K.,Epiphany 3,Gospel,,639,815,Okamgnieniami Bóg nasz mierzy,Our God measures in moments,Gott mißt nach kurzen Augenblicken,German,certain,,,,,
+58,3. N. po 3. K.,Epiphany 3,Gospel,,640,815,Pomoż Mocarzu czasu trwóg,"Help, Mighty One, in time of fears","Hilf, Helfer, hilf in Angst und Not",German,certain,,KELG 362,"Help, Helper, Help in Fear and Need",,
+59,3. N. po 3. K.,Epiphany 3,Gospel,,390,815,Królu wysokiego nieba,King of high heaven,,,,,,,,
+60,3. N. po 3. K.,Epiphany 3,Gospel,,122,815,Chwała tobie wieczny Panie,"Glory to you, eternal Lord",,,certain,,,,"Chwała tobie, wieczny Panie",stanza 18
+61,3. N. po 3. K.,Epiphany 3,Gospel,,200,815,Rozważajmy wszyscy łaskę Boga swojego,Let us all consider the grace of our God,,,,,,,,"the register prints 'Lam. 3. i 14.' at pp. 200, 202; Lamentacya 3 (no. 166)"
+62,3. N. po 3. K.,Epiphany 3,Gospel,,202,815,Posłuchajcie lamentu,Hear the lament,,,,,,,,"the register prints 'Lam. 3. i 14.' at pp. 200, 202; Lamentacya 4 (no. 167), the Reproaches (""Ludu moj"")"
+63,3. N. po 3. K.,Epiphany 3,Epistle,,440,815,Nie chcę temu nigdy szkodzić,I will never seek to harm him,Nicht will ich dem zu schaden suchen,German,certain,,,,,
+64,3. N. po 3. K.,Epiphany 3,Epistle,,615,815,Wszystkich co nie odpuszczają,All who do not forgive,"Allen, welche nicht vergeben",German,certain,,,,,
+65,3. N. po 3. K.,Epiphany 3,Epistle,,289,815,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,stanza 6
+66,4. N. po 3. K.,Epiphany 4,Gospel,,627,815,"Boże, litościwy, w moj czas","Merciful God, in my time",,,,,,,,
+67,4. N. po 3. K.,Epiphany 4,Gospel,,642,815,"Wielkie nas, o Boże, odstąpiły","Great [troubles], O God, have beset us","Groß ist, o großer Gott, die Not",German,probable,,,,,
+68,4. N. po 3. K.,Epiphany 4,Gospel,,642,815,Wielkie nieszczęście cierpię,I suffer great misfortune,,,,,,,,
+69,4. N. po 3. K.,Epiphany 4,Gospel,,320,815,Kto się w opiekę poda,Whoever commits himself to the care [of his Lord],,,certain,,,,Kto się w opiekę poda Panu swemu,"Kochanowski's Psalm 91, as Heczko's Kancjonał has it; the register of German hymns gives 'Wer in den Schutz des Höchsten' at p. 320"
+70,4. N. po 3. K.,Epiphany 4,Gospel,,332,815,Panie nie opuściś swoich,"Lord, you will not forsake your own",,,,,,,,the register prints 'Panie odpuściś' for 'Panie nie opuściś swoich'
+71,4. N. po 3. K.,Epiphany 4,Gospel,,567,815,"Tobie, nieśmiertelny Panie","To you, immortal Lord",,,,,,,,
+72,4. N. po 3. K.,Epiphany 4,Epistle,,282,815,Pamiętajmy Chrześcianie,"Let us remember, Christians",,,,,,,,
+73,5. N. po 3. K.,Epiphany 5,Epistle,,249,816,Prośmy już Ducha Świętego,Let us now pray the Holy Spirit,Nun bitten wir den Heiligen Geist,German,certain,Nun bitten wir den Heiligen Geist,,,,
+74,5. N. po 3. K.,Epiphany 5,Epistle,,615,816,Wszystkich co nie odpuszczają,All who do not forgive,"Allen, welche nicht vergeben",German,certain,,,,,
+75,5. N. po 3. K.,Epiphany 5,Epistle,,293,816,Ty Boże chcesz abym cię,"You, God, will that I [love] you","Du willst, Gott, daß mein Herz",German,probable,,,,,
+76,5. N. po 3. K.,Epiphany 5,Epistle,,730,816,Zabawa to zbawienna człeka,This is the saving pastime of man,,,,,,,,
+77,6. N. po 3. K.,Epiphany 6,Gospel,,651,816,Z woli ojcowskiej Chrystus Pan,By the Father's will Christ the Lord,"Christ, unser Herr, zum Jordan kam",German,certain,"Christ, unser Herr, zum Jordan kam",,,,
+78,6. N. po 3. K.,Epiphany 6,Epistle,,365,816,O jutrzenko z wysokości,O morning star from on high,Wie schön leuchtet der Morgenstern,German,certain,Wie schön leuchtet der Morgenstern,,,,on the Epistle of the Transfiguration (2 Pet. 1:16-21)
+79,6. N. po 3. K.,Epiphany 6,Epistle,,368,816,"Zawitaj, wieczna jasności","Welcome, eternal brightness",,,,,,,,on the Epistle of the Transfiguration (2 Pet. 1:16-21)
+80,6. N. po 3. K.,Epiphany 6,Epistle,,123,816,Chwalmy wszyscy Boga,Let us all praise God,,,,,,,,"stanzas 7 ff.; on the other Epistle, Col. 3:18 ff."
+81,6. N. po 3. K.,Epiphany 6,Epistle,,256,816,Wchodź do bram serca mego,Enter the gates of my heart,Zeuch ein zu deinen Toren,German,certain,,TLH 228,"Oh, Enter, Lord, Thy Temple",,"on the other Epistle, Col. 3:18 ff."
+82,6. N. po 3. K.,Epiphany 6,Epistle,,543,816,"Zmiłuj się Boże, zmiłuj","Have mercy, God, have mercy",,,,,,,,"stanzas 22 ff.; on the other Epistle, Col. 3:18 ff."
+83,Niedz. Starozap. Septuag.,Septuagesima,Gospel,,437,816,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,stanza 3
+84,Niedz. Starozap. Septuag.,Septuagesima,Gospel,,574,816,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+85,Niedz. Starozap. Septuag.,Septuagesima,Gospel,,37,816,"Wszystkoć, Panie, twoje","All is yours, Lord","Herr, es ist alles dein",German,certain,,,,,stanza 5
+86,Niedz. Starozap. Septuag.,Septuagesima,Gospel,,593,816,"Boże, twa moc opatruje","God, your might provides","Gott, deine weise Macht erhält",German,probable,,,,,"stanzas 7, 8"
+87,Niedz. Starozap. Septuag.,Septuagesima,Gospel,,302,816,O duszo moja podnieś się,"O my soul, lift yourself up","O meine Seel, erhebe dich",German,certain,,,,,"stanzas 8, 9"
+88,Niedz. Starozap. Septuag.,Septuagesima,Gospel,,574,816,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+89,Niedz. Starozap. Septuag.,Septuagesima,Gospel,,2,816,Dzięka Bogu na niebie,Thanks be to God in heaven,Dank sei Gott in der Höhe,German,certain,,TLH 544,While Yet the Morn Is Breaking,,stanza 5
+90,Niedz. Starozap. Septuag.,Septuagesima,Epistle,,441,816,Nie mówię: żem go już otrzymał,I do not say that I have already obtained it,"Nicht, daß ich's schon ergriffen hätte",German,certain,,,,,
+91,Niedz. Starozap. Septuag.,Septuagesima,Epistle,,445,817,Świecka cześć i majętność,Worldly honour and wealth,Weltlich Ehr und zeitlich Gut,German,certain,Weltlich Ehr und zeitlich Gut,,,,
+92,Niedz. Starozap. Septuag.,Septuagesima,Epistle,,288,817,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+93,Niedz. Starozap. Septuag.,Septuagesima,Epistle,,444,817,Sprawco szczęścia mojego,Author of my happiness,,,,,,,,stanza 4
+94,N. Mięsopust. Sexag.,Sexagesima,Gospel,,280,817,O człecze jakieś serce twe,"O man, what is your heart [like]","O Mensch, wie ist dein Herz bestellt",German,certain,,WELS12 281,"O Mensch, Wie Ist Dein Herz Bestellt",,
+95,N. Mięsopust. Sexag.,Sexagesima,Gospel,,281,817,"O wszechmogący Panie, co","O almighty Lord, who",,,probable,,,,O wszechmogący Panie,
+96,N. Mięsopust. Sexag.,Sexagesima,Gospel,,599,817,"Dokądże Panie, oblicza","How long, Lord, [will you hide your] face",,,,,,,,"stanzas 4, 5; Psalm 13"
+97,N. Mięsopust. Sexag.,Sexagesima,Gospel,,393,817,Mówią ludzie nierozumni,Foolish men say,Es spricht der Unweisen Mund wohl,German,certain,Es spricht der Unweisen Mund wohl,,,,
+98,N. Mięsopust. Sexag.,Sexagesima,Epistle,,404,817,W mocy w mądrości znacznego,"Great in might, in wisdom",,,,,,,,
+99,N. Mięsopust. Sexag.,Sexagesima,Epistle,,339,817,Wzbij się do Boga twego,Soar up to your God,Schwing dich auf zu deinem Gott,German,certain,,KELG 370,Look Up to Thy God Again,,
+100,N. Mięsopust. Sexag.,Sexagesima,Epistle,,630,817,Drogą ciasną drogą trudną,"By a narrow way, a hard way","Die Bahn ist rauh, auf der ich hier",German,probable,,,,,
+101,N. Mięsopust. Sexag.,Sexagesima,Epistle,,319,817,Kiedy w swym ucisku,When in [my] distress,Wenn ich in Angst und Not,German,certain,,,,,
+102,N. Zapustna. Estom.,Quinquagesima (Estomihi),Gospel,,178,817,O męce Pana naszego,Of the passion of our Lord,Die Propheten haben prophezeiht,German,probable,Die Propheten habn geprophezeit,,,,
+103,N. Zapustna. Estom.,Quinquagesima (Estomihi),Gospel,,343,817,"Ach, Boże, toć w tej niskości","Ah God, in this lowliness","Ach Gott, wie manches Herzeleid",German,probable,,KELG 352,"O God, My Days Are Dark Indeed",,stanzas 6 ff.
+104,N. Zapustna. Estom.,Quinquagesima (Estomihi),Gospel,,391,817,Potężnym grodem jest nam Bóg,A mighty fortress is our God,Ein feste Burg ist unser Gott,German,certain,Ein feste Burg ist unser Gott,,,,
+105,N. Zapustna. Estom.,Quinquagesima (Estomihi),Gospel,,754,817,Szczęście nie zależy na tem,Happiness does not depend on this,,,,,,,,
+106,N. Zapustna. Estom.,Quinquagesima (Estomihi),Gospel,,755,817,W mych wszystkich sprawach Panie,"In all my doings, Lord",In allen meinen Taten,German,certain,,KELG 329,"In All My Plans, Thou Highest",,
+107,N. Zapustna. Estom.,Quinquagesima (Estomihi),Gospel,,544,817,"Będę ja zawsze wielbił, Imię",I will always magnify the Name,,,certain,,,,Będę ja zawsze wielbił,
+108,N. Zapustna. Estom.,Quinquagesima (Estomihi),Gospel,,569,817,"Wszystka ziemia, wszystkie kraje","All the earth, all lands",,,,,,,,
+109,N. Zapustna. Estom.,Quinquagesima (Estomihi),Epistle,,437,817,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+110,N. Zapustna. Estom.,Quinquagesima (Estomihi),Epistle,,161,817,Czasu grzechów dręczenia,In the time of the torment of sins,Wenn meine Sünd mich kränken,German,certain,,TLH 152,When O'er My Sins I Sorrow,,"stanzas 7, 8"
+111,N. Zapustna. Estom.,Quinquagesima (Estomihi),Epistle,,579,817,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+112,N. Zapustna. Estom.,Quinquagesima (Estomihi),Epistle,,487,817,Radośny głosie wieczności,Joyful voice of eternity,"O Ewigkeit, du Freudenwort",German,certain,,,,,
+113,N. Zapustna. Estom.,Quinquagesima (Estomihi),Epistle,,459,818,Jezus nadzieja moja,Jesus [is] my hope,"Jesus, meine Zuversicht",German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+114,N. Zapustna. Estom.,Quinquagesima (Estomihi),Epistle,,508,818,Panie puść w pokoju,"Lord, let [me] depart in peace","Herr, nun laß in Frieden",German,certain,,,,,stanzas 6 ff.
+115,N. Zapustna. Estom.,Quinquagesima (Estomihi),Epistle,,416,818,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,stanzas 8 ff.
+116,N. Zapustna. Estom.,Quinquagesima (Estomihi),Epistle,,756,818,"Jeśli zemną Pan Bóg moj, któż jest","If the Lord my God is with me, who is","Ist Gott für mich, so trete",German,certain,,LSB 724,If God Himself Be for Me,,
+117,1. N. w Post. Invoc.,Lent 1 (Invocavit),Gospel,,150,818,W trzydziestym roku Chrystus,In [his] thirtieth year Christ,,,,,,,,
+118,1. N. w Post. Invoc.,Lent 1 (Invocavit),Gospel,,149,818,Pan Chrystus przykład zostawił,The Lord Christ left an example,,,,,,,,
+119,1. N. w Post. Invoc.,Lent 1 (Invocavit),Epistle,,254,818,"Tak Pan Bóg świat umiłował, że",The Lord God so loved the world that,,,probable,,,,Tak Pan Bóg świat umiłował,
+120,1. N. w Post. Invoc.,Lent 1 (Invocavit),Epistle,,682,818,Póki jeszcze żyjesz,While you still live,"Noch heute, weil du lebst",German,certain,,,,,
+121,1. N. w Post. Invoc.,Lent 1 (Invocavit),Epistle,,415,818,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,
+122,1. N. w Post. Invoc.,Lent 1 (Invocavit),Epistle,,483,818,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanzas 16 ff.
+123,1. N. w Post. Invoc.,Lent 1 (Invocavit),Epistle,,348,818,"Emanuelu moj, Książę wierzących","My Emmanuel, Prince of believers","Schönster Immanuel, Herzog der Frommen",German,certain,,,,,
+124,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Gospel,,445,818,Świecka cześć i majętność,Worldly honour and wealth,Weltlich Ehr und zeitlich Gut,German,certain,Weltlich Ehr und zeitlich Gut,,,,
+125,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Gospel,,435,818,Jakoż przed tobą wszechmogący,"How before you, almighty",,,certain,,,,"Jakoż przed tobą, wszechmogący Boże",the register of German hymns gives 'Darf sich der Mensch erheben' at p. 435; Heczko's Kancjonał has the hymn as Bockshammer's own
+126,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Gospel,,311,818,Zdaj na Pana swe drogi,Commit your ways to the Lord,Befiehl du deine Wege,German,certain,,LSB 754,Entrust Your Days and Burdens,,stanza 9
+127,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Gospel,,321,818,Kto się tylko na Boga zdaje,Whoever leaves himself only to God,Wer nur den lieben Gott läßt walten,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+128,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Gospel,,416,818,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,stanzas 11 ff.
+129,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Gospel,,575,818,"Boże wszechmogący, od ciebie","Almighty God, from you","Herr, allerhöchster Gott",German,certain,,,,,
+130,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Gospel,,630,818,Drogą ciasną drogą trudną,"By a narrow way, a hard way","Die Bahn ist rauh, auf der ich hier",German,probable,,,,,
+131,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Epistle,,430,818,"Chryste, Synu kochany","Christ, beloved Son","Herr Christ, der einig Gotts Sohn",German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+132,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Epistle,,576,818,"Jezu, słońce żywota","Jesus, sun of life",,,,,,,,"the register of German hymns gives Gotter's 'Herr Jesu, Gnadensonne' at p. 576"
+133,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Epistle,,741,818,"Jak błogo mi, dusz przyjacielu","How blissful I am, friend of souls","Wie wohl ist mir, o Freund der Seelen",German,certain,,TLH 362,"My Soul's Best Friend, What Joy and Blessing",,
+134,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Epistle,,426,818,"Bóg mowi, że zbawionemi są",God says that they are saved,,,certain,,,,"Bóg mówi, że zbawionymi","the register of German hymns gives 'Gott sagt, daß die nur selig sind' at p. 436"
+135,2. N. w Post. Reminisc.,Lent 2 (Reminiscere),Epistle,,762,818,Zwyciężyć zdradę lubieżności,To overcome the treachery of lust,Der Wollust Reiz zu widerstreben,German,certain,,,,,
+136,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,196,819,Ojciec niebieski dał swego Syna,The heavenly Father gave his Son,,,,,,,,Lamentacya 2 (no. 165)
+137,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,202,819,Posłuchajcie lamentu,Hear the lament,,,,,,,,"Lamentacya 4 (no. 167), the Reproaches (""Ludu moj"")"
+138,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,72,819,Łaska wieczna Bóg jedyny,"Eternal grace, the one God",,,,,,,,stanza 8
+139,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,401,819,Pasterzu twych zborow wierny,Faithful Shepherd of your flocks,Treuer Hirte deiner Herde,German,certain,,WELS12 234,Treuer Hirte Deiner Herde,,
+140,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,421,819,Weselmy się Chrześcianie,"Let us rejoice, Christians","Nun freut euch, lieben Christen gmein",German,certain,"Nun freut euch, lieben Christen gmein",,,,stanzas 5-8
+141,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,623,819,"Wierny Boże, skarżyć muszę","Faithful God, I must complain","Treuer Gott, ich muß dir klagen",German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,stanza 8
+142,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,418,819,"Tak Pan Bóg świat umiłował, dziwuj","The Lord God so loved the world, wonder",Also hat Gott die Welt geliebt,German,certain,,,,,"stanzas 5, 11"
+143,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,420,819,Weselmy się Chrześcianie,"Let us rejoice, Christians","Nun freut euch, lieben Christen gmein",German,certain,"Nun freut euch, lieben Christen gmein",,,,stanzas 2 ff.
+144,3. N. w Post. Oculi.,Lent 3 (Oculi),Gospel,,652,819,"Ach moj Jezu, zepsowanie","Ah my Jesus, the corruption","Ach mein Jesu, welch Verderben",German,certain,,WELS12 87,"Ach Mein Jesu, Welch Verderben",,
+145,3. N. w Post. Oculi.,Lent 3 (Oculi),Epistle,,161,819,Czasu grzechów dręczenia,In the time of the torment of sins,Wenn meine Sünd mich kränken,German,certain,,TLH 152,When O'er My Sins I Sorrow,,stanza 7
+146,3. N. w Post. Oculi.,Lent 3 (Oculi),Epistle,,186,819,"Świecie, przypatrz się swemu","World, behold your [life]","O Welt, sieh hier dein Leben",German,certain,,LSB 453,Upon the Cross Extended,,
+147,3. N. w Post. Oculi.,Lent 3 (Oculi),Epistle,,147,819,Jezus Chrystus miłosierny,Merciful Jesus Christ,,,,,,,,
+148,3. N. w Post. Oculi.,Lent 3 (Oculi),Epistle,,149,819,Pan Chrystus przykład zostawił,The Lord Christ left an example,,,,,,,,
+149,3. N. w Post. Oculi.,Lent 3 (Oculi),Epistle,,762,819,Zwyciężyć zdradę lubieżności,To overcome the treachery of lust,Der Wollust Reiz zu widerstreben,German,certain,,,,,
+150,3. N. w Post. Oculi.,Lent 3 (Oculi),Epistle,,433,819,"Do ciebie, Jezu, kołacę","At your door, Jesus, I knock","Zu dir, Herr Jesu, flehe ich",German,probable,,,,,
+151,3. N. w Post. Oculi.,Lent 3 (Oculi),Epistle,,578,819,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+152,3. N. w Post. Oculi.,Lent 3 (Oculi),Epistle,,579,819,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+153,4. N. w Post. Laet.,Lent 4 (Laetare),Gospel,,596,819,"Już czasy, Panie żniwa","Now [is] the time, Lord, of harvest","Die Erndte, Herr, ist wieder",German,probable,,,,,stanza 13
+154,4. N. w Post. Laet.,Lent 4 (Laetare),Epistle,,420,819,Weselmy się Chrześcianie,"Let us rejoice, Christians","Nun freut euch, lieben Christen gmein",German,certain,"Nun freut euch, lieben Christen gmein",,,,
+155,5. N. w Post. Judica.,Lent 5 (Judica),Gospel,,196,819,Ojciec niebieski dał swego Syna,The heavenly Father gave his Son,,,,,,,,Lamentacya 2 (no. 165)
+156,5. N. w Post. Judica.,Lent 5 (Judica),Gospel,,205,819,Posłuchajcie lamentu,Hear the lament,,,,,,,,"the register prints 'Lament. 2 i 6' at pp. 196, 205; p. 205 has the last stanzas of Lamentacya 4; Lamentacya 4 (no. 167), the Reproaches (""Ludu moj"")"
+157,5. N. w Post. Judica.,Lent 5 (Judica),Gospel,,457,820,"Jezu Chryste, wiecznie żywy","Jesus Christ, ever living","Herr Jesu Christ, wahr Mensch und Gott",German,probable,"Herr Jesu Christ, wahr Mensch und Gott",,,,
+158,5. N. w Post. Judica.,Lent 5 (Judica),Gospel,,453,820,Chrystus żywotem moim,Christ [is] my life,"Christus, der ist mein Leben",German,certain,,LSB 742,For Me to Live Is Jesus,,
+159,5. N. w Post. Judica.,Lent 5 (Judica),Gospel,,465,820,Książę żywota Panie,"Lord, Prince of life","Zu dir, du Fürst des Lebens",German,certain,,,,,
+160,5. N. w Post. Judica.,Lent 5 (Judica),Gospel,,220,820,O śmierci gdzież już bodziec,"O death, where now is [your] sting","O Tod, wo ist dein Stachel nun",German,certain,,KELG 112,"O Death, Where Is Thy Cruel Sting?",,stanza 6
+161,5. N. w Post. Judica.,Lent 5 (Judica),Gospel,,497,820,Idę w wesołem sumnieniu,I go with a joyful conscience,Mit Fried und Freud ich fahr dahin,German,probable,Mit Fried und Freud ich fahr dahin,,,,
+162,5. N. w Post. Judica.,Lent 5 (Judica),Epistle,,199,820,Rozważajmy wszyscy łaskę Boga swojego,Let us all consider the grace of our God,,,,,,,,Lamentacya 3 (no. 166)
+163,5. N. w Post. Judica.,Lent 5 (Judica),Epistle,,161,820,Dziękujemyć Chryste Panie,"We thank you, Lord Christ",,,,,,,,
+164,5. N. w Post. Judica.,Lent 5 (Judica),Epistle,,171,820,"Jezu, rany ciała twego","Jesus, the wounds of your body","Jesu, deine tiefen Wunden",German,certain,,,,,
+165,6. N. w Post. albo Kwietnią. Palm.,Palm Sunday,Epistle,,172,820,"Jezu, życie zdrowia mego","Jesus, life of my salvation","Jesu, meines Lebens Leben",German,certain,,LSB 420,"Christ, the Life of All the Living",,
+166,6. N. w Post. albo Kwietnią. Palm.,Palm Sunday,Epistle,,154,820,"Boże, czemuś mię, czemuś mię","My God, why have you, why have you [forsaken] me",,,,,,,,
+167,6. N. w Post. albo Kwietnią. Palm.,Palm Sunday,Epistle,,420,820,Weselmy się Chrześcianie,"Let us rejoice, Christians","Nun freut euch, lieben Christen gmein",German,certain,"Nun freut euch, lieben Christen gmein",,,,
+168,6. N. w Post. albo Kwietnią. Palm.,Palm Sunday,Epistle,,209,820,O śmierci gdzież już bodziec,"O death, where now is [your] sting","O Tod, wo ist dein Stachel nun",German,certain,,KELG 112,"O Death, Where Is Thy Cruel Sting?",,the register prints p. 209; the hymn begins on p. 220
+169,Na Wielki Czwartek,Maundy Thursday,Gospel,,147,820,Jezus Chrystus miłosierny,Merciful Jesus Christ,,,,,,,,
+170,Na Wielki Czwartek,Maundy Thursday,Gospel,,149,820,Pan Chrystus przykład zostawił,The Lord Christ left an example,,,,,,,,
+171,Na Wielki Czwartek,Maundy Thursday,Gospel,,161,820,Czasu grzechów dręczenia,In the time of the torment of sins,Wenn meine Sünd mich kränken,German,certain,,TLH 152,When O'er My Sins I Sorrow,,stanza 7
+172,Na Wielki Czwartek,Maundy Thursday,Epistle,,277,820,Cześć Najwyższemu,Honour to the Most High,,,,,,,,"stanzas 11, 12"
+173,Na Święta Wielkon.,Easter,Gospel and Epistle,,148,820,Jezus Chrystus miłosierny,Merciful Jesus Christ,,,,,,,,stanza 7
+174,2. Święto Wielkon.,Easter Monday,Gospel,,216,821,Dziś nam nastał dzień ozdobny,Today a splendid day has dawned for us,Erschienen ist der herrliche Tag,German,certain,Erschienen ist der herrlich Tag,,,,
+175,2. Święto Wielkon.,Easter Monday,Epistle,,230,821,Wyśpiewujmy Chrześcianie,"Let us sing out, Christians",,,,,,,,
+176,3. Święto Wielkon.,Easter Tuesday,Gospel and Epistle,,216,821,Dziś nam nastał dzień ozdobny,Today a splendid day has dawned for us,Erschienen ist der herrliche Tag,German,certain,Erschienen ist der herrlich Tag,,,,"the register gives for Easter Tuesday 'Też same', the same hymns as on Easter Monday"
+177,3. Święto Wielkon.,Easter Tuesday,Gospel and Epistle,,230,821,Wyśpiewujmy Chrześcianie,"Let us sing out, Christians",,,,,,,,"the register gives for Easter Tuesday 'Też same', the same hymns as on Easter Monday"
+178,1. N. po W. N. Quasim.,Easter 1 (Quasimodogeniti),Gospel,,220,821,O śmierci gdzież już bodziec,"O death, where now is [your] sting","O Tod, wo ist dein Stachel nun",German,certain,,KELG 112,"O Death, Where Is Thy Cruel Sting?",,
+179,1. N. po W. N. Quasim.,Easter 1 (Quasimodogeniti),Gospel,,356,821,"Jezusa kochanego, Pana","Beloved Jesus, the Lord","Meinen Jesum, der sich hat",German,probable,,,,,
+180,1. N. po W. N. Quasim.,Easter 1 (Quasimodogeniti),Gospel,,459,821,Jezus nadzieja moja,Jesus [is] my hope,"Jesus, meine Zuversicht",German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+181,1. N. po W. N. Quasim.,Easter 1 (Quasimodogeniti),Gospel,,293,821,Ty Boże chcesz abym cię,"You, God, will that I [love] you","Du willst, Gott, daß mein Herz",German,probable,,,,,stanzas 7-9
+182,1. N. po W. N. Quasim.,Easter 1 (Quasimodogeniti),Gospel,,469,821,"Któż wie, jak życia koniec",Who knows how [near] the end of life,"Wer weiß, wie nahe mir mein Ende",German,certain,,TLH 598,Who Knows When Death May Overtake Me,,stanza 8
+183,1. N. po W. N. Quasim.,Easter 1 (Quasimodogeniti),Epistle,,345,821,"Bóg Ojciec, z szczerej miłości","God the Father, of pure love",,,certain,,,,Bóg Ojciec z szczerej miłości,
+184,1. N. po W. N. Quasim.,Easter 1 (Quasimodogeniti),Epistle,,433,821,"Do ciebie, Jezu, kołacę","At your door, Jesus, I knock","Zu dir, Herr Jesu, flehe ich",German,probable,,,,,
+185,1. N. po W. N. Quasim.,Easter 1 (Quasimodogeniti),Epistle,,232,821,Żyw Chrystus! cóż lamentuję,Christ lives! why do I lament,"Lebt Christus, was bin ich betrübt",German,certain,,,,,
+186,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Gospel,,413,821,Nie trap się w sercu myślami,Do not torment yourself in heart with thoughts,"Weg, mein Herz, mit den Gedanken",German,certain,,KELG 379,Let Not Such a Thought E'er Pain Thee,,
+187,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Gospel,,223,821,Radujmy się Chrześcianie,"Let us rejoice, Christians",,,,,,,,
+188,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Gospel,,420,821,Weselmy się Chrześcianie,"Let us rejoice, Christians","Nun freut euch, lieben Christen gmein",German,certain,"Nun freut euch, lieben Christen gmein",,,,
+189,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Gospel,,364,821,"Nie puszczę cię Jezu moj, boś","I will not let you go, my Jesus, for you",Meinen Jesum lass ich nicht,German,certain,,TLH 365,"Jesus, I Will Never Leave",,
+190,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Gospel,,30,821,Moj wiekuisty pasterz,My everlasting shepherd,,,,,,,,
+191,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Epistle,,440,821,Nie chcę temu nigdy szkodzić,I will never seek to harm him,Nicht will ich dem zu schaden suchen,German,certain,,,,,
+192,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Epistle,,180,821,"O święty Jezu, cożeś ty przewinił","O holy Jesus, what wrong have you done","Herzliebster Jesu, was hast du verbrochen",German,certain,,LSB 439,"O Dearest Jesus, What Law Hast Thou Broken",,
+193,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Epistle,,186,821,"Świecie, przypatrz się swemu","World, behold your [life]","O Welt, sieh hier dein Leben",German,certain,,LSB 453,Upon the Cross Extended,,stanza 11
+194,2. N. po W. N. Miseric.,Easter 2 (Misericordias Domini),Epistle,,191,821,Umęczenie naszego Pana,The passion of our Lord,,,,,,,,stanza 20
+195,3. N. po W. N. Jubil,Easter 3 (Jubilate),Gospel,,232,822,Żyw Chrystus! cóż lamentuję,Christ lives! why do I lament,"Lebt Christus, was bin ich betrübt",German,certain,,,,,
+196,3. N. po W. N. Jubil,Easter 3 (Jubilate),Gospel,,221,822,Pan Jezus Chrystus wstał,The Lord Jesus Christ has risen,,,,,,,,
+197,3. N. po W. N. Jubil,Easter 3 (Jubilate),Gospel,,225,822,Wesel się tej to chwili,Rejoice at this hour,,,,,,,,
+198,3. N. po W. N. Jubil,Easter 3 (Jubilate),Gospel,,630,822,Okamgnieniami Bóg nasz mierzy,Our God measures in moments,Gott mißt nach kurzen Augenblicken,German,certain,,,,,the register prints p. 630; the hymn begins on p. 639
+199,3. N. po W. N. Jubil,Easter 3 (Jubilate),Gospel,,631,822,Drogą ciasną drogą trudną,"By a narrow way, a hard way","Die Bahn ist rauh, auf der ich hier",German,probable,,,,,
+200,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,455,822,Jestem gościem na świecie,I am a guest in the world,Ich bin ein Gast auf Erden,German,certain,,TLH 586,A Pilgrim and a Stranger,,
+201,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,485,822,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanza 27
+202,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,579,822,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+203,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,433,822,"Do ciebie, Jezu, kołacę","At your door, Jesus, I knock","Zu dir, Herr Jesu, flehe ich",German,probable,,,,,
+204,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,443,822,Panie w Tobie dufać będę,"Lord, in you I will trust",,,,,,,,
+205,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,444,822,Sprawco szczęścia mojego,Author of my happiness,,,,,,,,"stanzas 3, 4"
+206,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,482,822,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,"stanzas 13, 14"
+207,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,282,822,Pamiętajmy Chrześcianie,"Let us remember, Christians",,,,,,,,
+208,3. N. po W. N. Jubil,Easter 3 (Jubilate),Epistle,,390,822,Królu wysokiego nieba,King of high heaven,,,,,,,,
+209,4. N. po W. N. Cant.,Easter 4 (Cantate),Gospel,,244,822,Duchu święty zawitaj k'nam,"Holy Spirit, come to us","Komm, Gott Schöpfer, Heiliger Geist",German,probable,"Komm, Gott Schöpfer, Heiliger Geist",,,,
+210,4. N. po W. N. Cant.,Easter 4 (Cantate),Gospel,,235,822,Chwal dziś swego Stworzyciela,Praise your Creator today,,,,,,,,stanzas 5 ff.
+211,4. N. po W. N. Cant.,Easter 4 (Cantate),Gospel,,236,822,Chwalmy wszyscy króla,Let us all praise the King,,,,,,,,stanzas 1-12
+212,4. N. po W. N. Cant.,Easter 4 (Cantate),Gospel,,240,822,Pan z głosem trąby wstępuje,The Lord goes up with the sound of the trumpet,"Nun freut euch, Gottes Kinder all",German,probable,"Nun freut euch, Gottes Kinder, all",,,,"stanza 7; Alber's Ascension hymn ('der Herr fährt auf mit großem Schall'), which the register of German hymns gives at p. 239; the page also has 'Klaskajmy rękoma, wszyscy'"
+213,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,300,822,O duszo moja podnieś się,"O my soul, lift yourself up","O meine Seel, erhebe dich",German,certain,,,,,
+214,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,574,822,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+215,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,575,822,"Boże wszechmogący, od ciebie","Almighty God, from you","Herr, allerhöchster Gott",German,certain,,,,,
+216,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,751,822,Gdy się Stwórco! twojej mocy,"When, Creator, [I behold] your might","Wenn ich, o Schöpfer, deine Macht",German,certain,,,,,
+217,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,752,822,Jak wielka dobroć wszechmocnego,How great the goodness of the Almighty,Wie groß ist des Allmächt'gen Güte,German,certain,,,,,
+218,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,636,822,Na woli Pańskiej spolegam,I rely on the Lord's will,,,,,,,,"the register of German hymns gives 'Will mir Gott wohl, so geht' at p. 636; Heczko's Kancjonał ascribes the hymn to Jan Malina"
+219,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,274,823,Cześć Najwyższemu,Honour to the Most High,,,,,,,,the register prints p. 274; the hymn begins on p. 275
+220,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,274,823,Błogosławiony człek,Blessed [is] the man,,,,,,,,
+221,4. N. po W. N. Cant.,Easter 4 (Cantate),Epistle,,293,823,Ty Boże chcesz abym cię,"You, God, will that I [love] you","Du willst, Gott, daß mein Herz",German,probable,,,,,the register gives no page; the hymn is on p. 293
+222,5. N. po W. N. Rog.,Easter 5 (Rogate),Gospel,,238,823,Już Syn Boży wstąpił w niebo,The Son of God has now ascended into heaven,,,,,,,,
+223,5. N. po W. N. Rog.,Easter 5 (Rogate),Gospel,,236,823,Chwalmy wszyscy króla,Let us all praise the King,,,,,,,,stanzas 1-8
+224,5. N. po W. N. Rog.,Easter 5 (Rogate),Gospel,,407,823,Adam świat cały zaraził,Adam infected the whole world,Durch Adams Fall ist ganz verderbt,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+225,5. N. po W. N. Rog.,Easter 5 (Rogate),Gospel,,421,823,Weselmy się Chrześcianie,"Let us rejoice, Christians","Nun freut euch, lieben Christen gmein",German,certain,"Nun freut euch, lieben Christen gmein",,,,stanza 6
+226,5. N. po W. N. Rog.,Easter 5 (Rogate),Gospel,,630,823,Drogą ciasną drogą trudną,"By a narrow way, a hard way","Die Bahn ist rauh, auf der ich hier",German,probable,,,,,
+227,5. N. po W. N. Rog.,Easter 5 (Rogate),Epistle,,281,823,"O wszechmogący Panie, co","O almighty Lord, who",,,probable,,,,O wszechmogący Panie,
+228,5. N. po W. N. Rog.,Easter 5 (Rogate),Epistle,,558,823,Jak święte Imię Twe Boże,"How holy is your name, God","Gott, unser Gott, wie heilig ist",German,probable,,,,,
+229,5. N. po W. N. Rog.,Easter 5 (Rogate),Epistle,,288,823,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+230,5. N. po W. N. Rog.,Easter 5 (Rogate),Epistle,,436,823,Kiedy Ci służę Panie,"When I serve you, Lord","Gib, Gott, wenn ich dir diene",German,certain,,,,,
+231,5. N. po W. N. Rog.,Easter 5 (Rogate),Epistle,,445,823,Świecka cześć i majętność,Worldly honour and wealth,Weltlich Ehr und zeitlich Gut,German,certain,Weltlich Ehr und zeitlich Gut,,,,
+232,Na Ś. Wniebowstąp.,Ascension,Epistle,,581,823,Przeciwnicy krzyża grożą,The enemies of the cross threaten,Die Feinde deines Kreuzes drohn,German,certain,,,,,"stanzas 8, 9"
+233,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Gospel,,388,823,Kto tu chce Bogu służyć,Whoever here would serve God,,,,,,,,
+234,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Gospel,,391,823,Potężnym grodem jest nam Bóg,A mighty fortress is our God,Ein feste Burg ist unser Gott,German,certain,Ein feste Burg ist unser Gott,,,,
+235,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,528,823,Często i rad modlitwy,Often and gladly [make] prayers,Komm betend oft und mit Vergnügen,German,certain,,,,,
+236,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,747,824,"Tobie, o Boże mój! zaśpiewam","To you, O my God, I will sing","Dir, dir, Jehova, will ich singen",German,certain,,TLH 21,"Jehovah, Let Me Now Adore Thee",,
+237,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,749,824,Chwal duszo Pana wszechmocnego,"Praise, soul, the almighty Lord","Lobe den Herren, den mächtigen König der Ehren",German,certain,,LSB 790,"Praise to the Lord, the Almighty",,
+238,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,750,824,"Bądź cześć, chwała Najwyższego",Honour and glory be to the Most High,Sei Lob und Ehr dem höchsten Gut,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+239,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,416,824,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,stanzas 8 ff.
+240,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,428,824,"Boże, tobie serca mego","God, to you [I bring the offering] of my heart","Mein Gott, das Herze bring ich dir",German,certain,,LPC 44,My God! I Bring My Heart to Thee,,"stanza 13; Schade's, as Heczko's Kancjonał also says"
+241,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,437,824,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+242,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,591,824,Wszystkoś mi nad wszystko moj Boże,"You are all to me above all, my God","Mein Gott, mein Alles über alles",German,certain,,,,,
+243,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,260,824,Bądź Pan pochwalony,Praised be the Lord,Gelobet sei der Herr,German,certain,,LSB 794,"The Lord, My God, Be Praised",,Olearius's hymn of the Trinity
+244,N. po Wniebowstąp. Exaudi.,Sunday after Ascension (Exaudi),Epistle,,261,824,Jak głębokie morze,How deep a sea,O welch ein tiefes Meer,German,certain,,,,,"stanzas 3, 4"
+245,Na Świątki.,Pentecost,Gospel,,345,824,"Bóg Ojciec, z szczerej miłości","God the Father, of pure love",,,certain,,,,Bóg Ojciec z szczerej miłości,
+246,Na Świątki.,Pentecost,Gospel,,409,824,Chwal świecie skarby swoje,"World, praise your treasures",,,,,,,,
+247,Na Świątki.,Pentecost,Epistle,,394,824,Naśmiewców się namnożyło,Scoffers have multiplied,Der Spötter Strom reißt viele fort,German,certain,,,,,
+248,Na Świątki.,Pentecost,Epistle,,253,824,Radujmy się wszyscy z tego,Let us all rejoice in this,,,,,,,,
+249,Na Poniedziałek Świąteczny.,Pentecost Monday,Gospel,,675,824,Nuż wszyscy którzy pragniecie,"Come, all you who thirst",,,,,,,,
+250,Na Poniedziałek Świąteczny.,Pentecost Monday,Epistle,,26,824,Chwalcie społecznie,Praise [him] together,Nun preiset alle Gottes Barmherzigkeit,German,probable,,TLH 28,Now Let All Loudly Sing Praise,,
+251,Na Poniedziałek Świąteczny.,Pentecost Monday,Epistle,,142,824,Panie Jezu! coś do siebie,"Lord Jesus, who [called them] to yourself","Nun liebe Seel, nun ist es Zeit",German,probable,,KELG 58,"Now Is the Time, Dear Soul, Awake",,"Weissel's Epiphany hymn, as the register of German hymns gives it"
+252,Na Poniedziałek Świąteczny.,Pentecost Monday,Epistle,,568,824,"Wszelki naród, wszelkie plemię","Every nation, every tribe",,,,,,,,Psalm 117
+253,Na Poniedziałek Świąteczny.,Pentecost Monday,Epistle,,571,824,Zacznijcie nową możnemu,Begin a new [song] to the Mighty One,,,,,,,,
+254,Na wtorek Świąt.,Pentecost Tuesday,Gospel,,368,824,"Zawitaj, wieczna jasności","Welcome, eternal brightness",,,,,,,,
+255,Na wtorek Świąt.,Pentecost Tuesday,Gospel,,409,824,Chwal świecie skarby swoje,"World, praise your treasures",,,,,,,,
+256,Na wtorek Świąt.,Pentecost Tuesday,Gospel,,411,824,Dokądże się troskać będę,How long shall I fret,Warum sollt ich mich denn grämen,German,certain,,LSB 756,Why Should Cross and Trial Grieve Me,,
+257,Na wtorek Świąt.,Pentecost Tuesday,Gospel,,349,824,Jezu duszy mej radości,"Jesus, joy of my soul","Jesu, meiner Seelen Wonne",German,certain,,,,,
+258,Na wtorek Świąt.,Pentecost Tuesday,Gospel,,359,825,"Jezu, wdzięczne pamiętanie","Jesus, sweet remembrance","O Jesu süß, wer dein gedenkt",German,certain,,KELG 258,"O Jesus Sweet, to Think on Thee",,
+259,Na wtorek Świąt.,Pentecost Tuesday,Gospel,,745,825,Chcecież wiedzieć co ja wiem?,Do you want to know what I know?,"Wollt ihr wissen, was mein Preis?",German,probable,,,,,
+260,Na wtorek Świąt.,Pentecost Tuesday,Gospel,,742,825,Jednego tylko potrzeba! daj mi,One thing only is needful! give me,"Eins ist not, ach Herr, dies Eine",German,certain,,LSB 536,One Thing's Needful,,
+261,Na wtorek Świąt.,Pentecost Tuesday,Epistle,,254,825,"Tak Pan Bóg świat umiłował, że",The Lord God so loved the world that,,,probable,,,,Tak Pan Bóg świat umiłował,
+262,Na wtorek Świąt.,Pentecost Tuesday,Epistle,,248,825,Obfita Ducha świętego,The abundant [grace] of the Holy Spirit,Des heilgen Geistes reiche Gnad,German,certain,,KELG 127,The Holy Ghost's Abundant Grace,,
+263,Na Święto Trojce S.,Trinity Sunday,Gospel,,407,825,Adam świat cały zaraził,Adam infected the whole world,Durch Adams Fall ist ganz verderbt,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+264,Na Święto Trojce S.,Trinity Sunday,Gospel,,393,825,Mówią ludzie nierozumni,Foolish men say,Es spricht der Unweisen Mund wohl,German,certain,Es spricht der Unweisen Mund wohl,,,,
+265,Na Święto Trojce S.,Trinity Sunday,Gospel,,652,825,"Ach moj Jezu, zepsowanie","Ah my Jesus, the corruption","Ach mein Jesu, welch Verderben",German,certain,,WELS12 87,"Ach Mein Jesu, Welch Verderben",,
+266,Na Święto Trojce S.,Trinity Sunday,Gospel,,415,825,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,
+267,Na Święto Trojce S.,Trinity Sunday,Gospel,,72,825,Moc Boża dziwna,God's wondrous might,,,,,,,,
+268,Na Święto Trojce S.,Trinity Sunday,Gospel,,659,825,"Boże Ojcze niebieski, sam jest","God, heavenly Father, [you] alone are",,,probable,,,,"Boże, Ojcze niebieski",
+269,Na Święto Trojce S.,Trinity Sunday,Gospel,,653,825,Ach moj niebieski Panie Boże,Ah my heavenly Lord God,,,certain,,,,Ach mój niebieski Panie,"Trzecieski's, as Heczko's Kancjonał has it"
+270,Na Święto Trojce S.,Trinity Sunday,Gospel,,682,825,Póki jeszcze żyjesz,While you still live,"Noch heute, weil du lebst",German,certain,,,,,
+271,Na Święto Trojce S.,Trinity Sunday,Gospel,,670,825,"Jako ja, Pan Bóg twoj żywy","As I, the Lord your God, live","So wahr ich lebe, spricht dein Gott",German,certain,,SSB03 307,"Yea, as I Live, Thy Maker Saith",,
+272,Na Święto Trojce S.,Trinity Sunday,Gospel,,648,825,Tego jest nawiększa potrzeba,This is the greatest need,,,,,,,,
+273,Na Święto Trojce S.,Trinity Sunday,Gospel,,742,825,Jednego tylko potrzeba! daj mi,One thing only is needful! give me,"Eins ist not, ach Herr, dies Eine",German,certain,,LSB 536,One Thing's Needful,,
+274,Na Święto Trojce S.,Trinity Sunday,Gospel,,741,825,"Jak błogo mi, dusz przyjacielu","How blissful I am, friend of souls","Wie wohl ist mir, o Freund der Seelen",German,certain,,TLH 362,"My Soul's Best Friend, What Joy and Blessing",,
+275,Na Święto Trojce S.,Trinity Sunday,Gospel,,424,825,Ach! czemeśmy bez Jezusa,"Ah, what are we without Jesus","Ach, was sind wir ohne Jesu",German,certain,,KELG 264,"Oh, What Are We Without Jesus?",,
+276,Na Święto Trojce S.,Trinity Sunday,Epistle,,300,825,O duszo moja podnieś się,"O my soul, lift yourself up","O meine Seel, erhebe dich",German,certain,,,,,
+277,Na Święto Trojce S.,Trinity Sunday,Epistle,,558,825,Jak święte Imię Twe Boże,"How holy is your name, God","Gott, unser Gott, wie heilig ist",German,probable,,,,,
+278,1. N. po S. T.,Trinity 1,Gospel,,476,825,"O niestały, o nietrwały","O inconstant, O transient","Ach wie nichtig, ach wie flüchtig",German,certain,,,,,
+279,1. N. po S. T.,Trinity 1,Gospel,,445,826,Świecka cześć i majętność,Worldly honour and wealth,Weltlich Ehr und zeitlich Gut,German,certain,Weltlich Ehr und zeitlich Gut,,,,
+280,1. N. po S. T.,Trinity 1,Gospel,,288,826,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+281,1. N. po S. T.,Trinity 1,Gospel,,296,826,Bogu dusza ufa moja,My soul trusts in God,,,,,,,,"Psalm 62 (stanza 4: ""Ufaj Bogu duszo moja""; the register prints ""Bogu ufaj duszo moja"")"
+282,1. N. po S. T.,Trinity 1,Gospel,,453,826,"Co się to, Boże moj, ten","What is this, my God, [that] this","Mein Gott, die arme Welt",German,probable,,,,,
+283,1. N. po S. T.,Trinity 1,Gospel,,331,826,"Panie, jako bardzo błądzą","Lord, how greatly they err",,,,,,,,
+284,1. N. po S. T.,Trinity 1,Gospel,,333,826,"Panu ja ufam, a wy mówicie","In the Lord I trust, and you say",,,,,,,,Psalm 11
+285,1. N. po S. T.,Trinity 1,Gospel,,341,826,Wzywam cię Boże świadku,"I call on you, God, [my] witness",,,,,,,,
+286,1. N. po S. T.,Trinity 1,Gospel,,487,826,Radośny głosie wieczności,Joyful voice of eternity,"O Ewigkeit, du Freudenwort",German,certain,,,,,
+287,1. N. po S. T.,Trinity 1,Gospel,,478,826,O słowo gromu wieczności,"O word of thunder, eternity","O Ewigkeit, du Donnerwort",German,certain,,KELG 434,"Eternity, Thou Thunderous Word",,
+288,1. N. po S. T.,Trinity 1,Epistle,,345,826,"Bóg Ojciec, z szczerej miłości","God the Father, of pure love",,,certain,,,,Bóg Ojciec z szczerej miłości,
+289,1. N. po S. T.,Trinity 1,Epistle,,409,826,Chwal świecie skarby swoje,"World, praise your treasures",,,,,,,,
+290,1. N. po S. T.,Trinity 1,Epistle,,422,826,Wiem dobrze w kogo uwierzyłem,I know well in whom I have believed,,,certain,,,,"Wiem dobrze, w kogo uwierzyłem","the register of German hymns gives 'Ich weiß, ich weiß, an wen ich glaube' at p. 422; Heczko's Kancjonał has the hymn as a Polish original"
+291,1. N. po S. T.,Trinity 1,Epistle,,745,826,Chcecież wiedzieć co ja wiem?,Do you want to know what I know?,"Wollt ihr wissen, was mein Preis?",German,probable,,,,,
+292,1. N. po S. T.,Trinity 1,Epistle,,437,826,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+293,2. N. po S. T.,Trinity 2,Gospel,,407,826,Adam świat cały zaraził,Adam infected the whole world,Durch Adams Fall ist ganz verderbt,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+294,2. N. po S. T.,Trinity 2,Gospel,,415,826,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,
+295,2. N. po S. T.,Trinity 2,Gospel,,288,826,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+296,2. N. po S. T.,Trinity 2,Gospel,,420,826,Weselmy się Chrześcianie,"Let us rejoice, Christians","Nun freut euch, lieben Christen gmein",German,certain,"Nun freut euch, lieben Christen gmein",,,,
+297,2. N. po S. T.,Trinity 2,Gospel,,383,826,Chrystus Pan idąc do swego,"Christ the Lord, going to his own",,,,,,,,
+298,2. N. po S. T.,Trinity 2,Gospel,,369,826,Bóg dał głos Ewanielii,God gave the voice of the Gospel,Gott hat das Evangelium,German,certain,Gott hat das Evangelium,,,,
+299,2. N. po S. T.,Trinity 2,Gospel,,402,826,Winnicę z łaski swojej,"[His] vineyard, of his grace",,,,,,,,
+300,2. N. po S. T.,Trinity 2,Gospel,,375,826,"O Boże, racz się zmiłować, a","O God, deign to have mercy","Ach Gott, thu dich erbarmen",German,probable,"Ach Gott, thu dich erbarmen",,,,
+301,2. N. po S. T.,Trinity 2,Epistle,,385,826,Czasu nieszczęścia naszego,In the time of our misfortune,,,,,,,,
+302,2. N. po S. T.,Trinity 2,Epistle,,388,826,Kto tu chce Bogu służyć,Whoever here would serve God,,,,,,,,
+303,2. N. po S. T.,Trinity 2,Epistle,,439,826,"Ktoż Panie, w przybytkach","Who, Lord, in [your] dwellings","Herr, wer wird in der Hütten dein",German,probable,,,,,Psalm 15
+304,3. N. po S. T.,Trinity 3,Gospel,,673,827,"Jezu, któryś przez śmierć swoję","Jesus, who by your death","Jesu, der du meine Seele",German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+305,3. N. po S. T.,Trinity 3,Gospel,,741,827,"Jak błogo mi, dusz przyjacielu","How blissful I am, friend of souls","Wie wohl ist mir, o Freund der Seelen",German,certain,,TLH 362,"My Soul's Best Friend, What Joy and Blessing",,
+306,3. N. po S. T.,Trinity 3,Gospel,,413,827,Nie trap się w sercu myślami,Do not torment yourself in heart with thoughts,"Weg, mein Herz, mit den Gedanken",German,certain,,KELG 379,Let Not Such a Thought E'er Pain Thee,,
+307,3. N. po S. T.,Trinity 3,Gospel,,419,827,"Tak Pan Bóg świat umiłował, dziwuj","The Lord God so loved the world, wonder",Also hat Gott die Welt geliebt,German,certain,,,,,stanza 10
+308,3. N. po S. T.,Trinity 3,Gospel,,675,827,Nuż wszyscy którzy pragniecie,"Come, all you who thirst",,,,,,,,
+309,3. N. po S. T.,Trinity 3,Gospel,,665,827,Folgując światu złemu,Indulging the evil world,,,,,,,,
+310,3. N. po S. T.,Trinity 3,Epistle,,311,827,Zdaj na Pana swe drogi,Commit your ways to the Lord,Befiehl du deine Wege,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+311,3. N. po S. T.,Trinity 3,Epistle,,313,827,"Boże, miej sam staranie","God, take care [of me] yourself","Sorge, Vater, sorge du",German,certain,,KELG 372,"Father God, Provide for Me",,
+312,3. N. po S. T.,Trinity 3,Epistle,,441,827,Nie mówię: żem go już otrzymał,I do not say that I have already obtained it,"Nicht, daß ich's schon ergriffen hätte",German,certain,,,,,
+313,3. N. po S. T.,Trinity 3,Epistle,,759,827,Ocućcie się! do nas brzmi głos,Awake! a voice sounds to us,"Wachet auf, ruft uns die Stimme",German,certain,"Wachet auf, ruft uns die Stimme",,,,
+314,3. N. po S. T.,Trinity 3,Epistle,,339,827,Wzbij się do Boga twego,Soar up to your God,Schwing dich auf zu deinem Gott,German,certain,,KELG 370,Look Up to Thy God Again,,
+315,3. N. po S. T.,Trinity 3,Epistle,,388,827,Kto tu chce Bogu służyć,Whoever here would serve God,,,,,,,,stanza 9
+316,4. N. po S. T.,Trinity 4,Gospel,,437,827,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+317,4. N. po S. T.,Trinity 4,Gospel,,615,827,Wszystkich co nie odpuszczają,All who do not forgive,"Allen, welche nicht vergeben",German,certain,,,,,
+318,4. N. po S. T.,Trinity 4,Gospel,,439,827,"Ktoż Panie, w przybytkach","Who, Lord, in [your] dwellings","Herr, wer wird in der Hütten dein",German,probable,,,,,Psalm 15
+319,5. N. po S. T.,Trinity 5,Gospel,,275,827,Cześć Najwyższemu,Honour to the Most High,,,,,,,,
+320,5. N. po S. T.,Trinity 5,Gospel,,374,827,Błogosławiony człek,Blessed [is] the man,,,,,,,,the register prints p. 374; the hymn is on p. 274
+321,5. N. po S. T.,Trinity 5,Gospel,,742,827,Jednego tylko potrzeba! daj mi,One thing only is needful! give me,"Eins ist not, ach Herr, dies Eine",German,certain,,LSB 536,One Thing's Needful,,
+322,5. N. po S. T.,Trinity 5,Gospel,,2,827,Dzięka Bogu na niebie,Thanks be to God in heaven,Dank sei Gott in der Höhe,German,certain,,TLH 544,While Yet the Morn Is Breaking,,stanza 5
+323,5. N. po S. T.,Trinity 5,Gospel,,31,827,Nuż wszyscy zaśpiewajmy,"Come, let us all sing",,,,,,,,the register of German hymns gives 'Singen wir alle Gott dem' at p. 31
+324,5. N. po S. T.,Trinity 5,Gospel,,36,827,"Wszystkoć, Panie, twoje","All is yours, Lord","Herr, es ist alles dein",German,certain,,,,,
+325,5. N. po S. T.,Trinity 5,Gospel,,318,827,Jeśli sam Pan domu nie zbuduje,Unless the Lord himself builds the house,,,,,,,,"Psalm 127; the register prints ""sam Pan domu nie zbuduje"""
+326,5. N. po S. T.,Trinity 5,Epistle,,579,828,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+327,5. N. po S. T.,Trinity 5,Epistle,,578,828,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+328,5. N. po S. T.,Trinity 5,Epistle,,440,828,Nie chcę temu nigdy szkodzić,I will never seek to harm him,Nicht will ich dem zu schaden suchen,German,certain,,,,,
+329,5. N. po S. T.,Trinity 5,Epistle,,545,828,"Będę ja zawsze wielbił, Imię",I will always magnify the Name,,,certain,,,,Będę ja zawsze wielbił,stanzas 12 ff.
+330,5. N. po S. T.,Trinity 5,Epistle,,439,828,"Ktoż Panie, w przybytkach","Who, Lord, in [your] dwellings","Herr, wer wird in der Hütten dein",German,probable,,,,,Psalm 15
+331,5. N. po S. T.,Trinity 5,Epistle,,341,828,Wzywam cię Boże świadku,"I call on you, God, [my] witness",,,,,,,,
+332,5. N. po S. T.,Trinity 5,Epistle,,323,828,Kto się Pana Boga boi,Whoever fears the Lord God,,,,,,,,
+333,5. N. po S. T.,Trinity 5,Epistle,,299,828,Nie trwoż sobą duszo moja,"Do not be troubled, my soul","Frisch auf, mein Seel, verzage nicht",German,certain,,,,,
+334,6. N. po S. T.,Trinity 6,Gospel,,415,828,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,
+335,6. N. po S. T.,Trinity 6,Gospel,,431,828,Chrześciaństwo prawdziwe,True Christianity,Unverfälschtes Christentum,German,certain,,,,,
+336,6. N. po S. T.,Trinity 6,Gospel,,433,828,"Do ciebie, Jezu, kołacę","At your door, Jesus, I knock","Zu dir, Herr Jesu, flehe ich",German,probable,,,,,
+337,6. N. po S. T.,Trinity 6,Gospel,,615,828,Wszystkich co nie odpuszczają,All who do not forgive,"Allen, welche nicht vergeben",German,certain,,,,,
+338,6. N. po S. T.,Trinity 6,Epistle,,648,828,Tego jest nawiększa potrzeba,This is the greatest need,,,,,,,,
+339,6. N. po S. T.,Trinity 6,Epistle,,431,828,Chrześciaństwo prawdziwe,True Christianity,Unverfälschtes Christentum,German,certain,,,,,
+340,6. N. po S. T.,Trinity 6,Epistle,,228,828,Witaj do nas święta wielkanocy,"Welcome to us, holy Easter",,,certain,,,,"Witaj do nas, święta Wielkanocy",stanzas 9 ff.
+341,6. N. po S. T.,Trinity 6,Epistle,,148,828,Jezus Chrystus miłosierny,Merciful Jesus Christ,,,,,,,,stanzas 7 ff.
+342,7. N. po S. T.,Trinity 7,Gospel,,29,828,"Dwu rzeczy proszę, Panie moj","Two things I ask, my Lord","Zwei Ding, o Herr, bitt ich von dir",German,certain,,,,,
+343,7. N. po S. T.,Trinity 7,Epistle,,354,828,"Jezu, Jezu, moj żywocie","Jesus, Jesus, my life","Jesu, Jesu, du mein Leben",German,certain,,WELS12 408,"Jesu, Jesu, Du Mein Leben",,
+344,7. N. po S. T.,Trinity 7,Epistle,,428,828,"Boże, tobie serca mego","God, to you [I bring the offering] of my heart","Mein Gott, das Herze bring ich dir",German,certain,,LPC 44,My God! I Bring My Heart to Thee,,"Schade's, as Heczko's Kancjonał also says"
+345,7. N. po S. T.,Trinity 7,Epistle,,278,828,Droga grzechu z początku,The way of sin at its beginning,Des Lasters Bahn ist anfangs zwar,German,certain,,,,,
+346,7. N. po S. T.,Trinity 7,Epistle,,288,829,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+347,7. N. po S. T.,Trinity 7,Epistle,,274,829,Błogosławiony człek,Blessed [is] the man,,,,,,,,
+348,8. N. po S. T.,Trinity 8,Gospel,,626,829,"Ach, Boże, z nieba wejrzyj k'nam","Ah God, look down on us from heaven","Ach Gott, vom Himmel sieh darein",German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+349,8. N. po S. T.,Trinity 8,Gospel,,399,829,"Pasterzu niebieski, Jezu Chryste","Heavenly Shepherd, Jesus Christ",,,,,,,,the register of German hymns gives 'Laßt uns herzlich schreien' at p. 399
+350,8. N. po S. T.,Trinity 8,Gospel,,406,829,"Zostań z nami, Jezu Panie","Abide with us, Lord Jesus","Ach bleib bei uns, Herr Jesu Christ",German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+351,8. N. po S. T.,Trinity 8,Gospel,,431,829,Chrześciaństwo prawdziwe,True Christianity,Unverfälschtes Christentum,German,certain,,,,,
+352,8. N. po S. T.,Trinity 8,Gospel,,481,829,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanza 7
+353,8. N. po S. T.,Trinity 8,Gospel,,145,829,Przecz tak lekce waży,Why does [man] so lightly esteem,Wie wird doch so gering,German,probable,,,,,
+354,8. N. po S. T.,Trinity 8,Gospel,,578,829,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+355,8. N. po S. T.,Trinity 8,Gospel,,579,829,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+356,8. N. po S. T.,Trinity 8,Gospel,,480,829,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanza 18
+357,8. N. po S. T.,Trinity 8,Epistle,,445,829,Świecka cześć i majętność,Worldly honour and wealth,Weltlich Ehr und zeitlich Gut,German,certain,Weltlich Ehr und zeitlich Gut,,,,
+358,8. N. po S. T.,Trinity 8,Epistle,,484,829,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanzas 19 ff.
+359,8. N. po S. T.,Trinity 8,Epistle,,278,829,Droga grzechu z początku,The way of sin at its beginning,Des Lasters Bahn ist anfangs zwar,German,certain,,,,,
+360,8. N. po S. T.,Trinity 8,Epistle,,578,829,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+361,8. N. po S. T.,Trinity 8,Epistle,,345,829,"Bóg Ojciec, z szczerej miłości","God the Father, of pure love",,,certain,,,,Bóg Ojciec z szczerej miłości,
+362,8. N. po S. T.,Trinity 8,Epistle,,409,829,Chwal świecie skarby swoje,"World, praise your treasures",,,,,,,,
+363,8. N. po S. T.,Trinity 8,Epistle,,433,829,"Do ciebie, Jezu, kołacę","At your door, Jesus, I knock","Zu dir, Herr Jesu, flehe ich",German,probable,,,,,
+364,8. N. po S. T.,Trinity 8,Epistle,,540,829,Przeczże bym stojąc z daleka,Why should I stand afar off,Soll ich betrübt von Ferne stehn,German,certain,,,,,
+365,8. N. po S. T.,Trinity 8,Epistle,,630,829,Drogą ciasną drogą trudną,"By a narrow way, a hard way","Die Bahn ist rauh, auf der ich hier",German,probable,,,,,
+366,8. N. po S. T.,Trinity 8,Epistle,,388,829,Kto tu chce Bogu służyć,Whoever here would serve God,,,,,,,,stanza 11
+367,9. N. po S. T.,Trinity 9,Gospel,,574,829,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+368,9. N. po S. T.,Trinity 9,Gospel,,579,829,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+369,9. N. po S. T.,Trinity 9,Gospel,,472,829,Naucz mię sam o Panie,"Teach me yourself, O Lord","Herr, lehre mich bedenken",German,probable,,,,,
+370,9. N. po S. T.,Trinity 9,Gospel,,472,829,"O Boże, racz się zmiłować bym","O God, deign to have mercy, that I",,,probable,,,,"O Boże, racz się zmiłować","Henczel's, as Heczko's Kancjonał has it"
+371,9. N. po S. T.,Trinity 9,Gospel,,480,830,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,
+372,9. N. po S. T.,Trinity 9,Epistle,,402,830,Winnicę z łaski swojej,"[His] vineyard, of his grace",,,,,,,,
+373,9. N. po S. T.,Trinity 9,Epistle,,442,830,Nie mówię: żem go już otrzymał,I do not say that I have already obtained it,"Nicht, daß ich's schon ergriffen hätte",German,certain,,,,,stanza 2
+374,9. N. po S. T.,Trinity 9,Epistle,,616,830,"Do ciebie, Jezu moj Panie","To you, my Lord Jesus","Ich ruf zu dir, Herr Jesu Christ",German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,the register prints 'Od ciebie' for 'Do ciebie'
+375,9. N. po S. T.,Trinity 9,Epistle,,617,830,"Dzięki, Boże, czynię","I give thanks, God",,,,,,,,"the register of German hymns gives 'Ich danke dir, mein Gott' at p. 617, as it does at p. 57 for another hymn"
+376,10. N. po S. T.,Trinity 10,Gospel,,383,830,Chrystus Pan idąc do swego,"Christ the Lord, going to his own",,,,,,,,
+377,10. N. po S. T.,Trinity 10,Gospel,,402,830,Winnicę z łaski swojej,"[His] vineyard, of his grace",,,,,,,,
+378,10. N. po S. T.,Trinity 10,Gospel,,198,830,Ojciec niebieski dał swego Syna,The heavenly Father gave his Son,,,,,,,,Lamentacya 2 (no. 165)
+379,10. N. po S. T.,Trinity 10,Gospel,,202,830,Posłuchajcie lamentu,Hear the lament,,,,,,,,"Lamentacya 4 (no. 167), the Reproaches (""Ludu moj"")"
+380,10. N. po S. T.,Trinity 10,Epistle,,574,830,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+381,10. N. po S. T.,Trinity 10,Epistle,,244,830,Duchu święty zawitaj k'nam,"Holy Spirit, come to us","Komm, Gott Schöpfer, Heiliger Geist",German,probable,"Komm, Gott Schöpfer, Heiliger Geist",,,,
+382,10. N. po S. T.,Trinity 10,Epistle,,248,830,Obfita Ducha świętego,The abundant [grace] of the Holy Spirit,Des heilgen Geistes reiche Gnad,German,certain,,KELG 127,The Holy Ghost's Abundant Grace,,
+383,11. N. po S. T.,Trinity 11,Gospel,,432,830,Cokolwiek mam dobrego,Whatever good I have,,,,,,,,the register of German hymns gives 'Was ich nur Gutes habe' at p. 432
+384,11. N. po S. T.,Trinity 11,Gospel,,436,830,Kiedy Ci służę Panie,"When I serve you, Lord","Gib, Gott, wenn ich dir diene",German,certain,,,,,
+385,11. N. po S. T.,Trinity 11,Gospel,,578,830,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+386,11. N. po S. T.,Trinity 11,Gospel,,659,830,"Boże Ojcze niebieski, sam jest","God, heavenly Father, [you] alone are",,,probable,,,,"Boże, Ojcze niebieski",
+387,11. N. po S. T.,Trinity 11,Gospel,,688,830,"Tyś, o Jezu Chryste Panie","You, O Lord Jesus Christ","Allein zu dir, Herr Jesu Christ",German,probable,"Allein zu dir, Herr Jesu Christ",,,,
+388,11. N. po S. T.,Trinity 11,Epistle,,742,830,Jednego tylko potrzeba! daj mi,One thing only is needful! give me,"Eins ist not, ach Herr, dies Eine",German,certain,,LSB 536,One Thing's Needful,,
+389,11. N. po S. T.,Trinity 11,Epistle,,275,830,Cześć Najwyższemu,Honour to the Most High,,,,,,,,
+390,11. N. po S. T.,Trinity 11,Epistle,,293,830,Ty Boże chcesz abym cię,"You, God, will that I [love] you","Du willst, Gott, daß mein Herz",German,probable,,,,,
+391,11. N. po S. T.,Trinity 11,Epistle,,432,830,Cokolwiek mam dobrego,Whatever good I have,,,,,,,,the register of German hymns gives 'Was ich nur Gutes habe' at p. 432
+392,11. N. po S. T.,Trinity 11,Epistle,,591,830,Wszystkoś mi nad wszystko moj Boże,"You are all to me above all, my God","Mein Gott, mein Alles über alles",German,certain,,,,,
+393,12. N. po S. T.,Trinity 12,Gospel,,353,831,Jezu duszne spocznienie,"Jesus, rest of the soul",,,,,,,,
+394,12. N. po S. T.,Trinity 12,Gospel,,336,831,Tobie rządco niebieski,"To you, heavenly Ruler",,,,,,,,
+395,12. N. po S. T.,Trinity 12,Gospel,,435,831,Jakoż przed tobą wszechmogący,"How before you, almighty",,,certain,,,,"Jakoż przed tobą, wszechmogący Boże",the register of German hymns gives 'Darf sich der Mensch erheben' at p. 435; Heczko's Kancjonał has the hymn as Bockshammer's own
+396,12. N. po S. T.,Trinity 12,Gospel,,34,831,Pan Bóg wszystko dobrze sprawił,The Lord God has done all things well,Der Herr hat alles wohlgemacht,German,certain,,WELS12 72,Der Herr Hat Alles Wohl Gemacht,,
+397,12. N. po S. T.,Trinity 12,Gospel,,567,831,"Tobie, nieśmiertelny Panie","To you, immortal Lord",,,,,,,,
+398,12. N. po S. T.,Trinity 12,Epistle,,432,831,Cokolwiek mam dobrego,Whatever good I have,,,,,,,,the register of German hymns gives 'Was ich nur Gutes habe' at p. 432
+399,12. N. po S. T.,Trinity 12,Epistle,,591,831,Wszystkoś mi nad wszystko moj Boże,"You are all to me above all, my God","Mein Gott, mein Alles über alles",German,certain,,,,,
+400,12. N. po S. T.,Trinity 12,Epistle,,260,831,Bądź Pan pochwalony,Praised be the Lord,Gelobet sei der Herr,German,certain,,LSB 794,"The Lord, My God, Be Praised",,Olearius's hymn of the Trinity
+401,12. N. po S. T.,Trinity 12,Epistle,,424,831,Ach! czemeśmy bez Jezusa,"Ah, what are we without Jesus","Ach, was sind wir ohne Jesu",German,certain,,KELG 264,"Oh, What Are We Without Jesus?",,
+402,12. N. po S. T.,Trinity 12,Epistle,,275,831,Cześć Najwyższemu,Honour to the Most High,,,,,,,,
+403,12. N. po S. T.,Trinity 12,Epistle,,293,831,Ty Boże chcesz abym cię,"You, God, will that I [love] you","Du willst, Gott, daß mein Herz",German,probable,,,,,
+404,12. N. po S. T.,Trinity 12,Epistle,,407,831,Adam świat cały zaraził,Adam infected the whole world,Durch Adams Fall ist ganz verderbt,German,certain,Durch Adams Fall ist ganz verderbt,,,,stanza 9
+405,13. N. po S. T.,Trinity 13,Gospel,,275,831,Cześć Najwyższemu,Honour to the Most High,,,,,,,,
+406,13. N. po S. T.,Trinity 13,Gospel,,582,831,Racz Boże duszę mą,"Deign, God, [to save] my soul","Ach rett, o großer Gott",German,probable,,,,,
+407,13. N. po S. T.,Trinity 13,Gospel,,578,831,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+408,13. N. po S. T.,Trinity 13,Gospel,,742,831,Jednego tylko potrzeba! daj mi,One thing only is needful! give me,"Eins ist not, ach Herr, dies Eine",German,certain,,LSB 536,One Thing's Needful,,
+409,13. N. po S. T.,Trinity 13,Gospel,,437,831,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+410,13. N. po S. T.,Trinity 13,Gospel,,616,831,"Do ciebie, Jezu moj Panie","To you, my Lord Jesus","Ich ruf zu dir, Herr Jesu Christ",German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+411,13. N. po S. T.,Trinity 13,Epistle,,300,831,O duszo moja podnieś się,"O my soul, lift yourself up","O meine Seel, erhebe dich",German,certain,,,,,
+412,13. N. po S. T.,Trinity 13,Epistle,,641,831,Przyrzekłeś nam wierny Boże,"You have promised us, faithful God",,,,,,,,
+413,13. N. po S. T.,Trinity 13,Epistle,,407,831,Adam świat cały zaraził,Adam infected the whole world,Durch Adams Fall ist ganz verderbt,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+414,13. N. po S. T.,Trinity 13,Epistle,,415,831,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,
+415,13. N. po S. T.,Trinity 13,Epistle,,420,831,Weselmy się Chrześcianie,"Let us rejoice, Christians","Nun freut euch, lieben Christen gmein",German,certain,"Nun freut euch, lieben Christen gmein",,,,
+416,14. N. po S. T.,Trinity 14,Gospel,,563,832,O któż mi da tysiąc języków,O who will give me a thousand tongues,O daß ich tausend Zungen hätte,German,certain,,LSB 811,"Oh, That I Had a Thousand Voices",,
+417,14. N. po S. T.,Trinity 14,Gospel,,569,832,"Wszystka ziemia, wszystkie kraje","All the earth, all lands",,,,,,,,
+418,14. N. po S. T.,Trinity 14,Gospel,,749,832,Chwal duszo Pana wszechmocnego,"Praise, soul, the almighty Lord","Lobe den Herren, den mächtigen König der Ehren",German,certain,,LSB 790,"Praise to the Lord, the Almighty",,
+419,14. N. po S. T.,Trinity 14,Gospel,,750,832,"Bądź cześć, chwała Najwyższego",Honour and glory be to the Most High,Sei Lob und Ehr dem höchsten Gut,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+420,14. N. po S. T.,Trinity 14,Gospel,,752,832,Jak wielka dobroć wszechmocnego,How great the goodness of the Almighty,Wie groß ist des Allmächt'gen Güte,German,certain,,,,,
+421,14. N. po S. T.,Trinity 14,Epistle,,578,832,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+422,14. N. po S. T.,Trinity 14,Epistle,,579,832,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+423,14. N. po S. T.,Trinity 14,Epistle,,762,832,Zwyciężyć zdradę lubieżności,To overcome the treachery of lust,Der Wollust Reiz zu widerstreben,German,certain,,,,,
+424,14. N. po S. T.,Trinity 14,Epistle,,415,832,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,
+425,14. N. po S. T.,Trinity 14,Epistle,,145,832,Przecz tak lekce waży,Why does [man] so lightly esteem,Wie wird doch so gering,German,probable,,,,,
+426,14. N. po S. T.,Trinity 14,Epistle,,181,832,"O święty Jezu, cożeś ty przewinił","O holy Jesus, what wrong have you done","Herzliebster Jesu, was hast du verbrochen",German,certain,,LSB 439,"O Dearest Jesus, What Law Hast Thou Broken",,stanza 11
+427,14. N. po S. T.,Trinity 14,Epistle,,187,832,"Świecie, przypatrz się swemu","World, behold your [life]","O Welt, sieh hier dein Leben",German,certain,,LSB 453,Upon the Cross Extended,,stanzas 13 ff.
+428,14. N. po S. T.,Trinity 14,Epistle,,484,832,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanza 20
+429,15. N. po S. T.,Trinity 15,Gospel,,354,832,"Jezu, Jezu, moj żywocie","Jesus, Jesus, my life","Jesu, Jesu, du mein Leben",German,certain,,WELS12 408,"Jesu, Jesu, Du Mein Leben",,
+430,15. N. po S. T.,Trinity 15,Gospel,,428,832,"Boże, tobie serca mego","God, to you [I bring the offering] of my heart","Mein Gott, das Herze bring ich dir",German,certain,,LPC 44,My God! I Bring My Heart to Thee,,"Schade's, as Heczko's Kancjonał also says"
+431,15. N. po S. T.,Trinity 15,Gospel,,755,832,W mych wszystkich sprawach Panie,"In all my doings, Lord",In allen meinen Taten,German,certain,,KELG 329,"In All My Plans, Thou Highest",,
+432,15. N. po S. T.,Trinity 15,Gospel,,321,832,Kto się tylko na Boga zdaje,Whoever leaves himself only to God,Wer nur den lieben Gott läßt walten,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+433,15. N. po S. T.,Trinity 15,Gospel,,592,832,"Boże, twa moc opatruje","God, your might provides","Gott, deine weise Macht erhält",German,probable,,,,,
+434,15. N. po S. T.,Trinity 15,Gospel,,526,832,"Boże, przychodzę do ciebie","God, I come to you",Ich komme vor dein Angesicht,German,certain,,,,,stanza 6
+435,15. N. po S. T.,Trinity 15,Gospel,,573,832,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,the register prints p. 573; the hymn is on p. 578
+436,15. N. po S. T.,Trinity 15,Epistle,,407,832,Adam świat cały zaraził,Adam infected the whole world,Durch Adams Fall ist ganz verderbt,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+437,15. N. po S. T.,Trinity 15,Epistle,,415,832,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,
+438,15. N. po S. T.,Trinity 15,Epistle,,437,832,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+439,15. N. po S. T.,Trinity 15,Epistle,,439,833,"Ktoż Panie, w przybytkach","Who, Lord, in [your] dwellings","Herr, wer wird in der Hütten dein",German,probable,,,,,Psalm 15
+440,15. N. po S. T.,Trinity 15,Epistle,,485,833,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanzas 26 ff.
+441,15. N. po S. T.,Trinity 15,Epistle,,441,833,Nie mówię: żem go już otrzymał,I do not say that I have already obtained it,"Nicht, daß ich's schon ergriffen hätte",German,certain,,,,,
+442,15. N. po S. T.,Trinity 15,Epistle,,759,833,Ocućcie się! do nas brzmi głos,Awake! a voice sounds to us,"Wachet auf, ruft uns die Stimme",German,certain,"Wachet auf, ruft uns die Stimme",,,,
+443,15. N. po S. T.,Trinity 15,Epistle,,346,833,"Bóg Ojciec, z szczerej miłości","God the Father, of pure love",,,certain,,,,Bóg Ojciec z szczerej miłości,stanzas 10 ff.
+444,15. N. po S. T.,Trinity 15,Epistle,,370,833,Ciebie my wiecznie wyznawać,You we [will] confess forever,,,,,,,,
+445,16. N. po S. T.,Trinity 16,Gospel,,448,833,Ach wspomnij na to człowiecze,"Ah, remember this, O man","O Mensch, bedenk zu dieser Frist",German,certain,,,,,
+446,16. N. po S. T.,Trinity 16,Gospel,,450,833,Bogum oddał sprawę moję,To God I have committed my cause,Ich hab mein Sach Gott heimgestellt,German,certain,Ich hab mein Sach Gott heimgestellt,,,,
+447,16. N. po S. T.,Trinity 16,Gospel,,453,833,"Co się to, Boże moj, ten","What is this, my God, [that] this","Mein Gott, die arme Welt",German,probable,,,,,
+448,16. N. po S. T.,Trinity 16,Gospel,,476,833,"O niestały, o nietrwały","O inconstant, O transient","Ach wie nichtig, ach wie flüchtig",German,certain,,,,,
+449,16. N. po S. T.,Trinity 16,Gospel,,480,833,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,
+450,16. N. po S. T.,Trinity 16,Gospel,,290,833,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,stanzas 15 ff.
+451,16. N. po S. T.,Trinity 16,Gospel,,329,833,Pan ogniem swojej światłości,"The Lord, with the fire of his light",,,,,,,,
+452,16. N. po S. T.,Trinity 16,Gospel,,640,833,Pomoż Mocarzu czasu trwóg,"Help, Mighty One, in time of fears","Hilf, Helfer, hilf in Angst und Not",German,certain,,KELG 362,"Help, Helper, Help in Fear and Need",,
+453,16. N. po S. T.,Trinity 16,Gospel,,636,833,Na woli Pańskiej spolegam,I rely on the Lord's will,,,,,,,,"the register of German hymns gives 'Will mir Gott wohl, so geht' at p. 636; Heczko's Kancjonał ascribes the hymn to Jan Malina"
+454,16. N. po S. T.,Trinity 16,Gospel,,754,833,Szczęście nie zależy na tem,Happiness does not depend on this,,,,,,,,
+455,16. N. po S. T.,Trinity 16,Epistle,,647,833,My przez Jezusa zbawieni,"We, saved through Jesus",Dir versöhnt in deinem Sohne,German,probable,,,,,
+456,17. N. po S. T,Trinity 17,Gospel,,57,833,Dziękujęć Boże moj,"I thank you, my God",,,,,,,,"the register of German hymns gives 'Ich danke dir, mein Gott' at p. 57, as it does at p. 617 for another hymn"
+457,17. N. po S. T,Trinity 17,Gospel,,58,833,Dziś Pańskiego odpocznienia dzień,Today is the day of the Lord's rest,Heut ist des Herren Ruhetag,German,certain,,KELG 6,This Is the Day of Holy Rest,,
+458,17. N. po S. T,Trinity 17,Gospel,,560,833,Ku czci Panu zakrzyknijcie,Shout to the Lord's honour,,,,,,,,Psalm 100
+459,17. N. po S. T,Trinity 17,Gospel,,178,833,O męce Pana naszego,Of the passion of our Lord,Die Propheten haben prophezeiht,German,probable,Die Propheten habn geprophezeit,,,,
+460,17. N. po S. T,Trinity 17,Gospel,,147,833,Jezus Chrystus miłosierny,Merciful Jesus Christ,,,,,,,,
+461,17. N. po S. T,Trinity 17,Epistle,,404,834,W mocy w mądrości znacznego,"Great in might, in wisdom",,,,,,,,
+462,17. N. po S. T,Trinity 17,Epistle,,401,834,Pasterzu twych zborow wierny,Faithful Shepherd of your flocks,Treuer Hirte deiner Herde,German,certain,,WELS12 234,Treuer Hirte Deiner Herde,,
+463,17. N. po S. T,Trinity 17,Epistle,,432,834,Cokolwiek mam dobrego,Whatever good I have,,,,,,,,the register of German hymns gives 'Was ich nur Gutes habe' at p. 432
+464,17. N. po S. T,Trinity 17,Epistle,,436,834,Kiedy Ci służę Panie,"When I serve you, Lord","Gib, Gott, wenn ich dir diene",German,certain,,,,,
+465,17. N. po S. T,Trinity 17,Epistle,,314,834,"Czemu się, duszo, trwożysz","Why are you troubled, soul",,,,,,,,"the register of German hymns gives Gellert's 'Was ist's, daß ich mich quäle' at p. 314"
+466,17. N. po S. T,Trinity 17,Epistle,,387,834,Jako rzecz piękna,How fair a thing,,,,,,,,Psalm 133
+467,17. N. po S. T,Trinity 17,Epistle,,574,834,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+468,17. N. po S. T,Trinity 17,Epistle,,578,834,Najkochańszy Boże,Most beloved God,Herzallerliebster Gott,German,certain,,WELS12 423,Herzallerliebster Gott,,
+469,17. N. po S. T,Trinity 17,Epistle,,579,834,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+470,18. N. po S. T.,Trinity 18,Gospel,,362,834,Na Panu Jezusie ja cale się funduję,On the Lord Jesus I ground myself wholly,,,probable,,,,Na Panu Jezusie,
+471,18. N. po S. T.,Trinity 18,Gospel,,365,834,O jutrzenko z wysokości,O morning star from on high,Wie schön leuchtet der Morgenstern,German,certain,Wie schön leuchtet der Morgenstern,,,,
+472,18. N. po S. T.,Trinity 18,Epistle,,275,834,Cześć Najwyższemu,Honour to the Most High,,,,,,,,
+473,18. N. po S. T.,Trinity 18,Epistle,,617,834,"Dzięki, Boże, czynię","I give thanks, God",,,,,,,,"the register of German hymns gives 'Ich danke dir, mein Gott' at p. 617, as it does at p. 57 for another hymn"
+474,18. N. po S. T.,Trinity 18,Epistle,,575,834,"Boże wszechmogący, od ciebie","Almighty God, from you","Herr, allerhöchster Gott",German,certain,,,,,
+475,18. N. po S. T.,Trinity 18,Epistle,,506,834,"Jezu, słońce żywota","Jesus, sun of life",,,,,,,,"the register prints p. 506; the hymn is on p. 576; the register of German hymns gives Gotter's 'Herr Jesu, Gnadensonne' at p. 576"
+476,19. N. po S. T.,Trinity 19,Gospel,,474,834,O jak żałosny czas mamy,O what a sorrowful time we have,Ach wie elend ist unsre Zeit,German,certain,,,,,
+477,19. N. po S. T.,Trinity 19,Gospel,,290,834,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,stanzas 15 ff.
+478,19. N. po S. T.,Trinity 19,Gospel,,445,834,Sprawco szczęścia mojego,Author of my happiness,,,,,,,,
+479,19. N. po S. T.,Trinity 19,Gospel,,490,834,W najcięższej godzinie mojej,In my heaviest hour,Wenn mein Stündlein vorhanden ist,German,probable,Wenn mein Stündlein vorhanden ist,,,,
+480,19. N. po S. T.,Trinity 19,Gospel,,482,834,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanzas 11 ff.
+481,19. N. po S. T.,Trinity 19,Gospel,,671,834,"Jezu, skarbie doskonały","Jesus, perfect treasure","Herr Jesu Christ, du höchstes Gut",German,certain,"Herr Jesu Christ, du höchstes Gut",,,,
+482,19. N. po S. T.,Trinity 19,Gospel,,673,834,"Jezu, któryś przez śmierć swoję","Jesus, who by your death","Jesu, der du meine Seele",German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+483,19. N. po S. T.,Trinity 19,Epistle,,576,835,"Jezu, słońce żywota","Jesus, sun of life",,,,,,,,"the register of German hymns gives Gotter's 'Herr Jesu, Gnadensonne' at p. 576"
+484,19. N. po S. T.,Trinity 19,Epistle,,145,835,Przecz tak lekce waży,Why does [man] so lightly esteem,Wie wird doch so gering,German,probable,,,,,
+485,19. N. po S. T.,Trinity 19,Epistle,,229,835,Witaj do nas święta wielkanocy,"Welcome to us, holy Easter",,,certain,,,,"Witaj do nas, święta Wielkanocy",stanzas 12 ff.
+486,19. N. po S. T.,Trinity 19,Epistle,,439,835,"Ktoż Panie, w przybytkach","Who, Lord, in [your] dwellings","Herr, wer wird in der Hütten dein",German,probable,,,,,Psalm 15
+487,19. N. po S. T.,Trinity 19,Epistle,,574,835,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+488,19. N. po S. T.,Trinity 19,Epistle,,579,835,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+489,20. N. po S. T.,Trinity 20,Gospel,,142,835,Panie Jezu! coś do siebie,"Lord Jesus, who [called them] to yourself","Nun liebe Seel, nun ist es Zeit",German,probable,,KELG 58,"Now Is the Time, Dear Soul, Awake",,"Weissel's Epiphany hymn, as the register of German hymns gives it"
+490,20. N. po S. T.,Trinity 20,Gospel,,483,835,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanzas 16-21
+491,20. N. po S. T.,Trinity 20,Gospel,,378,835,Przybliża się dzień sądowy,The day of judgement draws near,Es ist gewisslich an der Zeit,German,certain,Es ist gewisslich an der Zeit,,,,
+492,20. N. po S. T.,Trinity 20,Epistle,,746,835,"Duszo moja! gotuj się, czuj","My soul, prepare yourself, watch","Mache dich, mein Geist, bereit",German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+493,20. N. po S. T.,Trinity 20,Epistle,,441,835,Nie mówię: żem go już otrzymał,I do not say that I have already obtained it,"Nicht, daß ich's schon ergriffen hätte",German,certain,,,,,
+494,20. N. po S. T.,Trinity 20,Epistle,,574,835,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+495,20. N. po S. T.,Trinity 20,Epistle,,617,835,"Dzięki, Boże, czynię","I give thanks, God",,,,,,,,"the register of German hymns gives 'Ich danke dir, mein Gott' at p. 617, as it does at p. 57 for another hymn"
+496,20. N. po S. T.,Trinity 20,Epistle,,285,835,Sława Bogu! widziałem,Glory to God! I have seen,Gott Lob! ich habe Gott gesehen,German,probable,,,,,stanzas 7 ff.
+497,20. N. po S. T.,Trinity 20,Epistle,,286,835,Szczęść Boże! Tośmy zaś na drodze,God speed! So we are on the road again,"So walt es Gott, das ist die Straße",German,probable,,,,,stanzas 8 ff.
+498,20. N. po S. T.,Trinity 20,Epistle,,294,835,Ucichnijcie zmysły a w Bogu się,"Be still, senses, and in God","Seid stille, Sinn und Geist",German,certain,,,,,
+499,20. N. po S. T.,Trinity 20,Epistle,,53,835,"O wielki Boże, z dawności","O great God, from of old",Großer Gott von allen Zeiten,German,probable,,,,,
+500,20. N. po S. T.,Trinity 20,Epistle,,57,835,Dziękujęć Boże moj,"I thank you, my God",,,,,,,,"the register of German hymns gives 'Ich danke dir, mein Gott' at p. 57, as it does at p. 617 for another hymn"
+501,20. N. po S. T.,Trinity 20,Epistle,,395,835,O jak są miłe twe przybytki,O how lovely are your dwellings,,,,,,,,Psalm 84
+502,21. N. po S. T.,Trinity 21,Gospel,,448,835,Ach wspomnij na to człowiecze,"Ah, remember this, O man","O Mensch, bedenk zu dieser Frist",German,certain,,,,,
+503,21. N. po S. T.,Trinity 21,Gospel,,450,835,Bogum oddał sprawę moję,To God I have committed my cause,Ich hab mein Sach Gott heimgestellt,German,certain,Ich hab mein Sach Gott heimgestellt,,,,
+504,21. N. po S. T.,Trinity 21,Gospel,,575,835,"Boże wszechmogący, od ciebie","Almighty God, from you","Herr, allerhöchster Gott",German,certain,,,,,
+505,21. N. po S. T.,Trinity 21,Gospel,,621,835,"Wierny Boże, skarżyć muszę","Faithful God, I must complain","Treuer Gott, ich muß dir klagen",German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,
+506,21. N. po S. T.,Trinity 21,Gospel,,756,835,"Jeśli zemną Pan Bóg moj, któż jest","If the Lord my God is with me, who is","Ist Gott für mich, so trete",German,certain,,LSB 724,If God Himself Be for Me,,
+507,21. N. po S. T.,Trinity 21,Epistle,,616,836,"Do ciebie, Jezu moj Panie","To you, my Lord Jesus","Ich ruf zu dir, Herr Jesu Christ",German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+508,21. N. po S. T.,Trinity 21,Epistle,,618,836,"Godzieneś jest tego, Panie","You are worthy of this, Lord",,,,,,,,
+509,21. N. po S. T.,Trinity 21,Epistle,,621,836,"Wierny Boże, skarżyć muszę","Faithful God, I must complain","Treuer Gott, ich muß dir klagen",German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,
+510,22. N. po S. T.,Trinity 22,Gospel,,440,836,Nie chcę temu nigdy szkodzić,I will never seek to harm him,Nicht will ich dem zu schaden suchen,German,certain,,,,,
+511,22. N. po S. T.,Trinity 22,Gospel,,615,836,Wszystkich co nie odpuszczają,All who do not forgive,"Allen, welche nicht vergeben",German,certain,,,,,
+512,22. N. po S. T.,Trinity 22,Gospel,,437,836,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+513,22. N. po S. T.,Trinity 22,Gospel,,616,836,"Do ciebie, Jezu moj Panie","To you, my Lord Jesus","Ich ruf zu dir, Herr Jesu Christ",German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+514,22. N. po S. T.,Trinity 22,Epistle,,617,836,"Dzięki, Boże, czynię","I give thanks, God",,,,,,,,"the register of German hymns gives 'Ich danke dir, mein Gott' at p. 617, as it does at p. 57 for another hymn"
+515,23. N. po S. T.,Trinity 23,Gospel,,642,836,"W tobie, ufam, o moj Panie","In you I trust, O my Lord","In dich hab ich gehoffet, Herr",German,certain,"In dich hab ich gehoffet, Herr",,,,the register prints p. 642; the hymn is on p. 645
+516,23. N. po S. T.,Trinity 23,Gospel,,296,836,Bogu dusza ufa moja,My soul trusts in God,,,,,,,,"Psalm 62 (stanza 4: ""Ufaj Bogu duszo moja""; the register prints ""Bogu ufaj duszo moja"")"
+517,23. N. po S. T.,Trinity 23,Gospel,,341,836,Wzywam cię Boże świadku,"I call on you, God, [my] witness",,,,,,,,
+518,23. N. po S. T.,Trinity 23,Gospel,,574,836,"Boże, dobrotliwy, źródło","Gracious God, source","O Gott, du frommer Gott",German,certain,"O Gott, du frommer Gott",,,,
+519,23. N. po S. T.,Trinity 23,Gospel,,579,836,"Pomoż mi Boże, bym ciebie","Help me, God, that I [may love] you","Hilf mir, mein Gott, hilf, daß nach dir",German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+520,23. N. po S. T.,Trinity 23,Gospel,,390,836,Królu wysokiego nieba,King of high heaven,,,,,,,,
+521,23. N. po S. T.,Trinity 23,Gospel,,428,836,"Boże, tobie serca mego","God, to you [I bring the offering] of my heart","Mein Gott, das Herze bring ich dir",German,certain,,LPC 44,My God! I Bring My Heart to Thee,,"Schade's, as Heczko's Kancjonał also says"
+522,23. N. po S. T.,Trinity 23,Epistle,,404,836,W mocy w mądrości znacznego,"Great in might, in wisdom",,,,,,,,
+523,23. N. po S. T.,Trinity 23,Epistle,,581,836,Przeciwnicy krzyża grożą,The enemies of the cross threaten,Die Feinde deines Kreuzes drohn,German,certain,,,,,
+524,23. N. po S. T.,Trinity 23,Epistle,,394,836,Naśmiewców się namnożyło,Scoffers have multiplied,Der Spötter Strom reißt viele fort,German,certain,,,,,
+525,23. N. po S. T.,Trinity 23,Epistle,,433,836,"Do ciebie, Jezu, kołacę","At your door, Jesus, I knock","Zu dir, Herr Jesu, flehe ich",German,probable,,,,,
+526,23. N. po S. T.,Trinity 23,Epistle,,443,837,Panie w Tobie dufać będę,"Lord, in you I will trust",,,,,,,,
+527,23. N. po S. T.,Trinity 23,Epistle,,448,837,Ach wspomnij na to człowiecze,"Ah, remember this, O man","O Mensch, bedenk zu dieser Frist",German,certain,,,,,
+528,23. N. po S. T.,Trinity 23,Epistle,,485,837,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanza 27
+529,23. N. po S. T.,Trinity 23,Epistle,,459,837,Jezus nadzieja moja,Jesus [is] my hope,"Jesus, meine Zuversicht",German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+530,23. N. po S. T.,Trinity 23,Epistle,,476,837,"O Jezu, moja światłości","O Jesus, my light","O Jesu Christ, meins Lebens Licht",German,certain,,,,,stanzas 1 ff.
+531,24. N. po S. T.,Trinity 24,Gospel,,636,837,Na woli Pańskiej spolegam,I rely on the Lord's will,,,,,,,,"the register of German hymns gives 'Will mir Gott wohl, so geht' at p. 636; Heczko's Kancjonał ascribes the hymn to Jan Malina"
+532,24. N. po S. T.,Trinity 24,Gospel,,447,837,"Ach cieszcie się, Chrześcianie","Ah, take comfort, Christians","Ach, lieben Christen, seid getrost",German,certain,"Ach, lieben Christen, seid getrost",,,,
+533,24. N. po S. T.,Trinity 24,Gospel,,219,837,O śmierci gdzież już bodziec,"O death, where now is [your] sting","O Tod, wo ist dein Stachel nun",German,certain,,KELG 112,"O Death, Where Is Thy Cruel Sting?",,the register prints p. 219; the hymn begins on p. 220
+534,24. N. po S. T.,Trinity 24,Epistle,,529,837,Często i rad modlitwy,Often and gladly [make] prayers,Komm betend oft und mit Vergnügen,German,certain,,,,,stanza 9
+535,24. N. po S. T.,Trinity 24,Epistle,,533,837,"Ojcze nasz, któryś jest w niebie","Our Father, who art in heaven",Vater unser im Himmelreich,German,certain,Vater unser im Himmelreich,,,,
+536,24. N. po S. T.,Trinity 24,Epistle,,300,837,O duszo moja podnieś się,"O my soul, lift yourself up","O meine Seel, erhebe dich",German,certain,,,,,
+537,24. N. po S. T.,Trinity 24,Epistle,,558,837,Jak święte Imię Twe Boże,"How holy is your name, God","Gott, unser Gott, wie heilig ist",German,probable,,,,,
+538,24. N. po S. T.,Trinity 24,Epistle,,563,837,O któż mi da tysiąc języków,O who will give me a thousand tongues,O daß ich tausend Zungen hätte,German,certain,,LSB 811,"Oh, That I Had a Thousand Voices",,
+539,24. N. po S. T.,Trinity 24,Epistle,,566,837,"Śpiewam Tobie, wieczny Panie","I sing to you, eternal Lord",Ich singe dir mit Herz und Mund,German,certain,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",,
+540,24. N. po S. T.,Trinity 24,Epistle,,747,837,"Tobie, o Boże mój! zaśpiewam","To you, O my God, I will sing","Dir, dir, Jehova, will ich singen",German,certain,,TLH 21,"Jehovah, Let Me Now Adore Thee",,
+541,25. N. po S. T.,Trinity 25,Gospel,,402,837,Winnicę z łaski swojej,"[His] vineyard, of his grace",,,,,,,,
+542,25. N. po S. T.,Trinity 25,Gospel,,624,837,"Ach, Boże, z nieba wejrzyj k'nam","Ah God, look down on us from heaven","Ach Gott, vom Himmel sieh darein",German,certain,"Ach Gott, vom Himmel sieh darein",,,,the register prints p. 624; the hymn is on p. 626
+543,25. N. po S. T.,Trinity 25,Gospel,,388,837,Kto tu chce Bogu służyć,Whoever here would serve God,,,,,,,,
+544,25. N. po S. T.,Trinity 25,Epistle,,447,837,"Ach cieszcie się, Chrześcianie","Ah, take comfort, Christians","Ach, lieben Christen, seid getrost",German,certain,"Ach, lieben Christen, seid getrost",,,,
+545,25. N. po S. T.,Trinity 25,Epistle,,459,837,Jezus nadzieja moja,Jesus [is] my hope,"Jesus, meine Zuversicht",German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+546,26. N. po S. T.,Trinity 26,Gospel,,478,838,O słowo gromu wieczności,"O word of thunder, eternity","O Ewigkeit, du Donnerwort",German,certain,,KELG 434,"Eternity, Thou Thunderous Word",,
+547,26. N. po S. T.,Trinity 26,Gospel,,487,838,Radośny głosie wieczności,Joyful voice of eternity,"O Ewigkeit, du Freudenwort",German,certain,,,,,
+548,26. N. po S. T.,Trinity 26,Gospel,,445,838,Świecka cześć i majętność,Worldly honour and wealth,Weltlich Ehr und zeitlich Gut,German,certain,Weltlich Ehr und zeitlich Gut,,,,
+549,26. N. po S. T.,Trinity 26,Gospel,,437,838,"Kto mówi, że Boga miłuje",Whoever says that he loves God,So jemand spricht: Ich liebe Gott,German,certain,,,,,
+550,26. N. po S. T.,Trinity 26,Gospel,,485,838,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanzas 26 ff.
+551,26. N. po S. T.,Trinity 26,Epistle,,375,838,"O Boże, racz się zmiłować, a","O God, deign to have mercy","Ach Gott, thu dich erbarmen",German,probable,"Ach Gott, thu dich erbarmen",,,,
+552,26. N. po S. T.,Trinity 26,Epistle,,653,838,Ach moj niebieski Panie Boże,Ah my heavenly Lord God,,,certain,,,,Ach mój niebieski Panie,"Trzecieski's, as Heczko's Kancjonał has it"
+553,26. N. po S. T.,Trinity 26,Epistle,,670,838,"Jako ja, Pan Bóg twoj żywy","As I, the Lord your God, live","So wahr ich lebe, spricht dein Gott",German,certain,,SSB03 307,"Yea, as I Live, Thy Maker Saith",,
+554,26. N. po S. T.,Trinity 26,Epistle,,331,838,"Panie, jako bardzo błądzą","Lord, how greatly they err",,,,,,,,
+555,26. N. po S. T.,Trinity 26,Epistle,,296,838,Bogu dusza ufa moja,My soul trusts in God,,,,,,,,"Psalm 62 (stanza 4: ""Ufaj Bogu duszo moja""; the register prints ""Bogu ufaj duszo moja"")"
+556,26. N. po S. T.,Trinity 26,Epistle,,582,838,Przeciwnicy krzyża grożą,The enemies of the cross threaten,Die Feinde deines Kreuzes drohn,German,certain,,,,,"stanzas 8, 9"
+557,27. N. po S. T.,Trinity 27,Gospel,,471,838,Naucz mię obliczać Panie,"Teach me to number, Lord",,,,,,,,
+558,27. N. po S. T.,Trinity 27,Gospel,,472,838,Naucz mię sam o Panie,"Teach me yourself, O Lord","Herr, lehre mich bedenken",German,probable,,,,,
+559,27. N. po S. T.,Trinity 27,Gospel,,483,838,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanzas 17 ff.
+560,27. N. po S. T.,Trinity 27,Gospel,,682,838,Póki jeszcze żyjesz,While you still live,"Noch heute, weil du lebst",German,certain,,,,,
+561,27. N. po S. T.,Trinity 27,Gospel,,670,838,"Jako ja, Pan Bóg twoj żywy","As I, the Lord your God, live","So wahr ich lebe, spricht dein Gott",German,certain,,SSB03 307,"Yea, as I Live, Thy Maker Saith",,"stanzas 6, 7"
+562,27. N. po S. T.,Trinity 27,Epistle,,416,838,Przyszłoć nam pewne zbawienie,Sure salvation has come to us,Es ist das Heil uns kommen her,German,certain,Es ist das Heil uns kommen her,,,,stanzas 8-11
+563,27. N. po S. T.,Trinity 27,Epistle,,679,838,"Ocućcie się, wszyscy ludzie","Awake, all people",,,,,,,,
+564,27. N. po S. T.,Trinity 27,Epistle,,472,838,"O Boże, racz się zmiłować bym","O God, deign to have mercy, that I",,,probable,,,,"O Boże, racz się zmiłować","Henczel's, as Heczko's Kancjonał has it"
+565,Przy skończeniu Roku kościelnego,End of the church year,,,130,838,Pomożcie mi wysławiać,Help me to extol,Helft mir Gottes Güte preisen,German,certain,Helft mir Gotts Güte preisen,,,,the register gives no page; the hymn is on p. 130
+566,Przy skończeniu Roku kościelnego,End of the church year,,,131,839,Rozliczne uczynności sławmy,Let us glorify the manifold kindnesses,,,,,,,,"stanzas 1-4, 13, 14"
+567,Przy skończeniu Roku kościelnego,End of the church year,,,277,839,Cześć Najwyższemu,Honour to the Most High,,,,,,,,"stanzas 14, 15"
+568,Przy skończeniu Roku kościelnego,End of the church year,,,550,839,Chwalcie Pana w świątnicy,Praise the Lord in [his] sanctuary,,,,,,,,stanzas 5-7; Psalm 150
+569,Przy skończeniu Roku kościelnego,End of the church year,,,563,839,Nuż Bogu dziękujcie,"Come, give thanks to God",Nun danket alle Gott,German,certain,,LSB 895,Now Thank We All Our God,,
+570,Przy skończeniu Roku kościelnego,End of the church year,,,572,839,Znaj każdy dobrodziejstwa,Let everyone know the benefits,,,,,,,,
+571,Na S. Oczyść. P. M.,Purification of Mary (2 Feb),Gospel,,453,839,Chrystus żywotem moim,Christ [is] my life,"Christus, der ist mein Leben",German,certain,,LSB 742,For Me to Live Is Jesus,,
+572,Na S. Oczyść. P. M.,Purification of Mary (2 Feb),Gospel,,497,839,Idę w wesołem sumnieniu,I go with a joyful conscience,Mit Fried und Freud ich fahr dahin,German,probable,Mit Fried und Freud ich fahr dahin,,,,
+573,Na S. Oczyść. P. M.,Purification of Mary (2 Feb),Gospel,,422,839,Wiem dobrze w kogo uwierzyłem,I know well in whom I have believed,,,certain,,,,"Wiem dobrze, w kogo uwierzyłem","the register of German hymns gives 'Ich weiß, ich weiß, an wen ich glaube' at p. 422; Heczko's Kancjonał has the hymn as a Polish original"
+574,Na S. Oczyść. P. M.,Purification of Mary (2 Feb),Gospel,,449,839,Baranku Boży Jezu moj,"Lamb of God, my Jesus","O Jesu, Gottes Lämmelein",German,certain,,WELS12 638,"O Jesus, Very Lamb Divine",,
+575,S. Zwiastowania P. Maryi.,Annunciation (25 March),Gospel and Epistle,,368,840,"Zawitaj, wieczna jasności","Welcome, eternal brightness",,,,,,,,
+576,S. Zwiastowania P. Maryi.,Annunciation (25 March),Gospel and Epistle,,586,840,"Jak chcesz, Jezu Panie","As you will, Lord Jesus","Mein Jesu, wie du willst",German,certain,,TLH 420,"My Jesus, as Thou Wilt",,
+577,S. Jana Chrzciciela.,St John the Baptist (24 June),Gospel,,300,840,O duszo moja podnieś się,"O my soul, lift yourself up","O meine Seel, erhebe dich",German,certain,,,,,
+578,S. Jana Chrzciciela.,St John the Baptist (24 June),Gospel,,417,840,"Tak Pan Bóg świat umiłował, dziwuj","The Lord God so loved the world, wonder",Also hat Gott die Welt geliebt,German,certain,,,,,
+579,S. Jana Chrzciciela.,St John the Baptist (24 June),Gospel,,368,840,"Zawitaj, wieczna jasności","Welcome, eternal brightness",,,,,,,,
+580,S. Jana Chrzciciela.,St John the Baptist (24 June),Epistle,,68,840,Jakże ja święty Panie,"How [shall] I, holy Lord, [receive you]",Wie soll ich dich empfangen,German,probable,Wie soll ich dich empfangen,,,,
+581,S. Jana Chrzciciela.,St John the Baptist (24 June),Epistle,,70,840,I ziemia i cokolwiek,Both the earth and whatever [is in it],,,,,,,,
+582,S. Jana Chrzciciela.,St John the Baptist (24 June),Epistle,,83,840,"Witaj, Jezu Chryste","Hail, Jesus Christ",,,certain,,,,Witaj Jezu Chryste,
+583,S. Nawiedzenia P. Maryi.,Visitation of Mary (2 July),Gospel,,310,841,W Bogu ufać jest stale trwać,To trust in God is to stand firm,"Wer Gott vertraut, hat wohl gebaut",German,probable,,LSB 714,Who Trusts in God a Strong Abode,,"the register of German hymns gives it and 'Auf meinen lieben Gott' at p. 310, which has this hymn and 'W tobie, o moj Panie'"
+584,S. Nawiedzenia P. Maryi.,Visitation of Mary (2 July),Gospel,,408,841,Adam świat cały zaraził,Adam infected the whole world,Durch Adams Fall ist ganz verderbt,German,certain,Durch Adams Fall ist ganz verderbt,,,,stanza 7
+585,S. Nawiedzenia P. Maryi.,Visitation of Mary (2 July),Gospel,,300,841,O duszo moja podnieś się,"O my soul, lift yourself up","O meine Seel, erhebe dich",German,certain,,,,,
+586,S. Nawiedzenia P. Maryi.,Visitation of Mary (2 July),Epistle,,365,841,O jutrzenko z wysokości,O morning star from on high,Wie schön leuchtet der Morgenstern,German,certain,Wie schön leuchtet der Morgenstern,,,,
+587,S. Nawiedzenia P. Maryi.,Visitation of Mary (2 July),Epistle,,368,841,"Zawitaj, wieczna jasności","Welcome, eternal brightness",,,,,,,,
+588,S. Nawiedzenia P. Maryi.,Visitation of Mary (2 July),Epistle,,87,841,A ludziom pokoj na ziemi,And to men peace on earth,,,,,,,,
+589,S. Michała.,St Michael (29 Sept),Gospel and Epistle,,288,841,Tak nas woła sam Syn Boży,So the Son of God himself calls us,"Kommt her zu mir, spricht Gottes Sohn",German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+590,S. Michała.,St Michael (29 Sept),Gospel and Epistle,,443,842,Nie mówię: żem go już otrzymał,I do not say that I have already obtained it,"Nicht, daß ich's schon ergriffen hätte",German,certain,,,,,stanza 9
+591,S. Michała.,St Michael (29 Sept),Gospel and Epistle,,481,842,Pomnijcie ludzie pomnijcie,"Remember, people, remember","Denket doch, ihr Menschenkinder",German,certain,,,,,stanza 20
+592,S. Michała.,St Michael (29 Sept),Gospel and Epistle,,617,842,"Dzięki, Boże, czynię","I give thanks, God",,,,,,,,"the register of German hymns gives 'Ich danke dir, mein Gott' at p. 617, as it does at p. 57 for another hymn"
+593,S. Michała.,St Michael (29 Sept),Gospel and Epistle,,397,842,Od ciebie zbawicielu grzesznych,"From you, Saviour of sinners",,,,,,,,the register of German hymns gives 'Du hast Erlöser aller Sünde' at p. 397
+594,S. Michała.,St Michael (29 Sept),Gospel and Epistle,,168,842,"Jezu, któryś śmierci sam","Jesus, who [tasted] death yourself","Jesu, der du selbsten wohl",German,probable,,,,,
+595,S. Michała.,St Michael (29 Sept),Gospel and Epistle,,465,842,Książę żywota Panie,"Lord, Prince of life","Zu dir, du Fürst des Lebens",German,certain,,,,,
+596,S. Michała.,St Michael (29 Sept),Gospel and Epistle,,453,842,Chrystus żywotem moim,Christ [is] my life,"Christus, der ist mein Leben",German,certain,,LSB 742,For Me to Live Is Jesus,,
+597,Szym. i Judy.,Ss Simon and Jude (28 Oct),Epistle,,26,842,Chwalcie społecznie,Praise [him] together,Nun preiset alle Gottes Barmherzigkeit,German,probable,,TLH 28,Now Let All Loudly Sing Praise,,
+598,Szym. i Judy.,Ss Simon and Jude (28 Oct),Epistle,,553,842,"Ciebie Boga znamy, Panem","You we acknowledge as God, as Lord",Te Deum laudamus,Latin,probable,Te Deum laudamus,,,,"it opens as the Te Deum does (""te Dominum confitemur"")"
+599,Szym. i Judy.,Ss Simon and Jude (28 Oct),Epistle,,560,842,Ku czci Panu zakrzyknijcie,Shout to the Lord's honour,,,,,,,,Psalm 100
+600,Szym. i Judy.,Ss Simon and Jude (28 Oct),Epistle,,630,842,Drogą ciasną drogą trudną,"By a narrow way, a hard way","Die Bahn ist rauh, auf der ich hier",German,probable,,,,,
+601,Szym. i Judy.,Ss Simon and Jude (28 Oct),Epistle,,636,842,Na woli Pańskiej spolegam,I rely on the Lord's will,,,,,,,,"the register of German hymns gives 'Will mir Gott wohl, so geht' at p. 636; Heczko's Kancjonał ascribes the hymn to Jan Malina"
+602,Szym. i Judy.,Ss Simon and Jude (28 Oct),Epistle,,388,842,Kto tu chce Bogu służyć,Whoever here would serve God,,,,,,,,
+603,Szym. i Judy.,Ss Simon and Jude (28 Oct),Epistle,,459,842,Jezus nadzieja moja,Jesus [is] my hope,"Jesus, meine Zuversicht",German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+604,Szym. i Judy.,Ss Simon and Jude (28 Oct),Epistle,,505,842,O jakoście wy błogosławieni,O how blessed you are,"O wie selig seid ihr doch, ihr Frommen",German,certain,,LSB 679,"Oh, How Blest Are They",,
+605,Na Święto Poświęcenia Kościoła.,Church Dedication,,,395,842,O jak są miłe twe przybytki,O how lovely are your dwellings,,,,,,,,Psalm 84
+606,Na Święto Poświęcenia Kościoła.,Church Dedication,,,560,842,Ku czci Panu zakrzyknijcie,Shout to the Lord's honour,,,,,,,,Psalm 100
+607,Na Święto Żniwowe.,Thanksgiving,,,554,842,Duszo śpiewaj Panu pieśń,"Soul, sing a song to the Lord",,,,,,,,
+608,Na Święto Żniwowe.,Thanksgiving,,,559,842,"Królu na ziemi, i na wielkiem niebie",King on earth and in great heaven,,,,,,,,
+609,Na Święto Żniwowe.,Thanksgiving,,,566,843,"Śpiewam Tobie, wieczny Panie","I sing to you, eternal Lord",Ich singe dir mit Herz und Mund,German,certain,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",,
+610,Na Święto Żniwowe.,Thanksgiving,,,592,843,"Boże, twa moc opatruje","God, your might provides","Gott, deine weise Macht erhält",German,probable,,,,,
+611,Na Święto Żniwowe.,Thanksgiving,,,597,843,Tobie Dawco wszech darow Panie,"To you, Giver of all gifts, Lord","Dir, du Geber aller Gaben",German,certain,,,,,
+612,W dzień pokutny.,Day of Repentance (Bußtag),,,682,843,Pomożże nam z grzechów,"Help us, then, out of [our] sins",,,,,,,,
+613,Na pamiątkę Reformacyi.,Reformation (31 Oct),,,391,844,Potężnym grodem jest nam Bóg,A mighty fortress is our God,Ein feste Burg ist unser Gott,German,certain,Ein feste Burg ist unser Gott,,,,
+614,Na pamiątkę Reformacyi.,Reformation (31 Oct),,,397,844,Od ciebie zbawicielu grzesznych,"From you, Saviour of sinners",,,,,,,,the register of German hymns gives 'Du hast Erlöser aller Sünde' at p. 397
+615,Na pamiątkę Zmarłych.,Commemoration of the dead,,,505,844,O jakoście wy błogosławieni,O how blessed you are,"O wie selig seid ihr doch, ihr Frommen",German,certain,,LSB 679,"Oh, How Blest Are They",,

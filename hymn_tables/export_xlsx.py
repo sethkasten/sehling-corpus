@@ -337,6 +337,15 @@ def main():
          'Sundays (as an example), Danksagen wir alle Gott at Christmas, Christ lag in Todesbanden at Easter and Komm, '
          'Gott Schöpfer at Pentecost. Each is named by the lexicon, else by its own first line. An old German witness, '
          'which Appendix 8.A counts.', BODY),
+        ('Fiedler, Kancyonał (1880): the hymns that the Polish Lutheran hymnal of Prussian Silesia, in Robert '
+         'Fiedler\'s revision (Brzeg, 1880; his preface of 1859), names by first line in its third register, "Rejestr '
+         'Pieśni na Niedziele i Święta", for the Gospel and the Epistle of each Sunday and feast, by the page of the book, '
+         'one witness; Easter Tuesday\'s "the same" on that day as Easter Monday\'s. Its references to sections and '
+         'pages, and its hymns for ordinations, harvests, war and peace and the beginning and end of the service, are '
+         'not loaded. Its rows give the first lines as the book\'s first register prints them, with a literal English '
+         'gloss; a hymn is named by the lexicon, else by the index\'s row, by the German original that the book\'s '
+         'register of hymns from the German gives, else as Heczko\'s Kancjonał names the same hymn, else by that German, '
+         'else by its own first line. A modern witness.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
          'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '
