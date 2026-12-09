@@ -1,0 +1,415 @@
+# -*- coding: utf-8 -*-
+"""Export the sixteen Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
+readers of those lists: the hymns they give for the Sundays and holy days, with the days named as the Book of
+Common Prayer (1662) names them and in its order. It only reads hymns.db and the lists' CSVs (through
+export_xlsx.load() and merge_anglican); hymns.xlsx, the whole database's workbook, is export_xlsx.py's and
+is not touched.
+
+The counts are formulas. openpyxl writes them without values, and Excel computes them when it opens the
+file; for a viewer that does not compute formulas, recalculate the file first (in LibreOffice, for
+instance).
+
+    py hymn_tables/export_anglican_xlsx.py
+"""
+import collections, os, re, sys
+from openpyxl import Workbook
+from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+from openpyxl.utils import get_column_letter
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import export_xlsx as X
+import merge_anglican as M
+import traditions
+
+OUT = os.path.join(HERE, '..', 'Anglican_Hymn_Lists.xlsx')
+
+FONT = 'Arial'
+BODY = Font(name=FONT, size=10)
+BOLD = Font(name=FONT, size=10, bold=True)
+TITLE = Font(name=FONT, size=14, bold=True, color='1F3864')
+HEAD = Font(name=FONT, size=11, bold=True, color='1F3864')
+HDR_FILL = PatternFill('solid', fgColor='1F3864')
+HDR_FONT = Font(name=FONT, size=10, bold=True, color='FFFFFF')
+ALT_FILL = PatternFill('solid', fgColor='F2F5FA')
+THIN = Side(style='thin', color='BFBFBF')
+TOP = Alignment(vertical='top')
+WRAP = Alignment(vertical='top', wrap_text=True)
+
+# the lists, oldest first: witness in hymns.db, short name, year, church, the book and what is taken from it
+LISTS = [
+ ('Wither, The Hymnes and Songs of the Church (1623)', 'Wither 1623', '1623', 'Church of England',
+  "George Wither, The Hymnes and Songs of the Church (London, 1623), with tunes by Orlando Gibbons. Its songs for "
+  "the feasts, Advent to Trinity Sunday (two at Christmas), for the saints' days of the Prayer Book, St Andrew to "
+  "All Saints, and for Rogation week, St George's day and the Ember weeks, one to each. Its song for every Sunday "
+  "and those for other occasions are not included."),
+ ('Ken, Hymns for all the Festivals of the Year (1721)', 'Ken 1721', '1721', 'Church of England',
+  "Thomas Ken, bishop of Bath and Wells, Hymns for all the Festivals of the Year (in his Works, 1721), read in the "
+  "edition Bishop Ken's Christian Year (London, 1868): a poem for each Sunday and holy day, Advent Sunday to the "
+  "twenty-fifth Sunday after Trinity, and the saints' days. Devotional verse rather than hymns for singing."),
+ ('Woodd, Select Psalms and Hymns, according to the Sundays and Holidays (1821)', 'Woodd 1821', '1821',
+  'Church of England',
+  "Basil Woodd, Select Psalms and Hymns, according to the Sundays, Holidays, &c. throughout the year, the second "
+  "part of his New Metrical Version of the Psalms of David (new edition, 1821; first printed 1794): one hymn or "
+  "more for each Sunday and holy day, each under a text of Scripture. The metrical psalms it names for each day "
+  "are not included."),
+ ('Heber, Hymns for the Weekly Church Service (1827)', 'Heber 1827', '1827', 'Church of England',
+  "Reginald Heber, Hymns, written and adapted to the weekly church service of the year (New York, 1827): the hymns "
+  "he wrote or chose for each Sunday and holy day of the Book of Common Prayer, one to four a day. A hymn headed "
+  "for two days is given on both."),
+ ('Layman, A Selection of Psalms and Hymns (1829)', 'Layman 1829', '1829', 'Church of England',
+  "A Selection of Psalms and Hymns, adapted in portions, for every Sunday and festival of the Church of England, "
+  "by a Layman (London: Rivington, 1829): for each day a metrical psalm and a hymn for the morning, and the same "
+  "for the evening. The morning hymn is given."),
+ ('Quebec, Psalms and Hymns (1834)', 'Quebec 1834', '1834', 'Church of England in Canada (Diocese of Quebec)',
+  "A Selection of Psalms and Hymns for every Sunday and principal festival throughout the year, for the "
+  "congregations of the Diocese of Quebec (Toronto, 1834): its general index gives each day three psalms of the "
+  "New Version and one hymn (three at Christmas, two at Easter and Whitsun). The hymns are given."),
+ ('Stretton, Church Hymns (1850)', 'Stretton 1850', '1850', 'Church of England',
+  "Henry Stretton, Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical "
+  "Year, as observed in the Church of England (London: Rivington, 1850): one to three hymns for each Sunday and "
+  "holy day. Where a rubric lets a day's hymns serve the days after it, they are given on those days too. The "
+  "hymns for Evensong and for occasions are not included."),
+ ('Wordsworth, The Holy Year (1864)', 'Wordsworth 1864', '1864', 'Church of England',
+  "Christopher Wordsworth, The Holy Year (new edition, 1864): the hymns that its 'Calendar of Hymns for Sundays, "
+  "Holydays, and other Occasions' gives each Sunday and holy day, his own and those of its supplement."),
+ ('New Mitre Hymnal (1875)', 'New Mitre 1875', '1875', 'Anglican',
+  "The New Mitre Hymnal (1875): 'An arrangement of hymns for every Sunday throughout the year, exclusive of "
+  "morning, evening, and sacramental hymns', four or more hymns to a Sunday, the first two those the book prints "
+  "for the day."),
+ ('Common Praise (1893)', 'Common Praise 1893', '1893', 'Church of England',
+  "Common Praise; Psalms, Hymns, and Spiritual Songs, for use in the Church of England (London: Church of England "
+  "Book Society; twelfth edition, 1893; first edition 1879): its table 'Hymns appropriate for particular Sundays', "
+  "seven hymns for each Sunday and for Christmas Day, the Epiphany, Ash Wednesday, Good Friday and Ascension Day."),
+ ('English Hymnal (1906)', 'English Hymnal 1906', '1906', 'Church of England',
+  "The English Hymnal (London, 1906): its table 'Hymns arranged for Sundays and Holy Days' gives hymns for "
+  "Mattins, the Holy Communion, Evensong and the procession. The first hymn of the Holy Communion, sung before the "
+  "Gospel (often the medieval sequence), is given."),
+ ('Lowrie, A Yearly Table of Hymns (1917)', 'Lowrie 1917', '1917', 'Episcopal Church (USA)',
+  "Walter Lowrie, 'A Yearly Table of Hymns', in The Living Church Annual and Churchman's Almanac for 1917 "
+  "(Milwaukee): the table he used at St Paul's Church in Rome, five hymns for the morning service and five for "
+  "the evening of each Sunday and holy day, by number in the Church Hymnal of 1892. The morning hymn before the "
+  "sermon is given."),
+ ('Douglas, Notes on the New Hymnal (1921-22)', 'Douglas 1921-22', '1921-22', 'Episcopal Church (USA)',
+  "Winfred Douglas, 'Notes on the New Hymnal', in The Living Church (Milwaukee), December 1921 to December 1922: "
+  "hymns for the Holy Communion of each Sunday and holy day, by number in the Hymnal of 1916. The Sequence hymn, "
+  "sung between the Epistle and the Gospel, is given, with his alternatives."),
+ ('Songs of Praise (1931)', 'Songs of Praise 1931', '1931', 'Church of England',
+  "Songs of Praise, enlarged edition (London: Oxford University Press, 1931): its 'Hymns arranged for Sundays and "
+  "other days throughout the year'. The hymn of the Communion that it marks (G), for the day's Gospel, is given; "
+  "the great days mark none and are not included."),
+ ('Book of Common Praise (1938)', 'Book of Common Praise 1938', '1938', 'Church of England in Canada',
+  "The Book of Common Praise, the hymnal of the Church of England in Canada (revised edition, 1938): its table of "
+  "hymns for the Sundays and holy days. The 'Praise (Sequence)' hymn of the morning service is given, and both "
+  "hymns where a cell gives two."),
+ ('The Hymnal 1940 (Episcopal Church)', 'Hymnal 1940', '1940', 'Episcopal Church (USA)',
+  "The Hymnal 1940 of the Protestant Episcopal Church in the U.S.A.: its 'Liturgical Index. Hymns Suggested for "
+  "the Services of the Church Year'. The Sequence hymn of the Holy Communion is given."),
+]
+SHORT = {w: s for w, s, _y, _c, _d in LISTS}
+ORDER = {w: i for i, (w, *_rest) in enumerate(LISTS)}
+
+ORDINAL = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth', 'Tenth', 'Eleventh',
+           'Twelfth', 'Thirteenth', 'Fourteenth', 'Fifteenth', 'Sixteenth', 'Seventeenth', 'Eighteenth', 'Nineteenth',
+           'Twentieth', 'Twenty-first', 'Twenty-second', 'Twenty-third', 'Twenty-fourth', 'Twenty-fifth',
+           'Twenty-sixth']
+LENT = ['Invocavit', 'Reminiscere', 'Oculi', 'Laetare', 'Judica']
+EASTER = ['Quasimodogeniti', 'Misericordias Domini', 'Jubilate', 'Cantate', 'Rogate']
+# the database's days -> the Prayer Book's names, in its order: the Sundays and holy days from Advent to the
+# Sunday next before Advent, with the three holy days after Christmas Day where the Prayer Book has them;
+# then the saints' days from St Andrew; then the days that are not of the calendar
+DAYS = ([(f'Advent {i}', f'The {ORDINAL[i - 1]} Sunday in Advent') for i in range(1, 5)] + [
+ ('Christmas Eve', 'Christmas Eve'),
+ ('Christmas', 'Christmas Day'),
+ ('St Stephen (26 Dec)', "Saint Stephen's Day (26 Dec)"),
+ ('St John the Evangelist (27 Dec)', "Saint John the Evangelist's Day (27 Dec)"),
+ ('Holy Innocents (28 Dec)', "The Innocents' Day (28 Dec)"),
+ ('Sunday after Christmas', 'The Sunday after Christmas Day'),
+ ('New Year (Circumcision)', 'The Circumcision of Christ (1 Jan)'),
+ ('Sunday after New Year', "The Sunday after New Year's Day"),
+ ('Christmas 2', 'The Second Sunday after Christmas'),
+ ('Epiphany', 'The Epiphany (6 Jan)'),
+ ('Baptism of Christ (Octave of Epiphany)', 'The Baptism of Christ (the Octave of the Epiphany)')]
+ + [(f'Epiphany {i}', f'The {ORDINAL[i - 1]} Sunday after the Epiphany') for i in range(1, 7)] + [
+ ('Septuagesima', 'Septuagesima Sunday'),
+ ('Sexagesima', 'Sexagesima Sunday'),
+ ('Quinquagesima (Estomihi)', 'Quinquagesima Sunday'),
+ ('Ash Wednesday', 'Ash Wednesday')]
+ + [(f'Lent {i} ({LENT[i - 1]})', f'The {ORDINAL[i - 1]} Sunday in Lent') for i in range(1, 6)] + [
+ ('Palm Sunday', 'The Sunday next before Easter'),
+ ('Holy Week', 'Holy Week'),
+ ('Holy Monday', 'Monday before Easter'),
+ ('Holy Tuesday', 'Tuesday before Easter'),
+ ('Holy Wednesday', 'Wednesday before Easter'),
+ ('Maundy Thursday', 'Thursday before Easter'),
+ ('Good Friday', 'Good Friday'),
+ ('Holy Saturday', 'Easter Even'),
+ ('Easter', 'Easter Day'),
+ ('Easter Monday', 'Monday in Easter Week'),
+ ('Easter Tuesday', 'Tuesday in Easter Week')]
+ + [(f'Easter {i} ({EASTER[i - 1]})', f'The {ORDINAL[i - 1]} Sunday after Easter') for i in range(1, 6)] + [
+ ('Rogation days', 'The Rogation Days'),
+ ('Ascension', 'Ascension Day'),
+ ('Sunday after Ascension (Exaudi)', 'The Sunday after Ascension Day'),
+ ('Pentecost', 'Whitsunday'),
+ ('Pentecost Monday', 'Monday in Whitsun Week'),
+ ('Pentecost Tuesday', 'Tuesday in Whitsun Week'),
+ ('Trinity Sunday', 'Trinity Sunday')]
+ + [(f'Trinity {i}', f'The {ORDINAL[i - 1]} Sunday after Trinity') for i in range(1, 27)] + [
+ # the lists' "Last Sunday after Trinity" and "Sunday next before Advent", whatever its number in the year
+ ('Trinity 27', 'The Sunday next before Advent'),
+ ('St Andrew (30 Nov)', "Saint Andrew's Day (30 Nov)"),
+ ('St Thomas (21 Dec)', 'Saint Thomas the Apostle (21 Dec)'),
+ ('Conversion of St Paul (25 Jan)', 'The Conversion of Saint Paul (25 Jan)'),
+ ('Purification of Mary (2 Feb)', 'The Purification of Saint Mary the Virgin (2 Feb)'),
+ ('St Matthias (24 Feb)', "Saint Matthias's Day (24 Feb)"),
+ ('Annunciation (25 March)', 'The Annunciation of the Blessed Virgin Mary (25 Mar)'),
+ ('St George (23 April)', "Saint George's Day (23 Apr)"),
+ ('St Mark (25 April)', "Saint Mark's Day (25 Apr)"),
+ ('Ss Philip and James (1 May)', "Saint Philip and Saint James's Day (1 May)"),
+ ('St Barnabas (11 June)', 'Saint Barnabas the Apostle (11 June)'),
+ ('St John the Baptist (24 June)', "Saint John Baptist's Day (24 June)"),
+ ('St Peter and St Paul (29 June)', "Saint Peter's Day (29 June)"),
+ ('St James (25 July)', 'Saint James the Apostle (25 July)'),
+ ('Transfiguration', 'The Transfiguration of Christ (6 Aug)'),
+ ('St Bartholomew (24 Aug)', 'Saint Bartholomew the Apostle (24 Aug)'),
+ ('St Matthew (21 Sept)', 'Saint Matthew the Apostle (21 Sept)'),
+ ('St Michael (29 Sept)', 'Saint Michael and All Angels (29 Sept)'),
+ ('St Luke (18 Oct)', 'Saint Luke the Evangelist (18 Oct)'),
+ ('Ss Simon and Jude (28 Oct)', 'Saint Simon and Saint Jude (28 Oct)'),
+ ('All Saints (1 Nov)', "All Saints' Day (1 Nov)"),
+ ('Remembrance Day (11 Nov)', 'Remembrance Day (11 Nov)'),
+ ('Common of Apostles', 'Apostles and Evangelists (in common)'),
+ ('Feasts of the Virgin Mary', 'Feasts of the Blessed Virgin Mary'),
+ ('Ember weeks', 'The Ember Days'),
+ ('Church Dedication', 'The Dedication of a Church'),
+ ('Thanksgiving', 'Thanksgiving Day'),
+])
+DAY = dict(DAYS)
+DAY_ORDER = {d: i for i, (d, _n) in enumerate(DAYS)}
+# the whole database groups the Te Deum with Luther's German Te Deum; here it keeps the Prayer Book's name
+DISPLAY = {'Herr Gott, dich loben wir': 'Te Deum laudamus'}
+
+def number(v):
+    return int(v) if re.fullmatch(r'\d+', v or '') else (v or '')
+
+def load():
+    """one dict to each Anglican row of hymns.db, with its list's CSV entry"""
+    out = []
+    for r in X.load():
+        if traditions.tradition(r['wit']) != 'Anglican':
+            continue
+        if r['wit'] not in SHORT:
+            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the sixteen lists')
+        if r['occ'] not in DAY:
+            raise SystemExit(f'export_anglican_xlsx: no Prayer Book name for the day {r["occ"]!r}')
+        e = M._entry(r['src'])
+        original = ''
+        if e['original'] and e['confidence'] in M.NAMED:
+            original = e['original'] + (f' ({e["original_language"]})' if e['original_language'] else '')
+            if e['confidence'] == 'probable':
+                original += ', probably'
+        note = e['note']
+        if e.get('issue'):                       # Douglas's weekly notes: the issue ("The Living Church, 3 December 1921")
+            note = e['issue'] + (f'; {note}' if note else '')
+        out.append({'occ': r['occ'], 'day': DAY[r['occ']], 'printed_day': e['day_printed'], 'wit': r['wit'],
+                    'list': SHORT[r['wit']], 'use': e['use'], 'no': number(e['number']), 'page': number(e['page']),
+                    'first': r['orig'], 'author': e['author'], 'hymn': DISPLAY.get(r['ident'], r['ident']),
+                    'original': original, 'note': note, 'seq': int(e['seq'])})
+    out.sort(key=lambda x: (DAY_ORDER[x['occ']], ORDER[x['wit']], x['seq']))
+    return out
+
+def header(ws, heads, widths, freeze='B2'):
+    ws.append(heads)
+    for c in range(1, len(heads) + 1):
+        cell = ws.cell(row=1, column=c)
+        cell.fill, cell.font = HDR_FILL, HDR_FONT
+        cell.alignment = Alignment(vertical='center', wrap_text=True)
+    ws.row_dimensions[1].height = 30
+    ws.freeze_panes = freeze
+    for i, w in enumerate(widths, start=1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+
+def main():
+    rows = load()
+    days = sorted({r['occ'] for r in rows}, key=DAY_ORDER.get)
+    n = len(rows)
+    wb = Workbook()
+    wb.properties.title = 'Hymns for the Sundays and holy days in sixteen Anglican lists, 1623-1940'
+    wb.properties.creator = 'hymn_tables/export_anglican_xlsx.py'
+
+    # ---------------- All entries ----------------
+    ae = wb.active
+    ae.title = 'All entries'
+    header(ae, ['Day', 'Day as the book names it', 'List', 'Use', 'No.', 'Page', 'First line as printed', 'Author',
+                'Hymn', 'Original', 'Note'], [34, 30, 22, 20, 7, 7, 44, 24, 40, 30, 50])
+    for r in rows:
+        ae.append([r['day'], r['printed_day'], r['list'], r['use'], r['no'], r['page'], r['first'], r['author'],
+                   r['hymn'], r['original'], r['note']])
+    for row in ae.iter_rows(min_row=2, max_row=n + 1, max_col=11):
+        for c in row:
+            c.font, c.alignment = BODY, TOP
+    ae.auto_filter.ref = f'A1:K{n + 1}'
+    LIST_COL, HYMN_COL = f"'All entries'!$C$2:$C${n + 1}", f"'All entries'!$I$2:$I${n + 1}"
+
+    # ---------------- By day ----------------
+    bd = wb.create_sheet('By day', 0)
+    header(bd, ['Day', 'Hymn', 'Lists', 'Which lists', 'As printed'], [34, 40, 7, 40, 70], freeze='C2')
+    groups = collections.defaultdict(lambda: collections.defaultdict(list))
+    for r in rows:
+        groups[r['occ']][r['hymn']].append(r)
+    rn, band, three = 2, False, 0
+    for d in days:
+        band = not band
+        items = sorted(groups[d].items(), key=lambda kv: (-len({x['wit'] for x in kv[1]}), kv[0].lower()))
+        for hymn, rs in items:
+            wits = sorted({x['wit'] for x in rs}, key=ORDER.get)
+            forms = collections.OrderedDict()
+            for x in sorted(rs, key=lambda x: ORDER[x['wit']]):
+                forms.setdefault(x['first'], [])
+                if x['list'] not in forms[x['first']]:
+                    forms[x['first']].append(x['list'])
+            printed = (next(iter(forms)) if len(forms) == 1 else
+                       '; '.join(f'{f} ({", ".join(ls)})' for f, ls in forms.items()))
+            bd.cell(row=rn, column=1, value=DAY[d])
+            bd.cell(row=rn, column=2, value=hymn)
+            # the number of lists: the names in column D, which are separated by semicolons
+            bd.cell(row=rn, column=3, value=f'=IF(D{rn}="",0,LEN(D{rn})-LEN(SUBSTITUTE(D{rn},";",""))+1)')
+            bd.cell(row=rn, column=4, value='; '.join(SHORT[w] for w in wits))
+            bd.cell(row=rn, column=5, value=printed)
+            many = len(wits) >= 3
+            three += many
+            for col in range(1, 6):
+                c = bd.cell(row=rn, column=col)
+                c.font = BOLD if (col <= 2 and many) else BODY
+                c.alignment = WRAP if col in (4, 5) else TOP
+                c.border = Border(bottom=THIN)
+                if band:
+                    c.fill = ALT_FILL
+            bd.cell(row=rn, column=3).number_format = '0'
+            rn += 1
+    bd.auto_filter.ref = f'A1:E{rn - 1}'
+    by_day_rows = rn - 2
+
+    # ---------------- Matrix ----------------
+    mx = wb.create_sheet('Matrix', 1)
+    header(mx, ['Day', 'Lists'] + [s for _w, s, _y, _c, _d in LISTS], [34, 7] + [30] * len(LISTS), freeze='C2')
+    cells = collections.defaultdict(list)
+    for r in rows:
+        if r['first'] not in cells[(r['occ'], r['wit'])]:
+            cells[(r['occ'], r['wit'])].append(r['first'])
+    last_col = get_column_letter(2 + len(LISTS))
+    for i, d in enumerate(days, start=2):
+        mx.cell(row=i, column=1, value=DAY[d]).font = BOLD
+        c = mx.cell(row=i, column=2, value=f'=COUNTA(C{i}:{last_col}{i})')
+        c.font, c.number_format = BODY, '0'
+        mx.cell(row=i, column=1).alignment = c.alignment = TOP
+        for j, (w, *_rest) in enumerate(LISTS, start=3):
+            v = cells.get((d, w))
+            if v:
+                c = mx.cell(row=i, column=j, value='\n'.join(v))
+                c.font, c.alignment = BODY, WRAP
+    mx_last = len(days) + 1
+
+    # ---------------- Lists ----------------
+    ls = wb.create_sheet('Lists', 3)
+    header(ls, ['List', 'Year', 'Church', 'The book, and what is given from it', 'Entries', 'Days'],
+           [24, 9, 28, 100, 9, 8])
+    for i, (w, s, y, church, desc) in enumerate(LISTS, start=2):
+        col = get_column_letter(2 + i - 1)         # the list's column in Matrix: C for the first
+        ls.append([s, y, church, desc, f'=COUNTIF({LIST_COL},A{i})', f'=COUNTA(Matrix!{col}2:{col}{mx_last})'])
+        for c in ls[i]:
+            c.font, c.alignment = BODY, (WRAP if c.column in (3, 4) else TOP)
+        ls.cell(row=i, column=5).number_format = ls.cell(row=i, column=6).number_format = '0'
+    total = len(LISTS) + 2
+    ls.cell(row=total, column=1, value='All sixteen').font = BOLD
+    c = ls.cell(row=total, column=5, value=f'=SUM(E2:E{total - 1})')
+    c.font, c.number_format = BOLD, '0'
+    c = ls.cell(row=total, column=6, value=f'=COUNTA(Matrix!A2:A{mx_last})')
+    c.font, c.number_format = BOLD, '0'
+    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all sixteen, the days '
+            'on which any of them does.').font = BODY
+
+    # ---------------- Read me ----------------
+    rm = wb.create_sheet('Read me', 0)
+    rm.column_dimensions['A'].width = 110
+    rm.column_dimensions['B'].width = 10
+    text = [
+     ('Hymns for the Sundays and holy days in sixteen Anglican lists, 1623–1940', TITLE),
+     ('', BODY),
+     ('This workbook gathers the hymns that sixteen books and lists of the Church of England and of the Anglican '
+      'churches of Canada and the United States give for the Sundays and holy days of the Prayer Book year, from '
+      'George Wither\'s Hymnes and Songs of the Church (1623) to the Hymnal 1940 of the Episcopal Church. The sheet '
+      'Lists says what each book is and what is taken from it: a book\'s hymns for each day, or, where it gives '
+      'several services, the hymn of one place in the service (the Sequence before the Gospel, the morning hymn '
+      'before the sermon).', BODY),
+     ('They were transcribed for a study of the hymns that the Lutheran church orders and hymnals of the sixteenth '
+      'century and after assign to the Sundays and feasts, in which they stand beside the Lutheran lists for '
+      'comparison. This workbook has them alone.', BODY),
+     ('', BODY),
+     ('Sheets', HEAD),
+     ('By day: every hymn the lists give for each day, how many lists give it and which, and its first line as '
+      'they print it. Hymns given by three lists or more are in bold. Start here.', BODY),
+     ('Matrix: one row to a day, one column to a list, with the first lines as the list prints them.', BODY),
+     ('All entries: every entry of every list, with the day as the book names it, the place in the service, the '
+      'hymn\'s number and page, the author where the book gives one, and notes. Filter it by list or by day.', BODY),
+     ('Lists: the sixteen books, oldest first, and what is taken from each.', BODY),
+     ('On All entries, No. is the hymn\'s number in its book. Page is the book\'s page: the hymn\'s, for the lists '
+      'that cite their hymns by page (Ken, Woodd, Heber, Layman, Stretton) and for Wither\'s songs; for Lowrie\'s, '
+      'Songs of Praise\'s, the Book of Common Praise\'s and the Hymnal 1940\'s, the page of the table that gives '
+      'the list.', BODY),
+     ('', BODY),
+     ('Days', HEAD),
+     ('The days are named as the Book of Common Prayer (1662) names them, where it has them, and run in its order: the Sundays and '
+      'holy days from Advent Sunday to the Sunday next before Advent, then the saints\' days from St Andrew, then '
+      'the days that are not of the calendar (the Ember Days, the dedication of a church, Thanksgiving Day). '
+      'Column B of All entries gives each book\'s own heading for the day ("Trinity XXIV", "2nd Christmas", '
+      '"Sunday next before Advent"). The last Sunday of the Trinity season ("Last Sunday after Trinity", "Sunday '
+      'next before Advent") is one day here, whatever its number in the year.', BODY),
+     ('', BODY),
+     ('Hymns', HEAD),
+     ('One hymn is one line on By day, whatever words a book opens it with. Each hymn is named by its title in the '
+      'Lutheran Hymn Index, a concordance of some 6,000 hymns in Lutheran and other English hymnals; else, where it '
+      'translates a Latin or German hymn that the study follows, by that hymn\'s first line (Veni creator Spiritus, '
+      'Vexilla regis prodeunt); else by its own first line. "As printed" and "First line as printed" give each '
+      'book\'s own words. Two versions of one hymn on one day (Cosin\'s and Tate and Brady\'s Veni Creator at '
+      'Whitsun) count once for the list that gives both. The column Original names the Latin or German that an '
+      'English hymn translates, where that is known ("probably" where it is not certain).', BODY),
+     ('A few hymns of the same first line are not the same hymn, and some books alter a hymn\'s opening; the '
+      'notes say where the transcriber found it so ("printed \'Sing praise to God\'"; "the index\'s first line '
+      'has ..."). "The index" in the notes is the Lutheran Hymn Index.', BODY),
+     ('', BODY),
+     ('Reading the lists', HEAD),
+     ('Ken\'s are poems for each Sunday and holy day, devotional verse rather than hymns for singing. Wither gives '
+      'songs for the feasts and saints\' days only. Common Praise gives seven hymns it finds appropriate for each '
+      'Sunday, and the New Mitre Hymnal four or more; the others one to a few. Lowrie\'s, Douglas\'s, the Book of '
+      'Common Praise\'s and the Hymnal 1940\'s are the hymn of one place in the service, chosen by number in their '
+      'hymnals; Songs of Praise marks a hymn for the day\'s Gospel and gives none for the great days.', BODY),
+     ('', BODY),
+     ('In figures', HEAD),
+    ]
+    for i, (t, f) in enumerate(text, start=1):
+        c = rm.cell(row=i, column=1, value=t)
+        c.font, c.alignment = f, Alignment(vertical='top', wrap_text=True)
+    figures = [
+     ('Entries (a hymn given by a list for a day)', f"=COUNTA('All entries'!A2:A{n + 1})"),
+     ('Days', f'=COUNTA(Matrix!A2:A{mx_last})'),
+     ('Lists', f'=COUNTA(Lists!A2:A{len(LISTS) + 1})'),
+     ('Hymns', f'=SUMPRODUCT(1/COUNTIF({HYMN_COL},{HYMN_COL}))'),
+     ('Hymns given for a day by three lists or more (lines in bold on By day)', f"=COUNTIF('By day'!C2:C{by_day_rows + 1},\">=3\")"),
+    ]
+    start = len(text) + 1
+    for k, (label, formula) in enumerate(figures):
+        rm.cell(row=start + k, column=1, value=label).font = BODY
+        c = rm.cell(row=start + k, column=2, value=formula)
+        c.font, c.number_format = BOLD, '#,##0'
+    tail = start + len(figures) + 1
+    rm.cell(row=tail, column=1, value='Made from hymns.db with hymn_tables/export_anglican_xlsx.py. The figures and '
+            'the counts on the sheets are formulas, which Excel computes when it opens the file.').font = BODY
+
+    wb.save(OUT)
+    print('wrote', os.path.normpath(OUT))
+    print(f'  {n} entries from {len({r["wit"] for r in rows})} lists on {len(days)} days; '
+          f'{len({r["hymn"] for r in rows})} hymns; By day {by_day_rows} lines, {three} of them given by three lists or more')
+
+if __name__ == '__main__':
+    main()
