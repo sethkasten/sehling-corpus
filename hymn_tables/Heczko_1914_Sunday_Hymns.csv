@@ -9,7 +9,7 @@ seq,day_printed,reading,number,pdf_page,hymn_page,first_line,author,literal_engl
 8,Adwent. Niedziela I.,Epistle,98,691,88,"Czas, byśmy ze snu powstali",Stanisław Jachowicz,It is time that we rose from sleep,,,,Advent 1,,,,,
 9,Adwent. Niedziela I.,Epistle,113,691,99,"Pilnie, ludzcy synowie","Thilo, u. 1607, † 1662. N.","Diligently, sons of men","Mit Ernst, o Menschenkinder",German,certain,Advent 1,,TLH 75,"Arise, O Christian People",,Thilo's
 10,Adwent. Niedziela I.,Epistle,126,691,111,Zbawca idzie! zaśpiewajcie,"Diterich, u. 1721, † 1797. N.",The Saviour comes! Sing,,,,Advent 1,,,,,
-11,Adwent. Niedziela II.,Gospel,121,691,106,Wesoło śpiewajmy,Cz.,Let us sing joyfully,,,,Advent 2,,,,,
+11,Adwent. Niedziela II.,Gospel,121,691,106,Wesoło śpiewajmy,Cz.,Let us sing joyfully,"Menschenkind, merk eben",German,probable,Advent 2,"Menschenkind, merk eben",,,,as Fiedler's Kancyonał (1880) gives it in its register of hymns translated from the German; the note has it from the Czech
 12,Adwent. Niedziela II.,Gospel,99,691,88,"Godzieneś jest tego, Panie",Staropolska,"You are worthy of this, Lord",,,,Advent 2,,,,,
 13,Adwent. Niedziela II.,Gospel,119,691,105,"Raduj się, córko Syońska",Tłum. podług Bartł. Gesiusa. N.,"Rejoice, daughter of Zion",,,,Advent 2,,,,,
 14,Adwent. Niedziela II.,Gospel,111,691,98,Pan Chrystus w swem przyjściu pierwszem,Staropolska,The Lord Christ in his first coming,,,,Advent 2,,,,,
@@ -276,7 +276,7 @@ seq,day_printed,reading,number,pdf_page,hymn_page,first_line,author,literal_engl
 275,Wielki czwartek.,Gospel,332,692,289,Ach mój Boże,"Rutilius, u. 1550, † 1618. N.",Ah my God,Ach Gott und Herr,German,certain,Maundy Thursday,Ach Gott und Herr,,,,"Rutilius's, in its metre"
 276,Wielki czwartek.,Epistle,328,692,286,"Twoja cześć, chwała, nasz wieczny Panie",Staropolska,"Your honour and glory, our eternal Lord",,,,Maundy Thursday,,,,,
 277,Wielki czwartek.,Epistle,316,692,274,"Jezus Chrystus, który swego",Staropolska,"Jesus Christ, who [bore] his [Father's anger]",,,,Maundy Thursday,,,,,
-278,Wielki czwartek.,Epistle,441,692,391,Boże! tobie serca mego,"Schade, u. 1666, † 1698. N.","God, to you [I bring the offering] of my heart",,,,Maundy Thursday,,,,,
+278,Wielki czwartek.,Epistle,441,692,391,Boże! tobie serca mego,"Schade, u. 1666, † 1698. N.","God, to you [I bring the offering] of my heart","Mein Gott, das Herze bring ich dir",German,certain,Maundy Thursday,,LPC 44,My God! I Bring My Heart to Thee,,"Schade's, as the note says and Fiedler's Kancyonał (1880) gives it"
 279,Wielki czwartek.,Epistle,340,692,295,"Jakem żywy, tak Bóg twierdzi",Jan Heermann,"As I live, so God declares","So wahr ich lebe, spricht dein Gott",German,certain,Maundy Thursday,,SSB03 307,"Yea, as I Live, Thy Maker Saith",,Heermann's
 280,Wielki czwartek.,Epistle,174,692,150,Żywot Chrystusa naszego,"Mich. Tamm, † 1571. N.",The life of our Christ,,,,Maundy Thursday,,,,,
 281,Wielki piątek.,Gospel,205,692,181,"Rozmyślajmyż dziś, my wierni chrześcijanie",Przekład dawny. Cz.,"Let us meditate today, we faithful Christians",,,,Good Friday,,,,,

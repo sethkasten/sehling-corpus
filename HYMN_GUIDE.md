@@ -1811,16 +1811,20 @@ hymns begin alike the first line runs on into the second or third line of the ve
 *Usłysz prośby moje*; nos. 506 and 507, *Ufam Bogu w mem nieszczęściu*; nos. 511 and 603, *Wszystko
 dobre, co Bóg czyni!*).
 
-**Originals.** 135 of the 519 hymns are identified, 116 certainly and 19 probably: 112 from the German,
+**Originals.** 137 of the 519 hymns are identified, 117 certainly and 20 probably: 114 from the German,
 19 from the Czech and two from the Latin (*Conditor alme siderum*, *Veni creator Spiritus*), and two as
 hymns of a Czech list. Most of the German are known by the note, which names the German author, and the
 text, which follows the German line for line: Luther's (*Gelobet seist du*, *Christ lag in Todesbanden*,
 *Es spricht der Unweisen Mund wohl*, and his German Te Deum, *Herr Gott, dich loben wir*), and Gerhardt's,
-Heermann's, Rist's, Neumark's, Rodigast's and others'. A hymn is named by the lexicon (62 rows), else by
-the index's row for its original (80), else by the original's first line (45), else by the title of the
+Heermann's, Rist's, Neumark's, Rodigast's and others'. A hymn is named by the lexicon (63 rows), else by
+the index's row for its original (81), else by the original's first line (45), else by the title of the
 same hymn in a Czech list (3, `same_as`). *Wer weiß, wie nahe mir mein Ende* is named by the index's row
 for TLH 598, as for Landstad. Rodigast's *Was Gott tut, das ist wohlgetan* (no. 511) and Schmolck's
-harvest hymn of the same opening (no. 603) are two hymns, as the index has them. The other hymns from the
+harvest hymn of the same opening (no. 603) are two hymns, as the index has them. Two are identified by
+Fiedler's *Kancyonał* (1880), whose register of the hymns translated from the German gives them (see
+*Fiedler's Kancyonał (1880)*): Schade's *Boże! tobie serca mego* (no. 441) is *Mein Gott, das Herze bring
+ich dir* (LPC 44), and *Wesoło śpiewajmy* (no. 121), which the note has from the Czech, is probably
+*Menschenkind, merk eben*. The other hymns from the
 Czech, the Polish originals and most of the eighteenth- and nineteenth-century German hymns (Gellert's,
 Diterich's, Schmolck's) are not identified, and are named by their Polish first lines.
 
@@ -1848,8 +1852,8 @@ zowie*), and the Cithara has Tranovský's *Erhalt uns* as *Chraň nás Pane při
 on the same Sunday: *Ó Bože můj milostivý* on Trinity 1, *Von Gott will ich nicht lassen* on Trinity 15
 and Tranovský's Psalm 32, *Aj blahoslavený, kterémuž*, on Trinity 22.
 
-**What it shows.** Heczko's choice is a nineteenth-century one: 117 of its 519 hymns are hymns that
-another witness has, in 169 of its 722 references, and only 27 references, on 20 days, give a hymn that an
+**What it shows.** Heczko's choice is a nineteenth-century one: 154 of its 519 hymns are hymns that
+another witness has, in 222 of its 722 references, and only 27 references, on 20 days, give a hymn that an
 old witness gives on the same day, the three of the Slovak lists above among them, and *Nun komm, der
 Heiden Heiland* on Advent 2, *Vom Himmel hoch* and *Vom
 Himmel kam der Engel Schar* at Christmas, *Christ ist erstanden* at Easter, *Komm, Heiliger Geist, Herre
@@ -1930,14 +1934,14 @@ Polish authors (Jan Malina's *Teraz, gdy dokonywa* and *Na woli Pańskiej spoleg
 Heczko's Kancjonał also has is named as Heczko's is, unless the second register's German is a hymn of the
 lexicon or the index; the note then gives the German. Two of Heczko's hymns have such a German: *Wesoło
 śpiewajmy*, which the register gives as *Menschenkind, merk eben* and Heczko has from the Czech, and
-Schade's *Boże, tobie serca mego*, *Mein Gott, das Herze bring ich dir* (LPC 44); Fiedler's rows are named
-by these, and Heczko's keep their own first lines. Two hymns that share a German first line in the second
+Schade's *Boże, tobie serca mego*, *Mein Gott, das Herze bring ich dir* (LPC 44); both books' rows are
+named by these. Two hymns that share a German first line in the second
 register (*Ich danke dir, mein Gott*, pp. 57 and 617) keep their Polish ones, and *Wszystko dobrze, co Bóg
 czyni* is named by *Was Gott tut, das ist wohlgetan* alone, since Rodigast's and Schmolck's hymns share
 that line. *Ciebie Boga znamy, Panem* opens as the Te Deum does ("te Dominum confitemur") and is named so,
 probably; the workbook joins it with Luther's German Te Deum.
 
-**What it shows.** 117 of its 262 hymns are hymns that another witness has, in 288 of its 615 references,
+**What it shows.** 118 of its 262 hymns are hymns that another witness has, in 293 of its 615 references,
 and 30 references, on 21 days, give a hymn that an old German witness gives on the same day. Most are old
 hymns on the Sundays after Trinity where the old lists have them: *Es ist das Heil uns kommen her* on
 Trinity 6 (23 old witnesses) and Trinity 13 (19), *Ach Gott, vom Himmel sieh darein* on Trinity 8 (23),
@@ -1945,7 +1949,7 @@ Trinity 6 (23 old witnesses) and Trinity 13 (19), *Ach Gott, vom Himmel sieh dar
 (14), *Durch Adams Fall ist ganz verderbt* on Trinity 12 (10) and Trinity 13 (8) and *Kommt her zu mir,
 spricht Gottes Sohn* on Trinity 1 (8); with *Herr Christ, der einig Gotts Sohn* on Advent 3 (12), *Es
 spricht der Unweisen Mund wohl* on Sexagesima (9) and *Mit Fried und Freud ich fahr dahin* at the
-Purification (24). It has 67 hymns in common with Heczko's Kancjonał, but only 11 references give the
+Purification (24). It has 69 hymns in common with Heczko's Kancjonał, but only 12 references give the
 same hymn on the same day as Heczko's choice, and 19 the same as the Elberfeld hymnal of 1898's. It is a
 modern witness (`MODERN`), which the table of Appendix 8.A does not count.
 
