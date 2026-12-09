@@ -134,6 +134,26 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   som mandom tog"), else, if Landstad's list or the Psalmebog for Kirke og Hjem has the same old Danish song, as
   that list has it (same_as: "Den signede dag", "Det hellige Kaarss"), else by its own first line. An old witness
   in Danish, which Appendix 8.A does not count.
+- The Icelandic Graduale ("Grallari"), "Graduale. Ein almenneleg Messusöngs Bók": Guðbrandur Þorláksson's (Hólar,
+  1594; "Hólar 1594", two files), its second edition (Hólar, 1607; "Hólar 1607") and its sixth (Skálholt, printed
+  by Jón Snorrason, 1691; "Skálholt 1691", whose pages are numbered: the book's page is the PDF's less 31). Each
+  gives the great feasts a Latin Mass and, "where it is not sung in Latin", a Mass in Icelandic, and the other
+  Sundays their Latin introit and alleluia with the Icelandic order; the scans have no text layer and are read on
+  the page images. Loaded: the hymn that the Mass in Icelandic sings for the Alleluia ("Haleluia") and its
+  sequence ("Sequentian"), each named so in the row's source, and the sequence of the Latin Mass where the book
+  prints one (Christmas, Easter, Pentecost, Trinity Sunday: "Sequence (Latin Mass)"). Like Jesperssøn's, the book
+  prints a season's order under its first day and keeps it by rules ("um Jolaføstu tymann", "um allan Joltyma",
+  "Intil Kindelmessu", "um alla Føstu", "til Uppstigningar Dags", "til Dominica x", "jnn til Adventu"), or gives a
+  day "allur annar Saungur" as another's, and the hymns are loaded on each day the rules give them; a saint's day
+  kept "sem fyrerfarande Sunnudag" takes what the Sundays it can follow all have. The Alleluia hymns change by
+  season (Advent, the Christmas season, Lent, Easter, Trinity Sunday to the ninth Sunday after, the tenth to Advent),
+  not with the blocks of three Sundays after Trinity that the opening hymns follow. The editions agree, but the
+  second gives the other Sundays in Advent the first's sequence, and only the first gives the Sunday after
+  Christmas the Christmas Alleluia; the sixth gives Pentecost a Mass in Icelandic, with its Alleluia on Psalm 117,
+  and the sequence of Trinity Sunday to the ninth Sunday after. A hymn is named by the lexicon (Nun bitten wir den
+  Heiligen Geist, Grates nunc omnes, Victimae paschali laudes, Veni sancte Spiritus), else by the Latin it
+  translates (the Lenten tract, the Trinity alleluia, O adoranda Trinitas), else by its own first line. Old
+  witnesses in Icelandic, which Appendix 8.A does not count.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -175,10 +195,15 @@ LISTS = [
      {'End of the church year', 'Commemoration of the dead', 'Day of Repentance (Bußtag)'}),   # the last new with Heczko
     ('Jesperssøn, Graduale (1573)', 'Jespersson_1573_Graduale_Hymns.csv',
      'its order of the Mass for the Sundays and feasts', set()),
+    ('Graduale (Hólar, 1594)', 'Holar_1594_Graduale_Hymns.csv', 'its Masses for the Sundays and feasts', set()),
+    ('Graduale (Hólar, 1607)', 'Holar_1607_Graduale_Hymns.csv', 'its Masses for the Sundays and feasts', set()),
+    ('Graduale (Skálholt, 1691)', 'Skalholt_1691_Graduale_Hymns.csv', 'its Masses for the Sundays and feasts', set()),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
+# the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
+GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
 
@@ -188,7 +213,7 @@ def entries(path):
 def source(witness, via, e):
     series = f'series {e["series"]}, ' if e.get('series') else ''
     series += f'{e["reading"]}, ' if e.get('reading') else ''
-    series += f'{e["part"]}, ' if e.get('part') else ''      # the part of the Mass (Jesperssøn's)
+    series += f'{e["part"]}, ' if e.get('part') else ''      # the part of the Mass (Jesperssøn's, the Graduale's)
     if e.get('sehling'):                     # a part its scan lacks, as Sehling prints it (Riga's order of 1530)
         return f'{witness} (via {via}; item {e["seq"]}, {series}Sehling {e["sehling"]})'
     if e['pdf_page']:
@@ -198,12 +223,14 @@ def source(witness, via, e):
     else:
         page = 'page missing from the scan'
     if e['number']:
-        where = f'no. {e["number"]}'
+        where = f'no. {e["number"]}, '
     elif e.get('folio'):                     # a book numbered by leaves (Riga's)
-        where = f'fol. {e["folio"]}'
+        where = f'fol. {e["folio"]}, '
+    elif e['page']:
+        where = f'p. {e["page"]}, '          # Guldberg's register gives pages
     else:
-        where = f'p. {e["page"]}'            # Guldberg's register gives pages
-    return f'{witness} (via {via}; item {e["seq"]}, {series}{where}, {page})'
+        where = ''                           # an unpaged book (the Hólar Graduale): the PDF page alone
+    return f'{witness} (via {via}; item {e["seq"]}, {series}{where}{page})'
 
 _BY_SOURCE = {}
 def _entry(src):
