@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Fold into hymns.db the hymns that nineteenth-century Scandinavian hymnals, and a Polish Lutheran
-hymnal of Cieszyn Silesia, give for the Sundays and holy days, as transcribed in the CSVs of LISTS. Run
-it after merge_ingemann.py.
+"""Fold into hymns.db the hymns that nineteenth-century Scandinavian hymnals, the Polish Lutheran
+hymnals of Cieszyn Silesia and of Prussian Silesia, and other books give for the Sundays and holy days, as
+transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
 
 - The Icelandic hymnal of 1886, "Sálmabók til kirkju- og heimasöngs" (sixth printing, Reykjavík:
   Prestaekknasjóðurinn, 1899; "Hymnal Index/Hymnal PDFs for hotd/Sálmabók til kirkju- og heimasöngs
@@ -85,6 +85,27 @@ it after merge_ingemann.py.
   in todes banden" at Easter and "Kom gott schepper heiliger geist" at Pentecost. Sehling prints the order
   without its hymnal, and hymns.db has no other rows from it. Its Low German is German: an old German witness,
   which Appendix 8.A counts.
+- The Polish Lutheran hymnal of Prussian Silesia in Robert Fiedler's revision ("Kancyonał zawierający w sobie Pieśni
+  Chrześciańskie stare i nowe", Brzeg, 1880; Fiedler's preface, as pastor of Międzybórz, is of 1859;
+  "Fiedler 1880.pdf"): its third register, "Rejestr Pieśni na Niedziele i Święta" (PDF pp. 811-844), the hymns
+  for the Gospel and for the Epistle of each Sunday and feast, Advent to the 27th Sunday after Trinity, with the
+  end of the church year, the days of the Apostles, of Mary, of St John the Baptist and of St Michael, the dedication
+  of a church, the harvest festival ('Thanksgiving'), the day of repentance, the Reformation and the commemoration
+  of the dead, grouped under themes drawn from the readings, by first line and the page of the book. Only the hymns
+  it names by first line are loaded: not its references to sections and pages ("Pieśni na gody 85 f.", "O kościele
+  379"), nor those to another day's list ("Jako na Niedz. 3."), but Easter Tuesday's "Też same", the same hymns as
+  Easter Monday's, which are loaded on that day; nor the hymns for ordinations, a bad harvest, war and peace, and
+  the beginning and end of the service. The first lines are those of the book's first register, its index of first
+  lines, the contractions written out; the page is the one the third register prints, which may be a stanza's
+  within the hymn, and where it is wrong the note says so. The book's broken "4" prints like a "1" (571 for 574,
+  241 for 244), and is read as the 4 it is. The register's "Lament. 2", "3" and "4" are the book's Lamentacye
+  (nos. 165-167), named by their first lines. A hymn is named by the lexicon, else by the index's row, by the
+  German original that the book's second register, of the hymns translated from the German, gives for its page
+  ('certain' where the first lines agree word for word, 'probable' where they agree in sense, or the page has two
+  hymns); else, if Heczko's Kancjonał has it, as Heczko's is (same_as), the second register's German in the note
+  (it pairs some Polish hymns with German ones, Kochanowski's Psalm 91 with "Wer in den Schutz des Höchsten");
+  else by that German; else by its own first line. New to the database: 'End of the church year' ("Przy skończeniu
+  Roku kościelnego") and 'Commemoration of the dead' ("Na pamiątkę Zmarłych"). A modern witness.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -122,6 +143,8 @@ LISTS = [
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
     ('Riga church order (1592)', 'Riga_1530_Mass_Rubric.csv', 'the Mass of the order of 1530 it reprints',
      {'Ordinary Sundays'}),
+    ('Fiedler, Kancyonał (1880)', 'Fiedler_1880_Sunday_Hymns.csv', 'its register of hymns for the Sundays and feasts',
+     {'End of the church year', 'Commemoration of the dead', 'Day of Repentance (Bußtag)'}),   # the last new with Heczko
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count

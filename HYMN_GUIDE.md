@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **11,543 prescriptions** from **99 witnesses**, 83 of them Lutheran and sixteen the
+The database holds **12,158 prescriptions** from **100 witnesses**, 84 of them Lutheran and sixteen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 10,716 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 11,331 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -213,6 +213,7 @@ The hymnals and compilations below are Lutheran too.
 | Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
+| Fiedler, *Kancyonał* (Brzeg, 1880; Robert Fiedler's revision, his preface of 1859), its register of hymns for the Sundays and feasts | 615 | 1 | The hymns its third register names by first line for the Gospel and the Epistle of each Sunday and feast, by page, in Polish; named by the German hymn that its register of hymns from the German gives, else as Heczko's Kancjonał names the same hymn |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
@@ -1810,16 +1811,20 @@ hymns begin alike the first line runs on into the second or third line of the ve
 *Usłysz prośby moje*; nos. 506 and 507, *Ufam Bogu w mem nieszczęściu*; nos. 511 and 603, *Wszystko
 dobre, co Bóg czyni!*).
 
-**Originals.** 135 of the 519 hymns are identified, 116 certainly and 19 probably: 112 from the German,
+**Originals.** 137 of the 519 hymns are identified, 117 certainly and 20 probably: 114 from the German,
 19 from the Czech and two from the Latin (*Conditor alme siderum*, *Veni creator Spiritus*), and two as
 hymns of a Czech list. Most of the German are known by the note, which names the German author, and the
 text, which follows the German line for line: Luther's (*Gelobet seist du*, *Christ lag in Todesbanden*,
 *Es spricht der Unweisen Mund wohl*, and his German Te Deum, *Herr Gott, dich loben wir*), and Gerhardt's,
-Heermann's, Rist's, Neumark's, Rodigast's and others'. A hymn is named by the lexicon (62 rows), else by
-the index's row for its original (80), else by the original's first line (45), else by the title of the
+Heermann's, Rist's, Neumark's, Rodigast's and others'. A hymn is named by the lexicon (63 rows), else by
+the index's row for its original (81), else by the original's first line (45), else by the title of the
 same hymn in a Czech list (3, `same_as`). *Wer weiß, wie nahe mir mein Ende* is named by the index's row
 for TLH 598, as for Landstad. Rodigast's *Was Gott tut, das ist wohlgetan* (no. 511) and Schmolck's
-harvest hymn of the same opening (no. 603) are two hymns, as the index has them. The other hymns from the
+harvest hymn of the same opening (no. 603) are two hymns, as the index has them. Two are identified by
+Fiedler's *Kancyonał* (1880), whose register of the hymns translated from the German gives them (see
+*Fiedler's Kancyonał (1880)*): Schade's *Boże! tobie serca mego* (no. 441) is *Mein Gott, das Herze bring
+ich dir* (LPC 44), and *Wesoło śpiewajmy* (no. 121), which the note has from the Czech, is probably
+*Menschenkind, merk eben*. The other hymns from the
 Czech, the Polish originals and most of the eighteenth- and nineteenth-century German hymns (Gellert's,
 Diterich's, Schmolck's) are not identified, and are named by their Polish first lines.
 
@@ -1847,8 +1852,8 @@ zowie*), and the Cithara has Tranovský's *Erhalt uns* as *Chraň nás Pane při
 on the same Sunday: *Ó Bože můj milostivý* on Trinity 1, *Von Gott will ich nicht lassen* on Trinity 15
 and Tranovský's Psalm 32, *Aj blahoslavený, kterémuž*, on Trinity 22.
 
-**What it shows.** Heczko's choice is a nineteenth-century one: 117 of its 519 hymns are hymns that
-another witness has, in 169 of its 722 references, and only 27 references, on 20 days, give a hymn that an
+**What it shows.** Heczko's choice is a nineteenth-century one: 154 of its 519 hymns are hymns that
+another witness has, in 222 of its 722 references, and only 27 references, on 20 days, give a hymn that an
 old witness gives on the same day, the three of the Slovak lists above among them, and *Nun komm, der
 Heiden Heiland* on Advent 2, *Vom Himmel hoch* and *Vom
 Himmel kam der Engel Schar* at Christmas, *Christ ist erstanden* at Easter, *Komm, Heiliger Geist, Herre
@@ -1856,6 +1861,97 @@ Gott* and *Nun bitten wir den Heiligen Geist* on Pentecost Monday, *Allein Gott 
 German Te Deum on Trinity Sunday, *Aus tiefer Not* on Trinity 11 and *Ein feste Burg* at the Reformation.
 It shares 23 references on the same day with the Elberfeld hymnal of 1898. It is a modern witness
 (`MODERN`), which the table of Appendix 8.A does not count.
+
+#### Fiedler's Kancyonał (1880)
+
+The Polish Lutheran hymnal of Prussian Silesia, *Kancyonał zawierający w sobie Pieśni Chrześciańskie stare i
+nowe, z Przydatkiem Modlitew, także z Summaryuszem Katechizmowym i rejestrami potrzebnemi* ("nowo przejrzane,
+poprawione i pomnożone wydanie"), printed at Brzeg (Brieg) in 1880 by leave and under the supervision of the
+consistory of the province of Silesia, is the revision that Robert Fiedler, pastor of Międzybórz, prefaced on 8
+March 1859. `Hymnal Index/Hymnal PDFs for hotd/Fiedler 1880.pdf` (846 pages) has a text layer read from the
+Fraktur, garbled but for most of the digits. The book numbers its hymns, but its three registers give pages:
+the first, of the Polish first lines (PDF pp. 785-800); the second, of the hymns translated from the German,
+by their German first lines (pp. 801-811); and the third, "Rejestr Pieśni na Niedziele i Święta" (pp.
+811-844), the hymns for the Sundays and feasts.
+
+The third register gives for each Sunday and feast its Gospel and its Epistle, and under each reading the
+hymns that suit it, grouped under themes drawn from the reading ("O pokucie", on repentance), by first line
+and page, sometimes with the stanzas to sing ("w. 6"). With them it refers to whole sections ("Pieśni na gody
+85 f.", the Christmas hymns from p. 85 on; "O kościele 379", the hymns on the church) and to the supplement
+("Zob. dodatek 733"); for the great feasts it gives little else, so that Christmas Day, Easter Day and the
+Ascension have one hymn each and Good Friday none. The days run from Advent 1 to Trinity 27, with the second
+and third days of Christmas, the Sundays after Christmas and after the New Year, the New Year, the
+Epiphany, Maundy Thursday, Good Friday, the second and third days of Easter and Pentecost, the end of the
+church year, the holy days (St Andrew to Ss Simon and Jude, with the Purification, the Annunciation, the
+Visitation, St John the Baptist and St Michael), the dedication of a church, the harvest festival (*Święto
+Żniwowe*, labelled `Thanksgiving`, as Heczko's *Święto żniwowe* is), the day of repentance, the
+Reformation and the commemoration of the dead; and, last, hymns for ordinations, a bad harvest, war, peace,
+and the beginning and end of the service.
+
+`merge_hymnals.py` loads the 615 hymns that the register names by first line, on 80 days, as one witness,
+`Fiedler, Kancyonał (1880)`, with sources such as `Fiedler, Kancyonał (1880) (via its register of hymns for
+the Sundays and feasts; item 2, Epistle, p. 579, PDF p. 811)`. Not loaded: the references to sections and
+pages, which name no hymn; the references to another day's list ("Jako na Niedz. 3.", "Patrz na Ew. Niedz.
+12."), except Easter Tuesday's "Też same", the same as Easter Monday's, whose two hymns are loaded on that
+day too; and the occasional services. Most of the Apostles' days (St Andrew, St Thomas, the Conversion of
+St Paul, St Matthias, Ss Philip and James, St Peter and St Paul, St James, St Bartholomew, St Matthew)
+therefore have no rows, since their lists are references only. Two days are new to the database: `End of
+the church year` ("Przy skończeniu Roku kościelnego może się śpiewać", six hymns of thanksgiving) and
+`Commemoration of the dead` ("Na pamiątkę Zmarłych").
+
+`hymn_tables/Fiedler_1880_Sunday_Hymns.csv` has a row for each: the day as the register prints it, the
+reading (Gospel, Epistle, or both where a feast gives one list), the page as the register prints it, the PDF
+page of the register, the first line, a literal English gloss, the original, its language and how sure the
+identification is, the day's label, the lexicon's hymn, the index row and its title, `same_as`, and a note:
+the stanzas, a page the register misprints, the second readings of St Stephen's day and of the sixth Sunday
+after the Epiphany, and the German that the second register gives for a hymn named otherwise.
+
+**First lines and pages.** The third register shortens the first lines ("Kto mówi że B. m.") and spells
+them variously ("Nakochańszy" and "Najkochańszy", "Pomnicie" and "Pomnijcie"); each row gives the hymn's
+first line as the first register prints it, the contractions written out, so that a hymn has one form. A
+row keeps the page the third register prints, which is often a page within the hymn where the stanzas to be
+sung are (*Tak nas woła sam Syn Boży*, p. 289, stanza 6, of the hymn on p. 288). The book's "4" is a broken
+sort that prints like a "1" with a hook: the third register's 571, 241, 471, 410, 219 and 281 are 574, 244,
+474, 440, 249 and 284, as the first lines and the other registers show, and are read so. Nine pages are
+misprints, and the note gives the hymn's own: 209 and 219 for *O śmierci gdzież już bodziec* (220), 274
+for *Cześć Najwyższemu* (275), 374 for *Błogosławiony człek* (274), 506 for *Jezu, słońce żywota* (576),
+573 for *Najkochańszy Boże* (578), 624 for *Ach, Boże, z nieba wejrzyj k'nam* (626), 630 for
+*Okamgnieniami Bóg nasz mierzy* (639) and 642 for *W tobie, ufam, o moj Panie* (645); twice the register
+gives no page. Its "Lament. 2", "3" and "4" are the book's *Lamentacye*, nos. 165-167 (pp. 196, 199,
+202; no. 167 is the Reproaches, "Ludu moj"), named by their first lines; its "Lament. 6" on Judica is
+at p. 205, which has the last stanzas of no. 167, and is taken for it.
+
+**Originals.** The second register makes the identifications. Of the 262 hymns, 171 are named by more
+than their own first lines: 40 by the lexicon, 55 by the index's row for the original, 61 by the German
+original's first line and 15 as Heczko's Kancjonał names the same hymn (`same_as`); 91 keep their Polish
+first lines. A hymn takes the German that the second register gives for its page, 'certain' where the
+first lines agree word for word (*Potężnym grodem jest nam Bóg*, *Ein feste Burg ist unser Gott*; *Zdaj na
+Pana swe drogi*, *Befiehl du deine Wege*), 'probable' where they agree in sense, or where the page has two
+hymns and the sense decides. The second register is not proof of translation: it pairs Kochanowski's Psalm
+91, *Kto się w opiekę poda* (p. 320), with *Wer in den Schutz des Höchsten*, and gives German hymns for
+some that Heczko's Kancjonał has as Polish originals (*Wiem dobrze w kogo uwierzyłem*) or ascribes to
+Polish authors (Jan Malina's *Teraz, gdy dokonywa* and *Na woli Pańskiej spolegam*). So a hymn that
+Heczko's Kancjonał also has is named as Heczko's is, unless the second register's German is a hymn of the
+lexicon or the index; the note then gives the German. Two of Heczko's hymns have such a German: *Wesoło
+śpiewajmy*, which the register gives as *Menschenkind, merk eben* and Heczko has from the Czech, and
+Schade's *Boże, tobie serca mego*, *Mein Gott, das Herze bring ich dir* (LPC 44); both books' rows are
+named by these. Two hymns that share a German first line in the second
+register (*Ich danke dir, mein Gott*, pp. 57 and 617) keep their Polish ones, and *Wszystko dobrze, co Bóg
+czyni* is named by *Was Gott tut, das ist wohlgetan* alone, since Rodigast's and Schmolck's hymns share
+that line. *Ciebie Boga znamy, Panem* opens as the Te Deum does ("te Dominum confitemur") and is named so,
+probably; the workbook joins it with Luther's German Te Deum.
+
+**What it shows.** 118 of its 262 hymns are hymns that another witness has, in 293 of its 615 references,
+and 30 references, on 21 days, give a hymn that an old German witness gives on the same day. Most are old
+hymns on the Sundays after Trinity where the old lists have them: *Es ist das Heil uns kommen her* on
+Trinity 6 (23 old witnesses) and Trinity 13 (19), *Ach Gott, vom Himmel sieh darein* on Trinity 8 (23),
+*Allein zu dir, Herr Jesu Christ* on Trinity 11 (14), *Ich ruf zu dir, Herr Jesu Christ* on Trinity 21
+(14), *Durch Adams Fall ist ganz verderbt* on Trinity 12 (10) and Trinity 13 (8) and *Kommt her zu mir,
+spricht Gottes Sohn* on Trinity 1 (8); with *Herr Christ, der einig Gotts Sohn* on Advent 3 (12), *Es
+spricht der Unweisen Mund wohl* on Sexagesima (9) and *Mit Fried und Freud ich fahr dahin* at the
+Purification (24). It has 69 hymns in common with Heczko's Kancjonał, but only 12 references give the
+same hymn on the same day as Heczko's choice, and 19 the same as the Elberfeld hymnal of 1898's. It is a
+modern witness (`MODERN`), which the table of Appendix 8.A does not count.
 
 #### The Finnish Evankeliumikirja (2021)
 
