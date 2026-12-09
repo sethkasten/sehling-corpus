@@ -44,7 +44,8 @@ def sort_key(occ):
 def norm(s):
     t = unicodedata.normalize('NFKD', (s or '').lower()).replace('’', "'")
     t = ''.join(c for c in t if not unicodedata.combining(c))
-    t = re.sub(r'[^a-z0-9 \u0430-\u044f]', ' ', t)    # Latin and Cyrillic letters: a Russian title is not empty
+    # Latin, Greek and Cyrillic letters: a Greek or Russian title is not empty
+    t = re.sub(r'[^a-z0-9 \u03b1-\u03c9\u0430-\u044f]', ' ', t)
     return re.sub(r'\s+', ' ', t).strip()
 
 def load():
@@ -186,6 +187,9 @@ _ALIAS_SRC = {
  # hymnal has too: B III-107's longer line, and the Cithara's spelling of it on Trinity 22
  'Odvrať ó Bože hněv svůj':                  'Odvrať ó Bože, hněv',
  'Probuďmež se křestiané':                   'Probuďmež se křesťané',
+ # Santeüil's hymn for the Purification, its Latin title cut short in Stretton's list, which the
+ # Sarum Hymnal's index of translated hymns gives as "Templi sacratas pande"
+ 'Templi sacratas':                          'Templi sacratas pande',
 }
 # keyed through the same normaliser the lookup uses, or nothing would ever match
 ALIAS = {bridge.keyify(k): v for k, v in _ALIAS_SRC.items()}
@@ -396,7 +400,9 @@ def main():
          '1940 of the Episcopal Church, by number, with Hymnary.org\'s first line; and the Sequence hymn that the table of the '
          'Canadian Book of Common Praise (1938) gives each Sunday and holy day, by number, with a second number in a cell too; '
          'and the hymn that Songs of Praise (enlarged edition, 1931) marks (G), for the Gospel, under the Communion of each '
-         'Sunday, the great days marking none. '
+         'Sunday, the great days marking none; and the hymn or hymns that the Kalendar of the Sarum Hymnal (1868) gives '
+         'each Sunday and holy day "After Third Collect", at Morning Prayer, those its preface calls "more especially '
+         'suited to the teaching of the Epistle and Gospel", by number, with Hymnary.org\'s first line. '
          'Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line. Appendix 8.A does not count them.', BODY),

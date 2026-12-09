@@ -29,6 +29,7 @@ NOT_LUTHERAN = {
     'Book of Common Praise (1938)': 'Anglican',
     'Songs of Praise (1931)': 'Anglican',
     'Wither, The Hymnes and Songs of the Church (1623)': 'Anglican',
+    'Sarum Hymnal (1868)': 'Anglican',
 }
 
 def tradition(witness):
