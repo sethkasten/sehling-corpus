@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Export the sixteen Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
+"""Export the seventeen Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
 readers of those lists: the hymns they give for the Sundays and holy days, with the days named as the Book of
 Common Prayer (1662) names them and in its order. It only reads hymns.db and the lists' CSVs (through
 export_xlsx.load() and merge_anglican); hymns.xlsx, the whole database's workbook, is export_xlsx.py's and
@@ -72,6 +72,12 @@ LISTS = [
  ('Wordsworth, The Holy Year (1864)', 'Wordsworth 1864', '1864', 'Church of England',
   "Christopher Wordsworth, The Holy Year (new edition, 1864): the hymns that its 'Calendar of Hymns for Sundays, "
   "Holydays, and other Occasions' gives each Sunday and holy day, his own and those of its supplement."),
+ ('Sarum Hymnal (1868)', 'Sarum Hymnal 1868', '1868', 'Church of England',
+  "The Sarum Hymnal (Salisbury: Brown and Aylward; London: Simpkin, Marshall, 1868), edited by Earl Nelson, J. R. "
+  "Woodford and E. A. Dayman: its Kalendar of hymns for the Sundays and holy days. The hymn or hymns 'After Third "
+  "Collect', at Morning Prayer, which its preface calls those 'more especially suited to the teaching of the "
+  "Epistle and Gospel, and of the Morning Lessons', are given; its processional, Introit, Evensong and general "
+  "hymns are not included."),
  ('New Mitre Hymnal (1875)', 'New Mitre 1875', '1875', 'Anglican',
   "The New Mitre Hymnal (1875): 'An arrangement of hymns for every Sunday throughout the year, exclusive of "
   "morning, evening, and sacramental hymns', four or more hymns to a Sunday, the first two those the book prints "
@@ -199,7 +205,7 @@ def load():
         if traditions.tradition(r['wit']) != 'Anglican':
             continue
         if r['wit'] not in SHORT:
-            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the sixteen lists')
+            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the seventeen lists')
         if r['occ'] not in DAY:
             raise SystemExit(f'export_anglican_xlsx: no Prayer Book name for the day {r["occ"]!r}')
         e = M._entry(r['src'])
@@ -234,7 +240,7 @@ def main():
     days = sorted({r['occ'] for r in rows}, key=DAY_ORDER.get)
     n = len(rows)
     wb = Workbook()
-    wb.properties.title = 'Hymns for the Sundays and holy days in sixteen Anglican lists, 1623-1940'
+    wb.properties.title = 'Hymns for the Sundays and holy days in seventeen Anglican lists, 1623-1940'
     wb.properties.creator = 'hymn_tables/export_anglican_xlsx.py'
 
     # ---------------- All entries ----------------
@@ -321,12 +327,12 @@ def main():
             c.font, c.alignment = BODY, (WRAP if c.column in (3, 4) else TOP)
         ls.cell(row=i, column=5).number_format = ls.cell(row=i, column=6).number_format = '0'
     total = len(LISTS) + 2
-    ls.cell(row=total, column=1, value='All sixteen').font = BOLD
+    ls.cell(row=total, column=1, value='All seventeen').font = BOLD
     c = ls.cell(row=total, column=5, value=f'=SUM(E2:E{total - 1})')
     c.font, c.number_format = BOLD, '0'
     c = ls.cell(row=total, column=6, value=f'=COUNTA(Matrix!A2:A{mx_last})')
     c.font, c.number_format = BOLD, '0'
-    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all sixteen, the days '
+    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all seventeen, the days '
             'on which any of them does.').font = BODY
 
     # ---------------- Read me ----------------
@@ -334,14 +340,14 @@ def main():
     rm.column_dimensions['A'].width = 110
     rm.column_dimensions['B'].width = 10
     text = [
-     ('Hymns for the Sundays and holy days in sixteen Anglican lists, 1623–1940', TITLE),
+     ('Hymns for the Sundays and holy days in seventeen Anglican lists, 1623–1940', TITLE),
      ('', BODY),
-     ('This workbook gathers the hymns that sixteen books and lists of the Church of England and of the Anglican '
+     ('This workbook gathers the hymns that seventeen books and lists of the Church of England and of the Anglican '
       'churches of Canada and the United States give for the Sundays and holy days of the Prayer Book year, from '
       'George Wither\'s Hymnes and Songs of the Church (1623) to the Hymnal 1940 of the Episcopal Church. The sheet '
       'Lists says what each book is and what is taken from it: a book\'s hymns for each day, or, where it gives '
       'several services, the hymn of one place in the service (the Sequence before the Gospel, the morning hymn '
-      'before the sermon).', BODY),
+      'before the sermon, the hymn after the third collect of Morning Prayer).', BODY),
      ('They were transcribed for a study of the hymns that the Lutheran church orders and hymnals of the sixteenth '
       'century and after assign to the Sundays and feasts, in which they stand beside the Lutheran lists for '
       'comparison. This workbook has them alone.', BODY),
@@ -352,11 +358,11 @@ def main():
      ('Matrix: one row to a day, one column to a list, with the first lines as the list prints them.', BODY),
      ('All entries: every entry of every list, with the day as the book names it, the place in the service, the '
       'hymn\'s number and page, the author where the book gives one, and notes. Filter it by list or by day.', BODY),
-     ('Lists: the sixteen books, oldest first, and what is taken from each.', BODY),
+     ('Lists: the seventeen books, oldest first, and what is taken from each.', BODY),
      ('On All entries, No. is the hymn\'s number in its book. Page is the book\'s page: the hymn\'s, for the lists '
       'that cite their hymns by page (Ken, Woodd, Heber, Layman, Stretton) and for Wither\'s songs; for Lowrie\'s, '
       'Songs of Praise\'s, the Book of Common Praise\'s and the Hymnal 1940\'s, the page of the table that gives '
-      'the list.', BODY),
+      'the list. The Sarum Hymnal\'s Kalendar is unpaged, and its entries have none.', BODY),
      ('', BODY),
      ('Days', HEAD),
      ('The days are named as the Book of Common Prayer (1662) names them, where it has them, and run in its order: the Sundays and '
@@ -367,12 +373,13 @@ def main():
       'next before Advent") is one day here, whatever its number in the year.', BODY),
      ('', BODY),
      ('Hymns', HEAD),
-     ('One hymn is one line on By day, whatever words a book opens it with. Each hymn is named by its title in the '
-      'Lutheran Hymn Index, a concordance of some 6,000 hymns in Lutheran and other English hymnals; else, where it '
-      'translates a Latin or German hymn that the study follows, by that hymn\'s first line (Veni creator Spiritus, '
-      'Vexilla regis prodeunt); else by its own first line. "As printed" and "First line as printed" give each '
+     ('One hymn is one line on By day, whatever words a book opens it with. A hymn that translates a Latin or '
+      'German hymn that the study follows is named by that hymn\'s first line (Veni creator Spiritus, Vexilla regis '
+      'prodeunt); any other by its title in the Lutheran Hymn Index, a concordance of some 6,000 hymns in Lutheran '
+      'and other English hymnals; else, where its Latin, Greek or German original is known, by the original\'s first '
+      'line (Rerum creator omnium); else by its own first line. "As printed" and "First line as printed" give each '
       'book\'s own words. Two versions of one hymn on one day (Cosin\'s and Tate and Brady\'s Veni Creator at '
-      'Whitsun) count once for the list that gives both. The column Original names the Latin or German that an '
+      'Whitsun) count once for the list that gives both. The column Original names the Latin, Greek or German that an '
       'English hymn translates, where that is known ("probably" where it is not certain).', BODY),
      ('A few hymns of the same first line are not the same hymn, and some books alter a hymn\'s opening; the '
       'notes say where the transcriber found it so ("printed \'Sing praise to God\'"; "the index\'s first line '
@@ -383,7 +390,8 @@ def main():
       'songs for the feasts and saints\' days only. Common Praise gives seven hymns it finds appropriate for each '
       'Sunday, and the New Mitre Hymnal four or more; the others one to a few. Lowrie\'s, Douglas\'s, the Book of '
       'Common Praise\'s and the Hymnal 1940\'s are the hymn of one place in the service, chosen by number in their '
-      'hymnals; Songs of Praise marks a hymn for the day\'s Gospel and gives none for the great days.', BODY),
+      'hymnals, and so are the Sarum Hymnal\'s, the hymn or hymns after the third collect of Morning Prayer, which '
+      'its preface says suit the teaching of the Epistle and Gospel and the morning lessons; Songs of Praise marks a hymn for the day\'s Gospel and gives none for the great days.', BODY),
      ('', BODY),
      ('In figures', HEAD),
     ]

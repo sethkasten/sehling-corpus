@@ -56,6 +56,8 @@ LISTS = [
      'its table of hymns for the Sundays and holy days, the Sequence hymns', {'Ember weeks', 'Remembrance Day (11 Nov)'}),
     ('Songs of Praise (1931)', 'Songs_of_Praise_1931_Gospel_Hymns.csv',
      'its hymns arranged for Sundays, the Gospel hymn (G)', set()),
+    ('Sarum Hymnal (1868)', 'Sarum_Hymnal_1868_Third_Collect_Hymns.csv', 'its Kalendar, the hymns after the third collect',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
 ]
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')

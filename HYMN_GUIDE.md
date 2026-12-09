@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **12,491 prescriptions** from **101 witnesses**, 85 of them Lutheran and sixteen the
+The database holds **12,606 prescriptions** from **102 witnesses**, 85 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 11,664 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 11,779 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -2412,6 +2412,38 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   needs fear no fall", Blake's "To Mercy, Pity, Peace and Love" and Bridges's "Happy are they, they that love
   God". "Sing praise to God who spoke through man" (Trinity VIII) is the hymn of the Hymnal 1940's Sequence
   on Trinity XIII, and the two group.
+- ***The Sarum Hymnal*** (Salisbury: Brown and Co. and W. P. Aylward; London: Simpkin, Marshall, and Co., 1868;
+  `Hymnal Index/Hymnal PDFs for hotd/Sarum Hymnal/Sarum Hymnal.pdf`, a Google scan of Princeton's copy with no
+  text layer), edited by Earl Nelson, J. R. Woodford and E. A. Dayman and dedicated to Walter Kerr Hamilton,
+  bishop of Salisbury. Its Kalendar (PDF pp. 14–16, unpaged) gives each Sunday and holy day hymns by number
+  under "Before Service or Processional", "After Third Collect", "Introits before Communion Service" (the
+  Introit psalms of Edward VI's Prayer Book, and hymns), "Evensong" and "General". The preface calls the first
+  of its kinds "the hymn or hymns more especially suited to the teaching of the Epistle and Gospel, and of the
+  Morning Lessons": those "After Third Collect", at Morning Prayer, where the Prayer Book has its anthem. They
+  are loaded, one or two to a day: 93 hymns, 115 rows on 87 days (`Sarum_Hymnal_1868_Third_Collect_Hymns.csv`),
+  Advent Sunday to the twenty-fifth Sunday after Trinity, with each day of Holy Week (its Monday to Wednesday,
+  as in Stretton's list), the Monday and Tuesday of Easter and Whitsun weeks, and the saints' days. New
+  Year's Eve, the Conversion of St Paul, St Philip and St James, and St Simon and St Jude have nothing in the
+  column. The Kalendar is read from the page images, and its numbers are resolved to first lines by
+  Hymnary.org's table of the book (`SH1.html` ... `SH4.html`), with the book's "Saviour" for the table's
+  "Savior". As printed, St Barnabas takes Easter V's hymn, "Jesus, Name of wondrous love", St Peter Trinity V's,
+  "Creator of the rolling flood", St Mark "Bread of heaven, on thee we feed", and Holy Saturday Lent III's
+  "Christian, dost thou see them" beside "Resting from his work today". The book's "Index of Translated
+  Hymns" (PDF pp. 17–18) gives the Latin, Greek or German of 24 of the 93 (*Instantis Adventum Dei*, *Salve,
+  caput cruentatum*, *Adesto Sancta Trinitas*, the Greek of Neale's "Christian, dost thou see them",
+  Scheffler's *Ich will Dich lieben*, *Wem in Leidenstagen*), which the rows give as the original; its *Τὸ
+  μέγα μυστήριον* has the number of Faber's English "O come and mourn with me awhile" (129), and is
+  probably 124's, "O the mystery, passing wonder", but neither row takes it. Of the 93 hymns, 48 are rows of
+  the Lutheran Hymn Index: two by the rows the index marks with their originals ("The King's bright banners
+  forward go", the *Vexilla regis* of LSB 455 and of the lexicon, and "Of that glorious Body broken",
+  Aquinas's *Pange lingua* of LSB 630, as Stretton's "Speak, O tongue! the Body broken" is), and Kirke
+  White's "Oft in sorrow, oft in woe", which the book opens "Oft in danger, oft in woe", 'probable'. "All
+  praise to thee, O Lord" and "O Lord of health and life" are the rows that *The Lutheran Hymnary* (1913)
+  gives the same Sundays, Epiphany II and III. Twelve more are named by their originals (*Rerum creator
+  omnium* and *Supreme motor cordium* as in Stretton's list, whose *Templi sacratas*, cut short, an alias in
+  `export_xlsx.py` now takes for the Sarum Hymnal's *Templi sacratas pande*), and 33 keep their own first
+  lines. Two are named by Greek originals, which `export_xlsx.norm` reduced to nothing, so that the two
+  grouped as one; it now keeps Greek letters, as it keeps Cyrillic, and no other row changes.
 
 The first lines of these two lists are the editor's, checked against the text layer; five slips are
 mended from the page: "behold form far" ("Sons of men, behold from far") and "Sina's brow" in the
@@ -2455,7 +2487,7 @@ nunænnetunnut* (Gnadau, 1818), is arranged by subject, like the German *Brüder
 table of hymns for the days; `traditions.py` has the tradition `Moravian` for one that has.
 
 **A workbook of the Anglican lists alone.** `hymn_tables/export_anglican_xlsx.py` writes
-`Anglican_Hymn_Lists.xlsx`, the sixteen lists without the Lutheran ones, for readers of those lists; it
+`Anglican_Hymn_Lists.xlsx`, the seventeen lists without the Lutheran ones, for readers of those lists; it
 reads `hymns.db` and the lists' CSVs and leaves `hymns.xlsx` alone. Its days are named as the Book of
 Common Prayer (1662) names them, where it has them, and run in its order (the three holy days after
 Christmas Day after it, the saints' days from St Andrew, then the days that are not of the calendar);
