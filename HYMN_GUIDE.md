@@ -214,7 +214,7 @@ The hymnals and compilations below are Lutheran too.
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 | Fiedler, *Kancyonał* (Brzeg, 1880; Robert Fiedler's revision, his preface of 1859), its register of hymns for the Sundays and feasts | 615 | 1 | The hymns its third register names by first line for the Gospel and the Epistle of each Sunday and feast, by page, in Polish; named by the German hymn that its register of hymns from the German gives, else as Heczko's Kancjonał names the same hymn |
-| Jesperssøn, *Graduale* (Copenhagen, 1573; facsimile, 1935), its order of the Mass for the Sundays and feasts | 333 | 1 | The Danish hymns of the Mass of each Sunday and feast, Advent to the Sundays after Trinity: the Danish introit, the Danish Alleluia, the sequence, the songs from the pulpit, the offertory and the song after the blessing, a season's order on each day it is kept; named by the German or Latin hymn they translate; an old witness in Danish, which Appendix 8.A does not count |
+| Jesperssøn, *Graduale* (Copenhagen, 1573; facsimile, 1935), its order of the Mass for the Sundays and feasts | 333 | 1 | The Danish hymns of the Mass of each Sunday and feast, Advent to the Sundays after Trinity: the Danish introit, the Danish Alleluia, the sequence, the songs from the pulpit, the offertory and the song after the blessing, a season's order on each day it is kept; named by the German or Latin hymn they translate; the workbook takes only the Danish Alleluia and the songs from the pulpit (50 rows); an old witness in Danish, which Appendix 8.A does not count |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
@@ -1683,10 +1683,8 @@ Matthew 17, the Transfiguration. Palm Sunday's tune line was not read with certa
 (`ICELANDIC`, in `OTHER_LANGUAGES` of `appendix_8a.py`). Since none of its psalms is another witness's
 hymn, counting it would only add a witness to each of its days: on Lent 5, where *Christus, der uns selig
 macht* and *Wo Gott der Herr* have five witnesses each, no hymn would then have a quarter of them (5 of
-21). Counted with the other five groups, it would also drop a hymn just under a quarter of the witnesses on
-four days: *Wo Gott der Herr* on the Sunday after Christmas (3 of 13), and *Allein zu dir, Herr Jesu Christ*
-on Trinity 3, *Vergebens ist all Müh und Kost* on Trinity 5 and *Wie schön leuchtet der Morgenstern* on
-Trinity 20 (9 of 37 each).
+21). Counted with the other five groups, it would also drop *Wo Gott der Herr* on the Sunday after
+Christmas, just under a quarter of the witnesses (3 of 13).
 
 #### The church order of Riga (1592)
 
@@ -2017,6 +2015,14 @@ the book prints it, a literal English gloss, the original, its language and how 
 is, the lexicon's hymn, `same_as`, and a note that quotes, with its page, the rubric that gives the hymn the
 day, and says what the hymn is.
 
+**The workbook.** `hymns.xlsx`, and so Appendix 8.A, takes only two parts of the order: the Danish Alleluia
+of the country churches (Epiphany 4 to Maundy Thursday, the Purification and the Visitation) and the songs
+from the pulpit, before the text and after the sermon (the Christmas songs from Christmas Day to
+Candlemas, *Christ stod op aff Døde* from Easter to Exaudi, the first stanza of *Nu bede wi den hellig
+Aand* at Pentecost, *Jesus oppaa Kaarssit stod* on Good Friday and the Danish Te Deum on St Michael's
+day): 50 rows on 38 days, eight hymns (`JESPERSSON_PARTS` in `export_xlsx.py`). `hymns.db` keeps the
+whole order.
+
 **Originals.** Of its 48 hymns, 34 are named by more than their first lines. 30 are hymns of the lexicon:
 25 German hymns of Luther and his contemporaries in Danish, among them *Herr Christ, der einig Gotts Sohn*,
 *Nun bitten wir den Heiligen Geist*, *Ein feste Burg* and *Es spricht der Unweisen Mund wohl*; *Guds Søn er
@@ -2036,28 +2042,26 @@ lines, among them the Christmas introit *Nu er fød oss Jesus Christ*, the villa
 Lenten verses sung between the stanzas of *Nu bede wi den hellig Aand*, the Easter song *Ærens Konning / O
 Christe*, a Regina caeli made Christ's, and the Ten Commandments, *Gud Fader vdi Himmerig*.
 
-**What it shows.** 34 of its 48 hymns are hymns that another witness has, in 232 of its 333 references, and
-65 references, on 39 days, give a hymn that an old German witness gives on the same day: *Herr Christ, der
-einig Gotts Sohn* on Advent 3 and 4 (12 old witnesses each), *Gelobet seist du, Jesu Christ* at Christmas
-(30), *Mit Fried und Freud ich fahr dahin* at the Purification (24), *Da Jesus an dem Kreuze stund* on Good
-Friday (13), the three Easter hymns on Easter Day (21 to 26), *Nun bitten wir*, *Komm, Heiliger Geist,
-Herre Gott* and *Komm, Gott Schöpfer* at Pentecost, *Gott der Vater wohn uns bei* on Trinity Sunday (26),
-*Ach Gott, vom Himmel sieh darein* on Trinity 8 (23) and *Es wolle Gott uns gnädig sein* on Trinity 9 (9).
-Its standing sequence, *Nun bitten wir den Heiligen Geist*, is in 53 of its references, on most Sundays of
-the year. It shares 31 references with Vopelius's Kirchen-Ordnung, most of them the Easter hymns that both
-keep on the Sundays after Easter, 9 with Landstad's list and 2 with Guldberg's hymnal.
+**What it shows.** In the workbook, six of its eight hymns are hymns that another witness has, in 35 of its
+50 references, and 16 references, on 14 days, give a hymn that an old German witness gives on the same day:
+*Gelobet seist du, Jesu Christ* (30 old witnesses) and *Ein Kindelein so löbelich* (8) at Christmas, *Da Jesus
+an dem Kreuze stund* on Good Friday (13), *Christ ist erstanden* at Easter (23), *Nun bitten wir den Heiligen
+Geist* at Pentecost (27) and the Te Deum on St Michael's day (5); and on the Sundays after Christmas and
+Easter the feast's songs, which one or two old witnesses keep there too. The two village Alleluias, on Psalm
+117, are its own. It shares 10 references with Vopelius's Kirchen-Ordnung, 2 with Landstad's list and 1 with
+Guldberg's hymnal. In `hymns.db`, where its whole order is, 34 of its 48 hymns are other witnesses', and its
+standing sequence, *Nun bitten wir*, is in 53 of its 333 rows.
 
 **Appendix 8.A.** It is an old witness in another language than German, which the table does not count
-(`DANISH`, with Guldberg's hymnal, in `OTHER_LANGUAGES` of `appendix_8a.py`). Counted alone, it would
-change six days: Reminiscere would gain *Aus tiefer Not* (8 of 26) and Palm Sunday *Nun freut euch, lieben
-Christen gmein* (6 of 23), its Lenten introit and offertory; Quasimodogeniti would gain *Christ ist
-erstanden* (3 of 9); Pentecost Monday would have *Nun bitten wir* (3 of 4) for *Komm, Heiliger Geist, Herre
-Gott*; Trinity 9 would have *Es wolle Gott uns gnädig sein* at its head (10 of 30), above *Dies sind die
-heilgen zehn Gebot* (9); and on Lent 5 no hymn would have a quarter of the witnesses (5 of 21). Counted
-with Guldberg's hymnal, Pentecost would also have *Nun bitten wir* at its head (29 of 33). Counted with the
-Finnish, Slovak, Czech and Hungarian lists, it would also leave Palm Sunday without a hymn of its witnesses
-(*Christus, der uns selig macht*, 7 of 29), give Trinity 9, which those lists leave without one, *Es wolle
-Gott uns gnädig sein* (10 of 38), and drop *Vom Himmel kam der Engel Schar* on Christmas Day.
+(`DANISH`, with Guldberg's hymnal, in `OTHER_LANGUAGES` of `appendix_8a.py`); like the workbook, the table
+takes only its Danish Alleluia and its songs from the pulpit. Counted alone, it would change three days:
+Pentecost would have *Nun bitten wir den Heiligen Geist* at its head (28 of 32), above *Komm, Heiliger Geist,
+Herre Gott* (27); Quasimodogeniti would gain *Christ ist erstanden* (3 of 9), level with *Christ lag in
+Todesbanden*; and on Lent 5 no hymn would have a quarter of the witnesses (5 of 21). Counted with Guldberg's
+hymnal, Pentecost would have *Nun bitten wir* at its head by 29 of 33. Counted with the Finnish, Slovak,
+Czech and Hungarian lists, it would also leave Palm Sunday without a hymn of its witnesses (*Christus, der
+uns selig macht*, 7 of 29) and Quinquagesima's *Durch Adams Fall* (6 of 25) under a quarter, shown as the
+editor's assignment, and drop *Vom Himmel kam der Engel Schar* on Christmas Day.
 
 #### The Finnish Evankeliumikirja (2021)
 

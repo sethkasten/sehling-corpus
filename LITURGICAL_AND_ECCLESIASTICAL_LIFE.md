@@ -1780,7 +1780,8 @@ Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged s
   - the Danish hymns that Niels Jesperssøn's *Gradual* (Copenhagen, 1573), the gradual of the Danish
     church, gives in its order of the Mass for each Sunday and feast: the Danish introit, the sequence,
     the offertory and the other songs of the day or season, each season's order on the days it is kept,
-    named by the German or Latin hymn they translate;
+    named by the German or Latin hymn they translate; of these the workbook, and so [Appendix 8.A](#s8-a),
+    takes only the Danish Alleluia of the country churches and the songs from the pulpit;
   - the hymns that Ove Høegh-Guldberg's Danish *Psalme-Bog* (Copenhagen, 1778), which has no list for
     the Sundays, puts under the feasts and seasons in its register of subjects, Advent to the Trinity;
   - the psalm on the Gospel of each Sunday and feast in the first part of Guðbrandur Þorláksson's
@@ -34600,8 +34601,9 @@ each Sunday and feast the sequence or a hymn in its place, a hymn after the gosp
 the sermon. So is the gradual of the Hungarian Lutheran congregation of Eperjes (Prešov),
 finished in 1635, whose cantor names at the end of the liturgy of each Sunday and feast the songs
 to be sung. So is Niels Jesperssøn's Danish gradual of 1573, whose order of the Mass gives each Sunday
-and feast its Danish hymns: the introit, the sequence, the offertory and the songs of the season. So
-is Ove Høegh-Guldberg's Danish hymnal of 1778, whose register of subjects puts its
+and feast its Danish hymns, of which this table, like the workbook, takes the Alleluia of the country
+churches and the songs from the pulpit. So is Ove Høegh-Guldberg's Danish hymnal of 1778, whose
+register of subjects puts its
 hymns under the feasts and seasons. So is Guðbrandur Þorláksson's *Vísnabók* (Hólar, 1612), which turns
 the Gospel of each Sunday and feast into an Icelandic psalm. But their hymns are in Finnish, in Czech, in
 Hungarian, in Danish and in Icelandic, and fewer than half of them can be
@@ -34951,25 +34953,21 @@ is the number of old witnesses that do give this hymn.
   zehn Gebot* and *Es wolle Gott uns gnädig sein* have nine witnesses each, with no hymn (9 of
   37).
 
-  The two Danish books, Jesperssøn's gradual of 1573 and Guldberg's hymnal of 1778, would change
-  seven days. Pentecost would have *Nun bitten wir den Heiligen Geist*, which both give it, at its
-  head (29 of 33), above *Komm, Heiliger Geist, Herre Gott* (28), with *Komm, Gott Schöpfer,
-  Heiliger Geist* raised to 19; Pentecost Monday would have *Nun bitten wir* (3 of 4) for *Komm,
-  Heiliger Geist*, and Trinity 9 *Es wolle Gott uns gnädig sein* at its head (10 of 30), above *Dies
-  sind die heilgen zehn Gebot* (9). From the gradual's Lenten order Reminiscere would gain *Aus
-  tiefer Not* and Palm Sunday *Nun freut euch, lieben Christen gmein*; Quasimodogeniti would gain
-  *Christ ist erstanden*; and on Lent 5 no hymn would have a quarter of the witnesses. Counted with
-  the Finnish, Slovak, Czech and Hungarian lists, they would also leave Palm Sunday without a hymn
-  of its witnesses (*Christus, der uns selig macht*, 7 of 29), give Trinity 9, which those lists
-  leave without one, *Es wolle Gott uns gnädig sein* (10 of 38), and drop *Vom Himmel kam der
-  Engel Schar* on Christmas Day.
+  The two Danish books, Jesperssøn's gradual of 1573 (its Alleluia of the country churches and its
+  songs from the pulpit) and Guldberg's hymnal of 1778, would change three days. Pentecost would
+  have *Nun bitten wir den Heiligen Geist*, which both give it, at its head (29 of 33), above *Komm,
+  Heiliger Geist, Herre Gott* (27), with *Komm, Gott Schöpfer, Heiliger Geist* raised to 18;
+  Quasimodogeniti would gain *Christ ist erstanden*, the gradual's Easter song from the pulpit (3 of
+  9), level with *Christ lag in Todesbanden*; and on Lent 5 no hymn would have a quarter of the
+  witnesses. Counted with the Finnish, Slovak, Czech and Hungarian lists, they would also leave Palm
+  Sunday without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29) and
+  Quinquagesima's *Durch Adams Fall* (6 of 25) under a quarter, shown as the editor's assignment,
+  and drop *Vom Himmel kam der Engel Schar* on Christmas Day.
 
   Guðbrandur's *Vísnabók*, whose Gospel psalms are Icelandic and none another witness's hymn, would
   only add a witness to each day: on Lent 5 no hymn would have a quarter of the witnesses (5 of 21).
-  Counted with the Finnish, Slovak, Czech, Hungarian and Danish lists, it would also drop a hymn just
-  under a quarter of the witnesses on four days: *Wo Gott der Herr* on the Sunday after Christmas (3
-  of 13), and *Allein zu dir, Herr Jesu Christ* on Trinity 3, *Vergebens ist all Müh und Kost* on
-  Trinity 5 and *Wie schön leuchtet der Morgenstern* on Trinity 20 (9 of 37 each).
+  Counted with the Finnish, Slovak, Czech, Hungarian and Danish lists, it would also drop *Wo Gott
+  der Herr* on the Sunday after Christmas, just under a quarter of the witnesses (3 of 13).
 - **What the table shows.**
   - The core of the old *de tempore* scheme is very stable. On 29 of the 68 days whose hymn the
     witnesses choose, one hymn has at least two thirds of the day's witnesses. Examples:
