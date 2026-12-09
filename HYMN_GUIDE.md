@@ -2343,6 +2343,19 @@ No Moravian list is loaded. The Moravian hymnal for Greenland, *Tuksiautit attua
 nunænnetunnut* (Gnadau, 1818), is arranged by subject, like the German *Brüdergesangbuch*, and has no
 table of hymns for the days; `traditions.py` has the tradition `Moravian` for one that has.
 
+**A workbook of the Anglican lists alone.** `hymn_tables/export_anglican_xlsx.py` writes
+`Anglican_Hymn_Lists.xlsx`, the sixteen lists without the Lutheran ones, for readers of those lists; it
+reads `hymns.db` and the lists' CSVs and leaves `hymns.xlsx` alone. Its days are named as the Book of
+Common Prayer (1662) names them, where it has them, and run in its order (the three holy days after
+Christmas Day after it, the saints' days from St Andrew, then the days that are not of the calendar);
+`Trinity 27` is "The Sunday next before Advent", the lists' last Sunday after Trinity. Its sheets are By
+day (each hymn of a day, the lists that give it, and its first lines as they print them), a Matrix with
+the printed first lines, All entries (with each book's own heading for the day, the place in the service,
+the number and page, the author, the original and the CSV's note) and Lists (each book and what is taken
+from it). Hymns are named as in `hymns.xlsx`, but the Te Deum keeps its Latin title, which the whole
+workbook folds into Luther's German Te Deum. The counts are formulas, recalculated before the file is
+committed, so that a viewer that does not compute formulas shows them.
+
 ## Schema
 
 ### `hymn_prescriptions` — the main table
