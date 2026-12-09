@@ -106,6 +106,31 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   (it pairs some Polish hymns with German ones, Kochanowski's Psalm 91 with "Wer in den Schutz des Höchsten");
   else by that German; else by its own first line. New to the database: 'End of the church year' ("Przy skończeniu
   Roku kościelnego") and 'Commemoration of the dead' ("Na pamiątkę Zmarłych"). A modern witness.
+- Niels Jesperssøn's Gradual, "Gradual. En almindelig Sangbog" (Copenhagen, 1573; the facsimile of 1935,
+  "Jespersson 1573.pdf", whose PDF page is the book's page plus 20): the Danish hymns its order of the Mass gives
+  each Sunday and feast, Advent to the Sundays after Trinity, with the days of Christmas, New Year, Epiphany, the
+  Purification, the Annunciation, Holy Week, Ascension, St John the Baptist, the Visitation, St Michael and All
+  Saints: the Danish introit ("Introitus dansk"), the Danish Alleluia of the country churches ("Haleluia Danske paa
+  Landsbyerne"), the sequence ("Sequentz", "Nu bede wi den hellig Aand" on most Sundays, the Danish of Grates nunc
+  omnes and of Victimae paschali at Christmas and Easter), the songs from the pulpit before the text and after the
+  sermon on the feasts, the offertory, the song after the blessing, and on Christmas Day and Pentecost a song of the
+  villages' Vespers; the part of the Mass is in the row's source. The book prints a season's whole order under its
+  first day and keeps it by a rubric ("Paa de andre Aduent Søndager skal allting lige maade holdis", "Her effter
+  indtil Kyndelmisse dag", "paa disse efterfølgende Søndage" in Lent, "paa vor Herris Himmelfards dag / oc alle
+  Søndage mellom Paaske oc Pindze dag", "her fra oc til Aduenten / vden ny Introitus oc Offer sang"), and the order
+  is loaded on each day it is kept; so are the Danish introit and offertory set on the fifth, ninth, thirteenth,
+  seventeenth and twenty-first Sundays after Trinity, on the Sundays until the next are set (the book says so of the
+  first Sunday's and the fifth's, "ind til Dominicam quintam", "til Dominicam Nonam"; the last are sung "til Aduent
+  Søndag", p. 425). Not loaded: the hymns of every Mass (the Danish Kyrie, "Alleniste Gud i Himmerig", "Wi tro alle
+  sammen paa en Gud", the stanza "Ære være Gud Fader i Himmerig" after the sermon, the Sanctus "Dig være loff oc
+  priss", "O Guds lam vskyldig", "Jesus Christus er vor salighed", "Gud være loffuit", and the closing "Forlæ oss met
+  fred naadelig" and "Beholt oss Herre ved dit Ord"); its Latin chants (the introits, Alleluias and sequences,
+  Resonet in laudibus and the Te Deum, sung with or instead of their Danish); and its services for the Wednesday
+  prayer days, the bridal Mass and the clergy's calends, and its responsories. A hymn is named by the lexicon, else
+  by its original's title (Resonet in laudibus for the Danish sung after it, Olavus Petri's Swedish "O Jesu Christ,
+  som mandom tog"), else, if Landstad's list or the Psalmebog for Kirke og Hjem has the same old Danish song, as
+  that list has it (same_as: "Den signede dag", "Det hellige Kaarss"), else by its own first line. An old witness
+  in Danish, which Appendix 8.A does not count.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -145,9 +170,12 @@ LISTS = [
      {'Ordinary Sundays'}),
     ('Fiedler, Kancyonał (1880)', 'Fiedler_1880_Sunday_Hymns.csv', 'its register of hymns for the Sundays and feasts',
      {'End of the church year', 'Commemoration of the dead', 'Day of Repentance (Bußtag)'}),   # the last new with Heczko
+    ('Jesperssøn, Graduale (1573)', 'Jespersson_1573_Graduale_Hymns.csv',
+     'its order of the Mass for the Sundays and feasts', set()),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
+JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
 
@@ -157,6 +185,7 @@ def entries(path):
 def source(witness, via, e):
     series = f'series {e["series"]}, ' if e.get('series') else ''
     series += f'{e["reading"]}, ' if e.get('reading') else ''
+    series += f'{e["part"]}, ' if e.get('part') else ''      # the part of the Mass (Jesperssøn's)
     if e.get('sehling'):                     # a part its scan lacks, as Sehling prints it (Riga's order of 1530)
         return f'{witness} (via {via}; item {e["seq"]}, {series}Sehling {e["sehling"]})'
     if e['pdf_page']:

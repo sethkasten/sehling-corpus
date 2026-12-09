@@ -39,11 +39,12 @@ MODERN = {
  'Stuckwisch (sword-in-hat list)', 'Te Laudamus (2024)', 'Zion'}
 # the old lists in other languages than German: the Finnish church handbooks of 1614, 1629, 1669 and
 # 1694, the Slovak lists of 1674 and c. 1674-1720, in Czech, and the Rubryka of Závorka's Czech
-# hymnal (Prague, 1602-06), the Hungarian gradual of Eperjes (1635), Guldberg's Danish hymnal (1778) and
-# Guðbrandur's Icelandic Vísnabók (1612).
+# hymnal (Prague, 1602-06), the Hungarian gradual of Eperjes (1635), Jesperssøn's Danish gradual (1573),
+# Guldberg's Danish hymnal (1778) and Guðbrandur's Icelandic Vísnabók (1612).
 # The table is of the German orders and hymnals (§8.A.1); --other-languages and --stats show them counted
 FINNISH, SLOVAK = set(merge_finnish.WITNESSES), set(merge_slovak.WITNESSES)
-CZECH, HUNGARIAN, DANISH = {merge_zavorka.WITNESS}, {merge_eperjes.WITNESS}, {merge_hymnals.GULDBERG}
+CZECH, HUNGARIAN = {merge_zavorka.WITNESS}, {merge_eperjes.WITNESS}
+DANISH = {merge_hymnals.JESPERSSON, merge_hymnals.GULDBERG}
 ICELANDIC = {merge_hymnals.VISNABOK}
 OTHER_LANGUAGES = FINNISH | SLOVAK | CZECH | HUNGARIAN | DANISH | ICELANDIC
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
@@ -162,7 +163,7 @@ def stats(table):
         print(f'   {d}: loses {lose}, gains {gain}')
     for label, group in (('the Finnish handbooks', FINNISH), ('the Slovak lists', SLOVAK),
                          ('Závorka\'s hymnal', CZECH), ('the Eperjes gradual', HUNGARIAN),
-                         ('Guldberg\'s hymnal', DANISH), ('the Vísnabók', ICELANDIC),
+                         ('the Danish books', DANISH), ('the Vísnabók', ICELANDIC),
                          ('all six', OTHER_LANGUAGES)):
         counted, _ = build(count=group)
         c = {d: (shown, total) for d, shown, total in counted}
