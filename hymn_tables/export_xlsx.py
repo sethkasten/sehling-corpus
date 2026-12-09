@@ -338,6 +338,14 @@ def main():
          'literal English gloss and the tune the heading names; the psalms are Icelandic, and each is named by its own '
          'first line. An old witness, which Appendix 8.A does not count, as it does not the other old '
          'lists in other languages than German.', BODY),
+        ('Graduale (Hólar, 1594), Graduale (Hólar, 1607), Graduale (Skálholt, 1691): the Icelandic Graduale, the Mass '
+         'book with its chants and hymns that Guðbrandur Þorláksson issued at Hólar in 1594, its second edition (1607) and '
+         'its sixth (Skálholt, 1691), three witnesses. For each Sunday and feast, the hymn the Mass in Icelandic sings for '
+         'the Alleluia and its sequence, with the part in the source ("Alleluia hymn", "Sequence"), and the sequence of the '
+         'Latin Mass where the book prints one ("Sequence (Latin Mass)"): the Alleluia hymn changes with the season, and '
+         'the book\'s rules carry a season\'s hymns to its Sundays. Their rows give the Icelandic first lines, with a literal '
+         'English gloss; a hymn is named by the lexicon, else by the Latin it translates, else by its own first line. Old '
+         'witnesses, which Appendix 8.A does not count.', BODY),
         ('Riga church order (1592): the seventh edition (Riga, 1592) of Johann Briesmann\'s order of 1530 for Riga, with '
          'the Low German hymnal that grew with it until 1567, one witness: the songs its hymnal prints for Christmas '
          '("Gesenge vp Wynachten"), on the season, by first line and leaf; and, from its register, the hymns of the '
