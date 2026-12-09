@@ -62,6 +62,8 @@ def load():
             'SELECT occasion, original_title, literal_english, common_english, source '
             'FROM hymn_prescriptions'):
         wit = src.split(' (via')[0]
+        if wit == merge_hymnals.JESPERSSON and merge_hymnals._entry(src)['part'] not in JESPERSSON_PARTS:
+            continue                        # of the Gradual's whole order, hymns.db's, only these parts
         ident = canon.get((norm(orig), src))
         # Te Laudamus, LBW, the SBH's Hymn of the Week and Krusemark name their hymns by number, and the
         # Augustana Service Book and Hymnal's Supplement by the number of the same text in another hymnal:
@@ -139,6 +141,11 @@ def load():
 
 GROUPED = {}      # normalised title -> first surface form seen, so case/spacing collapse
 
+# the parts of Jesperssøn's Gradual (1573) that the workbook, and Appendix 8.A, take: the Danish Alleluia
+# of the country churches and the songs from the pulpit, before the text and after the sermon, with Good
+# Friday's Nu bede wi, sung before the priest goes up to read the Passion
+JESPERSSON_PARTS = ('Danish Alleluia', 'before the text', 'after the sermon', 'before the Passion')
+
 # Variant English titles for one hymn that the German<->English bridge cannot link,
 # because the received titles diverge too far ("Bless" vs "Praise thy Maker").
 # Deliberately excluded: 'Veni creator Spiritus' vs 'Komm, Heiliger Geist, Herre Gott'
@@ -212,7 +219,8 @@ def main():
         ('Sheets', BOLD),
         ('Compare by day — every hymn proposed for each day, with how many witnesses back it. Start here.', BODY),
         ('Matrix — one row per day, one column per witness.', BODY),
-        ('All prescriptions — the full table, one row per prescription, with autofilter.', BODY),
+        ('All prescriptions — the full table, one row per prescription (of Jesperssøn\'s Gradual, the two parts its '
+         'entry below names), with autofilter.', BODY),
         ('Witnesses — who each witness is, which document they were read from, and its church tradition.', BODY),
         ('', BODY),
         ('Two layers of evidence — do not flatten them', BOLD),
@@ -346,6 +354,16 @@ def main():
          'gloss; a hymn is named by the lexicon, else by the index\'s row, by the German original that the book\'s '
          'register of hymns from the German gives, else as Heczko\'s Kancjonał names the same hymn, else by that German, '
          'else by its own first line. A modern witness.', BODY),
+        ('Jesperssøn, Graduale (1573): of the Danish hymns that Niels Jesperssøn\'s Gradual for the Danish church '
+         '(Copenhagen, 1573; facsimile of 1935) gives each Sunday and feast in its order of the Mass, this workbook takes '
+         'two parts, one witness: the Danish Alleluia of the country churches (Epiphany 4 to Maundy Thursday, the '
+         'Purification and the Visitation) and the songs from the pulpit, before the text and after the sermon (the '
+         'Christmas songs until Candlemas, the Easter song until Exaudi, Pentecost, Good Friday and St Michael), with Good '
+         'Friday\'s Nu bede wi before the Passion. hymns.db '
+         'has the whole order, the Danish introit, the sequence, the offertory and the song after the blessing besides, '
+         'on each day the book keeps a season\'s order. Its rows give the first lines with a literal English gloss, named '
+         'by the lexicon, else by their own first lines. An old witness, which Appendix 8.A does not count, as it does '
+         'not the other old lists in other languages than German.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
          'Lent and Passion Week are on the season, Lent. Each is named by its own row of the Lutheran Hymn Index. A modern '
