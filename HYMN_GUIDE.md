@@ -214,7 +214,7 @@ The hymnals and compilations below are Lutheran too.
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
 | Fiedler, *Kancyonał* (Brzeg, 1880; Robert Fiedler's revision, his preface of 1859), its register of hymns for the Sundays and feasts | 615 | 1 | The hymns its third register names by first line for the Gospel and the Epistle of each Sunday and feast, by page, in Polish; named by the German hymn that its register of hymns from the German gives, else as Heczko's Kancjonał names the same hymn |
-| Jesperssøn, *Graduale* (Copenhagen, 1573; facsimile, 1935), its order of the Mass for the Sundays and feasts | 333 | 1 | The Danish hymns of the Mass of each Sunday and feast, Advent to the Sundays after Trinity: the Danish introit, the Danish Alleluia, the sequence, the songs from the pulpit, the offertory and the song after the blessing, a season's order on each day it is kept; named by the German or Latin hymn they translate; the workbook takes only the Danish Alleluia and the songs from the pulpit (50 rows); an old witness in Danish, which Appendix 8.A does not count |
+| Jesperssøn, *Graduale* (Copenhagen, 1573; facsimile, 1935), its order of the Mass for the Sundays and feasts | 333 | 1 | The Danish hymns of the Mass of each Sunday and feast, Advent to the Sundays after Trinity: the Danish introit, the Danish Alleluia, the sequence, the songs from the pulpit, the offertory and the song after the blessing, a season's order on each day it is kept; named by the German or Latin hymn they translate; the workbook takes only the Danish Alleluia and the songs from the pulpit (51 rows); an old witness in Danish, which Appendix 8.A does not count |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
@@ -2020,8 +2020,9 @@ of the country churches (Epiphany 4 to Maundy Thursday, the Purification and the
 from the pulpit, before the text and after the sermon (the Christmas songs from Christmas Day to
 Candlemas, *Christ stod op aff Døde* from Easter to Exaudi, the first stanza of *Nu bede wi den hellig
 Aand* at Pentecost, *Jesus oppaa Kaarssit stod* on Good Friday and the Danish Te Deum on St Michael's
-day): 50 rows on 38 days, eight hymns (`JESPERSSON_PARTS` in `export_xlsx.py`). `hymns.db` keeps the
-whole order.
+day), with Good Friday's *Nu bede wi den hellig Aand*, sung before the priest goes up to read the Passion:
+51 rows on 38 days, eight hymns (`JESPERSSON_PARTS` in `export_xlsx.py`). `hymns.db` keeps the whole
+order.
 
 **Originals.** Of its 48 hymns, 34 are named by more than their first lines. 30 are hymns of the lexicon:
 25 German hymns of Luther and his contemporaries in Danish, among them *Herr Christ, der einig Gotts Sohn*,
@@ -2042,8 +2043,8 @@ lines, among them the Christmas introit *Nu er fød oss Jesus Christ*, the villa
 Lenten verses sung between the stanzas of *Nu bede wi den hellig Aand*, the Easter song *Ærens Konning / O
 Christe*, a Regina caeli made Christ's, and the Ten Commandments, *Gud Fader vdi Himmerig*.
 
-**What it shows.** In the workbook, six of its eight hymns are hymns that another witness has, in 35 of its
-50 references, and 16 references, on 14 days, give a hymn that an old German witness gives on the same day:
+**What it shows.** In the workbook, six of its eight hymns are hymns that another witness has, in 36 of its
+51 references, and 16 references, on 14 days, give a hymn that an old German witness gives on the same day:
 *Gelobet seist du, Jesu Christ* (30 old witnesses) and *Ein Kindelein so löbelich* (8) at Christmas, *Da Jesus
 an dem Kreuze stund* on Good Friday (13), *Christ ist erstanden* at Easter (23), *Nun bitten wir den Heiligen
 Geist* at Pentecost (27) and the Te Deum on St Michael's day (5); and on the Sundays after Christmas and

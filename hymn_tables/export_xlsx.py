@@ -142,8 +142,9 @@ def load():
 GROUPED = {}      # normalised title -> first surface form seen, so case/spacing collapse
 
 # the parts of Jesperssøn's Gradual (1573) that the workbook, and Appendix 8.A, take: the Danish Alleluia
-# of the country churches and the songs from the pulpit, before the text and after the sermon
-JESPERSSON_PARTS = ('Danish Alleluia', 'before the text', 'after the sermon')
+# of the country churches and the songs from the pulpit, before the text and after the sermon, with Good
+# Friday's Nu bede wi, sung before the priest goes up to read the Passion
+JESPERSSON_PARTS = ('Danish Alleluia', 'before the text', 'after the sermon', 'before the Passion')
 
 # Variant English titles for one hymn that the German<->English bridge cannot link,
 # because the received titles diverge too far ("Bless" vs "Praise thy Maker").
@@ -357,7 +358,8 @@ def main():
          '(Copenhagen, 1573; facsimile of 1935) gives each Sunday and feast in its order of the Mass, this workbook takes '
          'two parts, one witness: the Danish Alleluia of the country churches (Epiphany 4 to Maundy Thursday, the '
          'Purification and the Visitation) and the songs from the pulpit, before the text and after the sermon (the '
-         'Christmas songs until Candlemas, the Easter song until Exaudi, Pentecost, Good Friday and St Michael). hymns.db '
+         'Christmas songs until Candlemas, the Easter song until Exaudi, Pentecost, Good Friday and St Michael), with Good '
+         'Friday\'s Nu bede wi before the Passion. hymns.db '
          'has the whole order, the Danish introit, the sequence, the offertory and the song after the blessing besides, '
          'on each day the book keeps a season\'s order. Its rows give the first lines with a literal English gloss, named '
          'by the lexicon, else by their own first lines. An old witness, which Appendix 8.A does not count, as it does '

@@ -122,7 +122,8 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   seventeenth and twenty-first Sundays after Trinity, on the Sundays until the next are set (the book says so of the
   first Sunday's and the fifth's, "ind til Dominicam quintam", "til Dominicam Nonam"; the last are sung "til Aduent
   Søndag", p. 425). hymns.xlsx, and so Appendix 8.A, takes only two parts of it, the Danish Alleluia of the country
-  churches and the songs from the pulpit, before the text and after the sermon (export_xlsx.JESPERSSON_PARTS).
+  churches and the songs from the pulpit, before the text and after the sermon, with Good Friday's song before the
+  Passion (export_xlsx.JESPERSSON_PARTS).
   Not loaded: the hymns of every Mass (the Danish Kyrie, "Alleniste Gud i Himmerig", "Wi tro alle
   sammen paa en Gud", the stanza "Ære være Gud Fader i Himmerig" after the sermon, the Sanctus "Dig være loff oc
   priss", "O Guds lam vskyldig", "Jesus Christus er vor salighed", "Gud være loffuit", and the closing "Forlæ oss met

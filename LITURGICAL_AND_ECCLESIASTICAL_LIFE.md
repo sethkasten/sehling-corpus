@@ -1781,7 +1781,8 @@ Sixteen of the witnesses are Anglican lists, loaded for comparison and flagged s
     church, gives in its order of the Mass for each Sunday and feast: the Danish introit, the sequence,
     the offertory and the other songs of the day or season, each season's order on the days it is kept,
     named by the German or Latin hymn they translate; of these the workbook, and so [Appendix 8.A](#s8-a),
-    takes only the Danish Alleluia of the country churches and the songs from the pulpit;
+    takes only the Danish Alleluia of the country churches and the songs from the pulpit, with Good
+    Friday's song before the Passion;
   - the hymns that Ove Høegh-Guldberg's Danish *Psalme-Bog* (Copenhagen, 1778), which has no list for
     the Sundays, puts under the feasts and seasons in its register of subjects, Advent to the Trinity;
   - the psalm on the Gospel of each Sunday and feast in the first part of Guðbrandur Þorláksson's
@@ -34602,7 +34603,7 @@ the sermon. So is the gradual of the Hungarian Lutheran congregation of Eperjes 
 finished in 1635, whose cantor names at the end of the liturgy of each Sunday and feast the songs
 to be sung. So is Niels Jesperssøn's Danish gradual of 1573, whose order of the Mass gives each Sunday
 and feast its Danish hymns, of which this table, like the workbook, takes the Alleluia of the country
-churches and the songs from the pulpit. So is Ove Høegh-Guldberg's Danish hymnal of 1778, whose
+churches and the songs from the pulpit, with Good Friday's before the Passion. So is Ove Høegh-Guldberg's Danish hymnal of 1778, whose
 register of subjects puts its
 hymns under the feasts and seasons. So is Guðbrandur Þorláksson's *Vísnabók* (Hólar, 1612), which turns
 the Gospel of each Sunday and feast into an Icelandic psalm. But their hymns are in Finnish, in Czech, in
@@ -34953,8 +34954,8 @@ is the number of old witnesses that do give this hymn.
   zehn Gebot* and *Es wolle Gott uns gnädig sein* have nine witnesses each, with no hymn (9 of
   37).
 
-  The two Danish books, Jesperssøn's gradual of 1573 (its Alleluia of the country churches and its
-  songs from the pulpit) and Guldberg's hymnal of 1778, would change three days. Pentecost would
+  The two Danish books, Jesperssøn's gradual of 1573 (the parts of it that the workbook takes) and
+  Guldberg's hymnal of 1778, would change three days. Pentecost would
   have *Nun bitten wir den Heiligen Geist*, which both give it, at its head (29 of 33), above *Komm,
   Heiliger Geist, Herre Gott* (27), with *Komm, Gott Schöpfer, Heiliger Geist* raised to 18;
   Quasimodogeniti would gain *Christ ist erstanden*, the gradual's Easter song from the pulpit (3 of
