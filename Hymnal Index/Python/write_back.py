@@ -13,7 +13,8 @@ Usage: python3 write_back.py [--add CODE] [--arrange] [--merge-kelg N,N,...]
      are in the database) and adds the hymnal columns in ADDED_COLUMNS it
      lacks yet (TL#, LPC#, WS'69#, WS'00#, WELS'12#); with --add CODE, also the column
      of the hymnal taken from Hymnary.org that CODE names (ACS, AH, ... in
-     build_db.HYMNARY_CSVS). Add those one at a time, in that order, settling
+     build_db.HYMNARY_CSVS). It adds the text columns in TEXT_COLUMN_PLACES it
+     lacks too (LH/CL21 Latin Title, after KELG/ELGBS German Title). Add those one at a time, in that order, settling
      each one's links in link_review.csv before adding the next: a hymn new to
      the master index then gets one row, from the first of them to have it,
      and the hymnals after it find it there. An added column goes after the
@@ -34,7 +35,7 @@ Usage: python3 write_back.py [--add CODE] [--arrange] [--merge-kelg N,N,...]
    - corrects the hymnal numbers and titles listed in master_corrections.csv:
      a number cell holding the old numbers gets the new ones in their place
      (new left empty: taken out), a title, KELG/ELGBS German Title, Original
-     Title or Original Language the old one is replaced (old left empty: one is
+     Title, Original Language or LH/CL21 Latin Title the old one is replaced (old left empty: one is
      filled in; an 'alternate' line, an Alternative English Title to add, waits
      for the hymnals' titles below);
    - fills Original Title and Original Language for rows with a TLHy or TL
@@ -52,6 +53,11 @@ Usage: python3 write_back.py [--add CODE] [--arrange] [--merge-kelg N,N,...]
    - retitles rows still titled in German with the hymn's WH English title,
      or for a hymn WH lacks, its English translation in kelg_english.csv
      (which stays in Other English Title, beside its source);
+   - fills LH/CL21 Latin Title with the first lines of the row's LH and CL21
+     hymns (LH's Latin, then CL21's; one line for two that differ only in
+     capitals), kept in step with the row's numbers; a cell holding anything
+     else (typed by hand, or set by a 'latin' line of master_corrections.csv) is
+     left alone;
    - fills the WELS'12# column from wels12_links (a 'no match' in
      wels12_decisions.csv takes a number out) and adds a row for every WELS12
      hymn placed on no row, titled with its German first line (also its
@@ -115,8 +121,9 @@ from lxml import etree
 
 import build_db
 from build_db import (ALT_CORRECTION, ALT_TITLE_HEADER, ALT_TITLE_RE, DB_PATH, ELHB_TITLE_FIXES, FOREIGN_HYMNALS,
-                      GERMAN_CORRECTION, GERMAN_TITLE_HEADER, HYMNALS, HYMNARY_CSVS, KELG_SHEET,
-                      KELG_WH_TITLE_COLUMN, KELG_WH_TITLE_HEADER, KELG_XLSX, LANGUAGE_CORRECTION, LCMS_XLSX,
+                      GERMAN_CORRECTION, GERMAN_TITLE_HEADER, HYMNALS, HYMNARY_CSVS, KELG_SHEET, LATIN_TITLE_HEADER,
+                      KELG_WH_TITLE_COLUMN, KELG_WH_TITLE_HEADER, KELG_XLSX, LANGUAGE_CORRECTION, LATIN_CORRECTION,
+                      LCMS_XLSX,
                       LETTERED_HYMNALS, LINKED_HYMNALS, MASTER_CORRECTIONS_CSV, ORIGINAL_CORRECTION, PSALTER_HYMNALS,
                       SAME_HYMN_CSV, SSB_ORIGINALS_CSVS,
                       TEXT_COLUMNS,
@@ -137,14 +144,16 @@ WORKBOOK = "xl/workbook.xml"
 REQUIRED_COLUMNS = ("HYMN TITLE", "Text", "KELG#", "LPC#", "ELHB#", "TLH#", "WS'69#", "LW#", "LSB#", "TLHy#",
                     "ELH#", "WS'00#", "TL#", *TEXT_COLUMNS)
 TEXT_STYLE = "6"
-TEXT_WIDTHS = dict(zip(TEXT_COLUMNS, (34, 34, 12, 34, 28)))
+TEXT_WIDTHS = dict(zip(TEXT_COLUMNS, (34, 34, 12, 34, 28, 34), strict=True))
+# Text columns added whenever the master index lacks them, each after the column named here.
+TEXT_COLUMN_PLACES = {LATIN_TITLE_HEADER: GERMAN_TITLE_HEADER}
 ALT_WIDTH = 34  # the 'Alternative English Title N' columns
 # The master index's hymnal columns, each hymnal beside its church's, and each
 # church body's colour ("Color indicates church body resource", the sheet's
 # footer says): the fill of its columns' cells, header, numbers and empty cells
 # alike, a theme colour and its tint or an RGB colour. In order: KELG and LPC (the
 # house hymnal of ELGBS, a supplement to KELG), ELHB; the Missouri Synod's TLH,
-# WS'69, LW, HS'98 and LSB, with LH; the Norwegian Synod's Danish-Norwegian SSB'70
+# WS'69, LW, HS'98 and LSB, with LH and CL21 (Carver's Latin books); the Norwegian Synod's Danish-Norwegian SSB'70
 # and SSB'03, then TLHy, the English hymnary it shared with two other Norwegian
 # synods (1913), and the ELS's ELH; the Wisconsin Synod's WELS'12 (its German
 # hymnal), BOH (its first English hymnal, 1920), CW'93, CWS, CW'21 and CW'21's psalter CWP; the CLC's WS'00; TL; the
@@ -155,7 +164,7 @@ ALT_WIDTH = 34  # the 'Alternative English Title N' columns
 # own LBW, HS'91, WOV, ELW and ACS.
 COLUMN_COLOURS = (  # (fill, the columns that have it)
     (("theme", "3", "0.59999389629810485"),  # Text 2 (dark blue), lighter 60%
-     ("KELG#", "LPC#", "ELHB#", "TLH#", "WS'69#", "LW#", "HS'98#", "LSB#", "LH#")),
+     ("KELG#", "LPC#", "ELHB#", "TLH#", "WS'69#", "LW#", "HS'98#", "LSB#", "LH#", "CL21#")),
     (("theme", "6", "0.39997558519241921"),  # Accent 3 (green), lighter 40%
      ("SSB'70#", "SSB'03#", "TLHy#", "ELH#")),
     (("theme", "7", "0.39997558519241921"),  # Accent 4 (purple), lighter 40%
@@ -224,7 +233,8 @@ class Layout:
             raise SystemExit(f"{LCMS_XLSX.name}: no column headed {', '.join(missing)}")
         self.col = {HYMNALS[h][0]: c for h, c in headers.items() if h in HYMNALS}  # 'TL' -> 'F'
         self.text = {h: headers[h] for h in TEXT_COLUMNS}
-        self.german, self.original, self.language, self.other_english, self.other_source = self.text.values()
+        (self.german, self.original, self.language, self.other_english, self.other_source,
+         self.latin) = self.text.values()
         self.scripture = headers["Text"]
         # 'Alternative English Title 1', '... 2', ... in order
         self.alternates = [c for _, c in sorted((int(ALT_TITLE_RE.match(h).group(1)), c)
@@ -361,6 +371,29 @@ def plan(con, layout, merge_kelg=()):
         if (hymn_id not in deletes and not has(hymn_id, "KELG") and not has(hymn_id, "LPC")
                 and all(t in german_titles for t in title.split(" / "))):
             updates[hymn_id][layout.german] = None
+    # The Latin title: the first lines of the row's LH and CL21 hymns, LH's Latin (the original,
+    # or LH's Latin version of it) and then CL21's (a Latin version of a German chorale). It is
+    # kept in step with the row's numbers, but a cell holding a line neither book gives (typed
+    # by hand) is left alone.
+    latin_lines = {code: {n: t for n, t in con.execute(
+        f"SELECT number, {field} FROM hymnary_index WHERE hymnal = ? AND alternate = 0", (code,)) if t}
+        for code, field in (("LH", "original"), ("CL21", "first_line"))}
+    known_latin = {t for lines in latin_lines.values() for t in lines.values()}
+    row_latin, row_latin_keys = defaultdict(list), defaultdict(set)
+    for code in latin_lines:
+        for (hymn_id, c), nums in sorted(want.items(), key=lambda kv: kv[0][0]):
+            if c == code:
+                for n in sorted(nums, key=number_order):
+                    line = latin_lines[code].get(n)
+                    key = match_key(line or "")
+                    if line and key not in row_latin_keys[hymn_id]:  # LH 95 and CL21 62 differ in a capital
+                        row_latin[hymn_id].append(line)
+                        row_latin_keys[hymn_id].add(key)
+    for hymn_id, have_latin in con.execute("SELECT id, latin_title FROM hymns"):
+        value = " / ".join(row_latin.get(hymn_id, ())) or None
+        if (hymn_id not in deletes and value != have_latin
+                and (have_latin is None or all(t in known_latin for t in have_latin.split(" / ")))):
+            updates[hymn_id][layout.latin] = value
     corrections, corrected_titles = plan_corrections(con, layout)
     for hymn_id, cells in corrections.items():
         updates[hymn_id].update(cells)
@@ -478,7 +511,7 @@ def plan(con, layout, merge_kelg=()):
     # of the English rows it is on) or a translation's original (ssb70_originals.csv,
     # ssb03_originals.csv); SSB70's first, as SSB03 keeps most of its hymns.
     hymnary_originals = {"LH": lh_originals}
-    for code in SSB_ORIGINALS_CSVS:
+    for code in (*SSB_ORIGINALS_CSVS, "CL21"):  # and the German hymns CL21's Latin renders
         if code in COL:
             hymnary_originals[code] = originals_of(code, f"{code.lower()}_originals")
             fill_originals(code, hymnary_originals[code])
@@ -627,9 +660,9 @@ def plan_corrections(con, layout):
     titles = dict(con.execute("SELECT id, title FROM hymns"))
     texts = {kind: dict(con.execute(f"SELECT id, {field} FROM hymns")) for kind, field in (
         (GERMAN_CORRECTION, "german_title"), (ORIGINAL_CORRECTION, "original_title"),
-        (LANGUAGE_CORRECTION, "original_language"))}
+        (LANGUAGE_CORRECTION, "original_language"), (LATIN_CORRECTION, "latin_title"))}
     text_cols = {GERMAN_CORRECTION: layout.german, ORIGINAL_CORRECTION: layout.original,
-                 LANGUAGE_CORRECTION: layout.language}
+                 LANGUAGE_CORRECTION: layout.language, LATIN_CORRECTION: layout.latin}
     cells = {(h, code): raw for h, code, raw in con.execute("SELECT hymn_id, hymnal_code, raw FROM hymn_cells")}
 
     def numbers(raw, code):
@@ -1310,6 +1343,22 @@ def place_after(header, headers):
     return next(h for h in reversed(HYMNAL_ORDER[:i]) if h in headers)
 
 
+def add_text_columns(path):
+    """Insert the TEXT_COLUMN_PLACES columns the master index lacks, each right after the
+    column named for it, with that column's cells' styles and width; returns their headers."""
+    root, strings, workbook = read_sheet(path)
+    missing = [h for h in TEXT_COLUMN_PLACES if h not in read_headers(root, strings)]
+    if not missing:
+        return []
+    check_defined_names(path, workbook)
+    styles = read_styles(path)
+    plain_styles = etree.tostring(styles)
+    for header in missing:
+        insert_column(root, strings, header, TEXT_COLUMN_PLACES[header])
+    write_parts(path, sheet_parts(root, styles, plain_styles))
+    return missing
+
+
 def add_missing_columns(path, wanted):
     """Insert the columns among `wanted` (headers) the master index lacks, each
     placed by HYMNAL_ORDER and in its church body's colour; returns their
@@ -1588,7 +1637,7 @@ def main():
     removed = remove_columns(LCMS_XLSX)
     if removed:
         print(f"{LCMS_XLSX.name}: took out the column(s) {', '.join(removed)}\n")
-    added = add_missing_columns(LCMS_XLSX, wanted)
+    added = add_text_columns(LCMS_XLSX) + add_missing_columns(LCMS_XLSX, wanted)
     if added:
         print(f"{LCMS_XLSX.name}: added the column(s) {', '.join(added)}\n")
     if args.arrange:
