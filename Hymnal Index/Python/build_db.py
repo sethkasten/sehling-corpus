@@ -31,7 +31,8 @@ Sources
   <CODE>/<CODE>_index.csv                the hymnals saved from Hymnary.org a page at a time
                                          (ACS/, AH/, ... TCSSH/; ELH/, CW93/, CWS/, CW21/, LBW/ and
                                          WOV/, whose columns the master index had from the start;
-                                         CWP/, CW'21's psalter): number, first line, tune (made by
+                                         CWP/, CW'21's psalter; CBUELC/, the General Council's
+                                         Church Book): number, first line, tune (made by
                                          extract_hymnary.py); one is linked once its column is in
                                          the master index (write_back.py --add CODE puts it there)
   tch_index.csv                          The Concordia Hymnal's own index of first lines (the
@@ -245,6 +246,9 @@ HYMNARY_CSVS["RCH"] = HERE / "rch_index.csv"
 # (the HathiTrust scan's text), each line checked against the hymn and taken from it where the index's is
 # cut short, and the one-stanza doxologies it numbers 11-27 from the hymn pages.
 HYMNARY_CSVS["BOH"] = HERE / "boh_index.csv"
+# The General Council's Church Book (1868), in Hymnary.org's table of its music edition (1872), whose
+# numbers the PDF's printing of 1900 keeps.
+HYMNARY_CSVS["CBUELC"] = HERE / "CBUELC" / "CBUELC_index.csv"
 LINK_DECISIONS_CSV = HERE / "link_decisions.csv"  # human decisions on review items
 SAME_HYMN_CSV = HERE / "same_hymn_decisions.csv"  # which master-index rows are one hymn
 MASTER_CORRECTIONS_CSV = HERE / "master_corrections.csv"  # wrong numbers and titles in the master index
@@ -298,6 +302,8 @@ HYMNALS = {
     "HCSS#": ("HCSS", "Hymnal for Churches and Sunday-schools of the Augustana Synod", 1899),
     "RCH#": ("RCH", "ReClaim Hymnal for Church and Home", 2006),
     "BOH#": ("BOH", "Book of Hymns for the Evangelical Lutheran Joint Synod of Wisconsin and Other States", 1920),
+    # from Hymnary.org's table
+    "CBUELC#": ("CBUELC", "Church Book, for the Use of Evangelical Lutheran Congregations (with music)", 1872),
 }
 
 # KELG 'Sheet 1' layout: each hymnal is a (number, title, verses) column triple.
@@ -312,11 +318,11 @@ KELG_MATCH_HYMNALS = ("TLH", "LW", "ELH", "LSB")
 # Hymnals this script links to master-index rows (the rest are the master's own).
 LINKED_HYMNALS = ("KELG", "ELHB", "TLHy", "TL", "LPC", *HYMNARY_CSVS)
 # Hymnals that number separate items 157a and 157b: their links keep the letter.
-# (CSB, ELHal, HS91, SBH and ELH print a text set to two tunes twice, as 20a and 20b;
+# (CSB, ELHal, HS91, SBH, ELH and CBUELC print a text set to two tunes twice, as 20a and 20b;
 # WELS12 prints two hymns as 292a and 292b; WOV numbers parts of the liturgy 611a,
 # 611b; CWP numbers a psalm's settings 1A, 1B, ...; SSB03 numbers hymns new in 1903
 # 3b, 16b, ... after the 1870 numbers they follow)
-LETTERED_HYMNALS = ("TL", "WS69", "CSB", "ELHal", "HS91", "SBH", "WELS12", "ELH", "WOV", "CWP", "SSB03")
+LETTERED_HYMNALS = ("TL", "WS69", "CSB", "ELHal", "HS91", "SBH", "WELS12", "ELH", "WOV", "CWP", "SSB03", "CBUELC")
 # Psalters, numbered by psalm (CWP's 96A is a setting of Psalm 96). A setting that
 # matches no row gets one with the other settings of its psalm that open alike and
 # have its tune or, like it, a refrain (write_back.py), since psalms open alike
@@ -461,11 +467,13 @@ HYMNARY_FIXES = {
     ("SSB70", "426"): ('Ingen Høiihed, ingen Ære', 'Ingen Høihed, ingen Ære'),
     ("SSB70", "445"): ('Gud har fra Evighed givet sin os til Herre', 'Gud har fra Evighed givet sin Søn os til Herre'),
     ("SSB70", "461"): ('Jeg længes i Jorden i en Ble', 'Jeg lægges i Jorden i en Ble'),
+    ("CBUELC", "248"): ('Come, Holy Spirt, God and Lord!', 'Come, Holy Spirit, God and Lord!'),
     # Doxologies that open as a full hymn does (Bonar's 'Glory be to God the Father') are
     # marked as such (DOXOLOGY_MARK), so that they keep a row of their own (BOH's and
     # HCSS's are marked in their own tables, ELHB's in ELHB_TITLE_FIXES).
     ("TBW07", "D23"): ('Glory be to God the Father', 'Glory be to God the Father (doxology)'),
     ("THOS", "666"): ('Glory be to God the Father', 'Glory be to God the Father (doxology)'),
+    ("CBUELC", "D15"): ('Glory be to God the Father', 'Glory be to God the Father (doxology)'),
 }
 
 # Master-index column holding each row's German title(s): KELG's, or for a hymn of

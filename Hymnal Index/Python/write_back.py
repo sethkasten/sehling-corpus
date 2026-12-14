@@ -149,8 +149,9 @@ ALT_WIDTH = 34  # the 'Alternative English Title N' columns
 # synods (1913), and the ELS's ELH; the Wisconsin Synod's WELS'12 (its German
 # hymnal), BOH (its first English hymnal, 1920), CW'93, CWS, CW'21 and CW'21's psalter CWP; the CLC's WS'00; TL; the
 # AFLC's AH; RCH, the ReClaim Hymnal (ReClaim Resources, 2006; now Sola
-# Publishing's); the hymnals of the bodies that became the LCA, with the Augustana
-# Synod's HCSS (1899) before CSB, and of those that became the ALC; and the ELCA's
+# Publishing's); the hymnals of the bodies that became the LCA, with the General
+# Council's Church Book (CBUELC, 1868) and the Augustana Synod's HCSS (1899) before
+# CSB, and of those that became the ALC; and the ELCA's
 # own LBW, HS'91, WOV, ELW and ACS.
 COLUMN_COLOURS = (  # (fill, the columns that have it)
     (("theme", "3", "0.59999389629810485"),  # Text 2 (dark blue), lighter 60%
@@ -164,7 +165,7 @@ COLUMN_COLOURS = (  # (fill, the columns that have it)
     (("theme", "4", "0.59999389629810485"), ("AH#",)),  # Accent 1 (blue), lighter 60%
     (("rgb", "FFFFFF99"), ("RCH#",)),  # light yellow
     (("theme", "9", "0.59999389629810485"),  # Accent 6 (orange), lighter 60%
-     ("CHL#", "TBW'67#", "TBW'07#", "HCSS#", "CSB#", "THOS#", "HCH#", "SBH#")),
+     ("CHL#", "TBW'67#", "TBW'07#", "CBUELC#", "HCSS#", "CSB#", "THOS#", "HCH#", "SBH#")),
     (("theme", "0", "-0.14999847407452621"),  # Background 1 (white), darker 15%: grey
      ("CHPPPW#", "TCSSH#", "ELHal#", "ALH#", "TCH#")),
     (("theme", "9", "0.39997558519241921"),  # Accent 6 (orange), lighter 40%
