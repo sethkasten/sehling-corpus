@@ -4,7 +4,7 @@
 Usage: python3 extract_hymnary.py [CODE ...]   (default: every folder in HYMNARY_FOLDERS
                                                 and TITLE_FOLDERS)
 
-Each folder (ACS/, AH/, ... TCH/, then ELH/, ... CWP/, SSB70/, SSB03/) holds
+Each folder (ACS/, AH/, ... TCH/, then ELH/, ... CWP/, SSB70/, SSB03/, CBUELC/) holds
 Hymnary.org's table of a hymnal's hymns, saved a page at a time as <CODE>1.html,
 <CODE>2.html, ... (or <CODE>-1.html, ...; a table on one page as <CODE>.html) The
 table gives each hymn's number, first line and tune; the CSV, <CODE>/<CODE>_index.csv
@@ -25,7 +25,7 @@ order:
               the tune's first line
 
 ELW's 'Front matter' (p.1) and 'Psalms' (1, its psalter) aren't hymns and are
-left out. build_db.py reads the CSVs (HYMNARY_CSVS) and takes the variants apart.
+left out, and so are the Church Book's tunes printed apart (469a-472c). build_db.py reads the CSVs (HYMNARY_CSVS) and takes the variants apart.
 """
 import csv
 import re
@@ -39,7 +39,7 @@ HERE = Path(__file__).resolve().parent
 # Hymnary.org's page folders, in the order they were added to the master index.
 HYMNARY_FOLDERS = ("ACS", "AH", "ALH", "CSB", "ELHal", "ELW", "HCH", "HS91", "SBH", "THOS",
                    "TBW07", "TBW67", "CHPPPW", "CHL", "TCSSH", "TCH",
-                   "ELH", "CW93", "CWS", "CW21", "LBW", "WOV", "CWP", "SSB70", "SSB03")
+                   "ELH", "CW93", "CWS", "CW21", "LBW", "WOV", "CWP", "SSB70", "SSB03", "CBUELC")
 # Hymnals whose Hymnary.org table lacks the book's numbers, listing the hymns in
 # alphabetical order as d1, d2, ...: the numbers come from the book's own index
 # (tch_index.csv, ssb03_index.csv), and the table is kept beside it for checking, as
@@ -52,6 +52,10 @@ ALPHABETICAL = ("TCH", "SSB03")
 TITLE_FOLDERS = ("TLH", "LW", "HS98")
 NUMBER = re.compile(r"[A-Za-z]?\d+[A-Za-z]?")
 SKIP = {("ELW", "p.1"), ("ELW", "1")}  # ELW's 'Front matter' and 'Psalms' (its psalter)
+# The Church Book (1872, with music) prints more tunes for four hymns apart, on pp. 604-607,
+# and Hymnary lists them under the hymns' numbers lettered, with no first line: 469a-c, ...
+SKIP |= {("CBUELC", f"{n}{letter}") for n, letters in ((469, "abc"), (470, "abcde"), (471, "abc"), (472, "abc"))
+         for letter in letters}
 
 
 def page_number(path, code):

@@ -31,7 +31,8 @@ Sources
   <CODE>/<CODE>_index.csv                the hymnals saved from Hymnary.org a page at a time
                                          (ACS/, AH/, ... TCSSH/; ELH/, CW93/, CWS/, CW21/, LBW/ and
                                          WOV/, whose columns the master index had from the start;
-                                         CWP/, CW'21's psalter): number, first line, tune (made by
+                                         CWP/, CW'21's psalter; CBUELC/, the General Council's
+                                         Church Book): number, first line, tune (made by
                                          extract_hymnary.py); one is linked once its column is in
                                          the master index (write_back.py --add CODE puts it there)
   tch_index.csv                          The Concordia Hymnal's own index of first lines (the
@@ -63,6 +64,12 @@ Sources
                                          first lines (pp. vii-xvii) checked against its hymns, and its
                                          doxologies (11-27, which the index leaves out) from the
                                          hymn pages, each with its metre in the note
+  cl21_index.csv                         Matthew Carver's Cantionale Lutheranum (2021), Latin versions of
+                                         the Lutheran chorales: number, Latin first line, the German
+                                         hymn it renders, its KELG, TL and LH numbers, the book's
+                                         English titles of it, from Jesse Krusemark's index of the book
+                                         (Misc/Index of Some Newer Hymnals.xlsx, Misc/CL21 Tituli Anglici
+                                         Corrected.docx)
   ssb70_originals.csv                    what each SSB70 hymn is (researched, laid out like
                                          tlhy_originals.csv): a Danish or Norwegian hymn, by its
                                          own first line, or a translation, by its original's
@@ -87,7 +94,8 @@ Schema
   hymnals       one row per hymnal column in the master index
   hymns         one row per master-index row (id = spreadsheet row number), with its
                 KELG or ELGBS German title, original title and language (for hymns
-                that aren't KELG or ELGBS hymns), and other English title
+                that aren't KELG or ELGBS hymns), other English title, and LH/CL21
+                Latin title (the first lines of its LH and CL21 hymns)
   hymn_alternative_titles  the row's 'Alternative English Title N' cells
   hymn_cells    the raw cell text for each (hymn, hymnal) pair, e.g. '656-657'
   hymn_numbers  each cell split into individual numbers, e.g. 656 and 657
@@ -125,6 +133,8 @@ Schema
   tl_status     view: each TL hymn with the master-index rows it was matched to
   ssb70_originals, ssb03_originals  ssb70_originals.csv and ssb03_originals.csv, laid out
                 like tlhy_originals
+  cl21_originals  the German hymn each CL21 hymn renders (cl21_index.csv), laid out like
+                them, with the KELG number Krusemark's index gives it as same_as
   elgbs_lpc_hymns  elgbs_lpc_hymns.csv: ELGBS's Hausgesangbüchlein and LPC's translation,
                 numbered alike (the master index has an LPC# column; ELGBS gives the
                 German first lines)
@@ -233,9 +243,10 @@ HYMNARY_CSVS.update({code: HERE / code / f"{code}_index.csv" for code in (
 HYMNARY_CSVS["SSB70"] = HERE / "SSB70" / "SSB70_index.csv"
 HYMNARY_CSVS["SSB03"] = HERE / "ssb03_index.csv"
 SSB_ORIGINALS_CSVS = {"SSB70": HERE / "ssb70_originals.csv", "SSB03": HERE / "ssb03_originals.csv"}
-# Hymnary.org hymnals in a language other than English: their first lines are no English
-# titles (write_back.py leaves them out of the Alternative English Titles).
-FOREIGN_HYMNALS = ("SSB70", "SSB03")
+# Hymnary.org hymnals (or hymnals read like them) in a language other than English: their
+# first lines are no English titles (write_back.py leaves them out of the Alternative English
+# Titles). CL21's are Latin.
+FOREIGN_HYMNALS = ("SSB70", "SSB03", "CL21")
 # Two hymnals from their own indexes (Misc/): the Augustana Synod's English hymnal of 1899, its
 # index of first lines transcribed from the page images and checked against the hymns, and the
 # ReClaim Hymnal (2006), whose index gives a hymn's title and, in italics, a first line that differs.
@@ -245,6 +256,16 @@ HYMNARY_CSVS["RCH"] = HERE / "rch_index.csv"
 # (the HathiTrust scan's text), each line checked against the hymn and taken from it where the index's is
 # cut short, and the one-stanza doxologies it numbers 11-27 from the hymn pages.
 HYMNARY_CSVS["BOH"] = HERE / "boh_index.csv"
+# The General Council's Church Book (1868), in Hymnary.org's table of its music edition (1872), whose
+# numbers the PDF's printing of 1900 keeps.
+HYMNARY_CSVS["CBUELC"] = HERE / "CBUELC" / "CBUELC_index.csv"
+# Matthew Carver's Cantionale Lutheranum (2021), Latin versions of the Lutheran chorales, from Jesse
+# Krusemark's index of it, which gives each one's German hymn and, from Walther's Hymnal, its KELG number
+# (cl21_index.csv). A CL21 hymn goes on the rows of that KELG hymn, or where it has none, on every row of
+# its German original, as the SSB hymns do (link_by_original, cl21_originals); its Latin goes in the
+# LATIN_TITLE_HEADER column (write_back.py).
+CL21_CSV = HERE / "cl21_index.csv"
+HYMNARY_CSVS["CL21"] = CL21_CSV
 LINK_DECISIONS_CSV = HERE / "link_decisions.csv"  # human decisions on review items
 SAME_HYMN_CSV = HERE / "same_hymn_decisions.csv"  # which master-index rows are one hymn
 MASTER_CORRECTIONS_CSV = HERE / "master_corrections.csv"  # wrong numbers and titles in the master index
@@ -298,6 +319,10 @@ HYMNALS = {
     "HCSS#": ("HCSS", "Hymnal for Churches and Sunday-schools of the Augustana Synod", 1899),
     "RCH#": ("RCH", "ReClaim Hymnal for Church and Home", 2006),
     "BOH#": ("BOH", "Book of Hymns for the Evangelical Lutheran Joint Synod of Wisconsin and Other States", 1920),
+    # from Hymnary.org's table
+    "CBUELC#": ("CBUELC", "Church Book, for the Use of Evangelical Lutheran Congregations (with music)", 1872),
+    # from Jesse Krusemark's index of it
+    "CL21#": ("CL21", "Cantionale Lutheranum (Matthew Carver)", 2021),
 }
 
 # KELG 'Sheet 1' layout: each hymnal is a (number, title, verses) column triple.
@@ -312,11 +337,11 @@ KELG_MATCH_HYMNALS = ("TLH", "LW", "ELH", "LSB")
 # Hymnals this script links to master-index rows (the rest are the master's own).
 LINKED_HYMNALS = ("KELG", "ELHB", "TLHy", "TL", "LPC", *HYMNARY_CSVS)
 # Hymnals that number separate items 157a and 157b: their links keep the letter.
-# (CSB, ELHal, HS91, SBH and ELH print a text set to two tunes twice, as 20a and 20b;
+# (CSB, ELHal, HS91, SBH, ELH and CBUELC print a text set to two tunes twice, as 20a and 20b;
 # WELS12 prints two hymns as 292a and 292b; WOV numbers parts of the liturgy 611a,
 # 611b; CWP numbers a psalm's settings 1A, 1B, ...; SSB03 numbers hymns new in 1903
 # 3b, 16b, ... after the 1870 numbers they follow)
-LETTERED_HYMNALS = ("TL", "WS69", "CSB", "ELHal", "HS91", "SBH", "WELS12", "ELH", "WOV", "CWP", "SSB03")
+LETTERED_HYMNALS = ("TL", "WS69", "CSB", "ELHal", "HS91", "SBH", "WELS12", "ELH", "WOV", "CWP", "SSB03", "CBUELC")
 # Psalters, numbered by psalm (CWP's 96A is a setting of Psalm 96). A setting that
 # matches no row gets one with the other settings of its psalm that open alike and
 # have its tune or, like it, a refrain (write_back.py), since psalms open alike
@@ -461,16 +486,25 @@ HYMNARY_FIXES = {
     ("SSB70", "426"): ('Ingen Høiihed, ingen Ære', 'Ingen Høihed, ingen Ære'),
     ("SSB70", "445"): ('Gud har fra Evighed givet sin os til Herre', 'Gud har fra Evighed givet sin Søn os til Herre'),
     ("SSB70", "461"): ('Jeg længes i Jorden i en Ble', 'Jeg lægges i Jorden i en Ble'),
+    ("CBUELC", "248"): ('Come, Holy Spirt, God and Lord!', 'Come, Holy Spirit, God and Lord!'),
+    # Three hymns open 'Holy, holy, holy Lord': THOS 165 is Montgomery's, given its second line so that it
+    # keeps a row of its own apart from Wordsworth's (CSB 159, SBH 135) and Dodd's (CHL 12, CBUELC 12)
+    ("THOS", "165"): ('Holy, Holy, Holy Lord', 'Holy, holy, holy Lord, God of hosts, when heaven and earth'),
     # Doxologies that open as a full hymn does (Bonar's 'Glory be to God the Father') are
     # marked as such (DOXOLOGY_MARK), so that they keep a row of their own (BOH's and
     # HCSS's are marked in their own tables, ELHB's in ELHB_TITLE_FIXES).
     ("TBW07", "D23"): ('Glory be to God the Father', 'Glory be to God the Father (doxology)'),
     ("THOS", "666"): ('Glory be to God the Father', 'Glory be to God the Father (doxology)'),
+    ("CBUELC", "D15"): ('Glory be to God the Father', 'Glory be to God the Father (doxology)'),
 }
 
 # Master-index column holding each row's German title(s): KELG's, or for a hymn of
 # ELGBS's house hymnal (a supplement to KELG in all but name) that KELG lacks, ELGBS's.
 GERMAN_TITLE_HEADER = "KELG/ELGBS German Title"
+# Master-index column holding each row's Latin title(s): the first lines of its hymns in Liber
+# Hymnorum (LH's Latin, the original or a Latin version of it) and the Cantionale Lutheranum (CL21's
+# Latin versions of German chorales). write_back.py puts it after the German title.
+LATIN_TITLE_HEADER = "LH/CL21 Latin Title"
 # Text columns after the hymnal numbers in the master index -> hymns table column.
 TEXT_COLUMNS = {
     GERMAN_TITLE_HEADER: "german_title",
@@ -478,6 +512,7 @@ TEXT_COLUMNS = {
     "Original Language": "original_language",
     "Other English Title": "other_english_title",  # a translation from outside these hymnals
     "Other English Source": "other_english_source",
+    LATIN_TITLE_HEADER: "latin_title",
 }
 # The master index's other English titles for a row: 'Alternative English Title 1', '... 2', ...
 ALT_TITLE_HEADER = "Alternative English Title"
@@ -492,6 +527,9 @@ GERMAN_CORRECTION = "german"
 # lacks or has wrong (an RCH hymn's Danish original, say)
 ORIGINAL_CORRECTION = "original"
 LANGUAGE_CORRECTION = "language"
+# master_corrections.csv 'hymnal' value for an LH/CL21 Latin Title a row should have otherwise than
+# write_back.py would give it (the first lines of its LH and CL21 hymns)
+LATIN_CORRECTION = "latin"
 # tlhy_originals.csv confidence levels good enough to act on
 TRUSTED = ("confirmed", "probable")
 
@@ -518,7 +556,8 @@ CREATE TABLE hymns (
                                       -- the hymn isn't a KELG or ELGBS hymn
     original_language    TEXT,        -- 'Original Language'
     other_english_title  TEXT,        -- 'Other English Title': a translation found elsewhere
-    other_english_source TEXT         -- 'Other English Source': its translator and source
+    other_english_source TEXT,        -- 'Other English Source': its translator and source
+    latin_title          TEXT         -- 'LH/CL21 Latin Title': its first line in LH and CL21
 );
 
 CREATE TABLE hymn_alternative_titles (  -- the 'Alternative English Title N' columns
@@ -654,6 +693,18 @@ CREATE TABLE ssb70_originals (       -- ssb70_originals.csv, laid out like tlhy_
 CREATE TABLE ssb03_originals (       -- ssb03_originals.csv, laid out alike; a hymn the 1903
                                      -- book kept from 1870 gives its SSB70 number (same_as)
     number         INT PRIMARY KEY,   -- '3b' keeps its letter
+    language       TEXT,
+    original_title TEXT,
+    author         TEXT,
+    confidence     TEXT NOT NULL,
+    same_as        TEXT,
+    source         TEXT,
+    note           TEXT
+);
+
+CREATE TABLE cl21_originals (        -- cl21_index.csv, laid out like ssb70_originals: the German
+                                     -- hymn each CL21 hymn renders; same_as its KELG number
+    number         INT PRIMARY KEY,
     language       TEXT,
     original_title TEXT,
     author         TEXT,
@@ -900,7 +951,7 @@ def load_lcms(con):
         title = str(row[0]).strip()
         texts = [cell_text(row[text_cols[c]]) if c in text_cols and text_cols[c] < len(row) else None
                  for c in TEXT_COLUMNS.values()]
-        con.execute("INSERT INTO hymns VALUES (?,?,?,?,?,?,?,?)", (row_num, title, cell_text(row[1]), *texts))
+        con.execute(f"INSERT INTO hymns VALUES (?,?,?{',?' * len(texts)})", (row_num, title, cell_text(row[1]), *texts))
         for idx, n in alt_cols:
             alt = cell_text(row[idx] if idx < len(row) else None)
             if alt:
@@ -927,7 +978,7 @@ SELECT h.id, h.title,
     (SELECT group_concat(a.title, ' | ') FROM
         (SELECT title FROM hymn_alternative_titles WHERE hymn_id = h.id ORDER BY position) a)
         AS alternative_titles,
-    h.scripture, h.german_title,
+    h.scripture, h.german_title, h.latin_title,
     {pivot},
     h.original_title, h.original_language, h.other_english_title, h.other_english_source
 FROM hymns h LEFT JOIN hymn_cells c ON c.hymn_id = h.id
@@ -1192,6 +1243,18 @@ def load_ssb_originals(con):
             con.execute(f"INSERT INTO {code.lower()}_originals VALUES (?,?,?,?,?,?,?,?)",
                         (parse_number(r["number"]), r["language"], r["original_title"], r["original_author"],
                          r["confidence"], r["same_as"], r["source"], r["note"]))
+
+
+def load_cl21_originals(con):
+    """The German hymn each CL21 hymn renders (cl21_index.csv), as cl21_originals: confirmed, since
+    Krusemark's index names it, with its KELG number as same_as where there is one."""
+    for r in read_csv(CL21_CSV):
+        kelg = [k for k in (r["kelg"] or "").split(", ") if k]
+        if len(kelg) > 1:
+            raise SystemExit(f"{CL21_CSV.name}: CL21 {r['number']} has KELG {r['kelg']}; give one")
+        con.execute("INSERT INTO cl21_originals VALUES (?,?,?,?,?,?,?,?)",
+                    (int(r["number"]), "German", r["german_first_line"], None, "confirmed",
+                     f"KELG {kelg[0]}" if kelg else None, "Krusemark's index of CL21", r["note"] or None))
 
 
 def load_elgbs_lpc(con):
@@ -1752,7 +1815,7 @@ def original_matches(key, keys, min_words):
     return []
 
 
-def link_by_original(con, add_link, code, table, every_source=False, own_languages=()):
+def link_by_original(con, add_link, code, table, every_source=False, own_languages=(), version=False):
     """Line up a hymnal's translations by their originals (`table`: tlhy_originals
     for TLHy, tl_originals for TL).
 
@@ -1772,6 +1835,9 @@ def link_by_original(con, add_link, code, table, every_source=False, own_languag
     like a KELG hymn, on every row of the hymn it is, i.e. those of all the
     sources above and the rows whose KELG/ELGBS German Title it is. In
     `own_languages` (Danish, Norwegian) a hymn's 'original' is the hymn itself.
+
+    `version` (CL21): a hymn's same_as names the hymn it is a version of in another
+    language ('KELG 158'), not the very same text, and it goes on that hymn's rows.
     """
     hymn_titles = dict(con.execute("SELECT id, title FROM hymns"))
     kelg_rows, tlh_rows = defaultdict(set), defaultdict(set)
@@ -1837,7 +1903,8 @@ def link_by_original(con, add_link, code, table, every_source=False, own_languag
             rows = by_number[other, parse_number(n)]
             if not rows:
                 raise SystemExit(f"{table}: {code} {number} same_as {same_as}, but no row has {same_as}")
-            same = f"the same {'text' if every_source else 'translation'} as {same_as}"
+            same = (f"a version of {same_as}" if version
+                    else f"the same {'text' if every_source else 'translation'} as {same_as}")
             link(number, rows, "same translation", "ok" if trusted else "review",
                  f"{translates}; {same}" if translates else same)
             continue
@@ -2181,7 +2248,7 @@ FROM hymns h ORDER BY h.id""")
     con.execute(f"""CREATE VIEW hymn_catalog AS
 SELECT i.id,
     {", ".join(f'i."{c}"' for c in codes)},
-    i.german_title,
+    i.german_title, i.latin_title,
     t.master_title, i.alternative_titles, {", ".join(f"t.{src}_title" for src in sources if src != "KELG")},
     i.original_title, i.original_language, i.other_english_title, i.other_english_source,
     i.scripture
@@ -2496,6 +2563,7 @@ def build():
     load_tl(con)
     load_tl_originals(con)
     load_ssb_originals(con)
+    load_cl21_originals(con)
     load_elgbs_lpc(con)
     load_hymnary(con)
     load_kelg_english(con)
@@ -2560,6 +2628,8 @@ def build():
         if code in hymnary_codes(con):
             link_by_original(con, add_link, code, f"{code.lower()}_originals",
                              every_source=True, own_languages=("Danish", "Norwegian"))
+    if "CL21" in hymnary_codes(con):
+        link_by_original(con, add_link, "CL21", "cl21_originals", every_source=True, version=True)
     flag_master_conflicts(con)
     apply_link_decisions(con, decisions)
     report_unmatched_tlhy(con, review)
