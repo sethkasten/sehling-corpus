@@ -10,6 +10,7 @@ import merge_elberfeld, merge_finnish, merge_hymnals, merge_ingemann, merge_ingr
 import merge_anglican, merge_lbw
 import merge_sbh, merge_slovak, merge_tasbh, merge_te_laudamus, merge_zavorka
 import merge_eperjes
+import english_titles
 from resolve import by_occasion
 from editorial import EDITORIAL
 import traditions
@@ -137,10 +138,16 @@ def load():
         for cand in ((ident,) if by_number and ident in english else (orig, com, ident)):
             a = ALIAS.get(bridge.keyify(cand or ''))
             if a: ident = a; break
+        # the hymn's English title: the lexicon's, else English_Titles.csv's (the index's row for the
+        # hymn's original, else Carver's translation on Hymnoglypt); the rest is english_titles.fill's
         rows.append({'occ': occ, 'orig': orig, 'lit': lit, 'com': com, 'src': src,
                      'wit': wit, 'ident': ident,
-                     'eng': english.get(ident) or (com if com != ident else '') or ''})
-    return rows
+                     'eng': english.get(ident) or english_titles.titles().get(ident) or ''})
+    # else the hymn's own title where it is English, or the first line of an English witness that
+    # names it by the original it translates, or the English title a source gives it (a hymn of the
+    # lexicon that the lexicon gives none, only the last)
+    lexicon_hymns = {c for (c,) in db.execute('SELECT canonical_title FROM hymns')}
+    return english_titles.fill(rows, lexicon_hymns)
 
 GROUPED = {}      # normalised title -> first surface form seen, so case/spacing collapse
 
@@ -206,6 +213,10 @@ def style_header(ws, ncols, row=1):
 
 def main():
     rows = load()
+    idents = {r['ident'] for r in rows}
+    stale = sorted(h for h in english_titles.titles() if h not in idents)
+    if stale:                       # the table must name hymns as the workbook names them
+        raise SystemExit(f'export_xlsx: English_Titles.csv names hymns the workbook lacks: {stale}')
     occasions = sorted({r['occ'] for r in rows}, key=sort_key)
     witnesses = sorted({r['wit'] for r in rows})
     by_trad = collections.Counter(traditions.tradition(w) for w in witnesses)
@@ -433,6 +444,15 @@ def main():
          '(Easter Monday, Pentecost Monday), or divided until Vopelius\'s list was counted (Quinquagesima, where Appendix 8.A '
          'now shows the witnesses\' hymn, the same one). It is not a witness and is not counted.', BODY),
         ('', BODY),
+        ('English titles', BOLD),
+        ('Compare by day and All prescriptions give each hymn the English title that is known for it: the title of its '
+         'row in the Lutheran Hymn Index, matched by the original the index records; else the title of Matthew Carver\'s '
+         'translation on his blog Hymnoglypt (matthaeusglyptes.blogspot.com), the first line of the translation; else '
+         'the hymn\'s own title where it is English, or the first line that an English hymnal prints for a hymn it names '
+         'by the Latin or other original. hymn_tables/English_Titles.csv lists the index rows and the posts. A blank '
+         'means that no English version of the hymn is known; the literal English of each first line is in All '
+         'prescriptions.', BODY),
+        ('', BODY),
         ('See HYMN_GUIDE.md in the repository for the full account.', BODY),
     ]
     for i, (text, font) in enumerate(notes, start=1):
@@ -441,13 +461,14 @@ def main():
 
     # ---------------- All prescriptions ----------------
     ws = wb.create_sheet('All prescriptions')
-    heads = ['Occasion','Original title','Literal English','Common English title','Source','Witness','Hymn (comparable)']
+    heads = ['Occasion','Original title','Literal English','Common English title','Source','Witness','Hymn (comparable)',
+             'English title']
     ws.append(heads)
     ordered = sorted(rows, key=lambda r: (sort_key(r['occ']), r['wit'], r['ident']))
     for r in ordered:
-        ws.append([r['occ'], r['orig'], r['lit'], r['com'], r['src'], r['wit'], r['ident']])
+        ws.append([r['occ'], r['orig'], r['lit'], r['com'], r['src'], r['wit'], r['ident'], r['eng']])
     style_header(ws, len(heads))
-    for w, col in zip([30, 42, 40, 40, 62, 34, 40], 'ABCDEFG'):
+    for w, col in zip([30, 42, 40, 40, 62, 34, 40, 40], 'ABCDEFGH'):
         ws.column_dimensions[col].width = w
     for row in ws.iter_rows(min_row=2, max_row=ws.max_row, max_col=len(heads)):
         for c in row: c.font = BODY; c.alignment = Alignment(vertical='top', wrap_text=False)

@@ -1849,13 +1849,18 @@ hymns for a Sunday is sung in the place of the introit, so only the second is ta
 ([§8.8.7](#s8-8-7)). `HYMN_GUIDE.md` sets out the comparison.
 
 **Titles.** Each hymn is named by its German or Latin incipit as printed, with a literal English
-rendering, and with its English title where it has one. 134 of the 223 hymns take their title
+rendering, and with its English title where it has one. 136 of the 228 hymns take their title
 from the Lutheran Hymn Index ([below](#repo-hymn-index)). 19 of these titles are Matthew
 Carver's, from *Walther's Hymnal* (2012) or *Liber Hymnorum* (2016), for hymns that no older
-English book has. For 21 hymns that the index lacks, the title of Carver's translation on his
-blog *Hymnoglypt* is given. 22 others keep the English title their sources give them, or the
-English name of a canticle or creed. 46 hymns have no English title at all. Where a hymn has
+English book has. For 31 hymns that the index lacks, the title of Carver's translation on his
+blog *Hymnoglypt* is given. 25 others keep the English title their sources give them, or the
+English name of a canticle or creed. 36 hymns have no English title at all. Where a hymn has
 rival English titles, the index's title is taken, and the others are kept in the database.
+The workbook gives an English title to every hymn that has one known, not only to the hymns of
+the lexicon: the title of the index's row for its original, else of Carver's translation on
+*Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
+it. 2,073 of its 4,312 hymns have one; most of the rest are songs in other languages whose
+original is not known (`HYMN_GUIDE.md`).
 
 **Assignments.** On three days where no hymn has three old witnesses, the editor of the database
 assigns a hymn, and two on Easter Monday. On Quinquagesima, whose witnesses are divided, the
