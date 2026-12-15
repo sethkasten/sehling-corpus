@@ -104,7 +104,10 @@ def rows():
         if (occ, canon or com) in seen:
             continue
         seen.add((occ, canon or com))
-        if canon and canon in index_titles.INDEX:
+        # the index row the lexicon names its hymn by has its English title; a row of another
+        # translation of the same original (LBW 284, "Creator Spirit, heav'nly dove", a Veni creator
+        # Spiritus) keeps its own
+        if canon and canon in index_titles.INDEX and index_titles.row(index_titles.INDEX[canon]) == _hid:
             assert com == index_titles.english(canon)[0], (canon, com)
         note = ''.join(f', {x}' for x in (e['series'], e['gospel']) if x)
         out.append((occ, e['title'], None, com,

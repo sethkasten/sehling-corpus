@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **12,916 prescriptions** from **105 witnesses**, 88 of them Lutheran and seventeen the
+The database holds **13,321 prescriptions** from **106 witnesses**, 89 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 12,089 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 12,494 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -216,6 +216,7 @@ The hymnals and compilations below are Lutheran too.
 | Fiedler, *Kancyonał* (Brzeg, 1880; Robert Fiedler's revision, his preface of 1859), its register of hymns for the Sundays and feasts | 615 | 1 | The hymns its third register names by first line for the Gospel and the Epistle of each Sunday and feast, by page, in Polish; named by the German hymn that its register of hymns from the German gives, else as Heczko's Kancjonał names the same hymn |
 | Jesperssøn, *Graduale* (Copenhagen, 1573; facsimile, 1935), its order of the Mass for the Sundays and feasts | 333 | 1 | The Danish hymns of the Mass of each Sunday and feast, Advent to the Sundays after Trinity: the Danish introit, the Danish Alleluia, the sequence, the songs from the pulpit, the offertory and the song after the blessing, a season's order on each day it is kept; named by the German or Latin hymn they translate; the workbook takes only the Danish Alleluia and the songs from the pulpit (51 rows); an old witness in Danish, which Appendix 8.A does not count |
 | The Icelandic *Graduale*, Guðbrandur Þorláksson's (Hólar, 1594), its second edition (Hólar, 1607) and its sixth (Skálholt, 1691), the Masses for the Sundays and feasts | 310 | 3 | The hymn its Mass in Icelandic sings for the Alleluia and its sequence, each so named in the source, and the sequence of the Latin Mass where it prints one, Advent to the 27th Sunday after Trinity, a season's hymns on each day its rules give them (97, 99 and 114 rows); named by the German or Latin hymn they translate; old witnesses in Icelandic, which Appendix 8.A does not count |
+| Bornemisza, *Prédikációk egész esztendő által minden vasárnapra rendeltetett evangéliomból* (Detrekő, 1584), the songs of each day's first sermon | 405 | 1 | The songs that the section "Ezkorra való éneklésről" (of the singing for this time) of the first sermon on each Sunday's and feast's Gospel names by their first words, Advent to the 27th Sunday after Trinity, in Hungarian, with a literal English gloss and the page of Bornemisza's hymnal of 1582 where the song begins; named by the German or Latin hymn where the text of the song in Bornemisza's hymnal of 1582 shows it, else by the Eperjes Gradual's title where the Gradual has the song, else by its own; the workbook takes only the day's songs (293 rows), not the Creed songs, the song before the sermon or the register of songs for trouble that Epiphany 4's section is; an old witness in Hungarian, which Appendix 8.A does not count |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
@@ -509,9 +510,13 @@ after Trinity, where the three-year readings part from the old ones, hardly
 ever.
 
 Each hymn is found by its LBW number through `index_rows.py`, as TL's are.
-38 rows are hymns of the lexicon; the other 44 are hymns it lacks (Coffin's
+39 rows are hymns of the lexicon; the other 43 are hymns it lacks (Coffin's
 *Iordanis oras praevia*, Kingo's and Ingemann's Danish hymns, English hymns
-from Wesley to Franzmann), which keep the index's English titles.
+from Wesley to Franzmann), which keep the index's English titles. A hymn
+whose index row is another translation of a lexicon hymn than the row the
+lexicon names it by keeps its own row's title: LBW 284, "Creator Spirit,
+heav'nly dove", is *Veni creator Spiritus* by its row's original, but its
+row is not that of "Come, Holy Ghost, Creator Blest".
 `original_title` is LBW's title as printed, `common_english` the index's
 title for the row. *Lutheran Book of Worship* is a modern witness and is not
 counted in Appendix 8.A.
@@ -707,7 +712,7 @@ on Trinity 10.
 
 **Appendix 8.A.** The handbooks are old witnesses, but Appendix 8.A, a
 table of the German orders and hymnals, does not count them, nor the Slovak
-lists, Závorka's Czech hymnal, the Eperjes Gradual, Jesperssøn's Danish gradual, Guldberg's Danish hymnal, Guðbrandur's Icelandic *Vísnabók* and the Icelandic *Graduale* below (`OTHER_LANGUAGES` in `appendix_8a.py`;
+lists, Závorka's Czech hymnal, the Eperjes Gradual and Bornemisza's Hungarian postil, Jesperssøn's Danish gradual, Guldberg's Danish hymnal, Guðbrandur's Icelandic *Vísnabók* and the Icelandic *Graduale* below (`OTHER_LANGUAGES` in `appendix_8a.py`;
 the book's §8.A.1). `appendix_8a.py --other-languages` prints the table with
 all of them counted, and `--stats` names the days whose hymns would change,
 for each group and for all six. The four Finnish handbooks would change 12
@@ -1126,9 +1131,14 @@ mint lator"); and "Kristus halál fogságaba", *Christ lag in Todesbanden*.
 its incipit. Five are 'probable', an incipit and one stanza agreeing: a
 second *Vom Himmel hoch* ("Menybül jövek most hozzátok"), *Da Jesus an dem
 Kreuze stund*, *Jesus Christus, unser Heiland, der den Tod überwand*, *Komm,
-Heiliger Geist, Herre Gott* and *Nun bitten wir den Heiligen Geist*. The
-others, Hungarian songs and psalm paraphrases, keep their Hungarian
-titles.
+Heiliger Geist, Herre Gott* and *Nun bitten wir den Heiligen Geist*. Two
+more are 'probable' because Bornemisza's postil of 1584 names the songs of
+their first lines, whose text his hymnal of 1582 gives (*Bornemisza's postil
+(1584)*, below): "Mi Atyank ki vagy mennyekben" (six days) is Luther's *Vater
+unser im Himmelreich*, and "Ur Jsten irgalmaz nékem" (four days), Psalm 51, is
+after Hegenwalt's *Erbarm dich mein, o Herre Gott*; the edition prints no
+stanzas of them. The others, Hungarian songs and psalm paraphrases, keep
+their Hungarian titles.
 
 **Appendix 8.A.** It is an old witness in another language than German,
 which the table does not count (`HUNGARIAN`, in `OTHER_LANGUAGES` of
@@ -1140,7 +1150,184 @@ raise *Vom Himmel hoch* above *Christum wir sollen loben schon* (22 of 36, to
 21). (Before Riga was counted, it would also have taken *Erstanden ist der
 heilige Christ* from Easter Day; Riga's Easter hymns have done so.) Counted
 with the Finnish, Slovak and Czech lists, it would also leave Trinity 9 with
-no hymn (9 of 37).
+no hymn (9 of 37), and drop *Allein zu dir, Herr Jesu Christ* on Trinity 3 and
+*Wohl dem, der in Gottes Furcht steht* on Trinity 7, where it sings *Erbarm
+dich mein* and *Vater unser*. `HUNGARIAN` also holds Bornemisza's postil of 1584
+(*Bornemisza's postil (1584)*, below), and `--stats` counts the two together.
+
+#### Bornemisza's postil (1584)
+
+Péter Bornemisza (1535–1584), Lutheran preacher and superintendent in Upper
+Hungary, printed at his own press at Detrekő (Plavecké Podhradie) a postil on
+the Gospels of the Sundays and feasts, *Prédikációk egész esztendő által
+minden vasárnapra rendeltetett evangéliomból* (Sermons on the Gospel appointed
+for every Sunday through the whole year; Detrekő, 1584), from the First Sunday
+in Advent to the 27th after Trinity. The scan (`Hymnal Index/Hymnal PDFs for
+hotd/Bornemisza (1584)/`, eight PDFs) is of 723 page images without a text
+layer, each an opening of two pages; "PDF p." in a source is the image's
+number in that series, by which the PDFs are named (`-1-100.pdf` to
+`-701-723.pdf`). Most Gospels have several sermons. The first sermon of a day,
+after its title and a summary, has a section "Ezkorra való éneklésről" (of the
+singing for this time): a sentence on what the songs are to praise
+("Dicsérjük az Úr Istent ének szóval is, és mondjunk olyan éneket, kiben
+…"), then the songs by their first words, labelled "Ének" (the song), "Más"
+(another), "Avagy" (or), "Utól" (after), "Ezek után" (after these) or "Ismét"
+(again), or listed without labels, often in two columns, and then the
+collect ("Imádsága fol. 1"). The days were found from the running heads and
+the notes in the margins ("Karácson után harmad napra", "Hétfőre Judica
+vasárnap után"), and the sections read on the page images.
+
+`merge_hymnals.py` loads every song these sections name, 405 rows on 70 days,
+as one witness, `Bornemisza, Prédikációk (1584)`, with sources such as
+`Bornemisza, Prédikációk (1584) (via its songs for the Sundays and feasts;
+item 1, Ének, fol. 1r, PDF p. 7)`
+(`hymn_tables/Bornemisza_1584_Predikaciok_Songs.csv`). The leaf is counted
+from the first sermon's (fol. 1r, PDF p. 7), since the printed foliation has
+slips (CLXXX for 183). The book numbers the Sundays after the Epiphany on to
+Palm Sunday, the 6th to the 14th being Septuagesima to Palm Sunday ("Hatodik
+vasárnapra az kijelenés után, alias Septuagesima vasárnapra"). Christmas has
+a sermon for its eve and one for each of the three days after it; the fourth
+day (28 December), whose sermon is on the Christmas Gospel, not the Innocents,
+is on a day new to the database, `Christmas (Fourth Day, 28 Dec)`. The history
+of the Passion, preached on the Monday, Wednesday and Friday of the week after
+Judica, is on `Passiontide`; Holy Week has the Lord's Supper on its Monday
+(`Holy Monday`), the washing of feet on Maundy Thursday and the Passion on
+Good Friday. The second sermons of Easter Monday and of the New Year, and the
+sermons of Easter Tuesday and Pentecost Tuesday, only repeat songs or send the
+reader to those above, and add no rows.
+
+Each row has a kind. Of the 405, 293 rows on 69 days are the day's own songs
+(`day`); 25 are Creed songs (`Creed`: "Hiszünk mind egy Istenben", "Mi
+hiszünk az egy Istenben" and "Az keresztyénségben igaz vallás az hitben",
+known by their company in the lists of Palm Sunday, Good Friday and Trinity
+27); 33 are the song before the sermon (`sermon`: "Jer, mi kérjük a
+Szentlelket"); and 54 are the register that Epiphany 4's section is in place
+of a list for the day (`register`): the songs for four kinds of trouble
+("Mikor közönséges háborúságink vadnak", "Mikor ördög háborgat", "Mikor az
+bűn háborgat", "Mikor ez világ háborgat", "Mikor az halál háborgat"), the
+day's own being the "Mostani ének" (the song for now) before its Gospel. The
+workbook, and Appendix 8.A, take only the rows of kind `day`
+(`BORNEMISZA_KINDS` in `merge_hymnals.py`), as with Jesperssøn's gradual;
+`hymns.db` has them all. So the Passion history, whose songs are the Creed
+songs and the song before the sermon, has no row in the workbook. The songs
+that end some sermons ("Utolsó ének") and those for the afternoon lesson
+("Az tanúság előtt") are not loaded.
+
+Each row gives the song's first words as the book prints them, in modern
+spelling, completed in square brackets where the 1582 hymnal or the Eperjes
+Gradual has more ("Hallgasd meg, Atya Isten, az mi szükségünket"); the day as
+printed; and a literal English gloss.
+
+The songs were then looked up in Bornemisza's hymnal of 1582, *Énekek három
+rendben* (Detrekő, 1582; `Hymnal Index/Hymnal PDFs for hotd/Bornemisza
+(1582)/`, eight PDFs of 704 page images, without a text layer), to which the
+postil sends the reader: "Ezeket itt is ezen könyvben megtalálod utól"
+(Christmas Day), "az melyet ehhez nyomtattam" (which I printed for this one;
+Trinity 10). Its first part (pp. 15–353 of the scan) has the songs of the
+feasts, from Christmas to the Trinity, then those of the Creed, the Ten
+Commandments, the Lord's Prayer and the Supper, the general songs
+("Közönséges isteni dicséretek"), the psalms and the songs for burial; the
+second and third parts have songs of doctrine and of biblical history. Its
+headings name the author (Luther, Batizi, Huszár, Szegedi, Sztárai, Dévai,
+Melius), the tune ("Az Iam cantemus nótájára") and the subject. 122 of the 130
+songs were found: `hymnal_1582` gives the page of the scan where each begins
+("p. 108") and the leaf that its register gives ("fol. 47"), and the row's note
+what its heading says. This copy's register runs only from F to S: a hand has
+noted that three leaves are missing after the last page of the text ("Utána 3
+levél [z iii, z iiii, aa] hiányzik"), and the register breaks off after S; the
+songs of other letters were found by the headings of the pages. Not found:
+"Az hatalmas Isten, királyok királya" and "Tudni adta nyilván szent Pál" (the
+hymnal uses both as the names of tunes), "Úr Jézus Krisztus, ne hagyj
+elvesznünk", "Légy irgalmas Úr Isten minékünk" (the register's leaf for it is
+lost in the binding), the angels' song "Dicsőség, Úr Isten, te néked
+magasságban", and the two songs Palm Sunday takes from Gál Huszár's, whose
+hymnbook has not been seen.
+
+A song is named by the lexicon where the 1582 hymnal's text of it is the
+German or Latin hymn's, stanza by stanza ('certain'): Luther's *Christ lag in
+Todesbanden* ("Krisztus az mi bűneinkért meghala", Easter Monday), *Ein feste
+Burg* (Psalm 46, "Erős várunk nekünk az Isten", Invocavit), *Wir glauben all
+an einen Gott* ("Mi hiszünk az egy Istenben", headed "Luther Mártoné"), *Nun
+bitten wir den Heiligen Geist* ("Jer, mi kérjük a Szentlelket", the song
+before the sermon, also headed so) and *Aus tiefer Not schrei ich zu dir*
+(Psalm 130, "Bűnösök hozzád kiáltunk": "bízzunk az Istenben és nem az mi
+érdemünkben" is "auf Gott will hoffen ich, auf mein Verdienst nicht bauen"),
+and *Puer natus in Bethlehem* ("Gyermek született Betlehemben", the fourth day
+of Christmas). It is 'probable' where the postil's first words could mean more
+than one song of the hymnal, or the song follows the original freely:
+- *Vater unser im Himmelreich*: "Mi Atyánk, ki vagy mennyekben", the postil's
+  commonest song (24 days). The hymnal's first song of that first line is
+  Luther's through all nine stanzas ("éhségtől és dög haláltól ...
+  fösvénységtől, nagy sok szorgalmatosságtól" is "vor Seuchen und vor teurer
+  Zeit ... der Sorg und Geizes müßig gehn"), and its register cites the next
+  as "Mi Atyánk ki vagy mennyekben, te fiaid".
+- *Ach Gott, vom Himmel sieh darein*: the hymnal's Psalm 12 is Luther's,
+  stanza by stanza; the postil names it, under the world's hypocrites, only
+  as "O vr Isten tekencz".
+- *Erbarm dich mein, o Herre Gott*: Psalm 51, "Úr Isten, irgalmazz nékem"
+  (Septuagesima and Trinity 3), whose eight-line stanzas follow Hegenwalt's,
+  with his additions ("mellyet bánok szívem szerént" is "und ist mir leid").
+- *Conditor alme siderum*: "Mindeneknek teremtője", a free version with
+  stanzas of its own, to its tune (Advent 4 and Trinity 24).
+- *Veni sancte Spiritus*: Gál Huszár's "Könyörögjünk az Istennek Szent
+  Lelkének" (Pentecost), a paraphrase of the sequence ("bocsássa ki magas
+  mennyből az ő világát" is "emitte caelitus lucis tuae radium").
+- *Gloria laus et honor* (Palm Sunday, from Gál Huszár's songs) and *Mitten
+  wir im Leben sind* (the burial song "Az mi életünknek közepette", headed
+  "Media vita", one stanza), by their first lines.
+
+Three are named by a Latin original that the lexicon lacks: "Immáron az nap
+feljövén" (three days) is *Iam lucis orto sidere* word for word, named by the
+Hymn Index's row for it (LSB 870, "Now That the Daylight Fills the Sky"); the
+Easter song "Krisztus feltámada, mi bűnünket elmosá, és kiket ő [szerete]",
+the hymnal's "régi közönséges dicséret", is the Latin cantio *Christus
+surrexit, mala nostra texit*, not *Christ ist erstanden*, whose tune it
+shares; and "Valamely ember idvözülni akar" (Trinity Sunday) is the
+Athanasian Creed, *Quicunque vult salvus esse*. "Hiszünk mind egy Istenben",
+whose first words are those of *Wir glauben all*, is not Luther's: it is a
+Creed song of three stanzas to another tune ("Az ő kegyes szűz Máriát").
+Some are noted in their rows, not named: Batizi's Pentecost song draws on the
+sequence and the antiphon of the Holy Spirit, the hymnus "Jövel, Szentlélek Úr
+Isten, ki Atyával" has the first stanza of *Nunc Sancte nobis Spiritus*, and
+"Mint bízik ez világ" translates the Latin poem *Cur mundus militat sub vana
+gloria*, which the hymnal also prints in Latin.
+
+A song that the Eperjes Gradual names too, and that is not named so, is named
+by the Gradual's title for it (`same_as`: 45 songs, 181 rows), so that the two
+Hungarian witnesses group in the workbook; four are 'probable', where one book
+gives fewer words than the other ("Boldog az illen ember") or a word differs
+("álnokságában" for the postil's "csalárdságában"). The Gradual names the
+Lord's Prayer and Psalm 51 by the same first lines; its edition prints no
+stanzas of them, and its rows of them are named as the postil's are
+('probable'). The rest, 100 of the
+293 rows of the day, are Hungarian songs and psalm paraphrases, which keep
+their own first lines; the 1582 hymnal gives their authors and psalms, noted
+in the rows. Its other psalm songs are made from the Latin psalter, not from
+the German psalm hymns: Psalm 128, "Boldogok azok, kik Istent félik", is sung
+on the Sunday of the wedding at Cana, as the German lists sing Luther's *Wohl
+dem, der in Gottes Furcht steht*, but it is not his. Ferenczi suggests that
+the Eperjes Gradual took its system of rubrics from this postil (the Gradual's
+edition, vol. I, p. 68): on Trinity 10 the postil's first column of three
+songs, "Mennyi sokat szól az Isten embernek", "Felséges Isten, néked
+jelentjük" and "Emlékezzél, mi történék", is the Gradual's list, in the same
+order.
+
+**Appendix 8.A.** It is an old witness in another language than German,
+which the table does not count (`HUNGARIAN`, with the Eperjes Gradual, in
+`OTHER_LANGUAGES` of `appendix_8a.py`). Counted alone, it would change three
+days: Invocavit, where it sings *Ein feste Burg*, would lose *Christe, der du
+bist Tag und Licht*; Lent 5 would have no hymn (5 of 21); and Trinity 5 would
+gain *Vater unser im Himmelreich* (9 of 28), level with *Vergebens ist all Müh
+und Kost*. Counted with the Eperjes Gradual, the two Hungarian books would
+change six days: these three; Christmas Day, where *Vom Himmel hoch* would rise
+above *Christum wir sollen loben schon* (22 of 37, to 21); and Trinity 3 and
+Trinity 7, where both sing *Erbarm dich mein* and *Vater unser*, and *Allein
+zu dir, Herr Jesu Christ* (9 of 29) and *Wohl dem, der in Gottes Furcht steht*
+(10 of 31) would fall below the line. Counted with the Finnish, Slovak and
+Czech lists too, they would also leave Trinity 9 with no hymn (9 of 38) and
+Palm Sunday without a hymn of its witnesses (*Christus, der uns selig macht*,
+7 of 29), and put Quinquagesima's *Durch Adams Fall* (6 of 25) under a
+quarter, shown as the editor's assignment.
 
 #### The Augustana Service Book and Hymnal's Supplement (2022)
 
@@ -2061,9 +2248,8 @@ Pentecost would have *Nun bitten wir den Heiligen Geist* at its head (28 of 32),
 Herre Gott* (27); Quasimodogeniti would gain *Christ ist erstanden* (3 of 9), level with *Christ lag in
 Todesbanden*; and on Lent 5 no hymn would have a quarter of the witnesses (5 of 21). Counted with Guldberg's
 hymnal, Pentecost would have *Nun bitten wir* at its head by 29 of 33. Counted with the Finnish, Slovak,
-Czech and Hungarian lists, it would also leave Palm Sunday without a hymn of its witnesses (*Christus, der
-uns selig macht*, 7 of 29) and Quinquagesima's *Durch Adams Fall* (6 of 25) under a quarter, shown as the
-editor's assignment, and drop *Vom Himmel kam der Engel Schar* on Christmas Day.
+Czech and Hungarian lists, it would also drop *Vom Himmel kam der Engel Schar* on Christmas Day and *Wo Gott
+der Herr nicht bei uns hält* on the Sunday after Christmas (3 of 13).
 
 #### The Icelandic Graduale (1594, 1607, 1691)
 
@@ -2165,9 +2351,9 @@ ist gewisslich an der Zeit* and *Ihr lieben Christen, freut euch nun* on the las
 Quinquagesima's *Durch Adams Fall* (5 of 22) would be under a quarter, shown as the editor's assignment; and
 Lent 5 would have no hymn with a quarter of its witnesses (5 of 24). Counted with the other five groups,
 they would also drop *Ihr lieben Christen, freut euch nun* on Advent 2, *Allein zu dir, Herr Jesu Christ* on
-Epiphany 3 and Trinity 3, *Vergebens ist all Müh und Kost* on Trinity 5, *Nun freut euch, lieben Christen
+Epiphany 3, *Vater unser im Himmelreich* and *Vergebens ist all Müh und Kost* on Trinity 5, *Nun freut euch, lieben Christen
 gmein* on Trinity 18 and *Wie schön leuchtet der Morgenstern* on Trinity 20, and leave *Victimae paschali
-laudes* alone on Quasimodogeniti (4 of 15).
+laudes* alone on Quasimodogeniti (4 of 16).
 
 #### The Finnish Evankeliumikirja (2021)
 
