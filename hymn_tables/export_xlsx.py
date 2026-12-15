@@ -65,6 +65,8 @@ def load():
         wit = src.split(' (via')[0]
         if wit == merge_hymnals.JESPERSSON and merge_hymnals._entry(src)['part'] not in JESPERSSON_PARTS:
             continue                        # of the Gradual's whole order, hymns.db's, only these parts
+        if wit == merge_hymnals.BORNEMISZA and merge_hymnals._entry(src)['kind'] not in merge_hymnals.BORNEMISZA_KINDS:
+            continue                        # of the postil's songs, only the day's
         ident = canon.get((norm(orig), src))
         # Te Laudamus, LBW, the SBH's Hymn of the Week and Krusemark name their hymns by number, and the
         # Augustana Service Book and Hymnal's Supplement by the number of the same text in another hymnal:
@@ -224,7 +226,7 @@ def main():
         ('Compare by day — every hymn proposed for each day, with how many witnesses back it. Start here.', BODY),
         ('Matrix — one row per day, one column per witness.', BODY),
         ('All prescriptions — the full table, one row per prescription (of Jesperssøn\'s Gradual, the two parts its '
-         'entry below names), with autofilter.', BODY),
+         'entry below names, and of Bornemisza\'s postil, the day\'s own songs), with autofilter.', BODY),
         ('Witnesses — who each witness is, which document they were read from, and its church tradition.', BODY),
         ('', BODY),
         ('Two layers of evidence — do not flatten them', BOLD),
@@ -293,6 +295,16 @@ def main():
          'by the lexicon where its original is certain or probable (Vom Himmel hoch, Ein feste Burg, Christ lag in Todesbanden), '
          'else by its Hungarian title. '
          'An old witness, which Appendix 8.A does not count, as it does not the Finnish, Slovak and Czech lists.', BODY),
+        ('Bornemisza, Prédikációk (1584): the songs that Péter Bornemisza\'s Hungarian postil, "Prédikációk egész '
+         'esztendő által minden vasárnapra rendeltetett evangéliomból" (Detrekő, 1584), names in the section "Ezkorra '
+         'való éneklésről" (of the singing for this time) of its first sermon for each Sunday and feast, Advent to the '
+         '27th Sunday after Trinity, one witness. This workbook takes the day\'s own songs (293 rows on 69 days); hymns.db '
+         'has besides the Creed songs, the song before the sermon ("Jer, mi kérjük a Szentlelket") and the register of '
+         'songs for four kinds of trouble that the section of Epiphany 4 is. Its rows give the first words in modern '
+         'spelling, completed from Bornemisza\'s hymnal of 1582 or the Eperjes Gradual, with a literal English gloss; a '
+         'song the Eperjes Gradual has is named by the Gradual\'s title, so that the two group, else by the lexicon where '
+         'its first line is the original\'s (Ein feste Burg, Puer natus in Bethlehem, Gloria laus et honor), else by its own '
+         'first line. An old witness, which Appendix 8.A does not count, as it does not the Eperjes Gradual.', BODY),
         ('Augustana Service Book and Hymnal, Supplement (2022): the chief hymns of the Supplement of the hymnal of the '
          'Evangelical Lutheran Diocese of North America (ELDoNA), one witness, as a review of it lists them (A Fort Made of '
          'Books, Tacky Hymns 103, 2023): one hymn for each Sunday and feast of the one-year series, and for some saints\' '

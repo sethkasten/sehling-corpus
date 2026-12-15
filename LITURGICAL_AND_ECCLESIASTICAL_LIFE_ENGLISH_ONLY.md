@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 12,916 prescriptions from 105 witnesses, in two layers that must be kept apart.
+The database holds 13,321 prescriptions from 106 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1761,6 +1761,10 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     (Prešov), finished in 1635, names at the end of the liturgy of each Sunday and feast, and those
     it writes out in its feast chapters, in Ilona Ferenczi's edition (Budapest, 1988), a few of them
     Luther's and the Latin hymns' in Hungarian;
+  - the songs that Péter Bornemisza's Hungarian postil, *Prédikációk egész esztendő által minden
+    vasárnapra rendeltetett evangéliomból* (Detrekő, 1584), names in the first sermon of each Sunday
+    and feast, of which the workbook takes the day's own, not the Creed songs or the song before the
+    sermon; three of them are a German or Latin hymn in Hungarian;
   - the chief hymns of the Supplement (2022) of the *Augustana Service Book and Hymnal*, the
     hymnal the Evangelical Lutheran Diocese of North America is preparing, one to each Sunday and
     feast of the one-year series and to some saints' days, as a review of it lists them, each
@@ -27477,7 +27481,7 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 105 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
+Of the 106 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
 
 | Group | Witnesses |
 |---|---|
@@ -27487,8 +27491,8 @@ Of the 105 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
-The other 67 witnesses are **not counted**: 36 modern lists, four Finnish church handbooks, two
-Slovak lists, a Czech hymnal, a Hungarian gradual, a Danish gradual and a Danish hymnal, an Icelandic
+The other 68 witnesses are **not counted**: 36 modern lists, four Finnish church handbooks, two
+Slovak lists, a Czech hymnal, a Hungarian gradual and a Hungarian postil, a Danish gradual and a Danish hymnal, an Icelandic
 book of verse, three editions of the Icelandic gradual and seventeen Anglican lists. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
 The modern witnesses are:
 
@@ -27531,7 +27535,9 @@ božských* (Prague, 1602–06), whose order for the year, the *Rubryka*, gives 
 each Sunday and feast the sequence or a hymn in its place, a hymn after the gospel and one after
 the sermon. So is the gradual of the Hungarian Lutheran congregation of Eperjes (Prešov),
 finished in 1635, whose cantor names at the end of the liturgy of each Sunday and feast the songs
-to be sung. So is Niels Jesperssøn's Danish gradual of 1573, whose order of the Mass gives each Sunday
+to be sung, and so is Péter Bornemisza's Hungarian postil of 1584, whose first sermon for each Sunday
+and feast names the songs to be sung before it, of which this table, like the workbook, takes the day's
+own, not the Creed songs or the song before the sermon. So is Niels Jesperssøn's Danish gradual of 1573, whose order of the Mass gives each Sunday
 and feast its Danish hymns, of which this table, like the workbook, takes the Alleluia of the country
 churches and the songs from the pulpit, with Good Friday's before the Passion. So is Ove Høegh-Guldberg's Danish hymnal of 1778, whose
 register of subjects puts its
@@ -27877,14 +27883,17 @@ is the number of old witnesses that do give this hymn.
   each, no hymn would have a quarter of them. Counted with the Finnish and Slovak lists, it would
   change nothing they do not.
 
-  The Eperjes gradual, whose songs are Hungarian and few of them the German or Latin hymns' (on
-  its Sundays and feasts only *Ein feste Burg* on Invocavit and *Vom Himmel hoch* [From Heaven Above to Earth I Come] at the
-  Circumcision), would change three days: Invocavit would lose *Christe, der du bist Tag und
-  Licht*, Lent 5 would have no hymn of its witnesses, and on Christmas Day *Vom Himmel hoch*
-  would rise above *Christum wir sollen loben schon* (From East to West, from Shore to Shore; 22 of 36, to 21). Counted with the
-  Finnish, Slovak and Czech lists, it would also leave Trinity 9, where *Dies sind die heilgen
-  zehn Gebot* (These Are the Holy Ten Commands) and *Es wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) have nine witnesses each, with no hymn (9 of
-  37).
+  The two Hungarian books, the Eperjes gradual and Bornemisza's postil of 1584, whose songs are
+  Hungarian and few of them the German or Latin hymns' (on their Sundays and feasts *Ein feste
+  Burg* on Invocavit in both, *Vom Himmel hoch* [From Heaven Above to Earth I Come] at the Circumcision in the gradual, and *Puer natus
+  in Bethlehem* [A Boy Is Born in Bethlehem] on the fourth day of Christmas and *Gloria laus et honor* on Palm Sunday in the
+  postil), would change three days: Invocavit would lose *Christe, der du bist Tag und Licht*,
+  Lent 5 would have no hymn of its witnesses, and on Christmas Day *Vom Himmel hoch* would rise
+  above *Christum wir sollen loben schon* (From East to West, from Shore to Shore; 22 of 37, to 21). Counted with the Finnish, Slovak and
+  Czech lists, they would also leave Trinity 9, where *Dies sind die heilgen zehn Gebot* (These Are the Holy Ten Commands) and *Es
+  wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) have nine witnesses each, with no hymn (9 of 38), Palm Sunday
+  without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29) and Quinquagesima's
+  *Durch Adams Fall* (All Mankind Fell in Adam's Fall; 6 of 25) under a quarter, shown as the editor's assignment.
 
   The two Danish books, Jesperssøn's gradual of 1573 (the parts of it that the workbook takes) and
   Guldberg's hymnal of 1778, would change three days. Pentecost would
@@ -27892,10 +27901,9 @@ is the number of old witnesses that do give this hymn.
   Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) (27), with *Komm, Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost) raised to 18;
   Quasimodogeniti would gain *Christ ist erstanden*, the gradual's Easter song from the pulpit (3 of
   9), level with *Christ lag in Todesbanden*; and on Lent 5 no hymn would have a quarter of the
-  witnesses. Counted with the Finnish, Slovak, Czech and Hungarian lists, they would also leave Palm
-  Sunday without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29) and
-  Quinquagesima's *Durch Adams Fall* (All Mankind Fell in Adam's Fall; 6 of 25) under a quarter, shown as the editor's assignment,
-  and drop *Vom Himmel kam der Engel Schar* (To Shepherds as They Watched by Night) on Christmas Day.
+  witnesses. Counted with the Finnish, Slovak, Czech and Hungarian lists, they would also drop *Vom
+  Himmel kam der Engel Schar* (To Shepherds as They Watched by Night) on Christmas Day and *Wo Gott der Herr nicht bei uns hält* (If God Were Not upon Our Side) on the
+  Sunday after Christmas (3 of 13).
 
   The four Icelandic books, Guðbrandur's *Vísnabók*, whose Gospel psalms are none another witness's
   hymn, and the three editions of the *Graduale* (Hólar, 1594 and 1607; Skálholt, 1691), whose Alleluia
@@ -27913,8 +27921,9 @@ is the number of old witnesses that do give this hymn.
   24). Counted with the Finnish, Slovak, Czech, Hungarian and Danish lists, they would also drop *Ihr
   lieben Christen, freut euch nun* on Advent 2, *Allein zu dir, Herr Jesu Christ* (In Thee Alone, O Christ, My Lord) on Epiphany 3 and
   Trinity 3, *Vergebens ist all Müh und Kost* on Trinity 5, *Nun freut euch, lieben Christen gmein* on
-  Trinity 18 and *Wie schön leuchtet der Morgenstern* on Trinity 20, and leave *Victimae paschali
-  laudes* alone on Quasimodogeniti (4 of 15).
+  Trinity 18 and *Wie schön leuchtet der Morgenstern* on Trinity 20, leave Laetare without a hymn of
+  its witnesses (*Vater unser im Himmelreich*, 9 of 37) and leave *Victimae paschali laudes* alone on
+  Quasimodogeniti (4 of 16).
 - **What the table shows.**
   - The core of the old *de tempore* (of the season) scheme is very stable. On 29 of the 68 days whose hymn the
     witnesses choose, one hymn has at least two thirds of the day's witnesses. Examples:
@@ -27930,7 +27939,7 @@ is the number of old witnesses that do give this hymn.
     - the Purification, *Mit Fried und Freud* (In Peace and Joy I Now Depart);
     - the Annunciation, the German Magnificat.
   - The same hymns return on several Sundays:
-    - *Wo Gott der Herr nicht bei uns hält* (If God Were Not upon Our Side) on Epiphany 4, Lent 5, Exaudi and Trinity 17 and
+    - *Wo Gott der Herr nicht bei uns hält* on Epiphany 4, Lent 5, Exaudi and Trinity 17 and
       23, with *Wär Gott nicht mit uns* (If God Had Not Been on Our Side) beside it on Trinity 23 and ahead of it on Epiphany 4;
     - *Vater unser* (Our Father) and *Warum betrübst du dich* (Why art thou troubled, my heart) together on Lent 4 and Trinity 7 and 15;
     - *Aus tiefer Not*, *Allein zu dir* (In Thee Alone, O Christ, My Lord) and *Erbarm dich mein* (Have mercy on me, O Lord God) among Trinity 3, 11, 19 and 22.

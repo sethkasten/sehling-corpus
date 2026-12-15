@@ -154,6 +154,24 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   Heiligen Geist, Grates nunc omnes, Victimae paschali laudes, Veni sancte Spiritus), else by the Latin it
   translates (the Lenten tract, the Trinity alleluia, O adoranda Trinitas), else by its own first line. Old
   witnesses in Icelandic, which Appendix 8.A does not count.
+- Péter Bornemisza's postil, "Prédikációk egész esztendő által minden vasárnapra rendeltetett evangéliomból"
+  (Detrekő, 1584; "Hymnal Index/Hymnal PDFs for hotd/Bornemisza (1584)/", 723 page images, each an opening of two
+  pages, here "PDF p." by its number in that series): the sermons on the Gospels of the Sundays and feasts, Advent
+  to the 27th Sunday after Trinity. The first sermon of a day has a section "Ezkorra való éneklésről" (of the
+  singing for this time), which names its songs by their first words: "Ének" (the song), "Más" (another), "Avagy"
+  (or), "Utól" (after) and the like, the part of each row, or a list without labels. Loaded: every song these sections name, on 70 days (Easter Tuesday's and Pentecost Tuesday's
+  sermons only refer to the songs above). The kind of each row: 'day', the day's songs; 'Creed', the Creed songs
+  ("Hiszünk mind egy Istenben", "Mi hiszünk az egy Istenben", "Az keresztyénségben igaz vallás"); 'sermon', the
+  song before the sermon ("Jer, mi kérjük a Szentlelket"); and 'register', the register of songs for four kinds of
+  trouble that the section of Epiphany 4 is, its song for the day being the "Mostani ének" before the Gospel. The
+  workbook, and Appendix 8.A, take only the rows of kind 'day'. Each row has the first words as the book gives
+  them, in modern spelling, completed where Bornemisza's hymnal of 1582 ("Énekek három rendben", Detrekő; its
+  register, from F to S only in this copy, gives the leaf, hymnal_1582) or the Eperjes Gradual completes them; a
+  literal English gloss; and the leaf, counted from the first sermon's, since the printed foliation has slips. A
+  Hungarian song that the Eperjes Gradual names too is named by the Gradual's title for it (same_as), so that the
+  two Hungarian witnesses group; a song is named by the lexicon where its first line is the original's, word for
+  word (Ein feste Burg, Puer natus in Bethlehem, Gloria laus et honor, Wir glauben all, Mitten wir im Leben sind);
+  the others keep their own first lines. An old witness in Hungarian, which Appendix 8.A does not count.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -198,12 +216,17 @@ LISTS = [
     ('Graduale (Hólar, 1594)', 'Holar_1594_Graduale_Hymns.csv', 'its Masses for the Sundays and feasts', set()),
     ('Graduale (Hólar, 1607)', 'Holar_1607_Graduale_Hymns.csv', 'its Masses for the Sundays and feasts', set()),
     ('Graduale (Skálholt, 1691)', 'Skalholt_1691_Graduale_Hymns.csv', 'its Masses for the Sundays and feasts', set()),
+    ('Bornemisza, Prédikációk (1584)', 'Bornemisza_1584_Predikaciok_Songs.csv', 'its songs for the Sundays and feasts',
+     {'Christmas (Fourth Day, 28 Dec)', 'Holy Monday'}),       # Holy Monday comes too with the Anglican lists, later
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
+BORNEMISZA = 'Bornemisza, Prédikációk (1584)'   # an old witness in Hungarian, which Appendix 8.A does not count
+BORNEMISZA_KINDS = ('day',)                  # its rows that the workbook takes: not the Creed, the song before
+                                             # the sermon or Epiphany 4's register
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
 
