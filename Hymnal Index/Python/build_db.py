@@ -488,7 +488,7 @@ HYMNARY_FIXES = {
     ("SSB70", "461"): ('Jeg længes i Jorden i en Ble', 'Jeg lægges i Jorden i en Ble'),
     ("CBUELC", "248"): ('Come, Holy Spirt, God and Lord!', 'Come, Holy Spirit, God and Lord!'),
     # Three hymns open 'Holy, holy, holy Lord': THOS 165 is Montgomery's, given its second line so that it
-    # keeps a row of its own apart from Wordsworth's (CSB 159, SBH 135) and Dodd's (CHL 12, CBUELC 12)
+    # keeps a row of its own apart from Wordsworth's (CSB 159, SBH 135) and Benjamin Williams's (CHL 12, CBUELC 12)
     ("THOS", "165"): ('Holy, Holy, Holy Lord', 'Holy, holy, holy Lord, God of hosts, when heaven and earth'),
     # Doxologies that open as a full hymn does (Bonar's 'Glory be to God the Father') are
     # marked as such (DOXOLOGY_MARK), so that they keep a row of their own (BOH's and

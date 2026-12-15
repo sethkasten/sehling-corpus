@@ -758,7 +758,7 @@ TBW07,8,I'll praise my Maker whilst I've breath,match,"Isaac Watts's Psalm 146, 
 TBW07,63,"Hail, holy, holy, holy Lord!",no match,"J. W. Eastburn's 'O holy, holy, holy Lord, Bright in thy deeds', another hymn"
 TBW07,63,"Holy, Holy, Holy Lord",no match,"J. W. Eastburn's 'O holy, holy, holy Lord, Bright in thy deeds', not the hymn of CSB 159"
 TBW07,63,Sanctus,no match,"J. W. Eastburn's 'O holy, holy, holy Lord, Bright in thy deeds', not the liturgical Sanctus"
-TBW07,69,"Holy, Holy, Holy Lord",match,"the row of that title, a Trinity hymn as in CSB 159 and SBH 135"
+TBW07,69,"Holy, Holy, Holy Lord",match,"Christopher Wordsworth's 'Holy, holy, holy Lord, God of hosts, eternal King' (the project owner, from TBW'07), as CSB 159 and SBH 135",CSB 159
 TBW07,69,Sanctus,no match,"a Trinity hymn (the row 'Holy, Holy, Holy Lord'), not the liturgical Sanctus"
 TBW07,75,"O bless the Lord, my soul!",match,the hymn of CSB 299 and THOS 291
 TBW07,75,O Bless the Lord My Soul,no match,"the hymn of CSB 299 and THOS 291 (the row 'O bless the Lord, my soul!')"
@@ -795,7 +795,7 @@ TBW07,545,The Clouds of Judgment Gather,no match,"'Jerusalem the golden' (the ro
 TBW07,143,A Lamb Goes Uncomplaining Forth,match,"Paul Gerhardt's 'Ein Lämmlein geht und trägt die Schuld' in another translation, 'A meek and patient Lamb goes forth'"
 TBW07,273,"Mighty Lord, extend Thy kingdom",match,"Joseph Cottle's hymn, which Hymnary lists as 'Mighty Lord, extend thine empire [thy kingdom]'"
 TBW07,476,God the Omnipotent King Who Ordainest,match,"Henry F. Chorley's 'God the All-terrible!', which John Ellerton recast as 'God the Omnipotent!'"
-TBW67,14,"Holy, Holy, Holy Lord",match,"the row of that title, as CSB 159 and SBH 135"
+TBW67,14,"Holy, Holy, Holy Lord",no match,"James Montgomery's 'Holy, holy, holy Lord, God of hosts, when heaven and earth' (the project owner, from TBW'67), not Christopher Wordsworth's 'God of hosts, eternal King'",CSB 159
 TBW67,14,Sanctus,no match,"the hymn of the row 'Holy, Holy, Holy Lord', not the liturgical Sanctus"
 TBW67,26,"O bless the Lord, my soul!",match,"the hymn of CSB 299 and THOS 291, 'Oh' for 'O'"
 TBW67,26,O Bless the Lord My Soul,no match,"the hymn of CSB 299 and THOS 291 (the row 'O bless the Lord, my soul!')"
@@ -856,8 +856,8 @@ CHPPPW,236,My soul doth magnify the Lord,no match,"a metrical Magnificat among C
 CHPPPW,236,My soul does magnify the Lord,no match,"a metrical Magnificat among CHPPPW's hymns (the row 'My Soul Now Magnifies the Lord'), not ELW's gospel-style one"
 CHL,10,Glory be to God on high,no match,"Charles Wesley's 'Glory be to God on high, God whose glory fills the sky', not ELHB 568's Gloria in excelsis"
 CHL,11,"Come, sound His praise abroad",match,"Isaac Watts's Psalm 95, its first lines"
-CHL,12,"Holy, Holy, Holy Lord",no match,"William Dodd's 'Holy, holy, holy Lord, be thy glorious name adored' (Hymnary has it on CHL's page 8), not Christopher Wordsworth's hymn",CSB 159
-CHL,12,Sanctus,no match,"William Dodd's 'Holy, holy, holy Lord, be thy glorious name adored', not the liturgical Sanctus"
+CHL,12,"Holy, Holy, Holy Lord",no match,"Benjamin Williams's 'Holy, holy, holy Lord, be thy glorious name adored' (1778; Hymnary.org gives it to Williams, as Julian does, and some books to William Dodd), which Hymnary.org has on CHL's page 8 under Dodd's name; not Christopher Wordsworth's hymn",CSB 159
+CHL,12,Sanctus,no match,"Benjamin Williams's 'Holy, holy, holy Lord, be thy glorious name adored' (1778; Hymnary.org gives it to Williams, as Julian does, and some books to William Dodd), not the liturgical Sanctus"
 CHL,13,"Begin my soul, th' exalted lay",match,"John Ogilvie's Psalm 148, as TBW67 42"
 CHL,22,"O bless the Lord, my soul!",match,the hymn of CSB 299 and THOS 291
 CHL,22,O Bless the Lord My Soul,no match,"the hymn of CSB 299 and THOS 291 (the row 'O bless the Lord, my soul!')"
@@ -936,8 +936,8 @@ CHL,7,I'll praise my Maker whilst I've breath,match,"Isaac Watts's Psalm 146 as 
 CHL,33,"All-pow'rful, self-existent God",match,"the same hymn as CHPPPW 6, its first lines"
 CHL,142,’Tis finished! so the Savior cried,match,"Samuel Stennett's hymn, its first lines"
 CHL,132,God of Mercy God of Grace,no match,"'God of mercy, God of love, Hear our sad repentant songs', as CHL words it; the row already has CHL 245, 'God of mercy! God of grace!'"
-TCSSH,14,"Holy, Holy, Holy Lord",match,"the row of that title, as CSB 159 and SBH 135"
-TCSSH,14,"Holy, holy, holy Lord",no match,"the hymn of the row 'Holy, Holy, Holy Lord' (CSB 159, SBH 135), not CHL 12's William Dodd hymn"
+TCSSH,14,"Holy, Holy, Holy Lord",no match,"Benjamin Williams's 'Holy, holy, holy Lord, be thy glorious name adored' (1778; Hymnary.org gives it to Williams, as Julian does, and some books to William Dodd) (the project owner, from TCSSH; Hymnary.org's 'Perfect Praise in Heaven'), neither Wordsworth's nor Montgomery's",CSB 159
+TCSSH,14,"Holy, holy, holy Lord",match,"Benjamin Williams's 'Holy, holy, holy Lord, be thy glorious name adored' (1778; Hymnary.org gives it to Williams, as Julian does, and some books to William Dodd) (the project owner, from TCSSH; Hymnary.org's 'Perfect Praise in Heaven'), as CHL 12 and CBUELC 12 are",CHL 12
 TCSSH,14,Sanctus,no match,"the hymn of the row 'Holy, Holy, Holy Lord', not the liturgical Sanctus"
 TCSSH,41,For a season called to part,match,John Newton's hymn ('call'd')
 TCSSH,45,"O bless the Lord, my soul!",match,the hymn of CSB 299 and THOS 291
@@ -1281,8 +1281,8 @@ ELHB,592,Glory be to God the Father (doxology),match,"Bonar's first stanza alone
 ELHB,594,Glory Be to God the Father,no match,"a doxology of ELHB's doxology section (578-594), 8.7.8.7.7.7, 'Everlasting Three in One: Thee let heaven and earth adore' (BOH 27): not Bonar's hymn",
 ELHB,594,Glory be to God the Father (doxology),match,the doxology 'Glory be to God the Father ... Everlasting Three in One' (BOH 27),
 CBUELC,6,"My God, my Life, thy various praise",match,"Watts's Psalm 145, 'My God, my King, Thy various praise ... Shall fill the remnant of my days' (CBUELC 6, headed PSALM 145. L. M.); CHL prints it 'My God, my Life', which Hymnary credits to Watts in the book's 1817 edition (CHLU1817 2)",
-CBUELC,12,"Holy, holy, holy Lord",match,"William Dodd's 'Holy, holy, holy Lord! Be Thy glorious Name adored ... Hail, celestial Goodness, hail!' (7s), as CHL 12 is (Hymnary.org; see CHL 12's decision)",CHL 12
-CBUELC,12,"Holy, Holy, Holy Lord",no match,"Dodd's 'Be Thy glorious Name adored' (CBUELC 12); this row is Christopher Wordsworth's 'God of hosts, eternal King' (CSB 159 and SBH 135, to ST. ATHANASIUS)",
+CBUELC,12,"Holy, holy, holy Lord",match,"'Holy, holy, holy Lord! Be Thy glorious Name adored ... Hail, celestial Goodness, hail!' (7s), Benjamin Williams's 'Holy, holy, holy Lord, be thy glorious name adored' (1778; Hymnary.org gives it to Williams, as Julian does, and some books to William Dodd), as CHL 12 is; Hymnary.org credits CBUELC 12 to Williams",CHL 12
+CBUELC,12,"Holy, Holy, Holy Lord",no match,"Williams's 'Be Thy glorious Name adored' (CBUELC 12); this row is Christopher Wordsworth's 'God of hosts, eternal King' (CSB 159 and SBH 135, to ST. ATHANASIUS)",
 CBUELC,12,"Sanctus (Holy, Holy, Holy)",no match,"a hymn, 'Holy, holy, holy Lord! Be Thy glorious Name adored', not the Sanctus",
 CBUELC,73,"O Bless the Lord, My Soul",match,"Watts's Psalm 103, 'O bless the Lord, my soul! Let all within me join' (CBUELC 73, headed PSALM 103. S. M.): the row of TLH 27, HCSS 124 and BOH 145",
 CBUELC,73,O Bless the Lord My Soul,no match,"Watts's Psalm 103 (CBUELC 73), which has its own row; this row is Montgomery's",
@@ -1320,5 +1320,6 @@ CBUELC,259,"Hail, holy, holy, holy Lord!",no match,"'Hail! holy, holy, holy Lord
 CSB,162,"Hail, holy, holy, holy Lord!",no match,"the Trinity hymn, 'Hail! holy, holy, holy Lord, Whom One in Three we know', among CSB's hymns of the Trinity (158-165); CSB 132, among its hymns of praise to Christ, is the hymn to Christ this row has (CBUELC 216, 'Let powers immortal sing')",
 HCSS,117,"Hail, holy, holy, holy Lord!",no match,"'Hail! holy, holy, holy Lord, Whom One in Three we know' (HCSS p. 163), the Trinity hymn; this row is the hymn to Christ, 'Let powers immortal sing' (CBUELC 216)",
 TBW07,66,"Hail, holy, holy, holy Lord!",no match,"'Hail! holy, holy, holy Lord', among TBW'07's hymns of God and the Trinity (62-71), first-lined as Hymnary gives the Trinity hymn ('Whom One in Three we know': CSB 162, HCSS 117, CBUELC 259); this row is the hymn to Christ, 'Let powers immortal sing'",
-THOS,165,"Holy, holy, holy Lord",no match,"Montgomery's 'God of hosts, when heaven and earth' (Hymnary.org), not William Dodd's 'Be thy glorious name adored' (CHL 12)",CHL 12
+THOS,165,"Holy, holy, holy Lord",no match,"Montgomery's 'God of hosts, when heaven and earth' (Hymnary.org), not Williams's 'Be thy glorious name adored' (CHL 12)",CHL 12
 KELG,154,My Soul Now Magnifies the Lord,match,"'Mein Seel, o Gott, muß loben dich', an anonymous versification of the Magnificat: TL 314, on this row, is J. T. Mueller's translation of it (TL's credit line: 'Versification of the Magnificat, author unknown; tr. J. T. Mueller'), which Krusemark's index pairs with WH 154; the row holds the metrical Magnificats together",
+TBW67,14,"Holy, holy, holy Lord, God of hosts, when heaven and earth",match,"James Montgomery's hymn (the project owner, from TBW'67), as THOS 165 is",
