@@ -122,11 +122,10 @@ def _index_titles():
         srcs = collections.defaultdict(set)
         for hid, src in db.execute('SELECT hymn_id, source FROM hymn_titles'):
             srcs[hid].add(src)
-        # Carver's English titles of Walther's hymnal that the index takes from Hymnoglypt
-        kelg_en = {n for (n,) in db.execute('SELECT kelg_number FROM kelg_english')}
-        for hid, n in db.execute("SELECT hymn_id, number FROM hymn_numbers WHERE hymnal_code = 'KELG'"):
-            if n in kelg_en:
-                srcs[hid].add('kelg_english')
+        # a row titled with an English translation found outside the index's hymnals (Other English
+        # Title: kelg_english.csv's, other_english.csv's), as most of Carver's from Hymnoglypt are
+        for (hid,) in db.execute('SELECT id FROM hymns WHERE other_english_title IS NOT NULL'):
+            srcs[hid].add('other_english')
         en, not_en = set(), set()
         for hid, s in srcs.items():
             (en if s - other else not_en).add(_norm(index_titles.title_of_row(hid)))
