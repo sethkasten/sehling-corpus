@@ -3088,9 +3088,12 @@ hymn the English title known for it, not only the hymns of the lexicon.
    and text) or probable (the same first line, where another hymn of it could
    be meant, or a reworked form), and its note says why. A row whose hymn is
    in the lexicon gives the lexicon its title instead (above). The table has
-   168 rows: 57 index rows and 111 posts, 144 certain and 24 probable;
+   132 rows: 57 index rows and 75 posts, 108 certain and 24 probable;
 3. the hymn's own title, where it is English: the title of an index row that
-   an English hymnal prints, or the title that an English-language witness
+   an English hymnal prints, or that the index has titled with an English
+   translation found elsewhere (Other English Title: the Hymnoglypt
+   translations of the hymns only WELS'12 or the Norwegian Synod's hymnals
+   have, `Hymnal Index/other_english.csv`), or the title that an English-language witness
    (the Anglican lists, LBW, LSB, TLHy and the other English Lutheran lists)
    gives it;
 4. where an English-language witness names a hymn by the original it
@@ -3102,10 +3105,20 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,073 of the workbook's 4,312 hymns, and 9,210 of its 12,927
-prescriptions, have an English title: 191 hymns from the lexicon, 158 from
-the table (57 from the index, 101 from *Hymnoglypt*), 1,679 whose own title
-is English, and 45 by rules 4 and 5. Before, 334 had one. Most of the rest
+So 2,075 of the workbook's 4,312 hymns, and 9,212 of its 12,927
+prescriptions, have an English title: 191 hymns from the lexicon, 122 from
+the table (57 from the index, 65 from *Hymnoglypt*), 1,717 whose own title
+is English, and 45 by rules 4 and 5. Before, 334 had one.
+
+The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of
+its rows that no English hymnal has (244 hymns of the Wisconsin Synod's
+German hymnal of 1912, three Danish hymns of the Norwegian Synod's) were
+titled in German or Danish and now carry Carver's translation as their title,
+and three hymns of Walther's 1917 supplement gain one
+(`Hymnal Index/README.md`, step 23). The Elberfeld, Fiedler, Heczko,
+Landstad, Finnish (2021), *Psalmebog* and Vopelius lists that name those
+rows by the index's title now name them in English, and the table above
+keeps only the hymns that the index does not title. Most of the rest
 are the Polish, Hungarian, Czech, Finnish, Icelandic, Danish and Norwegian
 songs whose original the transcriptions do not record, or which translate
 nothing; a few are German hymns that neither the index nor *Hymnoglypt* has

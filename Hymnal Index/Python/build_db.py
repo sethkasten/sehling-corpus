@@ -19,6 +19,9 @@ Sources
                                          (researched; see its source and note columns)
   kelg_english.csv                       English translations found for KELG hymns that WH
                                          lacks (the 1917 supplement)
+  other_english.csv                      English translations found for hymns of WELS'12 or the
+                                         Norwegian Synod's hymnals that no English hymnal has
+                                         (rows titled in German or Danish), by a number on the row
   te_laudamus_index.csv                  Te Laudamus's index of hymn titles (the photos in
                                          Te Laudamus/)
   tl_originals.csv                       what TL hymns that no title placed were translated
@@ -151,6 +154,8 @@ Schema
                 of four hymns it lacks from tlh_extra_titles.csv (title only)
   lsb_hymns     LSB (2006) from LSB/LSB_index.csv: number, title (331-966)
   kelg_english  kelg_english.csv: English translations of KELG hymns WH lacks
+  other_english other_english.csv: English translations of hymns only WELS12 or SSB'70/'03
+                have, by a hymnal number on the row ('WELS12 652')
   wh_hymns      Walther's Hymnal (WH.pdf, via wh_index.csv): English and German
                 first lines, tune, and the tune settings it points to
   wh_tune_settings  those tune settings, one row per TLH/LW/LSB number
@@ -213,6 +218,7 @@ WELS12_DECISIONS_CSV = HERE / "wels12_decisions.csv"  # which rows a WELS12 hymn
 TITLE_CSVS = {code: HERE / code / f"{code}_index.csv" for code in ("TLH", "LW", "HS98")}
 TLHY_ORIGINALS_CSV = HERE / "tlhy_originals.csv"  # researched originals of TLHy's translations
 KELG_ENGLISH_CSV = HERE / "kelg_english.csv"  # English versions of KELG hymns WH lacks
+OTHER_ENGLISH_CSV = HERE / "other_english.csv"  # English versions of hymns only WELS12 or the SSBs have
 TL_CSV = HERE / "te_laudamus_index.csv"  # transcribed from the photos in Te Laudamus/, checked against OCR
 TL_ORIGINALS_CSV = HERE / "tl_originals.csv"  # researched originals of TL hymns no title placed
 ELGBS_LPC_CSV = HERE / "elgbs_lpc_hymns.csv"  # ELGBS's house hymnal and LPC's translation, numbered alike
@@ -810,6 +816,16 @@ CREATE TABLE hymnal_first_lines (    -- TITLE_CSVS: Hymnary.org's first lines of
                                       -- are two rows
 );
 
+CREATE TABLE other_english (         -- other_english.csv
+    hymnal_code TEXT NOT NULL,        -- WELS12, SSB70 or SSB03: the hymnal whose number names the row
+    number      TEXT NOT NULL,        -- the hymn's number in it, as the master index gives it
+    title       TEXT NOT NULL,        -- the translation's first line, as its source prints it
+    translator  TEXT,
+    source      TEXT NOT NULL,        -- where it was found, e.g. 'Hymnoglypt'
+    source_url  TEXT,
+    note        TEXT
+);
+
 CREATE TABLE kelg_english (          -- kelg_english.csv
     kelg_number INTEGER NOT NULL REFERENCES kelg_hymns(number),
     title       TEXT NOT NULL,
@@ -1338,6 +1354,31 @@ def load_kelg_english(con):
         con.execute("INSERT INTO kelg_english VALUES (?,?,?,?,?,?)",
                     (int(r["kelg_number"]), r["title"], r["translator"], r["source"],
                      r["source_url"], r["note"]))
+
+
+def load_other_english(con):
+    """other_english.csv: each entry must name a hymnal and number that are on one row, and the
+    row must have no English hymnal's number, or its title would not be the translation's"""
+    english_free = {"WELS12", "SSB70", "SSB03", "KELG", "CL21"}
+    for r in read_csv(OTHER_ENGLISH_CSV):
+        code, number = r["hymnal"], r["number"]
+        if code not in ("WELS12", "SSB70", "SSB03"):
+            raise SystemExit(f"{OTHER_ENGLISH_CSV.name}: {code} {number}: the hymnal must be WELS12, SSB70 or SSB03")
+        m = re.fullmatch(r"(\d+)([a-z]?)", number or "")
+        if not m:
+            raise SystemExit(f"{OTHER_ENGLISH_CSV.name}: {code} {number!r} is not a hymn number")
+        n, suffix = m.groups()
+        rows = {h for (h,) in con.execute(
+            "SELECT hymn_id FROM hymn_numbers WHERE hymnal_code = ? AND number = ? AND COALESCE(suffix, '') = ? "
+            "AND is_page = 0", (code, int(n), suffix or ""))}
+        if len(rows) != 1:
+            raise SystemExit(f"{OTHER_ENGLISH_CSV.name}: {code} {number} is on {len(rows)} rows of the master index, not one")
+        codes = {c for (c,) in con.execute("SELECT hymnal_code FROM hymn_cells WHERE hymn_id = ?", (rows.pop(),))}
+        if codes - english_free:
+            raise SystemExit(f"{OTHER_ENGLISH_CSV.name}: {code} {number}'s row has an English hymnal's number "
+                             f"({', '.join(sorted(codes - english_free))}); it has an English title already")
+        con.execute("INSERT INTO other_english VALUES (?,?,?,?,?,?,?)",
+                    (code, number, r["title"], r["translator"], r["source"], r["source_url"], r["note"]))
 
 
 def load_elhb(con):
@@ -2567,6 +2608,7 @@ def build():
     load_elgbs_lpc(con)
     load_hymnary(con)
     load_kelg_english(con)
+    load_other_english(con)
     fix_kelg_elhb_refs(con)
     link_wels12(con)
     build_hymn_titles(con)

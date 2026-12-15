@@ -45,14 +45,17 @@ Usage: python3 write_back.py [--add CODE] [--arrange] [--merge-kelg N,N,...]
      LH or SSB hymn, from LH's Latin and from ssb70_originals.csv and
      ssb03_originals.csv (a Danish or Norwegian hymn's own first line on the
      rows of its English versions), and Other English Title
-     and Other English Source for KELG hymns WH lacks, from kelg_english.csv;
+     and Other English Source for KELG hymns WH lacks, from kelg_english.csv,
+     and for hymns that only WELS12 or SSB'70/'03 have, from other_english.csv;
    - fills Original Title, and Original Language 'German' if it is empty, for
      rows a WELS12 hymn is on (wels12_links) that have no KELG/ELGBS German
      Title and no original yet, with that hymn's German first line (not for a
      hymn its page credits 'nach' someone, a German version of another text);
    - retitles rows still titled in German with the hymn's WH English title,
      or for a hymn WH lacks, its English translation in kelg_english.csv
-     (which stays in Other English Title, beside its source);
+     (which stays in Other English Title, beside its source); and rows of a
+     hymn only WELS12 or the SSBs have, titled in German or Danish, with its
+     English translation in other_english.csv (likewise);
    - fills LH/CL21 Latin Title with the first lines of the row's LH and CL21
      hymns (LH's Latin, then CL21's; one line for two that differ only in
      capitals), kept in step with the row's numbers; a cell holding anything
@@ -640,6 +643,24 @@ def plan(con, layout, merge_kelg=()):
         for hymn_id in kelg_rows[k] - other_done - deletes:
             updates[hymn_id][layout.other_english] = title
             updates[hymn_id][layout.other_source] = source
+    # English translations of hymns that only WELS12 or the SSBs have (other_english.csv), on
+    # their rows, which are retitled with them: build_db.py has checked that each names one row
+    # and that the row has no English hymnal's number, so its title is the German or Danish one
+    titles = dict(con.execute("SELECT id, title FROM hymns"))
+    for code, number, title, translator, source in con.execute(
+        "SELECT hymnal_code, number, title, translator, source FROM other_english"
+    ):
+        n, suffix = re.fullmatch(r"(\d+)([a-z]?)", number).groups()
+        (hymn_id,) = con.execute(
+            "SELECT hymn_id FROM hymn_numbers WHERE hymnal_code = ? AND number = ? AND COALESCE(suffix, '') = ? "
+            "AND is_page = 0", (code, int(n), suffix)).fetchone()
+        if hymn_id in deletes:
+            continue
+        if hymn_id not in other_done:
+            updates[hymn_id][layout.other_english] = title
+            updates[hymn_id][layout.other_source] = f"{translator} ({source})" if translator else source
+        if titles[hymn_id] != title:
+            retitles[hymn_id] = title
     return updates, new_rows, retitles, deletes
 
 

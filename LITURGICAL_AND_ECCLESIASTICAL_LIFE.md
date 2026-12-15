@@ -1859,7 +1859,7 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,073 of its 4,312 hymns have one; most of the rest are songs in other languages whose
+it. 2,075 of its 4,312 hymns have one; most of the rest are songs in other languages whose
 original is not known (`HYMN_GUIDE.md`).
 
 **Assignments.** On three days where no hymn has three old witnesses, the editor of the database
@@ -1870,14 +1870,16 @@ witnesses.
 #### <a id="repo-hymn-index"></a>The Lutheran Hymn Index (`Hymnal Index/hymnal.db`)
 
 The folder `Hymnal Index` holds the Lutheran Hymn Index, a concordance of the hymnals of the
-English-speaking Lutheran churches. Its database, `hymnal.db`, has a row for each hymn, 6,068 in
+English-speaking Lutheran churches. Its database, `hymnal.db`, has a row for each hymn, 6,172 in
 all, with the hymn's number in each of 40 books: the hymnals and supplements of those churches,
 from *A Collection of Hymns and a Liturgy* (1827) to *Te Laudamus* (2024); the Norwegian Synod's
 Danish-Norwegian hymnals (1870 and 1903) and the Wisconsin Synod's German hymnal (1912);
 Walther's German *Kirchen-Gesangbuch* (1862) and its English translation, *Walther's Hymnal*;
 and *Liber Hymnorum* (2016), the Latin hymns of the Lutheran Church. A row gives the titles the books give
 the hymn, its German title in Walther's hymnal, and the original of a hymn translated from
-another tongue. The folder's README describes the tables and how to query them.
+another tongue. A row of a hymn that no English hymnal has is titled with an English translation
+found elsewhere where one is known, most of them Matthew Carver's on his blog *Hymnoglypt*. The
+folder's README describes the tables and how to query them.
 
 The book takes the English names of hymns from it: in the translations, in the table of
 [Appendix 8.A](#s8-a) and in `hymns.db`. Each hymn of `hymns.db` was matched to its row by the
