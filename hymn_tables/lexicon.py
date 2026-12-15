@@ -635,6 +635,13 @@ CARVER = {
  'Von allen Menschen abgewandt': ('By All Mankind Cast Off, I Groan', 'Hymnoglypt'),
  'Was kann uns kommen an für Not': ('What Shall We Want Where Christ Our Head', 'Hymnoglypt'),
 }
+# and the hymns that a survey of all Hymnoglypt's posts (December 2026) found translated there, which
+# English_Titles.csv lists with the posts (english_titles.py): the first line of the translation
+import english_titles as _et
+_names = {e[0] for e in L}
+for _c, _t in _et.hymnoglypt().items():
+    if _c in _names:
+        CARVER.setdefault(_c, (_t, 'Hymnoglypt'))
 for _i, (_c, _p, _lit, _com, _alt) in enumerate(L):
     if _com is None and _c in CARVER:
         L[_i] = (_c, _p, _lit, CARVER[_c][0], _alt)

@@ -2985,7 +2985,7 @@ his own account, is the main case.
 
 ## Where `common_english` comes from
 
-**134 of the 223 hymns take the title of the Lutheran Hymn Index.** The
+**136 of the 228 hymns take the title of the Lutheran Hymn Index.** The
 folder `Hymnal Index` holds the index: `hymnal.db` has a row for every
 hymn of 34 English Lutheran hymnals and supplements (with Walther's German
 hymnal and its English translation, and *Liber Hymnorum*), and its README
@@ -3005,26 +3005,41 @@ index calls Luther's Creed hymn *We All Believe in One True God, Maker*,
 to tell it from Clausnitzer's, and `common_english` gives it as the
 hymnals do.
 
-**40 hymns carry the title of Matthew Carver's translation.** Of the
+**50 hymns carry the title of Matthew Carver's translation.** Of the
 index titles, 19 are Carver's, from *Walther's Hymnal* (Concordia, 2012),
 which he translated, or *Liber Hymnorum* (2016), for hymns that no older
-English book has. For 21 hymns that the index lacks, `common_english`
+English book has. For 31 hymns that the index lacks, `common_english`
 gives the title of Carver's translation on his blog *Hymnoglypt*
-(matthaeusglyptes.blogspot.com), as Krusemark prints it with the reference
-"HG" (his pp. 95–96 name Carver as the translator). Each was matched to its
-German hymn by Ludecus's entries and those of Krusemark's Thompson column
-for the same day. They are listed in `hymn_tables/lexicon.py` (`CARVER`).
+(matthaeusglyptes.blogspot.com). 21 of these titles are as Krusemark prints
+them with the reference "HG" (his pp. 95–96 name Carver as the translator),
+each matched to its German hymn by Ludecus's entries and those of
+Krusemark's Thompson column for the same day. The other ten were found by
+reading all of Hymnoglypt's posts (2,064 of them, in December 2026) against
+the hymns that had no English title: the title is the first line of the
+translation, and each post was checked against the hymn's text, author or
+day (*Als Jesus geboren war*, *Capitan, Herre Gott Vater mein*, *Der
+Heiligen Leben*, *Herr, wer wird wohnen in deiner Hütte*, Hans Sachs's
+Psalm 15, *In Gott gelaub ich*, *Jesu, nun sei gepreiset*, *O Jesu Christ,
+dein Nam, der ist*, *Sei gegrüßt, Jesu*, Heyden's *Als Jesus Christus,
+unser Herr*; and *Herr Gott, der du erforschest mich*, of which Carver
+translates Denicke's shorter reworking, a probable match). They are listed
+in `hymn_tables/lexicon.py` (`CARVER`), the ten through
+`hymn_tables/English_Titles.csv`, which gives the posts (see [English
+titles in the workbook](#english-titles-in-the-workbook)).
 
-**22 other hymns keep the English title their sources give them**, or the
+**25 other hymns keep the English title their sources give them**, or the
 English name of a canticle or creed (*The Litany*, *Athanasian Creed*).
 
-**46 hymns have no `common_english` at all** (three of them are group
+**36 hymns have no `common_english` at all** (three of them are group
 rubrics such as "the Christmas hymns"). These are hymns that never entered
 the English-language tradition — mostly Low German psalm paraphrases and
-local compositions — and that Matthew Carver has not translated either.
+local compositions — and that neither the index nor *Hymnoglypt* has in
+English: among them *Weltlich Ehr und zeitlich Gut*, *Erstanden ist der
+heilige Christ*, *Ach Gott, thu dich erbarmen*, *Mag ich dem Tod nicht
+widerstahn* and *Zweierlei bitt ich von dir*.
 `NULL` there means "no English title exists", not "not yet filled in".
-Don't backfill it with a translation; that's what `literal_english` is
-for.
+Don't backfill it with a translation of your own; that's what
+`literal_english` is for.
 
 Every title has a row in `translation_candidates` whose `status` names
 its source: `hymnal_index (LSB 656)`, a hymnal number on the hymn's row of
@@ -3047,8 +3062,62 @@ briefly given the same English title. They carry the index's distinct ones,
 the English version of Liliencron's concordance gives Johann Hermann's
 `Jesu, nun sei gepreiset` the title *Now Greet the Swiftly Changing Year*,
 which is Jaroslav Vajda's translation of a Slovak New Year hymn (LSB 896).
-`lexicon.py` (`NOT_EN`) keeps that title out, and the hymn has no
-`common_english`.
+`lexicon.py` (`NOT_EN`) keeps that title out; the hymn takes the title of
+Carver's translation on *Hymnoglypt*, *Jesus! To Thee Be Praises*.
+
+## English titles in the workbook
+
+The sheets Compare by day and All prescriptions of `hymns.xlsx` give every
+hymn the English title known for it, not only the hymns of the lexicon.
+`hymn_tables/english_titles.py` sets the rules, in this order:
+
+1. the lexicon's `common_english` (above);
+2. `hymn_tables/English_Titles.csv`, which names the hymn as the workbook
+   does (its *Hymn (comparable)*) and gives either
+   - its row of the Lutheran Hymn Index (`index_ref`, a hymnal number on the
+     row), where the index records the hymn's German, Danish or Latin
+     original, or the Norwegian Synod's hymnal prints its text: the row's
+     title. Where the number is one of *Liber Hymnorum* (`LH 108`), the title
+     is that book's for its translation of the Latin, since the index puts
+     some Latin songs on the row of their German version (*Dies est
+     laetitiae* on that of *Der Tag, der ist so freudenreich*); or
+   - a post of *Hymnoglypt* (`url`): the first line of Carver's
+     translation, in title case.
+
+   Each row says whether the identification is certain (the same first line
+   and text) or probable (the same first line, where another hymn of it could
+   be meant, or a reworked form), and its note says why. A row whose hymn is
+   in the lexicon gives the lexicon its title instead (above). The table has
+   168 rows: 57 index rows and 111 posts, 144 certain and 24 probable;
+3. the hymn's own title, where it is English: the title of an index row that
+   an English hymnal prints, or the title that an English-language witness
+   (the Anglican lists, LBW, LSB, TLHy and the other English Lutheran lists)
+   gives it;
+4. where an English-language witness names a hymn by the original it
+   translates (the Anglican lists' Latin hymns), the first line it prints,
+   in title case: Stretton's *Quicumque Christum quaeritis* is *Ye, Whoe'er
+   for Christ Are Seeking*;
+5. else the English title a source gives the hymn (the `common_english` of
+   its rows), as the English edition of Liliencron's concordance gives *O
+   Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
+   that a hymn of the lexicon without a title of its own takes.
+
+So 2,073 of the workbook's 4,312 hymns, and 9,210 of its 12,927
+prescriptions, have an English title: 191 hymns from the lexicon, 158 from
+the table (57 from the index, 101 from *Hymnoglypt*), 1,679 whose own title
+is English, and 45 by rules 4 and 5. Before, 334 had one. Most of the rest
+are the Polish, Hungarian, Czech, Finnish, Icelandic, Danish and Norwegian
+songs whose original the transcriptions do not record, or which translate
+nothing; a few are German hymns that neither the index nor *Hymnoglypt* has
+in English (*Weltlich Ehr und zeitlich Gut*).
+
+The English title does not change a hymn's identity. Guldberg's *O Haupt
+voll Blut und Wunden* stays a hymn of its own in Compare by day, apart from
+the *O Sacred Head, Now Wounded* of the other lists, though it shows the
+same English title. And one name can stand for more than one hymn: *Also hat Gott die
+Welt geliebt* is Gerhardt's hymn in the Elberfeld hymnal, a German hymn of
+1586 in the Finnish book of 2021 and an unnamed one in Fiedler's, so it has
+no English title.
 
 ## What this database does NOT do
 
