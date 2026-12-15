@@ -1131,9 +1131,14 @@ mint lator"); and "Kristus halál fogságaba", *Christ lag in Todesbanden*.
 its incipit. Five are 'probable', an incipit and one stanza agreeing: a
 second *Vom Himmel hoch* ("Menybül jövek most hozzátok"), *Da Jesus an dem
 Kreuze stund*, *Jesus Christus, unser Heiland, der den Tod überwand*, *Komm,
-Heiliger Geist, Herre Gott* and *Nun bitten wir den Heiligen Geist*. The
-others, Hungarian songs and psalm paraphrases, keep their Hungarian
-titles.
+Heiliger Geist, Herre Gott* and *Nun bitten wir den Heiligen Geist*. Two
+more are 'probable' because Bornemisza's postil of 1584 names the songs of
+their first lines, whose text his hymnal of 1582 gives (*Bornemisza's postil
+(1584)*, below): "Mi Atyank ki vagy mennyekben" (six days) is Luther's *Vater
+unser im Himmelreich*, and "Ur Jsten irgalmaz nékem" (four days), Psalm 51, is
+after Hegenwalt's *Erbarm dich mein, o Herre Gott*; the edition prints no
+stanzas of them. The others, Hungarian songs and psalm paraphrases, keep
+their Hungarian titles.
 
 **Appendix 8.A.** It is an old witness in another language than German,
 which the table does not count (`HUNGARIAN`, in `OTHER_LANGUAGES` of
@@ -1145,7 +1150,9 @@ raise *Vom Himmel hoch* above *Christum wir sollen loben schon* (22 of 36, to
 21). (Before Riga was counted, it would also have taken *Erstanden ist der
 heilige Christ* from Easter Day; Riga's Easter hymns have done so.) Counted
 with the Finnish, Slovak and Czech lists, it would also leave Trinity 9 with
-no hymn (9 of 37). `HUNGARIAN` also holds Bornemisza's postil of 1584
+no hymn (9 of 37), and drop *Allein zu dir, Herr Jesu Christ* on Trinity 3 and
+*Wohl dem, der in Gottes Furcht steht* on Trinity 7, where it sings *Erbarm
+dich mein* and *Vater unser*. `HUNGARIAN` also holds Bornemisza's postil of 1584
 (*Bornemisza's postil (1584)*, below), and `--stats` counts the two together.
 
 #### Bornemisza's postil (1584)
@@ -1290,8 +1297,9 @@ by the Gradual's title for it (`same_as`: 45 songs, 181 rows), so that the two
 Hungarian witnesses group in the workbook; four are 'probable', where one book
 gives fewer words than the other ("Boldog az illen ember") or a word differs
 ("álnokságában" for the postil's "csalárdságában"). The Gradual names the
-Lord's Prayer and Psalm 51 by the same first lines, but its edition prints no
-stanzas of them, so its rows keep their Hungarian titles. The rest, 100 of the
+Lord's Prayer and Psalm 51 by the same first lines; its edition prints no
+stanzas of them, and its rows of them are named as the postil's are
+('probable'). The rest, 100 of the
 293 rows of the day, are Hungarian songs and psalm paraphrases, which keep
 their own first lines; the 1582 hymnal gives their authors and psalms, noted
 in the rows. Its other psalm songs are made from the Latin psalter, not from
@@ -1311,15 +1319,15 @@ days: Invocavit, where it sings *Ein feste Burg*, would lose *Christe, der du
 bist Tag und Licht*; Lent 5 would have no hymn (5 of 21); and Trinity 5 would
 gain *Vater unser im Himmelreich* (9 of 28), level with *Vergebens ist all Müh
 und Kost*. Counted with the Eperjes Gradual, the two Hungarian books would
-change these days and Christmas Day, where *Vom Himmel hoch* would rise above
-*Christum wir sollen loben schon* (22 of 37, to 21). Counted with the Finnish,
-Slovak and Czech lists too, they would also leave Trinity 9 with no hymn (9 of
-38) and Palm Sunday without a hymn of its witnesses (*Christus, der uns selig
-macht*, 7 of 29), put Quinquagesima's *Durch Adams Fall* (6 of 25) under a
-quarter, shown as the editor's assignment, and drop *Allein zu dir, Herr Jesu
-Christ* on Trinity 3, where *Erbarm dich mein* would stand alone (16 of 36),
-and *Wohl dem, der in Gottes Furcht steht* on Trinity 7, where *Vater unser*
-would have 17 of 34.
+change six days: these three; Christmas Day, where *Vom Himmel hoch* would rise
+above *Christum wir sollen loben schon* (22 of 37, to 21); and Trinity 3 and
+Trinity 7, where both sing *Erbarm dich mein* and *Vater unser*, and *Allein
+zu dir, Herr Jesu Christ* (9 of 29) and *Wohl dem, der in Gottes Furcht steht*
+(10 of 31) would fall below the line. Counted with the Finnish, Slovak and
+Czech lists too, they would also leave Trinity 9 with no hymn (9 of 38) and
+Palm Sunday without a hymn of its witnesses (*Christus, der uns selig macht*,
+7 of 29), and put Quinquagesima's *Durch Adams Fall* (6 of 25) under a
+quarter, shown as the editor's assignment.
 
 #### The Augustana Service Book and Hymnal's Supplement (2022)
 

@@ -292,7 +292,8 @@ def main():
          'Advent to the 25th Sunday after Trinity, one witness, with the songs written out in its feast chapters (on Advent, '
          'Christmas season, Passiontide, Easter season, Ascension and Pentecost). Its rows give the incipits as the edition prints them, '
          'the editor\'s completions in square brackets, with the song\'s title and a literal English gloss; a hymn is named '
-         'by the lexicon where its original is certain or probable (Vom Himmel hoch, Ein feste Burg, Christ lag in Todesbanden), '
+         'by the lexicon where its original is certain or probable (Vom Himmel hoch, Ein feste Burg, Christ lag in Todesbanden; '
+         'Vater unser im Himmelreich and Erbarm dich mein, as Bornemisza\'s hymnal of 1582 gives the songs of their first lines), '
          'else by its Hungarian title. '
          'An old witness, which Appendix 8.A does not count, as it does not the Finnish, Slovak and Czech lists.', BODY),
         ('Bornemisza, Prédikációk (1584): the songs that Péter Bornemisza\'s Hungarian postil, "Prédikációk egész '

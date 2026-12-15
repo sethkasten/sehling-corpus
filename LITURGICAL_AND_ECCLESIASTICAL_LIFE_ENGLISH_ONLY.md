@@ -27884,20 +27884,20 @@ is the number of old witnesses that do give this hymn.
   change nothing they do not.
 
   The two Hungarian books, the Eperjes gradual and Bornemisza's postil of 1584, sing Hungarian
-  songs, only some of them the German or Latin hymns': on their Sundays and feasts *Ein feste Burg*
-  on Invocavit in both, *Vom Himmel hoch* (From Heaven Above to Earth I Come) at the Circumcision in the gradual, and in the postil, as
-  Bornemisza's hymnal of 1582 shows, Luther's *Vater unser im Himmelreich* (Our Father, Who from Heaven Above) on 24 days, *Christ lag in
-  Todesbanden* on Easter Monday, *Erbarm dich mein, o Herre Gott* on Septuagesima and Trinity 3,
+  songs, only some of them the German or Latin hymns'. On their Sundays and feasts both sing *Ein
+  feste Burg* on Invocavit and, as Bornemisza's hymnal of 1582 shows, Luther's *Vater unser im
+  Himmelreich* (Our Father, Who from Heaven Above; the postil on 24 days) and *Erbarm dich mein, o Herre Gott*; the gradual sings *Vom
+  Himmel hoch* (From Heaven Above to Earth I Come) at the Circumcision, and the postil *Christ lag in Todesbanden* on Easter Monday,
   *Conditor alme siderum*, *Veni sancte Spiritus* (Come, Holy Spirit), *Puer natus in Bethlehem* (A Boy Is Born in Bethlehem) and *Gloria laus et
-  honor*. They would change four days: Invocavit would lose *Christe, der du bist Tag und Licht*,
-  Lent 5 would have no hymn of its witnesses, Trinity 5 would gain *Vater unser im Himmelreich* (9 of
-  29), and on Christmas Day *Vom Himmel hoch* would rise above *Christum wir sollen loben schon* (From East to West, from Shore to Shore; 22
-  of 37, to 21). Counted with the Finnish, Slovak and Czech lists, they would also leave Trinity 9,
-  where *Dies sind die heilgen zehn Gebot* (These Are the Holy Ten Commands) and *Es wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) have nine witnesses
-  each, with no hymn (9 of 38), and Palm Sunday without a hymn of its witnesses (*Christus, der uns
-  selig macht*, 7 of 29), put Quinquagesima's *Durch Adams Fall* (All Mankind Fell in Adam's Fall; 6 of 25) under a quarter, shown as
-  the editor's assignment, and drop *Allein zu dir, Herr Jesu Christ* (In Thee Alone, O Christ, My Lord) on Trinity 3 and *Wohl dem, der
-  in Gottes Furcht steht* (Happy the Man Who Feareth God) on Trinity 7.
+  honor*. They would change six days: Invocavit would lose *Christe, der du bist Tag und Licht*; Lent
+  5 would have no hymn of its witnesses; Trinity 5 would gain *Vater unser im Himmelreich* (9 of 29);
+  Trinity 3 and Trinity 7, where both sing *Erbarm dich mein* (Have mercy on me, O Lord God) and *Vater unser* (Our Father), would lose *Allein zu
+  dir, Herr Jesu Christ* (In Thee Alone, O Christ, My Lord) and *Wohl dem, der in Gottes Furcht steht* (Happy the Man Who Feareth God); and on Christmas Day *Vom Himmel
+  hoch* would rise above *Christum wir sollen loben schon* (From East to West, from Shore to Shore; 22 of 37, to 21). Counted with the
+  Finnish, Slovak and Czech lists, they would also leave Trinity 9, where *Dies sind die heilgen zehn
+  Gebot* (These Are the Holy Ten Commands) and *Es wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) have nine witnesses each, with no hymn (9 of 38), and
+  Palm Sunday without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29), and put
+  Quinquagesima's *Durch Adams Fall* (All Mankind Fell in Adam's Fall; 6 of 25) under a quarter, shown as the editor's assignment.
 
   The two Danish books, Jesperssøn's gradual of 1573 (the parts of it that the workbook takes) and
   Guldberg's hymnal of 1778, would change three days. Pentecost would
@@ -27944,8 +27944,8 @@ is the number of old witnesses that do give this hymn.
   - The same hymns return on several Sundays:
     - *Wo Gott der Herr nicht bei uns hält* on Epiphany 4, Lent 5, Exaudi and Trinity 17 and
       23, with *Wär Gott nicht mit uns* (If God Had Not Been on Our Side) beside it on Trinity 23 and ahead of it on Epiphany 4;
-    - *Vater unser* (Our Father) and *Warum betrübst du dich* (Why art thou troubled, my heart) together on Lent 4 and Trinity 7 and 15;
-    - *Aus tiefer Not*, *Allein zu dir* (In Thee Alone, O Christ, My Lord) and *Erbarm dich mein* (Have mercy on me, O Lord God) among Trinity 3, 11, 19 and 22.
+    - *Vater unser* and *Warum betrübst du dich* (Why art thou troubled, my heart) together on Lent 4 and Trinity 7 and 15;
+    - *Aus tiefer Not*, *Allein zu dir* (In Thee Alone, O Christ, My Lord) and *Erbarm dich mein* among Trinity 3, 11, 19 and 22.
 
 <div style="page-break-before: always;"></div>
 

@@ -34959,20 +34959,20 @@ is the number of old witnesses that do give this hymn.
   change nothing they do not.
 
   The two Hungarian books, the Eperjes gradual and Bornemisza's postil of 1584, sing Hungarian
-  songs, only some of them the German or Latin hymns': on their Sundays and feasts *Ein feste Burg*
-  on Invocavit in both, *Vom Himmel hoch* at the Circumcision in the gradual, and in the postil, as
-  Bornemisza's hymnal of 1582 shows, Luther's *Vater unser im Himmelreich* on 24 days, *Christ lag in
-  Todesbanden* on Easter Monday, *Erbarm dich mein, o Herre Gott* on Septuagesima and Trinity 3,
+  songs, only some of them the German or Latin hymns'. On their Sundays and feasts both sing *Ein
+  feste Burg* on Invocavit and, as Bornemisza's hymnal of 1582 shows, Luther's *Vater unser im
+  Himmelreich* (the postil on 24 days) and *Erbarm dich mein, o Herre Gott*; the gradual sings *Vom
+  Himmel hoch* at the Circumcision, and the postil *Christ lag in Todesbanden* on Easter Monday,
   *Conditor alme siderum*, *Veni sancte Spiritus*, *Puer natus in Bethlehem* and *Gloria laus et
-  honor*. They would change four days: Invocavit would lose *Christe, der du bist Tag und Licht*,
-  Lent 5 would have no hymn of its witnesses, Trinity 5 would gain *Vater unser im Himmelreich* (9 of
-  29), and on Christmas Day *Vom Himmel hoch* would rise above *Christum wir sollen loben schon* (22
-  of 37, to 21). Counted with the Finnish, Slovak and Czech lists, they would also leave Trinity 9,
-  where *Dies sind die heilgen zehn Gebot* and *Es wolle Gott uns gnädig sein* have nine witnesses
-  each, with no hymn (9 of 38), and Palm Sunday without a hymn of its witnesses (*Christus, der uns
-  selig macht*, 7 of 29), put Quinquagesima's *Durch Adams Fall* (6 of 25) under a quarter, shown as
-  the editor's assignment, and drop *Allein zu dir, Herr Jesu Christ* on Trinity 3 and *Wohl dem, der
-  in Gottes Furcht steht* on Trinity 7.
+  honor*. They would change six days: Invocavit would lose *Christe, der du bist Tag und Licht*; Lent
+  5 would have no hymn of its witnesses; Trinity 5 would gain *Vater unser im Himmelreich* (9 of 29);
+  Trinity 3 and Trinity 7, where both sing *Erbarm dich mein* and *Vater unser*, would lose *Allein zu
+  dir, Herr Jesu Christ* and *Wohl dem, der in Gottes Furcht steht*; and on Christmas Day *Vom Himmel
+  hoch* would rise above *Christum wir sollen loben schon* (22 of 37, to 21). Counted with the
+  Finnish, Slovak and Czech lists, they would also leave Trinity 9, where *Dies sind die heilgen zehn
+  Gebot* and *Es wolle Gott uns gnädig sein* have nine witnesses each, with no hymn (9 of 38), and
+  Palm Sunday without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29), and put
+  Quinquagesima's *Durch Adams Fall* (6 of 25) under a quarter, shown as the editor's assignment.
 
   The two Danish books, Jesperssøn's gradual of 1573 (the parts of it that the workbook takes) and
   Guldberg's hymnal of 1778, would change three days. Pentecost would

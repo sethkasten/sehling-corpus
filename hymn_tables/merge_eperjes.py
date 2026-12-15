@@ -29,7 +29,10 @@ named by the lexicon where their stanzas, written out in the edition, are the or
 Vom Himmel hoch, A solis ortus cardine, Puer natus in Bethlehem, Christus der uns selig macht, Christ lag in
 Todesbanden; Ein feste Burg by its incipit) or where an incipit and a stanza agree ('probable': a second Vom
 Himmel hoch, Da Jesus an dem Kreuze stund, Jesus Christus unser Heiland, Komm Heiliger Geist Herre Gott, Nun
-bitten wir den Heiligen Geist). The others, Hungarian songs and psalm paraphrases, keep their own titles.
+bitten wir den Heiligen Geist), or as Bornemisza's postil of 1584 names the song of the same first line, whose
+text his hymnal of 1582 gives ('probable': Vater unser im Himmelreich, "Mi Atyank ki vagy mennyekben"; Erbarm
+dich mein, o Herre Gott, "Ur Jsten irgalmaz nékem"). The others, Hungarian songs and psalm paraphrases, keep
+their own titles.
 """
 import csv, os, sqlite3, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
