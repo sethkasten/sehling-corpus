@@ -59,6 +59,15 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   weeks after the Purification ('Purification to Septuagesima') on the season. Its generic entries ("und die
   andere Advends-Lieder", "Item: Vom Creutz", page ranges), the responsories and prefaces of the feasts and the
   Passions are not loaded. It is an old German witness, which Appendix 8.A counts.
+- Johann Christoph Olearius's "Evangelischer Lieder-Schatz" (Jena; the first volume, 1705, under the general title
+  of 1707; "Olearius (1707).pdf", the Augsburg copy that the Bayerische Staatsbibliothek digitized, whose PDF page
+  is the book's page + 23): for each Sunday and feast, the hymn on its Gospel that he heads the day's section with
+  and treats at length (author, worth, history, commentators, with a sermon outline, "Disposition"), the hymns the
+  first register marks with a star. The first volume runs from Advent to Quinquagesima, with the three days of
+  Christmas, New Year, Epiphany and the Purification: one hymn a day, 21 in all. The hymns his sections only mention
+  are not loaded. Olearius, deacon at Arnstadt, preached on these hymns (he expounded Nun danket alle Gott on the
+  Sunday after Christmas 1703, in place of the exordium): his list is a scheme like Carpzov's, an old German
+  witness, which Appendix 8.A counts.
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -211,6 +220,8 @@ LISTS = [
     ('The Lutheran Hymnary (1913)', 'TLHy_1913_Church_Year_Hymns.csv', 'its hymns for the church year', set()),
     ('Guldberg, Psalme-Bog (1778)', 'Guldberg_1778_Feast_Hymns.csv', 'its register of subjects', {"New Year's Eve"}),
     ('Vopelius, Neu Leipziger Gesangbuch (1682)', 'Vopelius_1682_Kirchen_Ordnung.csv', 'its Kirchen-Ordnung', set()),
+    ('Olearius, Evangelischer Lieder-Schatz (1705)', 'Olearius_1705_Lieder_Schatz.csv', 'its hymns on the Gospels',
+     set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
