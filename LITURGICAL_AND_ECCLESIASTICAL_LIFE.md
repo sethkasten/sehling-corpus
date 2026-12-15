@@ -1761,7 +1761,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   - the songs that Péter Bornemisza's Hungarian postil, *Prédikációk egész esztendő által minden
     vasárnapra rendeltetett evangéliomból* (Detrekő, 1584), names in the first sermon of each Sunday
     and feast, of which the workbook takes the day's own, not the Creed songs or the song before the
-    sermon; three of them are a German or Latin hymn in Hungarian;
+    sermon; some of them, as his hymnal of 1582 shows, Luther's and the Latin hymns' in Hungarian;
   - the chief hymns of the Supplement (2022) of the *Augustana Service Book and Hymnal*, the
     hymnal the Evangelical Lutheran Diocese of North America is preparing, one to each Sunday and
     feast of the one-year series and to some saints' days, as a review of it lists them, each
@@ -34958,17 +34958,21 @@ is the number of old witnesses that do give this hymn.
   each, no hymn would have a quarter of them. Counted with the Finnish and Slovak lists, it would
   change nothing they do not.
 
-  The two Hungarian books, the Eperjes gradual and Bornemisza's postil of 1584, whose songs are
-  Hungarian and few of them the German or Latin hymns' (on their Sundays and feasts *Ein feste
-  Burg* on Invocavit in both, *Vom Himmel hoch* at the Circumcision in the gradual, and *Puer natus
-  in Bethlehem* on the fourth day of Christmas and *Gloria laus et honor* on Palm Sunday in the
-  postil), would change three days: Invocavit would lose *Christe, der du bist Tag und Licht*,
-  Lent 5 would have no hymn of its witnesses, and on Christmas Day *Vom Himmel hoch* would rise
-  above *Christum wir sollen loben schon* (22 of 37, to 21). Counted with the Finnish, Slovak and
-  Czech lists, they would also leave Trinity 9, where *Dies sind die heilgen zehn Gebot* and *Es
-  wolle Gott uns gnädig sein* have nine witnesses each, with no hymn (9 of 38), Palm Sunday
-  without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29) and Quinquagesima's
-  *Durch Adams Fall* (6 of 25) under a quarter, shown as the editor's assignment.
+  The two Hungarian books, the Eperjes gradual and Bornemisza's postil of 1584, sing Hungarian
+  songs, only some of them the German or Latin hymns': on their Sundays and feasts *Ein feste Burg*
+  on Invocavit in both, *Vom Himmel hoch* at the Circumcision in the gradual, and in the postil, as
+  Bornemisza's hymnal of 1582 shows, Luther's *Vater unser im Himmelreich* on 24 days, *Christ lag in
+  Todesbanden* on Easter Monday, *Erbarm dich mein, o Herre Gott* on Septuagesima and Trinity 3,
+  *Conditor alme siderum*, *Veni sancte Spiritus*, *Puer natus in Bethlehem* and *Gloria laus et
+  honor*. They would change four days: Invocavit would lose *Christe, der du bist Tag und Licht*,
+  Lent 5 would have no hymn of its witnesses, Trinity 5 would gain *Vater unser im Himmelreich* (9 of
+  29), and on Christmas Day *Vom Himmel hoch* would rise above *Christum wir sollen loben schon* (22
+  of 37, to 21). Counted with the Finnish, Slovak and Czech lists, they would also leave Trinity 9,
+  where *Dies sind die heilgen zehn Gebot* and *Es wolle Gott uns gnädig sein* have nine witnesses
+  each, with no hymn (9 of 38), and Palm Sunday without a hymn of its witnesses (*Christus, der uns
+  selig macht*, 7 of 29), put Quinquagesima's *Durch Adams Fall* (6 of 25) under a quarter, shown as
+  the editor's assignment, and drop *Allein zu dir, Herr Jesu Christ* on Trinity 3 and *Wohl dem, der
+  in Gottes Furcht steht* on Trinity 7.
 
   The two Danish books, Jesperssøn's gradual of 1573 (the parts of it that the workbook takes) and
   Guldberg's hymnal of 1778, would change three days. Pentecost would
@@ -34994,11 +34998,10 @@ is the number of old witnesses that do give this hymn.
   the last Sundays (7 of 30); Quinquagesima's *Durch Adams Fall* (5 of 22) would be under a quarter,
   shown as the editor's assignment; and on Lent 5 no hymn would have a quarter of the witnesses (5 of
   24). Counted with the Finnish, Slovak, Czech, Hungarian and Danish lists, they would also drop *Ihr
-  lieben Christen, freut euch nun* on Advent 2, *Allein zu dir, Herr Jesu Christ* on Epiphany 3 and
-  Trinity 3, *Vergebens ist all Müh und Kost* on Trinity 5, *Nun freut euch, lieben Christen gmein* on
-  Trinity 18 and *Wie schön leuchtet der Morgenstern* on Trinity 20, leave Laetare without a hymn of
-  its witnesses (*Vater unser im Himmelreich*, 9 of 37) and leave *Victimae paschali laudes* alone on
-  Quasimodogeniti (4 of 16).
+  lieben Christen, freut euch nun* on Advent 2, *Allein zu dir, Herr Jesu Christ* on Epiphany 3,
+  *Vater unser im Himmelreich* and *Vergebens ist all Müh und Kost* on Trinity 5, *Nun freut euch, lieben
+  Christen gmein* on Trinity 18 and *Wie schön leuchtet der Morgenstern* on Trinity 20, and leave
+  *Victimae paschali laudes* alone on Quasimodogeniti (4 of 16).
 - **What the table shows.**
   - The core of the old *de tempore* scheme is very stable. On 29 of the 68 days whose hymn the
     witnesses choose, one hymn has at least two thirds of the day's witnesses. Examples:

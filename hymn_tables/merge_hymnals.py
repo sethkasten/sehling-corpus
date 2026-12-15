@@ -159,19 +159,26 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   pages, here "PDF p." by its number in that series): the sermons on the Gospels of the Sundays and feasts, Advent
   to the 27th Sunday after Trinity. The first sermon of a day has a section "Ezkorra való éneklésről" (of the
   singing for this time), which names its songs by their first words: "Ének" (the song), "Más" (another), "Avagy"
-  (or), "Utól" (after) and the like, the part of each row, or a list without labels. Loaded: every song these sections name, on 70 days (Easter Tuesday's and Pentecost Tuesday's
-  sermons only refer to the songs above). The kind of each row: 'day', the day's songs; 'Creed', the Creed songs
+  (or), "Utól" (after) and the like, the part of each row, or a list without labels. Loaded: every song these
+  sections name, on 70 days (Easter Tuesday's and Pentecost Tuesday's sermons only refer to the songs above). The kind of each row: 'day', the day's songs; 'Creed', the Creed songs
   ("Hiszünk mind egy Istenben", "Mi hiszünk az egy Istenben", "Az keresztyénségben igaz vallás"); 'sermon', the
   song before the sermon ("Jer, mi kérjük a Szentlelket"); and 'register', the register of songs for four kinds of
   trouble that the section of Epiphany 4 is, its song for the day being the "Mostani ének" before the Gospel. The
   workbook, and Appendix 8.A, take only the rows of kind 'day'. Each row has the first words as the book gives
-  them, in modern spelling, completed where Bornemisza's hymnal of 1582 ("Énekek három rendben", Detrekő; its
-  register, from F to S only in this copy, gives the leaf, hymnal_1582) or the Eperjes Gradual completes them; a
-  literal English gloss; and the leaf, counted from the first sermon's, since the printed foliation has slips. A
-  Hungarian song that the Eperjes Gradual names too is named by the Gradual's title for it (same_as), so that the
-  two Hungarian witnesses group; a song is named by the lexicon where its first line is the original's, word for
-  word (Ein feste Burg, Puer natus in Bethlehem, Gloria laus et honor, Wir glauben all, Mitten wir im Leben sind);
-  the others keep their own first lines. An old witness in Hungarian, which Appendix 8.A does not count.
+  them, in modern spelling, completed where Bornemisza's hymnal of 1582 ("Énekek három rendben", Detrekő; "Hymnal
+  Index/Hymnal PDFs for hotd/Bornemisza (1582)/", 704 page images) or the Eperjes Gradual completes them; a literal
+  English gloss; and the leaf, counted from the first sermon's, since the printed foliation has slips. Each song
+  was looked up in the 1582 hymnal: hymnal_1582 gives the page of its scan where the song begins and the leaf its
+  register gives (the register, from F to S only in this copy), and the note what its heading says (author, tune,
+  psalm). A song is named by the lexicon where the hymnal's text of it is the German or Latin hymn's, stanza by
+  stanza, 'certain' (Christ lag in Todesbanden, Ein feste Burg, Wir glauben all, Nun bitten wir, Aus tiefer Not,
+  Puer natus in Bethlehem), or 'probable' where the postil's first words could mean more than one of the
+  hymnal's songs or the song follows its original freely (Vater unser im Himmelreich, Ach Gott vom Himmel,
+  Erbarm dich mein, Conditor alme siderum, Veni sancte Spiritus; and by their first lines Gloria laus et honor
+  and Mitten wir im Leben sind); else by the Hymn Index's row for a Latin original (Iam lucis orto sidere), or by
+  that original (Christus surrexit, mala nostra texit; Quicunque vult); else, where the Eperjes Gradual names the
+  song too, by the Gradual's title for it (same_as), so that the two Hungarian witnesses group; the others keep
+  their own first lines. An old witness in Hungarian, which Appendix 8.A does not count.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it

@@ -302,9 +302,11 @@ def main():
          'has besides the Creed songs, the song before the sermon ("Jer, mi kérjük a Szentlelket") and the register of '
          'songs for four kinds of trouble that the section of Epiphany 4 is. Its rows give the first words in modern '
          'spelling, completed from Bornemisza\'s hymnal of 1582 or the Eperjes Gradual, with a literal English gloss; a '
-         'song the Eperjes Gradual has is named by the Gradual\'s title, so that the two group, else by the lexicon where '
-         'its first line is the original\'s (Ein feste Burg, Puer natus in Bethlehem, Gloria laus et honor), else by its own '
-         'first line. An old witness, which Appendix 8.A does not count, as it does not the Eperjes Gradual.', BODY),
+         'song is named by the German or Latin hymn where the hymnal\'s text of it shows that it is one (Vater unser im '
+         'Himmelreich, Christ lag in Todesbanden, Erbarm dich mein, Conditor alme siderum, Veni sancte Spiritus, Ein feste '
+         'Burg, Puer natus, Iam lucis orto sidere, Christus surrexit), else, where the Eperjes Gradual has the song, by '
+         'the Gradual\'s title, so that the two group, else by its own first line. An old witness, which Appendix 8.A does '
+         'not count, as it does not the Eperjes Gradual.', BODY),
         ('Augustana Service Book and Hymnal, Supplement (2022): the chief hymns of the Supplement of the hymnal of the '
          'Evangelical Lutheran Diocese of North America (ELDoNA), one witness, as a review of it lists them (A Fort Made of '
          'Books, Tacky Hymns 103, 2023): one hymn for each Sunday and feast of the one-year series, and for some saints\' '
