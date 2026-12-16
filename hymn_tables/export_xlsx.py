@@ -358,6 +358,13 @@ def main():
          'its lists for Christmastide, Lent and the weeks after the Purification on the season. Each hymn is named by the '
          'lexicon, else by the Lutheran Hymn Index\'s row, else by another old list\'s spelling of it, else by its own first '
          'line. An old German witness, which Appendix 8.A counts.', BODY),
+        ('Olearius, Evangelischer Lieder-Schatz (1705-07): the hymn on the Gospel of each Sunday and feast that Johann '
+         'Christoph Olearius, deacon at Arnstadt, heads each section of his book (Jena, four volumes, 1705-07) with and '
+         'treats at length, with a sermon outline, one to a day, one witness: Advent to the 27th Sunday after Trinity, with '
+         'the second and third days of Christmas, Easter and Pentecost, New Year, Epiphany, the feasts of Mary, St John the '
+         'Baptist, St Michael and the apostles, 75 hymns, by first line, volume and the page of the book. Each is named by '
+         'the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling of it, else by its own first '
+         'line. An old German witness, a scheme like Carpzov\'s, which Appendix 8.A counts.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

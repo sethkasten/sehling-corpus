@@ -59,6 +59,22 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   weeks after the Purification ('Purification to Septuagesima') on the season. Its generic entries ("und die
   andere Advends-Lieder", "Item: Vom Creutz", page ranges), the responsories and prefaces of the feasts and the
   Passions are not loaded. It is an old German witness, which Appendix 8.A counts.
+- Johann Christoph Olearius's "Evangelischer Lieder-Schatz" (Jena: Bielcke, four volumes, 1705-07, the general title
+  of 1707; the Augsburg copy that the Bayerische Staatsbibliothek digitized: "Olearius (1707).pdf", the first volume,
+  and "Olearius 2.pdf" to "Olearius 4.pdf"; volume gives the volume): for each Sunday and feast, the hymn on its Gospel
+  that he heads the day's section with and treats at length (author, worth, history, commentators, with a sermon
+  outline, "Disposition"). The first volume runs from Advent to Quinquagesima, with the three days of Christmas, New
+  Year, Epiphany and the Purification; the second from Invocavit to Trinity Sunday, with the Annunciation, Holy Week
+  and the second and third days of Easter and Pentecost; the third from the first Sunday after Trinity to the 13th,
+  with St John the Baptist and the Visitation; the fourth from the 14th to the 27th, with St Michael and the apostles'
+  days ("Festo Apostolico", 'Common of Apostles'): one hymn a day, 75 in all. The hymns were read from the headings, and
+  checked against the first volume's register and the lists of hymns at the head of the second and third ("Ordentliches
+  Verzeichniß derer hierinn abgehandelten Gesänge"); where a heading misprints its day (Rogate's "Dom. Exaudi.", the
+  16th Sunday's "Dom. XI."), the list or the order of the sections gives it, and the note says so. The book's page is
+  printed, the PDF page the file's (in the second volume the printed numbering gets ahead of the scan, by one page
+  after Easter Day and by two before Trinity Sunday). The hymns his sections only mention are not loaded. Olearius, deacon at Arnstadt, preached on
+  these hymns (he expounded Nun danket alle Gott on the Sunday after Christmas 1703, in place of the exordium): his
+  list is a scheme like Carpzov's, an old German witness, which Appendix 8.A counts.
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -211,6 +227,8 @@ LISTS = [
     ('The Lutheran Hymnary (1913)', 'TLHy_1913_Church_Year_Hymns.csv', 'its hymns for the church year', set()),
     ('Guldberg, Psalme-Bog (1778)', 'Guldberg_1778_Feast_Hymns.csv', 'its register of subjects', {"New Year's Eve"}),
     ('Vopelius, Neu Leipziger Gesangbuch (1682)', 'Vopelius_1682_Kirchen_Ordnung.csv', 'its Kirchen-Ordnung', set()),
+    ('Olearius, Evangelischer Lieder-Schatz (1705-07)', 'Olearius_1705-07_Lieder_Schatz.csv', 'its hymns on the Gospels',
+     set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -244,6 +262,7 @@ def source(witness, via, e):
     series = f'series {e["series"]}, ' if e.get('series') else ''
     series += f'{e["reading"]}, ' if e.get('reading') else ''
     series += f'{e["part"]}, ' if e.get('part') else ''      # the part of the Mass (Jesperssøn's, the Graduale's)
+    series += f'vol. {e["volume"]}, ' if e.get('volume') else ''    # a book in volumes, each its own file (Olearius's)
     if e.get('sehling'):                     # a part its scan lacks, as Sehling prints it (Riga's order of 1530)
         return f'{witness} (via {via}; item {e["seq"]}, {series}Sehling {e["sehling"]})'
     if e['pdf_page']:

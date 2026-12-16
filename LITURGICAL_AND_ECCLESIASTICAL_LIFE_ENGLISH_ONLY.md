@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 13,321 prescriptions from 106 witnesses, in two layers that must be kept apart.
+The database holds 13,396 prescriptions from 107 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,7 +1717,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 12,089 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 12,569 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1728,6 +1728,8 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost) at Pentecost;
   - the *Kirchen-Ordnung* (church order) of Gottfried Vopelius's *Neu Leipziger Gesangbuch* (Leipzig, 1682), the
     hymns of the Leipzig churches for each Sunday and feast, Advent to the 27th Sunday after Trinity;
+  - Johann Christoph Olearius's *Evangelischer Lieder-Schatz* (Jena, 1705–07), the hymn on the Gospel of
+    each Sunday and feast of the year that he treats and preached on;
   - Selnecker's own account of the scheme he kept;
   - four lists that Jason Thompson transcribes in his dissertation (*A Handbook for
     Reconstructing 16th Century Lutheran Masses*, Indiana University, 2013): Antwerp 1567,
@@ -1862,7 +1864,7 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,075 of its 4,312 hymns have one; most of the rest are songs in other languages whose
+it. 2,076 of its 4,314 hymns have one; most of the rest are songs in other languages whose
 original is not known (`HYMN_GUIDE.md`).
 
 **Assignments.** On three days where no hymn has three old witnesses, the editor of the database
@@ -27488,13 +27490,13 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 106 witnesses in [`hymns.db`](#repo-hymns), 38 are counted as old.
+Of the 107 witnesses in [`hymns.db`](#repo-hymns), 39 are counted as old.
 
 | Group | Witnesses |
 |---|---|
 | Sehling church orders (12) | Naumburg 1537/38; Heilbronn 1543; Nördlingen 1544/1555; Anhalt 1551; Pirna 1555–1569; Pfalz-Zweibrücken 1565; Pomerania, *Agenda*, 1569; Weissenfels 1578; Nördlingen 1579; Mansfeld 1580; Hof 1592; Hohenlohe 1596 |
 | Hymnals collated in Liliencron's *de tempore* (of the season) concordance (15) | Spangenberg 1545; Keuchenthal 1573; Selnecker; Gesius 1601; Leipzig *Geistliche Lieder* 1605; Stiphelius 1607; Augsburg 1619; Liegnitz 1625–30; Helmstedt 1626; Schein 1627; Erhardi, Frankfurt 1659; Schleswig-Holstein 1665; Darmstadt 1687; Goslar 1687; Leipzig *Kirchenandachten* 1694 |
-| Other single orders and schemes (6) | Ludecus, *Ordo cantionum Germanicarum*, 1589; Riga, church order, 1592 (the hymns its Mass names after the Alleluia, from the order of 1530 that it reprints, and the songs of its hymnal for Christmas, Easter and the Ascension); Vopelius, *Neu Leipziger Gesangbuch*, 1682 (its *Kirchen-Ordnung* of the hymns for the Sundays and feasts); Carpzov (the hymns on which he preached); the *de tempore* plan of c. 1700 printed by Graff; Bach's Leipzig usage (the chorales of his Sunday and festival cantatas) |
+| Other single orders and schemes (7) | Ludecus, *Ordo cantionum Germanicarum*, 1589; Riga, church order, 1592 (the hymns its Mass names after the Alleluia, from the order of 1530 that it reprints, and the songs of its hymnal for Christmas, Easter and the Ascension); Vopelius, *Neu Leipziger Gesangbuch*, 1682 (its *Kirchen-Ordnung* of the hymns for the Sundays and feasts); Carpzov (the hymns on which he preached); Olearius, *Evangelischer Lieder-Schatz*, 1705–07 (the hymn on the Gospel that heads each day's section, Advent to the last Sunday after Trinity, with the feasts); the *de tempore* plan of c. 1700 printed by Graff; Bach's Leipzig usage (the chorales of his Sunday and festival cantatas) |
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
@@ -27683,139 +27685,139 @@ Some of the old witnesses add nothing, or little, to the table, for these reason
 
 | Sunday or feast | Original title | Literal English | Common English title | Witnesses |
 |---|---|---|---|---|
-| **Advent 1** | *Nun komm, der Heiden Heiland* (Savior of the Nations, Come) | Now come, Savior of the heathen | Savior of the Nations, Come | 22 of 29 |
-| **Advent 2** | *Gott hat das Evangelium* (God Gave the Gospel That We May) | God has given the gospel | God Gave the Gospel That We May † | 12 of 24 |
-|  | *Es ist gewisslich an der Zeit* (The Day Is Surely Drawing Near) | It is surely time | The Day Is Surely Drawing Near | 9 of 24 |
-|  | *Ihr lieben Christen, freut euch nun* (Rejoice, Rejoice Ye Christians Dear) | Ye dear Christians, rejoice now | Rejoice, Rejoice Ye Christians Dear | 8 of 24 |
-| **Advent 3** | *Herr Christ, der einig Gotts Sohn* (The Only Son from Heaven) | Lord Christ, the only Son of God | The Only Son from Heaven | 12 of 24 |
-|  | *Nun komm, der Heiden Heiland* | Now come, Savior of the heathen | Savior of the Nations, Come | 11 of 24 |
-| **Advent 4** | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 12 of 21 |
-| **Christmas Day** | *Gelobet seist du, Jesu Christ* (We Praise You, Jesus, at Your Birth) | Praised be thou, Jesus Christ | We Praise You, Jesus, at Your Birth | 30 of 35 |
-|  | *Christum wir sollen loben schon* (From East to West, from Shore to Shore) | Christ we should indeed praise | From East to West, from Shore to Shore | 21 of 35 |
-|  | *Vom Himmel hoch da komm ich her* (From Heaven Above to Earth I Come) | From heaven high I come here | From Heaven Above to Earth I Come | 21 of 35 |
-|  | *Der Tag, der ist so freudenreich* (Now Hail the Day So Rich in Cheer) | The day that is so full of joy | Now Hail the Day So Rich in Cheer | 20 of 35 |
-|  | *Vom Himmel kam der Engel Schar* (To Shepherds as They Watched by Night) | From heaven came the host of angels | To Shepherds as They Watched by Night | 19 of 35 |
-| **Sunday after Christmas** | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 4 of 10 |
-|  | *Hilf Gott, wie geht das immer zu* (Help God, how does this ever go on) | Help God, how does this ever go on | Oh, Help Us, God! Why Must It Be † | 4 of 10 |
-|  | *Wo Gott der Herr nicht bei uns hält* (If God Were Not upon Our Side) | If God the Lord does not stand by us | If God Were Not upon Our Side | 3 of 10 |
-| **New Year (Circumcision)** | *Helft mir Gotts Güte preisen* (To God the Anthem Raising) | Help me praise God's goodness | To God the Anthem Raising | 11 of 17 |
-|  | *Das alte Jahr vergangen ist* (The Old Year Now Hath Passed Away) | The old year has passed | The Old Year Now Hath Passed Away | 8 of 17 |
-| **Sunday after New Year** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 3 of 3 |
-| **Epiphany** | *Was fürchtst du, Feind Herodes, sehr* (Why, Herod, Unrelenting Foe) | Why dost thou fear so, foe Herod | Why, Herod, Unrelenting Foe | 20 of 26 |
-| **Epiphany 1** | *Dies sind die heilgen zehn Gebot* (These Are the Holy Ten Commands) | These are the holy ten commandments | These Are the Holy Ten Commands | 15 of 20 |
-|  | *Mensch, willst du leben seliglich* (Wilt Thou, O Man, Live Happily) | Man, wouldst thou live blessedly | Wilt Thou, O Man, Live Happily | 9 of 20 |
-| **Epiphany 2** | *Wohl dem, der in Gottes Furcht steht* (Happy the Man Who Feareth God) | Blessed is he who stands in the fear of God | Happy the Man Who Feareth God | 14 of 19 |
-| **Epiphany 3** | *Ich ruf zu dir, Herr Jesu Christ* (Lord, Hear the Voice of My Complaint) | I call to thee, Lord Jesus Christ | Lord, Hear the Voice of My Complaint | 9 of 20 |
-|  | *Allein zu dir, Herr Jesu Christ* (In Thee Alone, O Christ, My Lord) | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 6 of 20 |
-| **Epiphany 4** | *Wär Gott nicht mit uns diese Zeit* (If God Had Not Been on Our Side) | Were God not with us at this time | If God Had Not Been on Our Side | 15 of 21 |
-|  | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 11 of 21 |
-| **Epiphany 5** | *Ach Gott, vom Himmel sieh darein* (O Lord, Look Down from Heaven, Behold) | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 13 of 20 |
-| **Epiphany 6** | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 8 of 12 |
-|  | *Es wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) | May God be gracious to us | May God Bestow on Us His Grace | 5 of 12 |
-| **Septuagesima** | *Es ist das Heil uns kommen her* (Salvation unto Us Has Come) | Salvation has come to us | Salvation unto Us Has Come | 16 of 30 |
-| **Sexagesima** | *Ach Gott, vom Himmel sieh darein* | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 9 of 27 |
-|  | *Es spricht der Unweisen Mund wohl* (The Mouth of Fools Doth God Confess) | The mouth of the unwise says indeed | The Mouth of Fools Doth God Confess | 9 of 27 |
-| **Quinquagesima (Estomihi)** | *Durch Adams Fall ist ganz verderbt* (All Mankind Fell in Adam's Fall) | Through Adam's fall all is wholly corrupted | All Mankind Fell in Adam's Fall | 5 of 18 |
-| **Lent 1 (Invocavit)** | *Ein feste Burg ist unser Gott* (A Mighty Fortress Is Our God) | A firm fortress is our God | A Mighty Fortress Is Our God | 18 of 28 |
-|  | *Gott der Vater wohn uns bei* (Triune God, Be Thou Our Stay) | God the Father, dwell with us | Triune God, Be Thou Our Stay | 15 of 28 |
-|  | *Christe, der du bist Tag und Licht* (Christ, Everlasting Source of Light) | Christ, thou who art day and light | Christ, Everlasting Source of Light | 11 of 28 |
-| **Lent 2 (Reminiscere)** | *Ich ruf zu dir, Herr Jesu Christ* | I call to thee, Lord Jesus Christ | Lord, Hear the Voice of My Complaint | 13 of 25 |
-|  | *Gott der Vater wohn uns bei* | God the Father, dwell with us | Triune God, Be Thou Our Stay | 10 of 25 |
-|  | *Ein feste Burg ist unser Gott* | A firm fortress is our God | A Mighty Fortress Is Our God | 9 of 25 |
-| **Lent 3 (Oculi)** | *Ein feste Burg ist unser Gott* | A firm fortress is our God | A Mighty Fortress Is Our God | 17 of 26 |
+| **Advent 1** | *Nun komm, der Heiden Heiland* (Savior of the Nations, Come) | Now come, Savior of the heathen | Savior of the Nations, Come | 23 of 30 |
+| **Advent 2** | *Gott hat das Evangelium* (God Gave the Gospel That We May) | God has given the gospel | God Gave the Gospel That We May † | 13 of 25 |
+|  | *Es ist gewisslich an der Zeit* (The Day Is Surely Drawing Near) | It is surely time | The Day Is Surely Drawing Near | 9 of 25 |
+|  | *Ihr lieben Christen, freut euch nun* (Rejoice, Rejoice Ye Christians Dear) | Ye dear Christians, rejoice now | Rejoice, Rejoice Ye Christians Dear | 8 of 25 |
+| **Advent 3** | *Herr Christ, der einig Gotts Sohn* (The Only Son from Heaven) | Lord Christ, the only Son of God | The Only Son from Heaven | 12 of 25 |
+|  | *Nun komm, der Heiden Heiland* | Now come, Savior of the heathen | Savior of the Nations, Come | 11 of 25 |
+| **Advent 4** | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 12 of 22 |
+| **Christmas Day** | *Gelobet seist du, Jesu Christ* (We Praise You, Jesus, at Your Birth) | Praised be thou, Jesus Christ | We Praise You, Jesus, at Your Birth | 31 of 36 |
+|  | *Christum wir sollen loben schon* (From East to West, from Shore to Shore) | Christ we should indeed praise | From East to West, from Shore to Shore | 21 of 36 |
+|  | *Vom Himmel hoch da komm ich her* (From Heaven Above to Earth I Come) | From heaven high I come here | From Heaven Above to Earth I Come | 21 of 36 |
+|  | *Der Tag, der ist so freudenreich* (Now Hail the Day So Rich in Cheer) | The day that is so full of joy | Now Hail the Day So Rich in Cheer | 20 of 36 |
+|  | *Vom Himmel kam der Engel Schar* (To Shepherds as They Watched by Night) | From heaven came the host of angels | To Shepherds as They Watched by Night | 19 of 36 |
+| **Sunday after Christmas** | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 4 of 11 |
+|  | *Hilf Gott, wie geht das immer zu* (Help God, how does this ever go on) | Help God, how does this ever go on | Oh, Help Us, God! Why Must It Be † | 4 of 11 |
+|  | *Wo Gott der Herr nicht bei uns hält* (If God Were Not upon Our Side) | If God the Lord does not stand by us | If God Were Not upon Our Side | 3 of 11 |
+| **New Year (Circumcision)** | *Helft mir Gotts Güte preisen* (To God the Anthem Raising) | Help me praise God's goodness | To God the Anthem Raising | 12 of 18 |
+|  | *Das alte Jahr vergangen ist* (The Old Year Now Hath Passed Away) | The old year has passed | The Old Year Now Hath Passed Away | 8 of 18 |
+| **Sunday after New Year** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 3 of 4 |
+| **Epiphany** | *Was fürchtst du, Feind Herodes, sehr* (Why, Herod, Unrelenting Foe) | Why dost thou fear so, foe Herod | Why, Herod, Unrelenting Foe | 20 of 27 |
+| **Epiphany 1** | *Dies sind die heilgen zehn Gebot* (These Are the Holy Ten Commands) | These are the holy ten commandments | These Are the Holy Ten Commands | 15 of 21 |
+|  | *Mensch, willst du leben seliglich* (Wilt Thou, O Man, Live Happily) | Man, wouldst thou live blessedly | Wilt Thou, O Man, Live Happily | 9 of 21 |
+| **Epiphany 2** | *Wohl dem, der in Gottes Furcht steht* (Happy the Man Who Feareth God) | Blessed is he who stands in the fear of God | Happy the Man Who Feareth God | 14 of 20 |
+| **Epiphany 3** | *Ich ruf zu dir, Herr Jesu Christ* (Lord, Hear the Voice of My Complaint) | I call to thee, Lord Jesus Christ | Lord, Hear the Voice of My Complaint | 10 of 21 |
+|  | *Allein zu dir, Herr Jesu Christ* (In Thee Alone, O Christ, My Lord) | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 6 of 21 |
+| **Epiphany 4** | *Wär Gott nicht mit uns diese Zeit* (If God Had Not Been on Our Side) | Were God not with us at this time | If God Had Not Been on Our Side | 15 of 22 |
+|  | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 11 of 22 |
+| **Epiphany 5** | *Ach Gott, vom Himmel sieh darein* (O Lord, Look Down from Heaven, Behold) | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 14 of 21 |
+| **Epiphany 6** | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 8 of 13 |
+|  | *Es wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) | May God be gracious to us | May God Bestow on Us His Grace | 6 of 13 |
+| **Septuagesima** | *Es ist das Heil uns kommen her* (Salvation unto Us Has Come) | Salvation has come to us | Salvation unto Us Has Come | 16 of 31 |
+| **Sexagesima** | *Ach Gott, vom Himmel sieh darein* | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 9 of 28 |
+|  | *Es spricht der Unweisen Mund wohl* (The Mouth of Fools Doth God Confess) | The mouth of the unwise says indeed | The Mouth of Fools Doth God Confess | 9 of 28 |
+| **Quinquagesima (Estomihi)** | *Durch Adams Fall ist ganz verderbt* (All Mankind Fell in Adam's Fall) | Through Adam's fall all is wholly corrupted | All Mankind Fell in Adam's Fall | 5 of 19 |
+| **Lent 1 (Invocavit)** | *Ein feste Burg ist unser Gott* (A Mighty Fortress Is Our God) | A firm fortress is our God | A Mighty Fortress Is Our God | 18 of 29 |
+|  | *Gott der Vater wohn uns bei* (Triune God, Be Thou Our Stay) | God the Father, dwell with us | Triune God, Be Thou Our Stay | 15 of 29 |
+|  | *Christe, der du bist Tag und Licht* (Christ, Everlasting Source of Light) | Christ, thou who art day and light | Christ, Everlasting Source of Light | 12 of 29 |
+| **Lent 2 (Reminiscere)** | *Ich ruf zu dir, Herr Jesu Christ* | I call to thee, Lord Jesus Christ | Lord, Hear the Voice of My Complaint | 13 of 26 |
 |  | *Gott der Vater wohn uns bei* | God the Father, dwell with us | Triune God, Be Thou Our Stay | 11 of 26 |
-| **Lent 4 (Laetare)** | *Vater unser im Himmelreich* (Our Father, Who from Heaven Above) | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 9 of 25 |
-|  | *Warum betrübst du dich, mein Herz* (Why art thou troubled, my heart) | Why art thou troubled, my heart | Why Art Thou Thus Cast Down, My Heart | 7 of 25 |
-| **Lent 5 (Judica)** | *Christus, der uns selig macht* (Christ, who makes us blessed) | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 5 of 20 |
-|  | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 5 of 20 |
-| **Palm Sunday** | *Christus, der uns selig macht* | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 7 of 22 |
-| **Maundy Thursday** | *Jesus Christus, unser Heiland* (Jesus Christ, Our Blessed Savior) | Jesus Christ, our Savior | Jesus Christ, Our Blessed Savior | 5 of 7 |
-| **Good Friday** | *Da Jesus an dem Kreuze stund* (Our Blessed Savior Seven Times Spoke) | When Jesus on the cross stood | Our Blessed Savior Seven Times Spoke | 13 of 15 |
-| **Easter Day** | *Christ lag in Todesbanden* (Christ Jesus Lay in Death's Strong Bands) | Christ lay in death's bonds | Christ Jesus Lay in Death's Strong Bands | 26 of 33 |
-|  | *Christ ist erstanden* (Christ Is Arisen) | Christ is risen | Christ Is Arisen | 23 of 33 |
-|  | *Jesus Christus, unser Heiland, der den Tod überwand* (Jesus Christ, Who Came, Us to Save) | Jesus Christ, our Saviour, who overcame death | Jesus Christ, Who Came, Us to Save † | 21 of 33 |
-| **Easter Monday** | *Ach bleib bei uns, Herr Jesu Christ* (Lord Jesus Christ, with Us Abide) | Abide with us, Lord Jesus Christ | Lord Jesus Christ, with Us Abide | 1 of 2 ‡ |
-|  | *Christ ist erstanden* | Christ is risen | Christ Is Arisen | 1 of 2 ‡ |
-| **Easter 1 (Quasimodogeniti)** | *Christ lag in Todesbanden* | Christ lay in death's bonds | Christ Jesus Lay in Death's Strong Bands | 3 of 8 |
-| **Easter 2 (Misericordias Domini)** | *Der Herr ist mein getreuer Hirt* (The Lord is my faithful shepherd) | The Lord is my faithful shepherd | The Lord’s My Shepherd, Faithful, True | 13 of 18 |
-| **Easter 3 (Jubilate)** | *Kommt her zu mir, spricht Gottes Sohn* (Come Hither, Saith the Son of God) | Come here to me, says God's Son | Come Hither, Saith the Son of God † | 11 of 17 |
-|  | *Mag ich Unglück nicht widerstahn* (If I cannot withstand misfortune) | If I cannot withstand misfortune | May I My Fate No More Withstand † | 8 of 17 |
-| **Easter 4 (Cantate)** | *Nun freut euch, lieben Christen gmein* (Dear Christians, One and All, Rejoice) | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 12 of 17 |
-| **Easter 5 (Rogate)** | *Vater unser im Himmelreich* | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 20 of 21 |
-| **Ascension** | *Christ fuhr gen Himmel* (Christ Rose to Heaven) | Christ went up to heaven | Christ Rose to Heaven † | 22 of 31 |
-|  | *Nun freut euch, lieben Christen gmein* | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 16 of 31 |
-| **Sunday after Ascension (Exaudi)** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 14 of 18 |
-| **Pentecost** | *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 27 of 31 |
-|  | *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray) | Now we pray to the Holy Spirit | To God the Holy Spirit Let Us Pray | 27 of 31 |
-|  | *Komm, Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost) | Come, God Creator, Holy Spirit | Come, God, Creator, Holy Ghost | 17 of 31 |
-| **Pentecost Monday** | *Komm, Heiliger Geist, Herre Gott* | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 2 of 3 ‡ |
-| **Trinity Sunday** | *Gott der Vater wohn uns bei* | God the Father, dwell with us | Triune God, Be Thou Our Stay | 26 of 29 |
-| **Trinity 1** | *Es war einmal ein reicher Mann* (There was once a rich man) | There was once a rich man | There Was a Rich and Wealthy Man † | 12 of 27 |
-|  | *Kommt her zu mir, spricht Gottes Sohn* | Come here to me, says God's Son | Come Hither, Saith the Son of God † | 8 of 27 |
-| **Trinity 2** | *Es spricht der Unweisen Mund wohl* | The mouth of the unwise says indeed | The Mouth of Fools Doth God Confess | 16 of 30 |
-|  | *Ach Gott, vom Himmel sieh darein* | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 15 of 30 |
-| **Trinity 3** | *Erbarm dich mein, o Herre Gott* (Have mercy on me, O Lord God) | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 14 of 27 |
-|  | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 9 of 27 |
-| **Trinity 4** | *Dies sind die heilgen zehn Gebot* | These are the holy ten commandments | These Are the Holy Ten Commands | 17 of 29 |
-|  | *Mensch, willst du leben seliglich* | Man, wouldst thou live blessedly | Wilt Thou, O Man, Live Happily | 12 of 29 |
-| **Trinity 5** | *Wo Gott zum Haus nicht gibt sein Gunst* (If God does not give his favour to the house) | If God does not give his favour to the house | Unless the Lord Builds Up the House | 14 of 27 |
-|  | *Vergebens ist all Müh und Kost* | In vain is all toil and cost | In Vain Is All Thy Toil and Pain † | 9 of 27 |
-| **Trinity 6** | *Es ist das Heil uns kommen her* | Salvation has come to us | Salvation unto Us Has Come | 23 of 29 |
-|  | *Durch Adams Fall ist ganz verderbt* | Through Adam's fall all is wholly corrupted | All Mankind Fell in Adam's Fall | 14 of 29 |
-| **Trinity 7** | *Vater unser im Himmelreich* | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 15 of 29 |
-|  | *Warum betrübst du dich, mein Herz* | Why art thou troubled, my heart | Why Art Thou Thus Cast Down, My Heart | 14 of 29 |
-|  | *Wohl dem, der in Gottes Furcht steht* | Blessed is he who stands in the fear of God | Happy the Man Who Feareth God | 10 of 29 |
-| **Trinity 8** | *Ach Gott, vom Himmel sieh darein* | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 23 of 30 |
-| **Trinity 9** | *Dies sind die heilgen zehn Gebot* | These are the holy ten commandments | These Are the Holy Ten Commands | 9 of 29 |
-|  | *Es wolle Gott uns gnädig sein* | May God be gracious to us | May God Bestow on Us His Grace | 9 of 29 |
-| **Trinity 10** | *An Wasserflüssen Babylon* | By the waters of Babylon | By the Waters of Babylon | 20 of 28 |
-| **Trinity 11** | *Aus tiefer Not schrei ich zu dir* (From Depths of Woe I Cry to Thee) | Out of deep distress I cry to thee | From Depths of Woe I Cry to Thee | 16 of 30 |
-|  | *Erbarm dich mein, o Herre Gott* | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 15 of 30 |
-|  | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 14 of 30 |
-|  | *Es ist das Heil uns kommen her* | Salvation has come to us | Salvation unto Us Has Come | 11 of 30 |
-| **Trinity 12** | *Nun lob, mein Seel, den Herren* (My Soul, Now Praise Your Maker) | Now praise the Lord, my soul | My Soul, Now Praise Your Maker | 14 of 27 |
-|  | *Durch Adams Fall ist ganz verderbt* | Through Adam's fall all is wholly corrupted | All Mankind Fell in Adam's Fall | 10 of 27 |
-| **Trinity 13** | *Es ist das Heil uns kommen her* | Salvation has come to us | Salvation unto Us Has Come | 19 of 27 |
-| **Trinity 14** | *Nun lob, mein Seel, den Herren* | Now praise the Lord, my soul | My Soul, Now Praise Your Maker | 14 of 26 |
-|  | *Erbarm dich mein, o Herre Gott* | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 11 of 26 |
-| **Trinity 15** | *Vater unser im Himmelreich* | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 18 of 26 |
-|  | *Warum betrübst du dich, mein Herz* | Why art thou troubled, my heart | Why Art Thou Thus Cast Down, My Heart | 16 of 26 |
-| **Trinity 16** | *Mitten wir im Leben sind* (In the Very Midst of Life) | In the midst of life we are | In the Very Midst of Life | 21 of 30 |
-| **Trinity 17** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 17 of 28 |
-| **Trinity 18** | *Es ist das Heil uns kommen her* | Salvation has come to us | Salvation unto Us Has Come | 15 of 26 |
-|  | *Dies sind die heilgen zehn Gebot* | These are the holy ten commandments | These Are the Holy Ten Commands | 13 of 26 |
-|  | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 11 of 26 |
-|  | *Nun freut euch, lieben Christen gmein* | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 9 of 26 |
-| **Trinity 19** | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 14 of 27 |
-|  | *Aus tiefer Not schrei ich zu dir* | Out of deep distress I cry to thee | From Depths of Woe I Cry to Thee | 13 of 27 |
-|  | *Ich ruf zu dir, Herr Jesu Christ* | I call to thee, Lord Jesus Christ | Lord, Hear the Voice of My Complaint | 10 of 27 |
-| **Trinity 20** | *Ach Gott, vom Himmel sieh darein* | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 14 of 27 |
-| **Trinity 21** | *Ich ruf zu dir, Herr Jesu Christ* | I call to thee, Lord Jesus Christ | Lord, Hear the Voice of My Complaint | 14 of 26 |
-| **Trinity 22** | *Aus tiefer Not schrei ich zu dir* | Out of deep distress I cry to thee | From Depths of Woe I Cry to Thee | 17 of 28 |
-|  | *Erbarm dich mein, o Herre Gott* | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 15 of 28 |
-| **Trinity 23** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 20 of 26 |
-|  | *Wär Gott nicht mit uns diese Zeit* | Were God not with us at this time | If God Had Not Been on Our Side | 12 of 26 |
-| **Trinity 24** | *Mitten wir im Leben sind* | In the midst of life we are | In the Very Midst of Life | 12 of 27 |
-|  | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 10 of 27 |
-|  | *Herr Jesu Christ, wahr Mensch und Gott* (Lord Jesus Christ, True Man and God) | Lord Jesus Christ, true man and God | Lord Jesus Christ, True Man and God | 10 of 27 |
-| **Trinity 25–27 (the last Sundays)** | *Gott hat das Evangelium* | God has given the gospel | God Gave the Gospel That We May † | 11 of 26 |
-|  | *Es wird schier der letzte Tag herkommen* (The last day will soon be coming) | The last day will soon be coming | Lo, the Final Day Is Fast Approaching † | 10 of 26 |
-|  | *Es ist gewisslich an der Zeit* | It is surely time | The Day Is Surely Drawing Near | 7 of 26 |
-|  | *Ihr lieben Christen, freut euch nun* | Ye dear Christians, rejoice now | Rejoice, Rejoice Ye Christians Dear | 7 of 26 |
-| **Purification of Mary (2 Feb)** | *Mit Fried und Freud ich fahr dahin* (In Peace and Joy I Now Depart) | With peace and joy I depart | In Peace and Joy I Now Depart | 24 of 25 |
-| **Annunciation (25 March)** | *Mein Seel erhebt den Herren* (My Soul Now Magnifies the Lord) | My soul magnifies the Lord | My Soul Now Magnifies the Lord | 16 of 22 |
-|  | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 11 of 22 |
-| **St John the Baptist (24 June)** | *Christ, unser Herr, zum Jordan kam* (To Jordan Came the Christ, Our Lord) | Christ our Lord came to the Jordan | To Jordan Came the Christ, Our Lord | 12 of 22 |
-|  | *Gelobet sei der Herr, der Gott Israel* (Blessed be the Lord, the God of Israel) | Blessed be the Lord, the God of Israel | Blessed Be the Lord, the God of Israel | 11 of 22 |
-| **Visitation of Mary (2 July)** | *Mein Seel erhebt den Herren* | My soul magnifies the Lord | My Soul Now Magnifies the Lord | 8 of 11 |
+|  | *Ein feste Burg ist unser Gott* | A firm fortress is our God | A Mighty Fortress Is Our God | 9 of 26 |
+| **Lent 3 (Oculi)** | *Ein feste Burg ist unser Gott* | A firm fortress is our God | A Mighty Fortress Is Our God | 18 of 27 |
+|  | *Gott der Vater wohn uns bei* | God the Father, dwell with us | Triune God, Be Thou Our Stay | 11 of 27 |
+| **Lent 4 (Laetare)** | *Vater unser im Himmelreich* (Our Father, Who from Heaven Above) | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 9 of 26 |
+|  | *Warum betrübst du dich, mein Herz* (Why art thou troubled, my heart) | Why art thou troubled, my heart | Why Art Thou Thus Cast Down, My Heart | 7 of 26 |
+| **Lent 5 (Judica)** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 6 of 21 |
+| **Palm Sunday** | *Christus, der uns selig macht* (Christ, who makes us blessed) | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 7 of 23 |
+|  | *Nun freut euch, lieben Christen gmein* (Dear Christians, One and All, Rejoice) | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 6 of 23 |
+| **Maundy Thursday** | *Jesus Christus, unser Heiland* (Jesus Christ, Our Blessed Savior) | Jesus Christ, our Savior | Jesus Christ, Our Blessed Savior | 5 of 8 |
+|  | *Gott sei gelobet und gebenedeiet* (O Lord, We Praise Thee) | God be praised and blessed | O Lord, We Praise Thee | 3 of 8 |
+| **Good Friday** | *Da Jesus an dem Kreuze stund* (Our Blessed Savior Seven Times Spoke) | When Jesus on the cross stood | Our Blessed Savior Seven Times Spoke | 13 of 16 |
+| **Easter Day** | *Christ lag in Todesbanden* (Christ Jesus Lay in Death's Strong Bands) | Christ lay in death's bonds | Christ Jesus Lay in Death's Strong Bands | 27 of 34 |
+|  | *Christ ist erstanden* (Christ Is Arisen) | Christ is risen | Christ Is Arisen | 23 of 34 |
+|  | *Jesus Christus, unser Heiland, der den Tod überwand* (Jesus Christ, Who Came, Us to Save) | Jesus Christ, our Saviour, who overcame death | Jesus Christ, Who Came, Us to Save † | 21 of 34 |
+| **Easter Monday** | *Ach bleib bei uns, Herr Jesu Christ* (Lord Jesus Christ, with Us Abide) | Abide with us, Lord Jesus Christ | Lord Jesus Christ, with Us Abide | 1 of 3 ‡ |
+|  | *Christ ist erstanden* | Christ is risen | Christ Is Arisen | 1 of 3 ‡ |
+| **Easter 1 (Quasimodogeniti)** | *Christ lag in Todesbanden* | Christ lay in death's bonds | Christ Jesus Lay in Death's Strong Bands | 3 of 9 |
+| **Easter 2 (Misericordias Domini)** | *Der Herr ist mein getreuer Hirt* (The Lord is my faithful shepherd) | The Lord is my faithful shepherd | The Lord’s My Shepherd, Faithful, True | 13 of 19 |
+| **Easter 3 (Jubilate)** | *Kommt her zu mir, spricht Gottes Sohn* (Come Hither, Saith the Son of God) | Come here to me, says God's Son | Come Hither, Saith the Son of God † | 11 of 18 |
+|  | *Mag ich Unglück nicht widerstahn* (If I cannot withstand misfortune) | If I cannot withstand misfortune | May I My Fate No More Withstand † | 9 of 18 |
+| **Easter 4 (Cantate)** | *Nun freut euch, lieben Christen gmein* | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 12 of 18 |
+| **Easter 5 (Rogate)** | *Vater unser im Himmelreich* | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 21 of 22 |
+| **Ascension** | *Christ fuhr gen Himmel* (Christ Rose to Heaven) | Christ went up to heaven | Christ Rose to Heaven † | 23 of 32 |
+|  | *Nun freut euch, lieben Christen gmein* | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 16 of 32 |
+| **Sunday after Ascension (Exaudi)** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 14 of 19 |
+| **Pentecost** | *Komm, Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 28 of 32 |
+|  | *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray) | Now we pray to the Holy Spirit | To God the Holy Spirit Let Us Pray | 27 of 32 |
+|  | *Komm, Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost) | Come, God Creator, Holy Spirit | Come, God, Creator, Holy Ghost | 17 of 32 |
+| **Pentecost Monday** | *Komm, Heiliger Geist, Herre Gott* | Come, Holy Spirit, Lord God | Come, Holy Ghost, God and Lord | 2 of 4 ‡ |
+| **Trinity Sunday** | *Gott der Vater wohn uns bei* | God the Father, dwell with us | Triune God, Be Thou Our Stay | 26 of 30 |
+| **Trinity 1** | *Es war einmal ein reicher Mann* (There was once a rich man) | There was once a rich man | There Was a Rich and Wealthy Man † | 12 of 28 |
+|  | *Kommt her zu mir, spricht Gottes Sohn* | Come here to me, says God's Son | Come Hither, Saith the Son of God † | 8 of 28 |
+| **Trinity 2** | *Es spricht der Unweisen Mund wohl* | The mouth of the unwise says indeed | The Mouth of Fools Doth God Confess | 17 of 31 |
+|  | *Ach Gott, vom Himmel sieh darein* | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 15 of 31 |
+| **Trinity 3** | *Erbarm dich mein, o Herre Gott* (Have mercy on me, O Lord God) | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 14 of 28 |
+|  | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 9 of 28 |
+| **Trinity 4** | *Dies sind die heilgen zehn Gebot* | These are the holy ten commandments | These Are the Holy Ten Commands | 17 of 30 |
+|  | *Mensch, willst du leben seliglich* | Man, wouldst thou live blessedly | Wilt Thou, O Man, Live Happily | 12 of 30 |
+| **Trinity 5** | *Wo Gott zum Haus nicht gibt sein Gunst* (If God does not give his favour to the house) | If God does not give his favour to the house | Unless the Lord Builds Up the House | 14 of 28 |
+|  | *Vergebens ist all Müh und Kost* | In vain is all toil and cost | In Vain Is All Thy Toil and Pain † | 9 of 28 |
+| **Trinity 6** | *Es ist das Heil uns kommen her* | Salvation has come to us | Salvation unto Us Has Come | 24 of 30 |
+| **Trinity 7** | *Vater unser im Himmelreich* | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 15 of 30 |
+|  | *Warum betrübst du dich, mein Herz* | Why art thou troubled, my heart | Why Art Thou Thus Cast Down, My Heart | 14 of 30 |
+|  | *Wohl dem, der in Gottes Furcht steht* | Blessed is he who stands in the fear of God | Happy the Man Who Feareth God | 10 of 30 |
+| **Trinity 8** | *Ach Gott, vom Himmel sieh darein* | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 23 of 31 |
+| **Trinity 9** | *Dies sind die heilgen zehn Gebot* | These are the holy ten commandments | These Are the Holy Ten Commands | 9 of 30 |
+|  | *Es wolle Gott uns gnädig sein* | May God be gracious to us | May God Bestow on Us His Grace | 9 of 30 |
+| **Trinity 10** | *An Wasserflüssen Babylon* | By the waters of Babylon | By the Waters of Babylon | 20 of 29 |
+| **Trinity 11** | *Aus tiefer Not schrei ich zu dir* (From Depths of Woe I Cry to Thee) | Out of deep distress I cry to thee | From Depths of Woe I Cry to Thee | 16 of 31 |
+|  | *Erbarm dich mein, o Herre Gott* | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 16 of 31 |
+|  | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 14 of 31 |
+|  | *Es ist das Heil uns kommen her* | Salvation has come to us | Salvation unto Us Has Come | 11 of 31 |
+| **Trinity 12** | *Nun lob, mein Seel, den Herren* (My Soul, Now Praise Your Maker) | Now praise the Lord, my soul | My Soul, Now Praise Your Maker | 15 of 28 |
+|  | *Durch Adams Fall ist ganz verderbt* | Through Adam's fall all is wholly corrupted | All Mankind Fell in Adam's Fall | 10 of 28 |
+| **Trinity 13** | *Es ist das Heil uns kommen her* | Salvation has come to us | Salvation unto Us Has Come | 19 of 28 |
+| **Trinity 14** | *Nun lob, mein Seel, den Herren* | Now praise the Lord, my soul | My Soul, Now Praise Your Maker | 14 of 27 |
+|  | *Erbarm dich mein, o Herre Gott* | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 11 of 27 |
+| **Trinity 15** | *Vater unser im Himmelreich* | Our Father in the kingdom of heaven | Our Father, Who from Heaven Above | 18 of 27 |
+|  | *Warum betrübst du dich, mein Herz* | Why art thou troubled, my heart | Why Art Thou Thus Cast Down, My Heart | 17 of 27 |
+| **Trinity 16** | *Mitten wir im Leben sind* (In the Very Midst of Life) | In the midst of life we are | In the Very Midst of Life | 21 of 31 |
+| **Trinity 17** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 17 of 29 |
+| **Trinity 18** | *Es ist das Heil uns kommen her* | Salvation has come to us | Salvation unto Us Has Come | 15 of 27 |
+|  | *Dies sind die heilgen zehn Gebot* | These are the holy ten commandments | These Are the Holy Ten Commands | 13 of 27 |
+|  | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 11 of 27 |
+|  | *Nun freut euch, lieben Christen gmein* | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 9 of 27 |
+| **Trinity 19** | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 14 of 28 |
+|  | *Aus tiefer Not schrei ich zu dir* | Out of deep distress I cry to thee | From Depths of Woe I Cry to Thee | 14 of 28 |
+|  | *Ich ruf zu dir, Herr Jesu Christ* | I call to thee, Lord Jesus Christ | Lord, Hear the Voice of My Complaint | 10 of 28 |
+| **Trinity 20** | *Ach Gott, vom Himmel sieh darein* | O God, look down from heaven | O Lord, Look Down from Heaven, Behold | 14 of 28 |
+| **Trinity 21** | *Ich ruf zu dir, Herr Jesu Christ* | I call to thee, Lord Jesus Christ | Lord, Hear the Voice of My Complaint | 14 of 27 |
+| **Trinity 22** | *Aus tiefer Not schrei ich zu dir* | Out of deep distress I cry to thee | From Depths of Woe I Cry to Thee | 17 of 29 |
+|  | *Erbarm dich mein, o Herre Gott* | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 15 of 29 |
+| **Trinity 23** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 20 of 27 |
+|  | *Wär Gott nicht mit uns diese Zeit* | Were God not with us at this time | If God Had Not Been on Our Side | 12 of 27 |
+| **Trinity 24** | *Mitten wir im Leben sind* | In the midst of life we are | In the Very Midst of Life | 12 of 28 |
+|  | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 10 of 28 |
+|  | *Herr Jesu Christ, wahr Mensch und Gott* (Lord Jesus Christ, True Man and God) | Lord Jesus Christ, true man and God | Lord Jesus Christ, True Man and God | 10 of 28 |
+| **Trinity 25–27 (the last Sundays)** | *Gott hat das Evangelium* | God has given the gospel | God Gave the Gospel That We May † | 11 of 27 |
+|  | *Es wird schier der letzte Tag herkommen* (The last day will soon be coming) | The last day will soon be coming | Lo, the Final Day Is Fast Approaching † | 10 of 27 |
+|  | *Es ist gewisslich an der Zeit* | It is surely time | The Day Is Surely Drawing Near | 8 of 27 |
+|  | *Ihr lieben Christen, freut euch nun* | Ye dear Christians, rejoice now | Rejoice, Rejoice Ye Christians Dear | 7 of 27 |
+| **Purification of Mary (2 Feb)** | *Mit Fried und Freud ich fahr dahin* (In Peace and Joy I Now Depart) | With peace and joy I depart | In Peace and Joy I Now Depart | 25 of 26 |
+| **Annunciation (25 March)** | *Mein Seel erhebt den Herren* (My Soul Now Magnifies the Lord) | My soul magnifies the Lord | My Soul Now Magnifies the Lord | 16 of 23 |
+|  | *Herr Christ, der einig Gotts Sohn* | Lord Christ, the only Son of God | The Only Son from Heaven | 12 of 23 |
+| **St John the Baptist (24 June)** | *Christ, unser Herr, zum Jordan kam* (To Jordan Came the Christ, Our Lord) | Christ our Lord came to the Jordan | To Jordan Came the Christ, Our Lord | 13 of 23 |
+|  | *Gelobet sei der Herr, der Gott Israel* (Blessed be the Lord, the God of Israel) | Blessed be the Lord, the God of Israel | Blessed Be the Lord, the God of Israel | 11 of 23 |
+| **Visitation of Mary (2 July)** | *Mein Seel erhebt den Herren* | My soul magnifies the Lord | My Soul Now Magnifies the Lord | 8 of 12 |
 | **St Mary Magdalene (22 July)** | *Erbarm dich mein, o Herre Gott* | Have mercy on me, O Lord God | Have Mercy on Me, O Lord God | 3 of 3 |
-| **St Michael (29 Sept)** | *Nun lob, mein Seel, den Herren* | Now praise the Lord, my soul | My Soul, Now Praise Your Maker | 12 of 20 |
-|  | *Herr Gott, dich loben alle wir* (Lord God, to Thee We Give All Praise) | Lord God, we all praise thee | Lord God, to Thee We Give All Praise | 9 of 20 |
-| **Apostles' days** | *O Herre Gott, dein göttlich Wort* (O God, Our Lord, Your Holy Word) | O Lord God, thy divine word | O God, Our Lord, Your Holy Word | 4 of 7 |
-|  | *Ein feste Burg ist unser Gott* | A firm fortress is our God | A Mighty Fortress Is Our God | 3 of 7 |
-|  | *Es wolle Gott uns gnädig sein* | May God be gracious to us | May God Bestow on Us His Grace | 3 of 7 |
-|  | *Herr Gott, dich loben wir* (Lord God, we praise thee) | Lord God, we praise thee | We Praise Thee, O God (Te Deum) | 3 of 7 |
-|  | *Kommt her zu mir, spricht Gottes Sohn* | Come here to me, says God's Son | Come Hither, Saith the Son of God † | 3 of 7 |
+| **St Michael (29 Sept)** | *Nun lob, mein Seel, den Herren* | Now praise the Lord, my soul | My Soul, Now Praise Your Maker | 12 of 21 |
+|  | *Herr Gott, dich loben alle wir* (Lord God, to Thee We Give All Praise) | Lord God, we all praise thee | Lord God, to Thee We Give All Praise | 10 of 21 |
+| **Apostles' days** | *O Herre Gott, dein göttlich Wort* (O God, Our Lord, Your Holy Word) | O Lord God, thy divine word | O God, Our Lord, Your Holy Word | 4 of 8 |
+|  | *Ein feste Burg ist unser Gott* | A firm fortress is our God | A Mighty Fortress Is Our God | 3 of 8 |
+|  | *Es wolle Gott uns gnädig sein* | May God be gracious to us | May God Bestow on Us His Grace | 3 of 8 |
+|  | *Herr Gott, dich loben wir* (Lord God, we praise thee) | Lord God, we praise thee | We Praise Thee, O God (Te Deum) | 3 of 8 |
+|  | *Kommt her zu mir, spricht Gottes Sohn* | Come here to me, says God's Son | Come Hither, Saith the Son of God † | 3 of 8 |
 
 † Title of Matthew Carver's translation, in *Walther's Hymnal* (2012) or on his blog
 *Hymnoglypt*; no older English hymnal has the hymn.
@@ -27837,58 +27839,64 @@ is the number of old witnesses that do give this hymn.
   witnesses left open: Liliencron's concordance records only a single coincidence for it, and
   Mansfeld 1580 sends it back to the hymns of Easter without naming them. Vopelius's Leipzig
   *Kirchen-Ordnung* (1682) does the same but names them, giving its Easter hymns for Easter Day
-  "as also" Quasimodogeniti, Misericordias Domini, Jubilate and Cantate. With it *Christ lag in
-  Todesbanden* (Christ Jesus Lay in Death's Strong Bands) has three old witnesses of eight (Weissenfels 1578, Annaberg 1579 and Vopelius),
-  just enough to be shown. The editor's assignment of *O filii et filiae* (O Sons and Daughters of the King), which has no old
+  "as also" Quasimodogeniti, Misericordias Domini, Jubilate and Cantate. With it *Christ lag in Todesbanden* (Christ Jesus Lay in Death's Strong Bands) has three old witnesses of nine (Weissenfels 1578, Annaberg 1579 and Vopelius; Olearius gives the
+  day *Erschienen ist der herrlich Tag*), just enough to be shown. The editor's assignment of *O filii et filiae* (O Sons and Daughters of the King), which has no old
   witness but is the usual choice of the modern lists, has been withdrawn.
-  Quinquagesima has eighteen old witnesses, and they are divided, but *Durch Adams Fall ist ganz
-  verderbt* (All Mankind Fell in Adam's Fall), the hymn the editor assigned, now has five of them, a quarter; *Nun freut euch,
-  lieben Christen gmein* (Dear Christians, One and All, Rejoice) and *Herr Jesu Christ, wahr Mensch und Gott* (Lord Jesus Christ, True Man and God) have three each. Maundy
-  Thursday has a hymn of its own witnesses: five of the seven give Luther's Communion hymn
-  (Carpzov, Selnecker, Annaberg 1579, Magdeburg 1632 and Vopelius).
+  Quinquagesima has nineteen old witnesses, and they are divided, but *Durch Adams Fall ist ganz
+  verderbt* (All Mankind Fell in Adam's Fall), the hymn the editor assigned, has five of them, more than a quarter; *Herr Jesu Christ,
+  wahr Mensch und Gott* (Lord Jesus Christ, True Man and God) has four, Olearius among them, and *Nun freut euch, lieben Christen gmein* (Dear Christians, One and All, Rejoice)
+  three. Maundy
+  Thursday has a hymn of its own witnesses: five of the eight give Luther's Communion hymn (Carpzov,
+  Selnecker, Annaberg 1579, Magdeburg 1632 and Vopelius), and three *Gott sei gelobet und
+  gebenedeiet* (O Lord, We Praise Thee; Annaberg 1579, Magdeburg 1632 and Olearius).
 - **Thin days.** On some days the evidence is divided or sparse, and the "of" figure should be
   read with the count:
   - the Sunday after Christmas;
-  - the Sunday after New Year (three witnesses in all);
+  - the Sunday after New Year (four witnesses in all);
   - Lent 4 and 5;
   - Palm Sunday;
-  - Maundy Thursday (seven witnesses in all);
-  - Quasimodogeniti (eight witnesses in all);
+  - Maundy Thursday (eight witnesses in all);
+  - Quasimodogeniti (nine witnesses in all);
   - St Mary Magdalene (three witnesses in all);
-  - the apostles' days (seven witnesses in all).
+  - the apostles' days (eight witnesses in all).
 - **Thompson's lists.** The four lists from Thompson's dissertation give hymns for most days of
-  the table. Without them the leading hymn would change on three days: Lent 5 would have *Wo
-  Gott der Herr* (If God Were Not upon Our Side) alone at its head, and Quasimodogeniti and St Mary Magdalene would have no hymn
-  of their witnesses. The hymns shown would change on 14 more days.
+  the table. Without them the leading hymn would change on four days: Trinity 19 would have *Aus
+  tiefer Not* (From Depths of Woe I Cry to Thee) alone at its head, St Michael's Day *Herr Gott, dich loben alle wir* (Lord God, to Thee We Give All Praise) level with *Nun
+  lob, mein Seel, den Herren* (My Soul, Now Praise Your Maker), and Quasimodogeniti and St Mary Magdalene would have no hymn of
+  their witnesses. The hymns shown would change on 11 more days.
   For example:
-  - Advent 2 would gain *Es wird schier der letzte Tag herkommen* (The last day will soon be coming);
-  - Sexagesima would gain *Kommt her zu mir, spricht Gottes Sohn* (Come Hither, Saith the Son of God);
+  - Advent 4 would gain *Christ, unser Herr, zum Jordan kam* (To Jordan Came the Christ, Our Lord);
+  - Easter Day would gain *Erstanden ist der heilige Christ* (The holy Christ is risen);
   - the apostles' days would have *O Herre Gott, dein göttlich Wort* (O God, Our Lord, Your Holy Word) alone.
 - **The lists in other languages.** Counted, the four Finnish handbooks would change the hymns
-  shown on 12 days. Where they sing a German hymn of the day, they add it or raise it:
-  - Advent 4 would gain *Christ, unser Herr, zum Jordan kam* (To Jordan Came the Christ, Our Lord);
+  shown on 14 days. Where they sing a German hymn of the day, they add it or raise it:
+  - Advent 4 would gain *Christ, unser Herr, zum Jordan kam*;
   - Jubilate would gain *Ich ruf zu dir, Herr Jesu Christ* (Lord, Hear the Voice of My Complaint);
   - Trinity 17 would gain *Wär Gott nicht mit uns diese Zeit* (If God Had Not Been on Our Side);
-  - Trinity 19 would gain *Nun lob, mein Seel, den Herren* (My Soul, Now Praise Your Maker);
-  - Trinity 22 would have *Erbarm dich mein, o Herre Gott* (Have mercy on me, O Lord God) at its head, above *Aus tiefer Not* (From Depths of Woe I Cry to Thee).
+  - Trinity 19 would gain *Nun lob, mein Seel, den Herren*;
+  - Trinity 22 would have *Erbarm dich mein, o Herre Gott* (Have mercy on me, O Lord God) at its head, above *Aus tiefer Not*.
 
   Elsewhere their hymns add to the leading hymn or to no German hymn at all, and lesser hymns
-  fall below the line: *Wo Gott der Herr* on Epiphany 4, *Christe, der du bist Tag und Licht* (Christ, Everlasting Source of Light) on
-  Invocavit, *Gott der Vater wohn uns bei* (Triune God, Be Thou Our Stay) and *Ein feste Burg* (A Mighty Fortress Is Our God) on Reminiscere, *Warum betrübst
-  du dich, mein Herz* (Why art thou troubled, my heart) on Laetare, *Es ist gewisslich an der Zeit* (The Day Is Surely Drawing Near) and *Ihr lieben Christen, freut
-  euch nun* (Rejoice, Rejoice Ye Christians Dear) on the last Sundays, and *Herr Gott, dich loben alle wir* (Lord God, to Thee We Give All Praise) on St Michael's Day. On
-  Lent 5 no hymn would have a quarter of the witnesses.
+  fall below the line: *Vom Himmel kam der Engel Schar* (To Shepherds as They Watched by Night) on Christmas Day, *Wo Gott der Herr* (If God Were Not upon Our Side) on
+  Epiphany 4, *Christe, der du bist Tag und Licht* (Christ, Everlasting Source of Light) on Invocavit, *Ein feste Burg* (A Mighty Fortress Is Our God) on Reminiscere,
+  *Gott der Vater wohn uns bei* (Triune God, Be Thou Our Stay) on Oculi, *Warum betrübst du dich, mein Herz* (Why art thou troubled, my heart) on Laetare, *Nun
+  freut euch, lieben Christen gmein* on Palm Sunday and *Ihr lieben Christen, freut euch nun* (Rejoice, Rejoice Ye Christians Dear) on
+  the last Sundays. On Lent 5 *Wo Gott der Herr* (6 of 25) would be under a quarter of the
+  witnesses, and the day would have no hymn.
 
-  The two Slovak lists, which give hymns only for the Sundays after Trinity, would change two
-  days: Trinity 20 would gain *Wie schön leuchtet der Morgenstern*, and Trinity 23 would lose
-  *Wär Gott nicht mit uns diese Zeit*. Counted with the Finnish handbooks, they would also leave
-  *Es war einmal ein reicher Mann* (There was once a rich man) alone on Trinity 1.
+  The two Slovak lists, which give hymns only for the Sundays after Trinity, would change five
+  days: Trinity 15 would have *Warum betrübst du dich, mein Herz* at its head, above *Vater
+  unser* (Our Father), and Trinity 19 *Aus tiefer Not*, above *Allein zu dir* (In Thee Alone, O Christ, My Lord); Trinity 20 would gain *Wie
+  schön leuchtet der Morgenstern*; and Trinity 23 would lose *Wär Gott nicht mit uns diese Zeit*,
+  and the last Sundays *Ihr lieben Christen, freut euch nun*. Counted with the Finnish handbooks,
+  they would also leave *Es war einmal ein reicher Mann* (There was once a rich man) alone on Trinity 1, and drop *Es ist
+  gewisslich an der Zeit* (The Day Is Surely Drawing Near) on the last Sundays.
 
   Závorka's *Rubryka*, whose hymns of the day are Czech hymns and, but for three Latin pieces
-  at Christmas, Easter and Pentecost, none of the old German witnesses', would change one day:
-  on Lent 5, where *Christus, der uns selig macht* (Christ, who makes us blessed) and *Wo Gott der Herr* have five witnesses
-  each, no hymn would have a quarter of them. Counted with the Finnish and Slovak lists, it would
-  change nothing they do not.
+  at Christmas, Easter and Pentecost, none of the old German witnesses', would change no day.
+  Counted with the Finnish and Slovak lists, it would leave Trinity 9, where *Dies sind die
+  heilgen zehn Gebot* (These Are the Holy Ten Commands) and *Es wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) have nine witnesses each, with no hymn
+  (9 of 37).
 
   The two Hungarian books, the Eperjes gradual and Bornemisza's postil of 1584, sing Hungarian
   songs, only some of them the German or Latin hymns'. On their Sundays and feasts both sing *Ein
@@ -27896,46 +27904,54 @@ is the number of old witnesses that do give this hymn.
   Himmelreich* (Our Father, Who from Heaven Above; the postil on 24 days) and *Erbarm dich mein, o Herre Gott*; the gradual sings *Vom
   Himmel hoch* (From Heaven Above to Earth I Come) at the Circumcision, and the postil *Christ lag in Todesbanden* on Easter Monday,
   *Conditor alme siderum*, *Veni sancte Spiritus* (Come, Holy Spirit), *Puer natus in Bethlehem* (A Boy Is Born in Bethlehem) and *Gloria laus et
-  honor*. They would change six days: Invocavit would lose *Christe, der du bist Tag und Licht*; Lent
-  5 would have no hymn of its witnesses; Trinity 5 would gain *Vater unser im Himmelreich* (9 of 29);
-  Trinity 3 and Trinity 7, where both sing *Erbarm dich mein* (Have mercy on me, O Lord God) and *Vater unser* (Our Father), would lose *Allein zu
-  dir, Herr Jesu Christ* (In Thee Alone, O Christ, My Lord) and *Wohl dem, der in Gottes Furcht steht* (Happy the Man Who Feareth God); and on Christmas Day *Vom Himmel
-  hoch* would rise above *Christum wir sollen loben schon* (From East to West, from Shore to Shore; 22 of 37, to 21). Counted with the
-  Finnish, Slovak and Czech lists, they would also leave Trinity 9, where *Dies sind die heilgen zehn
-  Gebot* (These Are the Holy Ten Commands) and *Es wolle Gott uns gnädig sein* (May God Bestow on Us His Grace) have nine witnesses each, with no hymn (9 of 38), and
-  Palm Sunday without a hymn of its witnesses (*Christus, der uns selig macht*, 7 of 29), and put
-  Quinquagesima's *Durch Adams Fall* (All Mankind Fell in Adam's Fall; 6 of 25) under a quarter, shown as the editor's assignment.
+  honor*. They would change nine days: Christmas Day, where *Vom Himmel hoch* would rise above
+  *Christum wir sollen loben schon* (From East to West, from Shore to Shore; 22 of 38, to 21); Quinquagesima, whose *Durch Adams Fall* (All Mankind Fell in Adam's Fall; 5
+  of 21) would be under a quarter, shown as the editor's assignment; Palm Sunday, which would lose
+  *Nun freut euch, lieben Christen gmein*; Pentecost, which would lose *Komm, Gott Schöpfer,
+  Heiliger Geist* (Come, God, Creator, Holy Ghost); Trinity 3 and Trinity 7, where both sing *Erbarm dich mein* (Have mercy on me, O Lord God) and *Vater unser*,
+  which would lose *Allein zu dir, Herr Jesu Christ* (In Thee Alone, O Christ, My Lord) and *Wohl dem, der in Gottes Furcht steht* (Happy the Man Who Feareth God);
+  Trinity 5, which would gain *Vater unser im Himmelreich* (9 of 30); Trinity 11, which would have
+  *Erbarm dich mein* at its head (17 of 33), above *Aus tiefer Not*; and the last Sundays, which
+  would lose *Ihr lieben Christen, freut euch nun*. Counted with the Finnish, Slovak and Czech
+  lists, they would also leave Palm Sunday without a hymn of its witnesses (*Christus, der uns
+  selig macht*, 7 of 30), drop *Wo Gott der Herr nicht bei uns hält* (If God Were Not upon Our Side) on the Sunday after
+  Christmas (3 of 13), set *Vater unser* level with *Warum betrübst du dich* (Why art thou troubled, my heart) on Trinity 15 (19 of
+  36 each), and leave *Wo Gott zum Haus nicht gibt sein Gunst* (If God does not give his favour to the house) alone on Trinity 5 and *Ach Gott,
+  vom Himmel sieh darein* (O Lord, Look Down from Heaven, Behold) alone on Trinity 20.
 
   The two Danish books, Jesperssøn's gradual of 1573 (the parts of it that the workbook takes) and
-  Guldberg's hymnal of 1778, would change three days. Pentecost would
-  have *Nun bitten wir den Heiligen Geist* (To God the Holy Spirit Let Us Pray), which both give it, at its head (29 of 33), above *Komm,
-  Heiliger Geist, Herre Gott* (Come, Holy Ghost, God and Lord) (27), with *Komm, Gott Schöpfer, Heiliger Geist* (Come, God, Creator, Holy Ghost) raised to 18;
-  Quasimodogeniti would gain *Christ ist erstanden*, the gradual's Easter song from the pulpit (3 of
-  9), level with *Christ lag in Todesbanden*; and on Lent 5 no hymn would have a quarter of the
-  witnesses. Counted with the Finnish, Slovak, Czech and Hungarian lists, they would also drop *Vom
-  Himmel kam der Engel Schar* (To Shepherds as They Watched by Night) on Christmas Day and *Wo Gott der Herr nicht bei uns hält* (If God Were Not upon Our Side) on the
-  Sunday after Christmas (3 of 13).
+  Guldberg's hymnal of 1778, would change three days. Pentecost would have *Nun bitten wir den
+  Heiligen Geist* (To God the Holy Spirit Let Us Pray), which both give it, at its head (29 of 34), above *Komm, Heiliger Geist, Herre
+  Gott* (Come, Holy Ghost, God and Lord) (28), with *Komm, Gott Schöpfer, Heiliger Geist* raised to 18; Quasimodogeniti would gain
+  *Christ ist erstanden*, the gradual's Easter song from the pulpit (3 of 10), level with *Christ
+  lag in Todesbanden*; and on Christmas Day *Vom Himmel kam der Engel Schar* would fall below the
+  line (19 of 38). Counted with the Finnish, Slovak, Czech and Hungarian lists, they would also
+  drop *Allein zu dir, Herr Jesu Christ* on Epiphany 3 (7 of 29), and leave Quasimodogeniti with
+  no hymn of its witnesses (3 of 13).
 
   The four Icelandic books, Guðbrandur's *Vísnabók*, whose Gospel psalms are none another witness's
   hymn, and the three editions of the *Graduale* (Hólar, 1594 and 1607; Skálholt, 1691), whose Alleluia
-  hymns and sequences the workbook takes, would change nine days. Where the graduals sing a Latin
-  sequence or its Icelandic, they raise it: Quasimodogeniti would have *Victimae paschali laudes* (Christians, to the Paschal Victim) at its
-  head (4 of 12), above *Christ lag in Todesbanden* and the graduals' Easter Alleluia, *Haleluia
-  sætlega syngium vier* (3 each); Easter Monday would have these two (3 of 6 each) in place of the
-  assigned hymns, and Pentecost Monday *Veni sancte Spiritus* (3 of 7); and the Sunday after New Year
-  would gain *Grates nunc omnes* (Let us all now give thanks) and the Christmas Alleluia, *Eitt Sueinbarn fædt oss sannliga er*,
-  level with *Wo Gott der Herr* (3 of 6 each). Elsewhere they only add witnesses: *Wo Gott der Herr*
-  would fall below the line on the Sunday after Christmas (3 of 13), *Warum betrübst du dich, mein
-  Herz* on Laetare, and *Es ist gewisslich an der Zeit* and *Ihr lieben Christen, freut euch nun* on
-  the last Sundays (7 of 30); Quinquagesima's *Durch Adams Fall* (5 of 22) would be under a quarter,
-  shown as the editor's assignment; and on Lent 5 no hymn would have a quarter of the witnesses (5 of
-  24). Counted with the Finnish, Slovak, Czech, Hungarian and Danish lists, they would also drop *Ihr
-  lieben Christen, freut euch nun* on Advent 2, *Allein zu dir, Herr Jesu Christ* on Epiphany 3,
-  *Vater unser im Himmelreich* and *Vergebens ist all Müh und Kost* on Trinity 5, *Nun freut euch, lieben
-  Christen gmein* on Trinity 18 and *Wie schön leuchtet der Morgenstern* on Trinity 20, and leave
-  *Victimae paschali laudes* alone on Quasimodogeniti (4 of 16).
+  hymns and sequences the workbook takes, would change eleven days. Where the graduals sing a Latin
+  sequence or its Icelandic, they raise it: Quasimodogeniti would have *Victimae paschali laudes* (Christians, to the Paschal Victim)
+  alone (4 of 13), *Christ lag in Todesbanden* and the graduals' Easter Alleluia, *Haleluia sætlega
+  syngium vier*, falling under a quarter (3 each); Easter Monday would have these two (3 of 7 each)
+  in place of the assigned hymns, and Pentecost Monday *Veni sancte Spiritus* (3 of 8); and the
+  Sunday after New Year would gain *Grates nunc omnes* (Let us all now give thanks) and the Christmas Alleluia, *Eitt Sueinbarn
+  fædt oss sannliga er*, level with *Wo Gott der Herr* (3 of 7 each). Elsewhere they only add
+  witnesses: *Wo Gott der Herr* would fall below the line on the Sunday after Christmas (3 of 14),
+  *Allein zu dir, Herr Jesu Christ* on Epiphany 3 (6 of 25), *Warum betrübst du dich, mein Herz* on
+  Laetare, *Nun freut euch, lieben Christen gmein* on Palm Sunday, and *Ihr lieben Christen, freut
+  euch nun* on the last Sundays (7 of 31); Quinquagesima's *Durch Adams Fall* (5 of 23) would be
+  under a quarter, shown as the editor's assignment; and on Lent 5 *Wo Gott der Herr* (6 of 25)
+  would be under a quarter too, and the day without a hymn. Counted with the Finnish, Slovak,
+  Czech, Hungarian and Danish lists, they would also drop *Ihr lieben Christen, freut euch nun* on
+  Advent 2, *Es spricht der Unweisen Mund wohl* (The Mouth of Fools Doth God Confess) on Sexagesima, *Durch Adams Fall* on Trinity 12,
+  *Nun freut euch, lieben Christen gmein* on Trinity 18, *Ich ruf zu dir, Herr Jesu Christ* on
+  Trinity 19, and *Allein zu dir* and *Herr Jesu Christ, wahr Mensch und Gott* on Trinity 24, and
+  leave the Sunday after Christmas with no hymn of its witnesses (*Herr Christ, der einig Gotts
+  Sohn* and *Hilf Gott, wie geht das immer zu*, 4 of 17 each).
 - **What the table shows.**
-  - The core of the old *de tempore* (of the season) scheme is very stable. On 29 of the 68 days whose hymn the
+  - The core of the old *de tempore* (of the season) scheme is very stable. On 30 of the 68 days whose hymn the
     witnesses choose, one hymn has at least two thirds of the day's witnesses. Examples:
     - Advent 1, *Nun komm* (Savior of the Nations, Come);
     - Epiphany, *Was fürchtst du, Feind Herodes* (Why, Herod, Unrelenting Foe);
@@ -27951,8 +27967,8 @@ is the number of old witnesses that do give this hymn.
   - The same hymns return on several Sundays:
     - *Wo Gott der Herr nicht bei uns hält* on Epiphany 4, Lent 5, Exaudi and Trinity 17 and
       23, with *Wär Gott nicht mit uns* (If God Had Not Been on Our Side) beside it on Trinity 23 and ahead of it on Epiphany 4;
-    - *Vater unser* and *Warum betrübst du dich* (Why art thou troubled, my heart) together on Lent 4 and Trinity 7 and 15;
-    - *Aus tiefer Not*, *Allein zu dir* (In Thee Alone, O Christ, My Lord) and *Erbarm dich mein* among Trinity 3, 11, 19 and 22.
+    - *Vater unser* and *Warum betrübst du dich* together on Lent 4 and Trinity 7 and 15;
+    - *Aus tiefer Not*, *Allein zu dir* and *Erbarm dich mein* among Trinity 3, 11, 19 and 22.
 
 <div style="page-break-before: always;"></div>
 
