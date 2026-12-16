@@ -75,6 +75,25 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   after Easter Day and by two before Trinity Sunday). The hymns his sections only mention are not loaded. Olearius, deacon at Arnstadt, preached on
   these hymns (he expounded Nun danket alle Gott on the Sunday after Christmas 1703, in place of the exordium): his
   list is a scheme like Carpzov's, an old German witness, which Appendix 8.A counts.
+- The "Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern" (Wernigerode: Waisenhaus, printed by Johann
+  Georg Struck, 1755; the copy of the Universitäts- und Landesbibliothek Sachsen-Anhalt in two files, "Betrachtungen der
+  Sonn-und Festtaglichen Evangelien in Liedern (Vernigerode 1755)-1-100.pdf" and "-101-201.pdf"; the rows give the page
+  of the whole scan, 1-201, and the book's page, four less): the song on the Gospel of each Sunday and feast, by its
+  number and first line, songs 2-100, with the Gospel and the tune that its heading names in the note. They run from
+  Advent to the 27th Sunday after Trinity, with the three days of Christmas, New Year, Epiphany, Holy Week, the second
+  and third days of Easter and Pentecost, the feasts of Mary (with her Nativity), St John the Baptist, St Michael, the
+  apostles' days, St Nicholas ('St Nicholas (6 Dec)', new to the database), St Lawrence, Holy Cross, St Catherine, All
+  Saints, the Reformation and the dedication of a church ('Church Dedication'). The second and third days of Christmas
+  each have a second song, for the day kept as St Stephen's or St John's (loaded on 'St Stephen (26 Dec)' and 'St John
+  the Evangelist (27 Dec)'), and the Sunday after New Year, Palm Sunday and the 27th Sunday after Trinity two or three,
+  one for each Gospel their headings give. Song 1 ("Ein Sonntagslied") and song 101 (the "Schluß-Betrachtung") are for
+  no day and are not loaded; the Ascension's heading is printed without its number (44). The book prints each stanza as
+  prose: the first line is the stanza's first verse line by the metre of its tune, in the book's spelling. The book
+  does not name its author (its prefatory poem asks the reader to remember "den Verfasser"); the Halle library's
+  catalogue gives it to Count Heinrich Ernst zu Stolberg-Wernigerode (1716-1778). The songs were written for the book:
+  none is, by its first line, a hymn of the other witnesses, and each is named by its own first line. An old German
+  witness, but a book of new songs, which names none of the hymns the other witnesses choose among: Appendix 8.A does
+  not count it.
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -229,6 +248,8 @@ LISTS = [
     ('Vopelius, Neu Leipziger Gesangbuch (1682)', 'Vopelius_1682_Kirchen_Ordnung.csv', 'its Kirchen-Ordnung', set()),
     ('Olearius, Evangelischer Lieder-Schatz (1705-07)', 'Olearius_1705-07_Lieder_Schatz.csv', 'its hymns on the Gospels',
      set()),
+    ('Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)', 'Wernigerode_1755_Gospel_Songs.csv',
+     'its songs on the Gospels', {'St Nicholas (6 Dec)'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -246,6 +267,8 @@ LISTS = [
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
+# an old German book of new songs on the Gospels, which Appendix 8.A does not count
+WERNIGERODE = 'Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

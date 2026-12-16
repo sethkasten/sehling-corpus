@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **13,396 prescriptions** from **107 witnesses**, 90 of them Lutheran and seventeen the
+The database holds **13,495 prescriptions** from **108 witnesses**, 91 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 12,569 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 12,668 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -211,6 +211,7 @@ The hymnals and compilations below are Lutheran too.
 | Guldberg, *Psalme-Bog* (Copenhagen, 1778), its register of subjects | 106 | 1 | The hymns it puts under the feasts and seasons, Advent to the Trinity, by first line and page, with a literal English gloss; the book has no list for the Sundays |
 | Vopelius, *Neu Leipziger Gesangbuch* (Leipzig, 1682), its *Kirchen-Ordnung* | 333 | 1 | The hymns of the Leipzig churches for each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line and page; an old German witness, which Appendix 8.A counts |
 | Olearius, *Evangelischer Lieder-Schatz* (Jena, four volumes, 1705-07), its hymns on the Gospels | 75 | 1 | The hymn on the Gospel of each Sunday and feast that heads his section on it, Advent to the 27th Sunday after Trinity, with the feasts, by first line, volume and page; an old German witness, a scheme like Carpzov's, which Appendix 8.A counts |
+| *Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern* (Wernigerode, 1755), its songs on the Gospels | 99 | 1 | A song written for the book on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with the feasts and saints' days, by number, first line and page, with a literal English gloss and the Gospel and tune its heading names; each by its own first line; an old German witness of new songs, which Appendix 8.A does not count |
 | Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
@@ -1917,6 +1918,55 @@ Adams Fall* keeps its five of nineteen, with *Herr Jesu Christ, wahr Mensch und 
 next at four. The figures that §8.A.4 quotes for the lists in other languages change with him (and above,
 under each list).
 
+#### The Wernigerode Betrachtungen (1755)
+
+The *Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern* (Wernigerode: Waisenhaus, printed by
+Johann Georg Struck, court printer, 1755) are `Hymnal Index/Hymnal PDFs for hotd/Betrachtungen der Sonn-und
+Festtaglichen Evangelien in Liedern (Vernigerode 1755)-1-100.pdf` and `-101-201.pdf`, the copy of the
+Universitäts- und Landesbibliothek Sachsen-Anhalt in Halle, in two files with a text layer. The book does not
+name its author: its prefatory poem asks the reader to remember "den Verfasser" in prayer. The Halle library's
+catalogue gives it to Count Heinrich Ernst zu Stolberg-Wernigerode (1716-1778). It holds 101 songs: a Sunday
+song (1), one song on the Gospel of each Sunday and feast (2-100), and a closing meditation on keeping every
+day as a feast (101), with a register of first lines (pp. 190-192).
+
+Each song is headed by its number, its day and Gospel, and its tune: "2. Am 1. Sonntage des Advents,
+Matth. 21, 1-9. Mel. Zerfließ, mein Geist, in JEsu etc." The songs run from Advent to the 27th Sunday after
+Trinity, with the three days of Christmas, New Year, the Epiphany, Holy Week, the second and third days of
+Easter and Pentecost, the feasts of Mary (her Nativity among them), St John the Baptist, St Michael, the
+apostles' days, St Nicholas, St Lawrence, Holy Cross, St Catherine, All Saints, the Reformation and the
+dedication of a church. Where a day has two readings, the book has a song for each:
+
+- the second and third days of Christmas, kept as Christmas or as St Stephen's and St John's day, each with
+  its own Gospel: loaded on `Christmas (Second Day, 26 Dec)` and `St Stephen (26 Dec)`, and on `Christmas
+  (Third Day, 27 Dec)` and `St John the Evangelist (27 Dec)`;
+- the Sunday after New Year: the flight into Egypt (Matthew 2) and the baptism of Christ (Matthew 3);
+- Palm Sunday: the entry into Jerusalem (Matthew 21) and the Last Supper (Matthew 26);
+- the 27th Sunday after Trinity: three songs, on the ten virgins (Matthew 25), on Matthew 24 and on the
+  Beatitudes (Matthew 5).
+
+St Nicholas's day (`St Nicholas (6 Dec)`) is new to the database. The Ascension's heading is printed without
+its number (44).
+
+`merge_hymnals.py` loads the 99 songs (`hymn_tables/Wernigerode_1755_Gospel_Songs.csv`) as the witness
+`Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)`, with sources such as `Betrachtungen der
+Evangelien in Liedern (Wernigerode, 1755) (via its songs on the Gospels; item 1, no. 2, PDF p. 10)`; the PDF
+page runs through both files (1-201), and the book's page is four less. Each row gives the day as printed,
+the number, the first line and a literal gloss, and its note the Gospel and the tune. The book prints the
+stanzas as prose, so the first line is the stanza's first verse line by the metre of its tune, in the book's
+spelling with its lower-case nouns ("Mein König kommt, mir den verheiss'nen segen"); where the register's
+text could be read, its first words and pages agree with the headings. The songs were written for the book:
+none is, by its first line, a hymn of the lexicon or of another witness, and each is named by its own first
+line. Trinity 26's *König, dessen majestät* is not *O König, dessen Majestät*, and St Nicholas's *O wie
+selig seyd ihr doch, ihr seelen* only begins like the tune it names, *O wie selig seyd ihr doch, ihr
+frommen*. The tunes it names most often are *JEsus ist das schönste licht* (eight songs) and *Wie wohl ist
+mir, o freund der seelen* (five); older tunes, such as *Wer nur den lieben Gott läßt walten*, *Valet will
+ich dir geben* and *Wie schön leuchtet der Morgenstern*, stand beside them.
+
+**Appendix 8.A.** The book is old and German, but its songs are new, and it names none of the hymns the
+other witnesses choose among: the table does not count it (`NEW_SONGS` in `appendix_8a.py`; the book's
+§8.A.1). Counted, it would add a witness on 69 of the table's 70 days, raising each day's total by one, and
+change no hymn shown.
+
 #### Guðbrandur's Vísnabók (1612)
 
 Guðbrandur Þorláksson's *Vísnabók* (*Ein Ny Wiisna Bok*, Hólar, 1612), the bishop of Hólar's book of
@@ -3187,7 +3237,7 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,076 of the workbook's 4,314 hymns, and 9,283 of its 13,002
+So 2,076 of the workbook's 4,413 hymns, and 9,283 of its 13,101
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
 the table (57 from the index, 65 from *Hymnoglypt*), 1,718 whose own title
 is English, and 45 by rules 4 and 5. Before, 334 had one.

@@ -365,6 +365,14 @@ def main():
          'Baptist, St Michael and the apostles, 75 hymns, by first line, volume and the page of the book. Each is named by '
          'the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling of it, else by its own first '
          'line. An old German witness, a scheme like Carpzov\'s, which Appendix 8.A counts.', BODY),
+        ('Betrachtungen der Evangelien in Liedern (Wernigerode, 1755): the song on the Gospel of each Sunday and feast in '
+         'the "Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern" (Wernigerode: Waisenhaus, 1755), which the '
+         'Halle library\'s catalogue gives to Count Heinrich Ernst zu Stolberg-Wernigerode, one witness: Advent to the 27th '
+         'Sunday after Trinity, with the feasts and saints\' days, one song to a day (two or three where a heading gives '
+         'two or three Gospels, and a second on the second and third days of Christmas, kept as St Stephen\'s and St '
+         'John\'s), 99 songs, by number, first line and the page of the book, with a literal English gloss; the CSV adds '
+         'the Gospel and the tune each heading names. The songs were written for the book, and each is named by its own '
+         'first line. An old German witness, but of new songs, which Appendix 8.A does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
