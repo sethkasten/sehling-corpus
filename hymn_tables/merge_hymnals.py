@@ -94,6 +94,29 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   none is, by its first line, a hymn of the other witnesses, and each is named by its own first line. An old German
   witness, but a book of new songs, which names none of the hymns the other witnesses choose among: Appendix 8.A does
   not count it.
+- Johann Sartorius's "Sonn- und Fest-Tägliche Andachten, Über die gewöhnliche Ewangelische Texte, Bestehend aus
+  Übereinstimmenden Sprüchen, Heiliger Schrifft, und meist üblichen Ewangelischen Kirchen-Liedern ... In die Music
+  übersetzet" (Hermannstadt: Stadt-Druckerey, 1747; VD18 10929800; the Göttingen copy, which the Niedersächsische
+  Staats- und Universitätsbibliothek digitized, PPN723932387, read on its page images; the rows give the book's page
+  where the day's piece begins and the image of the scan, two more): the texts of the church music that Sartorius
+  (1712-1787), cantor at Hermannstadt and afterwards pastor at Holzmengen, set for each Sunday and feast, made of Bible
+  sayings for the solo voices, a little verse of his own, and stanzas of the church's hymns, most for the choir
+  ("Chor."), some for the solo voices ("C. C.", "A. T." and the like). They run from Advent to the 27th Sunday after
+  Trinity, then the feasts: the apostles' days, the feasts of Mary, St John the Baptist, St Michael, and the second and
+  third days of Christmas, Easter and Pentecost, 82 days; day_printed is the entry of the register (pp. 165-167), which
+  puts them in the order of the year. Loaded: each hymn that a day's piece sings, one row for each hymn and day, with
+  the stanzas sung in the note, the hymn stanzas of the solo voices too (often lines of "Ach bleib bei uns" or "Ach
+  Gott, wie manches Herzeleid"); not the Bible choruses, the verse of his own, its refrains, or short pieces in verse
+  that are no known hymn's stanzas (New Year's aria "Sey JEsu mein JEsu", St Matthew's "HErr, wenn dein Wort mir wäre
+  nicht"). Easter Day (a scene in madrigal verse) and the Visitation (the Magnificat in prose) sing no hymn, and the
+  Passion music printed after the register is not loaded: 128 rows on 80 days. A hymn is named by the lexicon, else
+  by the Lutheran Hymn Index's row (index_ref), else by the spelling of another list that has it (same_as: Olearius's
+  "O großer Gott von Macht" and "Ach, was soll ich Sünder machen", Ludecus's "Surrexit Christus hodiè Alleluia",
+  Bach's "Liebster Immanuel, Herzog der Frommen", and the German that Fiedler's Polish hymnal gives for two of its
+  hymns, "Meinen Jesum, der sich hat" and, 'probable', "Wenn ich in Angst und Not"), else by the title the book gives
+  it ("Warum sind wir doch verliebt", original), else by its own first line. The cycle is
+  the hymns of one church's music for the year, like Bach's at Leipzig: an old German witness, which Appendix 8.A
+  counts.
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -250,6 +273,8 @@ LISTS = [
      set()),
     ('Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)', 'Wernigerode_1755_Gospel_Songs.csv',
      'its songs on the Gospels', {'St Nicholas (6 Dec)'}),
+    ('Sartorius, Sonn- und Fest-Tägliche Andachten (1747)', 'Sartorius_1747_Andachten.csv',
+     'the hymns of its church music for the Sundays and feasts', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it

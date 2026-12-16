@@ -373,6 +373,15 @@ def main():
          'John\'s), 99 songs, by number, first line and the page of the book, with a literal English gloss; the CSV adds '
          'the Gospel and the tune each heading names. The songs were written for the book, and each is named by its own '
          'first line. An old German witness, but of new songs, which Appendix 8.A does not count.', BODY),
+        ('Sartorius, Sonn- und Fest-Tägliche Andachten (1747): the hymns that the church music of Johann Sartorius, cantor '
+         'at Hermannstadt in Transylvania, sings on each Sunday and feast (Hermannstadt, 1747), one witness: Advent to the '
+         '27th Sunday after Trinity, with the apostles\' days, the feasts of Mary, St John the Baptist, St Michael and the '
+         'second and third days of Christmas, Easter and Pentecost. Each piece sets Bible sayings and stanzas of the '
+         'church\'s hymns; a row is one hymn on one day, by the first line of the first stanza sung and the page of the '
+         'book, with the stanzas and the voices that sing them in the note: 128 rows on 80 days (Easter Day and the '
+         'Visitation sing no hymn). Each hymn is named by the lexicon, else by the Lutheran Hymn Index\'s row, else by '
+         'another list\'s spelling of it, else by its own first line. An old German witness, like Bach\'s usage at '
+         'Leipzig, which Appendix 8.A counts.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
