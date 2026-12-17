@@ -3,7 +3,8 @@
 
 The rules are those of §8.A.2. Only the old witnesses are counted, and of them not the lists in
 other languages than German, the Finnish, the Slovak, the Czech, the Hungarian, the Danish and the Icelandic, nor
-the two books of new songs on the Gospels, Laurenti's (1700) and the Wernigerode book (1755) (§8.A.1); one hymn is one row, with the identities of the Compare by day sheet
+the two books of new songs on the Gospels, Laurenti's (1700) and the Wernigerode book (1755), and of the Hermannstadt
+hymnal of 1770 only its Passion-sermon hymns of Maundy Thursday and Good Friday (§8.A.1); one hymn is one row, with the identities of the Compare by day sheet
 of hymns.xlsx; grouped entries are shared out; a season counts only for the feast at its head;
 and a hymn is shown when it has at least three witnesses, three fifths of the leading hymn's and
 a quarter of the day's. Like export_xlsx.py, it needs openpyxl.
@@ -54,6 +55,9 @@ OTHER_LANGUAGES = FINNISH | SLOVAK | CZECH | HUNGARIAN | DANISH | ICELANDIC
 # Laurenti's "Evangelia melodica" (1700) and the Wernigerode "Betrachtungen der Sonn- und Festtäglichen Evangelien in
 # Liedern" (1755). Not counted (§8.A.1)
 NEW_SONGS = {merge_hymnals.LAURENTI, merge_hymnals.WERNIGERODE}
+# witnesses counted only on some of their occasions: the Hermannstadt hymnal of 1770 for the Passion sermons of
+# Maundy Thursday and Good Friday, not for its groups of the feasts and seasons or the weekday sermons of Lent (§8.A.1)
+ONLY_ON = {merge_hymnals.HERMANNSTADT: {'Maundy Thursday', 'Good Friday'}}
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 
@@ -116,6 +120,7 @@ def build(exclude=(), count=()):
             continue
         if traditions.tradition(r['wit']) != 'Lutheran': continue     # an Anglican or Moravian list
         if r['wit'] in OTHER_LANGUAGES and r['wit'] not in count: continue
+        if r['wit'] in ONLY_ON and r['occ'] not in ONLY_ON[r['wit']]: continue
         for d in days_of(r['occ']):
             day_w[d].add(r['wit'])
             day_h[d][r['ident']].add(r['wit'])

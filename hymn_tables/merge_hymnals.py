@@ -138,6 +138,29 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   lines, and of these "Wie wird doch so gering" (the Purification) groups with the Polish hymn that Fiedler's
   Kancyonał (1880) heads with that German first line (no. 131). An old German witness, but a book of new songs, like
   the Wernigerode book: Appendix 8.A does not count it.
+- The Hermannstadt hymnal of 1770, "Das vollständig vermehrte Herrmannstädtische Gesang-Buch darinnen 694.
+  auserlesene alte und neuere ... Lieder" (Hermannstadt: Samuel Schardi, 1770; VD18 13999729): the copy of the
+  Württembergische Landesbibliothek, which it digitized (kxp1747924962), with Sartorius's Andachten of 1768 bound in; the
+  image of the scan is the page + 16. It is arranged by the articles of faith ("Inhalt der christlichen Lehre in Liedern")
+  and has no list for the Sundays. Two parts of it are loaded, from its register ("Register über die Gesänge nach dem
+  Alphabet", which gives each hymn's page) and its table of contents (each heading's first page), with the pages where
+  two headings meet read on the page: (1) the hymns under the headings of the feasts and seasons, as groups: 'Trinity
+  Sunday' ("Nach seinen dreyen Personen", with the creeds, pp. 13-19), 'St Michael (29 Sept)' (the angels, pp. 22-26),
+  'Advent' ("Von seiner Person ... Menschwerdung und Ankunft ins Fleisch", pp. 85-93), 'Christmas season' (pp. 103-115),
+  'New Year (Circumcision)' (the Circumcision, pp. 116-118; "Fürs erlebte neue Jahr", pp. 513-516; "Um ein gesegnetes
+  Jahr", p. 528), 'Epiphany' ("Von der Erscheinung", with the Magnificat, Benedictus and Nunc dimittis, pp. 119-123),
+  'Passiontide' (pp. 124-171: no. 156, the Passion after Matthew in parts, one row, and the chorales the register lists
+  within it), 'Easter season' (pp. 171-182), 'Ascension' (pp. 183-186), 'Pentecost' (pp. 189-198), 'Thanksgiving' (the
+  prayers for rain, sunshine, the crops and harvest weather, pp. 539-543) and 'The Last Sundays', new to the database
+  ("IV. Vom Stande der Vollendung", the last things, pp. 634-714, before the closing hymns); a register entry that is
+  part of another item (a line of the Athanasian Creed, the second part of "Der Tag der ist so freudenreich") is not a
+  row; (2) its "Ordnung der Lieder, welche zur heiligen Fastenzeit, Montags und Donnerstags, bey denen gewöhnlichen
+  Paßionspredigten pflegen abgesungen zu werden" (image 10, "PDF p." of these rows; "p." is the hymn's): one hymn for
+  each sermon, three with an alternative ("Oder:"), in six weeks: the Monday and Thursday after each Sunday of Lent,
+  Invocavit to Judica ('Monday of Invocavit' to 'Thursday of Judica', new to the database), and in Holy Week 'Holy
+  Monday', 'Maundy Thursday' ("Gr. D.") and 'Good Friday' ("Ch. Fr."). A hymn is named by the lexicon, else by the
+  Lutheran Hymn Index's row, else by another list's spelling (same_as), else by its own first line. An old German
+  witness, which Appendix 8.A counts only for Maundy Thursday and Good Friday (ONLY_ON in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -297,6 +320,12 @@ LISTS = [
     ('Sartorius, Sonn- und Fest-Tägliche Andachten (1747)', 'Sartorius_1747_Andachten.csv',
      'the hymns of its church music for the Sundays and feasts', set()),
     ('Laurenti, Evangelia melodica (1700)', 'Laurenti_1700_Evangelia_Melodica.csv', 'its songs on the Gospels', set()),
+    ('Hermannstadt hymnal (1770)', 'Hermannstadt_1770_Seasonal_Hymns.csv', 'its hymns under the feasts and seasons',
+     {'The Last Sundays'}),
+    # the same witness: its order of hymns for the Passion sermons of Lent, on the Mondays and Thursdays
+    ('Hermannstadt hymnal (1770)', 'Hermannstadt_1770_Passion_Sermons.csv', 'its order of hymns for the Passion sermons',
+     {f'{d} of {s}' for d in ('Monday', 'Thursday') for s in ('Invocavit', 'Reminiscere', 'Oculi', 'Laetare', 'Judica')}
+     | {'Holy Monday'}),                       # Holy Monday comes too with Bornemisza's list and the Anglican lists
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -317,6 +346,8 @@ VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, 
 # old German books of new songs on the Gospels, which Appendix 8.A does not count
 WERNIGERODE = 'Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)'
 LAURENTI = 'Laurenti, Evangelia melodica (1700)'
+# an old German hymnal that Appendix 8.A counts only for its Passion-sermon hymns of Maundy Thursday and Good Friday
+HERMANNSTADT = 'Hermannstadt hymnal (1770)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

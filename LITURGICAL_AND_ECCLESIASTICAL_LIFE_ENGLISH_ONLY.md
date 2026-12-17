@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 13,772 prescriptions from 110 witnesses, in two layers that must be kept apart.
+The database holds 13,995 prescriptions from 111 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,7 +1717,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 12,945 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 13,168 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1739,6 +1739,12 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   - Johann Sartorius's *Sonn- und Fest-Tägliche Andachten* (Hermannstadt, 1747), the church music
     of the cantor of Hermannstadt in Transylvania for each Sunday and feast: the hymns whose stanzas
     it sings among its Bible sayings;
+  - the hymnal of Hermannstadt of 1770, *Das vollständig vermehrte Herrmannstädtische Gesang-Buch*,
+    which has no list for the Sundays: the hymns it prints under the headings of the feasts and
+    seasons, each heading's given to its feast or season, the hymns of the angels to St Michael's Day,
+    the prayers for rain, sunshine and the harvest to Thanksgiving, and the hymns of the last things
+    to the last Sundays; and its order of hymns for the Passion sermons of Lent, one hymn to each
+    sermon, on the Monday and Thursday of each week and on Good Friday;
   - Selnecker's own account of the scheme he kept;
   - four lists that Jason Thompson transcribes in his dissertation (*A Handbook for
     Reconstructing 16th Century Lutheran Masses*, Indiana University, 2013): Antwerp 1567,
@@ -1873,9 +1879,10 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,087 of its 4,573 hymns have one; most of the rest are songs in other languages whose
-original is not known, and the new songs of Laurenti's book of 1700 and the Wernigerode book of
-1755 (`HYMN_GUIDE.md`).
+it. 2,098 of its 4,665 hymns have one; most of the rest are songs in other languages whose
+original is not known, the new songs of Laurenti's book of 1700 and the Wernigerode book of
+1755, and later German hymns of the Hermannstadt hymnal of 1770 that the index lacks
+(`HYMN_GUIDE.md`).
 
 **Assignments.** On three days where no hymn has three old witnesses, the editor of the database
 assigns a hymn, and two on Easter Monday. On Quinquagesima, whose witnesses are divided, the
@@ -27487,7 +27494,8 @@ Here the same evidence is cut down in two ways, so that the hymn of each day can
 glance:
 
 - **Only the old sources are counted.** These are the German church orders and hymnals of
-  1537–1694, the Leipzig usage of Bach's time, the church music of Hermannstadt (1747), and a modern study that does nothing but collate
+  1537–1694, the Leipzig usage of Bach's time, the church music of Hermannstadt (1747) and the hymns of its
+  Passion sermons on Maundy Thursday and Good Friday (1770), and a modern study that does nothing but collate
   those older sources. The modern lists, from 1800 onward, are left out, and so are nine old
   lists in other languages, four Finnish, two Slovak, one Czech, one Hungarian and one Danish ([§8.A.1](#s8-a-1)).
 - **Only the hymns with significant support are given.** A day with one clear hymn shows that
@@ -27500,15 +27508,22 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 110 witnesses in [`hymns.db`](#repo-hymns), 40 are counted as old.
+Of the 111 witnesses in [`hymns.db`](#repo-hymns), 41 are counted as old.
 
 | Group | Witnesses |
 |---|---|
 | Sehling church orders (12) | Naumburg 1537/38; Heilbronn 1543; Nördlingen 1544/1555; Anhalt 1551; Pirna 1555–1569; Pfalz-Zweibrücken 1565; Pomerania, *Agenda*, 1569; Weissenfels 1578; Nördlingen 1579; Mansfeld 1580; Hof 1592; Hohenlohe 1596 |
 | Hymnals collated in Liliencron's *de tempore* (of the season) concordance (15) | Spangenberg 1545; Keuchenthal 1573; Selnecker; Gesius 1601; Leipzig *Geistliche Lieder* 1605; Stiphelius 1607; Augsburg 1619; Liegnitz 1625–30; Helmstedt 1626; Schein 1627; Erhardi, Frankfurt 1659; Schleswig-Holstein 1665; Darmstadt 1687; Goslar 1687; Leipzig *Kirchenandachten* 1694 |
-| Other single orders and schemes (8) | Ludecus, *Ordo cantionum Germanicarum*, 1589; Riga, church order, 1592 (the hymns its Mass names after the Alleluia, from the order of 1530 that it reprints, and the songs of its hymnal for Christmas, Easter and the Ascension); Vopelius, *Neu Leipziger Gesangbuch*, 1682 (its *Kirchen-Ordnung* of the hymns for the Sundays and feasts); Carpzov (the hymns on which he preached); Olearius, *Evangelischer Lieder-Schatz*, 1705–07 (the hymn on the Gospel that heads each day's section, Advent to the last Sunday after Trinity, with the feasts); the *de tempore* plan of c. 1700 printed by Graff; Bach's Leipzig usage (the chorales of his Sunday and festival cantatas); Sartorius, *Sonn- und Fest-Tägliche Andachten*, Hermannstadt, 1747 (the hymns that his church music for the Sundays and feasts sings) |
+| Other single orders and schemes (9) | Ludecus, *Ordo cantionum Germanicarum*, 1589; Riga, church order, 1592 (the hymns its Mass names after the Alleluia, from the order of 1530 that it reprints, and the songs of its hymnal for Christmas, Easter and the Ascension); Vopelius, *Neu Leipziger Gesangbuch*, 1682 (its *Kirchen-Ordnung* of the hymns for the Sundays and feasts); Carpzov (the hymns on which he preached); Olearius, *Evangelischer Lieder-Schatz*, 1705–07 (the hymn on the Gospel that heads each day's section, Advent to the last Sunday after Trinity, with the feasts); the *de tempore* plan of c. 1700 printed by Graff; Bach's Leipzig usage (the chorales of his Sunday and festival cantatas); Sartorius, *Sonn- und Fest-Tägliche Andachten*, Hermannstadt, 1747 (the hymns that his church music for the Sundays and feasts sings); the Hermannstadt hymnal, 1770 (the hymns of its Passion sermons on Maundy Thursday and Good Friday) |
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
+
+The Hermannstadt hymnal of 1770 is counted only on Maundy Thursday and Good Friday, the two days
+of the table on which its order of hymns for the Passion sermons of Lent sets a hymn: *Hilf Gott,
+dass mir gelinge* (Help, God, that I may succeed) and *Christus, der uns selig macht* (Christ, who makes us blessed). The rest of that order falls on the Mondays
+and Thursdays of Lent and on Holy Monday, which the table does not have, and the hymns that the
+book prints under the headings of the feasts and seasons are a hymnal's sections, not a choice of
+hymn for a day. Both are in [`hymns.db`](#repo-hymns) and the workbook, but they are not counted.
 
 The other 70 witnesses are **not counted**: 36 modern lists, four Finnish church handbooks, two
 Slovak lists, a Czech hymnal, a Hungarian gradual and a Hungarian postil, a Danish gradual and a Danish hymnal, an Icelandic
@@ -27747,9 +27762,10 @@ Some of the old witnesses add nothing, or little, to the table, for these reason
 | **Lent 5 (Judica)** | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 6 of 22 |
 | **Palm Sunday** | *Christus, der uns selig macht* (Christ, who makes us blessed) | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 7 of 24 |
 |  | *Nun freut euch, lieben Christen gmein* (Dear Christians, One and All, Rejoice) | Now rejoice, dear Christians together | Dear Christians, One and All, Rejoice | 6 of 24 |
-| **Maundy Thursday** | *Jesus Christus, unser Heiland* (Jesus Christ, Our Blessed Savior) | Jesus Christ, our Savior | Jesus Christ, Our Blessed Savior | 5 of 8 |
-|  | *Gott sei gelobet und gebenedeiet* (O Lord, We Praise Thee) | God be praised and blessed | O Lord, We Praise Thee | 3 of 8 |
-| **Good Friday** | *Da Jesus an dem Kreuze stund* (Our Blessed Savior Seven Times Spoke) | When Jesus on the cross stood | Our Blessed Savior Seven Times Spoke | 13 of 16 |
+| **Maundy Thursday** | *Jesus Christus, unser Heiland* (Jesus Christ, Our Blessed Savior) | Jesus Christ, our Savior | Jesus Christ, Our Blessed Savior | 5 of 9 |
+|  | *Gott sei gelobet und gebenedeiet* (O Lord, We Praise Thee) | God be praised and blessed | O Lord, We Praise Thee | 3 of 9 |
+| **Good Friday** | *Da Jesus an dem Kreuze stund* (Our Blessed Savior Seven Times Spoke) | When Jesus on the cross stood | Our Blessed Savior Seven Times Spoke | 13 of 17 |
+|  | *Christus, der uns selig macht* | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 8 of 17 |
 | **Easter Day** | *Christ lag in Todesbanden* (Christ Jesus Lay in Death's Strong Bands) | Christ lay in death's bonds | Christ Jesus Lay in Death's Strong Bands | 27 of 34 |
 |  | *Christ ist erstanden* (Christ Is Arisen) | Christ is risen | Christ Is Arisen | 23 of 34 |
 |  | *Jesus Christus, unser Heiland, der den Tod überwand* (Jesus Christ, Who Came, Us to Save) | Jesus Christ, our Saviour, who overcame death | Jesus Christ, Who Came, Us to Save † | 21 of 34 |
@@ -27867,16 +27883,18 @@ is the number of old witnesses that do give this hymn.
   verderbt* (All Mankind Fell in Adam's Fall), the hymn the editor assigned, has five of them, just a quarter; *Herr Jesu Christ,
   wahr Mensch und Gott* (Lord Jesus Christ, True Man and God) has four, Olearius among them, and *Nun freut euch, lieben Christen gmein* (Dear Christians, One and All, Rejoice)
   three, and Sartorius gives the day *Jesu, meines Lebens Leben*. Maundy
-  Thursday has a hymn of its own witnesses: five of the eight give Luther's Communion hymn (Carpzov,
-  Selnecker, Annaberg 1579, Magdeburg 1632 and Vopelius), and three *Gott sei gelobet und
-  gebenedeiet* (O Lord, We Praise Thee; Annaberg 1579, Magdeburg 1632 and Olearius).
+  Thursday has a hymn of its own witnesses: five of the nine give Luther's Communion hymn (Carpzov,
+  Selnecker, Annaberg 1579, Magdeburg 1632 and Vopelius), three *Gott sei gelobet und
+  gebenedeiet* (O Lord, We Praise Thee; Annaberg 1579, Magdeburg 1632 and Olearius), and two *Hilf Gott, dass mir
+  gelinge* (Help, God, that I may succeed; the plan of c. 1700, and the Hermannstadt hymnal of 1770 for that day's Passion
+  sermon).
 - **Thin days.** On some days the evidence is divided or sparse, and the "of" figure should be
   read with the count:
   - the Sunday after Christmas;
   - the Sunday after New Year (five witnesses in all);
   - Lent 4 and 5;
   - Palm Sunday;
-  - Maundy Thursday (eight witnesses in all);
+  - Maundy Thursday (nine witnesses in all);
   - Quasimodogeniti (ten witnesses in all);
   - St Mary Magdalene (three witnesses in all);
   - the apostles' days (eight witnesses in all).
@@ -27885,15 +27903,19 @@ is the number of old witnesses that do give this hymn.
   *Durch Adams Fall* (All Mankind Fell in Adam's Fall) on Quinquagesima (5 of 20), *Nun freut euch, lieben Christen gmein* on Palm
   Sunday (6 of 24) and *Ihr lieben Christen, freut euch nun* (Rejoice, Rejoice Ye Christians Dear) on the last Sundays (7 of 28). One
   witness more for the day that does not give them would put them under the line, as most of the
-  lists in other languages below would, and either book of new songs ([§8.A.1](#s8-a-1)).
+  lists in other languages below would, and either book of new songs ([§8.A.1](#s8-a-1)). On Good
+  Friday *Christus, der uns selig macht* (Christ, who makes us blessed; 8 of 17), which the Hermannstadt hymnal of 1770 brings to
+  the table, has just three fifths of the witnesses of *Da Jesus an dem Kreuze stund* (Our Blessed Savior Seven Times Spoke) (13): one
+  witness more for that hymn would put it under the line.
 - **Thompson's lists.** The four lists from Thompson's dissertation give hymns for most days of
   the table. Without them the leading hymn would change on five days: Trinity 7 would have
   *Warum betrübst du dich, mein Herz* (Why art thou troubled, my heart) at its head, above *Vater unser* (Our Father), Trinity 19 *Aus tiefer
   Not* (From Depths of Woe I Cry to Thee) alone at its head, St Michael's Day *Herr Gott, dich loben alle wir* (Lord God, to Thee We Give All Praise) level with *Nun lob,
   mein Seel, den Herren* (My Soul, Now Praise Your Maker), and Quasimodogeniti and St Mary Magdalene would have no hymn of their
-  witnesses. The hymns shown would change on nine more days.
+  witnesses. The hymns shown would change on ten more days.
   For example:
   - Advent 4 would gain *Christ, unser Herr, zum Jordan kam* (To Jordan Came the Christ, Our Lord);
+  - Good Friday would lose *Christus, der uns selig macht*, which Magdeburg 1632 gives it;
   - Easter Day would gain *Erstanden ist der heilige Christ* (The holy Christ is risen);
   - the apostles' days would have *O Herre Gott, dein göttlich Wort* (O God, Our Lord, Your Holy Word) alone.
 - **The lists in other languages.** Counted, the four Finnish handbooks would change the hymns
@@ -27948,14 +27970,16 @@ is the number of old witnesses that do give this hymn.
   its witnesses (*Christ lag in Todesbanden*, 3 of 13).
 
   The two Danish books, Jesperssøn's gradual of 1573 (the parts of it that the workbook takes) and
-  Guldberg's hymnal of 1778, would change seven days. Pentecost would have *Nun bitten wir den
+  Guldberg's hymnal of 1778, would change eight days. Pentecost would have *Nun bitten wir den
   Heiligen Geist* (To God the Holy Spirit Let Us Pray), which both give it, at its head (29 of 35), above *Komm, Heiliger Geist, Herre
   Gott* (Come, Holy Ghost, God and Lord) (28), with *Komm, Gott Schöpfer, Heiliger Geist* raised to 18; Easter Monday would have
   *Christ ist erstanden*, the gradual's Easter song from the pulpit, as a hymn of its witnesses (3
   of 5), in place of the assigned hymns, and Quasimodogeniti would gain it (3 of 11), level with
   *Christ lag in Todesbanden*; on Christmas Day *Vom Himmel kam der Engel Schar* would fall below
-  the line (19 of 39); and on the Sunday after Christmas, Quinquagesima and Palm Sunday the hymns
-  on the line would fall under it. Counted with the Finnish, Slovak, Czech and Hungarian lists,
+  the line (19 of 39); on the Sunday after Christmas, Quinquagesima and Palm Sunday the hymns on
+  the line would fall under it; and on Good Friday *Christus, der uns selig macht* would fall below
+  three fifths of *Da Jesus an dem Kreuze stund*, which Jesperssøn's gradual sings after the sermon
+  (8 of 18, to 14). Counted with the Finnish, Slovak, Czech and Hungarian lists,
   they would also drop *Es spricht der Unweisen Mund wohl* (The Mouth of Fools Doth God Confess) on Sexagesima (9 of 37).
 
   The four Icelandic books, Guðbrandur's *Vísnabók*, whose Gospel psalms are none another witness's
