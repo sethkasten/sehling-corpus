@@ -124,12 +124,14 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   the book's page and the image of the scan, 24 more): the songs that Laurenti (1660-1722), director of music at the
   cathedral of Bremen, wrote on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with the
   three days of Christmas, Easter and Pentecost, New Year, the Epiphany, the feasts of Mary, Maundy Thursday, Good
-  Friday, the Ascension, St John the Baptist and St Michael: 148 songs on 74 days, two to a day (the second headed "II."), four on
-  Christmas Day and one on Maundy Thursday and on Good Friday. The scan has no text layer. The songs and their pages are
+  Friday, the Ascension, St John the Baptist and St Michael: 148 songs on 74 days, two to a day (the second headed
+  "II."), four on Christmas Day and one on Maundy Thursday and on Good Friday. The scan has no text layer. The songs and their pages are
   the register's ("Richtige Verzeichnung derer Lieder", by first lines), the day of each page the scan's table of
   contents, which the headings of the pages where the days meet confirm; Pentecost Monday's first line is the page's,
-  which the register shortens. The tunes the songs name are not transcribed, nor the closing "Demühtiges Lob- und
-  Dank-Lied", which is for no day. The songs were written for the book, and none is a hymn of the old witnesses; some
+  which the register shortens. The tunes the songs name are not transcribed. The closing "Demühtiges Lob- und
+  Dank-Lied/ Zu JEsu im Glauben gerichtet" (p. 372, "Nun HErr JEsu/ meine Sonne"), Laurenti's thanks for the book,
+  is for no day, and the register does not list it; it is loaded on Thanksgiving, which the book does not name, as a
+  149th row on a 75th day. The songs were written for the book, and none is a hymn of the old witnesses; some
   came into later hymnals, and these are named as the Elberfeld hymnal (1898) or the Lutheran Hymn Index names them:
   nine by the index's row (index_ref: Ermuntert euch, ihr Frommen, TLH 72; Ihr armen Sünder, kommt zu Hauf, KELG 224;
   and the Wisconsin hymnal's of 1912), three by the Elberfeld hymnal's spelling (same_as); the rest by their own first

@@ -385,7 +385,8 @@ def main():
         ('Laurenti, Evangelia melodica (1700): the songs that Laurentius Laurenti, director of music at the cathedral of '
          'Bremen, wrote on the Gospel of each Sunday and feast (Bremen, 1700), one witness: Advent to the 27th Sunday '
          'after Trinity, with the feasts, two songs to a day (four on Christmas Day, one on Maundy Thursday and Good '
-         'Friday), 148 songs on 74 days, by first line and the page of the book, with a literal English gloss. The songs '
+         'Friday), 148 songs on 74 days, and on Thanksgiving, which the book does not name, the song of thanks that '
+         'closes it, by first line and the page of the book, with a literal English gloss. The songs '
          'were written for the book; those that later hymnals took up are named by the Lutheran Hymn Index\'s row or by '
          'the Elberfeld hymnal\'s spelling, the rest by their own first lines. An old German witness, but of new songs, '
          'which Appendix 8.A does not count.', BODY),

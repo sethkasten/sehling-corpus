@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 13,771 prescriptions from 110 witnesses, in two layers that must be kept apart.
+The database holds 13,772 prescriptions from 110 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 12,944 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 12,945 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1728,8 +1728,9 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   - Johann Christoph Olearius's *Evangelischer Lieder-Schatz* (Jena, 1705–07), the hymn on the Gospel of
     each Sunday and feast of the year that he treats and preached on;
   - Laurentius Laurenti's *Evangelia melodica* (Bremen, 1700), the songs that the director of music
-    at the cathedral of Bremen wrote on the Gospel of each Sunday and feast, two to most days, each
-    named by its own first line unless the index or a later hymnal names it;
+    at the cathedral of Bremen wrote on the Gospel of each Sunday and feast, two to most days, and,
+    on Thanksgiving, the song of thanks that closes the book, each named by its own first line unless
+    the index or a later hymnal names it;
   - the *Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern* (Wernigerode, 1755), a song
     written for the book on the Gospel of each Sunday and feast, each named by its own first line;
   - Johann Sartorius's *Sonn- und Fest-Tägliche Andachten* (Hermannstadt, 1747), the church music
@@ -1869,7 +1870,7 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,087 of its 4,572 hymns have one; most of the rest are songs in other languages whose
+it. 2,087 of its 4,573 hymns have one; most of the rest are songs in other languages whose
 original is not known, and the new songs of Laurenti's book of 1700 and the Wernigerode book of
 1755 (`HYMN_GUIDE.md`).
 
