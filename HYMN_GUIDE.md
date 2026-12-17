@@ -1998,9 +1998,17 @@ nützlichen Gebrauch des öffentlichen Gottes-Dienstes, und Auffmunterung gottse
 übersetzet* (Hermann-Stadt: Stadt-Druckerey, 1747; [1] leaf, 164 pp., [13] leaves; VD18 10929800) to music for the
 services of the year. The copy is the Göttingen library's, which it digitized (Niedersächsische Staats- und
 Universitätsbibliothek, PPN723932387); it is not in the repository, and its page images were read one by one. The
-book's page is the image's number less two. A later printing (Hermannstadt, 1768) is bound with the Hermannstadt
-hymnal of 1770 in the copy of the Württembergische Landesbibliothek (Gesangbuch-Datenbank no. 8693); its texts for
-the first Sundays of Advent are those of 1747.
+book's page is the image's number less two. A later printing (Hermannstadt: Samuel Schardi, 1768; 135 pp.; VD18
+1411092X) is bound with the Hermannstadt hymnal of 1770 in the copy of the Württembergische Landesbibliothek
+(Gesangbuch-Datenbank no. 8693), which the library has digitized (http://digital.wlb-stuttgart.de/purl/kxp1748011448;
+its page is the image's number less six). It reprints the 1747 cycle. Its register ("Wie die Andachten nach Ordnung
+derer Son- und Festtage nach einander folgen") has the same days in the same order, and the days compared page by
+page give the same hymns and stanzas: Advent 1 (*Nun freut euch*, stanzas 1, 4, 5 and 6), Trinity 12 (*Allein zu
+dir*, stanza 1 for "C. C.", and *Ein Arzt ist uns gegeben* from stanza 4) and Easter Tuesday (*Surrexit Christus
+hodie*, stanza by stanza in Latin and German). It prints Easter Tuesday's Gospel "Luc. 24, 36.-47.", where 1747 has
+"Luc. 34, 36. 37". It is not loaded as a witness of its own. The hymnal of 1770, arranged by the articles of faith,
+has no list of hymns for the Sundays: only lists for the four days of penitence, for the Passion sermons of Lent on
+Mondays and Thursdays, and a twelve-week cycle of hymns for the weekday prayers.
 
 Each day's piece (*Andacht*) sets its Gospel, or a saying of it, and Bible sayings that answer it for the solo
 voices (Bassus, Tenor, "C. C.", "A. T.", "C. A. T. B." and the like), a little verse of its own, and stanzas of the
