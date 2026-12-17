@@ -35,7 +35,18 @@ SEASON = ['Advent','Christmas Eve','Christmas','Sunday after Christmas',"New Yea
           'Holy Week','Holy Monday','Holy Tuesday','Holy Wednesday','Maundy Thursday','Good Friday',
           'Holy Saturday','Easter Vigil','Easter',
           'Ascension','Sunday after Ascension','Pentecost','Trinity Sunday','Trinity']
+# days placed after another: the last things (the Hermannstadt hymnal's) after Trinity 25-27, and the weekday Passion
+# sermons of Lent (the same book's) after their Sunday
+AFTER = {'The Last Sundays': ('Trinity 25-27', 1)}
+for _sunday in ('Lent 1 (Invocavit)', 'Lent 2 (Reminiscere)', 'Lent 3 (Oculi)', 'Lent 4 (Laetare)', 'Lent 5 (Judica)'):
+    _name = _sunday[_sunday.index('(') + 1:-1]
+    AFTER[f'Monday of {_name}'] = (_sunday, 1)
+    AFTER[f'Thursday of {_name}'] = (_sunday, 2)
 def sort_key(occ):
+    if occ in AFTER:
+        base, k = AFTER[occ]
+        b = sort_key(base)
+        return b[:3] + (b[3] + '\x7f' + str(k),)
     for i, s in enumerate(SEASON):
         if occ == s or occ.startswith(s + ' '):
             m = re.search(r'(\d+)', occ[len(s):])
@@ -390,6 +401,17 @@ def main():
          'were written for the book; those that later hymnals took up are named by the Lutheran Hymn Index\'s row or by '
          'the Elberfeld hymnal\'s spelling, the rest by their own first lines. An old German witness, but of new songs, '
          'which Appendix 8.A does not count.', BODY),
+        ('Hermannstadt hymnal (1770): "Das vollständig vermehrte Herrmannstädtische Gesang-Buch" (Hermannstadt: Schardi, '
+         '1770), arranged by the articles of faith, one witness in two parts. Its hymns under the headings of the feasts and '
+         'seasons, as seasonal groups: Advent, Christmas season, New Year (with the hymns for the new year), Epiphany, '
+         'Passiontide (with the Passion after Matthew and the chorales sung within it), Easter season, Ascension, Pentecost, '
+         'Trinity Sunday (with the creeds), St Michael for the angels, Thanksgiving for the prayers for rain, sunshine and '
+         'the harvest, and The Last Sundays for the last things; 207 rows. And its order of hymns for the Passion sermons of '
+         'Lent, on the Monday and Thursday after each Sunday, Invocavit to Judica, and on Holy Monday, Maundy Thursday and '
+         'Good Friday; 16 rows, three of them an alternative. By first line and the page of the book, with a literal '
+         'English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, else '
+         'by its own first line. An old German witness, which Appendix 8.A counts only for Maundy Thursday and Good Friday.',
+         BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
