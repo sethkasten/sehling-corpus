@@ -1,0 +1,150 @@
+seq,day_printed,day,number,page,pdf_page,first_line,author,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,Am 1. Advents-Sonntage,Advent 1,,1,25,JEsu was hat dich getrieben,Laurentius Laurenti,"Jesus, what drove thee",,German,,,,,,The first song of the day.
+2,Am 1. Advents-Sonntage,Advent 1,,2,26,JEsu der du bist gekommen,Laurentius Laurenti,"Jesus, thou who art come",,German,,,,,,"The second song of the day (""II."")."
+3,Am 2. Advents-Sonntage,Advent 2,,4,28,Es sind schon die letzten Zeiten,Laurentius Laurenti,These are already the last times,,German,certain,,,,Es sind schon die letzten Zeiten,"The first song of the day; named as the Elberfeld hymnal (1898) prints it, giving it to Laurenti."
+4,Am 2. Advents-Sonntage,Advent 2,,7,31,Der Richter hat sich auffgemacht,Laurentius Laurenti,The Judge has set out,,German,,,,,,"The second song of the day (""II."")."
+5,Am 3. Advents-Sonntage,Advent 3,,9,33,Ach/ ach! es ist ein elend Ding,Laurentius Laurenti,"Ah, ah, it is a wretched thing",,German,,,,,,The first song of the day.
+6,Am 3. Advents-Sonntage,Advent 3,,11,35,Ich will mein Elend klagen,Laurentius Laurenti,I will lament my misery,,German,,,,,,"The second song of the day (""II."")."
+7,Am 4. Advents-Sonntage,Advent 4,,13,37,JEsu laß mich täglich zeugen,Laurentius Laurenti,"Jesus, let me bear witness daily",,German,,,,,,The first song of the day.
+8,Am 4. Advents-Sonntage,Advent 4,,15,39,Weil wir sind ausgesandt,Laurentius Laurenti,Since we are sent out,,German,,,,,,"The second song of the day (""II."")."
+9,Am 1. Weynachts-Tage,Christmas,,18,42,Nun ist die süsse Friedens-Zeit,Laurentius Laurenti,Now is the sweet time of peace,,German,,,,,,The first of the four songs on the Christmas Gospel.
+10,Am 1. Weynachts-Tage,Christmas,,19,43,Nun ist die Freuden-Zeit erfüllt,Laurentius Laurenti,Now the time of joy is fulfilled,,German,,,,,,The second of the four songs on the Christmas Gospel.
+11,Am 1. Weynachts-Tage,Christmas,,22,46,Ermuntert euch zur Freude,Laurentius Laurenti,Rouse yourselves to joy,,German,,,,,,"Headed ""III. Theil"": the third of the four songs on the Christmas Gospel."
+12,Am 1. Weynachts-Tage,Christmas,,24,48,Heut freue dich du Christen-Schaar,Laurentius Laurenti,"Today rejoice, you band of Christians",,German,,,,,,The fourth of the four songs on the Christmas Gospel.
+13,Am 2. Weynachts-Tage,"Christmas (Second Day, 26 Dec)",,27,51,Ach bedenke doch die Güte,Laurentius Laurenti,"Ah, consider the goodness",,German,,,,,,The first song of the day.
+14,Am 2. Weynachts-Tage,"Christmas (Second Day, 26 Dec)",,29,53,Bedenke doch mein Hertz,Laurentius Laurenti,"Consider, my heart",,German,,,,,,"The second song of the day (""II."")."
+15,Am 3. Weynachts-Tage,"Christmas (Third Day, 27 Dec)",,30,54,Du wesendliches Wort,Laurentius Laurenti,Thou essential Word,,German,certain,,,,Du wesentliches Wort,"The first song of the day; named as the Elberfeld hymnal (1898) prints it, giving it to Laurenti."
+16,Am 3. Weynachts-Tage,"Christmas (Third Day, 27 Dec)",,32,56,Das Licht bricht ein mit hellen Schein,Laurentius Laurenti,The light breaks in with bright shining,,German,,,,,,"The second song of the day (""II."")."
+17,Am Sonntage nach Weynachten,Sunday after Christmas,,34,58,Verwundre dich/ und dencke nach,Laurentius Laurenti,"Marvel, and reflect",,German,,,,,,The first song of the day.
+18,Am Sonntage nach Weynachten,Sunday after Christmas,,36,60,Nimmer von den Tempel kommen,Laurentius Laurenti,Never to leave the temple,,German,,,,,,"The second song of the day (""II."")."
+19,Am Neu-Jahrs-Tage,New Year (Circumcision),,38,62,Wer sich im Geist beschneidet,Laurentius Laurenti,Whoever is circumcised in the spirit,,German,probable,,WELS12 589,He Who in Spirit Suffers,,"The first song of the day; named by WELS12 589, a New Year hymn of this first line."
+20,Am Neu-Jahrs-Tage,New Year (Circumcision),,41,65,Seele/ kanstu was ergründen,Laurentius Laurenti,"Soul, canst thou fathom anything",,German,,,,,,"The second song of the day (""II."")."
+21,Am Sonntage nach Neu-Jahr,Sunday after New Year,,43,67,Ach angenehmes Leben,Laurentius Laurenti,"Ah, pleasant life",,German,,,,,,The first song of the day.
+22,Am Sonntage nach Neu-Jahr,Sunday after New Year,,45,69,Gott sorget für die Seinen,Laurentius Laurenti,God cares for his own,,German,,,,,,"The second song of the day (""II."")."
+23,Am Tage der Offenbahrung Christi/ oder Heiligen 3. König-Fest,Epiphany,,48,72,Wer im Hertzen will erfahren,Laurentius Laurenti,Whoever would learn in his heart,,German,,,,,,The first song of the day.
+24,Am Tage der Offenbahrung Christi/ oder Heiligen 3. König-Fest,Epiphany,,50,74,Ach wie erschrikt die böse Welt,Laurentius Laurenti,"Ah, how the wicked world takes fright",,German,,,,,,"The second song of the day (""II."")."
+25,Am 1. Sonntage nach Epiphan.,Epiphany 1,,53,77,Ach wie seelig ist die Weise,Laurentius Laurenti,"Ah, how blessed is the way",,German,,,,,,The first song of the day.
+26,Am 1. Sonntage nach Epiphan.,Epiphany 1,,55,79,Ach wo ist mein Freund geblieben,Laurentius Laurenti,"Ah, where has my friend stayed",,German,,,,,,"The second song of the day (""II."")."
+27,Am 2. Sonntage nach Epiphan.,Epiphany 2,,57,81,Wie freuet sich mein gantzes ich,Laurentius Laurenti,How my whole self rejoices,,German,,,,,,The first song of the day.
+28,Am 2. Sonntage nach Epiphan.,Epiphany 2,,59,83,Das ist ein rechtes Hochzeit-Fest,Laurentius Laurenti,That is a true wedding feast,,German,,,,,,"The second song of the day (""II."")."
+29,Am 3. Sonntage nach Epiphan.,Epiphany 3,,62,86,Ach GOtt es hat mich gantz verderbt,Laurentius Laurenti,"Ah God, it has wholly corrupted me",,German,certain,,WELS12 88,"Alas, My God, the Leprosy",,"The first song of the day; named by WELS12 88, which names Laurenti."
+30,Am 3. Sonntage nach Epiphan.,Epiphany 3,,64,88,Weil alle Menschen von Natur,Laurentius Laurenti,Since all men by nature,,German,,,,,,"The second song of the day (""II."")."
+31,Am 4. Sonntage nach Epiphan.,Epiphany 4,,66,90,Ach mein Schifflein will versinken,Laurentius Laurenti,"Ah, my little ship is about to sink",,German,,,,,,The first song of the day.
+32,Am 4. Sonntage nach Epiphan.,Epiphany 4,,68,92,Du bist ins Schiff getreten ein,Laurentius Laurenti,Thou hast stepped into the ship,,German,,,,,,"The second song of the day (""II."")."
+33,Auff Mariä Reinigung,Purification of Mary (2 Feb),,71,95,Wie wird doch so gering,Laurentius Laurenti,How lightly is held,,German,,,,,,"The first song of the day; Fiedler's Kancyonał (1880) has it in Polish as no. 131, Przecz tak lekce waży."
+34,Auff Mariä Reinigung,Purification of Mary (2 Feb),,73,97,Ach daß ein jeder nehm in acht,Laurentius Laurenti,"Ah, that everyone would heed",,German,,,,,,"The second song of the day (""II."")."
+35,Am 5. Sonntage nach Epiphan.,Epiphany 5,,76,100,Der Saame/ den GOtt hat gestreut,Laurentius Laurenti,The seed that God has scattered,,German,,,,,,The first song of the day.
+36,Am 5. Sonntage nach Epiphan.,Epiphany 5,,77,101,Muß es denn also geschehen,Laurentius Laurenti,Must it then so happen,,German,,,,,,"The second song of the day (""II."")."
+37,Am 6. Sonntage nach Epiphan.,Epiphany 6,,80,104,Wem GOtt will offenbahren,Laurentius Laurenti,To whom God will reveal,,German,,,,,,The first song of the day.
+38,Am 6. Sonntage nach Epiphan.,Epiphany 6,,82,106,Diß ist mein lieber Sohn,Laurentius Laurenti,This is my beloved Son,,German,,,,,,"The second song of the day (""II."")."
+39,Am Sonntage Septuagesima,Septuagesima,,85,109,Was ist mein Hertz doch lieblicher,Laurentius Laurenti,"What is more lovely, my heart",,German,,,,,,The first song of the day.
+40,Am Sonntage Septuagesima,Septuagesima,,87,111,Ach laß mein Hertz dein Weinberg seyn,Laurentius Laurenti,"Ah, let my heart be thy vineyard",,German,,,,,,"The second song of the day (""II."")."
+41,Am Sonntage Sexagesima,Sexagesima,,90,114,Ach wie lieblich ist zu hören,Laurentius Laurenti,"Ah, how lovely it is to hear",,German,,,,,,The first song of the day.
+42,Am Sonntage Sexagesima,Sexagesima,,92,116,O Mensch/ wie ist dein Hertz bestellt,Laurentius Laurenti,"O man, how is thy heart arrayed",,German,certain,,WELS12 281,"O Man, How Is Thy Heart Arrayed?",,"The second song of the day (""II.""); named by WELS12 281, as the Elberfeld hymnal (1898) names it; it gives the hymn to Laurenti."
+43,Am Sonntage Esto mihi,Quinquagesima (Estomihi),,94,118,Fließt ihr Augen/ fließt von Thränen,Laurentius Laurenti,"Flow, you eyes, flow with tears",,German,certain,,WELS12 156,"Weep, Mine Eyes, with Tears O'erflowing",,"The first song of the day; named by WELS12 156, which names Laurenti."
+44,Am Sonntage Esto mihi,Quinquagesima (Estomihi),,98,122,Kommt ihr Blinden/ kommt am Wege,Laurentius Laurenti,"Come, you blind, come by the wayside",,German,,,,,,"The second song of the day (""II."")."
+45,Am Sonntage Invocavit,Lent 1 (Invocavit),,99,123,Wer kan es doch ausdencken,Laurentius Laurenti,Who can think it out,,German,,,,,,The first song of the day.
+46,Am Sonntage Invocavit,Lent 1 (Invocavit),,101,125,Seele stehe fest im Glauben,Laurentius Laurenti,"Soul, stand firm in faith",,German,,,,,,"The second song of the day (""II."")."
+47,Am Sonntage Reminiscere,Lent 2 (Reminiscere),,104,128,Geh aus mein Hertz/ nun ist es Zeit,Laurentius Laurenti,"Go out, my heart, now it is time",,German,,,,,,The first song of the day.
+48,Am Sonntage Reminiscere,Lent 2 (Reminiscere),,106,130,Wo soll ich mehr umflehen,Laurentius Laurenti,Where else shall I plead,,German,,,,,,"The second song of the day (""II."")."
+49,Am Sonntage Oculi,Lent 3 (Oculi),,109,133,Wie grausahm hat der Feind verderbt,Laurentius Laurenti,How cruelly the enemy has corrupted,,German,,,,,,The first song of the day.
+50,Am Sonntage Oculi,Lent 3 (Oculi),,111,135,Wie seelig sind die Gottes Wort,Laurentius Laurenti,How blessed are they of God's word,,German,,,,,,"The second song of the day (""II."")."
+51,Am Sonntage Lætare,Lent 4 (Laetare),,114,138,Das Leben ist ein Pilgrimschafft,Laurentius Laurenti,Life is a pilgrimage,,German,,,,,,The first song of the day.
+52,Am Sonntage Lætare,Lent 4 (Laetare),,116,140,Mein Hertz betrübe dich doch nicht,Laurentius Laurenti,"My heart, do not be troubled",,German,,,,,,"The second song of the day (""II."")."
+53,Am Sonntage Judica,Lent 5 (Judica),,119,143,Wer JEsum recht erkennet,Laurentius Laurenti,Whoever truly knows Jesus,,German,,,,,,The first song of the day.
+54,Am Sonntage Judica,Lent 5 (Judica),,121,145,Erschreklich ist zu hören,Laurentius Laurenti,It is dreadful to hear,,German,,,,,,"The second song of the day (""II."")."
+55,Auff Mariä Verkündigung,Annunciation (25 March),,124,148,Heut ist ein angenehmer Tag,Laurentius Laurenti,Today is a pleasant day,,German,,,,,,The first song of the day.
+56,Auff Mariä Verkündigung,Annunciation (25 March),,127,151,O grosser König/ JEsu Christ,Laurentius Laurenti,"O great King, Jesus Christ",,German,,,,,,"The second song of the day (""II."")."
+57,Am Sonntage Palmarum,Palm Sunday,,128,152,Endlich gehet JEsus hin,Laurentius Laurenti,At last Jesus goes forth,,German,,,,,,The first song of the day.
+58,Am Sonntage Palmarum,Palm Sunday,,130,154,Liebster JEsu sey gepreiset,Laurentius Laurenti,"Dearest Jesus, be praised",,German,,,,,,"The second song of the day (""II."")."
+59,Am Grünen Donnertstage,Maundy Thursday,,132,156,Hier ist der HErr zu gegen,Laurentius Laurenti,Here the Lord is present,,German,probable,,WELS12 308,A Food of Heav'nly Savor,,"The day's one song; named by WELS12 308, a hymn of the Lord's Supper of this first line."
+60,Am stillen Freytage,Good Friday,,135,159,Nun ist es alles wol gemacht,Laurentius Laurenti,Now all is well done,,German,,,,,,The day's one song.
+61,Am 1. Oster-Feyertage,Easter,,138,162,Wach auff mein Hertz die Nacht ist hin,Laurentius Laurenti,"Wake up, my heart, the night is gone",,German,certain,,WELS12 194,"Awake, My Heart! the Night Is O'er",,"The first song of the day; named by WELS12 194, which names Laurenti, as the Elberfeld hymnal (1898) names it."
+62,Am 1. Oster-Feyertage,Easter,,140,164,Ach GOtt mich drükt ein schwerer Stein,Laurentius Laurenti,"Ah God, a heavy stone weighs on me",,German,,,,,,"The second song of the day (""II."")."
+63,Am 2. Oster-Feyer-Tage,Easter Monday,,143,167,Geh aus mein Hertz mit Freuden,Laurentius Laurenti,"Go out, my heart, with joy",,German,,,,,,The first song of the day.
+64,Am 2. Oster-Feyer-Tage,Easter Monday,,145,169,JEsu der du bist erstanden,Laurentius Laurenti,"Jesus, thou who art risen",,German,,,,,,"The second song of the day (""II."")."
+65,Am 3. Oster-Feyer-Tage,Easter Tuesday,,148,172,Wenn man von JEsu handelt,Laurentius Laurenti,When one speaks of Jesus,,German,,,,,,The first song of the day.
+66,Am 3. Oster-Feyer-Tage,Easter Tuesday,,151,175,Der Heyland ist gewiß,Laurentius Laurenti,The Savior is certain,,German,,,,,,"The second song of the day (""II."")."
+67,Am 1. Sonntage nach Ostern,Easter 1 (Quasimodogeniti),,154,178,Am Abend/ da der Sabbath war,Laurentius Laurenti,"In the evening, when it was the sabbath",,German,,,,,,The first song of the day.
+68,Am 1. Sonntage nach Ostern,Easter 1 (Quasimodogeniti),,155,179,Nimm hin/ mein Hertz den Heilgen Geist,Laurentius Laurenti,"Receive, my heart, the Holy Spirit",,German,,,,,,"The second song of the day (""II.""); the register prints ""den Heilgen G.""."
+69,Am 2. Sonntage nach Ostern,Easter 2 (Misericordias Domini),,158,182,Du bist ein guter Hirt,Laurentius Laurenti,Thou art a good shepherd,,German,,,,,,The first song of the day.
+70,Am 2. Sonntage nach Ostern,Easter 2 (Misericordias Domini),,161,185,Hört was uns JEsus offenbahrt,Laurentius Laurenti,Hear what Jesus reveals to us,,German,,,,,,"The second song of the day (""II."")."
+71,Am 3. Sonntage nach Ostern,Easter 3 (Jubilate),,163,187,O grosse Seeligkeit,Laurentius Laurenti,O great blessedness,,German,,,,,,The first song of the day.
+72,Am 3. Sonntage nach Ostern,Easter 3 (Jubilate),,166,190,Mein Hertz schick dich zum Leiden,Laurentius Laurenti,"My heart, prepare thyself for suffering",,German,,,,,,"The second song of the day (""II."")."
+73,Am 4. Sonntage nach Ostern,Easter 4 (Cantate),,168,192,Wie des HErren JEsu Leben,Laurentius Laurenti,As the life of the Lord Jesus,,German,,,,,,The first song of the day.
+74,Am 4. Sonntage nach Ostern,Easter 4 (Cantate),,170,194,Wo gehstu liebster JEsu hin,Laurentius Laurenti,"Whither goest thou, dearest Jesus",,German,,,,,,"The second song of the day (""II."")."
+75,Am 5. Sonntage nach Ostern,Easter 5 (Rogate),,173,197,Woldem der fest im Glauben steht,Laurentius Laurenti,Blessed is he who stands firm in faith,,German,,,,,,The first song of the day.
+76,Am 5. Sonntage nach Ostern,Easter 5 (Rogate),,176,200,Liebster Vater ich erschein,Laurentius Laurenti,"Dearest Father, I appear",,German,,,,,,"The second song of the day (""II."")."
+77,Am Fest der Himmelfahrt Christi,Ascension,,178,202,Als eilff der Jünger an der Zahl,Laurentius Laurenti,"When the disciples, eleven in number",,German,,,,,,The first song of the day.
+78,Am Fest der Himmelfahrt Christi,Ascension,,181,205,O süsses Gnaden-Wort,Laurentius Laurenti,O sweet word of grace,,German,,,,,,"The second song of the day (""II."")."
+79,Am 6. Sonntage nach Ostern,Sunday after Ascension (Exaudi),,184,208,Komm Tröster/ komm hernieder,Laurentius Laurenti,"Come, Comforter, come down",,German,certain,,,,"Komm, Tröster, komm hernieder","The first song of the day; named as the Elberfeld hymnal (1898) prints it, giving it to Laurenti."
+80,Am 6. Sonntage nach Ostern,Sunday after Ascension (Exaudi),,186,210,Was JEsus uns verkündigt hat,Laurentius Laurenti,What Jesus has proclaimed to us,,German,,,,,,"The second song of the day (""II."")."
+81,Am 1. Pfingst-Feyertage,Pentecost,,189,213,O Lieb/ o Lieb/ o Wunder-Krafft,Laurentius Laurenti,"O love, O love, O wondrous power",,German,,,,,,The first song of the day.
+82,Am 1. Pfingst-Feyertage,Pentecost,,192,216,O Seele prüfe doch dein Hertz,Laurentius Laurenti,"O soul, examine thy heart",,German,,,,,,"The second song of the day (""II."")."
+83,Am 2. Pfingst-Feyer-Tage,Pentecost Monday,,194,218,Also hat GOtt die Welt geliebet und geschätzet,Laurentius Laurenti,So has God loved and esteemed the world,,German,,,,,,"The first song of the day; the register gives ""Also hat GOtt die Welt geliebt""; the first line is the page's."
+84,Am 2. Pfingst-Feyer-Tage,Pentecost Monday,,196,220,Gott hat warlich nicht gesendet,Laurentius Laurenti,God truly has not sent,,German,,,,,,"The second song of the day (""II."")."
+85,Am 3. Pfingst-Feyer-Tage,Pentecost Tuesday,,200,224,Warlich/ Warlich spricht der Mund,Laurentius Laurenti,"Verily, verily, says the mouth",,German,,,,,,The first song of the day.
+86,Am 3. Pfingst-Feyer-Tage,Pentecost Tuesday,,202,226,Das ist ein Hirt der Schaff allein,Laurentius Laurenti,That is the one shepherd of the sheep,,German,,,,,,"The second song of the day (""II."")."
+87,Am Fest der Heil. Dreyeinigkeit,Trinity Sunday,,205,229,Mein Hertze mach dich auff,Laurentius Laurenti,"My heart, rise up",,German,,,,,,The first song of the day.
+88,Am Fest der Heil. Dreyeinigkeit,Trinity Sunday,,207,231,O Seele laß des Geistes Schwerdt,Laurentius Laurenti,"O soul, let the Spirit's sword",,German,,,,,,"The second song of the day (""II."")."
+89,Am 1. Sonntage nach Trinitat.,Trinity 1,,210,234,Laß dich O Mensch bewegen,Laurentius Laurenti,"Let thyself be moved, O man",,German,,,,,,The first song of the day.
+90,Am 1. Sonntage nach Trinitat.,Trinity 1,,214,238,Ihr Armen voll Beschwerden,Laurentius Laurenti,"You poor, full of troubles",,German,,,,,,"The second song of the day (""II."")."
+91,Am 2. Sonntage nach Trinitat.,Trinity 2,,217,241,Gott hat ein grosses Mahl bereit,Laurentius Laurenti,God has prepared a great supper,,German,,,,,,The first song of the day.
+92,Am 2. Sonntage nach Trinitat.,Trinity 2,,221,245,Weil viele sich ausschliessen,Laurentius Laurenti,Since many shut themselves out,,German,,,,,,"The second song of the day (""II."")."
+93,Am 3. Sonntage nach Trinitat.,Trinity 3,,223,247,Ihr armen Sünder kommt zu Hauff,Laurentius Laurenti,"You poor sinners, come together",,German,certain,,KELG 224,"Oh, Come, Ye Sinners, Straying Long",,"The first song of the day; named by KELG 224, as the Elberfeld hymnal (1898) names it; it gives the hymn to Laurenti."
+94,Am 3. Sonntage nach Trinitat.,Trinity 3,,225,249,Kehre wieder liebste Seele,Laurentius Laurenti,"Return, dearest soul",,German,,,,,,"The second song of the day (""II."")."
+95,Am 4. Sonntage nach Trinitat.,Trinity 4,,229,253,O himmlische Barmhertzigkeit,Laurentius Laurenti,O heavenly mercy,,German,probable,,WELS12 491,O Mercy Thou of Heaven's Clime,,"The first song of the day; named by WELS12 491, a hymn of love of the neighbour of this first line."
+96,Am 4. Sonntage nach Trinitat.,Trinity 4,,231,255,Richtet nicht/ ihr Menschen-Kinder,Laurentius Laurenti,"Judge not, you children of men",,German,,,,,,"The second song of the day (""II."")."
+97,Am 5. Sonntage nach Trinitat.,Trinity 5,,234,258,Seelig ist wer sich mit Macht,Laurentius Laurenti,Blessed is he who with might,,German,,,,,,The first song of the day.
+98,Am 5. Sonntage nach Trinitat.,Trinity 5,,236,260,Wenn man sein Hertz gen Himmel wendt,Laurentius Laurenti,When one turns one's heart to heaven,,German,,,,,,"The second song of the day (""II."")."
+99,Am 6. Sonntage nach Trinitat.,Trinity 6,,238,262,Wer wünschet nicht für Gott Gerecht,Laurentius Laurenti,Who does not wish to be righteous before God,,German,,,,,,The first song of the day.
+100,Am 6. Sonntage nach Trinitat.,Trinity 6,,245,269,Wie ist die Welt so Feindtschafft voll,Laurentius Laurenti,How full of enmity the world is,,German,,,,,,"The second song of the day (""II."")."
+101,Am 7. Sonntage nach Trinitat.,Trinity 7,,246,270,Das ist des rechten Glaubens Art,Laurentius Laurenti,That is the way of true faith,,German,,,,,,The first song of the day.
+102,Am 7. Sonntage nach Trinitat.,Trinity 7,,248,272,JEsu Jammer-volles Hertze,Laurentius Laurenti,Jesus' heart full of pity,,German,,,,,,"The second song of the day (""II."")."
+103,Am 8. Sonntage nach Trinitat.,Trinity 8,,251,275,Hütet euch ihr frommen Hertzen,Laurentius Laurenti,"Beware, you godly hearts",,German,,,,,,The first song of the day.
+104,Am 8. Sonntage nach Trinitat.,Trinity 8,,253,277,Die nichts als Herr Herr sagen,Laurentius Laurenti,"Those who say nothing but Lord, Lord",,German,,,,,,"The second song of the day (""II."")."
+105,Am 9. Sonntage nach Trinitat.,Trinity 9,,256,280,Ihr Menschen denkt im Leben,Laurentius Laurenti,"You men, consider in life",,German,,,,,,The first song of the day.
+106,Am 9. Sonntage nach Trinitat.,Trinity 9,,259,283,Halt Hauß/ o Mensch in dies'r Zeit,Laurentius Laurenti,"Keep house, O man, in this time",,German,,,,,,"The second song of the day (""II."")."
+107,Am 10. Sonntage nach Trinitat.,Trinity 10,,261,285,O Thränen-Guß! denn JEsus läst,Laurentius Laurenti,O flood of tears! for Jesus lets,,German,,,,,,The first song of the day.
+108,Am 10. Sonntage nach Trinitat.,Trinity 10,,264,288,O Welt die Stund und Zeiten,Laurentius Laurenti,"O world, the hour and times",,German,,,,,,"The second song of the day (""II."")."
+109,Am 11. Sonntage nach Trinitat.,Trinity 11,,267,291,O Gar ungleiches pahr,Laurentius Laurenti,O quite unequal pair,,German,,,,,,The first song of the day.
+110,Am 11. Sonntage nach Trinitat.,Trinity 11,,270,294,Was wiltu dich doch rühmen,Laurentius Laurenti,Why wilt thou boast,,German,,,,,,"The second song of the day (""II."")."
+111,Am 12. Sonntage nach Trinitat.,Trinity 12,,272,296,Hat dich o Mensch/ taub/ stumm und blind,Laurentius Laurenti,"Has [sin made] thee, O man, deaf, dumb and blind",,German,,,,,,The first song of the day.
+112,Am 12. Sonntage nach Trinitat.,Trinity 12,,274,298,HErr JEsu sey gepriesen,Laurentius Laurenti,"Lord Jesus, be praised",,German,,,,,,"The second song of the day (""II."")."
+113,Am 13. Sonntage nach Trinitat.,Trinity 13,,276,300,Seelig sind die Glaubens-Augen,Laurentius Laurenti,Blessed are the eyes of faith,,German,,,,,,The first song of the day.
+114,Am 13. Sonntage nach Trinitat.,Trinity 13,,279,303,Diß ist die Summa der Gebot,Laurentius Laurenti,This is the sum of the commandments,,German,,,,,,"The second song of the day (""II."")."
+115,Am 14. Sonntage nach Trinitat.,Trinity 14,,282,306,O Jammer und Elende,Laurentius Laurenti,O misery and wretchedness,,German,,,,,,The first song of the day.
+116,Am 14. Sonntage nach Trinitat.,Trinity 14,,285,309,Wie wenig sind zu dieser Zeit,Laurentius Laurenti,How few there are at this time,,German,,,,,,"The second song of the day (""II."")."
+117,Am 15. Sonntage nach Trinitat.,Trinity 15,,287,311,Wie lange wiltu hincken,Laurentius Laurenti,How long wilt thou limp,,German,,,,,,The first song of the day.
+118,Am 15. Sonntage nach Trinitat.,Trinity 15,,291,315,Warumb wiltu doch für Morgen,Laurentius Laurenti,Why wilt thou [worry] for tomorrow,,German,,,,,,"The second song of the day (""II."")."
+119,Am 16. Sonntage nach Trinitat.,Trinity 16,,294,318,Mein Hertz denck an dein Ende,Laurentius Laurenti,"My heart, think of thy end",,German,,,,,,The first song of the day.
+120,Am 16. Sonntage nach Trinitat.,Trinity 16,,297,321,Die Zeit bricht an/ du must davon,Laurentius Laurenti,"The time comes, thou must depart",,German,,,,,,"The second song of the day (""II."")."
+121,Am 17. Sonntage nach Trinitat.,Trinity 17,,300,324,Was ist am Sabbath deine Pflicht,Laurentius Laurenti,What is thy duty on the sabbath,,German,,,,,,The first song of the day.
+122,Am 17. Sonntage nach Trinitat.,Trinity 17,,302,326,Hochmühtigs Hertz wo denkstu hin,Laurentius Laurenti,"Proud heart, whither are thy thoughts",,German,,,,,,"The second song of the day (""II."")."
+123,Am 18. Sonntage nach Trinitat.,Trinity 18,,304,328,Wie ist der Phariseer Geist,Laurentius Laurenti,How is the Pharisees' spirit,,German,,,,,,The first song of the day.
+124,Am 18. Sonntage nach Trinitat.,Trinity 18,,306,330,Das grösseste Gebot ist Gott von Hertzen lieben,Laurentius Laurenti,The greatest commandment is to love God from the heart,,German,,,,,,"The second song of the day (""II."")."
+125,Am 19. Sonntage nach Trinitat.,Trinity 19,,309,333,Wie sehnet sich der Herr im Geist,Laurentius Laurenti,How the Lord longs in spirit,,German,,,,,,The first song of the day.
+126,Am 19. Sonntage nach Trinitat.,Trinity 19,,311,335,Die Noht ist groß/ und mancherley,Laurentius Laurenti,The need is great and manifold,,German,,,,,,"The second song of the day (""II."")."
+127,Am 20. Sonntage nach Trinitat.,Trinity 20,,313,337,Auff/ auff mein Hertz ermuntre dich,Laurentius Laurenti,"Up, up, my heart, rouse thyself",,German,,,,,,The first song of the day.
+128,Am 20. Sonntage nach Trinitat.,Trinity 20,,316,340,Der König ladet groß und klein,Laurentius Laurenti,The King invites great and small,,German,,,,,,"The second song of the day (""II."")."
+129,Am 21. Sonntage nach Trinitat.,Trinity 21,,319,343,Wie spühret doch ein Krancker nach,Laurentius Laurenti,How a sick man seeks after,,German,,,,,,The first song of the day.
+130,Am 21. Sonntage nach Trinitat.,Trinity 21,,321,345,Wenn soll ein Ende nehmen,Laurentius Laurenti,When shall [it] come to an end,,German,,,,,,"The second song of the day (""II."")."
+131,Am 22. Sonntage nach Trinitat.,Trinity 22,,324,348,Seele sey bereit zu geben,Laurentius Laurenti,"Soul, be ready to give",,German,,,,,,The first song of the day.
+132,Am 22. Sonntage nach Trinitat.,Trinity 22,,327,351,Wie lang hat Gott Gedult,Laurentius Laurenti,How long God is patient,,German,,,,,,"The second song of the day (""II."")."
+133,Am 23. Sonntage nach Trinitat.,Trinity 23,,330,354,Wie stellet doch der Schlangen-List,Laurentius Laurenti,How the serpent's cunning lays [its snare],,German,,,,,,The first song of the day.
+134,Am 23. Sonntage nach Trinitat.,Trinity 23,,332,356,Gebt Gott/ was Gottes ist,Laurentius Laurenti,Give to God what is God's,,German,,,,,,"The second song of the day (""II."")."
+135,Am 24. Sonntage nach Trinitat.,Trinity 24,,335,359,O Mensch/ liegstu in deinem Blut,Laurentius Laurenti,"O man, liest thou in thy blood",,German,,,,,,The first song of the day.
+136,Am 24. Sonntage nach Trinitat.,Trinity 24,,337,361,O JEsu Christ mein Leben,Laurentius Laurenti,"O Jesus Christ, my life",,German,,,,,,"The second song of the day (""II."")."
+137,Am 25. Sonntage nach Trinitat.,Trinity 25,,339,363,Wenn ihr nun der Verwüstung Greul,Laurentius Laurenti,When you now [see] the abomination of desolation,,German,,,,,,The first song of the day.
+138,Am 25. Sonntage nach Trinitat.,Trinity 25,,342,366,Was bricht für eine Zeit herein,Laurentius Laurenti,What a time is breaking in,,German,,,,,,"The second song of the day (""II."")."
+139,Am 26. Sonntage nach Trinitat.,Trinity 26,,346,370,Wenn dort des Allerhöchsten Sohn,Laurentius Laurenti,When there the Son of the Most High,,German,,,,,,The first song of the day.
+140,Am 26. Sonntage nach Trinitat.,Trinity 26,,349,373,Kommt ihr getreuen Knechte,Laurentius Laurenti,"Come, you faithful servants",,German,,,,,,"The second song of the day (""II."")."
+141,Am 27. Sonntage nach Trinitat.,Trinity 27,,353,377,Ermuntert euch ihr Frommen,Laurentius Laurenti,"Rouse yourselves, you godly",,German,certain,,TLH 72,"Rejoice, Rejoice, Believers",,"The first song of the day; named by TLH 72, as the Elberfeld hymnal (1898) names it; WELS12 694 names Laurenti."
+142,Am 27. Sonntage nach Trinitat.,Trinity 27,,355,379,O Thörichtes Geschlecht/ o blindes Erden-Wesen,Laurentius Laurenti,"O foolish race, O blind earthly being",,German,,,,,,"The second song of the day (""II.""); the register abbreviates the line."
+143,Am Fest-Tage St. Johannes,St John the Baptist (24 June),,359,383,Wie ist der HErr so wunderbahr,Laurentius Laurenti,How wonderful the Lord is,,German,,,,,,The first song of the day.
+144,Am Fest-Tage St. Johannes,St John the Baptist (24 June),,360,384,Gott sey gelobt mit Freuden,Laurentius Laurenti,God be praised with joy,,German,,,,,,"The second song of the day (""II."")."
+145,Am Mariæ Heimsuchungs-Fest,Visitation of Mary (2 July),,363,387,Steh auff betrübte Seele,Laurentius Laurenti,"Arise, troubled soul",,German,,,,,,The first song of the day.
+146,Am Mariæ Heimsuchungs-Fest,Visitation of Mary (2 July),,365,389,Nun mein Geist soll GOtt ergeben,Laurentius Laurenti,Now my spirit shall be devoted to God,,German,,,,,,"The second song of the day (""II."")."
+147,Am Fest-Tage Michaelis,St Michael (29 Sept),,368,392,Wer dort den Engeln gleich,Laurentius Laurenti,"Whoever there, like the angels",,German,,,,,,The first song of the day.
+148,Am Fest-Tage Michaelis,St Michael (29 Sept),,370,394,Die Engel die im Himmels-Licht,Laurentius Laurenti,The angels who in heaven's light,,German,,,,,,"The second song of the day (""II."")."
+149,Demühtiges Lob- und Dank-Lied/ Zu JEsu im Glauben gerichtet,Thanksgiving,,372,396,Nun HErr JEsu/ meine Sonne,Laurentius Laurenti,"Now, Lord Jesus, my sun",,German,,,,,,"The book's closing song, which it gives to no day and the register does not list: Laurenti's thanks for the book (""Du weist/ was mich angetrieben/ Daß ich dieses Werck geschrieben""). Loaded on Thanksgiving, which the book does not name."

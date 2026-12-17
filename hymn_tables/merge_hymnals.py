@@ -75,6 +75,69 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   after Easter Day and by two before Trinity Sunday). The hymns his sections only mention are not loaded. Olearius, deacon at Arnstadt, preached on
   these hymns (he expounded Nun danket alle Gott on the Sunday after Christmas 1703, in place of the exordium): his
   list is a scheme like Carpzov's, an old German witness, which Appendix 8.A counts.
+- The "Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern" (Wernigerode: Waisenhaus, printed by Johann
+  Georg Struck, 1755; the copy of the Universitäts- und Landesbibliothek Sachsen-Anhalt in two files, "Betrachtungen der
+  Sonn-und Festtaglichen Evangelien in Liedern (Vernigerode 1755)-1-100.pdf" and "-101-201.pdf"; the rows give the page
+  of the whole scan, 1-201, and the book's page, four less): the song on the Gospel of each Sunday and feast, by its
+  number and first line, songs 2-100, with the Gospel and the tune that its heading names in the note. They run from
+  Advent to the 27th Sunday after Trinity, with the three days of Christmas, New Year, Epiphany, Holy Week, the second
+  and third days of Easter and Pentecost, the feasts of Mary (with her Nativity), St John the Baptist, St Michael, the
+  apostles' days, St Nicholas ('St Nicholas (6 Dec)', new to the database), St Lawrence, Holy Cross, St Catherine, All
+  Saints, the Reformation and the dedication of a church ('Church Dedication'). The second and third days of Christmas
+  each have a second song, for the day kept as St Stephen's or St John's (loaded on 'St Stephen (26 Dec)' and 'St John
+  the Evangelist (27 Dec)'), and the Sunday after New Year, Palm Sunday and the 27th Sunday after Trinity two or three,
+  one for each Gospel their headings give. Song 1 ("Ein Sonntagslied") and song 101 (the "Schluß-Betrachtung") are for
+  no day and are not loaded; the Ascension's heading is printed without its number (44). The book prints each stanza as
+  prose: the first line is the stanza's first verse line by the metre of its tune, in the book's spelling. The book
+  does not name its author (its prefatory poem asks the reader to remember "den Verfasser"); the Halle library's
+  catalogue gives it to Count Heinrich Ernst zu Stolberg-Wernigerode (1716-1778). The songs were written for the book:
+  none is, by its first line, a hymn of the other witnesses, and each is named by its own first line. An old German
+  witness, but a book of new songs, which names none of the hymns the other witnesses choose among: Appendix 8.A does
+  not count it.
+- Johann Sartorius's "Sonn- und Fest-Tägliche Andachten, Über die gewöhnliche Ewangelische Texte, Bestehend aus
+  Übereinstimmenden Sprüchen, Heiliger Schrifft, und meist üblichen Ewangelischen Kirchen-Liedern ... In die Music
+  übersetzet" (Hermannstadt: Stadt-Druckerey, 1747; VD18 10929800; the Göttingen copy, which the Niedersächsische
+  Staats- und Universitätsbibliothek digitized, PPN723932387, read on its page images; the rows give the book's page
+  where the day's piece begins and the image of the scan, two more): the texts of the church music that Sartorius
+  (1712-1787), cantor at Hermannstadt and afterwards pastor at Holzmengen, set for each Sunday and feast, made of Bible
+  sayings for the solo voices, a little verse of his own, and stanzas of the church's hymns, most for the choir
+  ("Chor."), some for the solo voices ("C. C.", "A. T." and the like). They run from Advent to the 27th Sunday after
+  Trinity, then the feasts: the apostles' days, the feasts of Mary, St John the Baptist, St Michael, and the second and
+  third days of Christmas, Easter and Pentecost, 82 days; day_printed is the entry of the register (pp. 165-167), which
+  puts them in the order of the year. Loaded: each hymn that a day's piece sings, one row for each hymn and day, with
+  the stanzas sung in the note, the hymn stanzas of the solo voices too (often lines of "Ach bleib bei uns" or "Ach
+  Gott, wie manches Herzeleid"); not the Bible choruses, the verse of his own, its refrains, or short pieces in verse
+  that are no known hymn's stanzas (New Year's aria "Sey JEsu mein JEsu", St Matthew's "HErr, wenn dein Wort mir wäre
+  nicht"). Easter Day (a scene in madrigal verse) and the Visitation (the Magnificat in prose) sing no hymn, and the
+  Passion music printed after the register is not loaded: 128 rows on 80 days. A hymn is named by the lexicon, else
+  by the Lutheran Hymn Index's row (index_ref), else by the spelling of another list that has it (same_as: Olearius's
+  "O großer Gott von Macht" and "Ach, was soll ich Sünder machen", Ludecus's "Surrexit Christus hodiè Alleluia",
+  Bach's "Liebster Immanuel, Herzog der Frommen", and the German that Fiedler's Polish hymnal gives for two of its
+  hymns, "Meinen Jesum, der sich hat" and, 'probable', "Wenn ich in Angst und Not"), else by the title the book gives
+  it ("Warum sind wir doch verliebt", original), else by its own first line. The cycle is
+  the hymns of one church's music for the year, like Bach's at Leipzig: an old German witness, which Appendix 8.A
+  counts.
+- Laurentius Laurenti's "Evangelia Melodica, Das ist: Geistliche Lieder/ Und Lobgesänge/ Nach dem Sinn Der
+  ordentlichen Sonn- und Fest-Tages Evangelien ... Nach Bekandten Melodien mit Fleiß eingerichtet; Auch daneben Zu
+  einigen Musicalischen Jahrgängen/ nach neuen Melodien/ gewidmet" (Bremen: Johann Wessel, 1700; VD17 1:667299H; the
+  Göttingen copy, which the Niedersächsische Staats- und Universitätsbibliothek digitized, PPN492783985; the rows give
+  the book's page and the image of the scan, 24 more): the songs that Laurenti (1660-1722), director of music at the
+  cathedral of Bremen, wrote on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with the
+  three days of Christmas, Easter and Pentecost, New Year, the Epiphany, the feasts of Mary, Maundy Thursday, Good
+  Friday, the Ascension, St John the Baptist and St Michael: 148 songs on 74 days, two to a day (the second headed
+  "II."), four on Christmas Day and one on Maundy Thursday and on Good Friday. The scan has no text layer. The songs and their pages are
+  the register's ("Richtige Verzeichnung derer Lieder", by first lines), the day of each page the scan's table of
+  contents, which the headings of the pages where the days meet confirm; Pentecost Monday's first line is the page's,
+  which the register shortens. The tunes the songs name are not transcribed. The closing "Demühtiges Lob- und
+  Dank-Lied/ Zu JEsu im Glauben gerichtet" (p. 372, "Nun HErr JEsu/ meine Sonne"), Laurenti's thanks for the book,
+  is for no day, and the register does not list it; it is loaded on Thanksgiving, which the book does not name, as a
+  149th row on a 75th day. The songs were written for the book, and none is a hymn of the old witnesses; some
+  came into later hymnals, and these are named as the Elberfeld hymnal (1898) or the Lutheran Hymn Index names them:
+  nine by the index's row (index_ref: Ermuntert euch, ihr Frommen, TLH 72; Ihr armen Sünder, kommt zu Hauf, KELG 224;
+  and the Wisconsin hymnal's of 1912), three by the Elberfeld hymnal's spelling (same_as); the rest by their own first
+  lines, and of these "Wie wird doch so gering" (the Purification) groups with the Polish hymn that Fiedler's
+  Kancyonał (1880) heads with that German first line (no. 131). An old German witness, but a book of new songs, like
+  the Wernigerode book: Appendix 8.A does not count it.
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -229,6 +292,11 @@ LISTS = [
     ('Vopelius, Neu Leipziger Gesangbuch (1682)', 'Vopelius_1682_Kirchen_Ordnung.csv', 'its Kirchen-Ordnung', set()),
     ('Olearius, Evangelischer Lieder-Schatz (1705-07)', 'Olearius_1705-07_Lieder_Schatz.csv', 'its hymns on the Gospels',
      set()),
+    ('Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)', 'Wernigerode_1755_Gospel_Songs.csv',
+     'its songs on the Gospels', {'St Nicholas (6 Dec)'}),
+    ('Sartorius, Sonn- und Fest-Tägliche Andachten (1747)', 'Sartorius_1747_Andachten.csv',
+     'the hymns of its church music for the Sundays and feasts', set()),
+    ('Laurenti, Evangelia melodica (1700)', 'Laurenti_1700_Evangelia_Melodica.csv', 'its songs on the Gospels', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -246,6 +314,9 @@ LISTS = [
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
+# old German books of new songs on the Gospels, which Appendix 8.A does not count
+WERNIGERODE = 'Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)'
+LAURENTI = 'Laurenti, Evangelia melodica (1700)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

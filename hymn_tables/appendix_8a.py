@@ -2,7 +2,8 @@
 """Make the table of Appendix 8.A of LITURGICAL_AND_ECCLESIASTICAL_LIFE.md from hymns.db.
 
 The rules are those of §8.A.2. Only the old witnesses are counted, and of them not the lists in
-other languages than German, the Finnish, the Slovak, the Czech, the Hungarian, the Danish and the Icelandic (§8.A.1); one hymn is one row, with the identities of the Compare by day sheet
+other languages than German, the Finnish, the Slovak, the Czech, the Hungarian, the Danish and the Icelandic, nor
+the two books of new songs on the Gospels, Laurenti's (1700) and the Wernigerode book (1755) (§8.A.1); one hymn is one row, with the identities of the Compare by day sheet
 of hymns.xlsx; grouped entries are shared out; a season counts only for the feast at its head;
 and a hymn is shown when it has at least three witnesses, three fifths of the leading hymn's and
 a quarter of the day's. Like export_xlsx.py, it needs openpyxl.
@@ -49,6 +50,10 @@ CZECH, HUNGARIAN = {merge_zavorka.WITNESS}, {merge_eperjes.WITNESS, merge_hymnal
 DANISH = {merge_hymnals.JESPERSSON, merge_hymnals.GULDBERG}
 ICELANDIC = {merge_hymnals.VISNABOK, *merge_hymnals.GRADUALE}
 OTHER_LANGUAGES = FINNISH | SLOVAK | CZECH | HUNGARIAN | DANISH | ICELANDIC
+# the old German books of new songs for the Sundays, which name none of the hymns the other witnesses choose among:
+# Laurenti's "Evangelia melodica" (1700) and the Wernigerode "Betrachtungen der Sonn- und Festtäglichen Evangelien in
+# Liedern" (1755). Not counted (§8.A.1)
+NEW_SONGS = {merge_hymnals.LAURENTI, merge_hymnals.WERNIGERODE}
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 
@@ -107,7 +112,8 @@ def build(exclude=(), count=()):
     day_h = collections.defaultdict(lambda: collections.defaultdict(set))
     if not _ROWS: _ROWS.extend(X.load())
     for r in _ROWS:
-        if r['wit'] in MODERN or r['wit'] in exclude or GENERIC.match(r['ident'] or ''): continue
+        if r['wit'] in MODERN or r['wit'] in NEW_SONGS or r['wit'] in exclude or GENERIC.match(r['ident'] or ''):
+            continue
         if traditions.tradition(r['wit']) != 'Lutheran': continue     # an Anglican or Moravian list
         if r['wit'] in OTHER_LANGUAGES and r['wit'] not in count: continue
         for d in days_of(r['occ']):
