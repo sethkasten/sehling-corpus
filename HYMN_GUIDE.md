@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **13,623 prescriptions** from **109 witnesses**, 92 of them Lutheran and seventeen the
+The database holds **13,771 prescriptions** from **110 witnesses**, 93 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 12,796 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 12,944 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -213,6 +213,7 @@ The hymnals and compilations below are Lutheran too.
 | Olearius, *Evangelischer Lieder-Schatz* (Jena, four volumes, 1705-07), its hymns on the Gospels | 75 | 1 | The hymn on the Gospel of each Sunday and feast that heads his section on it, Advent to the 27th Sunday after Trinity, with the feasts, by first line, volume and page; an old German witness, a scheme like Carpzov's, which Appendix 8.A counts |
 | *Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern* (Wernigerode, 1755), its songs on the Gospels | 99 | 1 | A song written for the book on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with the feasts and saints' days, by number, first line and page, with a literal English gloss and the Gospel and tune its heading names; each by its own first line; an old German witness of new songs, which Appendix 8.A does not count |
 | Sartorius, *Sonn- und Fest-Tägliche Andachten* (Hermannstadt, 1747), the hymns of its church music | 128 | 1 | The hymns whose stanzas the music for each Sunday and feast sings among its Bible sayings, Advent to the 27th Sunday after Trinity, with the feasts, one row for each hymn and day, by the first line of the first stanza sung and the page of the book, with a literal English gloss and the stanzas in the note; an old German witness, like Bach's Leipzig usage, which Appendix 8.A counts |
+| Laurenti, *Evangelia melodica* (Bremen, 1700), its songs on the Gospels | 148 | 1 | The songs Laurenti wrote for the book on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with the feasts, two to most days, by first line and the page of the book, with a literal English gloss; each by its own first line, unless the Lutheran Hymn Index or the Elberfeld hymnal names it; an old German witness of new songs, which Appendix 8.A does not count |
 | Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
@@ -878,7 +879,7 @@ feasts of St Stephen and St John, under which some of the old witnesses
 give hymns for those days.
 The Gospel for Estomihi is printed "Luk. 18, 31—48", for 31–43.
 
-**What it shows.** 92 of its 310 hymns are found in another witness. Of the
+**What it shows.** 158 of its 310 hymns are found in another witness. Of the
 68 days of Appendix 8.A for which it gives hymns, it gives on 34 a hymn that
 the old German witnesses give for the day, and on 7 the table's leading
 hymn: *Gelobet seist du, Jesu Christ* on Christmas Day, *Ich ruf zu dir* on
@@ -1986,7 +1987,7 @@ other witnesses choose among: the table does not count it (`NEW_SONGS` in `appen
 §8.A.1). Counted, it would add a witness on 69 of the table's 70 days, raising each day's total by one, and
 change the hymns shown only on the four days whose hymns have just a quarter of the day's witnesses since
 Sartorius's list was counted (the book's §8.A.4): the Sunday after Christmas, Quinquagesima, Palm Sunday and
-the last Sundays.
+the last Sundays. Laurenti's book of new songs (below) is set aside in the same way.
 
 #### Sartorius's Sonn- und Fest-Tägliche Andachten (1747)
 
@@ -2062,6 +2063,60 @@ a quarter of the day's: 22 days, not 30, have a hymn with two thirds of their wi
 Oculi, Misericordias Domini, Cantate and Trinity 13 and 15 fall just short), and four hymns stand at just a quarter
 (the book's §8.A.4). The figures that §8.A.4 quotes for the lists in other languages change with it (and above,
 under each list).
+
+#### Laurenti's Evangelia melodica (1700)
+
+Laurentius Laurenti (1660-1722), cantor and director of music at the cathedral of Bremen, wrote the songs of his
+*Evangelia Melodica, Das ist: Geistliche Lieder/ Und Lobgesänge/ Nach dem Sinn Der ordentlichen Sonn- und Fest-Tages
+Evangelien* (Bremen: Johann Wessel, 1700; VD17 1:667299H) on the Gospel of each Sunday and feast, "Nach Bekandten
+Melodien mit Fleiß eingerichtet", and offered them also "Zu einigen Musicalischen Jahrgängen/ nach neuen Melodien".
+The copy is the Göttingen library's, which it digitized (Niedersächsische Staats- und Universitätsbibliothek,
+PPN492783985); it is not in the repository, and the scan has no text layer. The book's page is the image's number
+less 24.
+
+The songs run from Advent to the 27th Sunday after Trinity, with the feasts in their places in the year: the three
+days of Christmas, Easter and Pentecost, New Year, the Epiphany, the Purification, the Annunciation, Maundy Thursday,
+Good Friday and the Ascension. St John the Baptist, the Visitation and St Michael follow the Sundays (pp. 359-371). A day has two
+songs, the second headed "II.", but Christmas Day has four (the third headed "III. Theil") and Maundy Thursday and
+Good Friday one each: 148 songs on 74 days. The register of first lines ("Richtige Verzeichnung derer Lieder") ends
+the book. The closing "Demühtiges Lob- und Dank-Lied" (pp. 372-376), which is for no day, is not loaded.
+
+`merge_hymnals.py` loads the 148 songs (`hymn_tables/Laurenti_1700_Evangelia_Melodica.csv`) as the witness
+`Laurenti, Evangelia melodica (1700)`, with sources such as `Laurenti, Evangelia melodica (1700) (via its songs on
+the Gospels; item 1, p. 1, PDF p. 25)`. A row gives the day as the heading prints it, the first line in the book's
+spelling, a literal gloss, the page and the image of the scan ("PDF p."); its note says which of the day's songs it
+is. The songs and their pages are the register's, and the day of each page is the scan's table of contents, which
+the headings confirm where the days meet (p. 27, the second day of Christmas; p. 71, the Purification; p. 143,
+Easter Monday; p. 194, Pentecost Monday; p. 217, Trinity 2). Pentecost Monday's first line is the page's, "Also hat
+GOtt die Welt geliebet und geschätzet": the register shortens it to "Also hat GOtt die Welt geliebt", the first line
+of other hymns, the Elberfeld hymnal's no. 332 among them. The tunes the songs name are not transcribed.
+
+The songs were written for the book, and none is a hymn of the old witnesses. Some came into later hymnals, the
+Elberfeld hymnal (1898) among them, which has seven. Nine rows are named by the Lutheran Hymn Index's row
+(`index_ref`), and so take its English title: "Ermuntert euch ihr Frommen" (Trinity 27; TLH 72, *Rejoice, Rejoice,
+Believers*), "Ihr armen Sünder kommt zu Hauff" (Trinity 3; KELG 224), and seven hymns of the Wisconsin Synod's
+German hymnal of 1912: "Ach GOtt es hat mich gantz verderbt" (Epiphany 3; WELS12 88), "O Mensch/ wie ist dein Hertz
+bestellt" (Sexagesima; WELS12 281), "Fließt ihr Augen/ fließt von Thränen" (Quinquagesima; WELS12 156), "Wach auff
+mein Hertz die Nacht ist hin" (Easter; WELS12 194), and, 'probable', since the index has only their first lines and
+the hymnal's section for them, New Year's "Wer sich im Geist beschneidet" (WELS12 589, among the New Year hymns),
+Maundy Thursday's "Hier ist der HErr zu gegen" (WELS12 308, among the sacraments) and Trinity 4's "O himmlische
+Barmhertzigkeit" (WELS12 491, under love of the neighbour). Three take the Elberfeld hymnal's spelling (`same_as`):
+*Es sind schon die letzten Zeiten* (Advent 2), *Du wesentliches Wort* (the third day of Christmas) and *Komm,
+Tröster, komm hernieder* (Exaudi). The other 136 keep their own first lines. One of them, the Purification's "Wie
+wird doch so gering" (p. 71), is the German that Fiedler's Polish *Kancyonał* (1880) prints over its no. 131,
+*Przecz tak lekce waży*, on its page for the Purification; its first stanza renders Laurenti's line for line. The
+workbook groups the two by that first line, and Fiedler's three rows of it, on Trinity 8, 14 and 19, are now
+'certain'. So eight of Laurenti's songs share an identity with another witness: seven with the Elberfeld hymnal,
+four of them on the same day (Advent 2, Sexagesima, Easter and Trinity 27); two with Fiedler's (*O Mensch, wie ist
+dein Herz bestellt*, on Sexagesima there too, and *Wie wird doch so gering*); and *Ermuntert euch, ihr Frommen* also
+with four modern lists, which sing it in Advent or on St Lucy's day.
+
+**Appendix 8.A.** Like the Wernigerode book, Laurenti's is old and German, but its songs were written for it, and it
+names none of the hymns the old witnesses choose among: the table does not count it (`NEW_SONGS` in
+`appendix_8a.py`; the book's §8.A.1). Counted, it would add a witness on 68 of the table's 70 days (not St Mary
+Magdalene's or the apostles' days), and change the hymns shown only on the four days whose hymns have just a quarter
+of the day's witnesses (the book's §8.A.4): the Sunday after Christmas, Quinquagesima, Palm Sunday and the last
+Sundays. Counted together, the two books would add a witness on 69 days and change the same four.
 
 #### Guðbrandur's Vísnabók (1612)
 
@@ -2344,7 +2399,8 @@ original's first line and 15 as Heczko's Kancjonał names the same hymn (`same_a
 first lines. A hymn takes the German that the second register gives for its page, 'certain' where the
 first lines agree word for word (*Potężnym grodem jest nam Bóg*, *Ein feste Burg ist unser Gott*; *Zdaj na
 Pana swe drogi*, *Befiehl du deine Wege*), 'probable' where they agree in sense, or where the page has two
-hymns and the sense decides. The second register is not proof of translation: it pairs Kochanowski's Psalm
+hymns and the sense decides. No. 131, *Przecz tak lekce waży* (*Wie wird doch so gering*), is 'certain': its
+first stanza renders Laurenti's song for the Purification (1700) line for line. The second register is not proof of translation: it pairs Kochanowski's Psalm
 91, *Kto się w opiekę poda* (p. 320), with *Wer in den Schutz des Höchsten*, and gives German hymns for
 some that Heczko's Kancjonał has as Polish originals (*Wiem dobrze w kogo uwierzyłem*) or ascribes to
 Polish authors (Jan Malina's *Teraz, gdy dokonywa* and *Na woli Pańskiej spolegam*). So a hymn that
@@ -2358,15 +2414,15 @@ czyni* is named by *Was Gott tut, das ist wohlgetan* alone, since Rodigast's and
 that line. *Ciebie Boga znamy, Panem* opens as the Te Deum does ("te Dominum confitemur") and is named so,
 probably; the workbook joins it with Luther's German Te Deum.
 
-**What it shows.** 118 of its 262 hymns are hymns that another witness has, in 293 of its 615 references,
-and 30 references, on 21 days, give a hymn that an old German witness gives on the same day. Most are old
+**What it shows.** 122 of its 262 hymns are hymns that another witness has, in 301 of its 615 references,
+and 33 references, on 21 days, give a hymn that a witness counted in Appendix 8.A gives on the same day. Most are old
 hymns on the Sundays after Trinity where the old lists have them: *Es ist das Heil uns kommen her* on
-Trinity 6 (23 old witnesses) and Trinity 13 (19), *Ach Gott, vom Himmel sieh darein* on Trinity 8 (23),
-*Allein zu dir, Herr Jesu Christ* on Trinity 11 (14), *Ich ruf zu dir, Herr Jesu Christ* on Trinity 21
-(14), *Durch Adams Fall ist ganz verderbt* on Trinity 12 (10) and Trinity 13 (8) and *Kommt her zu mir,
+Trinity 6 (24 old witnesses) and Trinity 13 (19), *Ach Gott, vom Himmel sieh darein* on Trinity 8 (24),
+*Allein zu dir, Herr Jesu Christ* on Trinity 11 (15), *Ich ruf zu dir, Herr Jesu Christ* on Trinity 21
+(14), *Durch Adams Fall ist ganz verderbt* on Trinity 12 (11) and Trinity 13 (8) and *Kommt her zu mir,
 spricht Gottes Sohn* on Trinity 1 (8); with *Herr Christ, der einig Gotts Sohn* on Advent 3 (12), *Es
 spricht der Unweisen Mund wohl* on Sexagesima (9) and *Mit Fried und Freud ich fahr dahin* at the
-Purification (24). It has 69 hymns in common with Heczko's Kancjonał, but only 12 references give the
+Purification (25). It has 69 hymns in common with Heczko's Kancjonał, but only 12 references give the
 same hymn on the same day as Heczko's choice, and 19 the same as the Elberfeld hymnal of 1898's. It is a
 modern witness (`MODERN`), which the table of Appendix 8.A does not count.
 
@@ -3337,9 +3393,9 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,082 of the workbook's 4,432 hymns, and 9,393 of its 13,229
+So 2,087 of the workbook's 4,572 hymns, and 9,405 of its 13,377
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
-the table (57 from the index, 65 from *Hymnoglypt*), 1,724 whose own title
+the table (57 from the index, 65 from *Hymnoglypt*), 1,729 whose own title
 is English, and 45 by rules 4 and 5. Before, 334 had one.
 
 The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of

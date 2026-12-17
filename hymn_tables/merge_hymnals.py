@@ -117,6 +117,25 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   it ("Warum sind wir doch verliebt", original), else by its own first line. The cycle is
   the hymns of one church's music for the year, like Bach's at Leipzig: an old German witness, which Appendix 8.A
   counts.
+- Laurentius Laurenti's "Evangelia Melodica, Das ist: Geistliche Lieder/ Und Lobgesänge/ Nach dem Sinn Der
+  ordentlichen Sonn- und Fest-Tages Evangelien ... Nach Bekandten Melodien mit Fleiß eingerichtet; Auch daneben Zu
+  einigen Musicalischen Jahrgängen/ nach neuen Melodien/ gewidmet" (Bremen: Johann Wessel, 1700; VD17 1:667299H; the
+  Göttingen copy, which the Niedersächsische Staats- und Universitätsbibliothek digitized, PPN492783985; the rows give
+  the book's page and the image of the scan, 24 more): the songs that Laurenti (1660-1722), director of music at the
+  cathedral of Bremen, wrote on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with the
+  three days of Christmas, Easter and Pentecost, New Year, the Epiphany, the feasts of Mary, Maundy Thursday, Good
+  Friday, the Ascension, St John the Baptist and St Michael: 148 songs on 74 days, two to a day (the second headed "II."), four on
+  Christmas Day and one on Maundy Thursday and on Good Friday. The scan has no text layer. The songs and their pages are
+  the register's ("Richtige Verzeichnung derer Lieder", by first lines), the day of each page the scan's table of
+  contents, which the headings of the pages where the days meet confirm; Pentecost Monday's first line is the page's,
+  which the register shortens. The tunes the songs name are not transcribed, nor the closing "Demühtiges Lob- und
+  Dank-Lied", which is for no day. The songs were written for the book, and none is a hymn of the old witnesses; some
+  came into later hymnals, and these are named as the Elberfeld hymnal (1898) or the Lutheran Hymn Index names them:
+  nine by the index's row (index_ref: Ermuntert euch, ihr Frommen, TLH 72; Ihr armen Sünder, kommt zu Hauf, KELG 224;
+  and the Wisconsin hymnal's of 1912), three by the Elberfeld hymnal's spelling (same_as); the rest by their own first
+  lines, and of these "Wie wird doch so gering" (the Purification) groups with the Polish hymn that Fiedler's
+  Kancyonał (1880) heads with that German first line (no. 131). An old German witness, but a book of new songs, like
+  the Wernigerode book: Appendix 8.A does not count it.
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -275,6 +294,7 @@ LISTS = [
      'its songs on the Gospels', {'St Nicholas (6 Dec)'}),
     ('Sartorius, Sonn- und Fest-Tägliche Andachten (1747)', 'Sartorius_1747_Andachten.csv',
      'the hymns of its church music for the Sundays and feasts', set()),
+    ('Laurenti, Evangelia melodica (1700)', 'Laurenti_1700_Evangelia_Melodica.csv', 'its songs on the Gospels', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -292,8 +312,9 @@ LISTS = [
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
-# an old German book of new songs on the Gospels, which Appendix 8.A does not count
+# old German books of new songs on the Gospels, which Appendix 8.A does not count
 WERNIGERODE = 'Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)'
+LAURENTI = 'Laurenti, Evangelia melodica (1700)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

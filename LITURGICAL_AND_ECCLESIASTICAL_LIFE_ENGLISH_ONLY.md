@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 13,623 prescriptions from 109 witnesses, in two layers that must be kept apart.
+The database holds 13,771 prescriptions from 110 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,7 +1717,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 12,796 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 12,944 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1730,6 +1730,9 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     hymns of the Leipzig churches for each Sunday and feast, Advent to the 27th Sunday after Trinity;
   - Johann Christoph Olearius's *Evangelischer Lieder-Schatz* (Jena, 1705–07), the hymn on the Gospel of
     each Sunday and feast of the year that he treats and preached on;
+  - Laurentius Laurenti's *Evangelia melodica* (Bremen, 1700), the songs that the director of music
+    at the cathedral of Bremen wrote on the Gospel of each Sunday and feast, two to most days, each
+    named by its own first line unless the index or a later hymnal names it;
   - the *Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern* (Wernigerode, 1755), a song
     written for the book on the Gospel of each Sunday and feast, each named by its own first line;
   - Johann Sartorius's *Sonn- und Fest-Tägliche Andachten* (Hermannstadt, 1747), the church music
@@ -1869,8 +1872,9 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,082 of its 4,432 hymns have one; most of the rest are songs in other languages whose
-original is not known, and the new songs of the Wernigerode book of 1755 (`HYMN_GUIDE.md`).
+it. 2,087 of its 4,572 hymns have one; most of the rest are songs in other languages whose
+original is not known, and the new songs of Laurenti's book of 1700 and the Wernigerode book of
+1755 (`HYMN_GUIDE.md`).
 
 **Assignments.** On three days where no hymn has three old witnesses, the editor of the database
 assigns a hymn, and two on Easter Monday. On Quinquagesima, whose witnesses are divided, the
@@ -27495,7 +27499,7 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 109 witnesses in [`hymns.db`](#repo-hymns), 40 are counted as old.
+Of the 110 witnesses in [`hymns.db`](#repo-hymns), 40 are counted as old.
 
 | Group | Witnesses |
 |---|---|
@@ -27505,12 +27509,14 @@ Of the 109 witnesses in [`hymns.db`](#repo-hymns), 40 are counted as old.
 | Lists transcribed in Thompson's dissertation (4) | Antwerp 1567; Annaberg 1579; Eler, *Cantica sacra*, 1588; Magdeburg 1632 |
 | Modern studies that collate older sources (1) | Stiller (the Leipzig, Weissenfels and Dresden hymn schedules of Bach's time) |
 
-The other 69 witnesses are **not counted**: 36 modern lists, four Finnish church handbooks, two
+The other 70 witnesses are **not counted**: 36 modern lists, four Finnish church handbooks, two
 Slovak lists, a Czech hymnal, a Hungarian gradual and a Hungarian postil, a Danish gradual and a Danish hymnal, an Icelandic
-book of verse, three editions of the Icelandic gradual, a German book of new songs and seventeen Anglican lists. The book
-of new songs, the *Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern* (Wernigerode, 1755), is old and
-German, but its songs were written for it, one on the Gospel of each day, and it names none of the hymns that the
-other witnesses choose among. Counted, it would add a witness on 69 of the table's 70 days, and change only the four days whose hymns have just a quarter of the day's witnesses ([§8.A.4](#s8-a-4)). Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
+book of verse, three editions of the Icelandic gradual, two German books of new songs and seventeen Anglican lists. The
+books of new songs, Laurentius Laurenti's *Evangelia melodica* (Bremen, 1700) and the *Betrachtungen der Sonn- und
+Festtäglichen Evangelien in Liedern* (Wernigerode, 1755), are old and German, but their songs were written for them,
+on the Gospel of each day, and they name none of the hymns that the old witnesses choose among. Counted, Laurenti's
+book would add a witness on 68 of the table's 70 days and the Wernigerode book on 69, and either or both would change
+only the four days whose hymns have just a quarter of the day's witnesses ([§8.A.4](#s8-a-4)). Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
 The modern witnesses are:
 
 - Krusemark's own series: Years A, B and C, and, on the days the three-year series does not
@@ -27878,7 +27884,7 @@ is the number of old witnesses that do give this hymn.
   *Durch Adams Fall* (All Mankind Fell in Adam's Fall) on Quinquagesima (5 of 20), *Nun freut euch, lieben Christen gmein* on Palm
   Sunday (6 of 24) and *Ihr lieben Christen, freut euch nun* (Rejoice, Rejoice Ye Christians Dear) on the last Sundays (7 of 28). One
   witness more for the day that does not give them would put them under the line, as most of the
-  lists in other languages below would, and the Wernigerode book of new songs ([§8.A.1](#s8-a-1)).
+  lists in other languages below would, and either book of new songs ([§8.A.1](#s8-a-1)).
 - **Thompson's lists.** The four lists from Thompson's dissertation give hymns for most days of
   the table. Without them the leading hymn would change on five days: Trinity 7 would have
   *Warum betrübst du dich, mein Herz* (Why art thou troubled, my heart) at its head, above *Vater unser* (Our Father), Trinity 19 *Aus tiefer

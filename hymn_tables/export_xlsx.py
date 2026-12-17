@@ -382,6 +382,13 @@ def main():
          'Visitation sing no hymn). Each hymn is named by the lexicon, else by the Lutheran Hymn Index\'s row, else by '
          'another list\'s spelling of it, else by its own first line. An old German witness, like Bach\'s usage at '
          'Leipzig, which Appendix 8.A counts.', BODY),
+        ('Laurenti, Evangelia melodica (1700): the songs that Laurentius Laurenti, director of music at the cathedral of '
+         'Bremen, wrote on the Gospel of each Sunday and feast (Bremen, 1700), one witness: Advent to the 27th Sunday '
+         'after Trinity, with the feasts, two songs to a day (four on Christmas Day, one on Maundy Thursday and Good '
+         'Friday), 148 songs on 74 days, by first line and the page of the book, with a literal English gloss. The songs '
+         'were written for the book; those that later hymnals took up are named by the Lutheran Hymn Index\'s row or by '
+         'the Elberfeld hymnal\'s spelling, the rest by their own first lines. An old German witness, but of new songs, '
+         'which Appendix 8.A does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

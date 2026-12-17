@@ -3,7 +3,7 @@
 
 The rules are those of §8.A.2. Only the old witnesses are counted, and of them not the lists in
 other languages than German, the Finnish, the Slovak, the Czech, the Hungarian, the Danish and the Icelandic, nor
-the Wernigerode book of new songs on the Gospels (1755) (§8.A.1); one hymn is one row, with the identities of the Compare by day sheet
+the two books of new songs on the Gospels, Laurenti's (1700) and the Wernigerode book (1755) (§8.A.1); one hymn is one row, with the identities of the Compare by day sheet
 of hymns.xlsx; grouped entries are shared out; a season counts only for the feast at its head;
 and a hymn is shown when it has at least three witnesses, three fifths of the leading hymn's and
 a quarter of the day's. Like export_xlsx.py, it needs openpyxl.
@@ -51,8 +51,9 @@ DANISH = {merge_hymnals.JESPERSSON, merge_hymnals.GULDBERG}
 ICELANDIC = {merge_hymnals.VISNABOK, *merge_hymnals.GRADUALE}
 OTHER_LANGUAGES = FINNISH | SLOVAK | CZECH | HUNGARIAN | DANISH | ICELANDIC
 # the old German books of new songs for the Sundays, which name none of the hymns the other witnesses choose among:
-# the Wernigerode "Betrachtungen der Sonn- und Festtäglichen Evangelien in Liedern" (1755). Not counted (§8.A.1)
-NEW_SONGS = {merge_hymnals.WERNIGERODE}
+# Laurenti's "Evangelia melodica" (1700) and the Wernigerode "Betrachtungen der Sonn- und Festtäglichen Evangelien in
+# Liedern" (1755). Not counted (§8.A.1)
+NEW_SONGS = {merge_hymnals.LAURENTI, merge_hymnals.WERNIGERODE}
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 
