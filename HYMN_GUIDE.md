@@ -63,6 +63,10 @@ py hymn_tables/appendix_8a.py --check    # is Appendix 8.A of the book current?
 table as Markdown; `--check` compares it with the table in the book, and
 `--stats` prints the figures that §8.A.4 quotes. Run it after any change to
 the database, and paste its output over the table in §8.A.3 if they differ.
+Appendix 8.A is frozen until it is redone at the end of the project: a
+witness loaded from now on goes in `LATER` in `appendix_8a.py`, whatever its
+date or language, so that the table stays as it is, and neither the table nor
+the appendix's text is changed for it.
 
 To re-extract from the sources instead — after an OCR fix, say — re-run
 the parsers. The first five *do* need `eko.db` (see `DB_GUIDE.md`), since

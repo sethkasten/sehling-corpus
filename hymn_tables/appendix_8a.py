@@ -63,6 +63,10 @@ ONLY_ON = {merge_hymnals.HERMANNSTADT: {'Maundy Thursday', 'Good Friday'}}
 # section of the book, without making one of them the day's hymn: Ulm 1739's "Anweisung der Gesänge" ("in der Kirchen
 # oder zu Haus"). Not counted (§8.A.1)
 NOT_A_DAYS_HYMN = {merge_hymnals.ULM}
+# Appendix 8.A is frozen until it is redone at the end of the project: a witness loaded from here on goes in LATER and
+# is not counted, whatever its date or language, so that the table stays as it is, and the appendix's text is not
+# changed for it
+LATER = set()
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 
@@ -121,8 +125,8 @@ def build(exclude=(), count=()):
     day_h = collections.defaultdict(lambda: collections.defaultdict(set))
     if not _ROWS: _ROWS.extend(X.load())
     for r in _ROWS:
-        if (r['wit'] in MODERN or r['wit'] in NEW_SONGS or r['wit'] in NOT_A_DAYS_HYMN or r['wit'] in exclude
-                or GENERIC.match(r['ident'] or '')):
+        if (r['wit'] in MODERN or r['wit'] in NEW_SONGS or r['wit'] in NOT_A_DAYS_HYMN or r['wit'] in LATER
+                or r['wit'] in exclude or GENERIC.match(r['ident'] or '')):
             continue
         if traditions.tradition(r['wit']) != 'Lutheran': continue     # an Anglican or Moravian list
         if r['wit'] in OTHER_LANGUAGES and r['wit'] not in count: continue
