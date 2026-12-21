@@ -175,6 +175,21 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   Monday', 'Maundy Thursday' ("Gr. D.") and 'Good Friday' ("Ch. Fr."). A hymn is named by the lexicon, else by the
   Lutheran Hymn Index's row, else by another list's spelling (same_as), else by its own first line. An old German
   witness, which Appendix 8.A counts only for Maundy Thursday and Good Friday (ONLY_ON in appendix_8a.py).
+- The Ulm hymnal of 1739, "Ulmisches Kirchen-Gesang-Buch, Worinnen Alle In Löbl. Stadt und Landschafft beym
+  öffentlichen GOttes-Dienst gebräuchliche ... Gesänge oder Lieder enthalten" (Ulm: Daniel Bartholomäi, 1739), the
+  copy of the Württembergische Landesbibliothek, in two files ("Hymnal Index/Hymnal PDFs for hotd/Ulm (1739)-1-200.pdf"
+  and "-201-465.pdf"; the book's page is the first file's page less 24, and the second file's page plus 176): its
+  "Anweisung der Gesänge, so auf die Sonn-, Fest- und Feyertägliche Evangelia, in der Kirchen oder zu Haus können
+  gebraucht und gesungen werden" (first file, PDF pp. 15-24, "PDF p." of these rows; "p." is the hymn's page, as the
+  list gives it), read on the page images, since the scan has no text layer. Each day's list opens with a section of
+  the book on most days ("Advents-Lieder. Pag. 14. seqq."), which is not a row but the note of the day's first row,
+  and then names two hymns ("It."), three on Quinquagesima and the Regentenfest, with an alternative pair for the
+  Sunday after New Year (the Baptism of Christ) and for Trinity 27 (on Matthew 25). The days are this database's; new
+  to it are 'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)' and "Magistrates' Feast and Oath Day (Ulm)"
+  (the "Regenten-Fest, und folgenden Schwör-Tag"); the "Sabbaths-Feyer" is 'Ordinary Sundays'. A hymn is named by the
+  lexicon, else by the Lutheran Hymn Index's row, else by another list's spelling (same_as), else by its own first
+  line; Paul Gerhardt's "Also hat Gott die Welt geliebt" (p. 120) by its first two lines (original), since other hymns
+  open alike. An old German witness, which Appendix 8.A does not count (NOT_A_DAYS_HYMN in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -343,6 +358,9 @@ LISTS = [
     ('Hermannstadt hymnal (1770)', 'Hermannstadt_1770_Passion_Sermons.csv', 'its order of hymns for the Passion sermons',
      {f'{d} of {s}' for d in ('Monday', 'Thursday') for s in ('Invocavit', 'Reminiscere', 'Oculi', 'Laetare', 'Judica')}
      | {'Holy Monday'}),                       # Holy Monday comes too with Bornemisza's list and the Anglican lists
+    ('Ulm hymnal (1739)', 'Ulm_1739_Anweisung.csv', 'its "Anweisung der Gesänge" on the Gospels',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)', "Magistrates' Feast and Oath Day (Ulm)",
+      'Ordinary Sundays'}),                    # the ordinary Sundays come too with Riga's order
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -365,6 +383,9 @@ WERNIGERODE = 'Betrachtungen der Evangelien in Liedern (Wernigerode, 1755)'
 LAURENTI = 'Laurenti, Evangelia melodica (1700)'
 # an old German hymnal that Appendix 8.A counts only for its Passion-sermon hymns of Maundy Thursday and Good Friday
 HERMANNSTADT = 'Hermannstadt hymnal (1770)'
+# an old German hymnal whose list offers two hymns for a day beside the season's section of the book, "in church or at
+# home", which Appendix 8.A does not count
+ULM = 'Ulm hymnal (1739)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

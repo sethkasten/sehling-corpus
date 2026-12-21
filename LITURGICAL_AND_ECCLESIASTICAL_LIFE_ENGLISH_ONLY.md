@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 15,278 prescriptions from 112 witnesses, in two layers that must be kept apart.
+The database holds 15,450 prescriptions from 113 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,7 +1717,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 14,451 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 14,623 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1745,6 +1745,9 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     the prayers for rain, sunshine and the harvest to Thanksgiving, and the hymns of the last things
     to the last Sundays; and its order of hymns for the Passion sermons of Lent, one hymn to each
     sermon, on the Monday and Thursday of each week and on Good Friday;
+  - the "Anweisung der Gesänge" of the Ulm hymnal of 1739, *Ulmisches Kirchen-Gesang-Buch*, the two
+    hymns (three on two days) that it names for the Gospel of each Sunday and feast, to be sung "in
+    church or at home", besides the section of the book that the day's list opens with;
   - Selnecker's own account of the scheme he kept;
   - four lists that Jason Thompson transcribes in his dissertation (*A Handbook for
     Reconstructing 16th Century Lutheran Masses*, Indiana University, 2013): Antwerp 1567,
@@ -1883,7 +1886,7 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,340 of its 4,907 hymns have one; most of the rest are songs in other languages whose
+it. 2,347 of its 4,942 hymns have one; most of the rest are songs in other languages whose
 original is not known, the new songs of Laurenti's book of 1700 and the Wernigerode book of
 1755, and later German hymns of the Hermannstadt hymnal of 1770 that the index lacks
 (`HYMN_GUIDE.md`).
@@ -27512,7 +27515,7 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 112 witnesses in [`hymns.db`](#repo-hymns), 41 are counted as old.
+Of the 113 witnesses in [`hymns.db`](#repo-hymns), 41 are counted as old.
 
 | Group | Witnesses |
 |---|---|
@@ -27529,14 +27532,20 @@ and Thursdays of Lent and on Holy Monday, which the table does not have, and the
 book prints under the headings of the feasts and seasons are a hymnal's sections, not a choice of
 hymn for a day. Both are in [`hymns.db`](#repo-hymns) and the workbook, but they are not counted.
 
-The other 71 witnesses are **not counted**: 37 modern lists, four Finnish church handbooks, two
+The other 72 witnesses are **not counted**: 37 modern lists, four Finnish church handbooks, two
 Slovak lists, a Czech hymnal, a Hungarian gradual and a Hungarian postil, a Danish gradual and a Danish hymnal, an Icelandic
-book of verse, three editions of the Icelandic gradual, two German books of new songs and seventeen Anglican lists. The
+book of verse, three editions of the Icelandic gradual, two German books of new songs, the Ulm hymnal's list of hymns that
+may be sung on a day, and seventeen Anglican lists. The
 books of new songs, Laurentius Laurenti's *Evangelia melodica* (Bremen, 1700) and the *Betrachtungen der Sonn- und
 Festtäglichen Evangelien in Liedern* (Wernigerode, 1755), are old and German, but their songs were written for them,
 on the Gospel of each day, and they name none of the hymns that the old witnesses choose among. Counted, Laurenti's
 book would add a witness on 68 of the table's 70 days and the Wernigerode book on 69, and either or both would change
-only the four days whose hymns have just a quarter of the day's witnesses ([§8.A.4](#s8-a-4)). Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
+only the four days whose hymns have just a quarter of the day's witnesses ([§8.A.4](#s8-a-4)). The Ulm
+hymnal of 1739 is old and German too, and most of its hymns are the old witnesses' own, but its "Anweisung der
+Gesänge" opens each day's list with a section of the book (the Advent hymns, the Passion hymns) and then names two
+hymns more that may be sung "in church or at home": it does not choose the day's hymn, and the table does not count
+it. Counted, it would add a witness on 67 of the table's 70 days, change the hymns shown on nine of them, and leave
+21 days, not 22, with a hymn of two thirds of their witnesses. Krusemark explains his own lists on pp. 95–96 of `Hymns_ABC_Krusemark.pdf`.
 The modern witnesses are:
 
 - Krusemark's own series: Years A, B and C, and, on the days the three-year series does not
