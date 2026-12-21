@@ -26,6 +26,12 @@ order:
 
 ELW's 'Front matter' (p.1) and 'Psalms' (1, its psalter) aren't hymns and are
 left out, and so are the Church Book's tunes printed apart (469a-472c). build_db.py reads the CSVs (HYMNARY_CSVS) and takes the variants apart.
+
+A hymnal can have more hymns than Hymnary.org's table of it: SUPPLEMENTS names a CSV in its folder (number, first
+line, tune, note) whose rows are added after the table's. The Church Book's are the 62 "Additional Hymns" (589-650)
+of the enlarged book (copyright 1891), which Hymnary's table of the music edition of 1872 lacks, transcribed from the
+scan of its printing of 1900 (CBUELC/Church_Book_for_the_Use_of_Evangelical_Lutheran_Congregations.pdf): the first
+lines its index of first lines gives, and for the numbers that index lost in the scan, the hymn pages'.
 """
 import csv
 import re
@@ -58,6 +64,10 @@ SKIP |= {("CBUELC", f"{n}{letter}") for n, letters in ((469, "abc"), (470, "abcd
          for letter in letters}
 
 
+# hymns a hymnal has beyond Hymnary.org's table of it, from the book: {code: CSV in its folder}
+SUPPLEMENTS = {"CBUELC": "cbuelc_supplement.csv"}
+
+
 def page_number(path, code):
     return int(path.stem[len(code):].lstrip("-") or 1)  # 'TLH1', 'HS98-1', or 'CWS' (one page)
 
@@ -81,6 +91,9 @@ def read_folder(code):
             if not NUMBER.fullmatch(number) or not first_line:
                 raise SystemExit(f"{path.name}: unexpected row {number!r} {first_line!r}")
             out.append((number, first_line, tune))
+    if code in SUPPLEMENTS:
+        with open(folder / SUPPLEMENTS[code], newline="", encoding="utf-8") as f:
+            out += [(r["number"], r["first_line"], r["tune"]) for r in csv.DictReader(f)]
     repeated = [n for n, c in Counter(n for n, _, _ in out).items() if c > 1]
     if repeated:
         raise SystemExit(f"{code}: numbers listed twice: {repeated}")

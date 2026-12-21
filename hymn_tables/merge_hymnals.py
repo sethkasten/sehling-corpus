@@ -49,6 +49,20 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   for "Lent and Passion Week" (nos. 296-309) are loaded on the season, 'Lent', as other lists' seasonal
   hymns are. Each hymn is its own row
   of the Lutheran Hymn Index (its TLHy number), and is named by it.
+- The General Council's "Church Book, for the Use of Evangelical Lutheran Congregations" (1868), in a printing of
+  1900 (Philadelphia: General Council Publication Board; copyright 1891; "Hymnal Index/Hymnary Tables and
+  PDFs/CBUELC/Church_Book_for_the_Use_of_Evangelical_Lutheran_Congregations.pdf"): its "Table of Hymns for Sundays,
+  Festivals, and other Occasions" (PDF pp. 7-8, the book's pp. 446-447), read on the page images (the scan's text
+  gives the lists from Trinity 8 on to the Sunday before), each range ("113-116", "123-4") taken hymn by hymn, a
+  number given twice for one day once: several hymns to each day, ten to fifty, and no chief hymn among them.
+  Its days are this database's ('Whitsunday' 'Pentecost', 'Easter Eve' 'Holy Saturday', "Apostles' and Saints'
+  Days" 'Common of Apostles', 'Day of Humiliation' 'Day of Repentance (Bußtag)', 'Church Consecration' 'Church
+  Dedication', 'Burials' 'Burial'); new to the database are 'Ash Wednesday & Lent' (its one list for both),
+  'Harvest Festival' (apart from its 'Thanksgiving'), 'Missions' ('Mission Services') and 'Laying of a
+  Corner-stone'. Each hymn is named by its row of the Lutheran Hymn Index, by its CBUELC number (lettered 'a' where
+  the music edition prints it twice), the additional hymns of the enlarged book (589-650; copyright 1891) included,
+  which the index's CBUELC column has from the scan (its cbuelc_supplement.csv); 622, the second part of Neumeister's
+  "Jesus nimmt die Sünder an", is on the row of 621, its first part. A modern witness.
 - Gottfried Vopelius's "Neu Leipziger Gesangbuch" (Leipzig, 1682; "Vopelius 1682", four files): its "Kirchen-Ordnung
   dieser Christlichen Lieder, auff die Jahrs-Fest und Sontage gerichtet", at the head of its first register (fourth
   file, PDF pp. 264-275; the rows give the page of the whole scan, 1148-1159), the hymns for each Sunday and feast of
@@ -311,6 +325,9 @@ LISTS = [
     ('Finnish Evankeliumikirja (2021)', 'Finland_2021_Hymns_of_the_Day.csv', 'its hymns of the day',
      {'Creation Sunday', 'Family Sunday', 'Independence Day (Finland, 6 Dec)'}),
     ('The Lutheran Hymnary (1913)', 'TLHy_1913_Church_Year_Hymns.csv', 'its hymns for the church year', set()),
+    ('Church Book (1868)', 'CBUELC_1868_Table_of_Hymns.csv', 'its table of hymns for Sundays, festivals and other occasions',
+     {'Ash Wednesday & Lent', 'Harvest Festival', 'Missions', 'Laying of a Corner-stone',
+      'Day of Repentance (Bußtag)'}),            # the Bußtag comes too with a list loaded after it
     ('Guldberg, Psalme-Bog (1778)', 'Guldberg_1778_Feast_Hymns.csv', 'its register of subjects', {"New Year's Eve"}),
     ('Vopelius, Neu Leipziger Gesangbuch (1682)', 'Vopelius_1682_Kirchen_Ordnung.csv', 'its Kirchen-Ordnung', set()),
     ('Olearius, Evangelischer Lieder-Schatz (1705-07)', 'Olearius_1705-07_Lieder_Schatz.csv', 'its hymns on the Gospels',
