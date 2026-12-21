@@ -66,7 +66,7 @@ NOT_A_DAYS_HYMN = {merge_hymnals.ULM}
 # Appendix 8.A is frozen until it is redone at the end of the project: a witness loaded from here on goes in LATER and
 # is not counted, whatever its date or language, so that the table stays as it is, and the appendix's text is not
 # changed for it
-LATER = set()
+LATER = {merge_hymnals.MARBURG}
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 
