@@ -59,13 +59,10 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   Days" 'Common of Apostles', 'Day of Humiliation' 'Day of Repentance (Bußtag)', 'Church Consecration' 'Church
   Dedication', 'Burials' 'Burial'); new to the database are 'Ash Wednesday & Lent' (its one list for both),
   'Harvest Festival' (apart from its 'Thanksgiving'), 'Missions' ('Mission Services') and 'Laying of a
-  Corner-stone'. Each hymn of the book of 1868, 1-588, is named by its row of the Lutheran Hymn Index (its CBUELC
-  number, lettered 'a' where the music edition prints it twice). The additional hymns, 589-650, which the enlarged
-  book added (copyright 1891) and the index's CBUELC column (the music edition of 1872) lacks, are named by the row
-  of the same text in another hymnal, found by the first line (the scan's index of first lines, and the hymn pages
-  for the numbers it lost); 597, Seiss's translation of "Gelobet seist du, Jesu Christ", by the lexicon; 622, the
-  second part of Neumeister's "Jesus nimmt die Sünder an" (621 is the first), as 621's row (same_as); 610 and 646,
-  which the index lacks, by their own first lines. A modern witness.
+  Corner-stone'. Each hymn is named by its row of the Lutheran Hymn Index, by its CBUELC number (lettered 'a' where
+  the music edition prints it twice), the additional hymns of the enlarged book (589-650; copyright 1891) included,
+  which the index's CBUELC column has from the scan (its cbuelc_supplement.csv); 622, the second part of Neumeister's
+  "Jesus nimmt die Sünder an", is on the row of 621, its first part. A modern witness.
 - Gottfried Vopelius's "Neu Leipziger Gesangbuch" (Leipzig, 1682; "Vopelius 1682", four files): its "Kirchen-Ordnung
   dieser Christlichen Lieder, auff die Jahrs-Fest und Sontage gerichtet", at the head of its first register (fourth
   file, PDF pp. 264-275; the rows give the page of the whole scan, 1148-1159), the hymns for each Sunday and feast of

@@ -224,7 +224,7 @@ The hymnals and compilations below are Lutheran too.
 | Bornemisza, *Prédikációk egész esztendő által minden vasárnapra rendeltetett evangéliomból* (Detrekő, 1584), the songs of each day's first sermon | 405 | 1 | The songs that the section "Ezkorra való éneklésről" (of the singing for this time) of the first sermon on each Sunday's and feast's Gospel names by their first words, Advent to the 27th Sunday after Trinity, in Hungarian, with a literal English gloss and the page of Bornemisza's hymnal of 1582 where the song begins; named by the German or Latin hymn where the text of the song in Bornemisza's hymnal of 1582 shows it, else by the Eperjes Gradual's title where the Gradual has the song, else by its own; the workbook takes only the day's songs (293 rows), not the Creed songs, the song before the sermon or the register of songs for trouble that Epiphany 4's section is; an old witness in Hungarian, which Appendix 8.A does not count |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
-| The General Council's *Church Book* (1868; printing of 1900), its table of hymns for Sundays, festivals and other occasions | 1,283 | 1 | Five to fifty-three hymns to each Sunday, festival and occasion, by number, and no chief hymn among them; each named by its row of the Lutheran Hymn Index, the book's own by its CBUELC number, the additional hymns of the enlarged book (589-650) by the same text in another hymnal; a modern witness |
+| The General Council's *Church Book* (1868; printing of 1900), its table of hymns for Sundays, festivals and other occasions | 1,283 | 1 | Five to fifty-three hymns to each Sunday, festival and occasion, by number, and no chief hymn among them; each named by its row of the Lutheran Hymn Index, by its CBUELC number, the additional hymns of the enlarged book (589-650) included; a modern witness |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
 | Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
 | *A Selection of Psalms and Hymns for every Sunday and principal festival*, Diocese of Quebec (Toronto, 1834), its general index | 64 | 1 | **Anglican.** The hymn its index gives each Sunday and festival beside three psalms, by number |
@@ -2841,21 +2841,21 @@ and Saints' Days" `Common of Apostles`, the Day of Humiliation `Day of Repentanc
 which the workbook puts with Ash Wednesday; `Harvest Festival`, which the table keeps apart from Thanksgiving;
 `Missions` (its Mission Services); and `Laying of a Corner-stone`.
 
-**Names.** A hymn of the book of 1868, 1-588, is named by its row of the index, by its CBUELC number (lettered `a`
-for the 16 hymns the music edition prints twice, to two tunes), and by the lexicon where the row is one of its
-hymns. The printing of 1900 ends with 62 "Additional Hymns" (589-650), which the enlarged book added (the
-translations of Joseph A. Seiss among them are dated 1890) and the index's column, from the music edition of 1872,
-lacks. The table cites 51 of them, in 126 rows. 47 are named by the row of the same text in another hymnal of the
-index, found by the first line that the scan's index of first lines gives (or the hymn's page, for the seven
-numbers that index lost): *Beautiful Saviour! King of Creation!* (616) by LSB 537, *The Church's one foundation*
-(628) by LSB 644, and the composite *The Royal Standard forward goes* (606), which the book heads *Vexilla Regis
-prodeunt*, by the row of LSB 455, where the Common Service Book has the same text. Four are not in the index in
-these words: 597, Seiss's *All praise, Lord Jesus Christ, to Thee*, headed *Gelobet seist Du, Jesu Christ*, is
-named by the lexicon; 622, *In my grief I now draw near*, the "Second Part" of Neumeister's *Jesus nimmt die
-Sünder an*, whose first part is 621 (LSB 609), takes 621's name (`same_as`); and 610, Haweis's *The happy morn is
-come!*, and 646, *O God, Thy grace and blessing give*, keep their own first lines. In all, 1,212 rows are named by
-the index's row, 62 by the lexicon (21 hymns: *Wie schön leuchtet der Morgenstern*, *Veni sancte Spiritus*,
-*Aus tiefer Not schrei ich zu dir* and others), 6 by `same_as` and 3 by their own first lines.
+**Names.** Each hymn is named by its row of the index, by its CBUELC number (lettered `a` for the 16 hymns the
+music edition prints twice, to two tunes), and by the lexicon where the row is one of its hymns. The printing of 1900
+ends with 62 "Additional Hymns" (589-650), which the enlarged book added (the translations of Joseph A. Seiss among
+them are dated 1890) and Hymnary.org's table of the music edition of 1872 lacks; the index's CBUELC column now has
+them too, from the scan's index of first lines and, for the numbers it lost, the hymn pages (the Hymn Index's
+README, step 24). The table cites 51 of them, in 126 rows. Most are on the rows of the same texts in later books of
+the General Council's line, the Common Service Book (CSB) and the Common Service Book with Hymnal (TBW'07), and in
+others: *Beautiful Saviour! King of Creation!* (616) is LSB 537's row, *The Church's one foundation* (628) LSB
+644's, and the composite *The Royal Standard forward goes* (606), which the book heads *Vexilla Regis prodeunt*, LSB
+455's, where CSB has the same text. 597, Seiss's *All praise, Lord Jesus Christ, to Thee*, headed *Gelobet seist Du,
+Jesu Christ*, is on the row of Luther's Christmas hymn, and so named by the lexicon; 622, *In my grief I now draw
+near*, the "Second Part" of Neumeister's *Jesus nimmt die Sünder an*, is on the row of its first part, 621 (LSB
+609); and 610, Haweis's *The happy morn is come!*, and 646, *O God, Thy grace and blessing give*, are rows of their
+own. In all, 1,221 rows are named by the index's row and 62 by the lexicon (21 hymns: *Wie schön leuchtet der
+Morgenstern*, *Veni sancte Spiritus*, *Aus tiefer Not schrei ich zu dir* and others).
 
 **What it shows.** Its 1,283 rows give 528 hymns of the workbook, every one with an English title, and 286 of them
 another witness's. 154 rows give a hymn that another witness gives on the same day, most of them with *The

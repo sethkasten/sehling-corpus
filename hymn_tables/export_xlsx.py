@@ -464,8 +464,8 @@ def main():
          'a printing of 1900 (copyright 1891): its "Table of Hymns for Sundays, Festivals, and other Occasions", several '
          'hymns to each day, ten to fifty, and no chief hymn among them, one witness. Its one list for Ash Wednesday and '
          'Lent is on "Ash Wednesday & Lent"; its Harvest Festival, Mission Services and Corner-stone Laying are days of '
-         'their own. Each hymn is named by its row of the Lutheran Hymn Index: those of 1868 by their CBUELC number, the '
-         'additional hymns of the enlarged book (589-650) by the same text in another hymnal. A modern witness.', BODY),
+         'their own. Each hymn is named by its row of the Lutheran Hymn Index, by its CBUELC number, the additional hymns of '
+         'the enlarged book (589-650) included. A modern witness.', BODY),
         ('Finnish Evankeliumikirja (2021): the hymns of the day ("Pv", päivän virsi) that the Gospel book of the '
          'Evangelical Lutheran Church of Finland recommends for each Sunday and holy day, two to five, by number in the '
          'hymnal of 1986, one witness. Its rows give the Finnish first lines, with a literal English gloss; a hymn is '
