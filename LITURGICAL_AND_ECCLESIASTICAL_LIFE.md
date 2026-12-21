@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 13,995 prescriptions from 111 witnesses, in two layers that must be kept apart.
+The database holds 15,278 prescriptions from 112 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 13,168 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 14,451 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1827,6 +1827,10 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   - the hymns that *The Lutheran Hymnary* (Minneapolis, 1913), the English hymnal of the Norwegian
     Lutheran synods in America, gathers under each Sunday and holy day of its church year, and for
     Lent and Passion Week;
+  - the table of hymns for the Sundays, festivals and other occasions of the General Council's *Church
+    Book, for the Use of Evangelical Lutheran Congregations* (Philadelphia, 1868; printing of 1900),
+    from five to fifty-three hymns to each, with no chief hymn among them, each named by its row of
+    the Lutheran Hymn Index;
   - for comparison, seventeen Anglican lists, flagged as such: George Wither's songs for the feasts,
     the saints' days, Rogation and the Ember weeks (*The Hymnes and Songs of the Church*, 1623), Thomas Ken's poems for the Sundays and
     holy days (*Hymns for all the Festivals of the Year*, 1721), the hymns for each Sunday and holy day
@@ -1876,7 +1880,7 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,098 of its 4,665 hymns have one; most of the rest are songs in other languages whose
+it. 2,340 of its 4,907 hymns have one; most of the rest are songs in other languages whose
 original is not known, the new songs of Laurenti's book of 1700 and the Wernigerode book of
 1755, and later German hymns of the Hermannstadt hymnal of 1770 that the index lacks
 (`HYMN_GUIDE.md`).
@@ -34583,7 +34587,7 @@ orders place between the epistle and the gospel ([§8.8.7](#s8-8-7)) or before t
 
 #### <a id="s8-a-1"></a>8.A.1 The witnesses counted
 
-Of the 111 witnesses in [`hymns.db`](#repo-hymns), 41 are counted as old.
+Of the 112 witnesses in [`hymns.db`](#repo-hymns), 41 are counted as old.
 
 | Group | Witnesses |
 |---|---|
@@ -34600,7 +34604,7 @@ and Thursdays of Lent and on Holy Monday, which the table does not have, and the
 book prints under the headings of the feasts and seasons are a hymnal's sections, not a choice of
 hymn for a day. Both are in [`hymns.db`](#repo-hymns) and the workbook, but they are not counted.
 
-The other 70 witnesses are **not counted**: 36 modern lists, four Finnish church handbooks, two
+The other 71 witnesses are **not counted**: 37 modern lists, four Finnish church handbooks, two
 Slovak lists, a Czech hymnal, a Hungarian gradual and a Hungarian postil, a Danish gradual and a Danish hymnal, an Icelandic
 book of verse, three editions of the Icelandic gradual, two German books of new songs and seventeen Anglican lists. The
 books of new songs, Laurentius Laurenti's *Evangelia melodica* (Bremen, 1700) and the *Betrachtungen der Sonn- und
@@ -34638,6 +34642,8 @@ The modern witnesses are:
   for each Sunday and holy day;
 - *The Lutheran Hymnary* (Minneapolis, 1913), the hymns it gathers under each Sunday and holy day of
   its church year;
+- the General Council's *Church Book* (1868; printing of 1900), whose table names several hymns for
+  each Sunday, festival and other occasion;
 - two private schemes (MC, SD).
 
 The Finnish handbooks, of 1614, 1629, 1669 and 1694, are old. Like the German orders they give

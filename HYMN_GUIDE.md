@@ -90,7 +90,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **13,995 prescriptions** from **111 witnesses**, 94 of them Lutheran and seventeen the
+The database holds **15,278 prescriptions** from **112 witnesses**, 95 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -98,7 +98,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 13,168 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 14,451 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -224,6 +224,7 @@ The hymnals and compilations below are Lutheran too.
 | Bornemisza, *Prédikációk egész esztendő által minden vasárnapra rendeltetett evangéliomból* (Detrekő, 1584), the songs of each day's first sermon | 405 | 1 | The songs that the section "Ezkorra való éneklésről" (of the singing for this time) of the first sermon on each Sunday's and feast's Gospel names by their first words, Advent to the 27th Sunday after Trinity, in Hungarian, with a literal English gloss and the page of Bornemisza's hymnal of 1582 where the song begins; named by the German or Latin hymn where the text of the song in Bornemisza's hymnal of 1582 shows it, else by the Eperjes Gradual's title where the Gradual has the song, else by its own; the workbook takes only the day's songs (293 rows), not the Creed songs, the song before the sermon or the register of songs for trouble that Epiphany 4's section is; an old witness in Hungarian, which Appendix 8.A does not count |
 | The Gospel book of the Evangelical Lutheran Church of Finland, *Evankeliumikirja* (1999; revised edition, 2021), its hymns of the day | 302 | 1 | The hymns of the day ("Pv") of each Sunday and holy day, two to five, by number in the Finnish hymnal of 1986; named by the hymn they translate where the church's own account of the hymn gives it |
 | *The Lutheran Hymnary* (Minneapolis, 1913), its section "The Church Year" | 361 | 1 | The hymns it prints under each Sunday and holy day, one to twenty-two, and for Lent and Passion Week, by number; each is its own row of the Lutheran Hymn Index |
+| The General Council's *Church Book* (1868; printing of 1900), its table of hymns for Sundays, festivals and other occasions | 1,283 | 1 | Five to fifty-three hymns to each Sunday, festival and occasion, by number, and no chief hymn among them; each named by its row of the Lutheran Hymn Index, the book's own by its CBUELC number, the additional hymns of the enlarged book (589-650) by the same text in another hymnal; a modern witness |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
 | Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
 | *A Selection of Psalms and Hymns for every Sunday and principal festival*, Diocese of Quebec (Toronto, 1834), its general index | 64 | 1 | **Anglican.** The hymn its index gives each Sunday and festival beside three psalms, by number |
@@ -2819,6 +2820,52 @@ the range of pages it begins in where it begins within a page. Notes:
 
 It is a modern witness, and Appendix 8.A does not count it.
 
+#### The Church Book (1868)
+
+The General Council's *Church Book, for the Use of Evangelical Lutheran Congregations* (1868) is in the Lutheran
+Hymn Index already (`CBUELC`, from Hymnary.org's table of its music edition of 1872). The scan in the repository,
+`Hymnal Index/Hymnary Tables and PDFs/CBUELC/Church_Book_for_the_Use_of_Evangelical_Lutheran_Congregations.pdf`,
+is a printing of 1900 (Philadelphia: General Council Publication Board; copyright 1891), whose hymns open with a
+"Table of Hymns for Sundays, Festivals, and other Occasions" (PDF pp. 7-8, the book's pp. 446-447). It gives each
+day its hymns by number, with ranges ("113-116", "123-4"): from five (Corner-stone Laying) to fifty-three (Holy
+Week), eleven to thirty-five on a Sunday, and no chief hymn among them. It was read on the page images: the scan's
+text has the numbers right, but it gives the lists from the eighth Sunday after Trinity on to the Sunday before,
+and runs the Harvest Festival's line into the Reformation's. `merge_hymnals.py` loads it, each range hymn by hymn
+and a number given twice for one day once, as the witness `Church Book (1868)`: 1,283 rows on 73 days
+(`CBUELC_1868_Table_of_Hymns.csv`). A row gives the day as the table prints it, the hymn's number and first line,
+and the page of the table.
+
+**Days.** The table's days are this database's: Whitsunday is `Pentecost`, Easter Eve `Holy Saturday`, "Apostles'
+and Saints' Days" `Common of Apostles`, the Day of Humiliation `Day of Repentance (Bußtag)`, Church Consecration
+`Church Dedication` and Burials `Burial`. New to the database are `Ash Wednesday & Lent`, its one list for both,
+which the workbook puts with Ash Wednesday; `Harvest Festival`, which the table keeps apart from Thanksgiving;
+`Missions` (its Mission Services); and `Laying of a Corner-stone`.
+
+**Names.** A hymn of the book of 1868, 1-588, is named by its row of the index, by its CBUELC number (lettered `a`
+for the 16 hymns the music edition prints twice, to two tunes), and by the lexicon where the row is one of its
+hymns. The printing of 1900 ends with 62 "Additional Hymns" (589-650), which the enlarged book added (the
+translations of Joseph A. Seiss among them are dated 1890) and the index's column, from the music edition of 1872,
+lacks. The table cites 51 of them, in 126 rows. 47 are named by the row of the same text in another hymnal of the
+index, found by the first line that the scan's index of first lines gives (or the hymn's page, for the seven
+numbers that index lost): *Beautiful Saviour! King of Creation!* (616) by LSB 537, *The Church's one foundation*
+(628) by LSB 644, and the composite *The Royal Standard forward goes* (606), which the book heads *Vexilla Regis
+prodeunt*, by the row of LSB 455, where the Common Service Book has the same text. Four are not in the index in
+these words: 597, Seiss's *All praise, Lord Jesus Christ, to Thee*, headed *Gelobet seist Du, Jesu Christ*, is
+named by the lexicon; 622, *In my grief I now draw near*, the "Second Part" of Neumeister's *Jesus nimmt die
+Sünder an*, whose first part is 621 (LSB 609), takes 621's name (`same_as`); and 610, Haweis's *The happy morn is
+come!*, and 646, *O God, Thy grace and blessing give*, keep their own first lines. In all, 1,212 rows are named by
+the index's row, 62 by the lexicon (21 hymns: *Wie schön leuchtet der Morgenstern*, *Veni sancte Spiritus*,
+*Aus tiefer Not schrei ich zu dir* and others), 6 by `same_as` and 3 by their own first lines.
+
+**What it shows.** Its 1,283 rows give 528 hymns of the workbook, every one with an English title, and 286 of them
+another witness's. 154 rows give a hymn that another witness gives on the same day, most of them with *The
+Lutheran Hymnary* (64), the New Mitre Hymnal (24), *Common Praise* (23), Reuning (16), Wordsworth's *The Holy Year*
+(15) and the Elberfeld hymnal (15).
+
+It is a modern witness (`MODERN`), and Appendix 8.A does not count it. Like Landstad's book, the Elberfeld hymnal
+and the other lists that give a day several hymns, it names no hymn of the day, and the workbook counts each of
+its hymns as it counts a chief hymn.
+
 ### Lists of other churches
 
 A few lists of the Church of England and the churches in communion with it are loaded for comparison, by
@@ -3497,9 +3544,9 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,098 of the workbook's 4,665 hymns, and 9,531 of its 13,601
+So 2,340 of the workbook's 4,907 hymns, and 10,814 of its 14,884
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
-the table (57 from the index, 65 from *Hymnoglypt*), 1,740 whose own title
+the table (57 from the index, 65 from *Hymnoglypt*), 1,982 whose own title
 is English, and 45 by rules 4 and 5. Before, 334 had one.
 
 The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of

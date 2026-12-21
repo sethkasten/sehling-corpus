@@ -39,7 +39,7 @@ NAMED = ('certain', 'probable')
 
 # the Lutheran witnesses that name their hymns in English (the Anglican lists all do)
 ENGLISH_LUTHERAN = {
- 'Augustana Service Book and Hymnal, Supplement (2022)', 'Eckardt, The Lutheran Propers', 'Gehrke',
+ 'Augustana Service Book and Hymnal, Supplement (2022)', 'Church Book (1868)', 'Eckardt, The Lutheran Propers', 'Gehrke',
  'Hymn of the Week (SBH, 1965)', 'Judisch', 'Krusemark, Even Year', 'Krusemark, Every Year',
  'Krusemark, Odd Year', 'Krusemark, Year A', 'Krusemark, Year B', 'Krusemark, Year C',
  'LCMS Synod selections (2016-17)', 'LSB Hymnal Committee', 'Lutheran Book of Worship (1978)',
