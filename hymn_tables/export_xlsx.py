@@ -417,6 +417,14 @@ def main():
          'opens with (in the note), then two hymns, three on two days, one witness; by first line and the page of the book, '
          'with a literal English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another '
          'list\'s spelling, else by its own first line. An old German witness, which Appendix 8.A does not count.', BODY),
+        ('Marburg hymnal (1750): the "Vollständiges Marburger Gesangbuch" (Marburg, 1750), its "Verzeichniß derer Psalmen '
+         'und Gesänge, welche bey denen Sonn- und Festtags Evangelien und Episteln durchs gantze Jahr können gesungen '
+         'werden": for each Sunday and feast two to nine hymns for the Gospel and one to four "Bey der Epistel" (at the '
+         'Epistle); for Christmas, Maundy Thursday, Good Friday, Easter, Ascension, Pentecost and the saints\' days one '
+         'list of two to four; beside the section of the book that some feasts open with (in the note); 417 rows, one '
+         'witness; by first line and the page of the book, with a literal English '
+         'gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, else by its '
+         'own first line. An old German witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

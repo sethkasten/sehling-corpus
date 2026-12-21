@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 15,450 prescriptions from 113 witnesses, in two layers that must be kept apart.
+The database holds 15,867 prescriptions from 114 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 14,623 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 15,040 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1745,6 +1745,9 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   - the "Anweisung der Gesänge" of the Ulm hymnal of 1739, *Ulmisches Kirchen-Gesang-Buch*, the two
     hymns (three on two days) that it names for the Gospel of each Sunday and feast, to be sung "in
     church or at home", besides the section of the book that the day's list opens with;
+  - the register of the Marburg hymnal of 1750, *Vollständiges Marburger Gesangbuch*, of the hymns
+    "which can be sung" with the Gospel and the Epistle of each Sunday and feast: two to nine for the
+    Gospel and one to four for the Epistle, and one list for the great feasts and the saints' days;
   - Selnecker's own account of the scheme he kept;
   - four lists that Jason Thompson transcribes in his dissertation (*A Handbook for
     Reconstructing 16th Century Lutheran Masses*, Indiana University, 2013): Antwerp 1567,
@@ -1883,7 +1886,7 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,347 of its 4,942 hymns have one; most of the rest are songs in other languages whose
+it. 2,351 of its 4,979 hymns have one; most of the rest are songs in other languages whose
 original is not known, the new songs of Laurenti's book of 1700 and the Wernigerode book of
 1755, and later German hymns of the Hermannstadt hymnal of 1770 that the index lacks
 (`HYMN_GUIDE.md`).

@@ -190,6 +190,26 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   lexicon, else by the Lutheran Hymn Index's row, else by another list's spelling (same_as), else by its own first
   line; Paul Gerhardt's "Also hat Gott die Welt geliebt" (p. 120) by its first two lines (original), since other hymns
   open alike. An old German witness, which Appendix 8.A does not count (NOT_A_DAYS_HYMN in appendix_8a.py).
+- The Marburg hymnal of 1750, "Vollständiges Marburger Gesangbuch, Worinnen 615. Geist- und Trostreiche Gesänge,
+  D. Martin Luthers und anderer bewährter Lehrer ... enthalten" (Marburg: Joh. Henrich Stock's daughter, the widow
+  Ebersbach, 1750), the copy of the Universitätsbibliothek Paderborn (IPF1099; urn:nbn:de:hbz:466:1-51092, CC BY 4.0),
+  not in this repository: the library's PDF of its "Verzeichniß derer Psalmen und Gesänge, welche bey denen Sonn- und
+  Festtags Evangelien und Episteln durchs gantze Jahr können gesungen werden"
+  (https://digital.ub.uni-paderborn.de/download/pdf/3251265; images 10-28 of the scan; "PDF p." of these rows, the
+  PDF's first page being the library's title sheet; "p." is the hymn's page, as the register gives it), read on the
+  page images, since the scan has no text layer; its first lines as printed, without the comma that ends most of
+  them. For each Sunday it names two to nine hymns, unmarked, for the Gospel
+  ('Gospel' in the rows' reading) and one to four "Bey der Epistel" ('Epistle'); Christmas, Maundy Thursday, Good
+  Friday, Easter, Ascension, Pentecost and the saints' days, "die unbewegliche Festtage", have one list of two to four
+  (no reading). The great feasts, the Annunciation and St Michael open with a section of the book ("Such die
+  Weynachts-Gesänge. 16"), which is not a row but the note of the day's first row. The pages, checked against the
+  library's structure of the book (each hymn's number, author and heading), name the hymns; where the register
+  prints a page wrongly, or this copy blots it, the note says so. The days are this database's. A hymn is named by
+  the lexicon, else by the Lutheran Hymn Index's row, else by another list's spelling (same_as) or a standard spelling
+  (original), else by its own first line; Johann Flittner's "Jesu, meines Herzens Freud", Sebald Heyden's "Wer in
+  dem Schutz des Höchsten ist" and Symphorian Pollio's "Mein Seel erhebt den Herren mein", which the register sets
+  beside the Magnificat on the Visitation, are not given the lexicon hymn they resemble. An old German witness,
+  loaded after Appendix 8.A was frozen, which it does not count (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -361,6 +381,9 @@ LISTS = [
     ('Ulm hymnal (1739)', 'Ulm_1739_Anweisung.csv', 'its "Anweisung der Gesänge" on the Gospels',
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)', "Magistrates' Feast and Oath Day (Ulm)",
       'Ordinary Sundays'}),                    # the ordinary Sundays come too with Riga's order
+    ('Marburg hymnal (1750)', 'Marburg_1750_Verzeichniss.csv',
+     'its register of hymns for the Gospels and Epistles',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -386,6 +409,9 @@ HERMANNSTADT = 'Hermannstadt hymnal (1770)'
 # an old German hymnal whose list offers two hymns for a day beside the season's section of the book, "in church or at
 # home", which Appendix 8.A does not count
 ULM = 'Ulm hymnal (1739)'
+# an old German hymnal whose register offers several hymns for each Sunday's Gospel and Epistle, "which can be sung";
+# loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+MARBURG = 'Marburg hymnal (1750)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
