@@ -425,6 +425,14 @@ def main():
          'witness; by first line and the page of the book, with a literal English '
          'gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, else by its '
          'own first line. An old German witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Gotha hymnal (1767): the "Geistliches neuvermehrtes Gothaisches Gesang-Buch" (Gotha, 1767), its "Verzeichnis, wie '
+         'die Gesänge, so mit den gewöhnlichen Fest- und Sonntags-Evangelien und Episteln übereinstimmen, können gesungen '
+         'werden": for each Sunday and feast the hymns the old Gotha hymnal gave it, the "Jesuslieder" that suit it and the '
+         'day\'s song of the book\'s new appendix, most of them Erdmann Neumeister\'s, one to eleven a day; beside the section '
+         'of the book that some days open with (in the note); 549 rows, one witness; by first line and the page of the book, '
+         'with a literal English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another '
+         'list\'s spelling or the book\'s index of first lines, else by its own first line. An old German witness, loaded '
+         'after Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

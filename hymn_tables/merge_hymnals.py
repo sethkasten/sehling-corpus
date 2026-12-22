@@ -210,6 +210,27 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   dem Schutz des Höchsten ist" and Symphorian Pollio's "Mein Seel erhebt den Herren mein", which the register sets
   beside the Magnificat on the Visitation, are not given the lexicon hymn they resemble. An old German witness,
   loaded after Appendix 8.A was frozen, which it does not count (LATER in appendix_8a.py).
+- The Gotha hymnal of 1767, "Geistliches neuvermehrtes Gothaisches Gesang-Buch" (Gotha, 1767), in nine files of 157
+  scan pages each ("Hymnal Index/Hymnal PDFs for hotd/Geistliches neuvermehrtes Gothaisches Gesang-Buch (Gotha
+  1767)-1-157.pdf" to "-1257-1413.pdf"): its "Verzeichnis, wie die Gesänge, so mit den gewöhnlichen Fest- und
+  Sonntags-Evangelien und Episteln übereinstimmen, können gesungen werden" (the last file, PDF pp. 142-152, "PDF p."
+  of these rows; "p." is the hymn's page, as the register gives it), read on the page images, since the scan's text
+  layer is too poor to use. Its preface says that each day's list sets again the hymns the old Gotha hymnal gave the
+  day and names the "Jesuslieder" that suit it; each list ends with the day's song from the book's "Neuer Anhang
+  geistreicher Lieder auf die Sonn- Fest- und Aposteltage" (pp. 1272 ff.), most of them Erdmann Neumeister's. One to
+  eleven hymns a day, Advent to the 27th Sunday after Trinity, with the three days of the great feasts, the feasts of
+  Mary, St John the Baptist, St Michael, the apostles' days and the dedication of a church. A day's opening pointer to
+  a section of the book ("Hieher gehören alle Weihnachtsgesänge von p. 14. bis 42, und 807 bis 825") is the note of
+  its first row, and a remark after a hymn ("und andere Sterbelieder") that row's note; the verse-by-verse pointers
+  to sections that close each list ("Luc. 21, 25 sq. vom jüngsten Gericht 763. 1265") are not loaded, nor "Auf die
+  Aposteltage überhaupt. Siehe pag. 197 bis 199", which names no hymn. The days are this database's. A hymn is named
+  by the lexicon, else by the Lutheran Hymn Index's row, else by another list's spelling (same_as) or by its first
+  two lines as the book's index of first lines gives them (original), else by its own first line. The appendix's songs
+  that open like an older hymn are kept apart from it: Neumeister's "Jesu, meine Freude, die" (p. 1275), "Meinen
+  Jesum laß ich nicht, der Entschluß" (p. 1279), "Wie schön leucht't uns der Morgenstern, den wir im Himmel haben"
+  (p. 1280), "Ich weiß, daß mein Erlöser lebet" (p. 1304), and Schmolck's "Schmücke dich, o liebe Seele, salbe dich
+  mit Freudenöle" (p. 1347). An old German witness, loaded after Appendix 8.A was frozen, which it does not count
+  (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -384,6 +405,9 @@ LISTS = [
     ('Marburg hymnal (1750)', 'Marburg_1750_Verzeichniss.csv',
      'its register of hymns for the Gospels and Epistles',
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
+    ('Gotha hymnal (1767)', 'Gotha_1767_Verzeichnis.csv',
+     'its register of hymns for the Sunday and feast Gospels',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -412,6 +436,9 @@ ULM = 'Ulm hymnal (1739)'
 # an old German hymnal whose register offers several hymns for each Sunday's Gospel and Epistle, "which can be sung";
 # loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 MARBURG = 'Marburg hymnal (1750)'
+# an old German hymnal whose register sets for each Sunday and feast the old Gotha hymnal's hymns, then hymns of its own
+# and of its new appendix; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+GOTHA = 'Gotha hymnal (1767)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
