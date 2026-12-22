@@ -445,6 +445,40 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   chapel. A Danish hymn is named by the lexicon when it translates a German or Latin hymn of it (original), else by the
   Lutheran Hymn Index's row, else by its own first line. An old witness, loaded after Appendix 8.A was frozen, which
   does not count it (LATER in appendix_8a.py).
+- The Dresden hymnal of 1726, "Das Privilegirte Ordentliche und Vermehrte Dreßdnische Gesang-Buch" (Dresden and
+  Leipzig, 1726), the copy of the Francke Foundations, Halle (digital.francke-halle.de; "PDF p." of these rows is the
+  scan's page, [657]-[662]): its "Das andere Register, Welches die Lieder anzeiget, die an ieden Sonn- und Fest-Tagen
+  können gesungen werden", two to five songs for each Sunday and feast, with Holy Saturday ("Am Oster-Abend"), the
+  Visitation, St Mary Magdalene, St Michael, the Reformation feast, the council election ("Bey der Raths-Wahl") and
+  weddings ("Bey Braut-Messen"), by first line and the book's page; on Good Friday, the songs "bey denen Gottesdiensten
+  Nachmittag" (noted). A reference to a part of the book ("Vom Jüngsten Gericht 574") is in the note of the day's rows;
+  a day with only such references (New Year, Epiphany, Estomihi, Pentecost, St John the Baptist) has no row, nor have
+  the register's four notes on the seasons (before Christmas the songs of the Incarnation, from Christmas to the
+  Purification those of the birth of Christ, all Lent the Passion songs, Easter songs until the Ascension). Where one
+  line names two to four songs that begin alike by their pages ("Wohl dem, der 318. 332. 419. 427"), each song is a row
+  of its own, its first line as the book's first register ("nach dem ABC auf die Zahl der Blätter gerichtet") gives
+  it; three misprinted pages are corrected from it (noted). A hymn is named by the lexicon, else by the Lutheran Hymn
+  Index's row, else by another list's spelling (same_as), else by a fuller form of its first line (original), else by
+  its own first line. An old German witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in
+  appendix_8a.py).
+- The Nürnberg hymnal of 1713, "Singender Mund eines glaubigen Christen, Das ist: Vollständiges Gesang-Buch" (Nürnberg:
+  Endter, 1713; Staats- und Stadtbibliothek Augsburg, MDZ bsb11288840; "PDF p." of these rows is the scan's canvas): its
+  "Anweisung, Wie die Mit denen Sonn- und Fest-Täglichen Evangelien übereinstimmende Lieder vor- und nach jeder
+  Predigt sowol in der Kirch als zu Haus abgesungen werden können" (canvases 13-24), two or three songs for each Sunday
+  and feast, to be sung before and after the sermon (it does not say which where), with the apostles' days and the
+  second days of Christmas (or St Stephen's), Easter and Pentecost, by first line and the book's page. A reference to a
+  part of the book ("Die Advents-Gesänge 30 ec.") is in the note of the day's rows; a day with only such references
+  (Good Friday, Easter, the Purification, the Annunciation) has no row. Read from the scan's OCR, its words put back
+  into the printed lines, and checked on the page images; named as the Dresden hymnal's songs are. An old German
+  witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
+- The Altdorf hymnal of 1752, "Altdorffische neu-eingerichtete Lieder-Tafel oder vollständiges Gesang-Buch" (Altdorf:
+  Meyer, 1752; Staats- und Stadtbibliothek Augsburg, MDZ bsb11288825; "PDF p." of these rows is the scan's canvas):
+  its "Register / über die Sonn- und Fest-Tage des gantzen Jahrs" (canvases 25-29), two or three songs for each Sunday
+  from the 3rd in Advent to the 27th after Trinity, and for St Andrew, St Thomas and St Matthias, by first line and the
+  book's page (some with "seq.", and the following, noted); the great feasts and the other saints' days refer only to
+  parts of the book (the Advent, Christmas, Passion, Easter and Pentecost songs, the Apostles' songs ...), which have no
+  row. Read and named as the Nürnberg list is. An old German witness, loaded after Appendix 8.A was frozen, which does
+  not count it (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -654,6 +688,12 @@ LISTS = [
       'St Mark (25 April)'}),
     ('Kingo, Den forordnede Kirke-Psalme-Bog (1699)', 'Kingo_1699_Kirke_Psalme_Bog.csv', 'its psalms for the Sundays and feasts',
      {'Thanksgiving', 'All Saints (1 Nov)', 'General Prayer Day (Store Bededag)'}),
+    ('Dresden hymnal (1726)', 'Dresden_1726_Register.csv',
+     'its second register, of the songs that may be sung on each Sunday and feast', {'Council Election (Ratswahl)', 'Wedding'}),
+    ('Nürnberg hymnal (1713)', 'Nuernberg_1713_Anweisung.csv',
+     'its instruction on the songs to be sung before and after the sermon on each Sunday and feast',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
+    ('Altdorf hymnal (1752)', 'Altdorf_1752_Register.csv', 'its register of the Sundays and feasts', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -718,6 +758,11 @@ REVAL = 'Reval hymnal (1673)'
 CRUGER = 'Crüger, Erneuertes Gesangbüchlein (1662)'
 WAGNER = 'Wagner hymnal (Leipzig, 1697)'
 KINGO = 'Kingo, Den forordnede Kirke-Psalme-Bog (1699)'
+# old German hymnals whose registers name two to five songs that may be sung on each Sunday and feast (Nürnberg's
+# "before and after the sermon"); loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+DRESDEN_1726 = 'Dresden hymnal (1726)'
+NUERNBERG = 'Nürnberg hymnal (1713)'
+ALTDORF = 'Altdorf hymnal (1752)'
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
