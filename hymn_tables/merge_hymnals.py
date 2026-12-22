@@ -231,6 +231,23 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   (p. 1280), "Ich weiß, daß mein Erlöser lebet" (p. 1304), and Schmolck's "Schmücke dich, o liebe Seele, salbe dich
   mit Freudenöle" (p. 1347). An old German witness, loaded after Appendix 8.A was frozen, which it does not count
   (LATER in appendix_8a.py).
+- The Leipzig hymnal of 1767, "Das privilegirte Vollständige und vermehrte Leipziger Gesangbuch, Darinnen die
+  außerlesensten Lieder, wie solche in hiesigen und andern Kirchen gebräuchlich, an der Zahl 1015" (Leipzig: Sebastian
+  Heinrich Barnbeck, 1767), Vopelius's hymnal "aufs neue verbessert, und durchgehends geändert" by Carl Gottlob
+  Hofmann, the Bayerische Staatsbibliothek's copy (Liturg. 4845) as Google scanned it ("Hymnal Index/Hymnal PDFs for
+  hotd/Das privilegirte vollständige und vermehrte Leipziger Gesangbuch (Leipzig 1767).pdf"): its "Zweytes Register,
+  auf die Sonntage gerichtet" (PDF pp. 26-31, "PDF p." of these rows; "p." is the hymn's page, as the register gives
+  it), read on the page images. For each Sunday and feast, Advent to the 27th Sunday after Trinity, with the second
+  and third days of the great feasts, Candlemas, the Annunciation, St John the Baptist, the Visitation and St Michael,
+  it names one to five hymns by their first words, cut short ("Herr Christ der ein'ge"), which are the rows' first
+  lines as printed; the book's first register, of first lines and pages, gives them more fully. Christmas, New Year,
+  Epiphany, Maundy Thursday, Easter, Pentecost and the Reformation festival have only a section of the book ("Die
+  Weihnachtslieder 44") and so no row; where a day's list opens or ends with a section ("Die Paßionslieder 73"), that
+  is the note of its first or last row. Where the register prints a page wrongly the note says so. The days are this
+  database's. A hymn is named by the lexicon, else by the Lutheran Hymn Index's row, else by another list's spelling
+  (same_as) or by its first two lines (Paul Gerhardt's "Also hat Gott die Welt geliebt, das merke, wer es höret", as
+  in the Ulm and Gotha lists: original), else by its own shortened first line. An old German witness, loaded after
+  Appendix 8.A was frozen, which it does not count (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -408,6 +425,8 @@ LISTS = [
     ('Gotha hymnal (1767)', 'Gotha_1767_Verzeichnis.csv',
      'its register of hymns for the Sunday and feast Gospels',
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
+    ('Leipzig hymnal (1767)', 'Leipzig_1767_Zweytes_Register.csv',
+     'its second register, of hymns for the Sundays and feasts', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -439,6 +458,9 @@ MARBURG = 'Marburg hymnal (1750)'
 # an old German hymnal whose register sets for each Sunday and feast the old Gotha hymnal's hymns, then hymns of its own
 # and of its new appendix; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 GOTHA = 'Gotha hymnal (1767)'
+# an old German hymnal, Vopelius's revised, whose second register names one to five hymns for each Sunday and feast;
+# loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+LEIPZIG = 'Leipzig hymnal (1767)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

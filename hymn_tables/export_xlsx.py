@@ -433,6 +433,14 @@ def main():
          'with a literal English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another '
          'list\'s spelling or the book\'s index of first lines, else by its own first line. An old German witness, loaded '
          'after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Leipzig hymnal (1767): "Das privilegirte Vollständige und vermehrte Leipziger Gesangbuch" (Leipzig, 1767), '
+         'Vopelius\'s hymnal revised by Carl Gottlob Hofmann, its "Zweytes Register, auf die Sonntage gerichtet": for each '
+         'Sunday and feast one to five hymns, named by their first words, cut short; Christmas, New Year, Epiphany, Maundy '
+         'Thursday, Easter, Pentecost and the Reformation festival have only a section of the book, and so no row; beside '
+         'the section of the book that some days open or end with (in the note); 247 rows, one witness; by first line and '
+         'the page of the book, with a literal English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, '
+         'else by another list\'s spelling, else by its own first line. An old German witness, loaded after Appendix 8.A '
+         'was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
