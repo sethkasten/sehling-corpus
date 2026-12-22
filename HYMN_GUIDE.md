@@ -3283,8 +3283,9 @@ original in the `original` column (35 of the loaded rows; *Af Høyheden oprunden
 Morgenstern*, *Vil Gud vor HErre ey med os staae* *Wo Gott der Herr nicht bei uns hält*); "Guds Søn er kommen af
 himmelen ned" (*Es ist das Heil uns kommen her*), "Vi Christum love hver og een" (*Christum wir sollen loben schon*)
 and "Hvad kan os komme til for nød" are probable. Otherwise a Danish hymn is named by the Lutheran Hymn Index's row,
-most of them in the Synod's hymnals of 1870 and 1903 (21), else by its own first line (36). The first lines are read
-from the page images.
+most of them in the Synod's hymnals of 1870 and 1903 (22), else by its own first line (35). The first lines are read
+from the page images and checked against the book's alphabetical "Register paa de Psalmer" (p. 215, PDF p. 222),
+which corrected four readings ("Af dybeste nød lader os til Gud", a hymn of its own, not *Af dybsens nød raaber jeg*).
 
 **What it shows.** Its 92 rows give 73 hymns, 32 of them another witness's. On 35 of its 92 hymn-and-day pairs another
 witness gives the same hymn on the same day: the Meiningen hymnal most often (21), then the Gotha and Marburg (1750)
