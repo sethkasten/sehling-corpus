@@ -449,6 +449,13 @@ def main():
          'Gotha hymnal\'s appendix songs, which it sets on the same days), else by its own first line; an older hymn in an '
          'altered text is named as that hymn. An old German witness, loaded after Appendix 8.A was frozen, which it does not '
          'count.', BODY),
+        ('Lauban hymnal (1795): the "Neues Laubanisches Gesang-Buch", its fourth register, "auf die Evangelia und Episteln '
+         'an denen Sonn- und Festtagen": for each Sunday and feast the book\'s hymns on the Gospel (three to twelve) and on '
+         'the Epistle (two to ten), and the hymns of the morning and vesper services of Maundy Thursday and Good Friday; '
+         '981 rows, one witness; by number and first line, cut short as the register prints it, with a literal English '
+         'gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, else by '
+         'the fullest of the register\'s forms of its first line, else by its own first line. An old German witness, '
+         'loaded after Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
