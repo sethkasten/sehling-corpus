@@ -433,6 +433,18 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   from the scan and checked against the first-line index of the set at bach-cantatas.com; the songs are none of them in
   the lexicon or the Lutheran Hymn Index, and each is named by its own first line, with a literal English gloss. An
   old German witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
+- Thomas Kingo's "Den forordnede Kirke-Psalme-Bog" (Odense, 1699, the hymnal ordered for the churches of Denmark and
+  Norway), in the Royal Danish Library's scan of a reprint "nøiagtig aftrykt efter Udgaven af 1778" (Copenhagen, 1833;
+  KB e-mat 110408020896.pdf; "PDF p." of these rows is the scan's page): its psalms for the Sundays and feasts (pp.
+  24-181), which name for each day the hymn of the Høymesse "for Prædiken, strax efter at Epistelen er læst for
+  Alteret", the verse sung as the priest goes up into the pulpit, the closing hymn after the blessing, and the
+  Aftensang's entrance and closing hymns, with alternatives ("Eller"); a day's hymn printed elsewhere in the book is
+  referred to by its page. The 27th Sunday after Trinity refers to the 6th after Epiphany, whose rows it repeats
+  (noted); the General Prayer Day has its own services (early, high mass with the litany, noon, evening). Every place is
+  in the CSV's part column, but for now only the hymn after the Epistle is loaded (PARTS), as for the Dresden court
+  chapel. A Danish hymn is named by the lexicon when it translates a German or Latin hymn of it (original), else by the
+  Lutheran Hymn Index's row, else by its own first line. An old witness, loaded after Appendix 8.A was frozen, which
+  does not count it (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -640,6 +652,8 @@ LISTS = [
     ('Wagner hymnal (Leipzig, 1697)', 'Wagner_1697_Register.csv', 'its third volume\'s songs on the Gospels and Epistles',
      {'Invention of the Holy Cross (3 May)', 'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)',
       'St Mark (25 April)'}),
+    ('Kingo, Den forordnede Kirke-Psalme-Bog (1699)', 'Kingo_1699_Kirke_Psalme_Bog.csv', 'its psalms for the Sundays and feasts',
+     {'Thanksgiving', 'All Saints (1 Nov)', 'General Prayer Day (Store Bededag)'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -703,9 +717,10 @@ LUENEBURG = 'Lüneburg hymnal (1694)'
 REVAL = 'Reval hymnal (1673)'
 CRUGER = 'Crüger, Erneuertes Gesangbüchlein (1662)'
 WAGNER = 'Wagner hymnal (Leipzig, 1697)'
+KINGO = 'Kingo, Den forordnede Kirke-Psalme-Bog (1699)'
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
-PARTS = {DRESDEN: ('after the Epistle',)}
+PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

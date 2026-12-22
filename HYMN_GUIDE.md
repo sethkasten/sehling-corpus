@@ -94,7 +94,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **20,675 prescriptions** from **128 witnesses**, 111 of them Lutheran and seventeen the
+The database holds **20,767 prescriptions** from **129 witnesses**, 112 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -102,7 +102,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 19,848 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 19,940 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -235,6 +235,7 @@ The hymnals and compilations below are Lutheran too.
 | The Reval hymnal, *Neu Eestnisches Gesangbuch* (Reval: Adolph Simon, 1673), its register of hymns for the Sundays and feasts | 338 | 1 | The book's Estonian hymns for the seasons of Advent and Lent, Easter, each Sunday and feast, the feasts of Mary, St Michael and the apostles' days, most by the first lines of their German originals, thirteen by their own Estonian ones (the book's German register naming the originals of most of these), with the page of the book and a literal English gloss; the lower half of its first page is lost; an old witness, loaded after Appendix 8.A was frozen, which it does not count |
 | Johann Crüger, *Erneuertes Gesangbüchlein* (Frankfurt am Main: Christoph Wust, 1662), its register of hymns on the Gospels of the feasts and Sundays | 232 | 1 | One to six hymns for each Sunday and feast (a day that only refers to a part of the book has none), by first line and the page of the book, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
 | The "Wagner hymnal", *Andächtiger Seelen geistliches Brand- und Gantz-Opfer* (Leipzig: Andreas Zeidler, 1697), vol. 3, its songs on the Gospels and Epistles | 166 | 1 | A new song on the Gospel of each Sunday and feast and, for most days, one on the Epistle or the Vesper lesson, by first line and the page of the book, with a literal English gloss, each named by its own first line; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
+| Thomas Kingo, *Den forordnede Kirke-Psalme-Bog* (1699), reprint of 1833 after the edition of 1778, its psalms for the Sundays and feasts | 92 | 1 | The hymn of the Høymesse sung at once after the Epistle, with its alternatives (the pulpit verse, closing hymn and Aftensang hymns are in the CSV but not loaded), by first line and the page of the book, with a literal English gloss; an old witness, loaded after Appendix 8.A was frozen, which it does not count |
 | Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
@@ -3252,6 +3253,47 @@ in the Lauban hymnal (1795). None has an English title.
 **Appendix 8.A.** It is an old German witness, but it was loaded after the appendix was frozen. It is in `LATER` in
 `appendix_8a.py` and is not counted.
 
+#### Kingo's Kirke-Psalme-Bog (1699)
+
+*Den forordnede Kirke-Psalme-Bog* is the hymnal that Thomas Kingo made by royal order for the churches of Denmark and
+Norway (Odense, 1699). The Royal Danish Library's scan (KB e-mat 110408020896.pdf, 415 images, without a text layer) is
+of a reprint "Nøiagtig aftrykt efter Udgaven af 1778" (Copenhagen, 1833). After the *Almindelige Psalmer* sung on all
+Sundays and feasts, its psalms for the Sundays and feasts (pp. 24-181) set out each day's singing: for the Høymesse, the
+hymn "for Prædiken, strax efter at Epistelen er læst for Alteret" (before the sermon, at once after the Epistle is read
+at the altar), the verse sung "naar Præsten gaaer paa Prædikestolen", and the closing hymn after the blessing ("Til
+Beslutning"); for the Aftensang, an entrance hymn and a closing hymn. Alternatives follow "Eller". A hymn printed
+elsewhere in the book is referred to by its first words and page (the pages of the 1778 edition, a page or two off this
+printing's). New Year, the Thanksgiving Feast and Good Friday add a hymn "strax efter Prædiken"; Easter and Pentecost
+one at the offering. The General Prayer Day ("den extraordinaire almindelige Bede-Dag", between the 3rd and 4th
+Sundays after Easter) has its own services, early, high mass with the litany, noon and evening. The 27th Sunday after
+Trinity refers to the 6th after Epiphany ("See tilforn"), whose rows it repeats (noted). The Thanksgiving Feast is
+Denmark's of 11 February (this database's day "Thanksgiving").
+
+**Places.** Every place is in the CSV's `part` column (474 rows on 77 days): after the Epistle 92, pulpit 89, closing
+93, Aftensang entrance 94 and closing 92, and the few others. As for the Dresden court chapel, only the hymn after the
+Epistle is loaded for now (`PARTS` in `merge_hymnals.py`): it is the Danish hymn of the day, in the place of the Saxon
+*de tempore* hymn. The other places can be loaded later.
+
+`merge_hymnals.py` loads 92 rows on 76 days (`hymn_tables/Kingo_1699_Kirke_Psalme_Bog.csv`), as the witness
+`Kingo, Den forordnede Kirke-Psalme-Bog (1699)`, with sources such as `Kingo, Den forordnede Kirke-Psalme-Bog (1699)
+(via its psalms for the Sundays and feasts; item 1, after the Epistle, p. 25, PDF p. 32)`.
+
+**Names.** The book is in Danish. A hymn that translates a German or Latin one of the lexicon is named by it, with the
+original in the `original` column (35 of the loaded rows; *Af Høyheden oprunden er* is *Wie schön leuchtet der
+Morgenstern*, *Vil Gud vor HErre ey med os staae* *Wo Gott der Herr nicht bei uns hält*); "Guds Søn er kommen af
+himmelen ned" (*Es ist das Heil uns kommen her*), "Vi Christum love hver og een" (*Christum wir sollen loben schon*)
+and "Hvad kan os komme til for nød" are probable. Otherwise a Danish hymn is named by the Lutheran Hymn Index's row,
+most of them in the Synod's hymnals of 1870 and 1903 (21), else by its own first line (36). The first lines are read
+from the page images.
+
+**What it shows.** Its 92 rows give 73 hymns, 32 of them another witness's. On 35 of its 92 hymn-and-day pairs another
+witness gives the same hymn on the same day: the Meiningen hymnal most often (21), then the Gotha and Marburg (1750)
+hymnals (19 each) and the Darmstadt Cantional (18). *Wie schön leuchtet der Morgenstern* (4 rows), "Fra mennesken
+haver jeg vendt min hu", *Wo Gott der Herr nicht bei uns hält* and *Durch Adams Fall ist ganz verderbt* (3 each) are
+the commonest. 26 of its hymns have an English title.
+
+**Appendix 8.A.** It was loaded after the appendix was frozen. It is in `LATER` in `appendix_8a.py` and is not counted.
+
 #### Guðbrandur's Vísnabók (1612)
 
 Guðbrandur Þorláksson's *Vísnabók* (*Ein Ny Wiisna Bok*, Hólar, 1612), the bishop of Hólar's book of
@@ -4575,7 +4617,7 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,420 of the workbook's 6,114 hymns, and 14,457 of its 20,281
+So 2,420 of the workbook's 6,155 hymns, and 14,496 of its 20,373
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
 the table (57 from the index, 65 from *Hymnoglypt*), 2,062 whose own title
 is English, and 45 by rules 4 and 5. Before, 334 had one.
