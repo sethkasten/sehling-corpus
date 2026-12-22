@@ -422,6 +422,17 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   corrected (noted). A hymn is named by the lexicon, else by the Lutheran Hymn Index's row, else by another list's
   spelling (same_as), else by a fuller form of its first line (original), else by its own first line. An old German
   witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
+- The "Wagner hymnal", "Andächtiger Seelen geistliches Brand- und Gantz-Opfer / Das ist: vollständiges Gesangbuch /
+  In acht unterschiedlichen Theilen" (Leipzig: Andreas Zeidler, 1697; BSB, MDZ bsb11288491; "PDF p." of these rows
+  is the scan's canvas), the set that Bach used in Leipzig: its third volume's "Evangelien- und Epistel-Lieder"
+  (pp. 1-293), new songs on the Gospel of each Sunday and feast, from Advent to the 27th Sunday after Trinity, with the
+  feasts of Mary, St John the Baptist, St Michael, the apostles, St Mark and the Invention of the Cross, and, for most
+  days, one on the Epistle (on the second days of Christmas, Easter and Pentecost, Maundy Thursday, Good Friday,
+  Ascension, Trinity Sunday and the saints' days, on the Vesper lesson); a row per song, in the reading column. The book heads the
+  Septuagesima and Sexagesima songs "the 7th" and "the 8th Sunday after Epiphany" (noted). The first lines are read
+  from the scan and checked against the first-line index of the set at bach-cantatas.com; the songs are none of them in
+  the lexicon or the Lutheran Hymn Index, and each is named by its own first line, with a literal English gloss. An
+  old German witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -611,7 +622,8 @@ LISTS = [
      'its songs on the Sunday Gospels and the feasts', {'St Dorothea (6 Feb)', 'SS Philip and James (1 May)'}),
     ('Dresden court chapel (c. 1650-80)', 'Dresden_Court_1650-80_Chorales.csv',
      "Frandsen's compilation of the court diaries' orders of worship, the chorales of the morning service",
-     {'Day of Repentance (Bußtag)', 'SS Simon and Jude (28 Oct)'}),
+     {'Day of Repentance (Bußtag)', 'SS Simon and Jude (28 Oct)',
+      'St Mark (25 April)'}),
     ('Marburg hymnal (1702)', 'Marburg_1702_Register.csv',
      'its register of the psalms and songs for the feasts and Sundays', {'Day of Repentance (Bußtag)'}),
     ('Strassburg hymnal (1616)', 'Strassburg_1616_Register.csv',
@@ -625,6 +637,9 @@ LISTS = [
     ('Reval hymnal (1673)', 'Reval_1673_Register.csv', 'its register of hymns for the Sundays and feasts', set()),
     ('Crüger, Erneuertes Gesangbüchlein (1662)', 'Cruger_1662_Register.csv',
      'its register of hymns on the Gospels of the feasts and Sundays', set()),
+    ('Wagner hymnal (Leipzig, 1697)', 'Wagner_1697_Register.csv', 'its third volume\'s songs on the Gospels and Epistles',
+     {'Invention of the Holy Cross (3 May)', 'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)',
+      'St Mark (25 April)'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -687,6 +702,7 @@ MEININGEN = 'Meiningen hymnal (1683)'
 LUENEBURG = 'Lüneburg hymnal (1694)'
 REVAL = 'Reval hymnal (1673)'
 CRUGER = 'Crüger, Erneuertes Gesangbüchlein (1662)'
+WAGNER = 'Wagner hymnal (Leipzig, 1697)'
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',)}

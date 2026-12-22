@@ -94,7 +94,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **20,509 prescriptions** from **127 witnesses**, 110 of them Lutheran and seventeen the
+The database holds **20,675 prescriptions** from **128 witnesses**, 111 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -102,7 +102,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 19,682 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 19,848 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -234,6 +234,7 @@ The hymnals and compilations below are Lutheran too.
 | The Lüneburg hymnal, *Lüneburgisches GEsang-Buch* (Lüneburg: Johann Stern, 1694), its first register, of hymns for the Sundays and feasts | 540 | 1 | Two to twenty hymns for each Sunday and feast, Advent to the 25th-27th Sundays after Trinity, some days sharing a heading (this database's combined days), by first words, cut short, and the page of the book, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
 | The Reval hymnal, *Neu Eestnisches Gesangbuch* (Reval: Adolph Simon, 1673), its register of hymns for the Sundays and feasts | 338 | 1 | The book's Estonian hymns for the seasons of Advent and Lent, Easter, each Sunday and feast, the feasts of Mary, St Michael and the apostles' days, most by the first lines of their German originals, thirteen by their own Estonian ones (the book's German register naming the originals of most of these), with the page of the book and a literal English gloss; the lower half of its first page is lost; an old witness, loaded after Appendix 8.A was frozen, which it does not count |
 | Johann Crüger, *Erneuertes Gesangbüchlein* (Frankfurt am Main: Christoph Wust, 1662), its register of hymns on the Gospels of the feasts and Sundays | 232 | 1 | One to six hymns for each Sunday and feast (a day that only refers to a part of the book has none), by first line and the page of the book, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
+| The "Wagner hymnal", *Andächtiger Seelen geistliches Brand- und Gantz-Opfer* (Leipzig: Andreas Zeidler, 1697), vol. 3, its songs on the Gospels and Epistles | 166 | 1 | A new song on the Gospel of each Sunday and feast and, for most days, one on the Epistle or the Vesper lesson, by first line and the page of the book, with a literal English gloss, each named by its own first line; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
 | Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
@@ -3210,6 +3211,47 @@ are the commonest. 16 of its hymns are no other witness's, most of them psalms a
 **Appendix 8.A.** It is an old German witness, but it was loaded after the appendix was frozen. It is in `LATER` in
 `appendix_8a.py` and is not counted.
 
+#### The Wagner hymnal (1697), vol. 3
+
+*Andächtiger Seelen geistliches Brand- und Gantz-Opfer / Das ist: vollständiges Gesangbuch / In acht unterschiedlichen
+Theilen* (Leipzig: Andreas Zeidler, 1697) is the eight-volume collection, about 4,700 hymns, that Bach owned (his estate
+lists "Wagneri Leipziger Gesang Buch 8. Bände"). It is called the "Wagner hymnal" after the Leipzig citizen Paul Wagner
+(1617-1697), whose collection of hymn texts it is thought to draw on; his name is nowhere in the books. The Bayerische
+Staatsbibliothek's copy is digitized,
+a volume to a scan (bsb11288488-96); the third, bsb11288491, holds "Evangeliums- und Epistel-lieder auf ieden Sonn-
+Fest- und Aposteltag gerichtet", then songs of Jesus, of the church and the Sabbath, and the psalms. Its first part
+(pp. 1-293, images 7-299) gives a new song on the Gospel of each Sunday and feast, from Advent to the 27th Sunday after
+Trinity, with the feasts of Mary, St John the Baptist, St Michael and the apostles, St Mark and the Invention of the
+Cross; and, after it, one on the Epistle ("Uber die Epistel am ..."), or, on the second days of Christmas, Easter and
+Pentecost, Maundy Thursday, Good Friday, the Ascension, Trinity Sunday and the saints' days, one on the Vesper lesson
+("zur Vesper"). Easter Tuesday, Pentecost Tuesday, St Mark and the Invention of the Cross have only the Gospel song.
+The `reading` column says which: 85 Gospel songs, 59 Epistle songs and 22 Vesper-lesson songs. Each song has a heading
+of its theme and its tune, which are not loaded.
+
+The book heads the Septuagesima and Sexagesima songs "Am 7. (8.) Sonntage nach dem Fest der Erscheinung Christi";
+their Gospels (the labourers in the vineyard, the sower) and Epistles (1 Cor. 9, 2 Cor. 11-12) are those of the
+two Sundays, and the rows are put on them (noted).
+
+**First lines.** The headings and first lines are read from the scan's text, checked against the page images and the
+first-line index of the whole set at bach-cantatas.com (several of whose pages are off by a few, and which reads
+"getreuer Gott" for the book's "Wo ist so ein getreuer Hirt", noted). The spelling is that index's (commas for the
+book's virgules, "Gott" and "Herr" for "GOtt" and "HErr"). Where two songs begin alike, the second line is added.
+
+`merge_hymnals.py` loads them, 166 rows on 85 days (`hymn_tables/Wagner_1697_Register.csv`), as the witness
+`Wagner hymnal (Leipzig, 1697)`, with sources such as `Wagner hymnal (Leipzig, 1697) (via its third volume's songs on
+the Gospels and Epistles; item 1, Gospel, p. 1, PDF p. 7)`.
+
+**Names.** None of the songs is in the lexicon or the Lutheran Hymn Index; each keeps its own first line, with a literal
+English gloss.
+
+**What it shows.** Like Laurenti's book and the Wernigerode book, it is a book of new songs on the readings, not a
+choice among the church's hymns. Two of its 166 songs are another witness's: "Gott sey gelobt, der seine Gnad" (on the
+Christmas Epistle), which the Mitau hymnal (1771) gives on Christmas too, and "Ach Herr und Gott, du höchstes Gut",
+in the Lauban hymnal (1795). None has an English title.
+
+**Appendix 8.A.** It is an old German witness, but it was loaded after the appendix was frozen. It is in `LATER` in
+`appendix_8a.py` and is not counted.
+
 #### Guðbrandur's Vísnabók (1612)
 
 Guðbrandur Þorláksson's *Vísnabók* (*Ein Ny Wiisna Bok*, Hólar, 1612), the bishop of Hólar's book of
@@ -4533,7 +4575,7 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,420 of the workbook's 5,950 hymns, and 14,457 of its 20,115
+So 2,420 of the workbook's 6,114 hymns, and 14,457 of its 20,281
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
 the table (57 from the index, 65 from *Hymnoglypt*), 2,062 whose own title
 is English, and 45 by rules 4 and 5. Before, 334 had one.
