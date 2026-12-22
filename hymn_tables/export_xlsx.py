@@ -456,6 +456,12 @@ def main():
          'gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, else by '
          'the fullest of the register\'s forms of its first line, else by its own first line. An old German witness, '
          'loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Frankfurt an der Oder hymnal (1590): Andreas Eichorn\'s edition of "Geistliche Lieder D. M. Luth. Vnd anderer '
+         'frommen Christen, nach ordnung der jarzeit", its "Register der Gesenge, so man auff die Sontage vnd Festage singen '
+         'mag": for each Sunday and feast one to ten hymns, some days sharing a heading (this database\'s combined days); 185 '
+         'rows, one witness; by first line and the book\'s leaf; named by the lexicon, else by the Lutheran Hymn Index\'s '
+         'row, else by another list\'s spelling, else by its own first line. An old German witness, loaded after Appendix '
+         '8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

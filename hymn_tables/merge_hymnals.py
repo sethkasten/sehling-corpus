@@ -283,6 +283,22 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   list's spelling (same_as), else, where the register prints its first line in more than one form, by the fullest
   (original), else by its own first line. An old German witness, loaded after Appendix 8.A was frozen, which it does
   not count (LATER in appendix_8a.py).
+- The Frankfurt an der Oder hymnal of 1590, "Geistliche Lieder D. M. Luth. Vnd anderer frommen Christen, nach ordnung
+  der jarzeit, mit collecten vnd gebeten" (Frankfurt an der Oder: Andreas Eichorn, 1590; DKL 1590,04), the Bayerische
+  Staatsbibliothek's copy (Liturg. 471 a#Beibd.1, digitized as bsb10186064): its "Register der Gesenge, so man auff die
+  Sontage vnd Festage singen mag, vnd mit den Euangelien vnd Festen vberein kommen" (images 428-439 of the scan, "PDF p."
+  of these rows; "fol." is the book's leaf, as the register gives it), read on the page images. For each Sunday and
+  feast, Advent to the 27th Sunday after Trinity (the 3rd Sunday after Epiphany has none), with Christmas, New Year, the
+  Innocents, Epiphany, the Purification, the Annunciation, Mid-Lent, St John the Baptist and the Visitation, it names one
+  to ten hymns by their first lines. Some days share a heading (the 3rd and 4th Sundays of Advent, Septuagesima and
+  Sexagesima, Invocavit to Oculi, the Passion psalms of Judica, Palm Sunday and Good Friday, and the 25th to 27th Sundays
+  after Trinity) and are this database's combined days. Where the register adds a remark (the Christmas hymns until the
+  Purification, the Easter hymns until the Ascension), it is the note of the row it stands by, with a gloss; where it
+  prints a leaf wrongly, the book's alphabetical register gives the right one, and the note says so. Wackernagel's
+  Bibliographie (1855) describes the same register in Eichorn's edition of 1589, and the Leipzig (1583) and Magdeburg
+  (1594) editions of the book announce one too. A hymn is named by the lexicon, else by the Lutheran Hymn Index's row,
+  else by another list's spelling (same_as), else by its own first line. An old German witness, loaded after Appendix
+  8.A was frozen, which it does not count (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -466,6 +482,8 @@ LISTS = [
     ('Lauban hymnal (1795)', 'Lauban_1795_Vierte_Register.csv',
      'its fourth register, of hymns on the Gospels and Epistles of the Sundays and feasts',
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
+    ('Frankfurt an der Oder hymnal (1590)', 'Frankfurt_Oder_1590_Register.csv',
+     'its register of hymns for the Sundays and feasts', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -506,6 +524,9 @@ MITAU = 'Mitau hymnal (1771)'
 # an old German hymnal whose fourth register lists by number the book's hymns on the Gospel and the Epistle of each
 # Sunday and feast; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 LAUBAN = 'Lauban hymnal (1795)'
+# an old German hymnal whose register names the hymns one may sing on each Sunday and feast; loaded after Appendix
+# 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+FRANKFURT_ODER = 'Frankfurt an der Oder hymnal (1590)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

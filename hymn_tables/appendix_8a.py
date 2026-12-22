@@ -67,7 +67,7 @@ NOT_A_DAYS_HYMN = {merge_hymnals.ULM}
 # is not counted, whatever its date or language, so that the table stays as it is, and the appendix's text is not
 # changed for it
 LATER = {merge_hymnals.MARBURG, merge_hymnals.GOTHA, merge_hymnals.LEIPZIG, merge_hymnals.MITAU,
-         merge_hymnals.LAUBAN}
+         merge_hymnals.LAUBAN, merge_hymnals.FRANKFURT_ODER}
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 
