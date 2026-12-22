@@ -294,7 +294,8 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   Sexagesima, Invocavit to Oculi, the Passion psalms of Judica, Palm Sunday and Good Friday, and the 25th to 27th Sundays
   after Trinity) and are this database's combined days. Where the register adds a remark (the Christmas hymns until the
   Purification, the Easter hymns until the Ascension), it is the note of the row it stands by, with a gloss; where it
-  prints a leaf wrongly, the book's alphabetical register gives the right one, and the note says so. Wackernagel's
+  prints a leaf wrongly, the row gives the leaf of the book's alphabetical register, where the hymn of its first line
+  begins, and the note the printed one, with what stands on it. Wackernagel's
   Bibliographie (1855) describes the same register in Eichorn's edition of 1589, and the Leipzig (1583) and Magdeburg
   (1594) editions of the book announce one too. A hymn is named by the lexicon, else by the Lutheran Hymn Index's row,
   else by another list's spelling (same_as), else by its own first line. An old German witness, loaded after Appendix

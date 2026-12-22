@@ -2662,9 +2662,21 @@ The register's remarks are in the notes, with a gloss:
 - the Innocents take the last stanza of *Der Tag, der ist so freudenreich*, and the Visitation four stanzas of *Als Adam
   im Paradiese*.
 
-Where the register prints a leaf wrongly, the note gives the alphabetical register's leaf: 39 for 93, 145 for 155, 129
-for 109 and 178 for 173. It gives leaf 164 for "Der HErr ist mein trewer Hirt", which the alphabetical register gives as
-146.
+**Misprinted leaves.** Eight of the register's leaves disagree with the book's alphabetical register. Each row gives the
+alphabetical register's leaf, where the hymn of its first line begins, and the note gives the register's own:
+- on four the printed leaf begins no hymn of its own (39 for 93 on the 2nd Sunday after Epiphany, 89 for 83 on the 5th
+  after Trinity, 56 for 55 at Pentecost) or falls in the rhymed Litany that the register names just before (208 for 201,
+  Luther's German Litany, on Rogate);
+- on four it has another hymn, and the day decides for the first line. On Misericordias Domini the register prints 164
+  for 146. Leaf 146v has Psalm 23, "Der HErr ist mein trewer Hirt", the hymn of the day's Gospel, John 10:12 ff., "Ich
+  bin ein guter hirte" (Sehling 6 prints it in the order of Hoya and Diepholz), which 17 other witnesses sing that day;
+  leaf 164 has the end of a hymn on Psalm 2 and "O starcker Gott, HErr Zebaoth". On the 10th, 18th and 24th Sundays
+  after Trinity it prints 145 for 155, 129 for 109 and 178 for 173. Those leaves have "Auff dich HERR ist mein trawen",
+  "Es sind doch selig alle die" and "Hört auff alles leid, klag vnd", which no witness sings on those days; the hymns of
+  the first lines are the ones the related lists sing then: Ludecus (1589), Gesius (1601), the Leipzig *Geistliche
+  Lieder* (1605), Helmstedt (1626) and Stiphelius (1607).
+
+The workbook counts the hymns by their first lines, and the misprinted leaves change none of them.
 
 `merge_hymnals.py` loads the register, 185 rows on 55 days (`hymn_tables/Frankfurt_Oder_1590_Register.csv`), as the
 witness `Frankfurt an der Oder hymnal (1590)`, with sources such as `Frankfurt an der Oder hymnal (1590) (via its register
@@ -2676,7 +2688,8 @@ der gütige Gott" takes the spelling of Vopelius's list. Eight rows keep their o
 - "Ach Christe vnser seligkeit" on New Year;
 - "Christus warer Gottes Son" and "Sündiger Mensch schaw wer du" among the Passion psalms;
 - "S. Paulus die Corinthier" on Misericordias Domini;
-- "Gott Vater in dem Himelreich", before the German Litany on Rogate;
+- "Gott Vater in dem Himelreich" on Rogate, the German Litany in rhyme ("Die Deutsche Litaney Reymweis in ein Lied
+  gebracht", leaf 207v), beside Luther's;
 - "Mit Todes gedancken gehe ich" on the 16th Sunday after Trinity;
 - "Aus tieffer not last vns zu Gott", on the 3rd and 19th Sundays after Trinity. It is not Luther's *Aus tiefer Not
   schrei ich zu dir*, which the register also names.
