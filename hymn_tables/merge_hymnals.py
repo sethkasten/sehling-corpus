@@ -319,6 +319,25 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   where the book has a first line twice, by its first two lines (original). An old German witness, but a book of songs
   for the home and school, like the Laurenti and Wernigerode books, and loaded after Appendix 8.A was frozen, which does
   not count it (LATER in appendix_8a.py).
+- The Dresden court chapel, ca. 1650-1680: the orders of worship in the court diaries (Hofdiarien) of Elector Johann
+  Georg II, as Mary E. Frandsen compiles them in "The Compilation--Complete Liturgical Year" of her "Worship Culture in
+  a Seventeenth-Century Lutheran Court Chapel: Sacred Music, Chorales, and Liturgical Practices at the Dresden Court,
+  ca. 1650-1680" (JSCM Instrumenta 5; "PDF p." of these rows is the compilation's page). For each Sunday and feast she
+  merges the years' orders of the morning service (the Hauptgottesdienst), giving each place its chorales with the
+  years that sang them (her letters tell two diaries of one year apart: 1662a, 1665a/c) and marking with "=KO 1662"
+  what the court's church order of 1662 prescribes. These rows take the chorales the day chose: the introit (a German
+  chorale, or a Latin hymn, in place of the Latin introit), after the Epistle (the de tempore hymn of the Saxon order),
+  after the Gospel, the hymn before the sermon and after the sermon; after the introit on the weekdays of Holy Week,
+  Maundy Thursday and Good Friday; and the two chorales that open the service on the days of penitence, prayer and
+  fasting of 1676. They leave out the ordinary's hymns (the Kyrie's, the Gloria's and the Creed's, "Allein zu dir"
+  before the consecration), the German hymns sung between the sections of a figural Kyrie, the stanza after the
+  blessing, the Latin introits sung as chant, the figural works, and the early communion services, vespers and
+  occasional services. A row is one of Frandsen's chorales in one place ("part"), with its years and stanza in the
+  note; the weekday services of Holy Week go on Holy Monday, Tuesday and Wednesday, and the three days of penitence of
+  1676 on the Bußtag. A chorale is named by the lexicon, else by the Lutheran Hymn Index's row, else by another list's
+  spelling (same_as), else by its own incipit (Frandsen gives the incipits in modern spelling). A record of what one
+  chapel sang, year by year, rather than a book's list; an old German witness, loaded after Appendix 8.A was frozen,
+  which does not count it (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -506,6 +525,9 @@ LISTS = [
      'its register of hymns for the Sundays and feasts', set()),
     ('Herman, Die Sontags Evangelia (1561)', 'Herman_1561_Sontags_Evangelia.csv',
      'its songs on the Sunday Gospels and the feasts', {'St Dorothea (6 Feb)', 'SS Philip and James (1 May)'}),
+    ('Dresden court chapel (c. 1650-80)', 'Dresden_Court_1650-80_Chorales.csv',
+     "Frandsen's compilation of the court diaries' orders of worship, the chorales of the morning service",
+     {'Day of Repentance (Bußtag)', 'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'SS Simon and Jude (28 Oct)'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -552,6 +574,9 @@ FRANKFURT_ODER = 'Frankfurt an der Oder hymnal (1590)'
 # an old German book of songs on the Gospels of the Sundays and feasts, for the home and school; loaded after Appendix
 # 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 HERMAN = 'Herman, Die Sontags Evangelia (1561)'
+# the chorales of the Dresden court chapel's morning service, year by year, as Frandsen compiles them from the court
+# diaries; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+DRESDEN = 'Dresden court chapel (c. 1650-80)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

@@ -68,7 +68,7 @@ NOT_A_DAYS_HYMN = {merge_hymnals.ULM}
 # changed for it
 LATER = {merge_hymnals.MARBURG, merge_hymnals.GOTHA, merge_hymnals.LEIPZIG, merge_hymnals.MITAU,
          merge_hymnals.LAUBAN, merge_hymnals.FRANKFURT_ODER,
-         merge_hymnals.HERMAN}
+         merge_hymnals.HERMAN, merge_hymnals.DRESDEN}
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 

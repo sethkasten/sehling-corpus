@@ -470,6 +470,15 @@ def main():
          'spelling, else by its own first line (by its first two lines where the book has the first line twice). An old '
          'German witness, but a book of songs for the home, loaded after Appendix 8.A was frozen, which it does not '
          'count.', BODY),
+        ('Dresden court chapel (c. 1650-80): the chorales of the morning service at the Dresden court chapel, year by '
+         'year, from the orders of worship in the court diaries of Elector Johann Georg II, as Mary E. Frandsen compiles '
+         'them (JSCM Instrumenta 5): for each Sunday and feast the chorales the day chose, at the introit, after the '
+         'Epistle (the de tempore hymn of the Saxon order), after the Gospel, before the sermon and after the sermon, '
+         'with the weekdays of Holy Week and the days of penitence of 1676; not the ordinary\'s hymns, the hymns between '
+         'the sections of a figural Kyrie, the Latin introits or the figural works; 531 rows, one witness; by Frandsen\'s '
+         'incipit, with the place, the years and the stanza; named by the lexicon, else by the Lutheran Hymn Index\'s row, '
+         'else by another list\'s spelling, else by its own incipit. An old German witness, a record of what one chapel '
+         'sang rather than a book\'s list, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

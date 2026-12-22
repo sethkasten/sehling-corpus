@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 18,076 prescriptions from 120 witnesses, in two layers that must be kept apart.
+The database holds 18,607 prescriptions from 121 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 17,249 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 17,780 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1764,6 +1764,9 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     Lieder D. M. Luth.*, of the hymns that one may sing on each Sunday and feast, one to ten a day;
   - Nikolaus Herman's *Sontags Evangelia* (Wittenberg, 1561), his songs on the Gospel of each Sunday and
     on the feasts, written for the home and school, in Rudolf Wolkan's reprint of 1895;
+  - the chorales of the Dresden court chapel's morning service, c. 1650–1680, year by year, from the
+    orders of worship in the court diaries as Mary E. Frandsen compiles them: those the day chose at the
+    introit, after the Epistle, before and after the sermon;
   - Selnecker's own account of the scheme he kept;
   - four lists that Jason Thompson transcribes in his dissertation (*A Handbook for
     Reconstructing 16th Century Lutheran Masses*, Indiana University, 2013): Antwerp 1567,
