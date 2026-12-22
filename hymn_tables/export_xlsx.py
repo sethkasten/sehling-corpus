@@ -492,6 +492,36 @@ def main():
          'expanded; 179 rows on 53 days, one witness; by first line and the book\'s page, with a literal English gloss; '
          'named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, else by its own '
          'first line. An old German witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Meiningen hymnal (1683): the "Geistliches neu-vermehrtes Gesang-Buch" (Meiningen: Niclaus Hassert, 1683), its '
+         '"Register / Uber die Psalmen und Kirchen-Gesänge / welche mit den Evangelischen und Epistolischen Texten durch '
+         'das gantze Jahr überein kommen": for each Sunday and feast the hymns on the Gospel and on the Epistle (the '
+         'reading), a named stanza a row of its hymn, its references to another day\'s list expanded; 859 rows on 84 '
+         'days, one witness; by first line and the book\'s page, the register\'s misprints corrected, with a literal '
+         'English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, '
+         'else by a fuller form of its first line, else by its own first line. An old German witness, loaded after '
+         'Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Lüneburg hymnal (1694): the "Lüneburgisches GEsang-Buch" (Lüneburg: Johann Stern, 1694), the first of its '
+         'registers, "Auff die Sonn- und Fest-Tage": for each Sunday and feast two to twenty hymns, some Sundays sharing a '
+         'heading (this database\'s combined days); 540 rows on 61 days, one witness; by first line and the book\'s page, '
+         'with a literal English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another '
+         'list\'s spelling, else by the fuller form of its first line that the register gives for the same page, else by '
+         'its own first line. An old German witness, loaded after Appendix 8.A was frozen, which it does not count.',
+         BODY),
+        ('Reval hymnal (1673): the "Neu Eestnisches Gesangbuch" (Reval: Adolph Simon, 1673), its "Son- und Fest-Tags '
+         'Register": for the seasons of Advent and Lent, Easter, each Sunday and feast, the feasts of Mary, St Michael '
+         'and the apostles\' days, the book\'s Estonian hymns, most by the first lines of their German originals, '
+         'thirteen by their own Estonian ones (the book\'s German register naming the originals of most of these); the '
+         'lower half of its first page is lost; 338 rows on 55 days, one witness; by first line and the book\'s page, '
+         'with a literal English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another '
+         'list\'s spelling, else by the original the German register gives, else by its own first line. An old witness, '
+         'loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Crüger, Erneuertes Gesangbüchlein (1662): Johann Crüger\'s "Erneuertes Gesangbüchlein" (Frankfurt am Main: '
+         'Christoph Wust, 1662), its "Fest- und Sonntags-Register der Gesänge / so mit den Fest- und Sonntäglichen '
+         'Evangelien überein kommen": for each Sunday and feast one to six hymns (a day that only refers to a part of '
+         'the book has none); 232 rows on 59 days, one witness; by first line and the book\'s page, with a literal '
+         'English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, '
+         'else by a fuller form of its first line, else by its own first line. An old German witness, loaded after '
+         'Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

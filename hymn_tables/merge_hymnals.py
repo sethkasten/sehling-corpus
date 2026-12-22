@@ -366,6 +366,62 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   pages (each noted). A song is named by the lexicon, else by the Lutheran Hymn Index's row, else by another list's
   spelling (same_as), else by its own first line. An old German witness, loaded after Appendix 8.A was frozen, which
   does not count it (LATER in appendix_8a.py).
+- The Meiningen hymnal of 1683 ("Geistliches neu-vermehrtes Gesang-Buch D. Martini Lutheri, Und anderer frommen
+  Christen", Meiningen: Niclaus Hassert, 1683; VD17 12:121104F; BSB Liturg. 761, MDZ bsb10590889; "PDF p." of these
+  rows is the scan's canvas): its "Register / Uber die Psalmen und Kirchen-Gesänge / welche mit den Evangelischen und
+  Epistolischen Texten durch das gantze Jahr überein kommen" (canvases 35-80), which names for each Sunday and feast,
+  Advent to the 27th Sunday after Trinity, with the three days of Christmas, Easter and Pentecost, New Year, Epiphany,
+  the feasts of Mary, St John the Baptist, St Michael, St Mary Magdalene, the apostles' days and the dedication of the
+  church, the hymns on the Gospel ('Gospel' in the rows' reading) and on the Epistle ('Epistle'; where a feast has two
+  Epistles, the reading gives its text), up to eighteen for a reading, with the book's pages. A stanza it names ("Der
+  3. Vers. aus dem Gesang ...") is a row of its hymn, the stanza in the note. A reference to a part of the book ("Die
+  Advents-Lieder") gives no row, its words in the note of the reading's first row (Good Friday and Pentecost have only
+  such references); a reference to another day's list ("Wie beym Evangel. am 1. Sont. nach Ostern" on St Thomas's day)
+  gives that list's rows again, each noted; one to the same day's other reading ("Wie beym Evangelio") adds nothing.
+  A row's page is the book's: the register's misprints are corrected, each noted, among them "Mag ich Unglück nicht
+  widerstahn", which it puts at p. 450 seven times and at p. 550, where the book has it, nine times; a page lost in
+  the binding is supplied from the hymn's other days or from the book. Its closing NOTA lets one choose the most
+  fitting of the Epistle's hymns for the Gospel too, and the book's newer songs, which it leaves out, from the
+  book's chapters. A hymn is named by the lexicon, else by the Lutheran Hymn Index's row, else by another list's
+  spelling (same_as), else by a fuller form of its first line (original), else by its own first line. An old German
+  witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
+- The Lüneburg hymnal of 1694 ("Lüneburgisches GEsang-Buch: Darinnen über 2000. so wol alte als neue Geistreiche
+  Lieder", Lüneburg: Johann Stern, 1694; VD17 12:120229H; BSB Res/Liturg. 490, MDZ bsb00094299; "PDF p." of these rows
+  is the scan's canvas): the first of its registers, "Das Erste. Auff die Sonn- und Fest-Tage" (canvases 1276-1282, in
+  two columns), which names two to twenty hymns for each Sunday and feast, Advent to the 25th-27th Sunday after Trinity,
+  some Sundays sharing a heading (Septuagesima and Sexagesima, Invocavit to Oculi: this database's combined days),
+  with the book's pages ("auff die Zahl der Blätter"). A reference to a part of the book gives no row, its words in
+  the note of the day's rows; where the register prints a first line shorter on one day than on another of the same
+  page, the row is named by the fuller form (original), noted. Its "12. Sonntag nach Trin." between the 12th and the
+  14th is the 13th (noted). A hymn is named by the lexicon, else by the Lutheran Hymn Index's row, else by another
+  list's spelling (same_as), else by its own first line. An old German witness, loaded after Appendix 8.A was frozen,
+  which does not count it (LATER in appendix_8a.py).
+- The Reval hymnal of 1673 ("Neu Eestnisches Gesangbuch, Worinnen die Kirchen-Gesänge Sel. Hn. Lutheri und anderer
+  Gottseligen Männer in die gewöhnliche Melodeyen und gleiche Reimen verfasset sind", Reval: Adolph Simon, 1673;
+  archive.org NeuEestnischesGesangbuch1673, "PDF p." of these rows its page n): its "Son- und Fest-Tags Register.
+  Verzeichnüß / was für Gesänge auff den Fest- und Sontagen für andern in den Kirchen und zu Hause mögen gesungen
+  werden" (n459-n475), which names the book's Estonian hymns, most by the first lines of their German originals and
+  thirteen by their own Estonian ones, for the seasons of Advent and of Lent ("Am Sontage Qvadragesima, und ferner die
+  Fastenzeit biß an Ostern"), for Easter ("Auff Ostern und biß an Pfingsten"), each Sunday and feast, the feasts of
+  Mary, St Michael and the apostles' days (this database's 'Common of Apostles'), with the book's pages. The lower half
+  of its first page is torn away, with the rest of Advent and the head of the Christmas songs. The book's "Deutsch
+  Register der Ehstnischen Lieder" (n476-n486) gives the German or Latin original of most of the hymns that the Sunday
+  register names in Estonian ("Corde natus ex parentis", "In natali Domini", "Ascendit Christus hodie" ...), by which
+  they are named, and the pages that the register misprints or loses at the page's edge (each noted); its Estonian
+  register gives one more. A hymn is named by the lexicon, else by the Lutheran Hymn Index's row, else by another
+  list's spelling (same_as), else by its original as the German register gives it (original), else by its own first
+  line, German or Estonian (original_language). An old witness, loaded after Appendix 8.A was frozen, which does not
+  count it (LATER in appendix_8a.py).
+- Johann Crüger's "Erneuertes Gesangbüchlein" (Frankfurt am Main: Christoph Wust, 1662; BSB Cas A 1532, MDZ
+  bsb11924038; "PDF p." of these rows is the scan's canvas): its "Fest- und Sonntags-Register der Gesänge / so mit den
+  Fest- und Sonntäglichen Evangelien überein kommen" (canvases 30-39), which names one to six hymns for each Sunday and
+  feast, with the feasts of Mary, St John the Baptist and St Michael, and the book's pages. A day whose entry only
+  refers to a part of the book (the 1st and 2nd Sundays of Advent, Christmas, New Year, Epiphany and Easter) has no
+  row; such a reference beside named hymns is in the note of the day's rows. A page hidden in the binding is supplied
+  from the hymn's other days (noted; where it cannot be, it is left blank), and the register's two misprints are
+  corrected (noted). A hymn is named by the lexicon, else by the Lutheran Hymn Index's row, else by another list's
+  spelling (same_as), else by a fuller form of its first line (original), else by its own first line. An old German
+  witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -561,6 +617,14 @@ LISTS = [
     ('Strassburg hymnal (1616)', 'Strassburg_1616_Register.csv',
      'its register of the church songs for the Sunday and feast Gospels',
      {'Lent 3-5 (Oculi, Laetare, Judica), Palm Sunday & Holy Week'}),
+    ('Meiningen hymnal (1683)', 'Meiningen_1683_Register.csv',
+     'its register of the hymns on the Gospels and Epistles of the Sundays and feasts',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
+    ('Lüneburg hymnal (1694)', 'Lueneburg_1694_Register.csv', 'its first register, of hymns for the Sundays and feasts',
+     set()),
+    ('Reval hymnal (1673)', 'Reval_1673_Register.csv', 'its register of hymns for the Sundays and feasts', set()),
+    ('Crüger, Erneuertes Gesangbüchlein (1662)', 'Cruger_1662_Register.csv',
+     'its register of hymns on the Gospels of the feasts and Sundays', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -617,6 +681,12 @@ MARBURG_1702 = 'Marburg hymnal (1702)'
 # an old German hymnal whose register names the songs one may sing on the Gospels of each Sunday and feast; loaded
 # after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 STRASSBURG = 'Strassburg hymnal (1616)'
+# old German hymnals (Reval's Estonian, its register in German) whose registers name the hymns one may sing on each
+# Sunday and feast; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+MEININGEN = 'Meiningen hymnal (1683)'
+LUENEBURG = 'Lüneburg hymnal (1694)'
+REVAL = 'Reval hymnal (1673)'
+CRUGER = 'Crüger, Erneuertes Gesangbüchlein (1662)'
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',)}
