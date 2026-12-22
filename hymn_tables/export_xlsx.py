@@ -522,6 +522,18 @@ def main():
          'English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, '
          'else by a fuller form of its first line, else by its own first line. An old German witness, loaded after '
          'Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Wagner hymnal (Leipzig, 1697): the third volume of "Andächtiger Seelen geistliches Brand- und Gantz-Opfer" (Leipzig: Andreas '
+         'Zeidler, 1697), the set Bach used, its "Evangelien- und Epistel-Lieder": a new song on the Gospel of each '
+         'Sunday and feast and, for most days, one on the Epistle or the Vesper lesson; 166 rows on 85 days, one '
+         'witness; by first line and the book\'s page, with a literal English gloss; each song named by its own first '
+         'line. An old German witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Kingo, Den forordnede Kirke-Psalme-Bog (1699): Thomas Kingo\'s hymnal ordered for Denmark and Norway (1699), in the reprint of 1833 after the '
+         'edition of 1778: for each Sunday and feast the hymn of the Høymesse sung at once after the Epistle, with '
+         'its alternatives (the book also names the pulpit verse, the closing hymn and the Aftensang\'s hymns, which '
+         'are in the CSV but not loaded); 92 rows on 76 days, one witness; by first line and the book\'s page, with a '
+         'literal English gloss; named by the lexicon when it translates a hymn of it, else by the Lutheran Hymn '
+         'Index\'s row, else by its own first line. An old witness, loaded after Appendix 8.A was frozen, which it '
+         'does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
