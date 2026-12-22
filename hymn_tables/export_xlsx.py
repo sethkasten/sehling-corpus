@@ -478,6 +478,20 @@ def main():
          'Frandsen\'s incipit, with the years and the stanza; named by the lexicon, else by the Lutheran Hymn Index\'s '
          'row, else by another list\'s spelling. An old German witness, a record of what one chapel sang rather than a '
          'book\'s list, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Marburg hymnal (1702): the "Marburger Gesangbüchlein", its "Register und Verzeichnus / was für Psalmen und '
+         'Gesänge auf die Fest- und Sonntage / auch sonsten mögen gesungen werden": for each Sunday and feast one to five '
+         'songs, with the songs its rubrics set on the great feasts after the Epistle and after the sermon, after the '
+         'Passion sermons and at the prayer-day sermons; 144 rows on 58 days, one witness; by first line and the book\'s '
+         'page, with a literal English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by '
+         'another list\'s spelling, else by a fuller form of its first line, else by its own first line. An old German '
+         'witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Strassburg hymnal (1616): the Strassburg "Kirchen-Gesangbuch" (Paul Ledertz, 1616), its "Register der '
+         'Kirchengesäng / Psalmen vnd Geistlichen Liedern / so durchs gantze Jahr auff die Sontags vnd hohe Fests '
+         'Evangelia / ohn gefehr gesungen werden mögen": for each Sunday and feast one to nine songs, some days sharing '
+         'a heading (this database\'s combined days), its cross-references to the Christmas, Easter and Ascension songs '
+         'expanded; 179 rows on 53 days, one witness; by first line and the book\'s page, with a literal English gloss; '
+         'named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling, else by its own '
+         'first line. An old German witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

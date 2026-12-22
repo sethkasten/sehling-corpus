@@ -339,6 +339,33 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   spelling (same_as), else by its own incipit (Frandsen gives the incipits in modern spelling). A record of what one
   chapel sang, year by year, rather than a book's list; an old German witness, loaded after Appendix 8.A was frozen,
   which does not count it (LATER in appendix_8a.py).
+- The Marburg hymnal of 1702 ("Marburger Gesangbüchlein", BSB Liturg. 502, MDZ bsb10590292; "PDF p." of these rows is
+  the scan's canvas): its "Register und Verzeichnus / was für Psalmen und Gesänge auf die Fest- und Sonntage / auch
+  sonsten mögen gesungen werden" (canvases 21-30), which names one to five songs for each Sunday and feast, Advent to
+  the 26th Sunday after Trinity, with the Purification and the Annunciation of Mary and St John the Baptist, and its
+  rubrics for the feasts ("part"): the song after the Collect and Epistle, before the pastor goes into the pulpit, and
+  the songs after the sermon, at Christmas, Easter, the Ascension and Pentecost; the song after the Passion sermons (on
+  Lent); and the songs after the prayer-day sermon and at the monthly prayer-day sermons (on the Bußtag). At
+  Christmas and Quasimodogeniti its list of the Sundays names no songs (the Christmas songs at the head of the book
+  are to be used until the Purification, the Easter songs again on Quasimodogeniti); its "Passions-Gesänge" between
+  Palm Sunday and Easter go on Good Friday. Its general rubrics for every Sunday, the catechism and weekday sermons,
+  the daily prayer hours and funerals are not taken. A row's page is the book's, the register's misprints corrected
+  (each noted). A song is named by the lexicon, else by the Lutheran Hymn Index's row, else by another list's
+  spelling (same_as), else by a fuller form of its first line (original), else by its own first line. An old German
+  witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
+- The Strassburg hymnal of 1616 ("Kirchen-Gesangbuch", Strassburg: Paul Ledertz, printed by Anton Bertram, "Für die
+  Kirchen vnd Schulen der Augspurgischen Confession"; DKL 1616,08; BSB 2 Liturg. 431 f, MDZ bsb10496485; "PDF p." of
+  these rows is the scan's canvas): its "Register der Kirchengesäng / Psalmen vnd Geistlichen Liedern / so durchs
+  gantze Jahr auff die Sontags vnd hohe Fests Evangelia / ohn gefehr gesungen werden mögen" (canvases 678 and 675),
+  which names one to nine songs for each Sunday and feast, Advent to the 27th Sunday after Trinity, some days sharing
+  a heading: the four Sundays of Advent (on Advent) and Oculi to Palm Sunday and on to Easter (this database's
+  combined day). Its cross-references are expanded, each row noted: the Christmas songs on the Sunday after New Year
+  and Epiphany 1 and 2, the Easter songs on Quasimodogeniti and, as its "Ostergesänge" there, on Misericordias Domini,
+  Jubilate and Cantate, and the Ascension songs on Exaudi. A row's page is the one on which the song begins: the
+  register prints roman numerals, and its eleven misprints are corrected from the book's alphabetical register and its
+  pages (each noted). A song is named by the lexicon, else by the Lutheran Hymn Index's row, else by another list's
+  spelling (same_as), else by its own first line. An old German witness, loaded after Appendix 8.A was frozen, which
+  does not count it (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -529,6 +556,11 @@ LISTS = [
     ('Dresden court chapel (c. 1650-80)', 'Dresden_Court_1650-80_Chorales.csv',
      "Frandsen's compilation of the court diaries' orders of worship, the chorales of the morning service",
      {'Day of Repentance (Bußtag)', 'SS Simon and Jude (28 Oct)'}),
+    ('Marburg hymnal (1702)', 'Marburg_1702_Register.csv',
+     'its register of the psalms and songs for the feasts and Sundays', {'Day of Repentance (Bußtag)'}),
+    ('Strassburg hymnal (1616)', 'Strassburg_1616_Register.csv',
+     'its register of the church songs for the Sunday and feast Gospels',
+     {'Lent 3-5 (Oculi, Laetare, Judica), Palm Sunday & Holy Week'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -578,6 +610,13 @@ HERMAN = 'Herman, Die Sontags Evangelia (1561)'
 # the chorales of the Dresden court chapel's morning service, year by year, as Frandsen compiles them from the court
 # diaries; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 DRESDEN = 'Dresden court chapel (c. 1650-80)'
+# an old German hymnal whose register names the psalms and songs one may sing on each Sunday and feast, with the
+# songs after the Epistle and after the sermon on the great feasts; loaded after Appendix 8.A was frozen, and so not
+# counted in it (LATER in appendix_8a.py)
+MARBURG_1702 = 'Marburg hymnal (1702)'
+# an old German hymnal whose register names the songs one may sing on the Gospels of each Sunday and feast; loaded
+# after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+STRASSBURG = 'Strassburg hymnal (1616)'
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',)}
