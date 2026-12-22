@@ -441,6 +441,14 @@ def main():
          'the page of the book, with a literal English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, '
          'else by another list\'s spelling, else by its own first line. An old German witness, loaded after Appendix 8.A '
          'was frozen, which it does not count.', BODY),
+        ('Mitau hymnal (1771): the "Mitauisches Gesangbuch", its Sunday songs "Auf die Evangelien und Episteln" (nos. '
+         '144-296): for each Sunday and feast one to four songs on the Gospel and none to four on the Epistle, most of them '
+         'new, each to an older hymn\'s tune; Maundy Thursday, St John the Baptist and the Visitation have only a section of '
+         'the book, and so no row; 153 rows, one witness; by number, first line, tune and the page of the book, with a literal '
+         'English gloss; named by the lexicon, else by the Lutheran Hymn Index\'s row, else by another list\'s spelling (the '
+         'Gotha hymnal\'s appendix songs, which it sets on the same days), else by its own first line; an older hymn in an '
+         'altered text is named as that hymn. An old German witness, loaded after Appendix 8.A was frozen, which it does not '
+         'count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

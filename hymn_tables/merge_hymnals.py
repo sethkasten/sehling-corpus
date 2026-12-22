@@ -248,6 +248,23 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   (same_as) or by its first two lines (Paul Gerhardt's "Also hat Gott die Welt geliebt, das merke, wer es höret", as
   in the Ulm and Gotha lists: original), else by its own shortened first line. An old German witness, loaded after
   Appendix 8.A was frozen, which it does not count (LATER in appendix_8a.py).
+- The Mitau hymnal of 1771, "Mitauisches Gesangbuch" (Mitau: Johann Friedrich Steffenhagen, the ducal court printer of
+  Courland), in five files ("Hymnal Index/Hymnal PDFs for hotd/Mitauisches (1771) 1-300.pdf" to "1201-1338.pdf"): the
+  section of its Sunday songs "Auf die Evangelien und Episteln" (nos. 144-296; the first file, PDF pp. 137-267, "PDF p."
+  of these rows; "p." is the book's page, the PDF page less 18), read on the page images, since the scan's text layer is
+  too poor to use. Under each Sunday and feast, Advent to the 27th Sunday after Trinity, with the three days of the great
+  feasts, New Year, Epiphany, the Purification, the Annunciation, Good Friday, Ascension and St Michael, it prints one to
+  four songs "Ueber das Evangelium" ('Gospel' in the rows' reading) and none to four "Ueber die Epistel" ('Epistle'), most
+  of them new songs on the reading, each to the tune of an older hymn (the rows' tune, its "Mel." as printed); a song
+  with no heading of its own belongs to the reading before it. Maundy Thursday ("Siehe die Lieder vom heiligen
+  Abendmahl"), St John the Baptist and the Visitation ("Siehe die Lieder auf dieses Fest") point to a section of the book
+  and so have no row, as Good Friday's Gospel has none. The days are this database's. A song is named by the lexicon,
+  else by the Lutheran Hymn Index's row, else by another list's spelling (same_as: the Gotha hymnal's appendix songs,
+  most of them Erdmann Neumeister's, which it sets on the same days, and the Elberfeld and Hermannstadt hymnals'), else
+  by its own first line; an older hymn in an altered text (Luther's "Christ lag in Todesbanden" and "Komm, Gott Schöpfer,
+  Heiliger Geist", Heermann's "O Jesu Christe, wahres Licht", Neumark's "Wer nur den lieben Gott läßt walten",
+  Falckner's "Auf, ihr Christen, Christi Glieder") is named as that hymn, and the note says so. An old German witness,
+  loaded after Appendix 8.A was frozen, which it does not count (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -427,6 +444,7 @@ LISTS = [
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
     ('Leipzig hymnal (1767)', 'Leipzig_1767_Zweytes_Register.csv',
      'its second register, of hymns for the Sundays and feasts', set()),
+    ('Mitau hymnal (1771)', 'Mitau_1771_Gospel_and_Epistle_Songs.csv', 'its songs on the Gospels and Epistles', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -461,6 +479,9 @@ GOTHA = 'Gotha hymnal (1767)'
 # an old German hymnal, Vopelius's revised, whose second register names one to five hymns for each Sunday and feast;
 # loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 LEIPZIG = 'Leipzig hymnal (1767)'
+# an old German hymnal whose Sunday songs are set on the Gospel and the Epistle of each Sunday and feast, most of them
+# new; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+MITAU = 'Mitau hymnal (1771)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
