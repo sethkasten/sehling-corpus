@@ -325,11 +325,12 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   ca. 1650-1680" (JSCM Instrumenta 5; "PDF p." of these rows is the compilation's page). For each Sunday and feast she
   merges the years' orders of the morning service (the Hauptgottesdienst), giving each place its chorales with the
   years that sang them (her letters tell two diaries of one year apart: 1662a, 1665a/c) and marking with "=KO 1662"
-  what the court's church order of 1662 prescribes. These rows take the chorales the day chose: the introit (a German
+  what the court's church order of 1662 prescribes. The CSV takes the chorales the day chose: the introit (a German
   chorale, or a Latin hymn, in place of the Latin introit), after the Epistle (the de tempore hymn of the Saxon order),
   after the Gospel, the hymn before the sermon and after the sermon; after the introit on the weekdays of Holy Week,
   Maundy Thursday and Good Friday; and the two chorales that open the service on the days of penitence, prayer and
-  fasting of 1676. They leave out the ordinary's hymns (the Kyrie's, the Gloria's and the Creed's, "Allein zu dir"
+  fasting of 1676. For now only the chorale after the Epistle is loaded (PARTS); the other places stay in the CSV,
+  to be added later if wanted. The CSV leaves out the ordinary's hymns (the Kyrie's, the Gloria's and the Creed's, "Allein zu dir"
   before the consecration), the German hymns sung between the sections of a figural Kyrie, the stanza after the
   blessing, the Latin introits sung as chant, the figural works, and the early communion services, vespers and
   occasional services. A row is one of Frandsen's chorales in one place ("part"), with its years and stanza in the
@@ -527,7 +528,7 @@ LISTS = [
      'its songs on the Sunday Gospels and the feasts', {'St Dorothea (6 Feb)', 'SS Philip and James (1 May)'}),
     ('Dresden court chapel (c. 1650-80)', 'Dresden_Court_1650-80_Chorales.csv',
      "Frandsen's compilation of the court diaries' orders of worship, the chorales of the morning service",
-     {'Day of Repentance (Bußtag)', 'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'SS Simon and Jude (28 Oct)'}),
+     {'Day of Repentance (Bußtag)', 'SS Simon and Jude (28 Oct)'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -577,6 +578,9 @@ HERMAN = 'Herman, Die Sontags Evangelia (1561)'
 # the chorales of the Dresden court chapel's morning service, year by year, as Frandsen compiles them from the court
 # diaries; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 DRESDEN = 'Dresden court chapel (c. 1650-80)'
+# the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
+# for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
+PARTS = {DRESDEN: ('after the Epistle',)}
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
@@ -657,7 +661,7 @@ def check(witness, es, known, new_days):
 def rows(known):
     out, loaded = [], []
     for w, path, via, new_days in LISTS:
-        es = entries(path)
+        es = [e for e in entries(path) if w not in PARTS or e['part'] in PARTS[w]]
         check(w, es, known, new_days)
         out += [(e['day'], e['first_line'], e['literal_english'], e['index_title'] or None, source(w, via, e))
                 for e in es]

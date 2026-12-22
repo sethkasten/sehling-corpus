@@ -94,7 +94,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **18,607 prescriptions** from **121 witnesses**, 104 of them Lutheran and seventeen the
+The database holds **18,217 prescriptions** from **121 witnesses**, 104 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -102,7 +102,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 17,780 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 17,390 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -227,7 +227,7 @@ The hymnals and compilations below are Lutheran too.
 | The Lauban hymnal, *Neues Laubanisches Gesang-Buch* (Lauban, 1795), its fourth register, of hymns on the Gospels and Epistles | 981 | 1 | The book's hymns that the register sets on the Gospel (three to twelve) and on the Epistle (two to ten) of each Sunday and feast, and on the morning and vesper services of Maundy Thursday and Good Friday, by number and first line, cut short as the register prints it, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
 | The Frankfurt an der Oder hymnal, *Geistliche Lieder D. M. Luth.* (Andreas Eichorn, 1590), its register of hymns for the Sundays and feasts | 185 | 1 | One to ten hymns that one may sing on each Sunday and feast, some days sharing a heading (this database's combined days), by first line and the book's leaf; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
 | Nikolaus Herman, *Die Sontags Euangelia vnd von den fürnemsten Festen vber das gantze Jar* (Wittenberg, 1561; Wolkan's reprint, 1895), its songs on the Sunday Gospels and the feasts | 94 | 1 | Herman's song on the Gospel of each Sunday, Advent to the 27th Sunday after Trinity, and his songs for the feasts of Christ and of the saints, with more for Christmas, Easter, the Ascension and Pentecost, by Wolkan's number and first line, with a literal English gloss; an old German witness, but a book of songs for the home and school, loaded after Appendix 8.A was frozen, which it does not count |
-| The Dresden court chapel, its orders of worship in the court diaries of Elector Johann Georg II (c. 1650-80; Frandsen's compilation, JSCM Instrumenta 5), the chorales of the morning service | 531 | 1 | The chorales the day chose in the morning service of each Sunday and feast, year by year: the introit, after the Epistle (the de tempore hymn of the Saxon order), after the Gospel, the hymn before the sermon and after the sermon, with the weekdays of Holy Week and the days of penitence of 1676; one row for each chorale in each place, by Frandsen's incipit and the page of her compilation, with the years and stanza in the note; an old German witness, a record of what one chapel sang rather than a book's list, loaded after Appendix 8.A was frozen, which it does not count |
+| The Dresden court chapel, its orders of worship in the court diaries of Elector Johann Georg II (c. 1650-80; Frandsen's compilation, JSCM Instrumenta 5), the chorale after the Epistle in the morning service | 141 | 1 | The chorale after the Epistle, the de tempore hymn of the Saxon order, of the morning service of each Sunday and feast, year by year, by Frandsen's incipit and the page of her compilation, with the years in the note; the CSV also keeps the day's other chorales (introit, before and after the sermon; 531 rows in all), which are not loaded; an old German witness, a record of what one chapel sang rather than a book's list, loaded after Appendix 8.A was frozen, which it does not count |
 | Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
@@ -2628,8 +2628,8 @@ Where the register's line is shared with another hymn, the note tells them apart
 Nos. 232 and 233 open alike ("Lebt Christus, was bin ich") in both registers, and so are one hymn in the workbook.
 
 **What it shows.** Its 981 rows give 626 hymns, 268 of them another witness's. On 186 of its 979 hymn-and-day pairs
-another witness gives the same hymn on the same day: the Elberfeld hymnal most often (65), then the Dresden court chapel
-and Vopelius (40 each) and the Leipzig hymnal of 1767 (39). 267 of its hymns have an English title.
+another witness gives the same hymn on the same day: the Elberfeld hymnal most often (65), then Vopelius (40) and the
+Leipzig hymnal of 1767 (39). 267 of its hymns have an English title.
 
 **Appendix 8.A.** It is an old German witness, but it was loaded after the appendix was frozen. It is in `LATER` in
 `appendix_8a.py` and is not counted.
@@ -2797,7 +2797,8 @@ tells two diaries of one year apart (1662a, 1665a/c). "=KO 1662" marks what the 
 She gives the incipits in modern spelling.
 
 The compilation was read from its text layer by a script, and the days, places and years were checked against the
-pages. These rows take the chorales of the morning service (the *Hauptgottesdienst*) in the places the day chose them:
+pages. `hymn_tables/Dresden_Court_1650-80_Chorales.csv` takes the chorales of the morning service (the
+*Hauptgottesdienst*) in the places the day chose them, 531 rows:
 - the introit: a German chorale, or a Latin hymn such as *Surrexit Christus hodie* at Easter, in place of the Latin
   introit (120 rows);
 - after the introit, on the weekdays of Holy Week, Maundy Thursday and Good Friday (16), and the two chorales that open
@@ -2808,24 +2809,27 @@ pages. These rows take the chorales of the morning service (the *Hauptgottesdien
   so löbelich", from Christmas to Sexagesima, and from 1672 *Herr Jesu Christ, dich zu uns wend* (15 rows);
 - after the sermon (165).
 
-They leave out the hymns of the ordinary (the Kyrie's, the Gloria's and the Creed's, and *Allein zu dir, Herr Jesu
+The CSV leaves out the hymns of the ordinary (the Kyrie's, the Gloria's and the Creed's, and *Allein zu dir, Herr Jesu
 Christ* before the consecration), the German hymns sung between the sections of a figural Kyrie, the stanza after the
 blessing, the Latin introits sung as chant (Epiphany's *Ecce advenit Dominator Dominus* and three more), the figural
 works (a figural *Surrexit Christus hodie* by Peranda among them), and the early communion services, the vespers and
 the occasional services. Frandsen's orders merge the years, so the chorale after a consecration was sung in the years
 without communion: those rows stay after the sermon.
 
-`merge_hymnals.py` loads the chorales, 531 rows on 86 days (`hymn_tables/Dresden_Court_1650-80_Chorales.csv`), as the
-witness `Dresden court chapel (c. 1650-80)`, with sources such as `Dresden court chapel (c. 1650-80) (via Frandsen's
-compilation of the court diaries' orders of worship, the chorales of the morning service; item 1, after the Epistle,
-PDF p. 2)`, where "PDF p." is the page of the compilation. A row is one of Frandsen's chorales in one place (`part`).
-The note gives the place, the years, the stanza where one stanza was sung, and whether the church order of 1662
-prescribes it (47 rows). The weekday services of Holy Week go on Holy Monday, Tuesday and Wednesday. The three days of
-penitence of 1676 (8 December, 18 February and 17 March) go on the Bußtag, with the date in the note. In 1650 Mary
-Magdalene's day was kept as the festival of thanksgiving for the end of the Thirty Years' War, and its three rows say so.
+**What is loaded.** For now `merge_hymnals.py` loads only the chorale after the Epistle, the de tempore hymn of the Saxon
+order (`PARTS` in `merge_hymnals.py`): 141 rows on 79 days, as the witness `Dresden court chapel (c. 1650-80)`. The
+other places stay in the CSV and can be added by widening `PARTS`. A source reads `Dresden court chapel (c. 1650-80)
+(via Frandsen's compilation of the court diaries' orders of worship, the chorales of the morning service; item 1, after
+the Epistle, PDF p. 2)`, where "item" is the CSV's row and "PDF p." the page of the compilation. A row is one of
+Frandsen's chorales in one place (`part`). The note gives the place, the years, the stanza where one stanza was sung,
+and whether the church order of 1662 prescribes it (17 of the loaded rows; 47 in the CSV). The days of penitence of
+1676 (8 December, 18 February and 17 March) go on the Bußtag, with the date in the note; in the CSV the weekday
+services of Holy Week go on Holy Monday, Tuesday and Wednesday. In 1650 Mary Magdalene's day was kept as the festival of
+thanksgiving for the end of the Thirty Years' War: its chorale after the Epistle was *Ein feste Burg ist unser Gott*,
+and the note says so.
 
-**Names.** 473 rows are named by the lexicon, 42 by the Lutheran Hymn Index's row, 12 by another list's spelling and 4
-by their own incipits:
+**Names.** Of the CSV's 531 rows, 473 are named by the lexicon, 42 by the Lutheran Hymn Index's row, 12 by another
+list's spelling and 4 by their own incipits:
 - by the index: *Herr Jesu Christ, dich zu uns wend* (*Lord Jesus Christ, Be Present Now*), *Ich heb mein Augen sehnlich
   auf*, *Aus meines Herzens Grunde*, *Des Heiligen Geistes reiche Gnad*, *Ach Herr, mich armen Sünder*, *Wo soll ich
   fliehen hin*, *Du Friedefürst, Herr Jesu Christ* and others. Behm's *Herr Jesu Christ, meins Lebens Licht* takes the row
@@ -2840,16 +2844,20 @@ by their own incipits:
 - by their own incipits: *Spiritus Sancti gratia* (the second and third days of Pentecost) and *Danket dem Herrn, heut
   und allezeit* (the 7th Sunday after Trinity).
 
-The lexicon's matching took three incipits for other hymns, and they are kept from it: *Freut euch, ihr lieben Christen*,
-*Herr Jesu Christ, dich zu uns wend* and *O Heiliger Geist, du höchstes Gut*. The Lauban hymnal's no. 269, "Des Heilgen
-Geistes reiche Gnad", is now named by the index's row as well.
+Of the 141 loaded rows, 137 are named by the lexicon, one by the index (*Ich heb mein Augen sehnlich auf*, Oculi) and
+three by another list's spelling (*Als der gütige Gott* at the Annunciation, and *Wer in dem Schutz des Höchsten ist*
+at Invocavit and St Michael). The lexicon's matching took three incipits for other hymns, and they are kept from it:
+*Freut euch, ihr lieben Christen*, *Herr Jesu Christ, dich zu uns wend* and *O Heiliger Geist, du höchstes Gut*. The
+Lauban hymnal's no. 269, "Des Heilgen Geistes reiche Gnad", is now named by the index's row as well.
 
-**What it shows.** Its 531 rows give 105 hymns, 104 of them another witness's. On 276 of its 466 hymn-and-day pairs
-another witness gives the same hymn on the same day: Vopelius's Leipzig list (1682) most often (111), then the Gotha
-hymnal of 1767 (101), the Marburg hymnal of 1750 (88), Thompson's Magdeburg list (1632) and Stiphelius (1607, 80 each)
-and the Darmstadt *Cantional* (1687, 78). 101 of its hymns have an English title. The chapel's repertoire is small and
-old: nearly all of its hymns are of the sixteenth century, and of the seventeenth there are few, such as Heermann's *Wo
-soll ich fliehen hin*, Behm's hymn and *Herr Jesu Christ, dich zu uns wend*.
+**What it shows.** Its 141 loaded rows give 59 hymns, all of them another witness's. On 106 of its 141 hymn-and-day
+pairs another witness gives the same hymn on the same day: Vopelius's Leipzig list (1682) most often (55), then the
+Marburg and Gotha hymnals (1750, 1767; 49 each), Stiphelius (1607, 43), and the Annaberg list (1579) and Thompson's
+Magdeburg list (1632; 39 each). 57 of its hymns have an English title. *Vater unser im Himmelreich* is the commonest
+(12 rows), then *Gelobet seist du, Jesu Christ*, *Ich ruf zu dir, Herr Jesu Christ* and *Erbarm dich mein, o Herre
+Gott* (7 each). The chapel's repertoire is small and old: nearly all of its hymns are of the sixteenth century, and of
+the seventeenth there are few, such as Heermann's *Wo soll ich fliehen hin*, Behm's hymn and *Herr Jesu Christ, dich zu
+uns wend* (all three in the CSV's other places).
 
 **Appendix 8.A.** It is an old German witness, a record of what one chapel sang year by year rather than a book's list,
 and it was loaded after the appendix was frozen. It is in `LATER` in `appendix_8a.py` and is not counted.
@@ -4177,7 +4185,7 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,413 of the workbook's 5,722 hymns, and 13,032 of its 18,213
+So 2,413 of the workbook's 5,721 hymns, and 12,650 of its 17,823
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
 the table (57 from the index, 65 from *Hymnoglypt*), 2,055 whose own title
 is English, and 45 by rules 4 and 5. Before, 334 had one.
