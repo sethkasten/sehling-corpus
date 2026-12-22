@@ -300,6 +300,25 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   (1594) editions of the book announce one too. A hymn is named by the lexicon, else by the Lutheran Hymn Index's row,
   else by another list's spelling (same_as), else by its own first line. An old German witness, loaded after Appendix
   8.A was frozen, which it does not count (LATER in appendix_8a.py).
+- Nikolaus Herman's "Die Sontags Euangelia / vnd von den fürnemsten Festen vber das gantze Jar / In Gesenge gefasset für
+  Christliche Hausueter vnd jre Kinder" (Wittenberg, 1561; first printed 1560, with a preface by Paul Eber), as Rudolf
+  Wolkan reprinted it, "Die Sonntags-Evangelia von Nicolaus Herman (1561)" (Prague, Vienna and Leipzig: F. Tempsky, 1895),
+  from the Stolberg library's copy at Wernigerode, compared with the Königsberg copy of 1560: the archive.org scan
+  diesonntagsevan02hermgoog ("PDF p." of these rows; "no." is Wolkan's number of the song, and the CSV gives his page),
+  read on the page images, with the scan's text layer to find the songs. Herman (died 1561), cantor at Joachimsthal,
+  put the Gospel of each Sunday and feast into a song "for the children and Christian householders": Advent to the 27th
+  Sunday after Trinity, with Christmas, New Year, the Epiphany, the Innocents, Maundy Thursday, Easter Monday, the
+  Ascension and Pentecost Monday, then the feasts of the saints, the Conversion of St Paul to St Michael. The book counts
+  the Sundays after New Year, and these rows take the Sundays after Epiphany of their Gospels. Beside the Gospel songs it
+  has songs of the feasts (six for Christmas, three more for Easter and for the Ascension, a second for Pentecost, St John
+  the Baptist and Mary Magdalene), the Passion and a song on the three days of every Christian (put on Good Friday, as the
+  book gives them no day), a song of St Dorothea (6 February, a day new to the database) and, for the last Sunday after
+  Trinity, a song on the other text that "some take". Its last songs are for no day (the town and its mine, faith, the
+  keys, grace at meals, the morning and evening blessings, the weather, and a closing one for householders), and are
+  not loaded. A song is named by the lexicon, else by another list's spelling (same_as), else by its own first line;
+  where the book has a first line twice, by its first two lines (original). An old German witness, but a book of songs
+  for the home and school, like the Laurenti and Wernigerode books, and loaded after Appendix 8.A was frozen, which does
+  not count it (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -485,6 +504,8 @@ LISTS = [
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
     ('Frankfurt an der Oder hymnal (1590)', 'Frankfurt_Oder_1590_Register.csv',
      'its register of hymns for the Sundays and feasts', set()),
+    ('Herman, Die Sontags Evangelia (1561)', 'Herman_1561_Sontags_Evangelia.csv',
+     'its songs on the Sunday Gospels and the feasts', {'St Dorothea (6 Feb)', 'SS Philip and James (1 May)'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -528,6 +549,9 @@ LAUBAN = 'Lauban hymnal (1795)'
 # an old German hymnal whose register names the hymns one may sing on each Sunday and feast; loaded after Appendix
 # 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 FRANKFURT_ODER = 'Frankfurt an der Oder hymnal (1590)'
+# an old German book of songs on the Gospels of the Sundays and feasts, for the home and school; loaded after Appendix
+# 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+HERMAN = 'Herman, Die Sontags Evangelia (1561)'
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
