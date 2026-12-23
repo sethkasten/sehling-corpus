@@ -9,7 +9,7 @@ from regpaths import WORK, REPO
 import os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import regkit as K, resolve
-K.EXCLUDE.add('Brieg_1763_Register')
+K.exclude_from('Brieg_1763_Register')
 from br_heads import DAYMAP
 import br_name as BN
 sys.path.insert(0, os.path.join(K.REPO, 'hymn_tables'))

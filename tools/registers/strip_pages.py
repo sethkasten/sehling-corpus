@@ -23,7 +23,7 @@ for spec in sys.argv[2:]:
             s = ' '.join(r[2] for r in sorted(rs, key=lambda r: r[0]))
             if re.search(r'(^|\D)' + re.escape(pg) + r'\s*[.,]?\s*$', s):
                 bx = [r[5] for r in rs]
-                x0 = min(b[0] for b in bx) - 8; x1 = max(b[2] for b in bx) + 8; y0 = min(b[1] for b in bx) - 22; y1 = max(b[3] for b in bx) + 6
+                x0 = min(b[0] for b in bx) - int(os.environ.get("LEFT", "8")); x1 = max(b[2] for b in bx) + 8; y0 = min(b[1] for b in bx) - 22; y1 = max(b[3] for b in bx) + 6
                 strips.append((lab, Image.open(f'{D}/img/c{c}.jpg').crop((max(0, x0), max(0, y0), x1, y1))))
 Wd = max(s.size[0] for l, s in strips) + 44; H = sum(s.size[1] + 3 for l, s in strips)
 o = Image.new('RGB', (Wd, H), 'white'); dw = ImageDraw.Draw(o); y = 0

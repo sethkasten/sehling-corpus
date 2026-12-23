@@ -15,7 +15,7 @@ toolkit was lost with a cloud container; it writes the same columns as the CSVs 
 
 | Script | What it does |
 |---|---|
-| `regkit.py` | Naming and writing. `write()` writes a register's CSV from its rows. `suggest()` reports what the committed lists, and the Lutheran Hymn Index, call a first line. `check()` runs `merge_hymnals.check()` on a CSV not yet in its `LISTS`. Set `EXCLUDE` to the list being written, so that it is never its own evidence. |
+| `regkit.py` | Naming and writing. `write()` writes a register's CSV from its rows. `suggest()` reports what the committed lists, and the Lutheran Hymn Index, call a first line, and `decide()` turns that into a name. `check()` runs `merge_hymnals.check()` on a CSV not yet in its `LISTS`. A writer calls `exclude_from('<its CSV>')`, which leaves out the list being written and every register written after it (`ORDER`), so it never cites itself and an earlier writer still reproduces its CSV. `LOOSE` (Silesia on) ignores punctuation when it compares lines, and lets the lists that name one title vote together. |
 | `deskew_lib.py` | Reads a two-column MDZ hOCR page: finds the skew, splits the columns at the gutter, and groups the words into lines. With `numcol`, a register's right-aligned page numbers place the gutter. |
 | `mdz_save.py` | Saves MDZ hOCR pages: `mdz_save.py bsbID outdir first-last ...`. |
 | `strip.py`, `strip_pages.py` | Crop printed lines from a register's page images, to read a page number on the image. |
@@ -34,11 +34,14 @@ The lexicon gives one for its hymns; the others take one from `suggest()` or fro
    OCR merged or misread, page misreads (corrected silently), and the register's misprints (`FIX`, with a note).
 3. Check every page against the book's own register of songs. Where they disagree, check the body (the song's first
    line on the page) and the register's image.
-4. `write_<book>.py`: names each first line (`regkit.suggest`, plus the register's own decisions) and writes the CSV.
+4. Correct the OCR's misreads in the lines (Silesia: `sl_correct.py`, word by word against the words of the committed German
+   lists and the book's register of songs, with the corrections read by eye).
+5. `write_<book>.py`: names each first line (`regkit.decide`, plus the register's own decisions), glosses the rest
+   (`<book>_gloss.py`) and writes the CSV. Add the CSV to `regkit.ORDER`.
 
 ## Registers made with it
 
 | Book | Scripts | State |
 |---|---|---|
 | Brieg 1763 (MDZ bsb11288554) | `parse_br1763.py`, `br_heads.py`, `fix_br1763.py`, `br_name.py`, `write_br1763.py`, `br1763_gloss.py` | written (`Brieg_1763_Register.csv`) |
-| Silesia 1787 (MDZ bsb10590338) | `parse_sl1787.py`, `fix_sl1787.py`, `sl_alpha.py`, `sl_check.py`, `sl_check2.py`, `sl_body.py`, `sl_resolve.py` | rows and pages done; naming to do |
+| Silesia 1787 (MDZ bsb10590338) | `parse_sl1787.py`, `fix_sl1787.py`, `sl_alpha.py`, `sl_check.py`, `sl_check2.py`, `sl_body.py`, `sl_resolve.py`, `sl_correct.py`, `write_sl1787.py`, `sl1787_gloss.py` | written (`Silesia_1787_Register.csv`) |

@@ -98,7 +98,7 @@ SECTXT = {3: 'Die Advents-Lieder, so alle 4 Sonntage zu [singen] 194-218', 21: '
           154: 'Die Danck- und Lob-Lieder 705-742', 177: 'Die Lieder vom Vertrauen auf die göttliche Vorsorge 66-129',
           237: 'Die Jesus-Lieder 153-194', 321: 'Wie auch Trost- u. Ermunterungs-Lieder 873-915', 352: 'Die Lieder vom Vertrauen auf die göttliche Vorsorge 66-129',
           395: 'und Abendmahls-Lieder 1003-1037', 525: 'Die Pfingst-Lieder 402-426', 558: 'Die Fest-Lieder 27-42',
-          563: 'Nebst den andern Liedern von der heil. Taufe 915-926', 593: 'Beth-Lieder vor die christliche Kirche 426-441',
+          563: 'Nebst den andern Liedern von der heil. Taufe 915-926', 593: '[Ge]beth-Lieder vor die christliche Kirche 426-441',
           603: 'Siehe den Sonnt. Miseric. Domini, und die Buß-Lieder 927-1002', 715: 'Die Buß-Lieder 927-1002',
           766: 'Die Lieder vom Vertrauen auf die göttliche Vorsorge p. 66-129', 781: 'Siehe die Sterbe- und Begräbniß-Lieder 569-673',
           823: 'Die Buß-Lieder 927-1002', 921: 'Die Lieder vom jüngsten Gerichte 390-402', 958: 'Die Lieder vom jüngsten Gerichte 390-402',

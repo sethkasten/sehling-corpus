@@ -92,6 +92,12 @@ def originals():
 # ---- the committed lists --------------------------------------------------------------------------------------------
 _KB = None
 EXCLUDE = set()      # the list being written: never its own evidence
+# the registers made with this kit, in the order written: each is named from the lists committed before it, so that
+# rerunning an earlier writer gives its committed CSV unchanged
+ORDER = ['Brieg_1763_Register', 'Silesia_1787_Register']
+def exclude_from(name):
+    """leave out of the evidence the list being written and every register written after it"""
+    EXCLUDE.update(ORDER[ORDER.index(name):])
 def kb():
     global _KB
     if _KB is None:
@@ -120,14 +126,18 @@ def _kbf():
                 if len(ft) >= 8: _KBF[ft[:3]].append((ft, r))
     return _KBF
 _OF = None
+LOOSE = False   # set by a writer: punctuation is ignored in comparing lines, and lists naming one title vote together
+def _g(s): return re.sub(r'\s+', ' ', re.sub(r'[^\w\s]', '', s)).strip()
 def suggest(line, full=None, k=4):
     """what earlier lists and the index call a first line: [(how many rows, (kind, value), a gloss, lists)], [(hid, original)]"""
     global _OF
     q = _f(full or line); ql = _f(line)
+    if LOOSE: q, ql = _g(q), _g(ql)
     out = collections.defaultdict(lambda: [0, collections.Counter(), set()])
     seen = set()
     for ft, r in _kbf().get(q[:3], []):
         if id(r) in seen: continue
+        if LOOSE: ft = _g(ft)
         m = min(len(ft), len(q))
         if (m >= 10 and (ft.startswith(q[:m]) or q.startswith(ft[:m]))) or (len(ql) >= 10 and ft.startswith(ql)) or \
            (len(q) >= 10 and difflib.SequenceMatcher(None, ft[:len(q)], q).ratio() >= 0.9):
@@ -214,3 +224,72 @@ def check(csv_name):
     es = M.entries(os.path.join(REPO, 'hymn_tables', csv_name))
     M.check(csv_name, es, known, set())
     print('check passed:', len(es), 'entries')
+
+# ---- deciding a first line's name from the committed lists (the logic write_br1763.py first used) -------------------
+_WITNESS = None
+def witness_labels():
+    """the hymns.db witness name of each committed list (merge_hymnals.LISTS, and the registers not yet merged)"""
+    global _WITNESS
+    if _WITNESS is None:
+        import merge_hymnals as M
+        _WITNESS = {path[:-4]: w for w, path, via, nd in M.LISTS}
+        _WITNESS.update({k.replace(' ', '_'): v for k, v in LABELS.items()})
+    return _WITNESS
+def why(lists):
+    for l in lists:
+        if l in witness_labels(): return f'{witness_labels()[l]} names it so'
+    return None
+def same_note(title):
+    """the reason ('... names it so') the committed lists give where they name a hymn by title"""
+    c = collections.Counter()
+    for r in kb():
+        if r.get('same_as') == title:
+            m = re.search(r'Named as (.+?)\.?$', r['note'] or '')
+            if m: c[m.group(1)] += 1
+    return c.most_common(1)[0][0] if c else None
+def decide(t, LEX_FORCE={}, IDX={}, ORIG={}, LEX_NO=set()):
+    """(kind, value, gloss) for first line t: the register's own tables first, then the lexicon, then what most of the
+    committed lists that print the line call it"""
+    if t in LEX_FORCE: c = LEX_FORCE[t]; return ('lex', c, LEXLIT.get(c))
+    res, idx = suggest(t)
+    g = next((g for n, kv, g, l in res if g), None)
+    if t in IDX:
+        v = IDX[t]; hid = v if isinstance(v, int) else index_titles.row(v)
+        gi = next((gg for n, kv, gg, l in res if kv[0] == 'idx' and gg and index_titles.row(kv[1]) == hid), None)
+        return ('idx', v, gi or g)
+    if t in ORIG: return ('orig', ORIG[t], g)
+    c = lex(t)
+    if c and how(t) in ('pattern', 'prefix') and t not in LEX_NO: return ('lex', c, LEXLIT.get(c))
+    if LOOSE:
+        merged = {}
+        for n, kv, gg, lists in res:
+            if kv[0] in ('same', 'orig', 'own'):
+                key = ('t', _g(_f(kv[1])))
+                if key in merged:
+                    m = merged[key]; best = m[1] if ['same', 'orig', 'own'].index(m[1][0]) <= ['same', 'orig', 'own'].index(kv[0]) else kv
+                    merged[key] = (m[0] + n, best, m[2] or gg, sorted(set(m[3]) | set(lists)))
+                else: merged[key] = (n, kv, gg, lists)
+            else: merged[kv] = (n, kv, gg, lists)
+        res = sorted(merged.values(), key=lambda x: -x[0])
+    tot = sum(n for n, kv, gg, l in res)
+    if res and res[0][0] >= 0.6 * tot:
+        n, kv, gg, lists = res[0]
+        if kv[0] == 'lex' and t not in LEX_NO: return ('lex', kv[1], LEXLIT.get(kv[1]) or gg)
+        if kv[0] == 'idx': return ('idx', kv[1], gg)
+        if kv[0] == 'same': return ('same', (kv[1], same_note(kv[1]) or why(lists)), gg)
+        if kv[0] in ('orig', 'own') and why(lists): return ('same', (kv[1], why(lists)), gg)
+    return ('own', None, g)
+def unify(texts):
+    """one printed form for the forms the OCR gave one line: the commonest, with capitals, commas and umlauts preferred"""
+    key = lambda t: re.sub(r'[^a-z]', '', resolve.fold(t))
+    groups = collections.defaultdict(collections.Counter)
+    for t in texts: groups[key(t)][t] += 1
+    rep = {}
+    for c in groups.values():
+        best = max(c, key=lambda t: (c[t], 'GOtt' in t or 'HErr' in t, t.count(','), any(x in t for x in 'äöüß'), len(t)))
+        for t in c: rep[t] = best
+    return rep
+# ordinals past the table's end (a long song's stanzas)
+_UNITS = ['', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth']
+for _n in range(21, 41):
+    ORD.setdefault(_n, {2: 'twent', 3: 'thirt', 4: 'fort'}[_n // 10] + ('y-' + _UNITS[_n % 10] if _n % 10 else 'ieth'))
