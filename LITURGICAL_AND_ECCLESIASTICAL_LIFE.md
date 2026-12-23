@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 22,084 prescriptions from 135 witnesses, in two layers that must be kept apart.
+The database holds 27,147 prescriptions from 142 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 21,257 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 26,320 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1801,6 +1801,23 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     Sundays and feasts, one to six a day;
   - the register of the Gera hymnal of 1725, of the songs that suit the Gospels and Epistles of the
     Sundays and feasts, one to four a day, with the apostles' days and the dedication of the church;
+  - the register of the Nördlingen hymnal of 1746, first compiled by Daniel Haack, of the songs that agree
+    with the Gospels and Epistles of the Sundays, feasts and holy days, about seven on each Gospel and
+    each Epistle;
+  - the registers of the Hildburghausen hymnal of 1761, edited by Siegmund Basch, of the hymns that agree
+    with the Gospels and Epistles of the Sundays and feasts, about ten on each, cited by the book's hymn
+    numbers, with the church dedication, the Reformation feast and the harvest festival;
+  - the second register of the Schweinfurt hymnal of 1717, a few songs on the Epistle and more on the
+    Gospel of each Sunday and feast, after the parts of the book it names;
+  - the register of the Frankfurt am Main hymnal of 1748, of the songs that suit the Gospels of the
+    Sundays and feasts, six a day;
+  - the register of the Schleusingen hymnal of 1768, of the songs and single stanzas for the Gospel and
+    the Epistle of each Sunday and feast, one to six on each;
+  - the register of the Striegau hymnal of 1749, of the songs that may fitly be sung on the Sundays and
+    feasts, one list of about eight a day;
+  - the register of the Nürnberg hymnal of 1778, of the songs that agree with the chief teachings of the
+    Gospels and Epistles of the Sundays and feasts, about three on each (its reprint of 1784 has the
+    same register);
   - Selnecker's own account of the scheme he kept;
   - four lists that Jason Thompson transcribes in his dissertation (*A Handbook for
     Reconstructing 16th Century Lutheran Masses*, Indiana University, 2013): Antwerp 1567,

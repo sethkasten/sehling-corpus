@@ -1,0 +1,911 @@
+seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,Am 1. Advents-Sonntag,Advent 1,Gospel,,,1,12,Nun komm der Heyden,"Now come, Savior of the heathen",,German,certain,"Nun komm, der Heiden Heiland",,,,"The register adds: ""Die Advents-Gesänge, insonderheit:""."
+2,Am 1. Advents-Sonntag,Advent 1,Gospel,,,5,12,Nun jauchzet all ihr Fr.,"Now rejoice, all ye pious",,German,certain,,KELG 448,"Rejoice, All Ye God-Fearing",,"The register adds: ""Die Advents-Gesänge, insonderheit:""."
+3,Am 1. Advents-Sonntag,Advent 1,Gospel,,,2,12,GOtt sey Dank durch alle,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,"The register adds: ""Die Advents-Gesänge, insonderheit:""."
+4,Am 1. Advents-Sonntag,Advent 1,Gospel,,,4,12,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,"The register adds: ""Die Advents-Gesänge, insonderheit:""."
+5,Am 1. Advents-Sonntag,Advent 1,Gospel,,,453,12,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,"The register adds: ""Die Advents-Gesänge, insonderheit:""."
+6,Am 1. Advents-Sonntag,Advent 1,Gospel,,,565,12,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,"The register adds: ""Die Advents-Gesänge, insonderheit:""."
+7,Am 1. Advents-Sonntag,Advent 1,Epistle,,,464,12,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+8,Am 1. Advents-Sonntag,Advent 1,Epistle,,,546,12,"Mache dich, mein Geist","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+9,Am 1. Advents-Sonntag,Advent 1,Epistle,,,543,12,O GOtt! mein Schöpffer,"O God, my Creator",,German,certain,,WELS12 518,"O Gott, Mein Schöpfer",,
+10,Am 1. Advents-Sonntag,Advent 1,Epistle,,,930,12,"Wachet auf, ruft uns die","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,
+11,Am 1. Advents-Sonntag,Advent 1,Epistle,,,548,12,"Ach! wachet auf, ihr faule","Ah! wake up, you lazy [Christians]",,German,probable,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,"Probably ""Wachet auf, ihr faulen Christen"", which the register and the alphabetical register begin with ""Ach!""."
+12,Am 1. Advents-Sonntag,Advent 1,Epistle,,,2,12,GOtt sey Dank durch alle,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+13,Am 2. Advents-Sonntag,Advent 2,Gospel,,,923,12,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+14,Am 2. Advents-Sonntag,Advent 2,Gospel,,,925,12,Es sind schon die letzten,These are already the last [times],,German,certain,,,,Es sind schon die letzten Zeiten,Named as Lauban hymnal (1795) names it so.
+15,Am 2. Advents-Sonntag,Advent 2,Gospel,,,927,12,GOtt hat das Evangel,God has given the gospel,,German,certain,Gott hat das Evangelium,,,,
+16,Am 2. Advents-Sonntag,Advent 2,Gospel,,,530,12,Ade du süsse Welt,"Farewell, you sweet world",,German,,,,,,
+17,Am 2. Advents-Sonntag,Advent 2,Gospel,,,320,12,JEsu! der du meine Seele,"Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+18,Am 2. Advents-Sonntag,Advent 2,Gospel,,,663,12,Sorge Vatter! sorge du,"Care, Father, care you",,German,certain,,AH 597,"Father God, Provide for Me",,
+19,Am 2. Advents-Sonntag,Advent 2,Gospel,,,959,12,GOtt Lob! ein Schritt,"Praise God, a step toward eternity",,German,certain,,WELS12 580,"Gott Lob, Ein Schritt Zur Ewigkeit",,
+20,Am 2. Advents-Sonntag,Advent 2,Epistle,,,254,12,"Nun sieh, wie fein und",Now see how fine and lovely it is,,German,certain,,,,"Nun sieh, wie fein und lieblich ist",Named as Marburg hymnal (1750) spells it.
+21,Am 2. Advents-Sonntag,Advent 2,Epistle,,,2,13,GOtt sey Dank durch alle,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+22,Am 2. Advents-Sonntag,Advent 2,Epistle,,,5,13,Nun jauchzet all ihr Frommen,"Now rejoice, all ye pious",,German,certain,,KELG 448,"Rejoice, All Ye God-Fearing",,
+23,Am 2. Advents-Sonntag,Advent 2,Epistle,,,569,13,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+24,Am 2. Advents-Sonntag,Advent 2,Epistle,,,432,13,"Ach bleib bey uns, HErr","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+25,Am 2. Advents-Sonntag,Advent 2,Epistle,,,517,13,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+26,Am 2. Advents-Sonntag,Advent 2,Epistle,,,464,13,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+27,Am 3. Advents-Sonntag,Advent 3,Gospel,,,565,13,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+28,Am 3. Advents-Sonntag,Advent 3,Gospel,,,10,13,Wie soll ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,
+29,Am 3. Advents-Sonntag,Advent 3,Gospel,,,681,13,Sey getreu bis an das,Be faithful unto the [end],,German,certain,,KELG 283,Be Thou Faithful to the Ending,,
+30,Am 3. Advents-Sonntag,Advent 3,Gospel,,,464,13,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+31,Am 3. Advents-Sonntag,Advent 3,Gospel,,,455,13,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+32,Am 3. Advents-Sonntag,Advent 3,Gospel,,,577,13,Meinen JEsum laß ich,My Jesus I will [not] let [go],,German,certain,,TLH 365,"Jesus, I Will Never Leave",,
+33,Am 3. Advents-Sonntag,Advent 3,Epistle,,,426,13,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+34,Am 3. Advents-Sonntag,Advent 3,Epistle,,,485,13,Schlecht und recht behüte,May uprightness and integrity preserve [me],,German,,,,,,
+35,Am 3. Advents-Sonntag,Advent 3,Epistle,,,787,13,Wir ruffen frommer Gott,"We call [on you], good God",,German,,,,,,
+36,Am 3. Advents-Sonntag,Advent 3,Epistle,,,227,13,In dich hab ich gehoffet,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,
+37,Am 3. Advents-Sonntag,Advent 3,Epistle,,,587,13,"Ist GOtt für uns, was","If God is for us, what [can harm us]",,German,,,,,,
+38,Am 3. Advents-Sonntag,Advent 3,Epistle,,,968,13,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+39,Am 3. Advents-Sonntag,Advent 3,Epistle,,,923,13,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+40,Am 4. Advents-Sonntag,Advent 4,Gospel,,,7,13,Mit Ernst ihr Menschen,"In earnest, you children of men",,German,certain,,LSB 354,"Arise, O Christian People",,
+41,Am 4. Advents-Sonntag,Advent 4,Gospel,,,8,13,Warum wilt du draussen,Why will you [stand] outside,,German,certain,,WELS12 114,Warum Willt Du Draußen Stehen,,
+42,Am 4. Advents-Sonntag,Advent 4,Gospel,,,295,13,Christ unser HErr zum,Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,
+43,Am 4. Advents-Sonntag,Advent 4,Gospel,,,438,13,Du sagst: ich bin ein Christ,"You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
+44,Am 4. Advents-Sonntag,Advent 4,Gospel,,,223,13,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+45,Am 4. Advents-Sonntag,Advent 4,Gospel,,,443,13,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,
+46,Am 4. Advents-Sonntag,Advent 4,Gospel,,,464,13,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+47,Am 4. Advents-Sonntag,Advent 4,Gospel,,,605,13,GOtt du meines Herzens,"God, you [portion] of my heart",GOtt du meines Hertzens Theil,German,certain,,,,,
+48,Am 4. Advents-Sonntag,Advent 4,Gospel,,,493,13,Gib mir ein frommes Herz,Give me a devout heart,,German,,,,,,
+49,Am 4. Advents-Sonntag,Advent 4,Epistle,,,189,14,Schwing dich auf zu,Soar up to [thy God],,German,certain,,KELG 370,Look Up to Thy God Again,,
+50,Am 4. Advents-Sonntag,Advent 4,Epistle,,,593,14,"Immer fröhlich, immer","Ever joyful, ever joyful",,German,certain,,,,"Immer fröhlich, immer fröhlich",Named as Nürnberg hymnal (1778) spells it.
+51,Am 4. Advents-Sonntag,Advent 4,Epistle,,,596,14,JEsu! meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+52,Am 4. Advents-Sonntag,Advent 4,Epistle,,,598,14,Sollt ich meinem GOtt,Should I [not ... ] my God,,German,,,,,,
+53,Am 4. Advents-Sonntag,Advent 4,Epistle,,,190,14,Allein GOtt in der Höh,To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,
+54,Am 4. Advents-Sonntag,Advent 4,Epistle,,,58,14,"Mein Herzens-JEsu, meine","My heart's Jesus, my [delight]",,German,certain,,WELS12 145,"Mein Herzens-Jesu, Meine Lust",,
+55,Am 4. Advents-Sonntag,Advent 4,Epistle,,,645,14,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+56,Am 4. Advents-Sonntag,Advent 4,Epistle,,,625,14,"Du bist ein Mensch, das","Thou art a man, that [thou knowest well]",,German,certain,,,,"Du bist ein Mensch, das weist du wohl",Named as Dresden hymnal (1726) names it so.
+57,Am Christ-Tag,Christmas,Epistle,,,565,14,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+58,Am Christ-Tag,Christmas,Epistle,,,464,14,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+59,Am Christ-Tag,Christmas,Epistle,,,497,14,Der wahren Christen höchste,True Christians' highest [art],,German,,,,,,
+60,Am Christ-Tag,Christmas,Epistle,,,443,14,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,
+61,Am Christ-Tag,Christmas,Epistle,,,493,14,Gib mir ein frommes Herz,Give me a devout heart,,German,,,,,,
+62,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Gospel,,,569,14,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+63,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Gospel,,,596,14,JEsu! meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+64,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Gospel,,,66,14,JEsu meiner Seelen Ruh,"Jesus, rest of my soul",,German,certain,,,,Jesu meiner Seelen Ruh,Named as Lauban hymnal (1795) names it so.
+65,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Gospel,,,535,14,Meines Lebens beste,The best joy of my life,,German,certain,,WELS12 478,My Surpassing Joy Is Heaven,,
+66,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Gospel,,,486,14,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+67,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Gospel,,,524,14,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+68,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Epistle,,,453,14,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+69,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Epistle,,,458,14,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+70,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Epistle,,,295,14,Christ unser HErr zum,Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,
+71,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Epistle,,,455,14,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+72,Am Sonntag nach dem Christ-Tag,Sunday after Christmas,Epistle,,,464,14,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+73,Am Neuen Jahrs-Tag,New Year (Circumcision),Gospel,,,51,15,JEsu! heil den alten,Jesus! heal the old [hurt],,German,,,,,,"The register adds: ""Neu-Jahrs-Lieder 41 seq""."
+74,Am Neuen Jahrs-Tag,New Year (Circumcision),Gospel,,,62,15,JEsus ist der schönste,Jesus is the fairest name,,German,certain,,,,Jesus ist der schönste Nam',"The register adds: ""Neu-Jahrs-Lieder 41 seq"". Named as Elberfeld 1898 Liedertafel spells it."
+75,Am Neuen Jahrs-Tag,New Year (Circumcision),Gospel,,,844,15,End und Anfang aller,End and beginning of all things,,German,certain,,,,End und Anfang aller Dinge,"The register adds: ""Neu-Jahrs-Lieder 41 seq"". Named as Nürnberg hymnal (1713) spells it."
+76,Am Neuen Jahrs-Tag,New Year (Circumcision),Gospel,,,959,15,GOtt Lob! ein Schritt,"Praise God, a step toward eternity",,German,certain,,WELS12 580,"Gott Lob, Ein Schritt Zur Ewigkeit",,"The register adds: ""Neu-Jahrs-Lieder 41 seq""."
+77,Am Neuen Jahrs-Tag,New Year (Circumcision),Gospel,,,569,15,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,"The register adds: ""Neu-Jahrs-Lieder 41 seq""."
+78,Am Neuen Jahrs-Tag,New Year (Circumcision),Gospel,,,54,15,O JEsu süß! wer dein,"O sweet Jesus, whoever [thinks] of you",,German,certain,,KELG 258,"O Jesus Sweet, to Think on Thee",,"The register adds: ""Neu-Jahrs-Lieder 41 seq""."
+79,Am Neuen Jahrs-Tag,New Year (Circumcision),Epistle,,,458,15,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,"The register adds: ""Tauf-Gesänge 295""."
+80,Am Neuen Jahrs-Tag,New Year (Circumcision),Epistle,,,471,15,Versuchet euch doch selbst,Examine yourselves,,German,certain,,,,Versuchet euch doch selbst,"The register adds: ""Tauf-Gesänge 295"". Named as Greiz hymnal (1766) names it so."
+81,Am Neuen Jahrs-Tag,New Year (Circumcision),Epistle,,,462,15,"Auf, auf, o Mensch! es ist","Arise, arise, O man, it is [...]",,German,,,,,,"The register adds: ""Tauf-Gesänge 295""."
+82,Am Sonntag nach dem N. J.,Sunday after New Year,Gospel,,,71,15,Was fürchtst du Feind,"Why dost thou fear so, foe Herod",,German,certain,"Was fürchtst du, Feind Herodes, sehr",,,,
+83,Am Sonntag nach dem N. J.,Sunday after New Year,Gospel,,,238,15,Wer in dem Schutz des,Whoever [is] in the shelter of the [Most High],,German,certain,,,,Wer in dem schutz des höchsten ist,Named as Gera hymnal (1725) names it so.
+84,Am Sonntag nach dem N. J.,Sunday after New Year,Gospel,,,721,15,In allen meinen Thaten,In all my deeds,,German,certain,,KELG 329,"In All My Plans, Thou Highest",,
+85,Am Sonntag nach dem N. J.,Sunday after New Year,Gospel,,,246,15,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+86,Am Sonntag nach dem N. J.,Sunday after New Year,Gospel,,,17,15,Der Tag der ist so freudenreich,The day that is so full of joy,,German,certain,"Der Tag, der ist so freudenreich",,,,
+87,Am Sonntag nach dem N. J.,Sunday after New Year,Gospel,,,645,15,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+88,Am Sonntag nach dem N. J.,Sunday after New Year,Gospel,,,587,15,"Ist GOtt für uns, was","If God is for us, what [can harm us]",,German,,,,,,
+89,Am Sonntag nach dem N. J.,Sunday after New Year,Epistle,,,71,15,Was fürchtst du Feind,"Why dost thou fear so, foe Herod",,German,certain,"Was fürchtst du, Feind Herodes, sehr",,,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+90,Am Sonntag nach dem N. J.,Sunday after New Year,Epistle,,,238,15,Wer in dem Schutz des,Whoever [is] in the shelter of the [Most High],,German,certain,,,,Wer in dem schutz des höchsten ist,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list. Named as Gera hymnal (1725) names it so."
+91,Am Sonntag nach dem N. J.,Sunday after New Year,Epistle,,,721,15,In allen meinen Thaten,In all my deeds,,German,certain,,KELG 329,"In All My Plans, Thou Highest",,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+92,Am Sonntag nach dem N. J.,Sunday after New Year,Epistle,,,246,15,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+93,Am Sonntag nach dem N. J.,Sunday after New Year,Epistle,,,17,15,Der Tag der ist so freudenreich,The day that is so full of joy,,German,certain,"Der Tag, der ist so freudenreich",,,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+94,Am Sonntag nach dem N. J.,Sunday after New Year,Epistle,,,645,15,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+95,Am Sonntag nach dem N. J.,Sunday after New Year,Epistle,,,587,15,"Ist GOtt für uns, was","If God is for us, what [can harm us]",,German,,,,,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+96,Am Oberst-Tag,Epiphany,Gospel,,,24,15,Ein Kind geborn zu,A child born in Bethlehem,,German,certain,Ein Kind geborn zu Bethlehem,,,,"The register adds: ""Oberst-Tags Gesänge 69""."
+97,Am Oberst-Tag,Epiphany,Gospel,,,71,15,Was fürchtst du Feind,"Why dost thou fear so, foe Herod",,German,certain,"Was fürchtst du, Feind Herodes, sehr",,,,"The register adds: ""Oberst-Tags Gesänge 69""."
+98,Am Oberst-Tag,Epiphany,Gospel,,,28,15,Ich steh an deiner Krippen,I stand at your manger,,German,certain,,ELH 129,I Stand Beside Thy Manger Here,,"The register adds: ""Oberst-Tags Gesänge 69""."
+99,Am Oberst-Tag,Epiphany,Gospel,,,565,15,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,"The register adds: ""Oberst-Tags Gesänge 69""."
+100,Am Oberst-Tag,Epiphany,Gospel,,,58,15,"Mein Herzens-JEsu, meine","My heart's Jesus, my [delight]",,German,certain,,WELS12 145,"Mein Herzens-Jesu, Meine Lust",,"The register adds: ""Oberst-Tags Gesänge 69""."
+101,Am Oberst-Tag,Epiphany,Gospel,,,579,15,JEsus schwebt mir in,Jesus hovers in my thoughts,,German,certain,,WELS12 466,Jesus Is the One I Ponder,,"The register adds: ""Oberst-Tags Gesänge 69""."
+102,Am Oberst-Tag,Epiphany,Gospel,,,569,15,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,"The register adds: ""Oberst-Tags Gesänge 69""."
+103,Am Oberst-Tag,Epiphany,Epistle,,,24,15,Ein Kind geborn zu,A child born in Bethlehem,,German,certain,Ein Kind geborn zu Bethlehem,,,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+104,Am Oberst-Tag,Epiphany,Epistle,,,71,15,Was fürchtst du Feind,"Why dost thou fear so, foe Herod",,German,certain,"Was fürchtst du, Feind Herodes, sehr",,,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+105,Am Oberst-Tag,Epiphany,Epistle,,,28,15,Ich steh an deiner Krippen,I stand at your manger,,German,certain,,ELH 129,I Stand Beside Thy Manger Here,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+106,Am Oberst-Tag,Epiphany,Epistle,,,565,15,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+107,Am Oberst-Tag,Epiphany,Epistle,,,58,15,"Mein Herzens-JEsu, meine","My heart's Jesus, my [delight]",,German,certain,,WELS12 145,"Mein Herzens-Jesu, Meine Lust",,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+108,Am Oberst-Tag,Epiphany,Epistle,,,579,15,JEsus schwebt mir in,Jesus hovers in my thoughts,,German,certain,,WELS12 466,Jesus Is the One I Ponder,,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+109,Am Oberst-Tag,Epiphany,Epistle,,,569,15,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,"The register refers this list to this day's Gospel (""Eben diese""); this song is on that list."
+110,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Gospel,,,584,16,Ach laß dich jetzt finden,"Ah, let yourself be found now",,German,,,,,,
+111,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Gospel,,,559,16,Hast du dann JEsu! dein,"Hast thou then, Jesus, [hidden] thy face",,German,certain,,,,"Hast du dann, JEsu, dein angesicht",Named as Marburg hymnal (1750) spells it.
+112,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Gospel,,,586,16,JEsu! komm doch selbst zu,"Jesus, come thyself to [me]",,German,certain,,TLH 356,"Jesus, Savior, Come to Me",,
+113,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Gospel,,,630,16,Zion klagt mit Angst und,Zion laments with anguish and [pain],,German,certain,,TLH 268,Zion Mourns in Fear and Anguish,,
+114,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Gospel,,,432,16,"Ach bleib bey uns, HErr","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+115,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Gospel,,,517,16,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+116,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Epistle,,,464,16,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+117,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Epistle,,,491,16,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+118,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Epistle,,,489,16,"Ich danke dir, mein GOtt","I thank thee, my God","Ich danke dir, mein GOtt, daß du mir hast",German,certain,,,,,
+119,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Epistle,,,538,16,"Was gibst du denn, o meine","What then do you give, O my [soul]",,German,certain,,TLH 404,"Soul, What Return Has God, Thy Savior",,
+120,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Epistle,,,539,16,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,
+121,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Epistle,,,493,16,Gib mir ein frommes Herz,Give me a devout heart,,German,,,,,,
+122,Am 1. Sonntag nach dem Oberst-Tag,Epiphany 1,Epistle,,,486,16,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+123,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Gospel,,,797,16,HErr GOtt! wir danken,Lord God! we thank [you],,German,,,,,,
+124,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Gospel,,,795,16,HErr! was du ordnest,Lord! what you ordain,,German,,,,,,
+125,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Gospel,,,653,16,Sollt es gleich bisweilen,Though it should sometimes [seem],,German,certain,,ELHB 516,Seems It in My Anguish Lone,,
+126,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Gospel,,,565,16,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+127,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Gospel,,,645,16,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+128,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Gospel,,,625,16,"Du bist ein Mensch, das","Thou art a man, that [thou knowest well]",,German,certain,,,,"Du bist ein Mensch, das weist du wohl",Named as Dresden hymnal (1726) names it so.
+129,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Gospel,,,636,16,Wer nur den lieben GOtt,Whoever [lets] only the dear God [rule],,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+130,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Gospel,,,567,16,Auf Seele! JEsus GOt.,"Up, soul! Jesus, God's [Son]",,German,,,,,,
+131,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Epistle,,,480,16,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+132,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Epistle,,,482,16,"Hab Dank, mein frommer","Thanks, my good [...]",,German,,,,,,
+133,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Epistle,,,445,16,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+134,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Epistle,,,488,16,Herzallerliebster GOtt,Dearest God of all,,German,certain,,WELS12 423,Herzallerliebster Gott,,
+135,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Epistle,,,517,16,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+136,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Epistle,,,968,17,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+137,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Epistle,,,491,17,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+138,Am 2. Sonntag nach dem Oberst-Tag,Epiphany 2,Epistle,,,304,17,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+139,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,455,17,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+140,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,495,17,O grosser GOtt! du reines,"O great God, thou pure [Being]",,German,certain,,KELG 137,"O Mighty God, Thou Purest Essence",,
+141,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,304,17,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+142,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,232,17,Erbarm dich mein,"Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,
+143,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,715,17,Ich hab in Gottes Herz,I have [given] to God's heart,,German,certain,,,,Ich hab in Gottes hertz und sinn,Named as Dresden hymnal (1726) names it so.
+144,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,470,17,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+145,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,474,17,Der Glaub besteht nicht in,Faith does not consist in,,German,,,,,,
+146,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,470,17,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+147,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,661,17,"GOtt Vatter, Sohn","God Father, Son, [Spirit]",,German,,,,,,
+148,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,511,17,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+149,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,517,17,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+150,Am 3. Sonntag nach dem Oberst-Tag,Epiphany 3,Gospel,,,510,17,HErr JEsu! der du klagest,Lord Jesus! you who lament,,German,,,,,,
+151,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Gospel,,,733,17,"Dein Schifflein, JEsu","Thy little ship, Jesus Christ",,German,certain,,,,"Dein Schiflein, JEsu C.","The register adds: ""Von der Christlichen Kirche 425"". Named as Lauban hymnal (1795) spells it."
+152,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Gospel,,,246,17,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,"The register adds: ""Von der Christlichen Kirche 425""."
+153,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Gospel,,,630,17,Zion klagt mit Angst und,Zion laments with anguish and [pain],,German,certain,,TLH 268,Zion Mourns in Fear and Anguish,,"The register adds: ""Von der Christlichen Kirche 425""."
+154,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Gospel,,,245,17,Wär GOtt nicht mit uns,Were God not with us at this time,,German,certain,Wär Gott nicht mit uns diese Zeit,,,,"The register adds: ""Von der Christlichen Kirche 425""."
+155,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Gospel,,,616,17,Sey Lob und Ehr dem,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,"The register adds: ""Von der Christlichen Kirche 425""."
+156,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Gospel,,,587,17,"Ist GOtt für uns, was","If God is for us, what [can harm us]",,German,,,,,,"The register adds: ""Von der Christlichen Kirche 425""."
+157,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Gospel,,,968,17,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,"The register adds: ""Von der Christlichen Kirche 425""."
+158,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Gospel,,,576,17,Wer JEsum bey sich hat,Whoever has Jesus with him,,German,certain,,LPC 52,He That Hath Jesus Near,,"The register adds: ""Von der Christlichen Kirche 425""."
+159,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Epistle,,,285,17,HErr deine Rechte und,"Lord, your statutes",,German,certain,,,,HErr/deine rechte,Named as Lüneburg hymnal (1694) spells it.
+160,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Epistle,,,281,17,Dis sind die Heil. zehen,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
+161,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Epistle,,,506,18,"Hör an, o Mensch! jung","Hear, O man, young or old",,German,certain,,,,"Hör an, o Mensch, jung oder alt",Named as Nürnberg hymnal (1778) spells it.
+162,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Epistle,,,508,18,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+163,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Epistle,,,493,18,Gib mir ein frommes Herz,Give me a devout heart,,German,,,,,,
+164,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Epistle,,,480,18,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+165,Am 4. Sonntag nach dem Oberst-Tag,Epiphany 4,Epistle,,,482,18,"Hab Dank, mein frommer","Thanks, my good [...]",,German,,,,,,
+166,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Gospel,,,220,18,Ach GOtt vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+167,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Gospel,,,188,18,GOtt der Vatter wohn,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+168,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Gospel,,,234,18,Es woll uns GOtt genädig,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+169,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Gospel,,,443,18,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,
+170,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Gospel,,,546,18,"Mache dich, mein Geist","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+171,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Gospel,,,548,18,"Ach! wachet auf, ihr faule","Ah! wake up, you lazy [Christians]",,German,probable,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,"Probably ""Wachet auf, ihr faulen Christen"", which the register and the alphabetical register begin with ""Ach!""."
+172,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Epistle,,,470,18,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+173,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Epistle,,,254,18,"Nun sieh, wie fein und",Now see how fine and lovely it is,,German,certain,,,,"Nun sieh, wie fein und lieblich ist",Named as Marburg hymnal (1750) spells it.
+174,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Epistle,,,445,18,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+175,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Epistle,,,491,18,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+176,Am 5. Sonntag nach dem Oberst-Tag,Epiphany 5,Epistle,,,655,18,Ich fang alle meine Sachen,I begin all my affairs,,German,,,,,,
+177,Am Sonntag Septuagesima,Septuagesima,Gospel,,,458,18,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+178,Am Sonntag Septuagesima,Septuagesima,Gospel,,,511,18,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+179,Am Sonntag Septuagesima,Septuagesima,Gospel,,,450,18,Hilf Gott! wie hat die,"Help, God! how has the",,German,,,,,,
+180,Am Sonntag Septuagesima,Septuagesima,Gospel,,,493,18,Gib mir ein frommes Herz,Give me a devout heart,,German,,,,,,
+181,Am Sonntag Septuagesima,Septuagesima,Gospel,,,605,18,GOtt du meines Herzens,"God, you [portion] of my heart",GOtt du meines Hertzens Theil,German,certain,,,,,
+182,Am Sonntag Septuagesima,Septuagesima,Epistle,,,470,18,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+183,Am Sonntag Septuagesima,Septuagesima,Epistle,,,553,18,Rüstet euch ihr Christen,"Arm yourselves, you Christians",,German,certain,,LSB 668,Rise! to Arms! with Prayer Employ You,,
+184,Am Sonntag Septuagesima,Septuagesima,Epistle,,,681,18,Sey getreu bis an das,Be faithful unto the [end],,German,certain,,KELG 283,Be Thou Faithful to the Ending,,
+185,Am Sonntag Septuagesima,Septuagesima,Epistle,,,269,18,Auf! auf mein Herz und du,"Up, up, my heart, with [joy]","Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",German,certain,,,,,
+186,Am Sonntag Septuagesima,Septuagesima,Epistle,,,554,18,Wer das Kleinod will erl,Whoever [would gain] the prize,,German,certain,,WELS12 429,Who Would Be the Prize Obtaining,,
+187,Am Sonntag Sexagesima,Sexagesima,Gospel,,,428,19,O Mensch! wie ist dein,"O man, how is your heart [disposed]",,German,certain,,WELS12 281,"O Man, How Is Thy Heart Arrayed?",,
+188,Am Sonntag Sexagesima,Sexagesima,Gospel,,,223,19,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+189,Am Sonntag Sexagesima,Sexagesima,Gospel,,,234,19,Es woll uns GOtt genädig,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+190,Am Sonntag Sexagesima,Sexagesima,Gospel,,,273,19,O GOtt! du höchster,"O God, you highest refuge of grace",,German,certain,,LPC 36,"O God, Thou Highest Hiding-Place",,
+191,Am Sonntag Sexagesima,Sexagesima,Gospel,,,431,19,Wir Menschen sind zu dem,"We men are, [O God,] for that [which is spiritual unfit]",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,
+192,Am Sonntag Sexagesima,Sexagesima,Gospel,,,524,19,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+193,Am Sonntag Sexagesima,Sexagesima,Gospel,,,188,19,GOtt der Vatter wohn,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+194,Am Sonntag Sexagesima,Sexagesima,Epistle,,,618,19,Ach GOtt! wie manches,"Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
+195,Am Sonntag Sexagesima,Sexagesima,Epistle,,,667,19,Ach treuer GOtt barmh,"Ah faithful God, merciful [heart]",,German,certain,,,,Ach treuer GOtt! barmhertzigs Hertz,Named as Dresden hymnal (1726) names it so.
+196,Am Sonntag Sexagesima,Sexagesima,Epistle,,,720,19,Auf meinen lieben GOtt,In my dear God,,German,certain,Auf meinen lieben Gott,,,,
+197,Am Sonntag Sexagesima,Sexagesima,Epistle,,,576,19,Wer JEsum bey sich hat,Whoever has Jesus with him,,German,certain,,LPC 52,He That Hath Jesus Near,,
+198,Am Sonntag Sexagesima,Sexagesima,Epistle,,,511,19,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+199,Am Sonntag Sexagesima,Sexagesima,Epistle,,,470,19,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+200,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Gospel,,,98,19,"So gehst du dann, mein","So you go then, my Jesus",,German,certain,,TLH 150,"Lord Jesus, Thou Art Going Forth",,
+201,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Gospel,,,94,19,Ein Lämmlein geht und,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,
+202,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Gospel,,,80,19,JEsu! deine Passion,"Jesus, thy Passion will [I now consider]",,German,certain,,LSB 440,"Jesus, I Will Ponder Now",,
+203,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Gospel,,,486,19,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,"The register prints p. 485; it gives p. 486 for the hymn on its other days, as the book's alphabetical register does."
+204,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Gospel,,,498,19,O JEsu Christ! mein,"O Jesus Christ, my [most beautiful light]",,German,certain,,LSB 683,"Jesus, Thy Boundless Love to Me",,
+205,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Gospel,,,618,19,Ach GOtt! wie manches,"Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
+206,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Gospel,,,497,19,Der wahren Christen höchste,True Christians' highest [art],,German,,,,,,
+207,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Gospel,,,511,19,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+208,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Epistle,,,508,19,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+209,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Epistle,,,254,19,"Nun sieh, wie fein und",Now see how fine and lovely it is,,German,certain,,,,"Nun sieh, wie fein und lieblich ist",Named as Marburg hymnal (1750) spells it.
+210,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Epistle,,,506,19,"Hör an, o Mensch! jung","Hear, O man, young or old",,German,certain,,,,"Hör an, o Mensch, jung oder alt",Named as Nürnberg hymnal (1778) spells it.
+211,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Epistle,,,304,19,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+212,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Epistle,,,517,19,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+213,Am Sonntag Quinquagesima,Quinquagesima (Estomihi),Epistle,,,955,19,Ach! wie herrlich ist das Le,Ah! how glorious is the [life],,German,,,,,,
+214,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,188,19,GOtt der Vatter wohn,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+215,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,550,20,"Schau, lieber GOtt! wie","See, dear God, how my enemies",,German,certain,,,,"Schau, lieber GOtt, wie meine Feind",Named as Frankfurt am Main hymnal (1748) names it so.
+216,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,553,20,Rüstet euch ihr Christen,"Arm yourselves, you Christians",,German,certain,,LSB 668,Rise! to Arms! with Prayer Employ You,,
+217,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,546,20,"Mache dich, mein Geist","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+218,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,470,20,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+219,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,231,20,Ein veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+220,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,556,20,Treuer GOtt! ich muß dir,"Faithful God, I must [lament] to you",,German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,
+221,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,548,20,"Ach! wachet auf, ihr faule","Ah! wake up, you lazy [Christians]",,German,probable,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,"Probably ""Wachet auf, ihr faulen Christen"", which the register and the alphabetical register begin with ""Ach!""."
+222,Am Sonntag Invocavit,Lent 1 (Invocavit),Gospel,,,554,20,Wer das Kleinod will erl,Whoever [would gain] the prize,,German,certain,,WELS12 429,Who Would Be the Prize Obtaining,,
+223,Am Sonntag Invocavit,Lent 1 (Invocavit),Epistle,,,290,20,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+224,Am Sonntag Invocavit,Lent 1 (Invocavit),Epistle,,,448,20,"Ach wie nichtig, ach wie","Ah, how vain, ah, how [fleeting]",,German,certain,,,,"Ach, wie flüchtig, ach wie nichtig",Named as Frankfurt am Main hymnal (1748) names it so.
+225,Am Sonntag Invocavit,Lent 1 (Invocavit),Epistle,,,442,20,Ein Christ soll nicht der,A Christian should not be of the opinion,,German,certain,,,,Ein Christ soll nicht der Meynung seyn,Named as Frankfurt am Main hymnal (1748) names it so.
+226,Am Sonntag Invocavit,Lent 1 (Invocavit),Epistle,,,550,20,"Schau, lieber GOtt! wie","See, dear God, how my enemies",,German,certain,,,,"Schau, lieber GOtt, wie meine Feind",Named as Frankfurt am Main hymnal (1748) names it so.
+227,Am Sonntag Invocavit,Lent 1 (Invocavit),Epistle,,,700,20,"Ich bin mit dir, mein GOtt","I am [content] with you, my God",,German,,,,,,
+228,Am Sonntag Invocavit,Lent 1 (Invocavit),Epistle,,,618,20,Ach GOtt! wie manches,"Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
+229,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,645,20,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+230,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,466,20,Weg mein Herz mit den,"Away, my heart, with the [thoughts]",,German,certain,,TL 273,Let Not Such a Thought E'er Pain Thee,,
+231,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,474,20,Der Glaub besteht nicht in,Faith does not consist in,,German,,,,,,
+232,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,189,20,Schwing dich auf zu,Soar up to [thy God],,German,certain,,KELG 370,Look Up to Thy God Again,,
+233,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,556,20,Treuer GOtt! ich muß dir,"Faithful God, I must [lament] to you",,German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,
+234,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,718,20,An Gott thu ich mich,To God I [commit] myself,,German,,,,,,
+235,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,470,20,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+236,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,742,20,Wann wir in höchsten,When we are in the greatest distress,,German,certain,Wenn wir in höchsten Nöten sein,,,,
+237,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,630,20,Zion klagt mit Angst und,Zion laments with anguish and [pain],,German,certain,,TLH 268,Zion Mourns in Fear and Anguish,,
+238,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,653,20,Sollt es gleich bisweilen,Though it should sometimes [seem],,German,certain,,ELHB 516,Seems It in My Anguish Lone,,
+239,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,,,636,20,Wer nur den lieben GOtt,Whoever [lets] only the dear God [rule],,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+240,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,,,486,20,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+241,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,,,543,20,O GOtt! mein Schöpffer,"O God, my Creator",,German,certain,,WELS12 518,"O Gott, Mein Schöpfer",,
+242,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,,,491,20,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+243,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,,,470,20,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+244,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,,,445,20,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+245,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,,,517,21,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+246,Am Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,,,545,21,"Ach HErr und GOtt, du","Ah Lord and God, you [highest good]",,German,certain,,,,"Ach HErr und GOtt, du höchstes Gut",Named as the Lauban hymnal (1795) names it so.
+247,Am Sonntag Oculi,Lent 3 (Oculi),Gospel,,,231,21,Ein veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+248,Am Sonntag Oculi,Lent 3 (Oculi),Gospel,,,188,21,GOtt der Vatter wohn,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+249,Am Sonntag Oculi,Lent 3 (Oculi),Gospel,,,218,21,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+250,Am Sonntag Oculi,Lent 3 (Oculi),Gospel,,,664,21,JEsu! hilf mein Creutz,Jesus! help [me bear] my cross,,German,,,,,,
+251,Am Sonntag Oculi,Lent 3 (Oculi),Gospel,,,227,21,In dich hab ich gehoffet,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,
+252,Am Sonntag Oculi,Lent 3 (Oculi),Gospel,,,556,21,Treuer GOtt! ich muß dir,"Faithful God, I must [lament] to you",,German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,
+253,Am Sonntag Oculi,Lent 3 (Oculi),Gospel,,,470,21,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+254,Am Sonntag Oculi,Lent 3 (Oculi),Epistle,,,113,21,Herzliebster JEsu! was,"Dearest Jesus, what have you [done wrong]",,German,certain,,LSB 439,"O Dearest Jesus, What Law Hast Thou Broken",,
+255,Am Sonntag Oculi,Lent 3 (Oculi),Epistle,,,517,21,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+256,Am Sonntag Oculi,Lent 3 (Oculi),Epistle,,,99,21,O du Liebe meiner Liebe,O thou love of my love,,German,certain,,WELS12 149,"Oh, Thou Love Wherewith I'm Lovèd",,
+257,Am Sonntag Oculi,Lent 3 (Oculi),Epistle,,,543,21,O GOtt! mein Schöpffer,"O God, my Creator",,German,certain,,WELS12 518,"O Gott, Mein Schöpfer",,
+258,Am Sonntag Oculi,Lent 3 (Oculi),Epistle,,,491,21,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+259,Am Sonntag Oculi,Lent 3 (Oculi),Epistle,,,511,21,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+260,Am Sonntag Oculi,Lent 3 (Oculi),Epistle,,,545,21,"Ach HErr und GOtt, du","Ah Lord and God, you [highest good]",,German,certain,,,,"Ach HErr und GOtt, du höchstes Gut",Named as the Lauban hymnal (1795) names it so.
+261,Am Sonntag Oculi,Lent 3 (Oculi),Epistle,,,464,21,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+262,Am Sonntag Lätare,Lent 4 (Laetare),Gospel,,,641,21,Ach was betrübst du dich,"Ah, why are you troubled",,German,,,,,,
+263,Am Sonntag Lätare,Lent 4 (Laetare),Gospel,,,638,21,Warum betrübst du dich,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
+264,Am Sonntag Lätare,Lent 4 (Laetare),Gospel,,,643,21,"Mein lieber Christ, was",My dear Christian,,German,certain,,,,Mein lieber Christ/,Named as Schweinfurt hymnal (1717) names it so.
+265,Am Sonntag Lätare,Lent 4 (Laetare),Gospel,,,636,21,Wer nur den lieben GOtt,Whoever [lets] only the dear God [rule],,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+266,Am Sonntag Lätare,Lent 4 (Laetare),Gospel,,,625,21,"Du bist ein Mensch, das","Thou art a man, that [thou knowest well]",,German,certain,,,,"Du bist ein Mensch, das weist du wohl",Named as Dresden hymnal (1726) names it so.
+267,Am Sonntag Lätare,Lent 4 (Laetare),Gospel,,,663,21,Sorge Vatter! sorge du,"Care, Father, care you",,German,certain,,AH 597,"Father God, Provide for Me",,
+268,Am Sonntag Lätare,Lent 4 (Laetare),Gospel,,,422,21,Nun laßt uns GOtt dem,Now let us [thank] God the Lord,,German,certain,,CL21 23,To God the Lord Be Praises,,
+269,Am Sonntag Lätare,Lent 4 (Laetare),Gospel,,,290,21,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+270,Am Sonntag Lätare,Lent 4 (Laetare),Epistle,,,458,21,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+271,Am Sonntag Lätare,Lent 4 (Laetare),Epistle,,,281,21,Dis sind die Heil. zehen,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
+272,Am Sonntag Lätare,Lent 4 (Laetare),Epistle,,,426,21,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+273,Am Sonntag Lätare,Lent 4 (Laetare),Epistle,,,968,22,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+274,Am Sonntag Lätare,Lent 4 (Laetare),Epistle,,,246,22,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+275,Am Sonntag Judica,Lent 5 (Judica),Gospel,,,220,22,Ach GOtt vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+276,Am Sonntag Judica,Lent 5 (Judica),Gospel,,,246,22,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+277,Am Sonntag Judica,Lent 5 (Judica),Gospel,,,245,22,Wär GOtt nicht mit uns,Were God not with us at this time,,German,certain,Wär Gott nicht mit uns diese Zeit,,,,
+278,Am Sonntag Judica,Lent 5 (Judica),Gospel,,,437,22,"Rett, o HErr JEsu","Save, O Lord Jesus",,German,certain,,TLH 265,"Thine Honor Save, O Christ, Our Lord",,
+279,Am Sonntag Judica,Lent 5 (Judica),Gospel,,,426,22,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+280,Am Sonntag Judica,Lent 5 (Judica),Gospel,,,111,22,HErr JEsu! du allein bist,Lord Jesus! you alone are,,German,,,,,,
+281,Am Sonntag Judica,Lent 5 (Judica),Gospel,,,686,22,Meine Seele! laß es gehen,"My soul, let it go",,German,certain,,,,"Meine, seele laß es gehen",Named as Lauban hymnal (1795) names it so.
+282,Am Sonntag Judica,Lent 5 (Judica),Epistle,,,453,22,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+283,Am Sonntag Judica,Lent 5 (Judica),Epistle,,,314,22,Wo soll ich fliehen hin,Where shall I flee,,German,certain,,CL21 9,"Oh, Whither Shall I Flee",,
+284,Am Sonntag Judica,Lent 5 (Judica),Epistle,,,132,22,Die Seele Christi heil'ge,The soul of Christ hallow [me],,German,certain,,ELH 290,"Thy Soul, O Jesus, Hallow Me",,
+285,Am Sonntag Judica,Lent 5 (Judica),Epistle,,,94,22,Ein Lämmlein geht und,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,
+286,Am Sonntag Judica,Lent 5 (Judica),Epistle,,,232,22,Erbarm dich mein,"Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,
+287,Am Sonntag Judica,Lent 5 (Judica),Epistle,,,141,22,JEsu deine tiefe Wunden,"Jesus, thy deep wounds",,German,certain,,LSB 421,"Jesus, Grant That Balm and Healing",,
+288,Am Sonntag Judica,Lent 5 (Judica),Epistle,,,462,22,"Auf, auf, o Mensch! es ist","Arise, arise, O man, it is [...]",,German,,,,,,
+289,Am Palm-Tag,Palm Sunday,Epistle,,,464,22,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+290,Am Palm-Tag,Palm Sunday,Epistle,,,18,22,Gelobet seyst du JEsu,"Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+291,Am Palm-Tag,Palm Sunday,Epistle,,,25,22,Lobt GOtt ihr Christen,"Praise God, ye Christians, all together",,German,certain,"Lobt Gott, ihr Christen, allzugleich",,,,
+292,Am Palm-Tag,Palm Sunday,Epistle,,,569,22,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+293,Am Palm-Tag,Palm Sunday,Epistle,,,517,22,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+294,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Gospel,,,573,23,Seelen-Bräutigam,Bridegroom of souls,,German,certain,,ELHal 283,"Bridegroom, Thou Art Mine",,"The register adds: ""Neben den Oster-Ges. 145""."
+295,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Gospel,,,565,23,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,"The register adds: ""Neben den Oster-Ges. 145""."
+296,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Gospel,,,596,23,JEsu! meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,"The register adds: ""Neben den Oster-Ges. 145""."
+297,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Gospel,,,58,23,"Mein Herzens-JEsu, meine","My heart's Jesus, my [delight]",,German,certain,,WELS12 145,"Mein Herzens-Jesu, Meine Lust",,"The register adds: ""Neben den Oster-Ges. 145""."
+298,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Epistle,,,471,23,Versuchet euch doch selbst,Examine yourselves,,German,certain,,,,Versuchet euch doch selbst,Named as Greiz hymnal (1766) names it so.
+299,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Epistle,,,470,23,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+300,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Epistle,,,132,23,Die Seele Christi heil'ge,The soul of Christ hallow [me],,German,certain,,ELH 290,"Thy Soul, O Jesus, Hallow Me",,
+301,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Epistle,,,550,23,"Schau, lieber GOtt! wie","See, dear God, how my enemies",,German,certain,,,,"Schau, lieber GOtt, wie meine Feind",Named as Frankfurt am Main hymnal (1748) names it so.
+302,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Epistle,,,474,23,Der Glaub besteht nicht in,Faith does not consist in,,German,,,,,,
+303,Am Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Epistle,,,227,23,In dich hab ich gehoffet,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,
+304,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,,,226,23,Der HErr ist mein getreu,The Lord is my faithful shepherd,,German,certain,Der Herr ist mein getreuer Hirt,,,,
+305,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,,,453,23,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+306,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,,,465,23,"Liebe, die du mich zum","Love, who [madest] me in the image",,German,certain,,TLH 397,"O Love, Who Madest Me to Wear",,
+307,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,,,320,23,JEsu! der du meine Seele,"Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+308,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,,,113,23,Herzliebster JEsu! was,"Dearest Jesus, what have you [done wrong]",,German,certain,,LSB 439,"O Dearest Jesus, What Law Hast Thou Broken",,
+309,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,,,113,23,Herzliebster JEsu! was,"Dearest Jesus, what have you [done wrong]",,German,certain,,LSB 439,"O Dearest Jesus, What Law Hast Thou Broken",,
+310,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,,,141,23,JEsu deine tiefe Wunden,"Jesus, thy deep wounds",,German,certain,,LSB 421,"Jesus, Grant That Balm and Healing",,
+311,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,,,511,23,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+312,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,,,111,23,HErr JEsu! du allein bist,Lord Jesus! you alone are,,German,,,,,,
+313,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,,,515,23,"Mir nach, spricht Christus","After me, says Christ, our hero",,German,certain,"Mir nach, spricht Christus, unser Held",,,,
+314,Am Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,,,320,23,JEsu! der du meine Seele,"Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+315,Am Sonntag Jubilate,Easter 3 (Jubilate),Gospel,,,630,23,Zion klagt mit Angst und,Zion laments with anguish and [pain],,German,certain,,TLH 268,Zion Mourns in Fear and Anguish,,
+316,Am Sonntag Jubilate,Easter 3 (Jubilate),Gospel,,,618,23,Ach GOtt! wie manches,"Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
+317,Am Sonntag Jubilate,Easter 3 (Jubilate),Gospel,,,968,23,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+318,Am Sonntag Jubilate,Easter 3 (Jubilate),Gospel,,,621,23,Selig ja selig wer willig,"Blessed, yes blessed, whoever willingly",,German,certain,,,,Selig/ja selig wer willig,Named as Gera hymnal (1725) names it so.
+319,Am Sonntag Jubilate,Easter 3 (Jubilate),Gospel,,,667,23,Ach treuer GOtt barmh,"Ah faithful God, merciful [heart]",,German,certain,,,,Ach treuer GOtt! barmhertzigs Hertz,Named as Dresden hymnal (1726) names it so.
+320,Am Sonntag Jubilate,Easter 3 (Jubilate),Gospel,,,697,24,Von GOtt will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
+321,Am Sonntag Jubilate,Easter 3 (Jubilate),Gospel,,,713,24,Warum sollt ich mich dann,Why then should I [grieve],,German,certain,,LSB 756,Why Should Cross and Trial Grieve Me,,
+322,Am Sonntag Jubilate,Easter 3 (Jubilate),Epistle,,,482,24,"Hab Dank, mein frommer","Thanks, my good [...]",,German,,,,,,
+323,Am Sonntag Jubilate,Easter 3 (Jubilate),Epistle,,,491,24,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+324,Am Sonntag Jubilate,Easter 3 (Jubilate),Epistle,,,488,24,Herzallerliebster GOtt,Dearest God of all,,German,certain,,WELS12 423,Herzallerliebster Gott,,
+325,Am Sonntag Jubilate,Easter 3 (Jubilate),Epistle,,,545,24,"Ach HErr und GOtt, du","Ah Lord and God, you [highest good]",,German,certain,,,,"Ach HErr und GOtt, du höchstes Gut",Named as the Lauban hymnal (1795) names it so.
+326,Am Sonntag Jubilate,Easter 3 (Jubilate),Epistle,,,550,24,"Schau, lieber GOtt! wie","See, dear God, how my enemies",,German,certain,,,,"Schau, lieber GOtt, wie meine Feind",Named as Frankfurt am Main hymnal (1748) names it so.
+327,Am Sonntag Jubilate,Easter 3 (Jubilate),Epistle,,,464,24,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+328,Am Sonntag Jubilate,Easter 3 (Jubilate),Epistle,,,587,24,"Ist GOtt für uns, was","If God is for us, what [can harm us]",,German,,,,,,
+329,Am Sonntag Jubilate,Easter 3 (Jubilate),Epistle,,,968,24,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+330,Am Sonntag Cantate,Easter 4 (Cantate),Gospel,,,453,24,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+331,Am Sonntag Cantate,Easter 4 (Cantate),Gospel,,,179,24,Komm! o komm! du Geist,"Come, O come, thou Spirit [of life]",,German,certain,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit",,
+332,Am Sonntag Cantate,Easter 4 (Cantate),Gospel,,,173,24,"Komm, GOtt Schöpffer","Come, God Creator, Holy Spirit",,German,certain,"Komm, Gott Schöpfer, Heiliger Geist",,,,
+333,Am Sonntag Cantate,Easter 4 (Cantate),Gospel,,,183,24,Freut euch ihr Christen,"Rejoice, you Christians",,German,,,,,,
+334,Am Sonntag Cantate,Easter 4 (Cantate),Gospel,,,181,24,O heiliger Geist kehr bey,"O Holy Spirit, enter [in among us]",,German,certain,,LSB 913,"O Holy Spirit, Enter In",,
+335,Am Sonntag Cantate,Easter 4 (Cantate),Gospel,,,598,24,Sollt ich meinem GOtt,Should I [not ... ] my God,,German,,,,,,
+336,Am Sonntag Cantate,Easter 4 (Cantate),Epistle,,,480,24,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+337,Am Sonntag Cantate,Easter 4 (Cantate),Epistle,,,598,24,Sollt ich meinem GOtt,Should I [not ... ] my God,,German,,,,,,
+338,Am Sonntag Cantate,Easter 4 (Cantate),Epistle,,,491,24,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+339,Am Sonntag Cantate,Easter 4 (Cantate),Epistle,,,476,24,Allein auf GOtt setz,Set [your hope] on God alone,,German,,,,,,
+340,Am Sonntag Cantate,Easter 4 (Cantate),Epistle,,,837,24,Herzlich lieb hab ich dich,"Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
+341,Am Sonntag Cantate,Easter 4 (Cantate),Epistle,,,464,24,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+342,Am Sonntag Cantate,Easter 4 (Cantate),Epistle,,,497,24,Der wahren Christen höchste,True Christians' highest [art],,German,,,,,,
+343,Am Sonntag Rogate,Easter 5 (Rogate),Gospel,,,290,24,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+344,Am Sonntag Rogate,Easter 5 (Rogate),Gospel,,,292,24,O Vatter unser GOtt,"O Father, our God",,German,certain,,WELS12 322,"O Father, God, So Weak Are We",,
+345,Am Sonntag Rogate,Easter 5 (Rogate),Gospel,,,453,24,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+346,Am Sonntag Rogate,Easter 5 (Rogate),Gospel,,,189,24,Schwing dich auf zu,Soar up to [thy God],,German,certain,,KELG 370,Look Up to Thy God Again,,"The register prints p. 589; it gives p. 189 for the hymn on its other days, as the book's alphabetical register does."
+347,Am Sonntag Rogate,Easter 5 (Rogate),Gospel,,,466,24,Weg mein Herz mit den,"Away, my heart, with the [thoughts]",,German,certain,,TL 273,Let Not Such a Thought E'er Pain Thee,,
+348,Am Sonntag Rogate,Easter 5 (Rogate),Gospel,,,539,24,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,
+349,Am Sonntag Rogate,Easter 5 (Rogate),Gospel,,,465,25,"Liebe, die du mich zum","Love, who [madest] me in the image",,German,certain,,TLH 397,"O Love, Who Madest Me to Wear",,
+350,Am Sonntag Rogate,Easter 5 (Rogate),Epistle,,,428,25,O Mensch! wie ist dein,"O man, how is your heart [disposed]",,German,certain,,WELS12 281,"O Man, How Is Thy Heart Arrayed?",,
+351,Am Sonntag Rogate,Easter 5 (Rogate),Epistle,,,218,25,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+352,Am Sonntag Rogate,Easter 5 (Rogate),Epistle,,,431,25,Wir Menschen sind zu dem,"We men are, [O God,] for that [which is spiritual unfit]",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,
+353,Am Sonntag Rogate,Easter 5 (Rogate),Epistle,,,443,25,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,
+354,Am Sonntag Rogate,Easter 5 (Rogate),Epistle,,,438,25,Du sagst: ich bin ein Christ,"You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
+355,Am Sonntag Rogate,Easter 5 (Rogate),Epistle,,,432,25,"Ach bleib bey uns, HErr","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+356,Am Fest der Himmelfahrt Christi,Ascension,Epistle,,,885,25,Wenn mein Stündlein,When my hour is at hand,,German,certain,Wenn mein Stündlein vorhanden ist,,,,"The register adds: ""Neben den Himmelf. 164""."
+357,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,426,25,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,"The register adds: ""Pfingst-Gesänge 172""."
+358,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,435,25,Erhalt uns HErr bey,"Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,"The register adds: ""Pfingst-Gesänge 172""."
+359,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,741,25,"Verzage nicht, o Häuflein","Despair not, O little flock",,German,certain,,LSB 666,"O Little Flock, Fear Not the Foe",,"The register adds: ""Pfingst-Gesänge 172""."
+360,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,231,25,Ein veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,"The register adds: ""Pfingst-Gesänge 172""."
+361,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,246,25,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,"The register adds: ""Pfingst-Gesänge 172""."
+362,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,749,25,Treuer Wächter Israel,Faithful watchman of Israel,,German,certain,,LPC 96,Thou Who Keepest Israel,,"The register adds: ""Pfingst-Gesänge 172""."
+363,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,968,25,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,"The register adds: ""Pfingst-Gesänge 172""."
+364,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,587,25,"Ist GOtt für uns, was","If God is for us, what [can harm us]",,German,,,,,,"The register adds: ""Pfingst-Gesänge 172""."
+365,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,,,245,25,Wär GOtt nicht mit uns,Were God not with us at this time,,German,certain,Wär Gott nicht mit uns diese Zeit,,,,"The register adds: ""Pfingst-Gesänge 172""."
+366,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,480,25,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+367,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,508,25,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+368,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,488,25,Herzallerliebster GOtt,Dearest God of all,,German,certain,,WELS12 423,Herzallerliebster Gott,,
+369,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,290,25,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+370,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,254,25,"Nun sieh, wie fein und",Now see how fine and lovely it is,,German,certain,,,,"Nun sieh, wie fein und lieblich ist",Named as Marburg hymnal (1750) spells it.
+371,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,517,25,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+372,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,190,25,Allein GOtt in der Höh,To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,
+373,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,616,25,Sey Lob und Ehr dem,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+374,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,598,25,Sollt ich meinem GOtt,Should I [not ... ] my God,,German,,,,,,
+375,Am Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,,,610,26,Höchster Formierer der,Most high Creator of,,German,,,,,,
+376,Am H. Pfingst-Tage,Pentecost,Gospel,,,498,26,O JEsu Christ! mein,"O Jesus Christ, my [most beautiful light]",,German,certain,,LSB 683,"Jesus, Thy Boundless Love to Me",,"The register adds: ""Neben den Pfingst-Ges. 172""."
+377,Am H. Pfingst-Tage,Pentecost,Gospel,,,573,26,Seelen-Bräutigam,Bridegroom of souls,,German,certain,,ELHal 283,"Bridegroom, Thou Art Mine",,"The register adds: ""Neben den Pfingst-Ges. 172""."
+378,Am H. Pfingst-Tage,Pentecost,Gospel,,,504,26,Ach sagt mir nichts von,"Ah, tell me nothing of gold and treasures",,German,certain,,WELS12 445,"Oh, Tell Me Not of Earthly Treasure",,"The register adds: ""Neben den Pfingst-Ges. 172""."
+379,Am H. Pfingst-Tage,Pentecost,Gospel,,,503,26,Ich hab ihn dennoch lieb,I love him nevertheless,,German,,,,,,"The register adds: ""Neben den Pfingst-Ges. 172""."
+380,Am H. Pfingst-Tage,Pentecost,Gospel,,,569,26,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,"The register adds: ""Neben den Pfingst-Ges. 172""."
+381,Am H. Pfingst-Tage,Pentecost,Gospel,,,587,26,"Ist GOtt für uns, was","If God is for us, what [can harm us]",,German,,,,,,"The register adds: ""Neben den Pfingst-Ges. 172""."
+382,Am H. Pfingst-Tage,Pentecost,Epistle,,,254,26,"Nun sieh, wie fein und",Now see how fine and lovely it is,,German,certain,,,,"Nun sieh, wie fein und lieblich ist","The register adds: ""Neben den Pfingst-Ges. 172"". Named as Marburg hymnal (1750) spells it."
+383,Am Fest der H. Drey-Einigkeit,Trinity Sunday,Gospel,,,464,26,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,"The register adds: ""Drey-Einigkeits-Ges. 188""; ""Tauf-Gesänge 295""."
+384,Am Fest der H. Drey-Einigkeit,Trinity Sunday,Gospel,,,443,26,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,"The register adds: ""Drey-Einigkeits-Ges. 188""; ""Tauf-Gesänge 295""."
+385,Am Fest der H. Drey-Einigkeit,Trinity Sunday,Epistle,,,562,26,O GOtt mein Vatter und,"O God, my Father and",,German,,,,,,"The register adds: ""Neben den Drey-Einigkeits-Gesängen 188""."
+386,Am Fest der H. Drey-Einigkeit,Trinity Sunday,Epistle,,,616,26,Sey Lob und Ehr dem,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,"The register adds: ""Neben den Drey-Einigkeits-Gesängen 188""."
+387,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,450,26,Hilf Gott! wie hat die,"Help, God! how has the",,German,,,,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+388,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,235,26,Hilf Gott! wie gehts so,"Help, God! how [unequally] it goes",,German,,,,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+389,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,532,26,Dein Leben O Welt! mir,"Your life, O world!",,German,certain,,,,"Dein Leben, o Welt!","The register adds: ""Himmels- und Höllen-Ges. 935"". Named as Altdorf hymnal (1752) spells it."
+390,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,511,26,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+391,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,837,26,Herzlich lieb hab ich dich,"Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+392,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,683,26,"Nicht so traurig, nicht so","Not so sad, not so [much]",,German,certain,,WELS12 525,"Nicht So Traurig, Nicht So Sehr",,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+393,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,404,26,Wie gar nichts bist du,How utterly nothing you are,,German,,,,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+394,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,697,27,Von GOtt will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+395,Am 1. Sonntag nach Trinitatis,Trinity 1,Gospel,,,530,27,Ade du süsse Welt,"Farewell, you sweet world",,German,,,,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+396,Am 1. Sonntag nach Trinitatis,Trinity 1,Epistle,,,506,27,"Hör an, o Mensch! jung","Hear, O man, young or old",,German,certain,,,,"Hör an, o Mensch, jung oder alt",Named as Nürnberg hymnal (1778) spells it.
+397,Am 1. Sonntag nach Trinitatis,Trinity 1,Epistle,,,503,27,Ich hab ihn dennoch lieb,I love him nevertheless,,German,,,,,,
+398,Am 1. Sonntag nach Trinitatis,Trinity 1,Epistle,,,508,27,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+399,Am 1. Sonntag nach Trinitatis,Trinity 1,Epistle,,,569,27,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+400,Am 1. Sonntag nach Trinitatis,Trinity 1,Epistle,,,498,27,O JEsu Christ! mein,"O Jesus Christ, my [most beautiful light]",,German,certain,,LSB 683,"Jesus, Thy Boundless Love to Me",,
+401,Am 1. Sonntag nach Trinitatis,Trinity 1,Epistle,,,453,27,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+402,Am 1. Sonntag nach Trinitatis,Trinity 1,Epistle,,,465,27,"Liebe, die du mich zum","Love, who [madest] me in the image",,German,certain,,TLH 397,"O Love, Who Madest Me to Wear",,
+403,Am 1. Sonntag nach Trinitatis,Trinity 1,Epistle,,,968,27,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+404,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,511,27,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+405,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,269,27,Auf! auf mein Herz und du,"Up, up, my heart, with [joy]","Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",German,certain,,,,,
+406,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,522,27,Was frag ich nach der Welt,What do I care for the world,,German,certain,Was frag ich nach der Welt,,,,
+407,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,530,27,Ade du süsse Welt,"Farewell, you sweet world",,German,,,,,,
+408,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,223,27,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+409,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,470,27,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+410,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,524,27,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+411,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,565,27,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+412,Am 2. Sonntag nach Trinitatis,Trinity 2,Gospel,,,220,27,Ach GOtt vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+413,Am 2. Sonntag nach Trinitatis,Trinity 2,Epistle,,,508,27,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+414,Am 2. Sonntag nach Trinitatis,Trinity 2,Epistle,,,254,27,"Nun sieh, wie fein und",Now see how fine and lovely it is,,German,certain,,,,"Nun sieh, wie fein und lieblich ist",Named as Marburg hymnal (1750) spells it.
+415,Am 2. Sonntag nach Trinitatis,Trinity 2,Epistle,,,506,27,"Hör an, o Mensch! jung","Hear, O man, young or old",,German,certain,,,,"Hör an, o Mensch, jung oder alt",Named as Nürnberg hymnal (1778) spells it.
+416,Am 2. Sonntag nach Trinitatis,Trinity 2,Epistle,,,510,27,HErr JEsu! der du klagest,Lord Jesus! you who lament,,German,,,,,,
+417,Am 2. Sonntag nach Trinitatis,Trinity 2,Epistle,,,498,27,O JEsu Christ! mein,"O Jesus Christ, my [most beautiful light]",,German,certain,,LSB 683,"Jesus, Thy Boundless Love to Me",,
+418,Am 2. Sonntag nach Trinitatis,Trinity 2,Epistle,,,465,27,"Liebe, die du mich zum","Love, who [madest] me in the image",,German,certain,,TLH 397,"O Love, Who Madest Me to Wear",,
+419,Am 2. Sonntag nach Trinitatis,Trinity 2,Epistle,,,491,27,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+420,Am 2. Sonntag nach Trinitatis,Trinity 2,Epistle,,,445,27,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+421,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,453,28,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+422,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,320,28,JEsu! der du meine Seele,"Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+423,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,466,28,Weg mein Herz mit den,"Away, my heart, with the [thoughts]",,German,certain,,TL 273,Let Not Such a Thought E'er Pain Thee,,
+424,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,462,28,"Auf, auf, o Mensch! es ist","Arise, arise, O man, it is [...]",,German,,,,,,
+425,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,314,28,Wo soll ich fliehen hin,Where shall I flee,,German,certain,,CL21 9,"Oh, Whither Shall I Flee",,
+426,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,539,28,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,
+427,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,252,28,Aus tiefer Noth schrey,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+428,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,304,28,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+429,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,323,28,"So wahr ich lebe, spricht","As truly as I live, saith God the Lord",,German,certain,"So wahr ich leb, spricht Gott der Herr",,,,
+430,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,336,28,Ach! daß ich Wasser und,Ah! that I [had] water and,,German,,,,,,
+431,Am 3. Sonntag nach Trinitatis,Trinity 3,Gospel,,,340,28,Ach! was soll ich Sünder,"Ah! what shall I, a sinner, [do]","Ach, was soll ich Sünder machen",German,certain,,,,,
+432,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,625,28,"Du bist ein Mensch, das","Thou art a man, that [thou knowest well]",,German,certain,,,,"Du bist ein Mensch, das weist du wohl",Named as Dresden hymnal (1726) names it so.
+433,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,663,28,Sorge Vatter! sorge du,"Care, Father, care you",,German,certain,,AH 597,"Father God, Provide for Me",,
+434,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,721,28,In allen meinen Thaten,In all my deeds,,German,certain,,KELG 329,"In All My Plans, Thou Highest",,
+435,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,546,28,"Mache dich, mein Geist","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+436,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,548,28,"Ach! wachet auf, ihr faule","Ah! wake up, you lazy [Christians]",,German,probable,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,"Probably ""Wachet auf, ihr faulen Christen"", which the register and the alphabetical register begin with ""Ach!""."
+437,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,700,28,"Ich bin mit dir, mein GOtt","I am [content] with you, my God",,German,,,,,,
+438,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,708,28,GOtt sorgt für dich,God cares for you,,German,,,,,,
+439,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,596,28,JEsu! meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+440,Am 3. Sonntag nach Trinitatis,Trinity 3,Epistle,,,645,28,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+441,Am 4. Sonntag nach Trinitatis,Trinity 4,Gospel,,,285,28,HErr deine Rechte und,"Lord, your statutes",,German,certain,,,,HErr/deine rechte,Named as Lüneburg hymnal (1694) spells it.
+442,Am 4. Sonntag nach Trinitatis,Trinity 4,Gospel,,,281,28,Dis sind die Heil. zehen,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
+443,Am 4. Sonntag nach Trinitatis,Trinity 4,Gospel,,,445,28,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+444,Am 4. Sonntag nach Trinitatis,Trinity 4,Gospel,,,470,28,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+445,Am 4. Sonntag nach Trinitatis,Trinity 4,Gospel,,,491,28,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+446,Am 4. Sonntag nach Trinitatis,Trinity 4,Gospel,,,290,29,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+447,Am 4. Sonntag nach Trinitatis,Trinity 4,Gospel,,,508,29,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+448,Am 4. Sonntag nach Trinitatis,Trinity 4,Gospel,,,304,29,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+449,Am 4. Sonntag nach Trinitatis,Trinity 4,Epistle,,,621,29,Selig ja selig wer willig,"Blessed, yes blessed, whoever willingly",,German,certain,,,,Selig/ja selig wer willig,Named as Gera hymnal (1725) names it so.
+450,Am 4. Sonntag nach Trinitatis,Trinity 4,Epistle,,,955,29,Ach! wie herrlich ist das Le,Ah! how glorious is the [life],,German,,,,,,
+451,Am 4. Sonntag nach Trinitatis,Trinity 4,Epistle,,,959,29,GOtt Lob! ein Schritt,"Praise God, a step toward eternity",,German,certain,,WELS12 580,"Gott Lob, Ein Schritt Zur Ewigkeit",,
+452,Am 4. Sonntag nach Trinitatis,Trinity 4,Epistle,,,962,29,Ach! wie betrübt sind frome,"Ah, how troubled are pious souls",,German,certain,,,,Ach wie betrübt sind fromme Seelen,Named as Nürnberg hymnal (1778) names it so.
+453,Am 4. Sonntag nach Trinitatis,Trinity 4,Epistle,,,511,29,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+454,Am 4. Sonntag nach Trinitatis,Trinity 4,Epistle,,,450,29,Hilf Gott! wie hat die,"Help, God! how has the",,German,,,,,,
+455,Am 4. Sonntag nach Trinitatis,Trinity 4,Epistle,,,697,29,Von GOtt will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,The register prints p. 679; it gives p. 697 for the hymn on its other days.
+456,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,250,29,Wo GOtt zum Haus,If God does not give his favour to the house,,German,certain,Wo Gott zum Haus nicht gibt sein Gunst,,,,
+457,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,636,29,Wer nur den lieben GOtt,Whoever [lets] only the dear God [rule],,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+458,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,683,29,"Nicht so traurig, nicht so","Not so sad, not so [much]",,German,certain,,WELS12 525,"Nicht So Traurig, Nicht So Sehr",,
+459,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,278,29,So trett ich demnach an,"So I set out, then, as strongly",,German,certain,,KELG 326,I Venture Forward Now,,
+460,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,705,29,Alles ist an GOttes Seg,All depends on God's blessing,,German,certain,,LSB 732,All Depends on Our Possessing,,
+461,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,655,29,Ich fang alle meine Sachen,I begin all my affairs,,German,,,,,,
+462,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,234,29,Es woll uns GOtt genädig,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+463,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,638,29,Warum betrübst du dich,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
+464,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,625,29,"Du bist ein Mensch, das","Thou art a man, that [thou knowest well]",,German,certain,,,,"Du bist ein Mensch, das weist du wohl",Named as Dresden hymnal (1726) names it so.
+465,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,251,29,Wohl dem! der in GOttes,Blessed is he who stands in the fear of God,,German,certain,"Wohl dem, der in Gottes Furcht steht",,,,
+466,Am 5. Sonntag nach Trinitatis,Trinity 5,Gospel,,,726,29,Schweige mein Gemüth,"Be still, my mind",,German,,,,,,
+467,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,488,29,Herzallerliebster GOtt,Dearest God of all,,German,certain,,WELS12 423,Herzallerliebster Gott,,
+468,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,470,29,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+469,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,510,29,HErr JEsu! der du klagest,Lord Jesus! you who lament,,German,,,,,,
+470,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,517,29,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+471,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,489,29,"Ich danke dir, mein GOtt","I thank thee, my God","Ich danke dir, mein GOtt, daß du mir hast",German,certain,,,,,
+472,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,506,29,"Hör an, o Mensch! jung","Hear, O man, young or old",,German,certain,,,,"Hör an, o Mensch, jung oder alt",Named as Nürnberg hymnal (1778) spells it.
+473,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,480,29,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+474,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,491,30,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+475,Am 5. Sonntag nach Trinitatis,Trinity 5,Epistle,,,231,30,Ein veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+476,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,458,30,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+477,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,462,30,"Auf, auf, o Mensch! es ist","Arise, arise, O man, it is [...]",,German,,,,,,
+478,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,438,30,Du sagst: ich bin ein Christ,"You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
+479,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,470,30,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+480,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,304,30,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+481,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,510,30,HErr JEsu! der du klagest,Lord Jesus! you who lament,,German,,,,,,
+482,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,445,30,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+483,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,480,30,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+484,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,491,30,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+485,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,223,30,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+486,Am 6. Sonntag nach Trinitatis,Trinity 6,Gospel,,,455,30,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+487,Am 6. Sonntag nach Trinitatis,Trinity 6,Epistle,,,464,30,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+488,Am 6. Sonntag nach Trinitatis,Trinity 6,Epistle,,,344,30,Nun sey einmahl das Ziel,Now let the goal once [be],,German,,,,,,
+489,Am 6. Sonntag nach Trinitatis,Trinity 6,Epistle,,,297,30,"GOtt Vatter, Sohn und","God the Father, Son and",,German,certain,,KELG 188,"O Father, Son, and Holy Ghost",,
+490,Am 6. Sonntag nach Trinitatis,Trinity 6,Epistle,,,517,30,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+491,Am 6. Sonntag nach Trinitatis,Trinity 6,Epistle,,,141,30,JEsu deine tiefe Wunden,"Jesus, thy deep wounds",,German,certain,,LSB 421,"Jesus, Grant That Balm and Healing",,
+492,Am 6. Sonntag nach Trinitatis,Trinity 6,Epistle,,,486,30,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+493,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,638,30,Warum betrübst du dich,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
+494,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,697,30,Von GOtt will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
+495,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,705,30,Alles ist an GOttes Seg,All depends on God's blessing,,German,certain,,LSB 732,All Depends on Our Possessing,,
+496,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,240,30,Nun lob mein Seel den,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+497,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,616,30,Sey Lob und Ehr dem,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+498,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,290,30,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+499,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,663,30,Sorge Vatter! sorge du,"Care, Father, care you",,German,certain,,AH 597,"Father God, Provide for Me",,
+500,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,625,31,"Du bist ein Mensch, das","Thou art a man, that [thou knowest well]",,German,certain,,,,"Du bist ein Mensch, das weist du wohl",Named as Dresden hymnal (1726) names it so.
+501,Am 7. Sonntag nach Trinitatis,Trinity 7,Gospel,,,421,31,Singen wir aus Herzens,Let us sing from the depth of our hearts,,German,certain,,SSB03 449,Sjunge Vi Af Hjertens Grund,,
+502,Am 7. Sonntag nach Trinitatis,Trinity 7,Epistle,,,464,31,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+503,Am 7. Sonntag nach Trinitatis,Trinity 7,Epistle,,,486,31,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+504,Am 7. Sonntag nach Trinitatis,Trinity 7,Epistle,,,344,31,Nun sey einmahl das Ziel,Now let the goal once [be],,German,,,,,,
+505,Am 7. Sonntag nach Trinitatis,Trinity 7,Epistle,,,443,31,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,
+506,Am 7. Sonntag nach Trinitatis,Trinity 7,Epistle,,,517,31,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+507,Am 7. Sonntag nach Trinitatis,Trinity 7,Epistle,,,539,31,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,
+508,Am 7. Sonntag nach Trinitatis,Trinity 7,Epistle,,,610,31,Höchster Formierer der,Most high Creator of,,German,,,,,,
+509,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,220,31,Ach GOtt vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+510,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,223,31,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+511,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,438,31,Du sagst: ich bin ein Christ,"You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
+512,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,218,31,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+513,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,497,31,Der wahren Christen höchste,True Christians' highest [art],,German,,,,,,
+514,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,443,31,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,
+515,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,486,31,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+516,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,290,31,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+517,Am 8. Sonntag nach Trinitatis,Trinity 8,Gospel,,,927,31,GOtt hat das Evangel,God has given the gospel,,German,certain,Gott hat das Evangelium,,,,
+518,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,464,31,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+519,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,545,31,"Ach HErr und GOtt, du hoch","Ah Lord and God, thou highest good",,German,certain,,,,"Ach HErr und GOtt, du höchstes Gut",Named as Lauban hymnal (1795) spells it.
+520,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,443,31,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,
+521,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,179,31,Komm! o komm! du Geist,"Come, O come, thou Spirit [of life]",,German,certain,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit",,
+522,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,464,31,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,"The register refers this list to the 7th Sunday after Trinity (""Wie auch die Ges. am 7. Sontag""); this song is on that list."
+523,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,486,31,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,"The register refers this list to the 7th Sunday after Trinity (""Wie auch die Ges. am 7. Sontag""); this song is on that list."
+524,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,344,31,Nun sey einmahl das Ziel,Now let the goal once [be],,German,,,,,,"The register refers this list to the 7th Sunday after Trinity (""Wie auch die Ges. am 7. Sontag""); this song is on that list."
+525,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,443,31,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,"The register refers this list to the 7th Sunday after Trinity (""Wie auch die Ges. am 7. Sontag""); this song is on that list."
+526,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,517,31,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,"The register refers this list to the 7th Sunday after Trinity (""Wie auch die Ges. am 7. Sontag""); this song is on that list."
+527,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,539,31,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,"The register refers this list to the 7th Sunday after Trinity (""Wie auch die Ges. am 7. Sontag""); this song is on that list."
+528,Am 8. Sonntag nach Trinitatis,Trinity 8,Epistle,,,610,31,Höchster Formierer der,Most high Creator of,,German,,,,,,"The register refers this list to the 7th Sunday after Trinity (""Wie auch die Ges. am 7. Sontag""); this song is on that list."
+529,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,821,31,Gerechter Gott! ich,"Righteous God, I am in [...]","Gerechter GOtt, ich bin in",German,certain,,,,,
+530,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,450,31,Hilf Gott! wie hat die,"Help, God! how has the",,German,,,,,,
+531,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,310,31,Das Register meiner Sünden,The register of my sins,,German,,,,,,
+532,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,923,32,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+533,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,934,32,"Vor G'richt, HErr JEsu","Before the judgment, Lord Jesus",,German,,,,,,
+534,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,304,32,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+535,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,232,32,Erbarm dich mein,"Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,
+536,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,709,32,Du liebe Unschuld du,You dear innocence,,German,certain,,,,Du liebe Unschuld du,"Named as Crüger, Erneuertes Gesangbüchlein (1662) names it so."
+537,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,223,32,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+538,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,480,32,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+539,Am 9. Sonntag nach Trinitatis,Trinity 9,Gospel,,,445,32,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+540,Am 9. Sonntag nach Trinitatis,Trinity 9,Epistle,,,543,32,O GOtt! mein Schöpffer,"O God, my Creator",,German,certain,,WELS12 518,"O Gott, Mein Schöpfer",,
+541,Am 9. Sonntag nach Trinitatis,Trinity 9,Epistle,,,681,32,Sey getreu bis an das,Be faithful unto the [end],,German,certain,,KELG 283,Be Thou Faithful to the Ending,,
+542,Am 9. Sonntag nach Trinitatis,Trinity 9,Epistle,,,443,32,Mein Gott! ach lehre mich,"My God, ah, teach me to know","Mein GOtt, ach lehre mich erkennen",German,certain,,,,,
+543,Am 9. Sonntag nach Trinitatis,Trinity 9,Epistle,,,550,32,"Schau, lieber GOtt! wie","See, dear God, how my enemies",,German,certain,,,,"Schau, lieber GOtt, wie meine Feind",Named as Frankfurt am Main hymnal (1748) names it so.
+544,Am 9. Sonntag nach Trinitatis,Trinity 9,Epistle,,,545,32,"Ach HErr und GOtt, du","Ah Lord and God, you [highest good]",,German,certain,,,,"Ach HErr und GOtt, du höchstes Gut",Named as the Lauban hymnal (1795) names it so.
+545,Am 9. Sonntag nach Trinitatis,Trinity 9,Epistle,,,470,32,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+546,Am 9. Sonntag nach Trinitatis,Trinity 9,Epistle,,,548,32,"Ach! wachet auf, ihr faule","Ah! wake up, you lazy [Christians]",,German,probable,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,"Probably ""Wachet auf, ihr faulen Christen"", which the register and the alphabetical register begin with ""Ach!""."
+547,Am 10. Sonntag nach Trinitatis,Trinity 10,Gospel,,,256,32,An Wasserflüssen,By the waters of Babylon,,German,certain,An Wasserflüssen Babylon,,,,
+548,Am 10. Sonntag nach Trinitatis,Trinity 10,Gospel,,,736,32,"Nimm von uns, HErr","Take from us, Lord God",,German,certain,"Nimm von uns, Herr Gott",,,,
+549,Am 10. Sonntag nach Trinitatis,Trinity 10,Gospel,,,747,32,Gib Fried zu unsrer Zeit,Give peace in our time,,German,certain,Gib Fried zu unser Zeit,,,,
+550,Am 10. Sonntag nach Trinitatis,Trinity 10,Gospel,,,748,32,Du Friedens-Fürst,"You Prince of peace, Lord Jesus Christ!",,German,certain,,,,"Du Friedens-fürst, Herr Jesu Christ!","Named as Wagner hymnal (Leipzig, 1697) spells it."
+551,Am 10. Sonntag nach Trinitatis,Trinity 10,Gospel,,,220,32,Ach GOtt vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+552,Am 10. Sonntag nach Trinitatis,Trinity 10,Gospel,,,432,32,"Ach bleib bey uns, HErr","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+553,Am 10. Sonntag nach Trinitatis,Trinity 10,Gospel,,,630,32,Zion klagt mit Angst und,Zion laments with anguish and [pain],,German,certain,,TLH 268,Zion Mourns in Fear and Anguish,,
+554,Am 10. Sonntag nach Trinitatis,Trinity 10,Epistle,,,290,32,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,"The register adds: ""Nebst den Pfingst-Ges. 172""."
+555,Am 10. Sonntag nach Trinitatis,Trinity 10,Epistle,,,837,32,Herzlich lieb hab ich dich,"Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,"The register adds: ""Nebst den Pfingst-Ges. 172""."
+556,Am 10. Sonntag nach Trinitatis,Trinity 10,Epistle,,,598,32,Sollt ich meinem GOtt,Should I [not ... ] my God,,German,,,,,,"The register adds: ""Nebst den Pfingst-Ges. 172""."
+557,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,458,33,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+558,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,442,33,Ein Christ soll nicht der,A Christian should not be of the opinion,,German,certain,,,,Ein Christ soll nicht der Meynung seyn,Named as Frankfurt am Main hymnal (1748) names it so.
+559,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,462,33,"Auf, auf, o Mensch! es ist","Arise, arise, O man, it is [...]",,German,,,,,,
+560,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,312,33,HErr JEsu Christ! du,"Lord Jesus Christ, thou highest good",,German,certain,"Herr Jesu Christ, du höchstes Gut",,,,
+561,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,334,33,Ich bin betrübt und weiß,I am troubled and know,,German,,,,,,
+562,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,340,33,Ach! was soll ich Sünder,"Ah! what shall I, a sinner, [do]","Ach, was soll ich Sünder machen",German,certain,,,,,
+563,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,314,33,Wo soll ich fliehen hin,Where shall I flee,,German,certain,,CL21 9,"Oh, Whither Shall I Flee",,
+564,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,317,33,Ach! wo soll ich Kranker,"Ah! where shall I, sick one, [go]",,German,,,,,,
+565,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,539,33,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,
+566,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,466,33,Weg mein Herz mit den,"Away, my heart, with the [thoughts]",,German,certain,,TL 273,Let Not Such a Thought E'er Pain Thee,,
+567,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,223,33,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+568,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,438,33,Du sagst: ich bin ein Christ,"You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
+569,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,232,33,Erbarm dich mein,"Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,
+570,Am 11. Sonntag nach Trinitatis,Trinity 11,Gospel,,,304,33,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+571,Am 11. Sonntag nach Trinitatis,Trinity 11,Epistle,,,432,33,"Ach bleib bey uns, HErr","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+572,Am 11. Sonntag nach Trinitatis,Trinity 11,Epistle,,,202,33,Meine Seele will ihr Leben,My soul will [give] its life,,German,,,,,,
+573,Am 11. Sonntag nach Trinitatis,Trinity 11,Epistle,,,565,33,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+574,Am 11. Sonntag nach Trinitatis,Trinity 11,Epistle,,,453,33,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+575,Am 11. Sonntag nach Trinitatis,Trinity 11,Epistle,,,921,33,JEsus meine Zuversicht,"Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+576,Am 11. Sonntag nach Trinitatis,Trinity 11,Epistle,,,116,33,Welt! sieh hier dein,"World, see here your life",,German,certain,,,,"Welt, sieh hier dein Leben",Named as Nürnberg hymnal (1778) spells it.
+577,Am 12. Sonntag nach Trinitatis,Trinity 12,Gospel,,,455,33,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+578,Am 12. Sonntag nach Trinitatis,Trinity 12,Gospel,,,703,33,"Was GOtt thut, das ist","What God does, that is [well done]",,German,certain,,LSB 760,What God Ordains Is Always Good,,
+579,Am 12. Sonntag nach Trinitatis,Trinity 12,Gospel,,,605,33,GOtt du meines Herzens,"God, you [portion] of my heart",GOtt du meines Hertzens Theil,German,certain,,,,,
+580,Am 12. Sonntag nach Trinitatis,Trinity 12,Gospel,,,610,33,Höchster Formierer der,Most high Creator of,,German,,,,,,
+581,Am 12. Sonntag nach Trinitatis,Trinity 12,Gospel,,,598,33,Sollt ich meinem GOtt,Should I [not ... ] my God,,German,,,,,,
+582,Am 12. Sonntag nach Trinitatis,Trinity 12,Gospel,,,616,33,Sey Lob und Ehr dem,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+583,Am 12. Sonntag nach Trinitatis,Trinity 12,Gospel,,,422,33,Nun laßt uns GOtt dem,Now let us [thank] God the Lord,,German,certain,,CL21 23,To God the Lord Be Praises,,
+584,Am 12. Sonntag nach Trinitatis,Trinity 12,Epistle,,,455,33,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+585,Am 12. Sonntag nach Trinitatis,Trinity 12,Epistle,,,458,34,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+586,Am 12. Sonntag nach Trinitatis,Trinity 12,Epistle,,,497,34,Der wahren Christen höchste,True Christians' highest [art],,German,,,,,,
+587,Am 12. Sonntag nach Trinitatis,Trinity 12,Epistle,,,486,34,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+588,Am 12. Sonntag nach Trinitatis,Trinity 12,Epistle,,,787,34,Wir ruffen frommer Gott,"We call [on you], good God",,German,,,,,,
+589,Am 12. Sonntag nach Trinitatis,Trinity 12,Epistle,,,426,34,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+590,Am 12. Sonntag nach Trinitatis,Trinity 12,Epistle,,,453,34,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+591,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,458,34,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+592,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,462,34,"Auf, auf, o Mensch! es ist","Arise, arise, O man, it is [...]",,German,,,,,,
+593,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,569,34,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+594,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,506,34,"Hör an, o Mensch! jung","Hear, O man, young or old",,German,certain,,,,"Hör an, o Mensch, jung oder alt",Named as Nürnberg hymnal (1778) spells it.
+595,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,304,34,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+596,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,464,34,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+597,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,2,34,GOtt sey Dank durch alle,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+598,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,535,34,Meines Lebens beste,The best joy of my life,,German,certain,,WELS12 478,My Surpassing Joy Is Heaven,,
+599,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,508,34,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+600,Am 13. Sonntag nach Trinitatis,Trinity 13,Gospel,,,596,34,JEsu! meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+601,Am 13. Sonntag nach Trinitatis,Trinity 13,Epistle,,,455,34,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,"The register refers this list to the 12th Sunday after Trinity (""Wie an dem 12. Sonntag""); this song is on that list."
+602,Am 13. Sonntag nach Trinitatis,Trinity 13,Epistle,,,458,34,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,"The register refers this list to the 12th Sunday after Trinity (""Wie an dem 12. Sonntag""); this song is on that list."
+603,Am 13. Sonntag nach Trinitatis,Trinity 13,Epistle,,,497,34,Der wahren Christen höchste,True Christians' highest [art],,German,,,,,,"The register refers this list to the 12th Sunday after Trinity (""Wie an dem 12. Sonntag""); this song is on that list."
+604,Am 13. Sonntag nach Trinitatis,Trinity 13,Epistle,,,486,34,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,"The register refers this list to the 12th Sunday after Trinity (""Wie an dem 12. Sonntag""); this song is on that list."
+605,Am 13. Sonntag nach Trinitatis,Trinity 13,Epistle,,,787,34,Wir ruffen frommer Gott,"We call [on you], good God",,German,,,,,,"The register refers this list to the 12th Sunday after Trinity (""Wie an dem 12. Sonntag""); this song is on that list."
+606,Am 13. Sonntag nach Trinitatis,Trinity 13,Epistle,,,426,34,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,"The register refers this list to the 12th Sunday after Trinity (""Wie an dem 12. Sonntag""); this song is on that list."
+607,Am 13. Sonntag nach Trinitatis,Trinity 13,Epistle,,,453,34,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,"The register refers this list to the 12th Sunday after Trinity (""Wie an dem 12. Sonntag""); this song is on that list."
+608,Am 14. Sonntag nach Trinitatis,Trinity 14,Gospel,,,455,34,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,"The register adds: ""Lob- und Dank-Ges. 598""."
+609,Am 14. Sonntag nach Trinitatis,Trinity 14,Gospel,,,665,34,Hilf! Helffer hilf in Angst,"Help, Helper, help in [anguish and need]",,German,certain,,ELHB 523,"Help, Helper, Help in Fear and Need",,"The register adds: ""Lob- und Dank-Ges. 598""."
+610,Am 14. Sonntag nach Trinitatis,Trinity 14,Gospel,,,232,34,Erbarm dich mein,"Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,"The register adds: ""Lob- und Dank-Ges. 598""."
+611,Am 14. Sonntag nach Trinitatis,Trinity 14,Gospel,,,470,34,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,"The register adds: ""Lob- und Dank-Ges. 598""."
+612,Am 14. Sonntag nach Trinitatis,Trinity 14,Gospel,,,304,34,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,"The register adds: ""Lob- und Dank-Ges. 598""."
+613,Am 14. Sonntag nach Trinitatis,Trinity 14,Epistle,,,464,34,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+614,Am 14. Sonntag nach Trinitatis,Trinity 14,Epistle,,,486,34,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+615,Am 14. Sonntag nach Trinitatis,Trinity 14,Epistle,,,491,34,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+616,Am 14. Sonntag nach Trinitatis,Trinity 14,Epistle,,,488,35,Herzallerliebster GOtt,Dearest God of all,,German,certain,,WELS12 423,Herzallerliebster Gott,,
+617,Am 14. Sonntag nach Trinitatis,Trinity 14,Epistle,,,281,35,Dis sind die Heil. zehen,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
+618,Am 14. Sonntag nach Trinitatis,Trinity 14,Epistle,,,545,35,"Ach HErr und GOtt, du","Ah Lord and God, you [highest good]",,German,certain,,,,"Ach HErr und GOtt, du höchstes Gut",Named as the Lauban hymnal (1795) names it so.
+619,Am 14. Sonntag nach Trinitatis,Trinity 14,Epistle,,,493,35,Gib mir ein frommes Herz,Give me a devout heart,,German,,,,,,
+620,Am 14. Sonntag nach Trinitatis,Trinity 14,Epistle,,,539,35,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,
+621,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,638,35,Warum betrübst du dich,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
+622,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,641,35,Ach was betrübst du dich,"Ah, why are you troubled",,German,,,,,,
+623,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,708,35,GOtt sorgt für dich,God cares for you,,German,,,,,,
+624,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,625,35,"Du bist ein Mensch, das","Thou art a man, that [thou knowest well]",,German,certain,,,,"Du bist ein Mensch, das weist du wohl",Named as Dresden hymnal (1726) names it so.
+625,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,663,35,Sorge Vatter! sorge du,"Care, Father, care you",,German,certain,,AH 597,"Father God, Provide for Me",,
+626,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,691,35,Ich trau auf GOtt,I trust in God,,German,,,,,,
+627,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,645,35,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+628,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,636,35,Wer nur den lieben GOtt,Whoever [lets] only the dear God [rule],,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+629,Am 15. Sonntag nach Trinitatis,Trinity 15,Gospel,,,524,35,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+630,Am 15. Sonntag nach Trinitatis,Trinity 15,Epistle,,,445,35,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+631,Am 15. Sonntag nach Trinitatis,Trinity 15,Epistle,,,488,35,Herzallerliebster GOtt,Dearest God of all,,German,certain,,WELS12 423,Herzallerliebster Gott,,
+632,Am 15. Sonntag nach Trinitatis,Trinity 15,Epistle,,,491,35,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+633,Am 15. Sonntag nach Trinitatis,Trinity 15,Epistle,,,508,35,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+634,Am 15. Sonntag nach Trinitatis,Trinity 15,Epistle,,,493,35,Gib mir ein frommes Herz,Give me a devout heart,,German,,,,,,
+635,Am 15. Sonntag nach Trinitatis,Trinity 15,Epistle,,,550,35,"Schau, lieber GOtt! wie","See, dear God, how my enemies",,German,certain,,,,"Schau, lieber GOtt, wie meine Feind",Named as Frankfurt am Main hymnal (1748) names it so.
+636,Am 15. Sonntag nach Trinitatis,Trinity 15,Epistle,,,269,35,Auf! auf mein Herz und du,"Up, up, my heart, with [joy]","Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",German,certain,,,,,
+637,Am 15. Sonntag nach Trinitatis,Trinity 15,Epistle,,,506,35,"Hör an, o Mensch! jung","Hear, O man, young or old",,German,certain,,,,"Hör an, o Mensch, jung oder alt",Named as Nürnberg hymnal (1778) spells it.
+638,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,807,35,Was ist doch unser,What then is our [life],,German,,,,,,
+639,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,814,35,Ich hab mein Sach GOtt,I have committed my cause to God,,German,certain,Ich hab mein Sach Gott heimgestellt,,,,
+640,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,910,35,Komm Sterblicher,"Come, mortal",,German,,,,,,
+641,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,921,35,JEsus meine Zuversicht,"Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+642,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,919,36,"Ich weiß, daß mein",I know that my Redeemer lives,,German,certain,"Ich weiß, dass mein Erlöser lebt",,,,
+643,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,651,36,"O süsses Wort, das JEsus",O sweet word that Jesus,,German,,,,,,
+644,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,701,36,"Solls seyn, so seys","If it must be, so be it",,German,,,,,,
+645,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,846,36,"Wer weiß, wie nahe mir",Who knows how near [my end is] to me,,German,certain,,TLH 598,Who Knows When Death May Overtake Me,,
+646,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,667,36,Ach treuer GOtt barmh,"Ah faithful God, merciful [heart]",,German,certain,,,,Ach treuer GOtt! barmhertzigs Hertz,Named as Dresden hymnal (1726) names it so.
+647,Am 16. Sonntag nach Trinitatis,Trinity 16,Gospel,,,874,36,Mit Fried und Freud ich,With peace and joy I depart,,German,certain,Mit Fried und Freud ich fahr dahin,,,,
+648,Am 16. Sonntag nach Trinitatis,Trinity 16,Epistle,,,486,36,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+649,Am 16. Sonntag nach Trinitatis,Trinity 16,Epistle,,,586,36,JEsu! komm doch selbst zu,"Jesus, come thyself to [me]",,German,certain,,TLH 356,"Jesus, Savior, Come to Me",,
+650,Am 16. Sonntag nach Trinitatis,Trinity 16,Epistle,,,579,36,JEsus schwebt mir in,Jesus hovers in my thoughts,,German,certain,,WELS12 466,Jesus Is the One I Ponder,,
+651,Am 16. Sonntag nach Trinitatis,Trinity 16,Epistle,,,304,36,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+652,Am 16. Sonntag nach Trinitatis,Trinity 16,Epistle,,,464,36,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+653,Am 16. Sonntag nach Trinitatis,Trinity 16,Epistle,,,497,36,Der wahren Christen höchste,True Christians' highest [art],,German,,,,,,
+654,Am 16. Sonntag nach Trinitatis,Trinity 16,Epistle,,,290,36,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+655,Am 16. Sonntag nach Trinitatis,Trinity 16,Epistle,,,837,36,Herzlich lieb hab ich dich,"Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
+656,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,246,36,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+657,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,266,36,Heut ist des HErren Ruhe,Today is the Lord's day of rest,,German,certain,,KELG 6,This Is the Day of Holy Rest,,
+658,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,264,36,GOtt Lob der Ruhe-Tag,"Praise God, the day of rest [has come]",,German,,,,,,"The register prints p. 254, the page of ""Nun sieh, wie fein und lieblich""; the book's alphabetical register gives p. 264."
+659,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,269,36,Auf! auf mein Herz und du,"Up, up, my heart, with [joy]","Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",German,certain,,,,,
+660,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,202,36,Meine Seele will ihr Leben,My soul will [give] its life,,German,,,,,,
+661,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,569,36,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+662,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,464,36,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+663,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,844,36,End und Anfang aller,End and beginning of all things,,German,certain,,,,End und Anfang aller Dinge,Named as Nürnberg hymnal (1713) spells it.
+664,Am 17. Sonntag nach Trinitatis,Trinity 17,Gospel,,,720,36,Auf meinen lieben GOtt,In my dear God,,German,certain,Auf meinen lieben Gott,,,,
+665,Am 17. Sonntag nach Trinitatis,Trinity 17,Epistle,,,176,36,Zeuch ein zu meinen Thoren,Enter into my gates,,German,certain,,TLH 228,"Oh, Enter, Lord, Thy Temple",,"The register prints ""meinen"" for ""deinen""."
+666,Am 17. Sonntag nach Trinitatis,Trinity 17,Epistle,,,175,36,Nun bitten wir den Heil,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+667,Am 17. Sonntag nach Trinitatis,Trinity 17,Epistle,,,181,36,O heiliger Geist kehr bey,"O Holy Spirit, enter [in among us]",,German,certain,,LSB 913,"O Holy Spirit, Enter In",,
+668,Am 17. Sonntag nach Trinitatis,Trinity 17,Epistle,,,173,36,"Komm, GOtt Schöpffer","Come, God Creator, Holy Spirit",,German,certain,"Komm, Gott Schöpfer, Heiliger Geist",,,,
+669,Am 17. Sonntag nach Trinitatis,Trinity 17,Epistle,,,480,36,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+670,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,458,37,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+671,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,506,37,"Hör an, o Mensch! jung","Hear, O man, young or old",,German,certain,,,,"Hör an, o Mensch, jung oder alt",Named as Nürnberg hymnal (1778) spells it.
+672,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,281,37,Dis sind die Heil. zehen,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
+673,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,524,37,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+674,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,464,37,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+675,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,242,37,Der HErr sprach in sein'm,The Lord spoke in his,,German,,,,,,
+676,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,498,37,O JEsu Christ! mein,"O Jesus Christ, my [most beautiful light]",,German,certain,,LSB 683,"Jesus, Thy Boundless Love to Me",,
+677,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,565,37,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+678,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,190,37,Allein GOtt in der Höh,To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,
+679,Am 18. Sonntag nach Trinitatis,Trinity 18,Gospel,,,284,37,"Mensch, wilt du leben","Man, wouldst thou live blessedly",,German,certain,"Mensch, willst du leben seliglich",,,,
+680,Am 18. Sonntag nach Trinitatis,Trinity 18,Epistle,,,448,37,"Ach wie nichtig, ach wie","Ah, how vain, ah, how [fleeting]",,German,certain,,,,"Ach, wie flüchtig, ach wie nichtig",Named as Frankfurt am Main hymnal (1748) names it so.
+681,Am 18. Sonntag nach Trinitatis,Trinity 18,Epistle,,,470,37,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+682,Am 18. Sonntag nach Trinitatis,Trinity 18,Epistle,,,497,37,Der wahren Christen höchste,True Christians' highest [art],,German,,,,,,
+683,Am 18. Sonntag nach Trinitatis,Trinity 18,Epistle,,,697,37,Von GOtt will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
+684,Am 18. Sonntag nach Trinitatis,Trinity 18,Epistle,,,618,37,Ach GOtt! wie manches,"Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
+685,Am 18. Sonntag nach Trinitatis,Trinity 18,Epistle,,,681,37,Sey getreu bis an das,Be faithful unto the [end],,German,certain,,KELG 283,Be Thou Faithful to the Ending,,
+686,Am 18. Sonntag nach Trinitatis,Trinity 18,Epistle,,,181,37,O heiliger Geist kehr bey,"O Holy Spirit, enter [in among us]",,German,certain,,LSB 913,"O Holy Spirit, Enter In",,
+687,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,455,37,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+688,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,539,37,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,
+689,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,240,37,Nun lob mein Seel den,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+690,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,304,37,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+691,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,317,37,Ach! wo soll ich Kranker,"Ah! where shall I, sick one, [go]",,German,,,,,,
+692,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,232,37,Erbarm dich mein,"Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,
+693,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,252,37,Aus tiefer Noth schrey,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+694,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,253,37,Aus der Tiefe rufe ich,Out of the depths I cry,,German,,,,,,
+695,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,320,37,JEsu! der du meine Seele,"Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+696,Am 19. Sonntag nach Trinitatis,Trinity 19,Gospel,,,312,38,HErr JEsu Christ! du,"Lord Jesus Christ, thou highest good",,German,certain,"Herr Jesu Christ, du höchstes Gut",,,,
+697,Am 19. Sonntag nach Trinitatis,Trinity 19,Epistle,,,464,38,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+698,Am 19. Sonntag nach Trinitatis,Trinity 19,Epistle,,,344,38,Nun sey einmahl das Ziel,Now let the goal once [be],,German,,,,,,
+699,Am 19. Sonntag nach Trinitatis,Trinity 19,Epistle,,,491,38,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+700,Am 19. Sonntag nach Trinitatis,Trinity 19,Epistle,,,486,38,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+701,Am 19. Sonntag nach Trinitatis,Trinity 19,Epistle,,,480,38,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+702,Am 19. Sonntag nach Trinitatis,Trinity 19,Epistle,,,517,38,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+703,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,565,38,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+704,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,930,38,"Wachet auf, ruft uns die","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,
+705,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,220,38,Ach GOtt vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+706,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,569,38,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+707,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,453,38,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+708,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,596,38,JEsu! meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+709,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,524,38,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+710,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,927,38,GOtt hat das Evangel,God has given the gospel,,German,certain,Gott hat das Evangelium,,,,
+711,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,223,38,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+712,Am 20. Sonntag nach Trinitatis,Trinity 20,Gospel,,,438,38,Du sagst: ich bin ein Christ,"You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
+713,Am 20. Sonntag nach Trinitatis,Trinity 20,Epistle,,,562,38,O GOtt mein Vatter und,"O God, my Father and",,German,,,,,,"The register adds: ""Lob- und Danck-Ges. 598""."
+714,Am 20. Sonntag nach Trinitatis,Trinity 20,Epistle,,,543,38,O GOtt! mein Schöpffer,"O God, my Creator",,German,certain,,WELS12 518,"O Gott, Mein Schöpfer",,"The register adds: ""Lob- und Danck-Ges. 598""."
+715,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,470,38,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+716,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,474,38,Der Glaub besteht nicht in,Faith does not consist in,,German,,,,,,
+717,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,653,38,Sollt es gleich bisweilen,Though it should sometimes [seem],,German,certain,,ELHB 516,Seems It in My Anguish Lone,,
+718,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,623,38,Frisch auf mein Seel,"Take heart, my soul",,German,certain,,,,"Frisch auf, mein Seel, verzage nicht",Named as Meiningen hymnal (1683) names it so.
+719,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,696,38,Was mein GOtt will,"What my God wills, may that be done always",,German,certain,"Was mein Gott will, das gscheh allzeit",,,,
+720,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,616,39,Sey Lob und Ehr dem,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+721,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,690,39,"Wer GOtt vertraut, hat",Whoever trusts God has well [built],,German,certain,,LSB 714,Who Trusts in God a Strong Abode,,
+722,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,556,39,Treuer GOtt! ich muß dir,"Faithful God, I must [lament] to you",,German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,
+723,Am 21. Sonntag nach Trinitatis,Trinity 21,Gospel,,,320,39,JEsu! der du meine Seele,"Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+724,Am 21. Sonntag nach Trinitatis,Trinity 21,Epistle,,,550,39,"Schau, lieber GOtt! wie","See, dear God, how my enemies",,German,certain,,,,"Schau, lieber GOtt, wie meine Feind",Named as Frankfurt am Main hymnal (1748) names it so.
+725,Am 21. Sonntag nach Trinitatis,Trinity 21,Epistle,,,553,39,Rüstet euch ihr Christen,"Arm yourselves, you Christians",,German,certain,,LSB 668,Rise! to Arms! with Prayer Employ You,,
+726,Am 21. Sonntag nach Trinitatis,Trinity 21,Epistle,,,546,39,"Mache dich, mein Geist","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+727,Am 21. Sonntag nach Trinitatis,Trinity 21,Epistle,,,188,39,GOtt der Vatter wohn,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+728,Am 21. Sonntag nach Trinitatis,Trinity 21,Epistle,,,231,39,Ein veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+729,Am 21. Sonntag nach Trinitatis,Trinity 21,Epistle,,,470,39,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+730,Am 21. Sonntag nach Trinitatis,Trinity 21,Epistle,,,290,39,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+731,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,821,39,Gerechter Gott! ich,"Righteous God, I am in [...]","Gerechter GOtt, ich bin in",German,certain,,,,,
+732,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,252,39,Aus tiefer Noth schrey,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+733,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,342,39,"Ich armer Mensch, ich","I, poor man, I [poor sinner]",,German,certain,,KELG 218,A Wretched Man and Wretched Debtor,,
+734,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,304,39,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+735,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,232,39,Erbarm dich mein,"Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,
+736,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,458,39,Es ist das Heyl uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+737,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,491,39,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+738,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,305,39,"Ach GOtt und HErr, wie",Ah God and Lord,,German,certain,Ach Gott und Herr,,,,
+739,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,934,39,"Vor G'richt, HErr JEsu","Before the judgment, Lord Jesus",,German,,,,,,
+740,Am 22. Sonntag nach Trinitatis,Trinity 22,Gospel,,,290,39,Vatter unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+741,Am 22. Sonntag nach Trinitatis,Trinity 22,Epistle,,,486,39,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+742,Am 22. Sonntag nach Trinitatis,Trinity 22,Epistle,,,489,39,"Ich danke dir, mein GOtt","I thank thee, my God","Ich danke dir, mein GOtt, daß du mir hast",German,certain,,,,,"The register prints p. 459; it gives p. 489 for the hymn on its other days, as the book's alphabetical register does."
+743,Am 22. Sonntag nach Trinitatis,Trinity 22,Epistle,,,493,39,Gib mir ein frommes Herz,Give me a devout heart,,German,,,,,,
+744,Am 22. Sonntag nach Trinitatis,Trinity 22,Epistle,,,470,39,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+745,Am 22. Sonntag nach Trinitatis,Trinity 22,Epistle,,,681,39,Sey getreu bis an das,Be faithful unto the [end],,German,certain,,KELG 283,Be Thou Faithful to the Ending,,
+746,Am 22. Sonntag nach Trinitatis,Trinity 22,Epistle,,,464,39,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+747,Am 23. Sonntag nach Trinitatis,Trinity 23,Gospel,,,246,40,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+748,Am 23. Sonntag nach Trinitatis,Trinity 23,Gospel,,,794,40,Es herrschet ja in dieser,There reigns indeed in this t[ime],,German,certain,,,,Es herrschet ja in dieser Z.,Named as Lauban hymnal (1795) spells it.
+749,Am 23. Sonntag nach Trinitatis,Trinity 23,Gospel,,,538,40,"Was gibst du denn, o meine","What then do you give, O my [soul]",,German,certain,,TLH 404,"Soul, What Return Has God, Thy Savior",,
+750,Am 23. Sonntag nach Trinitatis,Trinity 23,Gospel,,,539,40,Mein Gott! das Herz ich,"My God, the heart [I bring to you]",,German,certain,,LPC 44,My God! I Bring My Heart to Thee,,
+751,Am 23. Sonntag nach Trinitatis,Trinity 23,Gospel,,,223,40,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+752,Am 23. Sonntag nach Trinitatis,Trinity 23,Gospel,,,220,40,Ach GOtt vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+753,Am 23. Sonntag nach Trinitatis,Trinity 23,Epistle,,,511,40,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+754,Am 23. Sonntag nach Trinitatis,Trinity 23,Epistle,,,515,40,"Mir nach, spricht Christus","After me, says Christ, our hero",,German,certain,"Mir nach, spricht Christus, unser Held",,,,
+755,Am 23. Sonntag nach Trinitatis,Trinity 23,Epistle,,,532,40,Dein Leben O Welt! mir,"Your life, O world!",,German,certain,,,,"Dein Leben, o Welt!",Named as Altdorf hymnal (1752) spells it.
+756,Am 23. Sonntag nach Trinitatis,Trinity 23,Epistle,,,517,40,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+757,Am 23. Sonntag nach Trinitatis,Trinity 23,Epistle,,,530,40,Ade du süsse Welt,"Farewell, you sweet world",,German,,,,,,
+758,Am 23. Sonntag nach Trinitatis,Trinity 23,Epistle,,,596,40,JEsu! meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+759,Am 23. Sonntag nach Trinitatis,Trinity 23,Epistle,,,867,40,Valet will ich dir geben,Farewell will I bid thee,,German,certain,Valet will ich dir geben,,,,
+760,Am 23. Sonntag nach Trinitatis,Trinity 23,Epistle,,,859,40,Ich bin müde mehr zu leben,I am weary [of living] more,,German,certain,,,,"Ich bin müde, mehr",Named as Dresden hymnal (1726) spells it.
+761,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,697,40,Von GOtt will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
+762,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,658,40,"Wohl mir, JEsus meine","Well for me, Jesus, my [joy]",,German,certain,,,,"Wohl mir, Jesus, meine freude",Named as Gera hymnal (1725) names it so.
+763,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,919,40,"Ich weiß, daß mein",I know that my Redeemer lives,,German,certain,"Ich weiß, dass mein Erlöser lebt",,,,
+764,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,696,40,Was mein GOtt will,"What my God wills, may that be done always",,German,certain,"Was mein Gott will, das gscheh allzeit",,,,
+765,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,846,40,"Wer weiß, wie nahe mir",Who knows how near [my end is] to me,,German,certain,,TLH 598,Who Knows When Death May Overtake Me,,
+766,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,869,40,Alle Menschen müssen,All men must die,,German,certain,,TLH 601,All Men Living Are but Mortal,,
+767,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,829,40,HErr JEsu Christ! wahr,"Lord Jesus Christ, true man and God",,German,certain,"Herr Jesu Christ, wahr Mensch und Gott",,,,
+768,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,885,40,Wenn mein Stündlein,When my hour is at hand,,German,certain,Wenn mein Stündlein vorhanden ist,,,,
+769,Am 24. Sonntag nach Trinitatis,Trinity 24,Gospel,,,803,40,Mitten wir im Leben,In the midst of life we are,,German,certain,Mitten wir im Leben sind,,,,
+770,Am 24. Sonntag nach Trinitatis,Trinity 24,Epistle,,,480,40,O GOtt du frommer,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+771,Am 24. Sonntag nach Trinitatis,Trinity 24,Epistle,,,176,40,Zeuch ein zu meinen Thoren,Enter into my gates,,German,certain,,TLH 228,"Oh, Enter, Lord, Thy Temple",,"The register prints ""meinen"" for ""deinen""."
+772,Am 24. Sonntag nach Trinitatis,Trinity 24,Epistle,,,190,40,Allein GOtt in der Höh,To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,
+773,Am 24. Sonntag nach Trinitatis,Trinity 24,Epistle,,,453,41,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+774,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,736,41,"Nimm von uns, HErr","Take from us, Lord God",,German,certain,"Nimm von uns, Herr Gott",,,,
+775,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,748,41,Du Friedens-Fürst,"You Prince of peace, Lord Jesus Christ!",,German,certain,,,,"Du Friedens-fürst, Herr Jesu Christ!","Named as Wagner hymnal (Leipzig, 1697) spells it."
+776,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,246,41,Wo GOtt der HErr nicht,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+777,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,927,41,GOtt hat das Evangel,God has given the gospel,,German,certain,Gott hat das Evangelium,,,,
+778,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,220,41,Ach GOtt vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+779,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,923,41,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+780,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,694,41,Mag ich Unglück nicht,If I cannot withstand misfortune,,German,certain,Mag ich Unglück nicht widerstahn,,,,
+781,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,314,41,Wo soll ich fliehen hin,Where shall I flee,,German,certain,,CL21 9,"Oh, Whither Shall I Flee",,
+782,Am 25. Sonntag nach Trinitatis,Trinity 25,Gospel,,,576,41,Wer JEsum bey sich hat,Whoever has Jesus with him,,German,certain,,LPC 52,He That Hath Jesus Near,,
+783,Am 25. Sonntag nach Trinitatis,Trinity 25,Epistle,,,885,41,Wenn mein Stündlein,When my hour is at hand,,German,certain,Wenn mein Stündlein vorhanden ist,,,,
+784,Am 25. Sonntag nach Trinitatis,Trinity 25,Epistle,,,923,41,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+785,Am 25. Sonntag nach Trinitatis,Trinity 25,Epistle,,,921,41,JEsus meine Zuversicht,"Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+786,Am 25. Sonntag nach Trinitatis,Trinity 25,Epistle,,,869,41,Alle Menschen müssen,All men must die,,German,certain,,TLH 601,All Men Living Are but Mortal,,
+787,Am 25. Sonntag nach Trinitatis,Trinity 25,Epistle,,,837,41,Herzlich lieb hab ich dich,"Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
+788,Am 25. Sonntag nach Trinitatis,Trinity 25,Epistle,,,814,41,Ich hab mein Sach GOtt,I have committed my cause to God,,German,certain,Ich hab mein Sach Gott heimgestellt,,,,
+789,Am 25. Sonntag nach Trinitatis,Trinity 25,Epistle,,,930,41,"Wachet auf, ruft uns die","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,
+790,Am 26. Sonntag nach Trinitatis,Trinity 26,Gospel,,,923,41,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+791,Am 26. Sonntag nach Trinitatis,Trinity 26,Gospel,,,930,41,"Wachet auf, ruft uns die","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+792,Am 26. Sonntag nach Trinitatis,Trinity 26,Gospel,,,511,41,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+793,Am 26. Sonntag nach Trinitatis,Trinity 26,Gospel,,,959,41,GOtt Lob! ein Schritt,"Praise God, a step toward eternity",,German,certain,,WELS12 580,"Gott Lob, Ein Schritt Zur Ewigkeit",,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+794,Am 26. Sonntag nach Trinitatis,Trinity 26,Gospel,,,466,41,Weg mein Herz mit den,"Away, my heart, with the [thoughts]",,German,certain,,TL 273,Let Not Such a Thought E'er Pain Thee,,"The register adds: ""Himmels- und Höllen-Ges. 935""."
+795,Am 26. Sonntag nach Trinitatis,Trinity 26,Epistle,,,923,41,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,"The register refers this list to this day's Gospel (""Die Lieder über das Ev. nebst""); this song is on that list."
+796,Am 26. Sonntag nach Trinitatis,Trinity 26,Epistle,,,930,41,"Wachet auf, ruft uns die","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,"The register refers this list to this day's Gospel (""Die Lieder über das Ev. nebst""); this song is on that list."
+797,Am 26. Sonntag nach Trinitatis,Trinity 26,Epistle,,,511,41,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,"The register refers this list to this day's Gospel (""Die Lieder über das Ev. nebst""); this song is on that list."
+798,Am 26. Sonntag nach Trinitatis,Trinity 26,Epistle,,,959,41,GOtt Lob! ein Schritt,"Praise God, a step toward eternity",,German,certain,,WELS12 580,"Gott Lob, Ein Schritt Zur Ewigkeit",,"The register refers this list to this day's Gospel (""Die Lieder über das Ev. nebst""); this song is on that list."
+799,Am 26. Sonntag nach Trinitatis,Trinity 26,Epistle,,,466,41,Weg mein Herz mit den,"Away, my heart, with the [thoughts]",,German,certain,,TL 273,Let Not Such a Thought E'er Pain Thee,,"The register refers this list to this day's Gospel (""Die Lieder über das Ev. nebst""); this song is on that list."
+800,Am 26. Sonntag nach Trinitatis,Trinity 26,Epistle,,,621,41,Selig ja selig wer willig,"Blessed, yes blessed, whoever willingly",,German,certain,,,,Selig/ja selig wer willig,"The register refers this list to this day's Gospel (""Die Lieder über das Ev. nebst""); this song is on that list. Named as Gera hymnal (1725) names it so."
+801,Am St. Andreas-Tag,St Andrew (30 Nov),Gospel,,,214,42,HErr JEsu! aller,Lord Jesus! [refuge] of all,,German,certain,,KELG 164,"Lord Jesus, Refuge of Mankind",,
+802,Am St. Andreas-Tag,St Andrew (30 Nov),Gospel,,,511,42,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+803,Am St. Andreas-Tag,St Andrew (30 Nov),Gospel,,,515,42,"Mir nach, spricht Christus","After me, says Christ, our hero",,German,certain,"Mir nach, spricht Christus, unser Held",,,,
+804,Am St. Andreas-Tag,St Andrew (30 Nov),Gospel,,,517,42,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+805,Am St. Andreas-Tag,St Andrew (30 Nov),Gospel,,,787,42,Wir ruffen frommer Gott,"We call [on you], good God",,German,,,,,,
+806,Am St. Andreas-Tag,St Andrew (30 Nov),Gospel,,,426,42,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+807,Am St. Andreas-Tag,St Andrew (30 Nov),Gospel,,,577,42,Meinen JEsum laß ich,My Jesus I will [not] let [go],,German,certain,,TLH 365,"Jesus, I Will Never Leave",,
+808,Am Tage St. Thomä,St Thomas (21 Dec),Gospel,,,320,42,JEsu! der du meine Seele,"Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+809,Am Tage St. Thomä,St Thomas (21 Dec),Gospel,,,573,42,Seelen-Bräutigam,Bridegroom of souls,,German,certain,,ELHal 283,"Bridegroom, Thou Art Mine",,
+810,Am Tage St. Thomä,St Thomas (21 Dec),Gospel,,,556,42,Treuer GOtt! ich muß dir,"Faithful God, I must [lament] to you",,German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,
+811,Am Tag St. Stephani,"Christmas (Second Day, 26 Dec)",Gospel,,,227,42,In dich hab ich gehoffet,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,"The register adds: ""Weyhnachts-Gesänge 13""."
+812,Am Tag St. Stephani,"Christmas (Second Day, 26 Dec)",Gospel,,,618,42,Ach GOtt! wie manches,"Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,"The register adds: ""Weyhnachts-Gesänge 13""."
+813,Am Tag St. Stephani,"Christmas (Second Day, 26 Dec)",Gospel,,,744,42,Ach lieben Christen seyd,"Ah, dear Christians, be comforted",,German,certain,"Ach, lieben Christen, seid getrost",,,,"The register adds: ""Weyhnachts-Gesänge 13""."
+814,Am Tag St. Stephani,"Christmas (Second Day, 26 Dec)",Gospel,,,426,42,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,"The register adds: ""Weyhnachts-Gesänge 13""."
+815,Am Tage St. Johannis,"Christmas (Third Day, 27 Dec)",Gospel,,,577,42,Meinen JEsum laß ich,My Jesus I will [not] let [go],,German,certain,,TLH 365,"Jesus, I Will Never Leave",,
+816,Am Tage St. Johannis,"Christmas (Third Day, 27 Dec)",Gospel,,,503,42,Ich hab ihn dennoch lieb,I love him nevertheless,,German,,,,,,
+817,Am Tage St. Johannis,"Christmas (Third Day, 27 Dec)",Gospel,,,504,42,Ach sagt mir nichts von,"Ah, tell me nothing of gold and treasures",,German,certain,,WELS12 445,"Oh, Tell Me Not of Earthly Treasure",,
+818,Am Tage St. Johannis,"Christmas (Third Day, 27 Dec)",Gospel,,,837,42,Herzlich lieb hab ich dich,"Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
+819,Am Tage St. Johannis,"Christmas (Third Day, 27 Dec)",Gospel,,,269,42,Auf! auf mein Herz und du,"Up, up, my heart, with [joy]","Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",German,certain,,,,,
+820,Am Tage St. Johannis,"Christmas (Third Day, 27 Dec)",Gospel,,,524,42,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+821,Am Tag der Reinigung Mariä,Purification of Mary (2 Feb),Gospel,,,74,43,HErr JEsu! Licht der,"Lord Jesus, light of the [Gentiles]",,German,certain,,TLH 138,Thou Light of Gentile Nations,,
+822,Am Tag der Reinigung Mariä,Purification of Mary (2 Feb),Gospel,,,75,43,Ach! daß ein jeder nahm,"Ah, would that each one took heed",,German,certain,,,,Ach daß ein jeder nehm in acht,Named as Lauban hymnal (1795) names it so.
+823,Am Tag der Reinigung Mariä,Purification of Mary (2 Feb),Gospel,,,874,43,Mit Fried und Freud ich,With peace and joy I depart,,German,certain,Mit Fried und Freud ich fahr dahin,,,,
+824,Am Tag der Reinigung Mariä,Purification of Mary (2 Feb),Gospel,,,596,43,JEsu! meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+825,Am Tag der Reinigung Mariä,Purification of Mary (2 Feb),Gospel,,,54,43,O JEsu süß! wer dein,"O sweet Jesus, whoever [thinks] of you",,German,certain,,KELG 258,"O Jesus Sweet, to Think on Thee",,
+826,Am Tag der Reinigung Mariä,Purification of Mary (2 Feb),Gospel,,,957,43,"Du, o schönes Welt-Geb.",O you beautiful edifice of the world,,German,certain,,,,"Du, o schönes Weltgebäude",Named as Dresden hymnal (1726) names it so.
+827,Am Tage St. Matthiä,St Matthias (24 Feb),Gospel,,,426,43,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+828,Am Tage St. Matthiä,St Matthias (24 Feb),Gospel,,,511,43,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+829,Am Tage St. Matthiä,St Matthias (24 Feb),Gospel,,,515,43,"Mir nach, spricht Christus","After me, says Christ, our hero",,German,certain,"Mir nach, spricht Christus, unser Held",,,,
+830,Am Tage St. Matthiä,St Matthias (24 Feb),Gospel,,,517,43,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+831,Am Tage St. Matthiä,St Matthias (24 Feb),Gospel,,,352,43,Hör liebe Seel! dir rufft,"Hear, dear soul, the Lord calls you",,German,certain,,,,"Hör, liebe Seel, dir ruft der HErr",Named as Nürnberg hymnal (1778) spells it.
+832,Am Tage St. Matthiä,St Matthias (24 Feb),Gospel,,,455,43,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+833,Am Tag der Verkündigung Mariä,Annunciation (25 March),Gospel,,,202,43,Meine Seele will ihr Leben,My soul will [give] its life,,German,,,,,,
+834,Am Tag der Verkündigung Mariä,Annunciation (25 March),Gospel,,,78,43,Heut ist uns der Tag,Today the day has dawned for us,,German,certain,,,,Heut ist uns der Tag erschienen,Named as Nürnberg hymnal (1778) spells it.
+835,Am Tag der Verkündigung Mariä,Annunciation (25 March),Gospel,,,2,43,GOtt sey Dank durch alle,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+836,Am Tag der Verkündigung Mariä,Annunciation (25 March),Gospel,,,464,43,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+837,Am Tag der Verkündigung Mariä,Annunciation (25 March),Gospel,,,453,43,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+838,Am Oster-Montag,Easter Monday,Gospel,,,54,43,O JEsu süß! wer dein,"O sweet Jesus, whoever [thinks] of you",,German,certain,,KELG 258,"O Jesus Sweet, to Think on Thee",,"The register adds: ""Oster-Gesänge 145""."
+839,Am Oster-Montag,Easter Monday,Gospel,,,697,43,Von GOtt will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,"The register adds: ""Oster-Gesänge 145""."
+840,Am Oster-Montag,Easter Monday,Gospel,,,432,43,"Ach bleib bey uns, HErr","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,"The register adds: ""Oster-Gesänge 145""."
+841,Am Oster-Montag,Easter Monday,Gospel,,,434,43,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,"The register adds: ""Oster-Gesänge 145""."
+842,Am Oster-Dienstag,Easter Tuesday,Gospel,,,573,43,Seelen-Bräutigam,Bridegroom of souls,,German,certain,,ELHal 283,"Bridegroom, Thou Art Mine",,"The register adds: ""Oster-Gesänge 145""."
+843,Am Tag Philippi und Jacobi,SS Philip and James (1 May),Gospel,,,565,44,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+844,Am Tag Philippi und Jacobi,SS Philip and James (1 May),Gospel,,,713,44,Warum sollt ich mich dann,Why then should I [grieve],,German,certain,,LSB 756,Why Should Cross and Trial Grieve Me,,
+845,Am Tag Philippi und Jacobi,SS Philip and James (1 May),Gospel,,,535,44,Meines Lebens beste,The best joy of my life,,German,certain,,WELS12 478,My Surpassing Joy Is Heaven,,
+846,Am Tag Philippi und Jacobi,SS Philip and James (1 May),Gospel,,,455,44,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+847,Am Tag Philippi und Jacobi,SS Philip and James (1 May),Gospel,,,524,44,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+848,Am Tag Philippi und Jacobi,SS Philip and James (1 May),Gospel,,,569,44,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+849,Am Pfingst-Montag,Pentecost Monday,Gospel,,,453,44,Nun freut euch lieben,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,"The register adds: ""Pfingst-Montags Ges. 184""."
+850,Am Pfingst-Montag,Pentecost Monday,Gospel,,,465,44,"Liebe, die du mich zum","Love, who [madest] me in the image",,German,certain,,TLH 397,"O Love, Who Madest Me to Wear",,"The register adds: ""Pfingst-Montags Ges. 184""."
+851,Am Pfingst-Montag,Pentecost Monday,Gospel,,,94,44,Ein Lämmlein geht und,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,"The register adds: ""Pfingst-Montags Ges. 184""."
+852,Am Pfingst-Montag,Pentecost Monday,Gospel,,,466,44,Weg mein Herz mit den,"Away, my heart, with the [thoughts]",,German,certain,,TL 273,Let Not Such a Thought E'er Pain Thee,,"The register adds: ""Pfingst-Montags Ges. 184""."
+853,Am Pfingst-Dienstag,Pentecost Tuesday,Gospel,,,226,44,Der HErr ist mein getreu,The Lord is my faithful shepherd,,German,certain,Der Herr ist mein getreuer Hirt,,,,"The register adds: ""Neben den Pfingst-Ges. 173""."
+854,Am Tage Johannis des Täuffers,St John the Baptist (24 June),Gospel,,,198,44,"GOtt, dem kein Ding","God, to whom nothing is impossible",,German,certain,,,,"Gott, dem kein Ding unmüglich ist",Named as Weißenfels hymnal (1750) spells it.
+855,Am Tage Johannis des Täuffers,St John the Baptist (24 June),Gospel,,,200,44,Gelobt sey Israelis GOtt,Praised be the God of Israel,,German,,,,,,
+856,Am Tage Johannis des Täuffers,St John the Baptist (24 June),Gospel,,,7,44,Mit Ernst ihr Menschen,"In earnest, you children of men",,German,certain,,LSB 354,"Arise, O Christian People",,
+857,Am Tage Johannis des Täuffers,St John the Baptist (24 June),Gospel,,,616,44,Sey Lob und Ehr dem,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+858,Am Tage Johannis des Täuffers,St John the Baptist (24 June),Gospel,,,240,44,Nun lob mein Seel den,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+859,Am Tage Johannis des Täuffers,St John the Baptist (24 June),Gospel,,,565,44,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+860,Am Tage Johannis des Täuffers,St John the Baptist (24 June),Gospel,,,703,44,"Was GOtt thut, das ist","What God does, that is [well done]",,German,certain,,LSB 760,What God Ordains Is Always Good,,
+861,Am Tage Johannis des Täuffers,St John the Baptist (24 June),Gospel,,,653,44,Sollt es gleich bisweilen,Though it should sometimes [seem],,German,certain,,ELHB 516,Seems It in My Anguish Lone,,
+862,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,565,44,Wie schön leucht uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+863,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,569,44,JEsu! du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
+864,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,524,44,"Eins ist Noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+865,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,426,45,O HErre GOtt dein,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+866,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,486,45,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+867,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,464,45,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+868,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,231,45,Ein veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+869,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,227,45,In dich hab ich gehoffet,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,
+870,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,455,45,Durch Adams Fall,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+871,Am Tage Petri und Pauli,St Peter and St Paul (29 June),Gospel,,,779,45,"Ihr hohe Berg, ihr lehret","You high mountains, you teach",,German,,,,,,
+872,Am Tage Jacobi,St James (25 July),Gospel,,,214,45,HErr JEsu! aller,Lord Jesus! [refuge] of all,,German,certain,,KELG 164,"Lord Jesus, Refuge of Mankind",,
+873,Am Tage Jacobi,St James (25 July),Gospel,,,511,45,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+874,Am Tage Jacobi,St James (25 July),Gospel,,,292,45,O Vatter unser GOtt,"O Father, our God",,German,certain,,WELS12 322,"O Father, God, So Weak Are We",,
+875,Am Tage Jacobi,St James (25 July),Gospel,,,618,45,Ach GOtt! wie manches,"Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
+876,Am Tage Jacobi,St James (25 July),Gospel,,,694,45,Mag ich Unglück nicht,If I cannot withstand misfortune,,German,certain,Mag ich Unglück nicht widerstahn,,,,
+877,Am Tage Jacobi,St James (25 July),Gospel,,,703,45,"Was GOtt thut, das ist","What God does, that is [well done]",,German,certain,,LSB 760,What God Ordains Is Always Good,,
+878,Am Tage Jacobi,St James (25 July),Gospel,,,515,45,"Mir nach, spricht Christus","After me, says Christ, our hero",,German,certain,"Mir nach, spricht Christus, unser Held",,,,
+879,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,214,45,HErr JEsu! aller,Lord Jesus! [refuge] of all,,German,certain,,KELG 164,"Lord Jesus, Refuge of Mankind",,
+880,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,515,45,"Mir nach, spricht Christus","After me, says Christ, our hero",,German,certain,"Mir nach, spricht Christus, unser Held",,,,
+881,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,202,45,Meine Seele will ihr Leben,My soul will [give] its life,,German,,,,,,
+882,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,621,45,Selig ja selig wer willig,"Blessed, yes blessed, whoever willingly",,German,certain,,,,Selig/ja selig wer willig,Named as Gera hymnal (1725) names it so.
+883,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,726,45,Schweige mein Gemüth,"Be still, my mind",,German,,,,,,
+884,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,486,45,HErr JEsu Gnaden-S,"Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+885,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,491,45,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
+886,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,470,45,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+887,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,445,45,Kommt und laßt uns,Come and let us,"Kommt, und laßt euch JEsum lehren",German,certain,,,,,"Named as the song ""Kommt, und laßt euch JEsum lehren"" (p. 445); the register prints ""Kommt und laßt uns""."
+888,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,681,45,Sey getreu bis an das,Be faithful unto the [end],,German,certain,,KELG 283,Be Thou Faithful to the Ending,,
+889,Am Tag Bartholomäi,St Bartholomew (24 Aug),Gospel,,,700,45,"Ich bin mit dir, mein GOtt","I am [content] with you, my God",,German,,,,,,
+890,Am Tag St. Matthäi,St Matthew (21 Sept),Gospel,,,312,45,HErr JEsu Christ! du,"Lord Jesus Christ, thou highest good",,German,certain,"Herr Jesu Christ, du höchstes Gut",,,,
+891,Am Tag St. Matthäi,St Matthew (21 Sept),Gospel,,,320,45,JEsu! der du meine Seele,"Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+892,Am Tag St. Matthäi,St Matthew (21 Sept),Gospel,,,515,46,"Mir nach, spricht Christus","After me, says Christ, our hero",,German,certain,"Mir nach, spricht Christus, unser Held",,,,
+893,Am Tag St. Matthäi,St Matthew (21 Sept),Gospel,,,511,46,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+894,Am Tag St. Matthäi,St Matthew (21 Sept),Gospel,,,314,46,Wo soll ich fliehen hin,Where shall I flee,,German,certain,,CL21 9,"Oh, Whither Shall I Flee",,
+895,Am Tag St. Matthäi,St Matthew (21 Sept),Gospel,,,517,46,Heiligster JEsu! heilgungs,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
+896,Am Tag Michaelis,St Michael (29 Sept),Gospel,,,489,46,"Ich danke dir, mein GOtt","I thank thee, my God","Ich danke dir, mein GOtt, daß du mir hast",German,certain,,,,,"The register adds: ""Fest-Gesänge 205""; ""Höllen-Gesänge 935""."
+897,Am Tag Michaelis,St Michael (29 Sept),Gospel,,,491,46,"Hilf mir, mein GOtt","Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,"The register adds: ""Fest-Gesänge 205""; ""Höllen-Gesänge 935""."
+898,Am Tag Michaelis,St Michael (29 Sept),Gospel,,,192,46,HErr GOtt dich loben,"Lord God, we praise thee",,German,certain,"Herr Gott, dich loben wir",,,,"The register adds: ""Fest-Gesänge 205""; ""Höllen-Gesänge 935""."
+899,Am Tag Michaelis,St Michael (29 Sept),Gospel,,,231,46,Ein veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,"The register adds: ""Fest-Gesänge 205""; ""Höllen-Gesänge 935""."
+900,Am Tag Michaelis,St Michael (29 Sept),Gospel,,,968,46,"Ist GOtt für mich, so trette","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,"The register adds: ""Fest-Gesänge 205""; ""Höllen-Gesänge 935""."
+901,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,214,46,HErr JEsu! aller,Lord Jesus! [refuge] of all,,German,certain,,KELG 164,"Lord Jesus, Refuge of Mankind",,
+902,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,304,46,"Allein zu dir, HErr JEsu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+903,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,694,46,Mag ich Unglück nicht,If I cannot withstand misfortune,,German,certain,Mag ich Unglück nicht widerstahn,,,,
+904,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,686,46,Meine Seele! laß es gehen,"My soul, let it go",,German,certain,,,,"Meine, seele laß es gehen",Named as Lauban hymnal (1795) names it so.
+905,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,508,46,Wenn einer alle Ding,If one [had] all things,,German,,,,,,
+906,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,618,46,Ach GOtt! wie manches,"Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
+907,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,667,46,Ach treuer GOtt barmh,"Ah faithful God, merciful [heart]",,German,certain,,,,Ach treuer GOtt! barmhertzigs Hertz,Named as Dresden hymnal (1726) names it so.
+908,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,511,46,Kommt her zu mir spricht,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+909,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,470,46,"Ich ruf zu dir, HErr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+910,Am Tag Simonis und Judä,SS Simon and Jude (28 Oct),Gospel,,,621,46,Selig ja selig wer willig,"Blessed, yes blessed, whoever willingly",,German,certain,,,,Selig/ja selig wer willig,Named as Gera hymnal (1725) names it so.
