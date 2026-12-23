@@ -1,0 +1,44 @@
+# The register toolkit
+
+Scripts that turn an 18th-century hymnal's register of songs for the Sundays and feasts into a CSV in
+`hymn_tables/`, named the way the committed lists name their hymns. Rebuilt on 23 December 2026, after the earlier
+toolkit was lost with a cloud container; it writes the same columns as the CSVs made before it.
+
+## Where things live
+
+- The scripts live here. `regpaths.py` finds the repository (two folders up) and the work folder.
+- The **work folder** holds the downloaded scans and the drafts, one subfolder for each book (`br1763/`, `sl1787/`, …).
+  It comes from the environment variable `REGWORK`. Keep it in the session's scratchpad: downloads are untrusted data,
+  so they never sit beside the scripts. Run any script that reads them with `python3 -I`.
+
+## The shared tools
+
+| Script | What it does |
+|---|---|
+| `regkit.py` | Naming and writing. `write()` writes a register's CSV from its rows. `suggest()` reports what the committed lists, and the Lutheran Hymn Index, call a first line. `check()` runs `merge_hymnals.check()` on a CSV not yet in its `LISTS`. Set `EXCLUDE` to the list being written, so that it is never its own evidence. |
+| `deskew_lib.py` | Reads a two-column MDZ hOCR page: finds the skew, splits the columns at the gutter, and groups the words into lines. With `numcol`, a register's right-aligned page numbers place the gutter. |
+| `mdz_save.py` | Saves MDZ hOCR pages: `mdz_save.py bsbID outdir first-last ...`. |
+| `strip.py`, `strip_pages.py` | Crop printed lines from a register's page images, to read a page number on the image. |
+
+## The naming order
+
+`LEX_FORCE` (a lexicon title) > `IDX` (an index row: its id, or a hymnal number such as `LSB 354`) > `SAME` (another
+list's title for the same hymn, with the reason, "… names it so") > `ORIG` (the full first line) > the lexicon through
+`resolve.resolve()` (a fuzzy match only at 0.9 or better) > the line itself. Every row needs a literal English gloss.
+The lexicon gives one for its hymns; the others take one from `suggest()` or from the register's gloss file.
+
+## One register, step by step
+
+1. `parse_<book>.py`: one draft line for each printed line or entry (`draft.txt` in the work folder).
+2. `fix_<book>.py`: the decisions, by draft line. These cover headings, the parts of the book a day names, lines the
+   OCR merged or misread, page misreads (corrected silently), and the register's misprints (`FIX`, with a note).
+3. Check every page against the book's own register of songs. Where they disagree, check the body (the song's first
+   line on the page) and the register's image.
+4. `write_<book>.py`: names each first line (`regkit.suggest`, plus the register's own decisions) and writes the CSV.
+
+## Registers made with it
+
+| Book | Scripts | State |
+|---|---|---|
+| Brieg 1763 (MDZ bsb11288554) | `parse_br1763.py`, `br_heads.py`, `fix_br1763.py`, `br_name.py`, `write_br1763.py`, `br1763_gloss.py` | written (`Brieg_1763_Register.csv`) |
+| Silesia 1787 (MDZ bsb10590338) | `parse_sl1787.py`, `fix_sl1787.py`, `sl_alpha.py`, `sl_check.py`, `sl_check2.py`, `sl_body.py`, `sl_resolve.py` | rows and pages done; naming to do |
