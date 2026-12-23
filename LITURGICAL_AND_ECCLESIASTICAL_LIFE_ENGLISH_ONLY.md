@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 21,374 prescriptions from 132 witnesses, in two layers that must be kept apart.
+The database holds 22,084 prescriptions from 135 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,7 +1717,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 20,547 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 21,257 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1797,6 +1797,13 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     songs to be sung before and after the sermon on each Sunday and feast, two or three a day;
   - the register of the Altdorf hymnal of 1752, of the songs for each Sunday and three apostles' days,
     two or three a day, much of it the Nürnberg hymnal's;
+  - the registers of the Weißenfels hymnal of 1750, of the songs on the Gospels of the Sundays and feasts
+    and for the apostles' days, three to five a day, with the Baptism of Christ, which Weißenfels kept at
+    the early service of the Sunday after New Year;
+  - the second register of the Greiz hymnal of 1766, of the songs that agree with the Gospels of the
+    Sundays and feasts, one to six a day;
+  - the register of the Gera hymnal of 1725, of the songs that suit the Gospels and Epistles of the
+    Sundays and feasts, one to four a day, with the apostles' days and the dedication of the church;
   - Selnecker's own account of the scheme he kept;
   - four lists that Jason Thompson transcribes in his dissertation (*A Handbook for
     Reconstructing 16th Century Lutheran Masses*, Indiana University, 2013): Antwerp 1567,

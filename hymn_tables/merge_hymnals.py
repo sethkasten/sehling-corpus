@@ -479,6 +479,43 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   parts of the book (the Advent, Christmas, Passion, Easter and Pentecost songs, the Apostles' songs ...), which have no
   row. Read and named as the Nürnberg list is. An old German witness, loaded after Appendix 8.A was frozen, which does
   not count it (LATER in appendix_8a.py).
+- The Weißenfels hymnal of 1750, "Weißenfelsisches Gesang-Buch" (Weißenfels: Richter, 1750, with a preface by Ernst
+  Gottfried Brehme; Staats- und Stadtbibliothek Augsburg, MDZ bsb11288531; "PDF p." of these rows is the scan's
+  canvas): its "Register derer Lieder über die Sonn- und Festtagsevangelia" and "Register der Gesänge auf die
+  Aposteltage" (canvases 791-812). For each Sunday and feast from Advent to the 27th Sunday after Trinity, the three
+  days of Christmas, Easter and Pentecost, the Marian feasts, St John the Baptist and St Michael, ten apostles' days and
+  the Reformation feast, it names parts of the book ("Vom Gebet 705"), which are in the note of the day's rows, and
+  then, "Insonderh.", three to five songs, by first line and the book's column ("col." of these rows: the book is
+  numbered by columns, two to a page). It adds the songs for the feast of the Baptism of Christ, which Weißenfels kept
+  at the early service of the Sunday after New Year, and for the early service of Palm Sunday, on the Lord's Supper
+  (rows of those days, noted). The one line that names two songs which begin alike by two columns (Trinity 3) gives a
+  row for each; three misprinted columns are corrected from the book's alphabetical register (noted). Read from the
+  scan's OCR, its words put back into the printed lines, and checked on the page images; named as the Dresden hymnal's
+  songs are. An old German witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in
+  appendix_8a.py).
+- The Greiz hymnal of 1766, "Geistreiches Greizisches vermehrtes Gesang-Buch" (Greiz: Sieghart, 1766; Staats- und
+  Stadtbibliothek Augsburg, MDZ bsb11288561; "PDF p." of these rows is the scan's canvas): its "Das II. Register derer
+  Lieder, so mit denen Sonn- und Festtags-Evangelien überein stimmen" (canvases 954-959, in two columns), one to six
+  songs for each Sunday and feast from Advent to the 25th Sunday after Trinity, with the Marian feasts, St John the
+  Baptist and St Michael, by first line and the book's page. A part of the book ("Vom Creuz und Leiden 476") is in the
+  note of the day's rows; a day with only such references (New Year, Pentecost, the 26th and 27th after Trinity) has no
+  row. Palm Sunday's list refers to those of Advent 1 and Quinquagesima ("Die Lieder am 1. S. des Adv. und am Sonnt.
+  Quinqua."), whose songs are its rows, once each (noted); one misprinted page is corrected (noted). Read from the
+  scan's OCR split into its columns, and checked on the page images; the first lines the register leaves unclear were
+  read in the book itself. Named as the Dresden hymnal's songs are. An old German witness, loaded after Appendix 8.A
+  was frozen, which does not count it (LATER in appendix_8a.py).
+- The Gera hymnal of 1725, "Geist-reiches neu-vermehrtes Gerauisches Gesang-Buch" (Gera: Winter, 1725; compiled by
+  Johann Avenarius; Bayerische Staatsbibliothek, MDZ bsb10589565, whose catalogue reads "Berauisches"; "PDF p." of these
+  rows is the scan's canvas): its "Register derer Lieder, welche sich auf die Sonn- und Fest-Tags-Evangelia und Episteln
+  schicken" (canvases 748-752, in two columns), one to four songs for each Sunday and feast from Advent to the 24th
+  Sunday after Trinity, the three days of Christmas, the Marian feasts, St Michael, ten apostles' days and the
+  dedication of the church ("Kirchweyh"), by first line and the book's page. The register sets parts of the book among
+  the songs ("Die Advents-Lieder 79"); they are in the note of the day's rows, and a day with only such references (New
+  Year, Maundy Thursday, St John the Baptist; the 25th to 27th after Trinity, for which the songs of death, the
+  resurrection, the judgment, heaven and hell "können ... gesungen werden") has no row. The lists for Easter and
+  Pentecost are for their holy days ("Auf die heiligen Oster-Feyer-Tage", noted); two misprinted pages are corrected
+  from the book's alphabetical register (noted). Read on the page images; named as the Dresden hymnal's songs are. An
+  old German witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -694,6 +731,14 @@ LISTS = [
      'its instruction on the songs to be sung before and after the sermon on each Sunday and feast',
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),      # these come too with Ulm's list
     ('Altdorf hymnal (1752)', 'Altdorf_1752_Register.csv', 'its register of the Sundays and feasts', set()),
+    ('Weißenfels hymnal (1750)', 'Weissenfels_1750_Register.csv',
+     'its registers of the songs on the Gospels of the Sundays and feasts, and for the apostles\' days',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),
+    ('Greiz hymnal (1766)', 'Greiz_1766_Register.csv',
+     'its second register, of the songs that agree with the Gospels of the Sundays and feasts', set()),
+    ('Gera hymnal (1725)', 'Gera_1725_Register.csv',
+     'its register of the songs that suit the Gospels and Epistles of the Sundays and feasts',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -763,6 +808,9 @@ KINGO = 'Kingo, Den forordnede Kirke-Psalme-Bog (1699)'
 DRESDEN_1726 = 'Dresden hymnal (1726)'
 NUERNBERG = 'Nürnberg hymnal (1713)'
 ALTDORF = 'Altdorf hymnal (1752)'
+WEISSENFELS = 'Weißenfels hymnal (1750)'
+GREIZ = 'Greiz hymnal (1766)'
+GERA = 'Gera hymnal (1725)'
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
@@ -795,6 +843,8 @@ def source(witness, via, e):
         where = f'no. {e["number"]}, '
     elif e.get('folio'):                     # a book numbered by leaves (Riga's)
         where = f'fol. {e["folio"]}, '
+    elif e.get('column'):                    # a book numbered by columns (Weißenfels's)
+        where = f'col. {e["column"]}, '
     elif e['page']:
         where = f'p. {e["page"]}, '          # Guldberg's register gives pages
     else:

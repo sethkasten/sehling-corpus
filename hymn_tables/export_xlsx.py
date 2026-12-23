@@ -554,6 +554,24 @@ def main():
          'book); 145 rows on 54 days, one witness; by first line and the book\'s page, with a literal English gloss; '
          'named as the Dresden hymnal\'s songs are. An old German witness, loaded after Appendix 8.A was frozen, which '
          'it does not count.', BODY),
+        ('Weißenfels hymnal (1750): "Weißenfelsisches Gesang-Buch" (Weißenfels: Richter, 1750), its registers of the '
+         'songs on the Gospels of the Sundays and feasts and for the apostles\' days: three to five songs for each day, '
+         'after the parts of the book it names, with the feast of the Baptism of Christ (kept at the early service of the '
+         'Sunday after New Year) and the early service of Palm Sunday, on the Lord\'s Supper; 340 rows on 85 days, one '
+         'witness; by first line and the book\'s column, with a literal English gloss; named as the Dresden hymnal\'s '
+         'songs are. An old German witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Greiz hymnal (1766): "Geistreiches Greizisches vermehrtes Gesang-Buch" (Greiz: Sieghart, 1766), its second '
+         'register, "derer Lieder, so mit denen Sonn- und Festtags-Evangelien überein stimmen": one to six songs for each '
+         'Sunday and feast (a day that only refers to parts of the book has none; Palm Sunday takes the songs of Advent 1 '
+         'and Quinquagesima, to which it refers); 214 rows on 64 days, one witness; by first line and the book\'s page, '
+         'with a literal English gloss; named as the Dresden hymnal\'s songs are. An old German witness, loaded after '
+         'Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Gera hymnal (1725): "Geist-reiches neu-vermehrtes Gerauisches Gesang-Buch" (Gera: Winter, 1725; Johann '
+         'Avenarius), its register of the songs "welche sich auf die Sonn- und Fest-Tags-Evangelia und Episteln '
+         'schicken": one to four songs for each Sunday and feast, with the apostles\' days and the church dedication (a '
+         'day that only refers to parts of the book has none); 156 rows on 75 days, one witness; by first line and the '
+         'book\'s page, with a literal English gloss; named as the Dresden hymnal\'s songs are. An old German witness, '
+         'loaded after Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
