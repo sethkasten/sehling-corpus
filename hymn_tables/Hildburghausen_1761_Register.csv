@@ -16,7 +16,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 15,Am 1. Sonnt. des Advents,Advent 1,Gospel,345,,,18,"Wer ist wol, wie du",Who is like you,,German,,,,,,"The register adds: ""Advents Lieder n. 1. sq""."
 16,Am 1. Sonnt. des Advents,Advent 1,Gospel,254,,,18,Wie schön leucht't uns der,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,"The register adds: ""Advents Lieder n. 1. sq""."
 17,Am 1. Sonnt. des Advents,Advent 1,Gospel,913,,,18,"Wir danken dir, HErr JEsu Christ, daß du vom Himmel","We thank you, Lord Jesus Christ, that you from heaven",,German,,,,,,"The register prints ""Wir danken dir, HErr""; the words after are those of hymn no. 913 in the book's alphabetical register. The register adds: ""Advents Lieder n. 1. sq""."
-18,Am 1. Sonnt. des Advents,Advent 1,Epistle,910,,,18,Auf auf die rechte,"Up, up, the right time is here",,German,certain,,,,"Auf, auf, die rechte Zeit ist hier",Named as Schweinfurt 1717 Register spells it.
+18,Am 1. Sonnt. des Advents,Advent 1,Epistle,910,,,18,Auf auf die rechte,"Up, up, the right time is here",,German,certain,,,,"Auf, auf, die rechte Zeit ist hier",Named as Schweinfurt hymnal (1717) spells it.
 19,Am 1. Sonnt. des Advents,Advent 1,Epistle,742,,,18,"Christ, der du bist der helle","Christ, thou art the bright day",,German,certain,"Christe, du bist der helle Tag",,,,
 20,Am 1. Sonnt. des Advents,Advent 1,Epistle,712,,,18,"Christe, wahres Seelen","Christ, true [light] of souls",,German,certain,,LPC 11,"Christ, the Soul's Eternal Light",,
 21,Am 1. Sonnt. des Advents,Advent 1,Epistle,319,,,18,Durch Adams Fall ist,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
@@ -160,7 +160,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 159,Am 3. Weihnachts-Tage,"Christmas (Third Day, 27 Dec)",Epistle,226,,,20,Seelen Bräutigam,Bridegroom of souls,,German,certain,,ELHal 283,"Bridegroom, Thou Art Mine",,
 160,Am 3. Weihnachts-Tage,"Christmas (Third Day, 27 Dec)",Epistle,255,,,20,Wir Menschen sind zu dem,"We men are, [O God,] for that [which is spiritual unfit]",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,
 161,Am Sonntag nach Weihn.,Sunday after Christmas,Gospel,471,,,20,"Ach Gott, wie manches","Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
-162,Am Sonntag nach Weihn.,Sunday after Christmas,Gospel,21,,,20,Das Jesulein soll doch mein,The little Jesus shall be my comfort,,German,certain,,,,Das JEsulein soll doch mein Trost,Named as Schweinfurt 1717 Register spells it.
+162,Am Sonntag nach Weihn.,Sunday after Christmas,Gospel,21,,,20,Das Jesulein soll doch mein,The little Jesus shall be my comfort,,German,certain,,,,Das JEsulein soll doch mein Trost,Named as Schweinfurt hymnal (1717) spells it.
 163,Am Sonntag nach Weihn.,Sunday after Christmas,Gospel,569,,,20,Der schmale Weg führt,The narrow way leads,,German,,,,,,
 164,Am Sonntag nach Weihn.,Sunday after Christmas,Gospel,240,,,20,Es woll uns Gott genädig,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
 165,Am Sonntag nach Weihn.,Sunday after Christmas,Gospel,911,,,20,JEsu du mein liebstes,"Jesus, you my dearest [life]",,German,certain,,WELS12 436,"Jesus, Dearest Life from Heaven",,
@@ -274,13 +274,13 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 273,Am 1. Sonnt. nach Epiph.,Epiphany 1,Epistle,463,,,21,Nun nim mein Herz,Now take my heart,,German,,,,,,
 274,Am 1. Sonnt. nach Epiph.,Epiphany 1,Epistle,464,,,21,"O JEsu, du bist mein","O Jesus, you are mine",,German,,,,,,
 275,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,294,,,21,Alles ist an GOttes Segen,All depends on God's blessing,,German,certain,,LSB 732,All Depends on Our Possessing,,"The register prints no. 249; the hymn is no. 294, as the book's alphabetical register gives it and as the register gives it on its other days."
-276,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,643,,,21,"Auf Seele, JEsus Gottes","Up, soul! Jesus, God's [Son]",,German,certain,,,,Auf Seele! JEsus GOt.,Named as Noerdlingen 1746 Register spells it.
+276,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,643,,,21,"Auf Seele, JEsus Gottes","Up, soul! Jesus, God's [Son]",,German,certain,,,,Auf Seele! JEsus GOt.,Named as Nördlingen hymnal (1746) spells it.
 277,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,295,,,21,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
 278,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,235,,,21,Der Herr ist mein getreuer,The Lord is my faithful shepherd,,German,certain,Der Herr ist mein getreuer Hirt,,,,
 279,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,301,,,22,"HErr, mein Licht, mein","Lord, my light, my",,German,,,,,,
 280,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,476,,,22,"JEsu, gib mir deine Fülle","Jesus, give me your fullness",,German,,,,,,
 281,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,405,,,22,Meine Armuth macht,My poverty makes [me cry],,German,,,,,,
-282,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,305,,,22,Meine Hoffnung stehet,My hope stands firm,,German,certain,,,,Meine Hoffnung stehet feste,Named as Frankfurt 1748 Register names it so.
+282,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,305,,,22,Meine Hoffnung stehet,My hope stands firm,,German,certain,,,,Meine Hoffnung stehet feste,Named as Frankfurt am Main hymnal (1748) names it so.
 283,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,862,,,22,"Wachet auf, ruft uns die","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,
 284,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,312,,,22,Wer nur den lieben Gott,Whoever [lets] only the dear God [rule],,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
 285,Am 2. Sonnt. nach Epiph.,Epiphany 2,Gospel,314,,,22,Wo Gott zum Haus,If God does not give his favour to the house,,German,certain,Wo Gott zum Haus nicht gibt sein Gunst,,,,
@@ -510,7 +510,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 509,Am Sonnt. Lätare,Lent 4 (Laetare),Gospel,299,,,24,"GOtt lebet noch, Seele","God lives still; soul, why [do you despair]",,German,certain,,ELHB 513,God Liveth Still,,
 510,Am Sonnt. Lätare,Lent 4 (Laetare),Gospel,475,,,24,Heiligster Jesu,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
 511,Am Sonnt. Lätare,Lent 4 (Laetare),Gospel,304,,,24,In allen meinen Thaten,In all my deeds,,German,certain,,KELG 329,"In All My Plans, Thou Highest",,
-512,Am Sonnt. Lätare,Lent 4 (Laetare),Gospel,305,,,24,Meine Hoffnung stehet,My hope stands firm,,German,certain,,,,Meine Hoffnung stehet feste,Named as Frankfurt 1748 Register names it so.
+512,Am Sonnt. Lätare,Lent 4 (Laetare),Gospel,305,,,24,Meine Hoffnung stehet,My hope stands firm,,German,certain,,,,Meine Hoffnung stehet feste,Named as Frankfurt am Main hymnal (1748) names it so.
 513,Am Sonnt. Lätare,Lent 4 (Laetare),Gospel,599,,,24,"Nicht so traurig, nicht so","Not so sad, not so [much]",,German,certain,,WELS12 525,"Nicht So Traurig, Nicht So Sehr",,
 514,Am Sonnt. Lätare,Lent 4 (Laetare),Gospel,607,,,24,Von Gott will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
 515,Am Sonnt. Lätare,Lent 4 (Laetare),Gospel,310,,,24,Warum betrübst du dich,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
@@ -596,7 +596,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 595,Am Char-Freytage,Good Friday,,921,,,25,Nun giebt mein Jesus,Now my Jesus bids good [night],,German,certain,,,,Nun giebt mein Jesus gute Nacht,Named as Gera hymnal (1725) names it so.
 596,Am Char-Freytage,Good Friday,,102,,,25,O du Liebe meiner Liebe,O thou love of my love,,German,certain,,WELS12 149,"Oh, Thou Love Wherewith I'm Lovèd",,
 597,Am Char-Freytage,Good Friday,,225,,,25,"O JEsu Christ, mein schönstes Licht","O Jesus Christ, my fairest light",,German,certain,,LSB 683,"Jesus, Thy Boundless Love to Me",,"The register prints ""O JEsu Christ, mein""; the words after are those of hymn no. 225 in the book's alphabetical register, which tell it from another hymn that begins alike."
-598,Am Char-Freytage,Good Friday,,109,,,25,"Welt, sieh hier dein","World, see here your life",,German,certain,,,,"Welt, sieh hier dein Leben",Named as Noerdlingen 1746 Register names it so.
+598,Am Char-Freytage,Good Friday,,109,,,25,"Welt, sieh hier dein","World, see here your life",,German,certain,,,,"Welt, sieh hier dein Leben",Named as Nördlingen hymnal (1746) names it so.
 599,Am Char-Freytage,Good Friday,,831,,,25,Wenn mein Stündlein,When my hour is at hand,,German,certain,Wenn mein Stündlein vorhanden ist,,,,
 600,Am heiligen Oster-Tage,Easter,Gospel,432,,,25,JEsus ist das schönste Licht,Jesus is the fairest light,,German,,,,,,"The register prints no. 342 (the number of ""Mein Vater, zeuge mich""); the hymn is no. 432, as the book's alphabetical register gives it and as the register gives it on its other days. The register adds: ""Die Fest Lieder 120. sq""."
 601,Am heiligen Oster-Tage,Easter,Gospel,653,,,25,Lebt doch unser HErr GOtt noch,Our Lord God lives yet,,German,,,,,,"The register adds: ""Die Fest Lieder 120. sq""."
@@ -723,7 +723,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 722,Auf Christi Himmelfahrt,Ascension,Gospel,681,,,26,"Herr Gott, dich loben wir","Lord God, we praise thee",,German,certain,"Herr Gott, dich loben wir",,,,"The register adds: ""Fest Lieder 147. sq""."
 723,Auf Christi Himmelfahrt,Ascension,Gospel,129,,,26,Heut triumphiret,Today God's Son triumphs,,German,certain,Heut triumphieret Gottes Sohn,,,,"The register adds: ""Fest Lieder 147. sq""."
 724,Auf Christi Himmelfahrt,Ascension,Gospel,224,,,26,"Nun freut euch, lieben","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,"The register adds: ""Fest Lieder 147. sq""."
-725,Auf Christi Himmelfahrt,Ascension,Gospel,556,,,26,"Seele, was ist schöners","Soul, what is lovely",,German,certain,,,,Seele/was ist schön,"The register adds: ""Fest Lieder 147. sq"". Named as Nuernberg 1778 Register names it so."
+725,Auf Christi Himmelfahrt,Ascension,Gospel,556,,,26,"Seele, was ist schöners","Soul, what is lovely",,German,certain,,,,Seele/was ist schön,"The register adds: ""Fest Lieder 147. sq"". Named as Nürnberg hymnal (1778) names it so."
 726,Auf Christi Himmelfahrt,Ascension,Gospel,534,,,27,Was frag ich nach der,What do I care for the world,,German,certain,Was frag ich nach der Welt,,,,"The register adds: ""Fest Lieder 147. sq""."
 727,Auf Christi Himmelfahrt,Ascension,Epistle,422,,,27,"Ach Liebster, zeuch mich","Ah Dearest, draw me",,German,,,,,,"The register refers this list to this day's Gospel (""Wie beym Evangelio""); this song is on that list."
 728,Auf Christi Himmelfahrt,Ascension,Epistle,423,,,27,"Auf, auf mein Herz, und du","Up, up, my heart, with [joy]","Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",German,certain,,,,,"The register refers this list to this day's Gospel (""Wie beym Evangelio""); this song is on that list."
@@ -731,7 +731,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 730,Auf Christi Himmelfahrt,Ascension,Epistle,681,,,27,"Herr Gott, dich loben wir","Lord God, we praise thee",,German,certain,"Herr Gott, dich loben wir",,,,"The register refers this list to this day's Gospel (""Wie beym Evangelio""); this song is on that list."
 731,Auf Christi Himmelfahrt,Ascension,Epistle,129,,,27,Heut triumphiret,Today God's Son triumphs,,German,certain,Heut triumphieret Gottes Sohn,,,,"The register refers this list to this day's Gospel (""Wie beym Evangelio""); this song is on that list."
 732,Auf Christi Himmelfahrt,Ascension,Epistle,224,,,27,"Nun freut euch, lieben","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,"The register refers this list to this day's Gospel (""Wie beym Evangelio""); this song is on that list."
-733,Auf Christi Himmelfahrt,Ascension,Epistle,556,,,27,"Seele, was ist schöners","Soul, what is lovely",,German,certain,,,,Seele/was ist schön,"The register refers this list to this day's Gospel (""Wie beym Evangelio""); this song is on that list. Named as Nuernberg 1778 Register names it so."
+733,Auf Christi Himmelfahrt,Ascension,Epistle,556,,,27,"Seele, was ist schöners","Soul, what is lovely",,German,certain,,,,Seele/was ist schön,"The register refers this list to this day's Gospel (""Wie beym Evangelio""); this song is on that list. Named as Nürnberg hymnal (1778) names it so."
 734,Auf Christi Himmelfahrt,Ascension,Epistle,534,,,27,Was frag ich nach der,What do I care for the world,,German,certain,Was frag ich nach der Welt,,,,"The register refers this list to this day's Gospel (""Wie beym Evangelio""); this song is on that list."
 735,Am Sonnt. Exaudi,Sunday after Ascension (Exaudi),Gospel,471,,,27,"Ach Gott, wie manches","Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
 736,Am Sonnt. Exaudi,Sunday after Ascension (Exaudi),Gospel,238,,,27,Ein' veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
@@ -820,7 +820,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 819,Am 1. Sonnt. nach Trinit.,Trinity 1,Gospel,537,,,27,Weltlich Ehr und zeitlich,Worldly honour and temporal goods,,German,certain,Weltlich Ehr und zeitlich Gut,,,,
 820,Am 1. Sonnt. nach Trinit.,Trinity 1,Gospel,312,,,27,Wer nur den lieben Gott,Whoever [lets] only the dear God [rule],,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
 821,Am 1. Sonnt. nach Trinit.,Trinity 1,Epistle,353,,,27,"Allein zu dir, Herr Jesu","In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
-822,Am 1. Sonnt. nach Trinit.,Trinity 1,Epistle,21,,,27,Das Jesulein soll doch mein,The little Jesus shall be my comfort,,German,certain,,,,Das JEsulein soll doch mein Trost,Named as Schweinfurt 1717 Register spells it.
+822,Am 1. Sonnt. nach Trinit.,Trinity 1,Epistle,21,,,27,Das Jesulein soll doch mein,The little Jesus shall be my comfort,,German,certain,,,,Das JEsulein soll doch mein Trost,Named as Schweinfurt hymnal (1717) spells it.
 823,Am 1. Sonnt. nach Trinit.,Trinity 1,Epistle,441,,,27,Die Seele ist dazu geboren,The soul is born for this,,German,,,,,,
 824,Am 1. Sonnt. nach Trinit.,Trinity 1,Epistle,517,,,27,"Ich ruf zu dir, Herr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
 825,Am 1. Sonnt. nach Trinit.,Trinity 1,Epistle,651,,,28,"Ist GOtt für mich, so trete","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
@@ -833,7 +833,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 832,Am 1. Sonnt. nach Trinit.,Trinity 1,Epistle,227,,,28,Solt ich meinem Gott,Should I [not ... ] my God,,German,,,,,,
 833,Am 2. Sonnt. nach Trinit.,Trinity 2,Gospel,421,,,28,"Ach, komm du süsser","Ah, come, you sweet",,German,,,,,,
 834,Am 2. Sonnt. nach Trinit.,Trinity 2,Gospel,208,,,28,Also hat Gott die Welt,So [has] God [loved] the world,"Also hat Gott die Welt geliebt, das merke, wer es höret",German,certain,,,,,
-835,Am 2. Sonnt. nach Trinit.,Trinity 2,Gospel,643,,,28,"Auf Seele, JEsus Gottes","Up, soul! Jesus, God's [Son]",,German,certain,,,,Auf Seele! JEsus GOt.,Named as Noerdlingen 1746 Register spells it.
+835,Am 2. Sonnt. nach Trinit.,Trinity 2,Gospel,643,,,28,"Auf Seele, JEsus Gottes","Up, soul! Jesus, God's [Son]",,German,certain,,,,Auf Seele! JEsus GOt.,Named as Nördlingen hymnal (1746) spells it.
 836,Am 2. Sonnt. nach Trinit.,Trinity 2,Gospel,235,,,28,Der Herr ist mein getreuer,The Lord is my faithful shepherd,,German,certain,Der Herr ist mein getreuer Hirt,,,,
 837,Am 2. Sonnt. nach Trinit.,Trinity 2,Gospel,549,,,28,"Eins ist noth, ach Herr","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
 838,Am 2. Sonnt. nach Trinit.,Trinity 2,Gospel,215,,,28,Jehovah ist mein Hirt,Jehovah is my shepherd,,German,,,,,,
@@ -877,7 +877,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 876,Am 3. Sonnt. nach Trinit.,Trinity 3,Epistle,470,,,28,"Zeuch mich, zeuch mich mit","Draw me, draw me with [the arms]","Zeuch mich, zeuch mich mit den Armen",German,certain,,,,,
 877,Am 4. Sonnt. nach Trinit.,Trinity 4,Gospel,236,,,28,Dis sind die heil. zehn Gebot,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
 878,Am 4. Sonnt. nach Trinit.,Trinity 4,Gospel,474,,,28,"Folget mir, ruft uns","Follow me, calls to us the [Life]","Folget mir, ruft uns das Leben",German,certain,,,,,
-879,Am 4. Sonnt. nach Trinit.,Trinity 4,Gospel,242,,,28,"Herr, deine Rechte und","Lord, your statutes",,German,certain,,,,HErr/deine rechte,Named as Noerdlingen 1746 Register names it so.
+879,Am 4. Sonnt. nach Trinit.,Trinity 4,Gospel,242,,,28,"Herr, deine Rechte und","Lord, your statutes",,German,certain,,,,HErr/deine rechte,Named as Nördlingen hymnal (1746) names it so.
 880,Am 4. Sonnt. nach Trinit.,Trinity 4,Gospel,510,,,28,"Herr Jesu, Gnaden S","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
 881,Am 4. Sonnt. nach Trinit.,Trinity 4,Gospel,517,,,28,"Ich ruf zu dir, Herr","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
 882,Am 4. Sonnt. nach Trinit.,Trinity 4,Gospel,518,,,28,"Jesu, allerliebster Bruder","Jesus, dearest brother",,German,certain,,WELS12 479,"Jesu, Allerliebster Bruder",,
@@ -942,7 +942,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 941,Am 7. Sonnt. nach Trinit.,Trinity 7,Gospel,304,,,29,In allen meinen Thaten,In all my deeds,,German,certain,,KELG 329,"In All My Plans, Thou Highest",,
 942,Am 7. Sonnt. nach Trinit.,Trinity 7,Gospel,691,,,29,"Lobe, lobe, meine Seele, den","Praise, praise, my soul, the",,German,,,,,,
 943,Am 7. Sonnt. nach Trinit.,Trinity 7,Gospel,766,,,29,"Lobet den Herren, denn er ist sehr freundlich","Praise the Lord, for [he is very kind]",,German,certain,,KELG 343,"Praise Ye Jehovah, for He Is All-Gracious",,"The register prints ""Lobet den Herren, denn""; the words after are those of hymn no. 766 in the book's alphabetical register."
-944,Am 7. Sonnt. nach Trinit.,Trinity 7,Gospel,305,,,29,Meine Hoffnung stehet,My hope stands firm,,German,certain,,,,Meine Hoffnung stehet feste,Named as Frankfurt 1748 Register names it so.
+944,Am 7. Sonnt. nach Trinit.,Trinity 7,Gospel,305,,,29,Meine Hoffnung stehet,My hope stands firm,,German,certain,,,,Meine Hoffnung stehet feste,Named as Frankfurt am Main hymnal (1748) names it so.
 945,Am 7. Sonnt. nach Trinit.,Trinity 7,Gospel,698,,,29,"Nun lob, mein Seel, den","Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
 946,Am 7. Sonnt. nach Trinit.,Trinity 7,Gospel,703,,,29,Sey Lob und Ehr dem,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
 947,Am 7. Sonnt. nach Trinit.,Trinity 7,Gospel,227,,,29,Solt ich meinem Gott,Should I [not ... ] my God,,German,,,,,,
@@ -991,7 +991,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 990,Am 9. Sonnt. nach Trinit.,Trinity 9,Gospel,352,,,29,Ach was soll ich Sünder,"Ah! what shall I, a sinner, [do]","Ach, was soll ich Sünder machen",German,certain,,,,,
 991,Am 9. Sonnt. nach Trinit.,Trinity 9,Gospel,838,,,29,"Bedenke, Mensch, das Ende","Consider, man, the end",,German,certain,,KELG 398,"The End, O Mortal, Ponder",,
 992,Am 9. Sonnt. nach Trinit.,Trinity 9,Gospel,319,,,29,Durch Adams Fall ist,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
-993,Am 9. Sonnt. nach Trinit.,Trinity 9,Gospel,361,,,29,"Erwach, o Mensch","Awake, O man, awake at last",,German,certain,,,,"Erwach, o Mensch, erwach einmal",Named as Nuernberg 1778 Register spells it.
+993,Am 9. Sonnt. nach Trinit.,Trinity 9,Gospel,361,,,29,"Erwach, o Mensch","Awake, O man, awake at last",,German,certain,,,,"Erwach, o Mensch, erwach einmal",Named as Nürnberg hymnal (1778) spells it.
 994,Am 9. Sonnt. nach Trinit.,Trinity 9,Gospel,843,,,29,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
 995,Am 9. Sonnt. nach Trinit.,Trinity 9,Gospel,239,,,29,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
 996,Am 9. Sonnt. nach Trinit.,Trinity 9,Gospel,793,,,29,Herzlich lieb hab ich dich,"Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
@@ -1022,7 +1022,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1021,Am 10. Sonnt. nach Trinit.,Trinity 10,Gospel,871,,,30,"Gib Fried, o frommer","Give peace, O good [and faithful God]",,German,certain,,KELG 388,"Grant Peace, O God of Faithfulness",,
 1022,Am 10. Sonnt. nach Trinit.,Trinity 10,Gospel,218,,,30,Ist Ephraim nicht meine,Is not Ephraim my [crown],,German,,,,,,
 1023,Am 10. Sonnt. nach Trinit.,Trinity 10,Gospel,875,,,30,"Nim von uns, Herr du","Take from us, Lord, thou faithful God",,German,certain,"Nimm von uns, Herr, du treuer Gott",,,,
-1024,Am 10. Sonnt. nach Trinit.,Trinity 10,Gospel,877,,,30,O grosser GOtt von Macht,O great God of might,,German,certain,,,,O großer Gott von Macht,Named as Frankfurt 1748 Register names it so.
+1024,Am 10. Sonnt. nach Trinit.,Trinity 10,Gospel,877,,,30,O grosser GOtt von Macht,O great God of might,,German,certain,,,,O großer Gott von Macht,Named as Frankfurt am Main hymnal (1748) names it so.
 1025,Am 10. Sonnt. nach Trinit.,Trinity 10,Gospel,878,,,30,Treuer Wächter Israel,Faithful watchman of Israel,,German,certain,,LPC 96,Thou Who Keepest Israel,,
 1026,Am 10. Sonnt. nach Trinit.,Trinity 10,Gospel,881,,,30,Wenn wir in höchsten,When we are in the greatest distress,,German,certain,Wenn wir in höchsten Nöten sein,,,,
 1027,Am 10. Sonnt. nach Trinit.,Trinity 10,Epistle,160,,,30,Du Geist des Herrn,You Spirit of the Lord,,German,,,,,,
@@ -1056,7 +1056,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1055,Am 11. Sonnt. nach Trinit.,Trinity 11,Epistle,250,,,30,"O Herre GOtt, dein","O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
 1056,Am 12. Sonnt. nach Trinit.,Trinity 12,Gospel,317,,,30,Ach was sind wir ohne,"Ah, what are we without Jesus",,German,certain,,KELG 264,"Oh, What Are We Without Jesus?",,
 1057,Am 12. Sonnt. nach Trinit.,Trinity 12,Gospel,675,,,30,Der Herr hat alles wohl,The Lord has [made] all things well,,German,certain,,WELS12 72,The Lord Our God Does All Things Well,,
-1058,Am 12. Sonnt. nach Trinit.,Trinity 12,Gospel,333,,,30,"Dich, Herr Jesu Christ","Thee, Lord Jesus Christ, my [shepherd]",,German,certain,,,,"Dich, Herr Jesu Christ, mein",Named as Nuernberg 1778 Register names it so.
+1058,Am 12. Sonnt. nach Trinit.,Trinity 12,Gospel,333,,,30,"Dich, Herr Jesu Christ","Thee, Lord Jesus Christ, my [shepherd]",,German,certain,,,,"Dich, Herr Jesu Christ, mein",Named as Nürnberg hymnal (1778) names it so.
 1059,Am 12. Sonnt. nach Trinit.,Trinity 12,Gospel,319,,,30,Durch Adams Fall ist,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
 1060,Am 12. Sonnt. nach Trinit.,Trinity 12,Gospel,298,,,30,GOtt kans nicht böse,God cannot [mean it] ill,,German,,,,,,
 1061,Am 12. Sonnt. nach Trinit.,Trinity 12,Gospel,334,,,30,"Grosser Mittler, der zur","Great Mediator, who at [the right hand]",,German,certain,,WELS12 211,"Mighty Mediator, Sitting",,
@@ -1093,7 +1093,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1092,Am 13. Sonnt. nach Trinit.,Trinity 13,Gospel,228,,,30,Vergiß mein nicht,Forget me not,,German,,,,,,
 1093,Am 13. Sonnt. nach Trinit.,Trinity 13,Epistle,317,,,30,Ach was sind wir ohne,"Ah, what are we without Jesus",,German,certain,,KELG 264,"Oh, What Are We Without Jesus?",,"The register refers this list to the Gospel and Epistle of the 12th Sunday after Trinity (""Die Lieder des Evang. und Epist. am 12. Sonntag nach Trinit.""); this song is on that list."
 1094,Am 13. Sonnt. nach Trinit.,Trinity 13,Epistle,675,,,30,Der Herr hat alles wohl,The Lord has [made] all things well,,German,certain,,WELS12 72,The Lord Our God Does All Things Well,,"The register refers this list to the Gospel and Epistle of the 12th Sunday after Trinity (""Die Lieder des Evang. und Epist. am 12. Sonntag nach Trinit.""); this song is on that list."
-1095,Am 13. Sonnt. nach Trinit.,Trinity 13,Epistle,333,,,30,"Dich, Herr Jesu Christ","Thee, Lord Jesus Christ, my [shepherd]",,German,certain,,,,"Dich, Herr Jesu Christ, mein","The register refers this list to the Gospel and Epistle of the 12th Sunday after Trinity (""Die Lieder des Evang. und Epist. am 12. Sonntag nach Trinit.""); this song is on that list. Named as Nuernberg 1778 Register names it so."
+1095,Am 13. Sonnt. nach Trinit.,Trinity 13,Epistle,333,,,30,"Dich, Herr Jesu Christ","Thee, Lord Jesus Christ, my [shepherd]",,German,certain,,,,"Dich, Herr Jesu Christ, mein","The register refers this list to the Gospel and Epistle of the 12th Sunday after Trinity (""Die Lieder des Evang. und Epist. am 12. Sonntag nach Trinit.""); this song is on that list. Named as Nürnberg hymnal (1778) names it so."
 1096,Am 13. Sonnt. nach Trinit.,Trinity 13,Epistle,319,,,30,Durch Adams Fall ist,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,"The register refers this list to the Gospel and Epistle of the 12th Sunday after Trinity (""Die Lieder des Evang. und Epist. am 12. Sonntag nach Trinit.""); this song is on that list."
 1097,Am 13. Sonnt. nach Trinit.,Trinity 13,Epistle,298,,,30,GOtt kans nicht böse,God cannot [mean it] ill,,German,,,,,,"The register refers this list to the Gospel and Epistle of the 12th Sunday after Trinity (""Die Lieder des Evang. und Epist. am 12. Sonntag nach Trinit.""); this song is on that list."
 1098,Am 13. Sonnt. nach Trinit.,Trinity 13,Epistle,334,,,30,"Grosser Mittler, der zur","Great Mediator, who at [the right hand]",,German,certain,,WELS12 211,"Mighty Mediator, Sitting",,"The register refers this list to the Gospel and Epistle of the 12th Sunday after Trinity (""Die Lieder des Evang. und Epist. am 12. Sonntag nach Trinit.""); this song is on that list."
@@ -1145,7 +1145,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1144,Am 15. Sonnt. nach Trinit.,Trinity 15,Gospel,296,,,31,"Du bist ein Mensch, das","Thou art a man, that [thou knowest well]",,German,certain,,,,"Du bist ein Mensch, das weist du wohl",Named as Dresden hymnal (1726) names it so.
 1145,Am 15. Sonnt. nach Trinit.,Trinity 15,Gospel,239,,,31,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
 1146,Am 15. Sonnt. nach Trinit.,Trinity 15,Gospel,455,,,31,Maria hat das beste Theil,Mary has the best part,,German,,,,,,
-1147,Am 15. Sonnt. nach Trinit.,Trinity 15,Gospel,305,,,31,Meine Hoffnung stehet,My hope stands firm,,German,certain,,,,Meine Hoffnung stehet feste,Named as Frankfurt 1748 Register names it so.
+1147,Am 15. Sonnt. nach Trinit.,Trinity 15,Gospel,305,,,31,Meine Hoffnung stehet,My hope stands firm,,German,certain,,,,Meine Hoffnung stehet feste,Named as Frankfurt am Main hymnal (1748) names it so.
 1148,Am 15. Sonnt. nach Trinit.,Trinity 15,Gospel,485,,,31,"O Vater Herz, o Licht","O Father-heart, O light",,German,,,,,,
 1149,Am 15. Sonnt. nach Trinit.,Trinity 15,Gospel,307,,,31,"Seele, dem Vater befiehl","Soul, commit to the Father",,German,,,,,,
 1150,Am 15. Sonnt. nach Trinit.,Trinity 15,Gospel,607,,,31,Von Gott will ich nicht,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
@@ -1210,7 +1210,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1209,Am 18. Sonnt. nach Trinit.,Trinity 18,Gospel,226,,,32,Seelen Bräutigam,Bridegroom of souls,,German,certain,,ELHal 283,"Bridegroom, Thou Art Mine",,
 1210,Am 18. Sonnt. nach Trinit.,Trinity 18,Gospel,345,,,32,"Wer ist wol, wie du",Who is like you,,German,,,,,,
 1211,Am 18. Sonnt. nach Trinit.,Trinity 18,Epistle,471,,,32,"Ach Gott, wie manches","Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
-1212,Am 18. Sonnt. nach Trinit.,Trinity 18,Epistle,209,,,32,Beschränkt ihr Weisen,"Limit, you wise of this world",,German,certain,,,,"Beschränkt, ihr Weisen dieser Welt",Named as Nuernberg 1778 Register spells it.
+1212,Am 18. Sonnt. nach Trinit.,Trinity 18,Epistle,209,,,32,Beschränkt ihr Weisen,"Limit, you wise of this world",,German,certain,,,,"Beschränkt, ihr Weisen dieser Welt",Named as Nürnberg hymnal (1778) spells it.
 1213,Am 18. Sonnt. nach Trinit.,Trinity 18,Epistle,235,,,32,Der Herr ist mein getreuer,The Lord is my faithful shepherd,,German,certain,Der Herr ist mein getreuer Hirt,,,,
 1214,Am 18. Sonnt. nach Trinit.,Trinity 18,Epistle,647,,,32,"Gott ist getreu, der über","God is faithful, who over [...]",,German,,,,,,
 1215,Am 18. Sonnt. nach Trinit.,Trinity 18,Epistle,510,,,32,"Herr Jesu, Gnaden S","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
@@ -1241,7 +1241,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1240,Am 19. Sonnt. nach Trinit.,Trinity 19,Epistle,520,,,32,Jesus selbst mein Licht,"Jesus himself, my light",,German,certain,,TLH 408,"Jesus Christ, My Pride and Glory",,
 1241,Am 19. Sonnt. nach Trinit.,Trinity 19,Epistle,527,,,32,"O GOtt, du frommer","O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
 1242,Am 20. Sonnt. nach Trinit.,Trinity 20,Gospel,232,,,32,Ach Gott vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
-1243,Am 20. Sonnt. nach Trinit.,Trinity 20,Gospel,643,,,32,"Auf Seele, JEsus Gottes","Up, soul! Jesus, God's [Son]",,German,certain,,,,Auf Seele! JEsus GOt.,Named as Noerdlingen 1746 Register spells it.
+1243,Am 20. Sonnt. nach Trinit.,Trinity 20,Gospel,643,,,32,"Auf Seele, JEsus Gottes","Up, soul! Jesus, God's [Son]",,German,certain,,,,Auf Seele! JEsus GOt.,Named as Nördlingen hymnal (1746) spells it.
 1244,Am 20. Sonnt. nach Trinit.,Trinity 20,Gospel,503,,,32,"Du sagst, ich bin ein Christ","You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
 1245,Am 20. Sonnt. nach Trinit.,Trinity 20,Gospel,322,,,32,"Erleucht mich, Herr","Enlighten me, Lord, my [light]",,German,certain,,,,"Erleucht mich, HErr, mein",Named as Greiz hymnal (1766) names it so.
 1246,Am 20. Sonnt. nach Trinit.,Trinity 20,Gospel,239,,,32,Es spricht der Unweisen,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
@@ -1294,7 +1294,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1293,Am 22. Sonnt. nach Trinit.,Trinity 22,Gospel,356,,,32,Aus tiefer Noth schrey,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
 1294,Am 22. Sonnt. nach Trinit.,Trinity 22,Gospel,319,,,32,Durch Adams Fall ist,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
 1295,Am 22. Sonnt. nach Trinit.,Trinity 22,Gospel,360,,,32,"Erbarm dich mein, o","Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,
-1296,Am 22. Sonnt. nach Trinit.,Trinity 22,Gospel,361,,,32,"Erwach, o Mensch","Awake, O man, awake at last",,German,certain,,,,"Erwach, o Mensch, erwach einmal",Named as Nuernberg 1778 Register spells it.
+1296,Am 22. Sonnt. nach Trinit.,Trinity 22,Gospel,361,,,32,"Erwach, o Mensch","Awake, O man, awake at last",,German,certain,,,,"Erwach, o Mensch, erwach einmal",Named as Nürnberg hymnal (1778) spells it.
 1297,Am 22. Sonnt. nach Trinit.,Trinity 22,Gospel,397,,,32,Es ist das Heil uns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
 1298,Am 22. Sonnt. nach Trinit.,Trinity 22,Gospel,475,,,33,Heiligster Jesu,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
 1299,Am 22. Sonnt. nach Trinit.,Trinity 22,Gospel,363,,,33,"Herr, ich habe misgehand","Lord, I have done wrong",,German,certain,,LSB 608,"Lord, to You I Make Confession",,
@@ -1328,10 +1328,10 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1327,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,463,,,33,Nun nim mein Herz,Now take my heart,,German,,,,,,
 1328,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,464,,,33,"O JEsu, du bist mein","O Jesus, you are mine",,German,,,,,,
 1329,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,879,,,33,Wär GOtt nicht mit uns,Were God not with us at this time,,German,certain,Wär Gott nicht mit uns diese Zeit,,,,
-1330,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,468,,,33,Was giebst du denn,"What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Nuernberg 1778 Register spells it.
+1330,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,468,,,33,Was giebst du denn,"What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Nürnberg hymnal (1778) spells it.
 1331,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,256,,,33,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
 1332,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,770,,,33,Ach daß doch mein JEsus,"Ah, if only my Jesus would come",,German,certain,,,,"Ach, daß doch mein Jesus käme",Named as Hermannstadt hymnal (1770) spells it.
-1333,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,562,,,33,Ach wie betrübt sind,"Ah, how troubled are pious souls",,German,certain,,,,Ach wie betrübt sind fromme Seelen,Named as Nuernberg 1778 Register names it so.
+1333,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,562,,,33,Ach wie betrübt sind,"Ah, how troubled are pious souls",,German,certain,,,,Ach wie betrübt sind fromme Seelen,Named as Nürnberg hymnal (1778) names it so.
 1334,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,423,,,33,"Auf, auf mein Herz, und du","Up, up, my heart, with [joy]","Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",German,certain,,,,,
 1335,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,642,,,33,"Auf, hinauf zu deiner","Up, on high to thy joy",,German,certain,,,,"Auf, hinauf zu deiner Freude",Named as Elberfeld 1898 Liedertafel spells it.
 1336,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,320,,,33,Eins Christen Herz sehnt,A Christian's heart longs,,German,,,,,,
@@ -1340,7 +1340,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1339,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,803,,,33,Jesus meine Zuversicht,"Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
 1340,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,521,,,33,"Kommt her zu mir, spricht","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
 1341,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,688,,,33,Lasset uns den Herren preisen und vermehren,Let us praise the Lord and increase,,German,,,,,,"The register prints ""Lasset uns den Herren""; the words after are those of hymn no. 688 in the book's alphabetical register, which tell it from another hymn that begins alike."
-1342,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,556,,,33,"Seele, was ist schöners","Soul, what is lovely",,German,certain,,,,Seele/was ist schön,Named as Nuernberg 1778 Register names it so.
+1342,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,556,,,33,"Seele, was ist schöners","Soul, what is lovely",,German,certain,,,,Seele/was ist schön,Named as Nürnberg hymnal (1778) names it so.
 1343,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,636,,,33,"Was hinket ihr, betrognen","Why limp ye, deluded [souls]",,German,certain,,WELS12 424,"Why Halt Ye Thus, O Hearts Deluded?",,
 1344,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,537,,,33,Weltlich Ehr und zeitlich,Worldly honour and temporal goods,,German,certain,Weltlich Ehr und zeitlich Gut,,,,
 1345,Am 24. Sonnt. nach Trinit.,Trinity 24,Gospel,317,,,33,Ach was sind wir ohne,"Ah, what are we without Jesus",,German,certain,,KELG 264,"Oh, What Are We Without Jesus?",,
@@ -1385,7 +1385,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1384,Am 25. Sonnt. nach Trinit.,Trinity 25,Gospel,843,,,33,Es ist gewißlich an der,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
 1385,Am 25. Sonnt. nach Trinit.,Trinity 25,Gospel,849,,,33,Gott hat das Evangelium,God has given the gospel,,German,certain,Gott hat das Evangelium,,,,
 1386,Am 25. Sonnt. nach Trinit.,Trinity 25,Gospel,875,,,33,"Nim von uns, Herr du","Take from us, Lord, thou faithful God",,German,certain,"Nimm von uns, Herr, du treuer Gott",,,,
-1387,Am 25. Sonnt. nach Trinit.,Trinity 25,Gospel,877,,,33,O grosser GOtt von Macht,O great God of might,,German,certain,,,,O großer Gott von Macht,Named as Frankfurt 1748 Register names it so.
+1387,Am 25. Sonnt. nach Trinit.,Trinity 25,Gospel,877,,,33,O grosser GOtt von Macht,O great God of might,,German,certain,,,,O großer Gott von Macht,Named as Frankfurt am Main hymnal (1748) names it so.
 1388,Am 25. Sonnt. nach Trinit.,Trinity 25,Gospel,630,,,33,"Ringe recht, wenn",Strive rightly when,,German,certain,,TLHy 255,Strive Aright When God Doth Call Thee,,
 1389,Am 25. Sonnt. nach Trinit.,Trinity 25,Gospel,496,,,33,Vater unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
 1390,Am 25. Sonnt. nach Trinit.,Trinity 25,Gospel,612,,,33,Zion klagt mit Angst und,Zion laments with anguish and [pain],,German,certain,,TLH 268,Zion Mourns in Fear and Anguish,,
@@ -1500,7 +1500,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1499,Am Tage Pauli Bekehrung,Conversion of St Paul (25 Jan),Gospel,534,,,34,Was frag ich nach der,What do I care for the world,,German,certain,Was frag ich nach der Welt,,,,
 1500,Am Tage Pauli Bekehrung,Conversion of St Paul (25 Jan),Gospel,613,,,34,Zuletzt gehts wohl dem,In the end it goes well with him,,German,,,,,,
 1501,Am Tage Mariä Reinigung,Purification of Mary (2 Feb),Gospel,424,,,34,"Christe, mein Leben, mein","Christ, my life, my",,German,,,,,,"The register adds: ""Die Fest-Lieder 67. sq""."
-1502,Am Tage Mariä Reinigung,Purification of Mary (2 Feb),Gospel,21,,,35,Das Jesulein soll doch mein,The little Jesus shall be my comfort,,German,certain,,,,Das JEsulein soll doch mein Trost,"The register adds: ""Die Fest-Lieder 67. sq"". Named as Schweinfurt 1717 Register spells it."
+1502,Am Tage Mariä Reinigung,Purification of Mary (2 Feb),Gospel,21,,,35,Das Jesulein soll doch mein,The little Jesus shall be my comfort,,German,certain,,,,Das JEsulein soll doch mein Trost,"The register adds: ""Die Fest-Lieder 67. sq"". Named as Schweinfurt hymnal (1717) spells it."
 1503,Am Tage Mariä Reinigung,Purification of Mary (2 Feb),Gospel,548,,,35,"Du, o schönes Welt-Gebäude",O you beautiful edifice of the world,,German,certain,,,,"Du, o schönes Weltgebäude","The register adds: ""Die Fest-Lieder 67. sq"". Named as Dresden hymnal (1726) names it so."
 1504,Am Tage Mariä Reinigung,Purification of Mary (2 Feb),Gospel,425,,,35,Du unbegreiflich höchstes,You incomprehensible highest,,German,,,,,,"The register adds: ""Die Fest-Lieder 67. sq""."
 1505,Am Tage Mariä Reinigung,Purification of Mary (2 Feb),Gospel,196,,,35,Gott sey gelobt mit,God be praised with [joy],,German,,,,,,"The register adds: ""Die Fest-Lieder 67. sq""."
@@ -1661,5 +1661,5 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1660,Am Reformations-Fest,Reformation (31 Oct),,931,,,36,Wo Gott der Herr nicht bey,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,"The register adds: ""Die Lied. vom Worte Gottes 231. sq""."
 1661,Am Ernde-Fest,Harvest Festival,,683,,,36,Ich singe dir mit Herz,I sing to you with heart [and mouth],,German,certain,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",,
 1662,Am Ernde-Fest,Harvest Festival,,767,,,36,Nun lasst uns GOtt dem HErren,Now let us [thank] God the Lord,,German,certain,,CL21 23,To God the Lord Be Praises,,
-1663,Am Ernde-Fest,Harvest Festival,,896,,,36,"Sieh, es ist GOttes","See, it is God's blessing",,German,certain,,,,"Sieh, es ist GOttes Segen",Named as Frankfurt 1748 Register spells it.
+1663,Am Ernde-Fest,Harvest Festival,,896,,,36,"Sieh, es ist GOttes","See, it is God's blessing",,German,certain,,,,"Sieh, es ist GOttes Segen",Named as Frankfurt am Main hymnal (1748) spells it.
 1664,Am Ernde-Fest,Harvest Festival,,897,,,36,Was ist ein Mensch,What is a man,,German,,,,,,
