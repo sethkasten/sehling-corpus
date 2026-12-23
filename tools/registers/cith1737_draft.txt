@@ -443,7 +443,7 @@ D Auterý welikonočnj.
 G Luk. 24, 36-47.
 1 Ž. 32. 36. 89. 105. 130
 2 M. o pokánj 582. 578; žiwau wjru 643. 861; odpuštěnj hřjchů 581; o pokog Božj 1124
-# first letter unclear (L or T): check song 235 in the hymnal
+# first letter checked against the hymnal (p. 208): a decorated L
 S Leto chwjle této | 235
 S Mé duše choti | 406
 S Welebmež Pána | 923
@@ -986,7 +986,7 @@ G Matth. 22, 1-14.
 1 Ž. 18. 22. 36. 45. 95. 99. 106
 2 M. o Božj milost 915. 919; proti potupowánj lásky Božj 1610; proti bezbožnosti 720. 1210. 1240; proti pokrytstwj 690. 534; o wjru w P. Gežjše 627. 687. sqq.
 S Má duše gest Pána | 1088
-# first word unclear: check song 414
+# first word checked against the hymnal (p. 358): Znegmež
 S Znegmež o Křestiané | 414
 S Buďiž nám Bůh milost | 1136
 S Gežu žiwote přemilý | 721
@@ -1110,8 +1110,8 @@ G Matth. 4, 18-22.
 1 Ž. 19. 68
 2 M. O srdce nowé 668; o následowánj P. Krysta 863; o zapřenj samého sebe 881; o požehnánj w zpráwách powol. 901. 915
 S W mocy, w maudrosti dobrého | 361
-# last digit unclear (3 or 8)
-S Negwyššj Knjže Pastýřů | 115?
+# last digit blotted (3 or 8): the hymnal's song 1153 (p. 1027) begins so
+S Negwyššj Knjže Pastýřů | 1153
 S Páne Bože ach slowo | 423
 S Za mnau Křestiané se spěšte | 872
 S Gežu můg ženichu gak | 778
@@ -1233,7 +1233,7 @@ T P. A chwály za dobrodinj Božj 896. sqq.
 D Na den S. Lukáše.
 1 Ž. 19
 2 M. O trpěliwost 729
-# a first line or a heading? check song 360
+# a first line: the hymnal's song 360 (p. 306) begins so
 S Swaté Apoštoly | 360
 X A giné pjsně swátečnj
 D Na den Šimona a Judy.
@@ -1265,3 +1265,24 @@ N O diwných saudjch Božjch | 1003
 N o blahoslawenstwj pobožných | 1056
 N o skončenj swěta | 1353
 # here part I ends; part II (by the Catechism) follows
+#
+# B number | first line | page: the first lines of the songs the register names only by number (N rows), read from the
+# hymnal's own text (spelling as printed; the page is the hymnal's). Songs 107, 147, 395, 635 and 1353 are not listed:
+# the register itself gives their first lines in S rows elsewhere.
+B 194 | Gežjš Krystus pokorný Pán | 173
+B 195 | Pán Gežjš Kryst milý spasytel | 174
+B 208 | Ay wšickni Křestané milj | 182
+B 211 | O přežalostném pádu Adama a Ewy | 184
+B 213 | Poslauchegte žaloby nebeského Otce | 192
+B 218 | Wěřjme w wšemohaucýho Otce | 196
+B 219 | Bůh náš wšemohaucý, wstal z mrtwých | 197
+B 267 | Ay Pán kraluge, Božskau čest mage | 230
+B 478 | Ay diwná maudrost, dobrota | 405
+B 685 | Saudce wšeho swěta, Bože | 607
+B 689 | Ty, to můg Bože! neglep widjš | 611
+B 747 | Rozwaž mne, Bože můg | 670
+B 767 | Utěšná rozkoš čistých Dušj | 691
+B 1000 | Ubjdný stanku ducha mého | 899
+B 1003 | Swatá newinnosti | 901
+B 1056 | Ay což gsme my w Gežjšowi | 944
+B 1163 | Ach! ach milj Křestané, co gsme dočekali | 1039
