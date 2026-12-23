@@ -1,0 +1,810 @@
+# Cithara Sanctorum (Leipzig 1737), "Register, Was für teutsche Lieder
+# unter folgenden Numern befindlich": song number -> the German (or Latin)
+# song it translates, as the register prints it (often cut short).
+# Source: Francke Foundations, section 1234525, PDF pp. 4-12.
+# Read by eye; "?" marks an uncertain reading.
+@003
+1	Veni sancte Spiritus
+9	GOtt sey danck in aller
+13	Lob sey dem allerhöchsten
+14	Ich dancke dir o GOtt in
+16	Conditor alme siderum
+18	Macht hoch die thür
+21	Mittit ad virginem
+22	Mittitur Archangelus
+23	Nun komm der heiden Heil.
+24	Frolock du tochter Zion
+26	Mit ernst ihr menschenkind.
+30	GOttes Sohn ist kommen
+36	Es ist gewißlich an der zeit
+37	Wachet auf ruft uns
+39	GOtt hat das Evangelium
+40	Venite exultemus
+41	Fons bonitatis
+45	Collaudemus, collaudemus
+46	Lob sey GOtt im himmel
+51	Omnis mundus iucundet
+54	Puer natus in Bethlehem
+57	Wir Christenleut haben
+62	In natali Domini
+64	Ein kindelein so löbelich
+68	Der tag der ist so freudenreich
+69	Lobt GOtt ihr Christen allzugl.
+74	Gelobet seyst du JEsu Christ
+77	Grates nunc omnes redda.
+79	Freuet euch ihr Christen alle
+82	Christum wir sollen
+# printed 87 before 86; 85 is likely meant
+87?	So ist denn nun die
+86	Der tag der ist so freudenreich
+93	In dulci iubilo
+96	Vom himmel kam der
+97	Vom himmel hoch da
+99	Nun ist es Zeit zu singen
+100	Nun last uns gehn und
+102	Das alte jahr vergangen ist
+106	Helft mir GOttes güte preis.
+107	O JEsu süß wer dein geden.
+110	Wer wills wehren
+116	Das neugeborne kindelein
+140	Jesu Salvator optime
+147	Ein Lämmlein geht und
+150	Sey mir tausendmal
+151	Laus tibi Christe
+152	Hertzliebster JEsu was hast
+154	Es ist vollbracht
+155	Die seele Christi heilige
+158	O welt sieh hier dein leben
+160	JEsu deine tiefe wunden
+162	Patris sapientia veri
+163	JEsu meines lebens licht
+164	O haupt voll blut und wund.
+170	Christus der uns selig macht
+172	O mensch bewein mit
+175	Sündiger mensch schau
+177	Amor meus audi me
+184	Du grüner Zweig
+186	Gecreutzigter mein hertze
+187	JEsu leiden pein und tod
+189	Salve mundi Salutare
+199	Da JEsus an dem Creutze
+201	O theures Blut, o rothe
+202	O traurigkeit, o hertzeleyd
+214	Also heilig ist der tag
+215	Vita sanctorum Deus
+220	Erschienen ist der herrlich
+223	Heut triumphiret GOttes
+227	JEsus Christus unser Heil.
+232	Christ lag in todes banden
+233	Christ ist erstanden
+@004
+236	Wohlauf ihr Christen
+237	Victima paschali
+238	O JEsu der du dich
+257	Surgit in hac die
+263	Festum nunc celebrare
+270	Als viertzig tag nach Ostern
+275	Christ fuhr gen himmel
+276	Coelos ascendit hodie
+280	Komm GOtt Schöpfer heil.
+285	GOtt du hast in deinen
+289	Spiritus sancti gratia
+295	Veni sancte spiritus et
+300	Nun bitten wir den heiligen
+302	Komm, o komm du Geist des
+303	Komm himmlischer regen
+304	Komm h. Geist Herre Gott,
+305	Komm heiliger Geist
+312	Brunnquell aller Güter
+314	Der du bist Drey in Einigk.
+315	Te Deum laudamus
+319	Allein GOtt in der höh sey
+321	O Gott du tiefe sonder grund
+322	GOtt ist gegenwärtig
+323	GOtt der Vater wohn uns
+331	Wir gläuben all an einen G.
+338	Dreyeinigkeit der Gottheit
+339a	Die Engel, die im himelsl.
+345	Dicimus grates
+347	HErr GOtt dich loben alle
+348	Es stehn vor GOttes thron
+369	Meine Seele lobe den Herrn
+378	GOtt lebet noch
+379	GOtt sorgt für dich
+380	Wer nur den lieben
+382	Meine Hoffnung stehet
+384	Sollt ich meinem GOtt
+390	Keinen hat GOtt verlassen
+392	Befihl du deine wege
+394	Warum willt du doch für
+395	So führst du doch recht
+399	Jerusalem wenn willst du
+400	JEsus Christus GOttes Lam
+401	Mein Heyland nimmt die
+402	O JEsu meiner seelen leben
+403	Wo ist mein schäflein
+404	HErr Christ der einige Got.
+405	Liebe die du mich zum bilde
+406	Seelen-Bräutigam
+407	O JEsu Christ mein schön.
+409	Der HErr ist mein getreuer
+410	Steh Ephraim, besinne dich
+412	Nun freut euch lieben
+415	Vespera iam venit
+416	Ach GOtt gieb du uns
+419	Ein edler schatz der weish.
+423	O HErre GOtt dein göttl.
+428	Erhalt uns Herr bey deinem
+435	HErr JEsu Christ dich zu
+436	O GOtt du unser Vater
+440	Liebster JEsu wir sind hier
+442	HErr JEsu Christ dich zu
+444	GOtt sey uns gnädig
+446	Lob sey GOtt und ehre,
+448	Nun GOtt lob es ist vollbr.
+456	Mensch willt du leben seligl.
+462	Diß sind die heil. 10. gebot
+466	Also hat GOtt die welt
+467	Kommt her zu mir spricht
+473	Lasset die kindlein kommen
+480	GOtt sey gelobt und geben.
+485	Meinen Jes. laß ich nicht weil
+491	Jesaia dem Propheten
+503	Schmücke dich o liebe seele
+512	Ach was sind wir ohne Jesu
+513	Ach GOtt es hat mich gantz
+514	Ach mein Jesu welch verder.
+516	JEsu krafft der blöden
+520	Erquicke mich du heil
+521	Immanuel deß güte nicht
+522	O JEsu meine Zuversicht
+525	Durch Adams fall ist gantz
+526	O GOttes Sohn Herr Jesu
+@005
+527	Liebster JEsu in den tagen
+529	Hilf GOtt wie gehts doch
+530	JEsum lieben, ihm anhang.
+534	Erleucht mich HErr mein
+536	Kommt und laßt euch
+539	Du sagst ich bin ein Christ
+542	Heu mihi quam territat
+543	Ach weh, ach weh wo soll
+545	HErr straf mich nicht in d.
+546	Ach was soll ich sünder
+547	Ach Heiland was werd ich
+548	Ach GOtt und HErr
+549	Ach GOtt thu dich erbarm.
+556	Ich armer mensch, ich armer
+558	Wie ist es möglich höchstes
+562	JEsu der du meine seele
+566	HErr JEsu Christ du höchst.
+575	O wüster sünder denckst
+578	O Lamm Gottes unschuldig
+581	Liebster Vater ich dein
+586	Kehr um, kehr um du
+588	HErr ich habe mißgehandelt
+591	Was willt du armer
+595	Durch Adams fall und
+610	Der alles füllt, vor dem
+612	Allein zu dir Herr JEsu C.
+614	Siehe ich gefallener
+616	Erravi sicut ovis
+619	Wirf ab von mir
+623	Erbarm dich mein o HErre
+625	Aus tiefer noth schrey ich
+629	Eins ist noth ach HErr diß
+630	Ich bin bey GOtt in gnaden
+633	Zu dir HErr JEsu komme
+634	Ich erde was erkühn
+635	Mein JEsu, dem die Ser.
+636	Rex tremendae maiestatis
+637	Es ist das heil uns komm
+638	Nun freut euch lieben Christ.
+639	Versuchet euch doch selbst
+640	Ach ein wort von grosser
+642	Der falschen Christen
+643	O JEsu Christe GOttes S.
+644	Quit los und frey
+649	Allein auf GOtt setz dein
+651	Erneure mich o ewigs L.
+652	Wohl dem menschen, der
+653	HErr deine rechte und gebot
+654	O GOtt du frommer Gott
+656	Du bist ja Jesu meine freude
+659	Eins Christen hertz sehnt
+662	JEsus selbst mein licht und
+663	HErr JEsu gnadensonne
+664	HErr JEsu ewigs licht
+667	HEr. JEsu C. mein licht und
+668	Mein Vater zeuge mich
+670	Hertzallerliebster GOtt
+673	O daß mein leben auf
+675	O süsser stand
+676	O reines wesen, lautre
+681	Komm liebster, komm in
+682	Gedencke mein Jehovah
+686	O hertz des königs aller
+689	Mein GOtt du weist
+690	Ich dancke dir mein GOtt
+693	Woran fehlts immer
+694	Ich armes menschenkind
+695	Wohl dem der fest
+696	O GOtt der du in liebes
+702	O Vater unser GOtt es
+709	Vater unser im himmelr.
+711	Der HErr ermahnt uns
+715	Dir dir Jehovah will ich sing.
+717	Sieh hier bin ich ehren
+718	Wer ist wohl würdig sich
+719	Welch eine sorg und
+721	Liebster JEsu liebstes
+722	Wer sich düncken läst er
+723	Mache dich mein geist
+724	Wachet auf ihr faulen
+725	Wie lang schlagt ihr
+726	Ringe recht wenn GOttes
+@006
+728	Du sagst mir zu o frommer
+731	Du armer mensch laß
+732	Was mich in dieser
+733	Mein Heiland gieb
+737	O JEsu voller krafft
+738	Wer überwindet
+741	Auf ihr Christen Christi
+742	Hilf JEsu, hilf siegen
+743	JEsu hilf siegen, du Fürste
+744	Auf Christenmensch
+745	Es kostet viel ein Christ zu
+746	Schütte deines lichtes
+747	Entbinde mich mein GOtt
+748	Rüstet euch ihr Christen
+749	Lebt ihr Christen so allhier
+751	Treuer GOtt ich muß dir
+752	Hier legt mein sinn sich
+753	Der glaube siegt und
+755	Ich ruf zu dir HErr JEsu
+757	O durchbrecher aller bande
+758	In dich hab ich gehoffet H.
+759	Keuscher JEsu hoch von
+760	O GOtt der du mein Vater
+765	Weg lust du unlust
+767	Verliebtes lustspiel
+768	Wie wird doch so gering
+769	GOtt und welt und beyder
+770	Gute nacht ihr eitle freuden,
+771	Ade du süsse welt
+772	Mein geist trägt sich
+774	Was mich auf dieser
+775	Mein hertze soll nun gantz
+776	JEsu der du wollen büssen
+777	JEsu meine freude
+778	O JEsu du mein bräutig.
+779	Nun gute nacht
+780	Ich lebe nun nicht mehr
+781	Wer Christum recht will
+782	Die liebe leidet nicht gesellen
+783	Mein GOtt ich habe dich
+784	Nicht so traurig, nicht so
+785	Laß uns doch nicht be.
+787	Steh doch seele, steh doch
+788	Weltlich ehr und zeitlich
+789	Reiner bräutgam
+790	Entfernet euch ihr matten
+791	Mensch was suchst du
+792	Ach möcht ich meinen
+793	Ach wenn werd ich schauen
+795	Ich will einsam und
+796	Meine armuth macht mich
+797	Laß dich überwinden
+798	Wie schön bist du
+799	Salve cordis gaudium
+800	JEsus ist das schönste licht
+801	JEsu gieb mir deine fülle
+802	JEsu laß mich mit verlangen
+803	JEsu rufe mich
+806	Guter Hirte willt du nicht
+807	Liebster JEsu du wirst kom.
+808	O JEsu komm zu mir
+809	JEsu komm doch selbst zu
+810	O Ursprung des lebens
+811	Ach liebster zeuch mich von
+812	Geh auf meins hertzens
+813	Schau meine armuth an
+815	Ich will dich lieben meine
+817	Meine seele willt du
+818	Schönster Immanuel / Liebster Immanuel, Hertzog
+819	JEsus, JEsus, nichts als J.
+822	Mein JEsus liebet mich
+823	Iesu dulcis memoria
+826	Ich hab ihn dennoch lieb
+827	An JEsum dencken oft und
+830	Schatz über alle schätze
+832	Christe mein leben
+833	Mein hertzens JEsu meine
+836	Liebster aller lieben
+838	Du unvergleichlichs gut
+839	Ach sagt mir nichts von
+840	Ich laß ihn nicht, der sich
+@007
+841	Meinen JEsum laß ich
+842	Sag an o mensch
+845	O vaterhertz, o liebesbrunst
+846	Bautez qu'ici bas on
+848	Ich will dich immer treuer
+849	Ich liebe dich hertzlich o J.
+850	Dein eigne liebe zwinget
+851	Hertzlich lieb hab ich dich o
+853	Wohl dem, der sich auf
+854	Sollt es gleich bisweilen
+859	Mein GOtt und Vater
+862	Schwing dich auf o meine
+863	O süsses Lamm laß mich
+864	JEsu wie sanft und wie
+865	Wer will ein jünger JEsu
+866	Wer wills wagen
+867	Ich wills wagen
+868	Stilles Lamm und Frieden
+869	Lasset uns mit JEsu
+871	Heiligster JEsu heiligungs
+872	Mir nach, spricht Christus
+873	Was mein GOtt will,
+874	Was gibst du denn o
+876	JEsu Jehovah ich such und
+877	Mein GOtt das hertz ich
+878	Es ist nicht schwer ein Christ
+880	O der alles hätt verloren
+881	O JEsu du bist mein
+883	Grosser König, den ich ehre
+885	Hier ist mein hertz HErr
+886	Nun nimm mein hertz
+887	Was GOtt thut, das ist
+888	Auf auf mein hertz und du
+889	Beschränckt ihr weisen
+890	Grosser GOtt, der mich er.
+891	Sey lob und ehr dem
+892	Preiß, lob, ehr, ruhm, kraft
+893	Lobe den HErrn o meine
+897	Höchster priester, der du dic
+898	Hallelujah Lob, Preiß und
+900	Jehovah dein regiren mach
+902	Holdseligs Gotteslamm
+903	Höchste vollkommenheit rei.
+904	Höchster formirer der löbl.
+905	Nun lob mein seel den
+908	Nun preiset alle GOttes
+909	O daß ich tausend zungen
+911	Lobe den HErrn den
+914	Wunderbarer könig
+916	Man lobt dich in der stille
+917	Ich singe dir mit hertz und
+918	Hochheilige Dreyeinigkeit
+921	HErr GOtt dich loben wir.
+923	Lasset uns den HErrn preis.
+925	Du meine seele singe
+927	Singt dem HErrn
+929	Lobe, lobe meine seele
+931	GOtt ist ein GOtt der liebe
+932	Wenn einer alle ding
+933	Wie ist es so lieblich
+935	JEsu allerliebster bruder
+937	Höchste lust und hertzver.
+939	Ihr kinder des höchsten
+940	Ach GOtt wie manches
+941	Herr nicht schicke deine rache
+942	Ach GOtt erhör mein
+948	Mensch drückt dein creutz
+950	Nur frisch hinein
+952	Wenn wird doch mein J. kom
+953	Wenn ich in angst und noth
+955	Mein freund zerschmeltzt
+956	Fahre fort mit liebes schläg.
+961	HErr JEsu Christ ich schrey
+962	Noch dennoch must du
+963	Was soll ein Christ sich
+968	Ach treuer GOtt, barmher.
+969	Er führt hinein, er muß
+970	Ich habs verdient, was
+971	HErr dir hab ich mich
+975	Er wird es thun der fromm
+976	Glück zu creutz von gantz.
+@008
+977	Hast du denn JEsu dein
+981	Seele wenn du stets
+982	Soll ich denn mich täglich
+983	Seelenweide meine
+984	Wies GOtt gefällt
+988	Wer ist der HErr, der
+992	Mag ich unglück nicht
+995	HErr besänftige mein
+997	Befihl dem HErrn deine
+998	Zuletzt gehts wohl
+1000	Armseligs hüttlein mein.
+1002	Fahre fort :,: Zion fahre
+1003	Du liebe unschuld du
+1004	Gedult ist euch vonnöthen
+1005	Gedult ist noth wenns übel
+1006	Dein will o GOtt sey
+1010	Was GOtt gefällt mein
+1011	Ich hab in Gottes hertz und
+1013	Frisch auf mein seel
+1016	Fürwahr mein Gott du bist
+1017	GOtt wills machen
+1018	Sollt ich mich blos
+1019	Ach alles was himmel
+1020	GOtt ist getreu, der über
+1024	Seyd zufrieden lieben
+1025	Wer GOtt vertraut
+1026	Mein geist und seel ist
+1028	Auf meinen lieben GOtt
+1029	Einer ist könig Immanuel
+1031	Ach JEsu meiner seelen
+1032	Ein veste burg ist unser
+1034	Ist GOtt für mich so trete
+1036	Es traure wer da will
+1037	Christen erwarten in
+1039	Ey mein hertz sey
+1040	Nein ich mag mich
+1041	Auf hinauf zu
+1045	Hilf helfer hilf aus angst
+1046	Ein veste burg ist unser
+1048	Welt packe dich
+1051	Die mir vertraulich stellen
+1052	In dich hab ich gehoffet
+1053	Warum sollt ich mich
+1054	Was beweget mich zu
+1055	Schwing dich auf zu
+1056	O was sind wir in dir
+1057	Heilig ist GOtt der HErr
+1058	Sey frölich im HErrn
+1059	Ich hab oft bey mir selbst
+1060	JEsu meiner seelen leben
+1061	Nun will ich mich
+1063	Jehovah ist mein hirt und
+1064	Ich bin GOttes bild und
+1065	Wer will die auserwählt.
+1066	JEsu meiner seelen ruh
+1067	Ihr töchter Zion, die ihr
+1068	O wie richtig und
+1069	Wohl recht wichtig
+1070	O wie seelig sind die
+1071	Wie groß ist deine
+1072	Wie herrlich ists ein
+1073	Auf auf mein geist
+1074	O meine seel erhebe
+1075	Sey hoch gelobet barmh.
+1078	So bin ich nun nicht mehr
+1079	Ich weiß daß GOtt mich
+1080	Meines lebens beste
+1081	Wie schön leuchtet der
+1082	Wie freuet sich mein
+1084	JEsus ist der schönste
+1086	Den meine seele liebt
+1087	Wer ist diese Fürstendirne
+1089	Vergiß mein nicht
+1091	O wahrer GOtt, der du
+1092	O JEsu Christe der du
+1093	Weil ich meinen Jes. habe
+1094	Ihr töchter Zions kommt
+1097	GOtt ist die wahre liebe
+1098	JEsus ist das schönste bild
+1099	O licht vom licht, o Vat.
+1100	JEsu wahres lebensbrodt
+1101	Grosser Prophete, mein hertz
+@009
+1102	O was für ein herrlich
+1103	Verborgner Gott du wohnst
+1104	Es glänzet der Christen
+1105	Prange welt mit deinem
+1106	HErr aller weisheit quell
+1107	JEsu frommer menschen
+1108	Jehovah ist mein licht und
+1109	Wer im hertzen will
+1110	O GOtt mein Vater und
+1111	Kommt ihr menschen last
+1112	Herbey mein hertz zur weish.
+1113	Auf erden hier wohnt lauter
+1114	Wie wohl ist mir o Freund
+1115	Ich habe gnug mein HErr
+1116	Meine seel komm in
+1117	Wie thöricht handelt doch
+1118	Meine seele sencket sich
+1119	Weicht ihr sorgen, weicht
+1121	Friede, ach friede ach göttl.
+1122	Ruhe ist das beste gut
+1123	Seligstes wesen unendl.
+1124	Mein Salomo dein Freund
+1125	So ruht mein muth in
+1126	Nun lob mein seel
+1127	Wie wohl ist mir, daß
+1128	Mein JEsu süsse seelenlust
+1129	Mein GOtt du bist sehr
+1130	Monarche aller ding
+1131	Zerfließ mein geist
+1132	O du süsse lust
+1133	Das ist meine freude
+1134	Immer frölich, immer
+1135	In allen meinen thaten
+1136	Es woll uns GOtt genädig
+1140	Unergründliches regieren
+1142	GOtt dir sey ewig preiß
+1147	Sollt ich aus furcht vor
+1168	Ach GOtt vom himmel sieh
+1172	Wär GOtt nicht mit uns
+1174	Sie ist mir lieb die werthe
+1176	Wo GOtt der HErr nicht
+1183	Christe du beystand
+1186	HErr unser GOtt laß nicht
+1187	Verzage nicht o häuflein
+1194	An wasserflüssen Babylon
+1207	Es spricht der unweisen
+1209	Wo GOtt der HErr nicht
+1211	Grosser Immanuel schaue
+1212	Unser herrscher, unser
+1216	Und wird denn auch der
+1218	HErr deine treue ist so
+1219	GOtt du weist in was für
+1220	Hilf GOtt mein HErr
+1223	Die zeit ist noch nicht da
+1225	HErr wenn wirst du Zion
+# printed 1223 a second time; 1228 is likely meant
+1223?	Mein JEsu, der du
+1229	Herrlichste Majestät himl.
+1230	O HErr der herrlichkeit
+1231	Der HErr ist könig und
+1234	Auf ermuntert euch ihr
+1236	Triumph triumph des
+1237	Zion gib dich nur zufrieden
+1239	Auf leiden folgt die
+1240	Wie fleucht dahin
+1241	Ach wie nichtig ach wie
+1244	Ich hab mein sach GOtt
+1247	Was hab ich von der
+1248	HErr Christ wenn ich be.
+1252	Was frag ich nach der
+1253	Nun hört zu ihr Christen
+1254	Du o schönes weltgebäude
+1257	Cur mundus militat
+1261	In der welt ist kein vergn.
+1265	Valet will ich dir geben
+1267	GOtt lob es geht nunm.
+1272	Es ist genug so nimm HErr
+1273	Egypten, Egypten gute
+1275	HErr JEsu Christ ich weiß
+1276	O JEsu meines lebens
+1278	JEsus meine zuversicht
+1279	HErr JEsu Christ wahr
+1283	Ich steh mit einem fuß
+@010
+1285	Kein stündlein geht dahin
+1287	Wer weiß wie nahe mir
+1289	Wenn mein stündlein
+1290	Weil nichts gemeiners ist
+1292	HErr JEsu Christ ich weiß
+1294	Es halten eitele gemüther
+1297	Christi leben tröstet mich
+1299	O wie selig seyd ihr
+1300	Freu dich sehr o meine seele
+1302	O finstre nacht wenn wirst
+1303	O HErre GOtt in meiner
+1304	HErr wie du willt so schicks
+1307	Mein treuer hirt wie
+1308	Mein GOtt erbärmlich
+1309	So komm geliebte todes
+1311	Der tod führt uns zum leb.
+1312	Hertzlich thut mich verlan.
+1313	O welt ich muß dich lassen
+1315	Ich bin ja HErr in deiner
+1316	Ich bin ein gast auf erden
+1318	Allenthalben wo ich gehe
+1320	GOtt den ich als liebe kenne
+1323a	Einen guten kampf hab ich
+1323b	GOtt lob die stund ist
+1325	Wie lieblich ist mein loos
+1326	Zeuch hin mein kind
+1327	Mit fried und freud
+1336	HErr nun laß im friede
+1337	Ich sehe nur auf gottes
+1338	Nun last uns den leib begr.
+1339	Komm sterblicher betrach.
+1343	Hier lieg ich armes würml.
+1344	Ich ruhe nun in GOttes
+1345	Hier lieg ich armes würml.
+1346	Mitten wir im leben
+1348	Zu dir erheb ich meine
+1361	Wach auf, wach auf, du
+1364	O ewigkeit du donner
+1368	Welt ade ich bin den
+1369	Wie schön ist unsers kön.
+1370	Ein tröpflein von den
+1371	Jerusalem du hochgebaute
+1372	Die zeit ist nunmehr nah
+1374	Ein würmlein bin ich
+1376	HErr Christ thu mir verl.
+1377	Christus der ist mein leben
+1378	Es mag dis Haus das
+1379	Oeffne mir die perlenthore
+1380	O ihr auserwählten kinder
+1383	Ermuntert euch ihr from.
+1387	O ewigkeit du freudenwort
+1388	Ists oder ist mein geist
+1391	Alle menschen müssen
+1392	Du meiner augen licht
+1395	GOtt Vater der du deine
+1396	Was ist der menschen
+1401	Warum betrübst du dich
+1402	Du bist ein mensch, das
+1408	Mein GOtt nun ist es
+1409	GOtt des himmels und
+1410	Gott der du selber bist das
+1412	Danck sey Gott in der höhe
+1413	Ich danck dir lieber Herre
+1419	Ich danck dir schon
+1425	O JEsu süsses licht
+1426	Ach JEsu dessen treu
+1428	Ich sehe mit wonne
+1433	In dieser morgenstund
+1434	Christe wahres seelenlicht
+1437	Die nacht ist hin mein geist
+1446	Du heilige Dreyfaltigkeit
+1453	Wach auf mein hertz und
+1456	Hüter wird die nacht
+1461	Für deinen thron tret ich
+1462	Jetzt leuchtet schon von
+1464	Das walt mein GOtt
+1466	Auf auf mein hertz zu
+1467	Morgenglantz der
+1468	Aus meines hertzens gr.
+1469	Aus meines hertzens gr.
+1483	HErr GOtt nun sey gepreis.
+1484	Lobet den HErrn :,:
+@011
+1485	Lobet den HErrn :,:
+1486	Dancket dem HErrn, denn
+1489	Nun last uns GOtt den
+1497	Nun last uns GOtt
+1498	Singen wir aus hertzens
+1506	Nun ruhen alle wälder
+1507	Nun ruhen alle wälder
+1508	Nun sich der tag
+1509	GOtt lob ein schritt
+1511	Der tag ist hin, mein geist
+1512	Der tag ist hin, mein JEsu
+1513	Der tag mit seinem lichte
+1515	So ist nun auch beschlossen
+1517	O JEsu treuer heyland
+1518	Mein augen schließ ich
+1521	Hinunter ist der sonnen sch.
+1522	Christe der du bist tag und
+1523	Christ der du bist der helle
+1524	Christe der du bist tag und l.
+1525	Unsre müden augen
+1528	Die nacht ist vor der thür
+1529	Werde munter mein
+1539	Werde munter mein
+1541	Unerschaffne lebens
+1545	So ist nun abermal
+1546	Ach mein JEsu sieh ich
+1548	Der lieben sonnen licht und
+1555	Kyrie eleison, Christe
+1559	Nimm von uns HErr
+1562	O grosser GOtt von
+1579	Ein grosses wetter kommt,
+1585	Allmächtiger und starcker
+1588	Wenn wir in höchsten
+1589	Verzage nicht o frommer
+1603	Du Friedensfürst HErr
+1611	Wie tröstlich hat dein
+1613	Ach lieben Christen seyd
+1619	Du Geist des HErrn der
+1620	Ach seele solte dich erfreuen
+1621	Himmel, erde, lust und
+1622a	Keine schönheit hat
+1622b	Geh aus mein hertz und
+1628	O gnädiger und grosser
+1635	JEsu hüter deiner kinder
+1637	HErr der seelen dir gebührt
+1638	O Jehovah HErr der kl.
+1639	Heiland ist dirs denn
+1640	HErr der seelen, siehe
+1641	JEsu laß mich gantz
+1642	Wüstes nest vergifter sünd.
+1643	Liebster JEsu ich wills
+1644	HErr weil dein aug
+1646	Stiller Heyland
+1648	Wie verdanck ichs
+1649	JEsu Hirte meiner seelen
+1650	Mutterhertz darf ich dirs
+1651	HErr komm wieder
+1652	Bester lehrer
+1653	Schönster JEsu, mein
+1654	Segensquell HErr J. C.
+1663	Wo GOtt zum Haus nicht
+1664	Wohl dem der in Gottesf.
+1665	Ich dancke dir von hertzens
+1668	Schlaf sanft und wohl
+1678	GOtt kans nicht böse
+1679	Was willt du doch o GOtt
+1681	Wunderanfang, herrlichs
+1682	Gott der wirds wohl mach.
+1683	Ich bin mit dir mein GOtt
+1684	König JEsu dem ich diene
+1700	Zion klagt mit angst und
+1704	In GOttes namen fahren
+1707	HErr so du wirst mit mir
+1711	Ich heb meine augen sehnl.
+1717	Kommt ihr lieben Gottesk.
+1719	Mein freund wie danck ichs
+1721	Herrscher über jahr und
+1726	Wie soll ich dich empfangen
+1727	Hosianna Davids sohne
+1728	Nun jauchzet all ihr
+1729	Ermuntre dich mein
+1730	Liebes hertz bedencke doch
+@012
+1731	Auf, auf weil der tag ersch
+1732	Auf Zion auf, auf tochter
+1733	Kommst du nun JEsu vom
+1734	Ein kind ist uns geboren
+1735	O liebe die den himmel hat
+1736	Seyd zufrieden lieben
+1737	Das JEsulein kan keine
+1738	O JEsu Christ dein krippl.
+1739	Frölich soll mein hertze
+1740	Ewig sey dir lob gesungen
+1741	Wie kündlich groß sind doch
+1742	Auf seele auf und säume
+1743	Diß ist die nacht, da mir
+1744	Mein hertze schwinge dich
+1745	Der du bist A und O Anf.
+1746	Hilf HErr JEsu laß geling.
+1747	Heut fänget an das neue
+1748	Wer sich im geist beschneid.
+1749	JEsu nun sey gepreiset in
+1750	O Lamm das meine schuld.
+1751	O Lamm das keine sünde je
+1752	Gedultigs Lämmlein Jesu
+1753	JEsu meiner seelen licht
+1754	JEsu deine Paßion
+1755	Nun ist es alles wohl gem.
+1756	Wenn meine seel den tag
+1757	Wenn meine sünd mich
+1758	Fließt ihr augen, fließt
+1759	O wir armen sünder
+1760	O du liebe meiner liebe
+1761	Unveränderliches wesen
+1762	Unser Heyland steht geb.
+1763	Ist dieser nicht des höchsten
+1764	Gegrüsset seyst du meine
+1765	Ach GOtt mich drückt ein
+1766	Meine liebe lebet noch
+# printed 1667 between 1766 and 1768
+1767	Mein JEsu schönstes leben
+1768	Ihr Christen seht, daß ihr
+1769	Kommt seyd gefaßt zum
+1770	O auferstandner Siegesf.
+1771	Wach auf mein hertz die
+1772	Lebt Christus was bin ich
+1773	Merck seele, merck was
+1774	So ist denn nun der tempel
+1775	Triumph :,: es kommt mit
+1776	Auf ihr Christen last uns
+1777	Wir dancken dir HErr J. C.
+1778	Auf diesen tag bedencken
+1779	Du Lebensfürst HErr J. C.
+1780	GOtt fähret auf gen himel
+1781	Frohlocket jetzt mit
+1782	Gelobet sey Jehovah der
+1783	Ach wundergrosser Sieges.
+1784	HErr JEsu Christ zieh uns
+1785	Du Geist des HErrn, der
+1786	O heilger geist, o heilger
+1787	O theurer tröster heilger
+1788	O heiliger, o guter geist
+1789	GOtt Vater sende deinen
+1790	Wer recht die Pfingsten
+1791	O heilger Geist kehr bey
+1792	Zeuch ein zu deinen thoren
+1793	O du allersüßte freude
+1794	O GOtt der du aus hertz.
+1795	HErr JEsu meine ruh
+1796	Wer ist wohl wie du
