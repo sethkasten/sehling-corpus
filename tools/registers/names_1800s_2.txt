@@ -1,0 +1,420 @@
+# first line|kind (lex, idx, same, orig, own)|value|why|literal English|probable: the names of write_1800s_2.py, taken before those of names_1800s.txt
+Aabne, Jesu, du vort Øre|idx|SSB70 11||Open, Jesus, thou our ear|
+Aand over Aander, kom ned fra det Høie|idx|TLHy 377||Spirit above spirits, come down from on high|
+Af Adams Fald er plat fordærv'd|lex|Durch Adams Fall ist ganz verderbt||By Adam's fall all is corrupted|
+Af dybeste Nød lader os til Gud|idx|SSB03 331||Out of deepest need let us [cry] to God|
+Af Dybsens Nød raaber jeg til dig|lex|Aus tiefer Not schrei ich zu dir||Out of the deep's distress I cry to thee|
+Af Høiheden oprunden er|lex|Wie schön leuchtet der Morgenstern||How beautifully shines the morning star|
+Afvend fra os, o Herre mild|lex|Nimm von uns, Herr, du treuer Gott||Turn away from us, O gentle Lord, [the punishment]|
+Ak Fader, lad dit Ord og Aand|idx|ELH 215||Ah Father, let thy word and Spirit|
+Ak Gud, du kjæreste Fader min|idx|SSB70 260||Ah God, my dearest Father|
+Ak Herre from|lex|Ach Gott und Herr||Ah, gracious Lord, how great a sum [are all my sins]|
+Ak Jesu! hvo kan dog med Takkerøst og Tunge|idx|SSB70 110||Ah Jesus! who can with grateful voice and tongue|
+Ak, himmelsøde Ord|idx|SSB70 302||Ah, heavenly sweet words|
+Ak, hvorledes skal jeg skue|same|Ach! hvorledes skal jeg skue|Guldberg, Psalme-Bog (1778) names it so|Ah! how shall I behold|
+Ak, vidste du, som gaar i Syndens Lænke|same|Ak, vidste du, som gaar i Syndens Lænker|Landstad, Kirkesalmebog (1903) names it so|Ah, if thou knewest, who walkest in sin's chain|
+Al Lov og Pris og Ære bør|idx|SSB70 377||All praise and glory and honour are due|
+Al Verden nu raabe for Herren med Fryd|idx|TLH 44||Let all the world now shout to the Lord with joy|
+Alene paa Gud fortrøster|idx|SSB03 363||In God alone I trust|
+Alle Ting er' underlige|idx|SSB03 90||All things are wonderful|
+Alting tjener dem til Gode|same|Al Ting tjener dem til Gode|Landstad, Kirkesalmebog (1903) names it so|All things serve for good to those [who love God]|
+Bedre dig, o kjære Sjæl|idx|SSB70 339||Amend thyself, O dear soul|
+Befal du dine Veie|idx|LSB 754||Commit thy ways|
+Behold os, Herre, ved dit Ord|lex|Erhalt uns, Herr, bei deinem Wort||Keep us, Lord, in thy word|
+Bliv hos os, Mester, Dagen helder|idx|TLH 194||Abide with us, Master, the day declines|
+Bort, Verden, af mit Sind og Øie|idx|TLHy 445||Away, world, from my mind and eye|
+Bort, Verdens juleglæde|idx|SSB70 84||Away, Yule-joy of the world|
+Bryd frem, mit Hjertes Trang at lindre|same|Bryd frem, mit Hjertes Trang at lindre|Landstad, Kirkesalmebog (1903) names it so|Break forth, to ease my heart's longing|
+Bryd, Jesu, bryd det Aag, som mine Synder|idx|SSB70 184||Break, Jesus, break the yoke that my sins|
+Christ den Helligaand sende|idx|SSB70 281||May Christ send the Holy Spirit|
+Christ stod op af Døde|lex|Christ ist erstanden||Christ rose from the dead|
+Christ til Himmels mon fare|lex|Christ fuhr gen Himmel||Christ went up to heaven|
+Christe Jesu, du velsigne|same|Kriste Jesu, du velsigne|Landstad, Kirkesalmebog (1903) names it so|Christ Jesus, may you bless|
+Christe, Sjælens sande Ly|idx|SSB70 126||Christ, true shelter of the soul|
+Christi Blod og Retfærdighed|idx|CBUELC 372||Christ's blood and righteousness|
+Christus kom selv til Jordans Flod|lex|Christ, unser Herr, zum Jordan kam||Christ came himself to Jordan's flood|
+De hellig tre Konger saa hjertensglad|idx|SSB70 120||The three holy kings, so glad at heart|
+De knælede med Ja mod Ja|idx|SSB70 438||They knelt with yes to yes|
+Den christelig' Kirkes Alderdom|idx|SSB70 379||The Christian church's old age|
+Den christelige Kirkes skjønne Navn|idx|SSB70 378||The Christian church's fair name|
+Den gamle Adams Sind|idx|SSB70 71||The old Adam's mind|
+Den Idræt Gud er tækkelig|idx|SSB03 287||The work that is pleasing to God|
+Den Naade, Gud har os beted|idx|SSB03 364||The grace God has granted us|
+Den Naade, som Gud haver gjort|idx|SSB03 273||The grace that God has done|
+Den Nat, da Jesus blev forraadt|idx|SSB70 202||The night when Jesus was betrayed|
+Den onde Aand|idx|SSB70 182||The evil spirit|
+Den Port er snever, trang den Sti|idx|TLHy 423||That gate is strait, narrow the path|
+Den signed' Dag, o Frelser blid|same|Den signed' Dag, o Frelser blid|Landstad, Kirkesalmebog (1903) names it so|The blessed day, O gentle Saviour|
+Den signede Dag er os beted|same|Den signede Dag er os nu ted|Psalmebog til Kirke- og Huus-Andagt (1855) names it so|The blessed day is shown to us|
+Den store hvide Flok, vi se|idx|LSB 676||The great white host we see|
+Den tro, som Jesum favner|same|Den Tro, som Jesum favner|Psalmebog for Kirke og Hjem (1905) names it so|The faith that embraces Jesus|
+Den yndigste Rose er funden|idx|SSB70 93||The fairest rose is found|
+Den, som mig føder, det er Gud, min Herre|same|Den, som mig føder, det er Gud min Herre|Landstad, Kirkesalmebog (1903) names it so|He who feeds me is God my Lord|
+Der Døden slog Herodes ned|same|Da Døden slog Herodes ned|Psalmebog for Kirke og Hjem (1905) names it so|When death struck Herod down|
+Der mange skal komme fra Øst og fra Vest|idx|LSB 510||There shall many come from the east and the west|
+Det er forvist paa Tiden snart|lex|Es ist gewisslich an der Zeit||It is surely soon time|
+Det Faar, som er forvildet og mist'|same|Det Faar, som forvildet er og mist|Landstad, Kirkesalmebog (1903) names it so|The sheep that has strayed and is lost|
+Det Forsæt, Gud, hos mig forny|idx|SSB70 185||Renew in me, O God, the resolve|
+Det koster ei for megen Strid|idx|WELS12 476||It does not cost too much strife|
+Det lakker nu ad Aften brat|lex|Ach bleib bei uns, Herr Jesu Christ||It is fast drawing toward evening|
+Det runde Himlens Stjernetelt|same|Det runde Himlens Stjernetelt|Psalmebog for Kirke og Hjem (1905) names it so|The round starry tent of heaven|
+Dig takke vi, o Herre Christ|idx|SSB03 264||We thank thee, O Lord Christ|
+Din, o Jesu, din at være|same|Din, o Jesu, din at være|Landstad, Kirkesalmebog (1903) names it so|Yours, O Jesus, yours to be|
+Dit Navn, o Jesu, vinker mig|same|Dit Navn, o Jesu, lokker mig|Landstad, Kirkesalmebog (1903) names it so|Thy name, O Jesus, beckons me|probable
+Dommedag skal Tiden ende|idx|SSB70 54||Doomsday shall end time|
+Drag ind ad dine Porte|idx|TLH 228||Enter in at thy gates|
+Drag, Jesu, mig op efter dig|idx|TLH 215||Draw me, Jesus, up after you|
+Du hjertekjære Jesu Christ|idx|SSB70 203||Thou dearest Jesus Christ|
+Du høie Fryd for rene Sjæle|idx|SSB70 129||Thou high delight of pure souls|
+Du ledte frem ved Almagts Bud|idx|SSB70 437||By thy almighty bidding thou didst lead forth|
+Eet er nødigt, dette Ene|idx|LSB 536||One thing is needful, this one|
+En evig Sabbatstid|idx|SSB70 59||An eternal sabbath time|
+En Gud og Alles Fader|idx|TLHy 468||One God and Father of all|
+Er Gud for mig, saa træde|idx|LSB 724||If God is for me, then let [all] step|
+Er Skibet nu|same|Er Skibet nu og Folk i Fare stedt|Landstad, Kirkesalmebog (1903) names it so|Are ship and crew now set in danger|
+Et Barn er født i Bethlehem|lex|Puer natus in Bethlehem||A child is born in Bethlehem|
+Et Barn er os ved Herrens store Naade|same|Et Barn er os ved Herrens|Guldberg, Psalme-Bog (1778) names it so|A child is [given] us by the Lord's|
+Et helligt Liv, en salig Død|same|Et helligt Liv, en salig Død|Landstad, Kirkesalmebog (1903) names it so|A holy life, a blessed death|
+Et lidet Barn saa lystelig|lex|Ein Kindelein so löbelich||A little child so lovely|
+Et Trin jeg atter har i Dag|idx|SSB70 154||One more step I have again today|
+Et trofast Hjerte, O Herre min|same|Et trofast hierte, o! HErre min|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|A faithful heart, O my Lord|
+Fader vor udi Himmerig|lex|Vater unser im Himmelreich||Our Father in the kingdom of heaven|
+Fader, ogsaa denne Gang|idx|SSB70 441||Father, this time too|
+Falder paa dig Modgangs Hede|same|Falder paa dig Modgangs Hede|Psalmebog for Kirke og Hjem (1905) names it so|If adversity's heat falls on thee|
+Far, Verden, far vel|idx|SSB03 396||Farewell, world, farewell|
+Farvel med dine Gange|idx|SSB70 356||Farewell with thy ways|
+Forfærdes ei, du lille Hob|idx|LSB 666||Be not dismayed, thou little flock|
+Forgjæves er Arbeid' og Konst|same|Forgieves er arbeyd og konst|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|In vain are labour and skill|
+Forsøger eder selv|idx|SSB70 355||Examine yourselves|
+Forsøm ei Herrens Menighed|idx|SSB70 151||Forsake not the Lord's congregation|
+Fra Døde opstod den Herre Christ|idx|SSB03 214||From the dead the Lord Christ arose|
+Fra Gud vil jeg ei vige|lex|Von Gott will ich nicht lassen||From God I will not depart|
+Fra Himlen høit kommer vi nu her|lex|Vom Himmel hoch da komm ich her||From heaven high I come here|
+Fra Himlen kom en Engel klar|lex|Vom Himmel kam der Engel Schar||From heaven came an angel bright|
+Fra Himlen kom et vældigt Veir|idx|SSB70 284||From heaven came a mighty wind|
+Fra Himmelen hid til os ned|idx|SSB03 255||From heaven hither down to us|
+Fra Mennesken' haver jeg vendt min Hu|idx|SSB03 401||From man I have turned my mind|
+Frisk op! endnu engang|idx|SSB70 87||Take heart! yet once more|
+Frisk op, min Sjæl, forsage ei|same|Frisk op, min siel, forsag ey|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Take heart, my soul, despair not|
+Fromme Gud! for dig jeg klage|idx|SSB70 172||Good God! to thee I lament|
+Fryd dig i Guds Behag|idx|SSB70 89||Be glad in God's good pleasure|
+Fryd dig, du Christi Brud|idx|TLH 57||Rejoice, thou bride of Christ|
+Fryd dig, du Jesu Brud|idx|SSB70 50||Rejoice, thou bride of Jesus|
+Følg, Jesu, med|same|Følg, Jesu, med|Landstad, Kirkesalmebog (1903) names it so|Go with me, Jesus, I am thine|
+Gak Sorg og Klag'|same|Gak sorg og klag, fryd dig|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Go, sorrow and lament; rejoice|
+Gak under Jesu Kors at staa|same|Gak under Jesu Kors at staa|Landstad, Kirkesalmebog (1903) names it so|Go to stand beneath Jesus' cross|
+Giv, helligste Treenighed|idx|SSB70 12||Grant, most holy Trinity|
+Gjør Døren høi, gjør Porten vid|idx|LSB 340||Make the door high, make the gate wide|
+Gud Fader os de ti Bud Ord|idx|SSB70 144||God the Father [gave] us the words of the ten commandments|
+Gud har fra Evighed givet sin Søn os til Herre|same|Gud har fra Evighed givet sin Søn|Psalmebog for Kirke og Hjem (1905) names it so|God has from eternity given his Son|
+Gud Hellig-Aand, jeg flyr til dig|idx|SSB70 204||God Holy Spirit, I flee to thee|
+Gud Helligaand, opfyld med Lyst|idx|SSB70 278||God Holy Spirit, fill with delight|
+Gud skal Alting mage|same|Gud skal alting mage|Psalmebog for Kirke og Hjem (1905) names it so|God shall order all things|
+Gud, vor Fader, stat os bi|lex|Gott der Vater wohn uns bei||God our Father, stand by us|
+Guddomsstraale, Himmellue|idx|SSB70 254||Ray of the Godhead, flame of heaven|
+Guds Godhed ville vi prise|lex|Helft mir Gotts Güte preisen||God's goodness we will praise|
+Guds Naade jeg altid prise vil|idx|SSB03 165||God's grace I will always praise|
+Guds Riges Evangelium|idx|SSB70 409||The gospel of God's kingdom|
+Han er opstanden! store Bud|idx|LSB 488||He is risen! great message|
+Helligste Jesu, Helligheds Kilde|idx|TLHy 279||Holiest Jesus, fountain of holiness|
+Her komme dine arme Smaa|idx|ELH 144||Here come thy poor little ones|
+Her ser jeg nu et Lam at gaa|lex|Ein Lämmlein geht und trägt die Schuld||Here now I see a Lamb go|
+Herre Christ, vi dig nu prise|idx|SSB70 448||Lord Christ, we praise thee now|
+Herre Gud, du som min Fader est|idx|SSB03 189||Lord God, thou who art my Father|
+Herre Jesu Christ, al Verdens Trøst|idx|SSB03 398||Lord Jesus Christ, all the world's comfort|
+Herre Jesu Christ, min Frelser du est|idx|TLHy 278||Lord Jesus Christ, true man and God|
+Herre Jesu Christ, sand Menneske og Gud|lex|Herr Jesu Christ, wahr Mensch und Gott||Lord Jesus Christ, true man and God|
+Herre Jesu, du som throner|idx|SSB70 442||Lord Jesus, thou who art enthroned|
+Herre Jesus Christ, from, mild og god|idx|SSB70 248||Lord Jesus Christ, kind, mild and good|
+Herre! jeg hjertelig ønsker at fremme din Ære|idx|SSB70 145||Lord, I heartily wish to further thy honour|
+Herre, du levende Gud og min Fader|idx|SSB70 391||Lord, thou living God and my Father|
+Herre, jeg har handlet ilde|idx|LSB 608||Lord, I have done ill|
+Herre, jeg maa klage|same|Herre! jeg maa klage|Landstad, Kirkesalmebog (1903) names it so|Lord, I must lament|
+Herre, naadig dig forbarme|idx|SSB70 247||Lord, graciously have mercy|
+Herre, tal, din Tjener hører|idx|SSB70 163||Lord, speak, thy servant heareth|
+Herre, vor Gud, med det ømmeste Hjerte|idx|SSB70 446||Lord our God, with the tenderest heart|
+Herren han er min Hyrde god|idx|ELH 368||The Lord he is my good shepherd|
+Hjerte, lad dig ei indbilde|idx|SSB70 371||Heart, let not thyself imagine|
+Hjælp mig, min Gud, at efter dig|idx|KELG 272||Help me, my God, that after thee|
+Hjælp, Jesu, hjælp, at jeg din Naade finder|idx|SSB70 112||Help, Jesus, help, that I may find thy grace|
+Hos dig, o Jesu, sent om Nat|same|Hos dig, o Jesu, seent om Nat|Landstad, Kirkesalmebog (1903) names it so|At your [door], O Jesus, late at night|
+Hos Gud er idel Glæde|idx|ELH 482||With God is nothing but joy|
+Hvad er det blandt saa mange|same|Hvad er det blandt saa mange|Landstad, Kirkesalmebog (1903) names it so|What is that among so many|
+Hvad er det for en Snekka|same|Hvad er det for en Snække|Psalmebog for Kirke og Hjem (1905) names it so|What kind of a boat is this|
+Hvad er dog Paaske sød og blid|same|Hvad er dog Paaske sød og blid|Landstad, Kirkesalmebog (1903) names it so|How sweet and gentle Easter is|
+Hvad gaar mig Verden an|idx|SSB70 67||What is the world to me|
+Hvad kan os komme til for Nød|lex|Was kann uns kommen an für Not||What distress can come upon us|
+Hver mand skal tage vel i Agt|idx|SSB70 394||Every man shall take good heed|
+Hvi vil du dig saa klage|idx|SSB03 72||Why wilt thou so lament|
+Hvo Hjertet vil omskjære|same|Hvo Hiertet vil omskiere|Guldberg, Psalme-Bog (1778) names it so|Whoever will circumcise the heart|
+Hvo ikkun lader Herren raade|idx|LSB 750||Whoever only lets the Lord rule|
+Hvo paa Gud tror|idx|SSB70 102||Whoever trusts in God|
+Hvo ved, hvor nær mig er min Ende|idx|TLH 598||Who knows how near me is my end|
+Hvo vil med til Himmerige?|same|Hvo vil med til Himmerige|Landstad, Kirkesalmebog (1903) names it so|Who will come along to heaven|
+Hvo vil mig anklage|idx|SSB70 347||Who will accuse me|
+Hvor deilig skal Guds Kirke staa|idx|ELH 418||How lovely shall God's church stand|
+Hvor godt er det i Jesu Arme|idx|SSB70 354||How good it is in Jesus' arms|
+Hvor Gud mig fører, gaar jeg glad|idx|TLHy 216||Where God leads me I go gladly|
+Hvor kan du dog i Synden le|idx|SSB70 351||How canst thou laugh in sin|
+Hvor liflig og hvor yndig|idx|SSB70 346||How lovely and how pleasant|
+Hvor lifligt er det dog at gaa|same|Hvor lifligt er det dog at gaa|Landstad, Kirkesalmebog (1903) names it so|How lovely it is to walk|
+Hvor salig er dog her den Mand|idx|SSB70 295||How blessed indeed is that man|
+Hvor saligt var det Ægtepar|same|Hvor saligt var det Ægtepar|Landstad, Kirkesalmebog (1903) names it so|How blessed was the married couple|
+Hvor ser det ud i Verdens Ørk|same|Hvor ser det ud i Verdens Ørk|Landstad, Kirkesalmebog (1903) names it so|How things look in the world's wilderness|
+Hvor skal jeg Synder hen|idx|CL21 9||Where shall I flee from sin|
+Hvor stor er dog den Glæde|idx|SSB03 125||How great indeed is the joy|
+Hvor stor er dog den Kjærlighed|idx|SSB70 229||How great indeed is the love|
+Hvordan end Pilatus hinked'|idx|SSB70 431||However Pilate halted|
+Hvordan takke vi vor Herre|same|Hvordan takke vi vor Herre|Psalmebog for Kirke og Hjem (1905) names it so|How shall we thank our Lord|
+Hvorledes skal jeg møde|lex|Wie soll ich dich empfangen||How shall I meet thee|
+Hører I som græde|same|Hører, I som græde|Psalmebog for Kirke og Hjem (1905) names it so|Hear, you who weep|
+Hører til, I høie Himle|idx|SSB70 421||Listen, ye high heavens|
+Hører, Verdens Øer hører|idx|SSB03 301||Hear, you isles of the world, hear|
+I alle mine Sager|idx|KELG 329||In all my affairs|
+I arme Syndre, kommer hid|same|I arme Synd're, kommer hid|Landstad, Kirkesalmebog (1903) names it so|You poor sinners, come here|
+I Christne, som bekjende|same|I christne, som bekiende|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|You Christians who confess|
+I Dag er Naadens Tid|idx|SSB03 155||Today is the time of grace|
+I Dag skal Alting sjunge|same|I Dag skal alting sjunge|Landstad, Kirkesalmebog (1903) names it so|Today all things shall sing|
+I denna søde Juletid|idx|ELH 150||In this sweet Christmastide|
+I denne Verdens Sorger sænkt|same|I denne Verdens Sorger sænkt|Landstad, Kirkesalmebog (1903) names it so|Sunk in this world's sorrows|
+I Døden Jesus blunded|idx|SSB03 213||In death Jesus slumbered|
+I Dødens Baand den Herre Christ|lex|Christ lag in Todesbanden||In death's bond the Lord Christ|
+I Herrens Udvalgte, som Hellighed øve|idx|SSB70 139||You chosen of the Lord, who practise holiness|
+I Hus og Hjem, hvor Mand og Viv|idx|TLH 624||In house and home, where man and wife|
+I Jesu Navn|idx|ELH 4||In Jesus' name shall all our work be done|
+I Jesu søger jeg min fred|idx|ELH 437||In Jesus I seek my peace|
+I Jomfruer, I kloge|idx|LBW 25||You virgins, you wise ones|
+Ingen Høihed, ingen Ære|idx|SSB70 426||No highness, no honour|
+Jeg beder dig min Herre og Gud|idx|SSB03 60||I pray thee, my Lord and God|
+Jeg beder dig, Fader i Himmerig|idx|SSB03 270||I pray thee, Father in heaven|
+Jeg er frelst og dyrekjøbt|idx|SSB70 16||I am saved and dearly bought|
+Jeg er hos Gud i Naade|idx|LSB 746||I am with God in grace|
+Jeg er rede til at bede|same|Jeg er rede til at bede|Landstad, Kirkesalmebog (1903) names it so|I am ready to pray|
+Jeg gaar i Fare, hvor jeg gaar|idx|LSB 716||I walk in danger wherever I walk|
+Jeg længes i Jorden i en Ble|idx|SSB70 461||I long to be a corpse in the earth|
+Jeg løfter høit op Øine mine|idx|SSB03 137||I lift up my eyes on high|
+Jeg løfter Sjæl og Øie op|same|Jeg løfter Sjæl og Øje op|Psalmebog for Kirke og Hjem (1905) names it so|I lift up soul and eye|
+Jeg raaber fast, o Herre|idx|SSB03 119||I cry constantly, O Lord|
+Jeg raaber til dig, o Herre Christ|lex|Ich ruf zu dir, Herr Jesu Christ||I call to thee, Lord Jesus Christ|
+Jeg slipper Jesum ei|idx|TLH 365||I will not let Jesus go|
+Jeg som et Barn mig glæde vil|same|Jeg som et Barn mig glæde vil|Ingemann, High Mass hymns (1825) names it so|I will rejoice like a child|
+Jeg ved et evigt Himmerig|same|Jeg veed et evigt Himmerig|Landstad, Kirkesalmebog (1903) names it so|I know an everlasting heaven|
+Jeg ved mig en Søvn i Jesu Navn|idx|TLH 592||I know of a sleep in Jesus' name|
+Jeg vil mig Herren love|idx|SSB03 315||I will praise the Lord|
+Jesu giv Seier, Livsfyrste og Kilde|idx|SSB03 389||Jesus, give victory, Prince and source of life|
+Jesu som skal Verden dømme|idx|SSB70 429||Jesus, who shall judge the world|
+Jesu, din søde Forening at smage|idx|SSB03 360||Jesus, to taste thy sweet union|
+Jesu, du min glæde|lex|Jesu, meine Freude||Jesus, thou my joy|
+Jesu, du mit Liv i Livet|idx|CBUELC 178||Jesus, thou my life of life|
+Jesu, Herre! paa dit Ord|idx|TLHy 413||Jesus, Lord, at thy word|
+Jesu, Sjælens lyse Dag|same|Jesu! Sielens lyse Dag|Guldberg, Psalme-Bog (1778) names it so|Jesus! the soul's bright day|
+Jesu, som min Sjæl saa trolig|idx|SSB70 226||Jesus, who so faithfully [seeks] my soul|
+Jesu, Verdens Frelsermand|idx|SSB70 201||Jesus, Saviour of the world|
+Jesus alt mit Haab og Trøst|idx|LSB 741||Jesus, all my hope and comfort|
+Jesus annammer Syndere|idx|LSB 609||Jesus receives sinners|
+Jesus er mit Liv i Live|same|Jesus er mit Liv i Live|Guldberg, Psalme-Bog (1778) names it so|Jesus is my life in life|
+Jesus græd, Fald paa mit Hjerte|same|Jesus græd. Fald paa mit Hjerte|Landstad, Kirkesalmebog (1903) names it so|Jesus wept. Fall on my heart|
+Jesus han er Syndres Ven|same|Jesus han er Syndres Ven|Psalmebog for Kirke og Hjem (1905) names it so|Jesus, he is sinners' friend|
+Jesus lever, Graven brast|same|Jesus lever, Graven brast|Landstad, Kirkesalmebog (1903) names it so|Jesus lives, the grave burst|
+Jesus, dine dybe Vunder|idx|LSB 421||Jesus, thy deep wounds|
+Jo større kors, des mer til Himlen|idx|LPC 93||The greater the cross, the nearer heaven|probable
+Klar op, mit Hjerte, Sjæl og Sind|same|Klar op mit hierte, siel og sind|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Brighten, my heart, soul and mind|
+Kom, Gud og Skaber, Helligaand|lex|Komm, Gott Schöpfer, Heiliger Geist||Come, God and Creator, Holy Spirit|
+Kom, Hellige Aand, Herre Gud|lex|Komm, Heiliger Geist, Herre Gott||Come, Holy Spirit, Lord God|
+Kom, Hjerte, tag dit Regnebret|same|Kom, Hjerte, tag dit Regnebræt|Landstad, Kirkesalmebog (1903) names it so|Come, heart, take thy reckoning-board|
+Kom, Menneske, betragte mig|idx|SSB70 359||Come, man, behold me|
+Kom, o kom, du Aand, som giver|idx|TLH 226||Come, O come, thou Spirit who givest|
+Kom, stærke Frelser, snart, mit Hjerte at opbryde|idx|SSB70 200||Come, strong Saviour, soon, to break open my heart|
+Kom, Talsmand, kom|same|Kom Talsmand! kom|Guldberg, Psalme-Bog (1778) names it so|Come, Advocate, come|
+Kommer, I som vil ledsage|idx|SSB70 433||Come, you who will accompany|
+Kyrie eleison, Gud Fader, forbarme dig|idx|TLH 661||The Kyrie|
+Lad denne Dag, o Herre Gud|idx|TLH 337||Let this day, O Lord God|
+Lad din Naade paa os regne|same|Lad din Naade paa os regne|Landstad, Kirkesalmebog (1903) names it so|Let your grace rain on us|
+Lad dit Rige allevegne|same|Lad dit Rige alle Vegne|Psalmebog for Kirke og Hjem (1905) names it so|Let your kingdom everywhere [spread]|
+Lov og Pris og evig Ære|idx|SSB70 382||Praise and glory and eternal honour|
+Lov, Ære, Pris og Herlighed|idx|SSB70 293||Praise, honour, glory and majesty|
+Lover den Herre, den mægtige Konge, med Ære|idx|LSB 790||Praise the Lord, the mighty King, with honour|
+Lover Gud, I Christne fromme|same|Lover Gud, I Kristne fromme|Landstad, Kirkesalmebog (1903) names it so|Praise God, ye devout Christians|
+Lovet være du Jesu Christ|lex|Gelobet seist du, Jesu Christ||Praised be thou, Jesus Christ|
+Luk Øine op, o Christenhed|same|Luk Øjne op, o Kristenhed|Psalmebog for Kirke og Hjem (1905) names it so|Open thine eyes, O Christendom|
+Luk Øine op, o Verdens Barn|idx|SSB70 297||Open thine eyes, O child of the world|
+Længe haver Satan spundet|idx|SSB70 425||Long has Satan spun|
+Løft op dit Hoved al Christendom|idx|SSB03 55||Lift up thy head, all Christendom|
+Man kan i denne Verden her|idx|SSB70 158||One can in this world here|
+Mange er kaldede, vide vi vel|idx|SSB70 376||Many are called, well we know|
+Maria, hun er en Jomfru ren|idx|ELH 268||Mary, she is a pure virgin|
+Med Fred og Glæde far jeg hen|lex|Mit Fried und Freud ich fahr dahin||With peace and joy I go hence|
+Med Sorgen og Klagen hold Maade|lex|Iam maesta quiesce querela||With sorrow and lament keep measure|
+Midt i Livet ere vi|lex|Mitten wir im Leben sind||In the midst of life we are|
+Mig lyster nu at træde|same|Mig lyster nu at træde|Psalmebog for Kirke og Hjem (1905) names it so|Now I long to step [to the Jordan]|
+Milde Jesu, her vi staa|idx|SSB70 447||Gentle Jesus, here we stand|
+Min Jesu, du min Sjæles Trøst|same|Min Jesus, du min Sjæletrøst|Psalmebog for Kirke og Hjem (1905) names it so|My Jesus, thou comfort of my soul|
+Min Jesus ene er mit Nøie|idx|SSB70 397||My Jesus alone is my contentment|
+Min Jesus han er min|same|Min Jesus han er mig Begyndelse|Psalmebog for Kirke og Hjem (1905) names it so|My Jesus, he is my beginning|
+Min Sjæl nu love Herren|lex|Nun lob, mein Seel, den Herren||Praise now the Lord, my soul|
+Min Sjæl og Aand opmuntre dig|same|Min Siel og Aand opmuntre dig|Guldberg, Psalme-Bog (1778) names it so|My soul and spirit, take heart|
+Min Sjæl vær lystig, glad og fro|same|Min siel vær lystig, glad og froe|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|My soul, be cheerful, glad and joyful|
+Min Sjæl, hvo vilde være|idx|SSB70 300||My soul, who would be|
+Min Sjæl, om du vil nogen Tid|same|Min siel, om du vilt nogen|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|My soul, if thou wilt any|
+Min Sol, min Lyst, min Glæde|same|Min Sol, min Lyst og Glæde|Psalmebog for Kirke og Hjem (1905) names it so|My sun, my delight, my joy|
+Min største Hjertens Glæde|idx|SSB70 312||My heart's greatest joy|
+Mit Barn, frygt den sande Gud|idx|TLHy 110||My child, fear the true God|
+Mit Haab og Trøst og al Tillid|idx|SSB03 62||My hope and comfort and all trust|
+Mit Hjerte altid vanker|idx|SSB03 86||My heart always wanders [to Jesus' birthplace]|
+Mægtigste, Christe, Menighedens Herre|idx|SSB70 246||Mightiest Christ, Lord of the congregation|
+Mørket skjuler Jorderige|idx|SSB70 424||Darkness covers the earth|
+Naar jeg betænker Tid og Stund|same|Naar jeg betænker Tid og Stund|Psalmebog for Kirke og Hjem (1905) names it so|When I consider time and hour|
+Naar mig min Synd vil krænke|idx|TLH 152||When my sin will grieve me|
+Naar min Tid og Stund er forhaand|lex|Wenn mein Stündlein vorhanden ist||When my time and hour is at hand|
+Naar Synderen ret ser sin Vaade|idx|TLH 65||When the sinner rightly sees his peril|
+Naar Tegn sked i Maane og Sol|idx|SSB70 56||When a sign appears in moon and sun|
+Naar vi i største Nøden staa|lex|Wenn wir in höchsten Nöten sein||When we stand in greatest need|
+Naglet til et Kors paa Jorden|idx|ELH 294||Nailed to a cross on earth|
+Nu bør ei Synden mere|same|Nu bør ej Synden mere|Psalmebog for Kirke og Hjem (1905) names it so|Now sin shall no more [reign]|
+Nu da til Lykke|idx|SSB70 388||Now then, good fortune|
+Nu fryde sig hver en christen Mand|lex|Nun freut euch, lieben Christen gmein||Now let every Christian man rejoice|
+Nu Gud ske Lov, at Stunden|idx|KELG 405||Now God be praised that the hour|
+Nu har jeg fundet det, sig grunder|idx|CBUELC 373||Now I have found that whereon rests|
+Nu Jesus til sin Pine gaar|same|Nu Jesus til sin Pine gaar|Landstad, Kirkesalmebog (1903) names it so|Now Jesus goes to his passion|
+Nu kommer Vaar|same|Nu kommer vaar og salig|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Now comes spring and blessed|
+Nu lad hans Legem graves ned|lex|Nun lasst uns den Leib begraben||Now let his body be buried|
+Nu lader os fremtræde|idx|TLH 122||Now let us step forth|
+Nu nærmer sig vor Pintsefest|idx|SSB03 269||Now our Pentecost feast draws near|
+Nu skal du, min Sjæl, dig smykke|idx|LSB 636||Now thou shalt adorn thyself, my soul|
+Nu træde vi til et nyt Aar|idx|SSB70 99||Now we step into a new year|
+Nu velan, et freidigt Mod|idx|SSB70 106||Well then, a cheerful courage|
+Nu ville vi sjunge og være glad|idx|SSB70 195||Now we will sing and be glad|
+O Ansigt, høit forhaanet|idx|CBUELC 176||O face, so greatly mocked|
+O Fader vor, barmhjertig og god|same|O! Fader vor barmhiertig og god|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O our Father, merciful and good|
+O Frelser, som er Lys og Livet|idx|SSB70 150||O Saviour, who art the light and the life|
+O Gud Fader i Evighed|idx|SSB03 327||O God the Father in eternity|
+O Gud ske Lov! min Jesus gjør|idx|SSB70 97||O God be praised! my Jesus makes|
+O Gud, af Himlen se hertil|lex|Ach Gott, vom Himmel sieh darein||O God, from heaven look hither|
+O Gud, du fromme Gud|lex|O Gott, du frommer Gott||O God, thou good God|
+O Gud, efter dig mig forlænger|idx|SSB03 392||O God, I long for thee|
+O Gud, Fornuften fatter ei|idx|SSB70 177||O God, reason does not grasp|
+O Gud, hvad est du mer end skjøn|same|O Gud! hvad est du meer end skiøn|Guldberg, Psalme-Bog (1778) names it so|O God! how much more than fair thou art|
+O Gud, hvor jammerlig|same|Din Kirke-Mark, o Gud|Landstad, Kirkesalmebog (1903) names it so|O God, how wretchedly [your church's field fares]|
+O Gud, som Tiden vender|same|Gud, som Tiden vender|Landstad, Kirkesalmebog (1903) names it so|God, who turns the times|
+O Hellig-Aand kom til os ned|idx|SSB03 274||O Holy Spirit, come down to us|
+O Helligaand du Skat saa skjøn|idx|ELH 26||O Holy Spirit, thou treasure so fair|
+O Helligaand, med Naadens Haand|same|O Hellig Aand! Med Naadens Haand|Guldberg, Psalme-Bog (1778) names it so|O Holy Spirit! with the hand of grace|
+O Herre Gud din Lære|same|O Herre Gud, din Lære|Psalmebog for Kirke og Hjem (1905) names it so|O Lord God, thy teaching|
+O hjertekjære Gud, som naadig mig har givet|idx|SSB70 134||O dearest God, who graciously hast given me|
+O hjertekjære Jesu Christ|same|O hierte kiære JEsu Christ|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O heart-dear Jesus Christ|
+O Hjertens Ve og Sorg at se|lex|O Traurigkeit, o Herzeleid||O heart's woe and sorrow to see|
+O hvad er det en Herrestand|idx|SSB70 168||O what a lordly estate it is|
+O høie Herre Gud|same|O høie Herre Gud|Landstad, Kirkesalmebog (1903) names it so|O high Lord God|
+O Jesu Christ, som Manddom tog|same|O Jesu Christ, som mandom tog|Finnish Evankeliumikirja (2021) names it so|O Jesus Christ, who took manhood|
+O Jesu, bliv|idx|SSB70 237||O Jesus, remain [my wandering's guiding line]|
+O Jesu, du er min|idx|SSB70 236||O Jesus, thou art mine|
+O Jesu, gaar du da din Vei?|same|O Jesus, gaar du da din Vej|Landstad, Kirkesalmebog (1903) names it so|O Jesus, goest thou then thy way|
+O Jesu, hør mig for din Død|idx|SSB03 386||O Jesus, hear me for thy death|
+O Jesu, kom nu til os ind|idx|SSB70 444||O Jesus, come now in to us|
+O Jesu, Livsens Herre|idx|SSB03 338||O Jesus, Lord of life|
+O Jesu, Præst i Evighed|idx|SSB03 228||O Jesus, priest in eternity|
+O Jesu, se|idx|SSB70 349||O Jesus, see [my shame and woe]|
+O Jesu, som har elsket mig|idx|TLH 349||O Jesus, who have loved me|
+O Jesu, som udi Landflygtighed|same|O Jesu, som udi Landflygtighed|Landstad, Kirkesalmebog (1903) names it so|O Jesus, who in exile|
+O Jesu, Troens dyre Skat|same|O Jesus, Troens dyre Skat|Psalmebog for Kirke og Hjem (1905) names it so|O Jesus, faith's precious treasure|
+O Jesu, Verdens Frelsermand|same|O Jesu, Verdens Frelsermand|Landstad, Kirkesalmebog (1903) names it so|O Jesus, Saviour of the world|
+O Jesu, vogt nu dine Faar|idx|SSB70 17||O Jesus, keep now thy sheep|
+O Jesus, for din Pine|same|O! JEsu, for din pine og død|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O Jesus, for thy pain and death|
+O kjære Jesu, hvad har du bedrevet|idx|LSB 439||O dear Jesus, what hast thou done|
+O kjære Sjæl, fald ydmyg ned|same|O! kiære siel, fald ydmyg ned|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O dear soul, fall humbly down|
+O kjære Sjæl, frygt aldrig mer|same|O kære Sjæl, frygt aldrig mer|Psalmebog for Kirke og Hjem (1905) names it so|O dear soul, fear never more|
+O kjære Sjæl, luk op din Mund|same|O! kiære siel, luk op din mund|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O dear soul, open thy mouth|
+O kjæreste Sjæl, op at vaage|same|O! kiæreste siel, op at vaage|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O dearest soul, up to wake|
+O Lue fra Guds Kjærlighed|same|O Lue fra Guds Kierlighed!|Guldberg, Psalme-Bog (1778) names it so|O flame of God's love!|
+O lytter til, I Folk|idx|SSB70 373||O listen, ye peoples|
+O Menneske, som tror og ved|same|O Menneske, som tror og veed|Landstad, Kirkesalmebog (1903) names it so|O man, who believe and know|
+O Menneske, vil du betænke|idx|SSB03 353||O man, wilt thou consider|
+O Naadens Sol og Sæde|idx|SSB70 170||O sun and seat of grace|
+O seierrige Frelsermand|idx|TLHy 366||O victorious Saviour!|
+O Sjælehyrde, Gud og Mand|same|O! siele-hyrde, Gud og mand|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O shepherd of souls, God and man|
+O Stjerners Skaber i himmelske Hus|lex|Conditor alme siderum||O Creator of the stars in the heavenly house|
+O store Gud, din Kjærlighed|same|O store Gud, din Kærlighed|Psalmebog for Kirke og Hjem (1905) names it so|O great God, your love|
+O syndig Flok, hvo er det, som|same|O syndig Flok, hvo er det, som|Landstad, Kirkesalmebog (1903) names it so|O sinful flock, who is it that [calls to you in the wilderness]|
+O søde Gud, din Kjærlighed|idx|ELH 449||O sweet God, thy love|
+O søde Jesu, lad din Aand|idx|SSB70 194||O sweet Jesus, let thy Spirit|
+O trofaste Gud, Herre Jesu kjær|idx|SSB70 95||O faithful God, dear Lord Jesus|
+O tænk, naar engang samles skal|idx|ELH 590||O think, when once shall be gathered|
+O vaagner op af Verdens Drømme|same|O vaagner op af Verdens Drømme|Landstad, Kirkesalmebog (1903) names it so|O wake up from the dreams of the world|
+O Verden! se din Skaber|idx|LSB 453||O world! see thy Creator|
+O Vingaardsmand|same|O! viingaards-mand|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O vineyard-man|
+O Ægtestand|same|O! ægtestand, du høyt-lyksalig est|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|O wedlock, thou art highly blessed|
+O, at jeg havde tusind Munde|idx|LSB 811||O that I had a thousand mouths|
+O, I Forældre, ser dog paa|same|O, I Forældre, ser dog paa|Landstad, Kirkesalmebog (1903) names it so|O you parents, consider|
+Om Himmeriges Rige saa ville vi tale|same|O! himmeriges rige saa ville vi tale|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Of the kingdom of heaven we would speak|
+Op al den Ting, som Gud har gjort|idx|SSB70 292||Up, every thing that God has made|
+Op Alle, som paa Jorden bor|idx|ELH 52||Up, all who dwell on earth|
+Op Hjerte, Hu, op Sjæl og Sind|same|Op, hierte, hu, op siel og sind|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Up, heart and mind, up, soul and spirit|
+Op, glædes Alle, glædes nu|idx|SSB03 73||Up, rejoice all, rejoice now|
+Op, Sjæl, bryd Søvnen af|same|Op, siel, bryd søvnen af|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Up, soul, break off thy sleep|
+Op, thi Dagen nu frembryder|idx|ELH 95||Up, for the day now breaks forth|
+Op, vaag og bed|idx|ELH 516||Up, watch and pray|
+Op, Zions Vægt're, sover ei|same|Op, Zions Vægt're, sover ei|Landstad, Kirkesalmebog (1903) names it so|Up, Zion's watchmen, do not sleep|
+Ophold os, Gud og Fader kjær|idx|SSB70 13||Uphold us, God and Father dear|
+Ophøiet Jesu, søde Lyst|idx|SSB70 196||Exalted Jesus, sweet delight|
+Os er i Dag en Frelser fød|idx|LSB 391||To us today a Saviour is born|
+Over Kedron Jesus træder|idx|ELH 295||Over Kedron Jesus steps|
+Paa Bjerget har nu Jesus endt|same|Paa Bjerget har nu Jesus endt|Psalmebog for Kirke og Hjem (1905) names it so|On the mountain Jesus has now ended [his sermon]|
+Paa Gud alene|idx|TLHy 350||On God alone I have set my trust|
+Paa Jesu Død og blodig Saar|same|Paa Jesu Død og blodig' Saar|Landstad, Kirkesalmebog (1903) names it so|On Jesus' death and bloody wounds|
+Pengene, som Judas slængte|idx|SSB70 428||The money that Judas flung|
+Rettens Spir nu alt er brækket|idx|SSB70 432||The sceptre of justice is now quite broken|
+Saa from og god|idx|SSB03 234||So gracious and good my shepherd Jesus is|
+Saa sandt jeg lever, siger Gud|idx|KELG 229||As truly as I live, says God|
+Saa skal da Mammon vige|same|Saa skal da Mammon vige|Psalmebog for Kirke og Hjem (1905) names it so|So Mammon shall give way|
+Saa skal dog Satans Rige|idx|ELH 259||So shall indeed Satan's kingdom|
+Saa vidt, som Solens Straaler stige|same|Saa vidt som Solens Straaler stige|Landstad, Kirkesalmebog (1903) names it so|As far as the sun's rays rise|
+Se her er den gjeldbundne Svend|idx|SSB70 390||See, here is the servant bound in debt|
+Se, hvor nu Jesus træder|idx|SSB03 198||See how Jesus now steps forth|
+Sjunge vi af Hjertens Grund|idx|SSB03 449||Let us sing from the heart's ground|
+Skal Kjærlighed sin Prøve staa|same|Skal Kærlighed sin Prøve staa|Psalmebog for Kirke og Hjem (1905) names it so|If love is to stand its test|
+Skriv dig, Jesu, paa mit Hjerte|idx|LSB 422||Write thyself, Jesus, on my heart|
+Skulde jeg min Gud ei prise|idx|LSB 977||Should I not praise my God|
+Slaar sammen alle Hænder|same|Slaar sammen alle Hænder|Landstad, Kirkesalmebog (1903) names it so|Clap all your hands|
+Som den gyldne Sol frembryder|idx|LSB 548||As the golden sun breaks forth|
+Sorrig og Glæde de vandrer tilhobe|idx|SSB03 133||Sorrow and joy walk together|
+Sove I? Hvor kan I sove|idx|SSB70 423||Do you sleep? How can you sleep|
+Staa fast, min Sjæl, staa fast|same|Staa fast, min Sjæl, staa fast|Psalmebog for Kirke og Hjem (1905) names it so|Stand firm, my soul, stand firm|
+Stemmer Alle op at sjunge|same|Stemmer alle op at sjunge|Landstad, Kirkesalmebog (1903) names it so|Strike up, all, to sing|
+Store Gud og Frelsermand|idx|SSB03 69||Great God and Saviour|
+Store Prophete, med himmelske Lære|idx|WELS12 140||Great prophet, with the heavenly teaching|
+Synden gjør Mennesket blind og lam|same|Synden gior mennesket blind|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Sin makes man blind|
+Søde Jesu, Glædens Kilde|same|Søde Jesu, Glædens Kilde|Landstad, Kirkesalmebog (1903) names it so|Sweet Jesus, source of joy|
+Søde Synd, du Vellyst-Engel|idx|SSB70 427||Sweet sin, thou angel of lust|
+Sørg, o kjære Fader, du|same|Sørg, o kjære Fader, du|Landstad, Kirkesalmebog (1903) names it so|Take care, O dear Father, you|
+Sørgendes Husvaler|same|Sørgendes Husvaler, Sandheds Tolk og Taler|Landstad, Kirkesalmebog (1903) names it so|Comforter of the sorrowing, truth's interpreter and speaker|
+Sørger du endnu, min Sjæl|idx|TLHy 237||Dost thou still grieve, my soul|
+Taalmodighed behøves|idx|SSB70 243||Patience is needful|
+Til Ende Aaret haster|same|Til Ende Aaret haster|Guldberg, Psalme-Bog (1778) names it so|The year hastens to its end|
+Troen, Haabet, Kjærlighed|idx|SSB70 361||Faith, hope, love|
+Trofaste Gud, Herre Jesu Christ|idx|SSB03 393||Faithful God, Lord Jesus Christ|
+Tænk, Menneske, paa Enden vel|same|Tænk, Menneske, paa Enden|Landstad, Kirkesalmebog (1903) names it so|Think, man, of the end|probable
+Udi min Angest og Nød|idx|SSB03 143||In my anguish and need|
+Vaagn op, min Sjæl, thi Stunden er|idx|SSB70 52||Wake up, my soul, for the hour is|
+Var Gud ei med os denne Tid|lex|Wär Gott nicht mit uns diese Zeit||Were God not with us at this time|
+Ve mig, at jeg saa mangelund|same|Vee mig at jeg saa mangelund|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|Woe is me that I in so many ways|
+Velsignet være mig hver Gang|idx|SSB70 51||Blessed be every time for me|
+Vi Christum love hver og en|lex|Christum wir sollen loben schon||Christ we should indeed praise|
+Vi kaste atter Garnet|same|Vi kaste atter Garnet|Landstad, Kirkesalmebog (1903) names it so|We cast the net again|
+Vi takker dig, o Gud, vor Fader kjære|same|Vi takke dig, o! Gud, vor Fader kiere|Kingo, Den forordnede Kirke-Psalme-Bog (1699) names it so|We thank thee, O God, our dear Father|
+Vi ønsker vor Brudgom nu og Brud|idx|SSB70 440||We wish our bridegroom now and bride|
+Vil dog Himlen intet tale|idx|SSB70 430||Will heaven, then, say nothing|
+Vil Gud vor Herre ei med os staa|lex|Wo Gott der Herr nicht bei uns hält||If God the Lord does not stand by us|
+Vor Frelse til os kommen er|lex|Es ist das Heil uns kommen her||Our salvation has come to us|
+Vor Gud er idel Kjærlighed|same|Vor Gud er idel Kærlighed|Psalmebog for Kirke og Hjem (1905) names it so|Our God is nothing but love|
+Vor Gud han er saa fast en Borg|lex|Ein feste Burg ist unser Gott||A firm fortress is our God|
+Vor Herre Jesus Krist, Guds Søn|idx|SSB70 9||Our Lord Jesus Christ, God's Son|
+Vor Jesus kan ei noget Herberg finde|same|Vor Jesus kan ei noget Herberg finde|Landstad, Kirkesalmebog (1903) names it so|Our Jesus can find no lodging|
+Vor Tro er den Forvisning paa|same|Vor Tro er den Forvisning paa|Psalmebog for Kirke og Hjem (1905) names it so|Our faith is the assurance of|
+Vor Tro kan gjennem alle Baand|idx|SSB70 174||Our faith can, through all bonds|
+Vort Kors gjør sure Miner|idx|SSB70 164||Our cross makes sour faces|
+Vær glad, o Sjæl, og frygt dog ei|same|Vær glad, o Sjæl, og frygt dog ei|Landstad, Kirkesalmebog (1903) names it so|Be glad, O soul, and do not fear|
+Vær i Korset tro og stille|idx|SSB70 313||Be faithful and still under the cross|
+Vær trøstig, Zion, Jesu Brud|idx|SSB03 123||Be of good cheer, Zion, Jesus' bride|
+Vær velsignet, Naadethrone|same|Vær velsignet, Naade-Throne|Landstad, Kirkesalmebog (1903) names it so|Be blessed, throne of grace|
+Zion klager med stor Smerte|idx|TLH 268||Zion laments with great pain|
+Zions vægter haver Røsten|lex|Wachet auf, ruft uns die Stimme||Zion's watchman lifts his voice|
