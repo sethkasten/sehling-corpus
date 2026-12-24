@@ -1,0 +1,68 @@
+seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,1ste Søndag i Advent,Advent 1,,High Mass,247,245,16,"Fryd dig, du Christi Brud","Rejoice, thou bride of Christ",,Danish,certain,,TLH 57,"O Bride of Christ, Rejoice",,
+2,2den Søndag i Advent,Advent 2,,High Mass,255,252,16,"Luk Øine op, o Christenhed","Open thine eyes, O Christendom",,Danish,certain,,,,"Luk Øjne op, o Kristenhed",Named as Psalmebog for Kirke og Hjem (1905) names it so.
+3,3die Søndag i Advent,Advent 3,,High Mass,173,174,16,"Ak Sandhed, ak Gud hjælpe dig","Ah, Truth, ah, God help thee",,Danish,certain,,,,"Ak Sandhed, ak Gud hjælpe dig",Named as Psalmebog for Kirke og Hjem (1905) names it so.
+4,4de Søndag i Advent,Advent 4,,High Mass,139,139,16,"Op, glædes Alle, glædes nu","Up, rejoice all, rejoice now",,Danish,certain,,SSB03 73,"Op, Glædes Alle, Glædes Nu",,
+5,1ste Juledag,Christmas,,High Mass,143,143,16,Et Barn er født i Bethlehem,A child is born in Bethlehem,,Latin,certain,Puer natus in Bethlehem,,,,
+6,2den Juledag,"Christmas (Second Day, 26 Dec)",,High Mass,164,167,16,"Hil dig, Barn i Krybben lagt","Hail to thee, child laid in the manger",,Danish,certain,,,,"Hil dig, Barn i Krybben lagt",Named as Psalmebog for Kirke og Hjem (1905) names it so.
+7,Søndag imellem Juul og Nytaar,Sunday after Christmas,,High Mass,166,168,16,"Et helligt Liv, en salig Død","A holy life, a blessed death",,Danish,certain,,,,"Et helligt Liv, en salig Død","Named as Landstad, Kirkesalmebog (1903) names it so."
+8,Nytaarsdag,New Year (Circumcision),,High Mass,126,126,16,I Jesu Navn bør al vor Gjerning skee,In Jesus' name should all our work be done,,Danish,certain,,ELH 4,In Jesus Name,,
+9,Søndag efter Nytaar,Sunday after New Year,,High Mass,167,169,16,Da Døden slog Herodes ned,When death struck Herod down,,Danish,certain,,,,Da Døden slog Herodes ned,"Named as Landstad, Kirkesalmebog (1903) names it so."
+10,1ste Søndag efter Hell. tre Konger,Epiphany 1,,High Mass,168,170,16,Hvor stor er dog den Glæde,How great indeed is the joy,,Danish,certain,,SSB03 125,Hvor Stor Er Dog Den Glæde,,
+11,2den Søndag efter Hell. tre Konger,Epiphany 2,,High Mass,177,178,16,Hvor saligt var det Ægtepar,How blessed was the married couple,,Danish,certain,,,,Hvor saligt var det Ægtepar,"Named as Landstad, Kirkesalmebog (1903) names it so."
+12,3die Søndag efter Hell. tre Konger,Epiphany 3,,High Mass,41,44,16,Rind nu op i Jesu Navn,Rise up now in Jesus' name,,Danish,,,,,,
+13,4de Søndag efter Hell. tre Konger,Epiphany 4,,High Mass,176,177,16,Hvad er det for en Snekke,What kind of a boat is this,,Danish,certain,,,,Hvad er det for en Snekke,"Named as Landstad, Kirkesalmebog (1903) names it so."
+14,5te Søndag efter Hell. tre Konger,Epiphany 5,,High Mass,185,186,16,"O Gud, hvor sørgelig","O God, how sorrowful",,Danish,,,,,,
+15,6te Søndag efter Hell. tre Konger,Epiphany 6,,High Mass,187,188,16,Jeg løfter Sjæl og Øie op,I lift up soul and eye,,Danish,certain,,,,Jeg løfter Sjæl og Øie op,"Named as Landstad, Kirkesalmebog (1903) names it so."
+16,Søndag Septuagesima,Septuagesima,,High Mass,183,183,16,Guds Naade og Aarvaagenhed,God's grace and watchfulness,,Danish,certain,,,,Guds Naade og Aarvaagenhed,"Named as Landstad, Kirkesalmebog (1903) names it so."
+17,Søndag Sexagesima,Sexagesima,,High Mass,184,185,16,"O Herre Gud, din Lære","O Lord God, thy teaching",,Danish,certain,,,,"O Herre Gud, din Lære",Named as Psalmebog for Kirke og Hjem (1905) names it so.
+18,Fastelavns Søndag,Quinquagesima (Estomihi),,High Mass,322,317,16,Mig længes nu at træde,I long now to step,,Danish,,,,,,
+19,1ste Søndag i Fasten,Lent 1 (Invocavit),,High Mass,321,316,16,Nu bør ei Synden mere,Now sin shall no more [reign],,Danish,certain,,SSB03 321,Nu Bør Ei Synden Mere,,
+20,2den Søndag i Fasten,Lent 2 (Reminiscere),,High Mass,336,328,16,"Jesu, din søde Forening at smage","Jesus, to taste thy sweet union",,Danish,certain,,SSB03 360,"Jesus, I Long for Thy Blessed Communion",,"Stanzas 5, 6, 7."
+21,3die Søndag i Fasten,Lent 3 (Oculi),,High Mass,251,249,16,Vor Gud han er saa fast en Borg,"Our God, he is so firm a fortress",,German,certain,Ein feste Burg ist unser Gott,,,,
+22,Midfaste Søndag,Lent 4 (Laetare),,High Mass,289,288,17,Hvad kan der times os for Nød,What distress can befall us,,German,certain,Was kann uns kommen an für Not,,,,
+23,Mariæ Bebudelses Søndag,Annunciation (25 March),,High Mass,138,138,17,Nu kom der Bud fra Englechor,Now word came from the angel choir,,Danish,certain,,,,Nu kom der Bud fra Englekor,"Named as Landstad, Kirkesalmebog (1903) names it so."
+24,Palmesøndag,Palm Sunday,,High Mass,189,191,17,"Seer, hvor nu Jesus træder",See how Jesus now goes forth,,Danish,certain,,,,"Se, hvor nu Jesus træder","Named as Landstad, Kirkesalmebog (1903) names it so."
+25,Skærtorsdag,Maundy Thursday,,High Mass,346,338,17,Vor Herres Jesu Mindefest,Our Lord Jesus' feast of remembrance,,Latin,probable,,LBW 316,"Jesus, the Very Thought of Thee",,
+26,Langfredag,Good Friday,,High Mass,205,209,17,Gak under Jesu Kors at staae,Go to stand beneath Jesus' cross,,Danish,certain,,,,Gak under Jesu Kors at staa,"Named as Landstad, Kirkesalmebog (1903) names it so."
+27,1ste Paaskedag,Easter,,High Mass,225,224,17,I Døden Jesus blunded,In death Jesus slumbered,,Danish,certain,,SSB03 213,I Døden Jesus Blunded,,
+28,2den Paaskedag,Easter Monday,,High Mass,493,479,17,Hvor lifligt er det dog at gaae,How lovely it is to walk,,Danish,certain,,,,Hvor lifligt er det dog at gaa,"Named as Landstad, Kirkesalmebog (1903) names it so."
+29,1ste Søndag efter Paaske,Easter 1 (Quasimodogeniti),,High Mass,299,296,17,"Jesus, som iblandt os staaer","Jesus, who standest among us",,Danish,certain,,,,"Jesu, som iblandt os staar","Named as Landstad, Kirkesalmebog (1903) names it so."
+30,2den Søndag efter Paaske,Easter 2 (Misericordias Domini),,High Mass,292,291,17,Min Frelser er min Hyrde god,My Saviour is my good shepherd,,Danish,,,,,,
+31,3die Søndag efter Paaske,Easter 3 (Jubilate),,High Mass,496,482,17,"Min Jesu, du min Sjæletrøst","My Jesus, thou comfort of my soul",,Danish,certain,,SSB03 239,"Min Jesu, Du Min Sjæles Trøst",,
+32,Store Bededag,General Prayer Day (Store Bededag),,High Mass,418,395,17,"Ak, vidste du, som gaaer i Syndens Lænke","Ah, if thou knewest, who walkest in sin's chain",,Danish,certain,,,,"Ak, vidste du, som gaar i Syndens Lænker","Named as Landstad, Kirkesalmebog (1903) names it so."
+33,4de Søndag efter Paaske,Easter 4 (Cantate),,High Mass,490,476,17,"O Jesu, gaaer du da din Vei","O Jesus, goest thou then thy way",,Danish,certain,,,,"O Jesus, gaar du da din Vej","Named as Landstad, Kirkesalmebog (1903) names it so."
+34,5te Søndag efter Paaske,Easter 5 (Rogate),,High Mass,472,455,17,Falder paa dig Modgangs Hede,If adversity's heat falls on thee,,Danish,certain,,,,Falder paa dig Modgangs Hede,Named as Psalmebog for Kirke og Hjem (1905) names it so.
+35,Christi Himmelfartsdag,Ascension,,High Mass,237,236,17,"Min Sjæl og Aand, opmuntre dig","My soul and spirit, take heart",,Danish,certain,,,,Min Siel og Aand opmuntre dig,"Named as Guldberg, Psalme-Bog (1778) names it so."
+36,6te Søndag efter Paaske,Sunday after Ascension (Exaudi),,High Mass,275,273,17,Fra Himlen Herrens Aand nedfoer,From heaven the Lord's Spirit came down,,Danish,certain,,,,Fra Himlen Herrens Aand nedfoer,Named as Psalmebog for Kirke og Hjem (1905) names it so.
+37,1ste Pintsedag,Pentecost,,High Mass,274,272,17,"Klar op, min Sjæl, gjør dig bered","Brighten, my soul, make thyself ready",,Danish,certain,,,,Klar op min Siel! giør dig bereed,"Named as Guldberg, Psalme-Bog (1778) names it so."
+38,2den Pintsedag,Pentecost Monday,,High Mass,442,424,17,Den Idræt Gud er tækkelig,The work that is pleasing to God,,Danish,certain,,SSB03 287,Den Idræt Gud Er Tækkelig,,
+39,Trinitatis Søndag,Trinity Sunday,,High Mass,282,280,17,Den christne Kirkes skjønne Navn,The Christian church's fair name,,Danish,certain,,,,Den kristne Kirkes skønne Navn,Named as Psalmebog for Kirke og Hjem (1905) names it so.
+40,1ste Søndag efter Trinitatis,Trinity 1,,High Mass,482,465,17,"Far, Verden, far vel","Farewell, world, farewell",,Danish,certain,,SSB03 396,"Far, Verden, Far Vel",,
+41,2den Søndag efter Trinitatis,Trinity 2,,High Mass,489,474,17,Hvo vil med til Himmerige,Who will come along to heaven,,Danish,certain,,,,Hvo vil med til Himmerige,"Named as Landstad, Kirkesalmebog (1903) names it so."
+42,3die Søndag efter Trinitatis,Trinity 3,,High Mass,182,183,17,"O du, de Angergivnes Ven","O thou, friend of the contrite",,Danish,,,,,,
+43,4de Søndag efter Trinitatis,Trinity 4,,High Mass,528,513,17,Hvor seer det ud i Verdens Ørk,How things look in the world's wilderness,,Danish,certain,,,,Hvor ser det ud i Verdens Ørk,"Named as Landstad, Kirkesalmebog (1903) names it so."
+44,5te Søndag efter Trinitatis,Trinity 5,,High Mass,174,175,17,Ved Galilæerhavets Bred,By the shore of the Sea of Galilee,,Danish,certain,,,,Ved Galilæerhavets Bred,Named as Psalmebog for Kirke og Hjem (1905) names it so.
+45,6te Søndag efter Trinitatis,Trinity 6,,High Mass,404,382,17,Din Synd den gjør dig blind og lam,"Thy sin, it makes thee blind and lame",,Danish,certain,,,,Din Synd den gjør dig blind og lam,"Named as Landstad, Kirkesalmebog (1903) names it so."
+46,7de Søndag efter Trinitatis,Trinity 7,,High Mass,39,41,17,Befal du dine Veie,Commit thy ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+47,8de Søndag efter Trinitatis,Trinity 8,,High Mass,447,430,17,Hvo Jesum med sin Mund bekjender,Whoever confesses Jesus with his mouth,,Danish,,,,,,
+48,9de Søndag efter Trinitatis,Trinity 9,,High Mass,536,520,17,"De Rige byd, at de sig ei",Charge the rich that they [be] not [high-minded],,Danish,certain,,,,"De rige byd, at de sig ej",Named as Psalmebog for Kirke og Hjem (1905) names it so.
+49,10de Søndag efter Trinitatis,Trinity 10,,High Mass,180,181,17,"Jesus græder, Verden leer","Jesus weeps, the world laughs",,Danish,certain,,,,Jesus græder; — Verden leer,Named as Icelandic hymnal (1886) names it so.
+50,11te Søndag efter Trinitatis,Trinity 11,,High Mass,330,322,17,"Kom, Hjerte, tag dit Regnebræt","Come, heart, take thy reckoning-board",,Danish,certain,,,,"Kom, Hjerte, tag dit Regnebræt","Named as Landstad, Kirkesalmebog (1903) names it so."
+51,12te Søndag efter Trinitatis,Trinity 12,,High Mass,470,453,17,"Bryd frem, mit Hjertes Trang at lindre","Break forth, to ease my heart's longing",,Danish,certain,,,,"Bryd frem, mit Hjertes Trang at lindre","Named as Landstad, Kirkesalmebog (1903) names it so."
+52,13de Søndag efter Trinitatis,Trinity 13,,High Mass,517,503,17,Vor Gud er idel Kjærlighed,Our God is nothing but love,,Danish,certain,,SSB03 298,Vor Gud Er Idel Kjærlighed,,
+53,14de Søndag efter Trinitatis,Trinity 14,,High Mass,459,440,18,Hvordan takke vi vor Herre,How shall we thank our Lord,,Danish,certain,,,,Hvordan takke vi vor Herre,Named as Psalmebog for Kirke og Hjem (1905) names it so.
+54,15de Søndag efter Trinitatis,Trinity 15,,High Mass,26,29,18,"Min Sjæl, hvi vil du græmme dig","My soul, why wilt thou grieve",,Danish,,,,,,
+55,16de Søndag efter Trinitatis,Trinity 16,,High Mass,566,547,18,Naar jeg betænker ret den Stund,When I rightly consider the hour,,Danish,,,,,,
+56,17de Søndag efter Trinitatis,Trinity 17,,High Mass,357,346,18,Søndag Morgen fra de Døde,On Sunday morning from the dead,,Danish,,,,,,
+57,18de Søndag efter Trinitatis,Trinity 18,,High Mass,440,422,18,"Til dig alene, Jesu Christ","To thee alone, Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+58,19de Søndag efter Trinitatis,Trinity 19,,High Mass,423,402,18,"Af Dybsens Nød, o Gud, til dig","Out of the depth's distress, O God, to thee",,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+59,20de Søndag efter Trinitatis,Trinity 20,,High Mass,414,391,18,"Jesu, Livets rige Kilde","Jesus, rich fountain of life",,Danish,certain,,,,"Jesu, Livets rige Kilde","Named as Landstad, Kirkesalmebog (1903) names it so."
+60,21de Søndag efter Trinitatis,Trinity 21,,High Mass,477,460,18,"Du bange Sjæl, hør Trøstens Bud","Thou anxious soul, hear the word of comfort",,Danish,,,,,,
+61,Alle Helgens Dag,All Saints (1 Nov),,High Mass,305,301,18,"Lover Gud, I Christne fromme","Praise God, ye devout Christians",,Danish,certain,,,,"Lover Gud, I Kristne fromme","Named as Landstad, Kirkesalmebog (1903) names it so."
+62,22de Søndag efter Trinitatis,Trinity 22,,High Mass,527,511,18,Hvor deilig skal Guds Kirke staae,How lovely shall God's church stand,,Danish,certain,,ELH 418,How Fair the Church of Christ Shall Stand,,
+63,23de Søndag efter Trinitatis,Trinity 23,,High Mass,480,463,18,"Din Kirke, gode Gud","Thy church, good God",,Danish,certain,,,,"Din Kirke, gode Gud",Named as Psalmebog for Kirke og Hjem (1905) names it so.
+64,24de Søndag efter Trinitatis,Trinity 24,,High Mass,435,415,18,Der er et helligt Værge,There is a holy defence,,Danish,certain,,,,Der er et helligt Værge,Named as Psalmebog for Kirke og Hjem (1905) names it so.
+65,25de Søndag efter Trinitatis,Trinity 25,,High Mass,417,394,18,"Jerusalem, din Aske jeg beskuer","Jerusalem, I behold thine ashes",,Danish,certain,,,,"Jerusalem, din Aske jeg beskuer",Named as Psalmebog for Kirke og Hjem (1905) names it so.
+66,26de Søndag efter Trinitatis,Trinity 26,,High Mass,500,486,18,Lov og Tak og evig Priis,Praise and thanks and everlasting glory,,Danish,certain,,,,Lov og Tak og evig Priis,Named as Psalmebog for Kirke og Hjem (1905) names it so.
+67,27de Søndag efter Trinitatis,Trinity 27,,High Mass,187,188,18,Jeg løfter Sjæl og Øie op,I lift up soul and eye,,Danish,certain,,,,Jeg løfter Sjæl og Øie op,"Named as Landstad, Kirkesalmebog (1903) names it so."

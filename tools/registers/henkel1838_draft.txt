@@ -1,0 +1,294 @@
+# Paul Henkel, Church Hymn Book, 2nd ed. enlarged by Ambrose Henkel (New Market, Va.: Solomon Henkel, 1838), nos. 17-308 "For the Gospels and Epistles throughout the ecclesiastical year"; archive.org churchhymnbook00henk (complete copy), image = printed page + 17; first lines from the book's own index
+# number|day as printed|day|reading|page|first line
+17|First Sunday in Advent|Advent 1|Gospel|10|Come, O thou Prince of glory, come
+18|First Sunday in Advent|Advent 1|Gospel|11|Could we, O Savior! worthy be
+19|First Sunday in Advent|Advent 1|Epistle|12|We are by the apostle taught
+20|First Sunday in Advent|Advent 1|Epistle|12|How bless'd are they who always keep
+21|Second Sunday in Advent|Advent 2|Gospel|13|Ye nations, who on earth do dwell
+22|Second Sunday in Advent|Advent 2|Gospel|14|How great, how terrible that God
+23|Second Sunday in Advent|Advent 2|Epistle|15|God's faithful promises are sure
+24|Second Sunday in Advent|Advent 2|Epistle|16|Lo ! what an entertaining sight
+25|Third Sunday in Advent|Advent 3|Gospel|16|When John in prison came to hear
+26|Third Sunday in Advent|Advent 3|Gospel|17|Behold, the blind their sight receive
+27|Third Sunday in Advent|Advent 3|Epistle|17|As faithful shepherds of the Lord
+28|Third Sunday in Advent|Advent 3|Epistle|18|High on his everlasting throne
+29|Fourth Sunday in Advent|Advent 4|Gospel|19|The priests and Levites sent to John
+30|Fourth Sunday in Advent|Advent 4|Gospel|20|Now be the God of Israel bless'd
+31|Fourth Sunday in Advent|Advent 4|Epistle|21|Rejoice ye in the Lord
+32|Fourth Sunday in Advent|Advent 4|Epistle|21|Sweet is the mem'ry of thy grace
+33|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Gospel|22|Long did both kings and prophets wait
+34|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Gospel|23|Whilst shepherds kept their flocks by night
+35|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Gospel|24|Immanuel! we sing thy praise
+36|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Gospel|25|The Lord is come ; the heav'ns proclaim
+37|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Gospel|25|While shepherds watch'd their flocks by night
+38|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Gospel|26|Glory to God ! who reigns above
+39|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Gospel|27|Behold, the grace appears
+40|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Epistle|28|The bless'd and saving grace of God
+41|The nativity of our Lord, or the birth-day of Christ, commonly called Christmas-day|Christmas|Epistle|29|Joy to the world, the Lord is come
+42|Second Christmas|Christmas (Second Day, 26 Dec)|Gospel|30|O mighty God, thou virgin's son
+43|Second Christmas|Christmas (Second Day, 26 Dec)|Gospel|30|Jesus, thou everlasting Word
+44|Second Christmas|Christmas (Second Day, 26 Dec)|Epistle|31|When Jesus did from heav'n descend
+45|Second Christmas|Christmas (Second Day, 26 Dec)|Epistle|32|Lord, we confess our num'rous faults
+46|Sunday after Christmas|Sunday after Christmas|Gospel|32|O thou from all eternity
+47|Sunday after Christmas|Sunday after Christmas|Gospel|33|Lord, at thy temple we appear
+48|Sunday after Christmas|Sunday after Christmas|Epistle|34|We cannot be the heirs of grace
+49|Sunday after Christmas|Sunday after Christmas|Epistle|35|Not all the nobles of the earth
+50|Circumcision of Christ, and New-Year's day|New Year (Circumcision)|Gospel|36|Didst thou, O Savior! condescend
+51|Circumcision of Christ, and New-Year's day|New Year (Circumcision)|Gospel|36|The promise was divinely free
+52|New-Year's day|New Year (Circumcision)|Gospel|37|The christian church should well partake
+53|New-Year's day|New Year (Circumcision)|Gospel|38|The Lord of earth and sky
+54|New-Year's day|New Year (Circumcision)|Gospel|39|Grant us, O Lord, we humbly pray
+55|New-Year's day|New Year (Circumcision)|Gospel|40|God of our lives ! thy constant care
+56|New-Year's day|New Year (Circumcision)|Gospel|40|Great God! we sing that mighty hand
+57|New-Year's day|New Year (Circumcision)|Gospel|41|And now my soul, another year
+58|New-Year's day|New Year (Circumcision)|Epistle|42|The way of life remain'd conceal'd
+59|New-Year's day|New Year (Circumcision)|Epistle|42|To our almighty Maker, God
+60|First Sunday after New-Year|Sunday after New Year|Gospel|43|When Jesus unto Jordan came
+61|First Sunday after New-Year|Sunday after New Year|Gospel|44|Jesus, our Lord, ascend thy throne
+62|First Sunday after New-Year|Sunday after New Year|Epistle|44|When times of troubles are at hand
+63|First Sunday after New-Year|Sunday after New Year|Epistle|45|Am I a soldier of the cross
+64|The Epiphany, or Manifestation of Christ|Epiphany|Gospel|46|O King of glory, David's son
+65|The Epiphany, or Manifestation of Christ|Epiphany|Gospel|47|Ye worlds of light, that roll so near
+66|The Epiphany, or Manifestation of Christ|Epiphany|Epistle|48|Arise and shine, thy light is come
+67|The Epiphany, or Manifestation of Christ|Epiphany|Epistle|48|O thou whose beams serenely bright
+68|First Sunday after Epiphany|Epiphany 1|Gospel|49|When Jesus in the temple stay'd
+69|First Sunday after Epiphany|Epiphany 1|Gospel|50|As pants the hart for cooling springs
+70|First Sunday after Epiphany|Epiphany 1|Epistle|51|To be a holy sacrifice
+71|First Sunday after Epiphany|Epiphany 1|Epistle|51|Lo, what a pleasing sight
+72|Second Sunday after Epiphany|Epiphany 2|Gospel|52|To such is bless'd their marriage-day
+73|Second Sunday after Epiphany|Epiphany 2|Gospel|53|My God, how cheering is the sound
+74|Second Sunday after Epiphany|Epiphany 2|Epistle|54|O precious gift from God above
+75|Second Sunday after Epiphany|Epiphany 2|Epistle|54|Instruct me in thy statutes, Lord
+76|Third Sunday after Epiphany|Epiphany 3|Gospel|55|The leper in his painful case
+77|Third Sunday after Epiphany|Epiphany 3|Gospel|56|When the poor leper's case I read
+78|Third Sunday after Epiphany|Epiphany 3|Epistle|57|To be at peace with ev'ry man
+79|Third Sunday after Epiphany|Epiphany 3|Epistle|58|Behold the love, the gen'rous love
+80|Fourth Sunday after Epiphany|Epiphany 4|Gospel|59|When the distress'd disciples were
+81|Fourth Sunday after Epiphany|Epiphany 4|Gospel|59|Thy works of glory, mighty Lord
+82|Fourth Sunday after Epiphany|Epiphany 4|Epistle|60|It is a duty christians owe
+83|Fourth Sunday after Epiphany|Epiphany 4|Epistle|61|Thus saith the first, the great command
+84|Fifth Sunday after Epiphany|Epiphany 5|Gospel|62|Ye christian men, pray notice well
+85|Fifth Sunday after Epiphany|Epiphany 5|Gospel|62|Though in the earthly church below
+86|Fifth Sunday after Epiphany|Epiphany 5|Epistle|63|In unity and peace
+87|Fifth Sunday after Epiphany|Epiphany 5|Epistle|64|And is the gospel peace and love
+88|Sixth Sunday after Epiphany|Epiphany 6|Gospel|64|When Christ was on the mount reveal'd
+89|Sixth Sunday after Epiphany|Epiphany 6|Gospel|65|When at a distance, Lord, we trace
+90|Sixth Sunday after Epiphany|Epiphany 6|Epistle|66|God's word of prophecies is giv'n
+91|Sixth Sunday after Epiphany|Epiphany 6|Epistle|67|When Israel through the desert pass'd
+92|Septuagesima|Septuagesima|Gospel|67|In parables the Lord doth shew
+93|Septuagesima|Septuagesima|Gospel|69|Let ev'ry mortal ear attend
+94|Septuagesima|Septuagesima|Epistle|70|Supported by especial grace
+95|Septuagesima|Septuagesima|Epistle|70|Awake, my soul, stretch ev'ry nerve
+96|Sexagesima|Sexagesima|Gospel|71|A sower that goes forth to sow
+97|Sexagesima|Sexagesima|Gospel|72|A sower is gone forth to sow
+98|Sexagesima|Sexagesima|Epistle|73|The faithful servants of the Lord
+99|Sexagesima|Sexagesima|Epistle|74|Let me but hear my Savior say
+100|Quinquagesima Sunday, or Sunday before Lent|Quinquagesima (Estomihi)|Gospel|74|A certain beggar, poor and blind
+101|Quinquagesima Sunday, or Sunday before Lent|Quinquagesima (Estomihi)|Gospel|75|Mercy, O thou son of David
+102|Quinquagesima Sunday, or Sunday before Lent|Quinquagesima (Estomihi)|Epistle|76|Could I with tongues of angels speak
+103|Quinquagesima Sunday, or Sunday before Lent|Quinquagesima (Estomihi)|Epistle|77|Did I possess the gift of tongues
+104|The first day of Lent, or Ash-Wednesday|Ash Wednesday|Gospel|77|Not in deception or disguise
+105|The first day of Lent, or Ash-Wednesday|Ash Wednesday|Gospel|78|God is a spirit just and wise
+106|The first day of Lent, or Ash-Wednesday|Ash Wednesday|Epistle|79|Turn ye to me, thus saith the Lord
+107|The first day of Lent, or Ash-Wednesday|Ash Wednesday|Epistle|80|How oft, alas ! this wretched heart
+108|First Sunday in Lent, called Invocavit|Lent 1 (Invocavit)|Gospel|80|How great was our dear Lord's distress
+109|First Sunday in Lent, called Invocavit|Lent 1 (Invocavit)|Gospel|81|My dear Redeemer, and my Lord
+110|First Sunday in Lent, called Invocavit|Lent 1 (Invocavit)|Epistle|82|Should we receive that grace in vain
+111|First Sunday in Lent, called Invocavit|Lent 1 (Invocavit)|Epistle|83|Now is th' accepted time
+112|Second Sunday in Lent, called Reminiscere|Lent 2 (Reminiscere)|Gospel|83|Pray'r will at last an answer gain
+113|Second Sunday in Lent, called Reminiscere|Lent 2 (Reminiscere)|Gospel|84|Oh, what amazing words of grace
+114|Second Sunday in Lent, called Reminiscere|Lent 2 (Reminiscere)|Epistle|85|The truth which christians once receiv'd
+115|Second Sunday in Lent, called Reminiscere|Lent 2 (Reminiscere)|Epistle|85|So let our lips and lives express
+116|Third Sunday in Lent, called Oculi|Lent 3 (Oculi)|Gospel|86|A palace is the sinner's heart
+117|Third Sunday in Lent, called Oculi|Lent 3 (Oculi)|Gospel|87|Ye, who in former days
+118|Third Sunday in Lent, called Oculi|Lent 3 (Oculi)|Epistle|88|Ye who profess the Lord to love
+119|Third Sunday in Lent, called Oculi|Lent 3 (Oculi)|Epistle|88|My God, accept my early vows
+120|Fourth Sunday in Lent, called Laetare|Lent 4 (Laetare)|Gospel|89|Grant us, dear Lord, our daily bread
+121|Fourth Sunday in Lent, called Laetare|Lent 4 (Laetare)|Gospel|90|Jesus, thou art the living bread
+122|Fourth Sunday in Lent, called Laetare|Lent 4 (Laetare)|Epistle|90|As the Galatians vainly dream'd
+123|Fourth Sunday in Lent, called Laetare|Lent 4 (Laetare)|Epistle|91|Hark ! how from Sinai's mount proceeds
+124|Fifth Sunday in Lent, called Judica|Lent 5 (Judica)|Gospel|92|When Jesus taught the Jews of old
+125|Fifth Sunday in Lent, called Judica|Lent 5 (Judica)|Gospel|93|And will the God of grace
+126|Fifth Sunday in Lent, called Judica|Lent 5 (Judica)|Epistle|94|Jesus, the great High Priest
+127|Fifth Sunday in Lent, called Judica|Lent 5 (Judica)|Epistle|94|Jesus, in thee our eyes behold
+128|Sixth Sunday in Lent, called Palm Sunday, or Sunday before Easter|Palm Sunday|Gospel|95|Zion, receive thy glorious King
+129|Sixth Sunday in Lent, called Palm Sunday, or Sunday before Easter|Palm Sunday|Gospel|96|Hosanna to the royal Son
+130|Sixth Sunday in Lent, called Palm Sunday, or Sunday before Easter|Palm Sunday|Epistle|97|We should possess the Savior's mind
+131|Sixth Sunday in Lent, called Palm Sunday, or Sunday before Easter|Palm Sunday|Epistle|97|What equal honors shall we bring
+132|Maundy-Thursday, or Thursday before Easter|Maundy Thursday|Gospel|98|To show how humble christians ought
+133|Maundy-Thursday, or Thursday before Easter|Maundy Thursday|Gospel|99|Behold, where in a mortal form
+134|Maundy-Thursday, or Thursday before Easter|Maundy Thursday|Epistle|100|The time of Jesus being at hand
+135|Maundy-Thursday, or Thursday before Easter|Maundy Thursday|Epistle|101|'Twas on that dark, that doleful night
+136|Good-Friday|Good Friday|Gospel|102|Ye wretched sons of men draw near
+137|Good-Friday|Good Friday|Gospel|102|O let me look to Golgotha
+138|Good-Friday|Good Friday|Gospel|103|When Jesus on the cross I see
+139|Good-Friday|Good Friday|Gospel|104|What caus'd a deep and mournful sound
+140|Good-Friday|Good Friday|Gospel|104|Thus saith the ruler of the skies
+141|Good-Friday|Good Friday|Gospel|105|He dies, the friend of sinners, dies
+142|Good-Friday|Good Friday|Gospel|106|Behold the loving Son of God
+143|Good-Friday|Good Friday|Gospel|107|Now let our lips, with holy fear
+144|Good-Friday|Good Friday|Epistle|108|Who hath believ'd thy sacred word
+145|Good-Friday|Good Friday|Epistle|109|When I survey the wondrous cross
+146|Feast of Easter|Easter|Gospel|110|To Jesus Christ, our living head
+147|Feast of Easter|Easter|Gospel|110|The Lord is ris'n indeed
+148|Feast of Easter|Easter|Gospel|111|Christ, the Lord, is ris'n to-day
+149|Feast of Easter|Easter|Gospel|112|Why did the nations join to slay
+150|Feast of Easter|Easter|Epistle|113|The feast of Easter was enjoin'd
+151|Feast of Easter|Easter|Epistle|113|Lo, the destroying angel flies
+152|Easter Monday|Easter Monday|Gospel|114|Why should we fear the pow'rs of hell
+153|Easter Monday|Easter Monday|Gospel|115|This is for us a happy day
+154|Easter Monday|Easter Monday|Epistle|115|O blessed truth the gospel shews
+155|Easter Monday|Easter Monday|Epistle|116|With eye impartial, heav'n's high King
+156|The first Sunday after Easter, called Quasimodogeniti|Easter 1 (Quasimodogeniti)|Gospel|117|When the disciples refuge sought
+157|The first Sunday after Easter, called Quasimodogeniti|Easter 1 (Quasimodogeniti)|Gospel|117|How tedious and tasteless the hours
+158|The first Sunday after Easter, called Quasimodogeniti|Easter 1 (Quasimodogeniti)|Epistle|118|The soul renew'd by grace divine
+159|The first Sunday after Easter, called Quasimodogeniti|Easter 1 (Quasimodogeniti)|Epistle|119|Let all our tongues be one
+160|Second Sunday after Easter, called Misericordias|Easter 2 (Misericordias Domini)|Gospel|120|Jesus the great and mighty Lord
+161|Second Sunday after Easter, called Misericordias|Easter 2 (Misericordias Domini)|Gospel|121|While my Redeemer 's near
+162|Second Sunday after Easter, called Misericordias|Easter 2 (Misericordias Domini)|Epistle|122|That great example Jesus set
+163|Second Sunday after Easter, called Misericordias|Easter 2 (Misericordias Domini)|Epistle|123|God of my mercy and my praise
+164|Third Sunday after Easter, called Jubilate|Easter 3 (Jubilate)|Gospel|124|When Christ let his disciples know
+165|Third Sunday after Easter, called Jubilate|Easter 3 (Jubilate)|Gospel|125|O God, my Sun, thy blissful rays
+166|Third Sunday after Easter, called Jubilate|Easter 3 (Jubilate)|Epistle|125|How bless'd are they who always strive
+167|Third Sunday after Easter, called Jubilate|Easter 3 (Jubilate)|Epistle|126|In vain men talk of living faith
+168|Fourth Sunday after Easter, called Cantate|Easter 4 (Cantate)|Gospel|126|O precious word the Savior spake
+169|Fourth Sunday after Easter, called Cantate|Easter 4 (Cantate)|Gospel|127|Come, gracious Spirit, heav'nly Dove
+170|Fourth Sunday after Easter, called Cantate|Easter 4 (Cantate)|Epistle|128|From God above the God of heav'n
+171|Fourth Sunday after Easter, called Cantate|Easter 4 (Cantate)|Epistle|129|Father, to thee my soul I lift
+172|Fifth Sunday after Easter, called Rogate|Easter 5 (Rogate)|Gospel|129|Great comforts does the Savior give
+173|Fifth Sunday after Easter, called Rogate|Easter 5 (Rogate)|Gospel|130|Father divine, thy piercing eye
+174|Fifth Sunday after Easter, called Rogate|Easter 5 (Rogate)|Epistle|131|Not only hearers of the word
+175|Fifth Sunday after Easter, called Rogate|Easter 5 (Rogate)|Epistle|131|Mistaken souls, that dream of heav'n
+176|Ascension-Day|Ascension|Gospel|132|When Jesus' time had fully come
+177|Ascension-Day|Ascension|Gospel|133|Our Lord is risen from the dead
+178|Ascension-Day|Ascension|Gospel|133|It is the voice of love divine
+179|Ascension-Day|Ascension|Gospel|134|Now let us raise our cheerful strains
+180|Ascension-Day|Ascension|Epistle|134|Jesus our Lord to heav'n is gone
+181|Ascension-Day|Ascension|Epistle|135|Oh for a shout of sacred joy
+182|Sunday after Ascension-Day|Sunday after Ascension (Exaudi)|Gospel|136|Christ's servants should not be afraid
+183|Sunday after Ascension-Day|Sunday after Ascension (Exaudi)|Gospel|137|Lord, hast thou made me know thy ways
+184|Sunday after Ascension-Day|Sunday after Ascension (Exaudi)|Epistle|137|Be sober, watching unto pray'r
+185|Sunday after Ascension-Day|Sunday after Ascension (Exaudi)|Epistle|138|Blest is the man, whose breast can move
+186|Whitsunday|Pentecost|Gospel|138|How bless'd are they who love the Lord
+187|Whitsunday|Pentecost|Gospel|139|O Comforter of God, come down
+188|Whitsunday|Pentecost|Gospel|140|Jesus, we on thy word depend
+189|Whitsunday|Pentecost|Epistle|140|Come, O thou blessed Comforter
+190|Whitsunday|Pentecost|Epistle|141|Great was the day, the joy was great
+191|Whitsun-Monday|Pentecost Monday|Gospel|142|God lov'd the world beyond degree
+192|Whitsun-Monday|Pentecost Monday|Gospel|142|Not to condemn the sons of men
+193|Whitsun-Monday|Pentecost Monday|Epistle|143|Come, blessed Spirit, from above
+194|Whitsun-Monday|Pentecost Monday|Epistle|144|Dear Lord! and shall thy Spirit rest
+195|Trinity-Sunday|Trinity Sunday|Gospel|145|How bless'd are they who take delight
+196|Trinity-Sunday|Trinity Sunday|Gospel|145|Sinners! this solemn truth regard
+197|Trinity-Sunday|Trinity Sunday|Gospel|146|When Isra'l's grieving tribes complain'd
+198|Trinity-Sunday|Trinity Sunday|Gospel|147|So did the Hebrew prophet raise
+199|Trinity-Sunday|Trinity Sunday|Epistle|147|O highth and depth of boundless love
+200|Trinity-Sunday|Trinity Sunday|Epistle|148|Father, how wide thy glories shine
+201|Sunday 1 after Trinity|Trinity 1|Gospel|149|A worldling, wretched, vile, and base
+202|Sunday 1 after Trinity|Trinity 1|Gospel|150|In what confusion earth appears
+203|Sunday 1 after Trinity|Trinity 1|Epistle|151|O may I know the grace of God
+204|Sunday 1 after Trinity|Trinity 1|Epistle|152|Happy the heart, where graces reign
+205|Sunday 2 after Trinity|Trinity 2|Gospel|152|Ye sons of men, come, one and all
+206|Sunday 2 after Trinity|Trinity 2|Gospel|153|The King of heav'n his table spreads
+207|Sunday 2 after Trinity|Trinity 2|Epistle|154|O christian brethren, marvel not
+208|Sunday 2 after Trinity|Trinity 2|Epistle|155|Blest be the tie that binds
+209|Sunday 3 after Trinity|Trinity 3|Gospel|155|Jesus poor sinners will receive
+210|Sunday 3 after Trinity|Trinity 3|Gospel|156|When some kind shepherd from his fold
+211|Sunday 3 after Trinity|Trinity 3|Epistle|157|Cast all your cares upon the Lord
+212|Sunday 3 after Trinity|Trinity 3|Epistle|158|When night descends in sable guise
+213|Sunday 4 after Trinity|Trinity 4|Gospel|158|We must be merciful and kind
+214|Sunday 4 after Trinity|Trinity 4|Gospel|159|Not diff'rent food, nor diff'rent dress
+215|Sunday 4 after Trinity|Trinity 4|Epistle|160|The christian suff'rings here below
+216|Sunday 4 after Trinity|Trinity 4|Epistle|160|O Zion, when I think of thee
+217|Sunday 5 after Trinity|Trinity 5|Gospel|161|As Peter fished all the night
+218|Sunday 5 after Trinity|Trinity 5|Gospel|162|Now while the gospel-net is cast
+219|Sunday 5 after Trinity|Trinity 5|Epistle|162|Happy are they and truly bless'd
+220|Sunday 5 after Trinity|Trinity 5|Epistle|163|O that the Lord would guide my ways
+221|Sunday 6 after Trinity|Trinity 6|Gospel|164|Our righteousness must far exceed
+222|Sunday 6 after Trinity|Trinity 6|Gospel|165|If secret fraud should dwell
+223|Sunday 6 after Trinity|Trinity 6|Epistle|165|Are we baptiz'd in Christ our Lord
+224|Sunday 6 after Trinity|Trinity 6|Epistle|166|Attend, ye children of your God
+225|Sunday 7 after Trinity|Trinity 7|Gospel|167|Dear Savior, bounteous are thy hands
+226|Sunday 7 after Trinity|Trinity 7|Gospel|167|Thro' all the changing scenes of life
+227|Sunday 7 after Trinity|Trinity 7|Epistle|168|Should we our members yield
+228|Sunday 7 after Trinity|Trinity 7|Epistle|169|Shall we go on to sin
+229|Sunday 8 after Trinity|Trinity 8|Gospel|169|Beware, the Savior gave command
+230|Sunday 8 after Trinity|Trinity 8|Gospel|170|The Lord, the Judge, his churches warns
+231|Sunday 8 after Trinity|Trinity 8|Epistle|171|Should we be debtors to the flesh
+232|Sunday 8 after Trinity|Trinity 8|Epistle|172|Eternal Spirit ! we confess
+233|Sunday 9 after Trinity|Trinity 9|Gospel|173|That stew'rd accused by his lord
+234|Sunday 9 after Trinity|Trinity 9|Gospel|173|Vain man, thy fond pursuits forbear
+235|Sunday 9 after Trinity|Trinity 9|Epistle|174|Great God, should we thy grace abuse
+236|Sunday 9 after Trinity|Trinity 9|Epistle|175|Great God, how oft did Isra'l prove
+237|Sunday 10 after Trinity|Trinity 10|Gospel|176|When Christ Jerusalem beheld
+238|Sunday 10 after Trinity|Trinity 10|Gospel|177|Unhappy city! hadst thou known
+239|Sunday 10 after Trinity|Trinity 10|Epistle|177|Where'er the gospel truth is taught
+240|Sunday 10 after Trinity|Trinity 10|Epistle|178|Come, Holy Ghost, our hearts inspire
+241|Sunday 11 after Trinity|Trinity 11|Gospel|179|The publican and Pharisee
+242|Sunday 11 after Trinity|Trinity 11|Gospel|180|Behold how sinners disagree
+243|Sunday 11 after Trinity|Trinity 11|Epistle|180|It would be preaching Christ in vain
+244|Sunday 11 after Trinity|Trinity 11|Epistle|181|Bless'd be the everlasting God
+245|Sunday 12 after Trinity|Trinity 12|Gospel|181|A wretched man, both dumb and deaf
+246|Sunday 12 after Trinity|Trinity 12|Gospel|182|Jesus, since thou art still to-day
+247|Sunday 12 after Trinity|Trinity 12|Epistle|183|All faithful teachers well do know
+248|Sunday 12 after Trinity|Trinity 12|Epistle|184|The law commands and makes us know
+249|Sunday 13 after Trinity|Trinity 13|Gospel|184|The duty first on us enjoin'd
+250|Sunday 13 after Trinity|Trinity 13|Gospel|185|Father of mercies, send thy grace
+251|Sunday 13 after Trinity|Trinity 13|Epistle|186|The promise made to Abraham
+252|Sunday 13 after Trinity|Trinity 13|Epistle|187|How long beneath the law I lay
+253|Sunday 14 after Trinity|Trinity 14|Gospel|187|The lepers with their sores oppress'd
+254|Sunday 14 after Trinity|Trinity 14|Gospel|188|Jesus, dear name, how sweet the sound
+255|Sunday 14 after Trinity|Trinity 14|Epistle|189|Strange is the faithful christian's life
+256|Sunday 14 after Trinity|Trinity 14|Epistle|190|How sad and awful is my state
+257|Sunday 15 after Trinity|Trinity 15|Gospel|190|They, who that sacred office bear
+258|Sunday 15 after Trinity|Trinity 15|Gospel|191|Now let a true ambition rise
+259|Sunday 15 after Trinity|Trinity 15|Epistle|192|What evil can such teachers do
+260|Sunday 15 after Trinity|Trinity 15|Epistle|193|How sweet, how heav'nly is the sight
+261|Sunday 16 after Trinity|Trinity 16|Gospel|193|O blessed word, our Lord express'd
+262|Sunday 16 after Trinity|Trinity 16|Gospel|194|Why flow these torrents of distress
+263|Sunday 16 after Trinity|Trinity 16|Epistle|195|Should we not glory in the cause
+264|Sunday 16 after Trinity|Trinity 16|Epistle|196|Come, dearest Lord, descend and dwell
+265|Sunday 17 after Trinity|Trinity 17|Gospel|196|The Savior's love will ne'er grow faint
+266|Sunday 17 after Trinity|Trinity 17|Gospel|197|Ye mourning sinners, here disclose
+267|Sunday 17 after Trinity|Trinity 17|Epistle|197|The best of counsels we can give
+268|Sunday 17 after Trinity|Trinity 17|Epistle|198|Let party names no more
+269|Sunday 18 after Trinity|Trinity 18|Gospel|198|What do ye think of Christ indeed
+270|Sunday 18 after Trinity|Trinity 18|Gospel|199|What think ye of Christ? is the test
+271|Sunday 18 after Trinity|Trinity 18|Epistle|200|To the Corinthian church
+272|Sunday 18 after Trinity|Trinity 18|Epistle|201|Jesus, thy blessings are not few
+273|Sunday 19 after Trinity|Trinity 19|Gospel|201|Jesus, Physician of the soul
+274|Sunday 19 after Trinity|Trinity 19|Gospel|202|Thou great Physician of the soul
+275|Sunday 19 after Trinity|Trinity 19|Epistle|203|Should they who have been dearly bought
+276|Sunday 19 after Trinity|Trinity 19|Epistle|204|Jesus, my life, thyself apply
+277|Sunday 20 after Trinity|Trinity 20|Gospel|204|Come, ye who are the bidden guests
+278|Sunday 20 after Trinity|Trinity 20|Gospel|205|Come, sinners, to the gospel feast
+279|Sunday 20 after Trinity|Trinity 20|Epistle|206|The christian life should ever be
+280|Sunday 20 after Trinity|Trinity 20|Epistle|207|Blest is the man who shuns the place
+281|Sunday 21 after Trinity|Trinity 21|Gospel|207|When we our gracious Lord entreat
+282|Sunday 21 after Trinity|Trinity 21|Gospel|208|Jesus, great Healer of mankind
+283|Sunday 21 after Trinity|Trinity 21|Epistle|209|Be strong, ye brethren, in the Lord
+284|Sunday 21 after Trinity|Trinity 21|Epistle|210|Jesus, my King, proclaims the war
+285|Sunday 22 after Trinity|Trinity 22|Gospel|210|When man's account to light is brought
+286|Sunday 22 after Trinity|Trinity 22|Gospel|211|Forgiveness! 'tis a joyful sound
+287|Sunday 22 after Trinity|Trinity 22|Epistle|212|Great comforts it must needs afford
+288|Sunday 22 after Trinity|Trinity 22|Epistle|213|My brethren, from my heart belov'd
+289|Sunday 23 after Trinity|Trinity 23|Gospel|214|Herodians and Pharisees
+290|Sunday 23 after Trinity|Trinity 23|Gospel|214|Why should the mighty make their boast
+291|Sunday 23 after Trinity|Trinity 23|Epistle|215|Saint Paul advises, follow me
+292|Sunday 23 after Trinity|Trinity 23|Epistle|216|While carnal men, with all their might
+293|Sunday 24 after Trinity|Trinity 24|Gospel|216|That blessed gospel we are taught
+294|Sunday 24 after Trinity|Trinity 24|Gospel|217|Heal us, Immanuel, here we stand
+295|Sunday 24 after Trinity|Trinity 24|Epistle|218|How thankful the apostles were
+296|Sunday 24 after Trinity|Trinity 24|Epistle|218|Dear Savior, if these lambs should stray
+297|Sunday 25 after Trinity|Trinity 25|Gospel|219|A place where wicked deeds abound
+298|Sunday 25 after Trinity|Trinity 25|Gospel|220|Behold, O God, what cruel foes
+299|Sunday 25 after Trinity|Trinity 25|Epistle|221|This is the doctrine christians need
+300|Sunday 25 after Trinity|Trinity 25|Epistle|222|Why should our mourning thoughts delight
+301|Sunday 26 after Trinity|Trinity 26|Gospel|222|When angels shall their trumpets sound
+302|Sunday 26 after Trinity|Trinity 26|Gospel|223|Attend, my ear ; my heart, rejoice
+303|Sunday 26 after Trinity|Trinity 26|Epistle|224|O happy where such grace is found
+304|Sunday 26 after Trinity|Trinity 26|Epistle|225|Ye that would after Jesus press
+305|Sunday 27 after Trinity|Trinity 27|Gospel|226|When Christ, descending from the skies
+306|Sunday 27 after Trinity|Trinity 27|Gospel|227|Ye virgin souls arise
+307|Sunday 27 after Trinity|Trinity 27|Epistle|228|Let willful sinners boast and say
+308|Sunday 27 after Trinity|Trinity 27|Epistle|229|How will my heart endure

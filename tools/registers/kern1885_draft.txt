@@ -1,0 +1,452 @@
+# F. Kern (Altdorf near Nürnberg), "Vorschläge bezüglich der in den Hauptgottesdiensten der Sonn- und Festtage des Kirchenjahres zu singenden Lieder", Siona 10 (1885), pp. 55-64 and 71-80 (Munich, MDZ bsb11648779; canvas = page + 4).
+# @page|heading as printed|day     then one line for each place: reading (G Gospel, E Epistle, B both) and place, then the hymns by number in the Bavarian hymnal, "or" between them as ";"
+# places: O opening hymn (Eingangslied), C chief hymn (Hauptlied), X chief and closing hymn (Haupt- und Schlußlied), S closing hymn (Schlußlied), V closing stanzas (Schlußverse), A after the sermon (nach der Predigt), W opening, chief or closing hymn at choice, R before the rite
+# after a number: "st." the stanzas; {…} a note
+@58|1. Adventssonntag|Advent 1
+G O 44; 55 {also recommended for this Sunday}
+G X 48
+E O 44
+E C 48
+E A 44 st. 4
+E V 44 st. 5
+@58|2. Adventssonntag|Advent 2
+G O 46; 45
+G C 559; 551
+G V 49 st. 4, 5
+E O 44
+E C 51; 45
+E V 52 st. 1, 10
+@58|3. Adventssonntag|Advent 3
+G O 45
+G C 47
+G V 52 st. 2, 7
+G X 52
+E O 46; 45
+E C 219; 54
+E V 45; 53
+@58|4. Adventssonntag|Advent 4
+G O 44
+@59|4. Adventssonntag|Advent 4
+G C 50
+G V 44 st. 4, 5
+G X 53
+G C 54
+E O 44
+E C 49
+E V 44
+E X 53
+@59|Weihnachtsfest. 1. Tag|Christmas
+B W 57; 58; 71; 61; 70
+E C 70 {recommended especially as the chief hymn on Isa. 9:2-7}
+@59|Weihnachtsfest. 2. Festtag|Christmas (Second Day, 26 Dec)
+G O 59
+G C 68
+G V 69
+G X 62; 65
+E O 59
+E C 69 {its stanzas 7 and 8 to close}
+@59|Für den Stephanstag|St Stephen (26 Dec)
+B C 295; 320; 564
+@59|Sonntag nach Weihnachten|Sunday after Christmas
+G O 70
+G X 63
+G O 57
+G C 280; 270
+G V 63 st. 9, 10, 17, 18
+E O 57
+E X 265
+@59|Sylvesterabend|New Year's Eve
+B C 77 {its stanza 7 after the sermon}
+B S 3 {after the Lord's Prayer}
+B C 82 {its stanza 5 after the sermon}
+@60|Sylvesterabend|New Year's Eve
+B S 21
+@60|Neujahr|New Year (Circumcision)
+G O 72
+G C 78
+G V 76 st. 8, 9
+E O 72; 74
+E X 76
+B V 66 st. 3, 4
+@60|Sonntag nach Neujahr|Sunday after New Year
+B O 87; 279
+B C 295; 318; 389
+B V 87 st. 6, 7
+@60|Epiphaniasfest|Epiphany
+B O 86
+G C 83
+G V 279 st. 1
+E X 84
+@60|1. Sonntag nach Epiph.|Epiphany 1
+G O 87; 279
+G X 271; 285
+G C 496
+G V 283 st. 6, 7
+E O 87; 279
+E C 25; 242; 358
+E V 283 st. 6, 7
+@61|2. Sonntag nach Epiph.|Epiphany 2
+G O 286
+G C 491; 495
+G V 290 st. 1, 6
+E O 283
+E X 385
+@61|3. Sonntag nach Epiph.|Epiphany 3
+G O 294
+G X 271; 283
+G C 280
+G V 294
+G X 357
+E O 289
+E C 400; 20
+E V 289 st. 7, 8
+@61|4. Sonntag nach Epiph.|Epiphany 4
+G O 289
+G C 318; 424
+G V 289 st. 11-13
+E O 442
+E C 390; 398
+E V 274 st. 1, 8
+@61|5. Sonntag nach Epiph.|Epiphany 5
+G O 294
+G C 326; 314
+G V 294 st. 13, 16
+E O 450
+E X 25; 290; 390
+E O 279 {if no. 390 is the chief hymn, whose tune no. 450 has too}
+@61|6. Sonntag nach Epiph.|Epiphany 6
+G O 294
+G X 279 {or the other way round, with no. 294}
+G C 273; 143
+G V 279
+E O 294
+E C 495
+E C 306 {on the Epistle 2 Pet. 1:16-21}; 305 {on the Epistle 2 Pet. 1:16-21}
+@62|Sonntag Septuagesimä|Septuagesima
+B O 354; 276
+G X 364; 276
+G O 269 {if no. 276 is the chief hymn}
+E X 377; 378
+E C 376
+E V 564 st. 9-11
+@62|Sonntag Sexagesimä|Sexagesima
+B O 18; 21
+G C 304 {its stanzas 1-6, and 7 and 8 after the sermon}
+G S 308
+G V 35 st. 4, 5
+E X 352; 353; 357
+@62|Sonntag Esto mihi|Quinquagesima (Estomihi)
+B O 269
+B C 274; 389
+B V 189 st. 1, 3
+@62|Sonntag Invocavit (in Bayern Buß- und Bettag)|Day of Repentance (Bußtag)
+B O 189; 338
+B C 174
+B V 177
+B O 174
+B C 177
+B V 213
+@62|Sonntag Invocavit|Lent 1 (Invocavit)
+G O 189
+G C 375
+E O 189
+E C 378
+@63|Sonntag Reminiscere|Lent 2 (Reminiscere)
+B O 189; 92
+G X 409 {its stanzas 9 and 10 after the sermon}; 419; 296; 388
+E C 345; 377
+E V 94 st. 1, 2
+@63|Sonntag Oculi|Lent 3 (Oculi)
+B O 102; 189; 92
+G C 376; 377
+G V 105 st. 3, 6
+E C 243; 373
+E V 94 st. 1, 3
+@63|Sonntag Lätare|Lent 4 (Laetare)
+B O 98
+G C 288; 291; 294
+G V 98 st. 4, 6; 194 st. 3, 8
+E C 267
+E V 268 st. 5, 6
+E X 268
+@63|Sonntag Judica|Lent 5 (Judica)
+B O 189
+G C 270; 234
+G V 98 st. 4, 5
+E C 272
+@63|Sonntag Palmarum|Palm Sunday
+B O 92
+B C 273; 98; 389
+B V 98 st. 9
+@64|Gründonnerstag|Maundy Thursday
+G O 189
+G X 96
+E O 189
+E X 198
+@64|Karfreitag|Good Friday
+B O 111
+B X 100
+B C 107
+B V 100 st. 8, 9
+B C 110
+@71|Osterfest. 1. Festtag|Easter
+B O 119; 120
+G X 123; 127
+G V 132 st. 1, 2
+E C 126
+@71|Osterfest. 2. Festtag|Easter Monday
+B O 119; 120
+G C 134
+G S 125
+E C 124; 129
+@72|Sonntag Quasimodogeniti|Easter 1 (Quasimodogeniti)
+B O 119
+G C 128; 131
+G S 125
+E C 236
+E S 125
+@72|Konfirmationstag|Confirmation
+B O 119
+B C 208; 209; 184
+B R 210
+B S 19
+@72|Sonntag Misericordias Domini|Easter 2 (Misericordias Domini)
+B O 125; 119
+G C 284; 283; 271; 294
+G V 269 st. 3, 4; 294 st. 16-18
+E C 296; 370; 389
+E V 269 st. 3, 4
+@72|Sonntag Jubilate|Easter 3 (Jubilate)
+B O 119
+G C 282
+G V 133 st. 2, 4
+E C 320; 561
+E S 125; 294 st. 16-18
+@72|Sonntag Cantate|Easter 4 (Cantate)
+B O 125; 148; 149
+G C 152; 156; 159
+E C 10; 152
+@72|Sonntag Rogate|Easter 5 (Rogate)
+B O 125; 148; 149
+@73|Sonntag Rogate|Easter 5 (Rogate)
+G C 26
+E C 304; 306
+E S 161; 298
+@73|Himmelfahrtsfest|Ascension
+B O 137; 138
+B C 140; 141; 143
+B S 142 st. 1, 2 or 3, 4
+@73|Sonntag Exaudi|Sunday after Ascension (Exaudi)
+B O 148; 149; 142
+G C 318; 320; 332
+E C 18 {stanza 2}; 25; 299
+E S 161
+@73|Pfingstfest. 1. Tag|Pentecost
+B O 148
+B C 154; 152
+@73|Pfingstfest. 2. Festtag|Pentecost Monday
+B O 149; 298
+G C 159; 155; 153
+E C 158; 159
+@73|Trinitatisfest|Trinity Sunday
+B O 164; 163
+B C 169; 166; 164
+B V 165 st. 9, 10
+@74|1. Sonntag nach Trinitatis|Trinity 1
+G O 18 st. 1, 2
+G C 555; 541; 543
+G V 18 st. 3
+E O 35; 148
+E X 244; 245
+@74|2. Sonntag nach Trinitatis|Trinity 2
+G O 4
+G C 322
+G V 291; 288
+E O 37; 34
+E X 390
+@74|3. Sonntag nach Trinitatis|Trinity 3
+G O 34; 32
+G X 216; 283
+E O 21; 29
+E C 403
+E S 42
+E X 382; 426; 374
+@74|4. Sonntag nach Trinitatis|Trinity 4
+G O 36
+G X 385 {its stanza 6 after the sermon}
+E O 36; 442
+E X 556
+E C 563
+E V 442 st. 5, 6
+@74|5. Sonntag nach Trinitatis|Trinity 5
+B O 32
+@75|5. Sonntag nach Trinitatis|Trinity 5
+B O 33
+G C 494; 257; 263
+G V 332 st. 1, 8
+G X 332
+E C 20; 380; 388
+E V 19
+@75|6. Sonntag nach Trinitatis|Trinity 6
+B O 39
+G X 400; 25; 390
+E C 184
+E V 186 st. 4, 6
+E C 186
+E V 184
+E X 208
+@75|7. Sonntag nach Trinitatis|Trinity 7
+B O 37
+G X 6; 7; 12; 250; 13; 413; 505
+E O 24
+E X 374; 377; 378
+E C 376
+E V 368 st. 1, 4
+@75|8. Sonntag nach Trinitatis|Trinity 8
+G O 18; 39; 148
+G C 314; 320
+G V 377 st. 6
+E O 2; 5
+E C 26; 352; 155
+@76|9. Sonntag nach Trinitatis|Trinity 9
+G O 32
+G C 28; 18 {stanza 2}
+G S 42
+G X 568
+E O 36; 298
+E X 373; 371; 375
+@76|10. Sonntag nach Trinitatis|Trinity 10
+G O 314; 175
+G X 177; 375; 378 {its stanzas 18-20 after the sermon}
+G V 213
+E O 314
+E X 160; 299
+@76|11. Sonntag nach Trinitatis|Trinity 11
+B O 39; 148; 29
+G C 360
+G V 22
+G X 347; 364
+E C 278
+E V 269 st. 1, 4
+E X 364
+@76|12. Sonntag nach Trinitatis|Trinity 12
+B O 35; 148
+G C 2
+G V 9 st. 6, 9
+G X 13
+E X 279; 322
+E V 279 st. 1, 4
+E X 357
+@77|13. Sonntag nach Trinitatis|Trinity 13
+B O 22; 298
+G X 397; 274
+E X 267; 364
+@77|14. Sonntag nach Trinitatis|Trinity 14
+B O 36; 39; 29
+G X 7; 10; 11; 12
+E X 345; 377
+@77|15. Sonntag nach Trinitatis|Trinity 15
+B O 2; 34
+G X 257; 409; 413
+E X 385; 386
+@77|16. Sonntag nach Trinitatis|Trinity 16
+G O 36; 18
+G X 430; 537; 556; 558
+G S 521
+E O 36; 33
+E X 25; 290
+@77|17. Sonntag nach Trinitatis|Trinity 17
+G O 35; 29; 36; 32
+G C 33
+G S 42
+G C 32 {may also close}; 34 {may also close}; 242; 288
+E O 29; 148
+E X 319
+E C 394
+E V 322 st. 4, 5
+E X 324
+@78|18. Sonntag nach Trinitatis|Trinity 18
+B O 21; 24
+G C 270; 268
+G S 350
+G X 267
+E C 306
+E V 43
+E X 288; 275
+@78|19. Sonntag nach Trinitatis|Trinity 19
+B O 298; 36
+G C 362
+G S 22
+G V 101 st. 2, 4
+G C 341
+G V 362 st. 1, 6
+E X 25; 243; 345
+E V 213
+@78|20. Sonntag nach Trinitatis|Trinity 20
+B O 4; 5
+G C 322
+G X 326; 330
+G S 313
+E O 298
+E X 369; 374; 380
+@78|21. Sonntag nach Trinitatis|Trinity 21
+B O 24; 21
+G X 382; 416; 422; 234
+E C 376
+E S 377 st. 1, 10
+@78|22. Sonntag nach Trinitatis|Trinity 22
+B O 36; 34; 32; 29
+@79|22. Sonntag nach Trinitatis|Trinity 22
+G X 241; 341; 343; 400
+E X 320; 275
+@79|23. Sonntag nach Trinitatis|Trinity 23
+B O 313; 317
+G C 369; 384
+G S 28 st. 6, 7; 500
+E X 561; 552
+@79|24. Sonntag nach Trinitatis|Trinity 24
+B O 314; 21
+G C 517
+G V 541; 442 st. 5, 6
+G X 543; 558
+E X 291; 299; 275
+@79|25. Sonntag nach Trinitatis|Trinity 25
+B O 317; 313
+G C 314
+G V 378 st. 18-20; 550
+G C 550
+G O 314 {if no. 550 is the chief hymn}
+E X 558; 562
+@79|26. Sonntag nach Trinitatis|Trinity 26
+B O 313
+@80|26. Sonntag nach Trinitatis|Trinity 26
+G X 550; 567
+E C 551
+E V 552
+E X 564; 567 {on the Epistle 2 Pet. 3:3-14}; 550 {on the Epistle 2 Pet. 3:3-14}
+@80|27. Sonntag nach Trinitatis|Trinity 27
+B O 551
+B C 559 {printed twice, the second time perhaps for another number}; 568
+@80|Kirchweihfest|Church Dedication
+G O 240
+G C 173
+G V 242
+E O 35
+E X 172
+E V 14
+@80|Erntefest|Harvest Festival
+B O 2; 3; 5
+B C 178
+B V 14; 2 st. 4
+B X 6
+@80|Bei Mißernte|Harvest Festival
+B O 21 {when the harvest has failed}
+B X 179 {when the harvest has failed}; 505 {when the harvest has failed}
+@80|Reformationsfest|Reformation (31 Oct)
+B O 148; 163
+B C 170
+B S 313
+@80|Geburts- und Namenstag des Königs|King's Birthday and Name Day (Bavaria)
+B O 8
+B C 180
+B S 500; 14

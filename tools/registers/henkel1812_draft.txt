@@ -1,0 +1,96 @@
+8|Am ersten Advent-Sonntag|Advent 1|5|Du kommst großes Licht der Heiden
+9|Am ersten Advent-Sonntag|Advent 1|6|Wie soll ich dich empfangen
+10|Am zweyten Advent-Sonntag|Advent 2|7|Hebet eure Häupter auf
+11|Am dritten Advent-Sonntag|Advent 3|8|Er ist gekommen, er, auf den die Väter harrten
+12|Am vierten Advent-Sonntag|Advent 4|10|Es war die Frag der Abgesandten
+13|Am ersten Christtag|Christmas|11|Ach wie viel, wie manche Jahr
+14|Am ersten Christtag|Christmas|13|Dies ist die Nacht da mir erschienen
+15|Am ersten Christtag|Christmas|14|Gottes und Marien Sohn
+16|Am ersten Christtag|Christmas|16|O Fürsten-Kind aus Davids Stamm
+17|Am ersten Christtag|Christmas|17|Wir singen dir Immanuel
+18|Am zweyten Christtag|Christmas (Second Day, 26 Dec)|18|Vom Himmel hoch da komm ich her
+19|Am zweyten Christtag|Christmas (Second Day, 26 Dec)|19|Du wesentliches Wort
+20|Am Sonntag nach Christtag|Sunday after Christmas|21|O Anfang ohne Ende
+21|Am Neuenjahrs-Tag|New Year (Circumcision)|22|Hilf Herr Jesu, laß gelingen
+22|Am Neuenjahrs-Tag|New Year (Circumcision)|24|Du Gott, du bist der Herr der Zeit
+23|Am Neuenjahrs-Tag|New Year (Circumcision)|25|Nun laßt uns geh'n und treten
+24|Am Neuenjahrs-Tag|New Year (Circumcision)|27|Frohlockt, lobsinget Gott
+25|Am Neuenjahrs-Tag|New Year (Circumcision)|28|Das alte Jahr vergangen ist
+26|Am Sonntag nach dem Neuenjahr|Sunday after New Year|29|Christ unser Herr zum Jordan kam
+27|Am Fest Epiphaniä oder der Erscheinung Christi, den Weisen aus Morgenlande|Epiphany|31|O König aller Frommen
+28|Am ersten Sonntag nach Epiphaniä|Epiphany 1|33|Ach mein Jesus ist verloren
+29|Am zweyten Sonntag nach Epiphaniä|Epiphany 2|34|Willst du mit Segen Hochzeit halten
+30|Am dritten Sonntag nach Epiphaniä|Epiphany 3|35|Du geh'st Berg ab mit deinen Füßen
+31|Am vierten Sonntag nach Epiphaniä|Epiphany 4|37|Der über große Wundermann
+32|Am fünften Sonntag nach Epiphaniä|Epiphany 5|39|Ach guter Säemann guten Saamen
+33|Am sechsten Sonntag nach Epiphaniä|Epiphany 6|40|Entweiche Weltgetümmel
+34|Am Sonntag Septuagesimä|Septuagesima|42|Womit gleicht sich das Himmelreich
+35|Am Sonntag Sexagesimä|Sexagesima|43|O Mensch! wie ist dein Herz bestellt
+36|Am Fastnacht Sonntag, Quinquagesimä oder Esto-Mihi|Quinquagesima (Estomihi)|46|Jesus geht zu seinem Leiden
+37|Am ersten Sonntag in der Fasten, Invocavit|Lent 1 (Invocavit)|47|Als Jesus in die Wüste gieng
+38|Am zweyten Sonntag in der Fasten, Reminiscerä|Lent 2 (Reminiscere)|49|Noch dennoch mußt du drum nicht ganz
+39|Am dritten Sonntag in der Fasten, Oculi|Lent 3 (Oculi)|52|Nun freut euch Christen allgemein
+40|Am vierten Sonntag in der Fasten, Lätare|Lent 4 (Laetare)|53|Gieb uns heut unser täglich Brod
+41|Am fünften Sonntag in der Fasten, Judica|Lent 5 (Judica)|55|Ist Gott für mich, so trete
+42|Am sechsten Sonntag in der Fasten oder Palm-Sonntag|Palm Sunday|57|Wie werd ich dich empfangen
+43|Am Charfreytage|Good Friday|59|Ach Menschenkinder kommt heran
+44|Am Charfreytage|Good Friday|61|Jesu meines lebens Leben
+45|Am Charfreytage|Good Friday|63|Seele geh auf Golgatha
+46|Am Charfreytage|Good Friday|65|Jesu! deine tiefe Wunden
+47|Am Charfreytage|Good Friday|66|O Haupt, voll Blut und Wunden
+48|Am Charfreytage|Good Friday|68|O Liebe über alle Liebe
+49|Am Charfreytage|Good Friday|70|O Welt! sieh hier dein Leben
+50|Am Charfreytage|Good Friday|71|Seht, welch ein Mensch ist das
+51|Von der Begräbniß Jesu Christi|Good Friday|73|Nun gibt mein Jesus gute Nacht
+52|Am Oster-Sonntag|Easter|75|Wir singen heut mit vieler Freuden
+53|Am Oster-Sonntag|Easter|76|Nun ist auferstanden, aus des Todes-Banden
+54|Am Oster-Sonntag|Easter|78|O Tod wo ist dein Stachel nun
+55|Am Oster-Sonntag|Easter|80|Der Hölle Pforten sind zerstört
+56|Am Oster-Sonntag|Easter|81|Ihr Christen seht, daß ihr ausfegt
+57|Am Oster-Montag|Easter Monday|83|Der Tod ist todt, das Leben lebet
+58|Am Oster-Montag|Easter Monday|84|Bringt Preis und Ruhm dem Heiland dar
+59|Am Oster-Montag|Easter Monday|85|Mein Jesus lebt! was soll ich sterben
+60|Am ersten Sonntag nach Ostern, Quasimodogeniti|Easter 1 (Quasimodogeniti)|86|O Heil'ger Geist kehr bey uns ein
+61|Am zweyten Sonntag nach Ostern, Misericordias|Easter 2 (Misericordias Domini)|88|Jesu, frommer Menschen Heerden
+62|Am dritten Sonntag nach Ostern, Jubilate|Easter 3 (Jubilate)|90|Als die Zeit nun kam heran
+63|Am vierten Sonntag nach Ostern, Cantate|Easter 4 (Cantate)|92|O tröstlich Wort daß Jesus spricht
+64|Am fünften Sonntag nach Ostern, Rogate|Easter 5 (Rogate)|93|Kommt lasset uns in Jesu Namen
+65|Am Himmelfahrts-Tag|Ascension|95|Auf Christi Himmelfahrt darf sich
+66|Am Himmelfahrts-Tag|Ascension|95|Ach! wunder großer Sieges-Held
+67|Am Himmelfahrts-Tag|Ascension|97|Mit lautem Schall frohlocken wir
+68|Am sechsten Sonntag nach Ostern, Exaudi|Sunday after Ascension (Exaudi)|98|Du Geber aller Güter
+69|Am Pfingst-Sonntag|Pentecost|100|Komm, o komm, du Geist des Lebens
+70|Am Pfingst-Sonntag|Pentecost|102|Ursprung wahrer Freuden
+71|Am Pfingst-Sonntag|Pentecost|103|Der du uns als Vater liebest
+72|Am Pfingst Montag|Pentecost Monday|105|Also hat Gott die Welt geliebt, daß er uns seinen Sohn hergiebt
+73|Am Pfingst Montag|Pentecost Monday|106|Also hat Gott die Welt geliebet, daß er sein eingebornes Kind
+74|Am Sonntag Trinitatis oder Fest der Heiligen Dreyeinigkeit|Trinity Sunday|108|Wohl dem der so zu Jesu kömmt
+75|Am Sonntag Trinitatis oder Fest der Heiligen Dreyeinigkeit|Trinity Sunday|110|Herr Gott in dein Reich kommt niemand
+76|Am Sonntag Trinitatis oder Fest der Heiligen Dreyeinigkeit|Trinity Sunday|111|Allein Gott in der Höh' sey Ehr
+77|Am ersten Sonntag nach Trinitatis|Trinity 1|112|Bedenke, Mensch das Ende
+78|Am zweyten Sonntag nach Trinitatis|Trinity 2|113|Ach kommt ihr Menschen-Kinder all
+79|Am dritten Sonntag nach Trinitatis|Trinity 3|115|Jesus nimmt die Sünder an
+80|Am vierten Sonntag nach Trinitatis|Trinity 4|117|Kommt, laßt euch den Herren lehren
+81|Am fünften Sonntag nach Trinitatis|Trinity 5|119|Komm, Jesu! in mein Schiff getreten
+82|Am sechsten Sonntag nach Trinitatis|Trinity 6|121|Für uns, o Gott! gehört
+83|Am siebenten Sonntag nach Trinitatis|Trinity 7|122|O Gott, von dem wir alles haben
+84|Am achten Sonntag nach Trinitatis|Trinity 8|124|Merkt was dort Jesus saget
+85|Am neunten Sonntag nach Trinitatis|Trinity 9|125|Thu' Rechnung, Rechnung will
+86|Am zehnten Sonntag nach Trinitatis|Trinity 10|126|Er weinet für Jerusalem
+87|Am elften Sonntag nach Trinitatis|Trinity 11|128|Du sagst ich bin ein Christ
+88|Am zwölften Sonntag nach Trinitatis|Trinity 12|130|Der Herr hat alles wohl gemacht
+89|Am dreyzehenten Sonntag nach Trinitatis|Trinity 13|132|Von Gott ist unser Leben
+90|Am vierzehenten Sonntag nach Trinitatis|Trinity 14|134|Ach frommer Gott! dir sey's geklagt
+91|Am fünfzehenten Sonntag nach Trinitatis|Trinity 15|136|Der wunderbare Gott
+92|Am sechzehenten Sonntag nach Trinitatis|Trinity 16|137|O süßes Wort, das Jesus spricht
+93|Am siebenzehenten Sonntag nach Trinitatis|Trinity 17|139|Als Christus war auf Erden
+94|Am achtzehenten Sonntag nach Trinitatis|Trinity 18|140|Was heißt das größeste Gebot
+95|Am neunzehenten Sonntag nach Trinitatis|Trinity 19|142|Als man einen Kranken dort
+96|Am zwanzigsten Sonntag nach Trinitatis|Trinity 20|143|Was Christus uns im Gleichniß lehrt
+97|Am ein und zwanzigsten Sonntag nach Trinitatis|Trinity 21|146|Was wir von Jesu hören
+98|Am zwey und zwanzigsten Sonntag nach Trinitatis|Trinity 22|147|Ein Gleichniß stellt uns dar
+99|Am 23sten Sonntag nach Trinitatis|Trinity 23|149|Unsre Seelen-Feinde
+100|Am vier und zwanzigsten Sonntag nach Trinitatis|Trinity 24|150|Herr es steht in deinen Händen
+101|Am fünf und zwanzigsten Sonntag nach Trinitatis|Trinity 25|151|Die letzte Nacht ist vor der Thür
+102|Am sechs und zwanzigsten Sonntag nach Trinitatis|Trinity 26|153|Es ist gewißlich an der Zeit
+103|Am sieben und zwanzigsten Sonntag nach Trinitatis|Trinity 27|154|Wachet, wachet, ihr Jungfrauen

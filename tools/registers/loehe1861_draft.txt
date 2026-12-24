@@ -1,0 +1,632 @@
+# Wilhelm Loehe, Die Episteln und Evangelien des Kirchenjahres (Stuttgart: S. G. Liesching, 1861), "Psalmen und Lieder" after each day's Gospel; archive.org 10524512bsb, image = printed page + 15
+# @image|day as printed|day|psalms      then one hymn a line: E = above the small rule (for the Epistle), G = below it (for the Gospel), - = no rule on the day; " # " a note; NOTE: a reference to a whole section
+@21|Am ersten Sonntage des Advents|Advent 1|25; 24, 118
+- Nun komm der Heiden Heiland
+- Herr Christ, der einig Gotts Sohn
+@23|Am zweiten Sonntage des Advents|Advent 2|80; 50, 96, 122
+E O HErre Gott, dein göttlich Wort
+E Es woll uns Gott genädig sein
+G Gott hat das Evangelium gegeben
+G Es wird schier der letzte Tag herkommen
+G Es ist gewisslich an der Zeit
+@25|Am dritten Sonntage des Advents|Advent 3|85; 98, 146
+E Ach Gott vom Himmel, sieh darein
+E Durch Adams Fall # stanzas 8 and 9
+G Nun komm der Heiden Heiland
+G Wer soll Israel, den Armen # a single stanza ("Der Vers"): st. 6 of Luther's Es spricht der Unweisen Mund wohl (Psalm 14)
+G Mag ich Unglück nicht widerstahn
+@27|Am vierten Sonntage des Advents|Advent 4|19; 21, 50
+E Fröhlich wollen wir Alleluja singen
+E Nun freut euch, lieben Christen, gmein
+G Christ, unser HErr, zum Jordan kam
+G Dein Wort lass mich bekennen vor dieser argen Welt # a single stanza ("Vers") of Kohlros's Ich dank dir, lieber Herre
+G HErr Christ, der einig Gotts Sohn
+@29|Am Christabend, 24. December|Christmas Eve|24
+- Christum wir sollen loben schon
+- Ermuntre dich, mein schwacher Geist
+- Dies ist die Nacht, da mir erschienen
+@33|Am ersten Weihnachtstage|Christmas|2, 93, 98; 8, 40, 148
+E Gelobet seist Du, JEsu Christ
+E Ein Kindelein, so löbelich
+E Danksagen wir alle
+G Der Tag, der ist so freudenreich
+G Vom Himmel hoch, da komm ich her
+G Vom Himmel kam der Engel Schaar
+G Christum wir sollen loben schon
+@35|Am zweiten Weihnachtstage|Christmas (Second Day, 26 Dec)|
+REF Christmas "S. den ersten Festtag. Dazu:"
+E Wo Gott, der HErr, nicht bei uns hält
+G Sie ist mir lieb, die werthe Magd
+@38|Am dritten Weihnachtstage|Christmas (Third Day, 27 Dec)|
+REF Christmas "S. den ersten Festtag. Dazu:"
+E Ich ruf zu Dir, HErr JEsu Christ
+G Kommt her zu mir, spricht Gottes Sohn
+@40|Am Sonntage nach Weihnachten|Sunday after Christmas|93; 5, (121,) 124, 135
+E Dies sind die heilgen zehn Gebot # stanzas 11 and 12, Die Gebot all uns gegeben sind and Das helf uns der HErr JEsus Christ
+NOTE:between two rules: "Weihnachtslieder", with the next hymn
+- Freuet euch, ihr lieben Christen # stands with "Weihnachtslieder" between the Epistle's and the Gospel's hymns
+G Wär Gott nicht mit uns
+G Mag ich Unglück nicht widerstahn
+@42|Am Beschneidungsfeste Christi, 1. Januar|New Year (Circumcision)|98; 103, 148
+E Es ist das Heil uns kommen her
+E Ich dank Dir, lieber Herre # stanzas 4 and 9, Den Glauben mir verleihe an Deinen Sohn and Dein ist allein die Ehre
+E Helft mir Gottes Güte preisen
+G Allein zu Dir
+NOTE:"Alle Christfests-Lieder"
+@45|Am Sonntage nach dem Beschneidungsfeste|Sunday after New Year|98; 52, 56, 129
+E Christe, du Lamm Gottes
+E Wo Gott der Herr nicht bei uns hält
+G Was fürchtst du, Feind Herodes, sehr
+G Hilf Gott, wie geht das immer zu
+@49|Am Feste der Epiphanie oder der Erscheinung Christi|Epiphany|72; 8, 71, 72, 117
+E Gelobet seist Du, JEsu Christ
+G Was fürchtst Du, Feind Herodes, sehr
+G O König aller Ehren, HErr JEsu, Davids Sohn
+@52|Am ersten Sonntage nach dem Erscheinungsfeste|Epiphany 1|100; 27, 43, 84
+E Nimm von uns, HErre Gott, all unser Sünd
+E Erbarm dich mein, o HErre Gott
+E Aus tiefer Noth
+G Wo Gott zum Haus nicht gibt sein Gunst
+G Mensch, willt du leben seliglich
+G Dies sind die heilgen zehn Gebot
+@55|Am zweiten Sonntage nach dem Erscheinungsfeste|Epiphany 2|66; 128, 104
+E Ich dank Dir, lieber HErrn
+E Mensch, willt du leben seliglich
+G Wohl dem, der in Gotts Furchte steht
+@58|Am dritten Sonntage nach dem Erscheinungsfeste|Epiphany 3|97; 30, 111
+- Ich ruf zu Dir, HErr JEsu Christ # "Besond. v. 3": stanza 3 above all
+- Allein zu Dir, HErr JEsu Christ
+- Wenn wir in höchsten Nöthen sein
+@60|Am vierten Sonntage nach dem Erscheinungsfeste|Epiphany 4|97; 8, 95
+E Dies sind die heilgen zehn Gebot
+E Vater unser im Himmelreich # stanzas 6 and 9
+G Wär Gott nicht mit uns diese Zeit
+G Wo Gott, der HErr, nicht bei uns hält
+G In dich hab ich gehoffet, HErr
+@62|Am fünften Sonntage nach dem Erscheinungsfeste|Epiphany 5|97; 12, 37, 73
+E Erhalt uns, HErr, bei Deinem Wort
+E Nun bitten wir den heiligen Geist # "V. 3. dreimal wiederholt": stanza 3 sung three times
+G Ach Gott vom Himmel, sieh darein
+G O HErre Gott, Dein göttlich Wort
+G Es spricht der Unweisen Mund wohl
+G Es wird schier der letzte Tag herkommen
+@65|Am sechsten Sonntage nach dem Erscheinungsfeste|Epiphany 6|97; (45, 96, 98)
+- Wie schön leuchtet der Morgenstern
+- Herr Christ, der einig Gotts Sohn
+- Meinen JEsum lass ich nicht
+- König, dem kein König gleichet
+NOTE:"Andere Jesuslieder"
+@68|Am Sonntage Septuagesimae|Septuagesima|18; 80, 115
+E Ich ruf zu Dir, HErr JEsu Christ
+E Christe, der Du bist Tag und Licht # stanza 3
+G Ach Gott vom Himmel, sieh darein
+G Es ist das Heil uns kommen her
+G Es spricht der Unweisen Mund wohl
+G Aus tiefer Noth # stanzas 2 and 3
+@72|Am Sonntage Sexagesimae|Sexagesima|44; 119
+GAP
+E Ich dank Dir, lieber Herre # stanza 9
+G O Herre Gott, Dein göttlich Wort
+G Es woll uns Gott genädig sein
+G Ich ruf zu Dir, HErr JEsu Christ
+G Erhalt uns, HErr, bei Deinem Wort
+@75|Am Sonntage Estomihi|Quinquagesima (Estomihi)|31; 40, 69
+E Ich dank Dir, lieber Herre # stanzas 4 and 5
+E Kommt her zu mir, spricht Gottes Sohn # stanzas 15 and 16
+G O Mensch, bewein dein Sünde gross
+G Christus, der uns selig macht
+G Hilf Gott, dass mirs gelinge
+@78|Am Aschermittwoch|Ash Wednesday|69 or 57; (120-134)
+- Aus tiefer Noth
+- Ach Gott und Herr, wie gross und schwer
+- Wo soll ich fliehen hin?
+- Ich armer Mensch, ich armer Sünder
+- Straf mich nicht
+- So wahr ich lebe
+@81|Am Sonntage Invocabit|Lent 1 (Invocavit)|91; 8, 91, 109
+E Es woll uns Gott genädig sein
+E Es ist das Heil uns kommen her # stanzas 10 and 11
+G Ein feste Burg ist unser Gott
+G Christ, der Du bist der helle Tag
+G Vater unser im Himmelreich # stanzas 7 and 8
+@83|Am Sonntage Reminiscere|Lent 2 (Reminiscere)|25; 25, 62, 116
+E Dies sind die heilgen zehn Gebot # stanzas 7, 8 and 12
+G Gott, der Vater, wohn uns bei
+G Ich ruf zu Dir, HErr JEsu Christ
+G In Dich hab ich gehoffet, HErr
+G Aus tiefer Noth schrei ich zu Dir
+G Es ist das Heil uns kommen her # stanzas 12, 13 and 14
+@86|Am Sonntage Oculi|Lent 3 (Oculi)|25; 17, 109, 131
+E Ich ruf zu Dir, HErr JEsu Christ
+E O Herre Gott, Dein göttlich Wort # stanza 3
+E Herr Christ, der einig Gotts Sohn
+G Aus meines Herzens Grunde
+G In Dich hab ich gehoffet, HErr
+G Ein feste Burg ist unser Gott
+G Vater unser im Himmelreich # stanzas 3 and 9
+@89|Am Sonntage Laetare|Lent 4 (Laetare)|122; 37, 67, 145
+E Es ist das Heil uns kommen her
+E Sie ist mir lieb, die werthe Magd
+G Warum betrübst du dich, mein Herz
+G Was kann uns kommen an für Noth
+G Lobet den HErren, denn er ist sehr freundlich
+G Nun lasst uns Gott, dem Herren
+G Vater unser im Himmelreich # stanzas 5 and 9
+@91|Am Sonntage Judica|Lent 5 (Judica)|43; 36, 45, 57
+E O Lamm Gottes unschuldig
+E HErr JEsu Christ, wahr Mensch und Gott
+E Allein zu Dir, HErr Jesu Christ # stanza 2
+G Hilf Gott, wie geht es immer zu
+G Es spricht der Unweisen Mund wohl
+G Wo Gott, der HErr, nicht bei uns hält
+G Wär Gott nicht mit uns diese Zeit
+@103|Am Sonntage Palmarum|Palm Sunday|22; 2, 59, 48
+GAP
+E Kommt her zu mir, spricht Gottes Sohn
+E O Lamm Gottes unschuldig
+E O wir armen Sünder, unsre Missethat
+G Nun komm, der Heiden Heiland
+G Gottes Sohn ist kommen
+G Hilf Gott, wie geht es immer zu
+G Menschenkind, merk eben
+@107|Am Montage der großen Woche|Holy Monday|35
+NOTE:"Buss- und Passionslieder"
+@119|Am Dienstage der großen Woche|Holy Tuesday|67
+NOTE:"Buss- und Passionslieder"
+@130|Am Mittwoch der großen Woche|Holy Wednesday|102
+- Ach Gott und HErr, wie gross und schwer
+- HErr JEsu Christ, Du höchstes Gut, Du Brunnquell
+- Wo soll ich fliehen hin
+NOTE:"Passionslieder"
+@143|Am grünen Donnerstage|Maundy Thursday|67, 81; 43, 111, 116
+E JEsus Christus, unser Heiland
+E Gott sei gelobet und gebenedeiet
+NOTE:"Andere Abendmahlslieder", above the rule
+G Hilf, Gott, dass mir gelinge
+G Christus, der uns selig macht
+@153|Am Charfreitage|Good Friday|67, 102; 2, 38, 59, 22, 40, 88, 27, 54, 94
+NOTE:"Passionslieder"
+@155|Am großen Sabbath|Holy Saturday|102; 4, 15, 16, 24, 27, 30, 54, 76, 88
+- Der Du, HErr JEsu, Ruh und Rast
+- So ruhest Du, o meine Ruh
+- O Traurigkeit, o Herzeleid
+@159|Am ersten Ostertage|Easter|139, (8); 16, 30, 40, 66
+- Also heilig ist der Tag
+- Christ ist erstanden von der Marter alle
+- Christ lag in Todesbanden
+- Erstanden ist der heilge Christ
+- JEsus Christus, unser Heiland, der den Tod überwand
+- Früh Morgens, da die Sonn aufgeht
+NOTE:"Andere Osterlieder"
+@162|Am zweiten Ostertage|Easter Monday|105, 118; 21, 44, 68, (16)
+REF Easter "Siehe die Lieder des ersten Ostertages."
+@164|Am dritten Ostertage|Easter Tuesday|105, 118; 42, 45, 73
+NOTE:"Osterlieder. Auch:"
+- Heut triumphieret Gottes Sohn
+- Nun freut euch, lieben Christen, gmein
+@167|Am Sonntage Quasimodogeniti|Easter 1 (Quasimodogeniti)|81; 18, 19, 21
+E Christ, unser HErr, zum Jordan kam
+E Mag ich Unglück nicht widerstahn
+G Christ lag in Todesbanden
+G So wahr ich leb, spricht Gott der HErr
+G Nun lob mein Seel den Herren
+@169|Am Sonntage Misericordias Domini|Easter 2 (Misericordias Domini)|33; 23, 80, 81
+E Kommt her zu mir, spricht Gottes Sohn
+E Ich ruf zu Dir, HErr JEsu Christ
+G Christ lag in Todesbanden
+G Der HErr ist mein getreuer Hirt
+G Was kann uns kommen an für Noth
+G Nun freut euch, lieben Christen, gmein
+@172|Am Sonntage Jubilate|Easter 3 (Jubilate)|66; 30, 46
+E Von Gott will ich nicht lassen
+E Wer hie das Elend bauen will
+E Es ist das Heil uns kommen her
+E Ich dank Dir, lieber Herre
+G Christ lag in Todesbanden
+G Mag ich Unglück nicht widerstahn
+G Kommt her zu mir, spricht Gottes Sohn
+G An Wasserflüssen Babylon
+@174|Am Sonntage Cantate|Easter 4 (Cantate)|98; 81, 96
+E Nun lob mein Seel den Herren
+E Nun freut euch, lieben Christen, gmein
+G Unser Vater im Himmelreich
+G Hilf Gott, wie geht es immer zu
+G Ein feste Burg
+@176|Am Sonntage Rogate|Easter 5 (Rogate)|66; 4, 44, 97
+E Es spricht der Unweisen Mund wohl
+E HErr, wer wird wohnen in Deiner Hütt
+G Wenn wir in höchsten Nöthen sein
+G Vater unser im Himmelreich
+NOTE:"Die Litanei", with the Gospel's hymns
+G Nimm von uns, lieber HErr
+G O Vater aller Frommen
+@179|Am Himmelfahrtstage|Ascension|47; 8, 11, 19, 21, 30, 47, 97, 99, 103; 68
+E Christ fuhr gen Himmel
+E Nun freut euch, Gottes Kinder all
+E Auf diesen Tag gedenken wir
+G Nun freut euch, lieben Christen, gmein
+G HErr Gott, Dich loben wir
+G HErr Christ, der einig Gott's Sohn
+@181|Am Sonntage Exaudi|Sunday after Ascension (Exaudi)|27; 28, 36; 8, 11, 19, 21, 30, 47, 97, 99, 103
+E Dies sind die heilgen zehn Gebot
+E Ich ruf zu Dir, HErr JEsu Christ
+G Mag ich Unglück nicht widerstahn
+G In Dich hab ich gehoffet, HErr
+G Erhalt uns, HErr, bei Deinem Wort
+G Wo Gott, der HErr, nicht bei uns hält
+G Wär Gott nicht mit uns diese Zeit
+@183|Am Pfingstabend|Pentecost Eve|34
+- Gott, der Vater, wohn uns bei
+- Komm, Gott Schöpfer, heiliger Geist
+- Komm, heiliger Geist
+- Nun bitten wir den heiligen Geist
+- O heilger Geist, kehr bei uns ein
+- Zeuch ein zu meinen Thoren
+@187|Am ersten Pfingsttage|Pentecost|68; 19, 33, 87, 48, 86, 104
+REF Pentecost Eve "Siehe Pfingstabend."
+@189|Am zweiten Pfingsttage|Pentecost Monday|81; 83, 124
+REF Pentecost Eve "Siehe Pfingstabend. Auch:"
+- Nun freut euch, lieben Christen, gmein
+- HErr Gott, Dich loben wir
+@191|Am dritten Pfingsttage|Pentecost Tuesday|78; 23, 45, 103
+REF Pentecost Eve "Siehe Pfingstabend. Auch:"
+E Es woll uns Gott genädig sein
+G Allein zu Dir, HErr JEsu Christ
+@196|Am Feste der heiligen Dreieinigkeit|Trinity Sunday|8; 33, 110, 143; 8, 19, 24, 47, 48, 72, 96, 97, 98
+E Jesaia, dem Propheten, das geschah
+E HErr Gott, Dich loben wir
+E Allein Gott in der Höh sei Ehr
+E Der Du bist drei in Einigkeit
+E Wir glauben all
+G Christ, unser HErr, zum Jordan kam
+G Durch Adams Fall ist ganz verderbt
+G Gott, der Vater, wohn uns bei
+G HErr Christ, der einig Gotts Sohn
+@199|Am ersten Sonntage nach Trinitatis|Trinity 1|13; 49, 53, 62
+E Ich dank Dir, lieber HErre
+E HErr Christ, der einig Gotts Sohn # stanza 3
+E Allein zu Dir, HErr JEsu Christ # stanza 3
+G Kommt her zu mir, spricht Gottes Sohn
+G Warum betrübst du dich, mein Herz
+@201|Am zweiten Sonntage nach Trinitatis|Trinity 2|18; 36, 78, 144
+E Es spricht der Unweisen Mund wohl
+E Mag ich Unglück nicht widerstahn
+E In Dich hab ich gehoffet, HErr
+G Ach Gott vom Himmel, sieh darein
+G O HErre Gott, Dein göttlich Wort
+G Wie schön leuchtet der Morgenstern
+G Ich ruf zu Dir, Herr JEsu Christ, ich bitt # stanza 3
+@203|Am dritten Sonntage nach Trinitatis|Trinity 3|25; 95, 130, 143
+E Gott der Vater wohn uns bei
+E Mein Seel erhebt den Herren
+E Vater unser im Himmelreich # stanza 7
+E Ich ruf zu Dir, HErr JEsu Christ, ich bitt # stanza 5
+G Aus tiefer Noth
+G Allein zu Dir, HErr JEsu Christ
+G Nimm von uns, lieber HErr
+G O HErre Gott, begnade mich
+@205|Am vierten Sonntage nach Trinitatis|Trinity 4|27; 7, 35, 41
+E Kommt her zu mir, spricht Gottes Sohn
+E Ach, lieben Christen, seid getrost
+E Ach Gott vom Himmel # stanza 5
+G Erheb Dein Herz, thu auf Dein Ohr
+G Dies sind die heilgen zehn Gebot
+G Mensch, willt Du leben seliglich
+G Vater unser im Himmelreich # stanzas 6 and 9
+@208|Am fünften Sonntage nach Trinitatis|Trinity 5|27; 127, 128, 150
+E HErr, wer wird wohnen in Deiner Hütt
+E Kommt her zu mir, spricht Gottes Sohn # stanza 12
+G Es woll uns Gott genädig sein
+G Vater unser im Himmelreich
+G Warum betrübst Du Dich, mein Herz
+G Wo Gott zum Haus nicht gibt sein Gunst
+@210|Am sechsten Sonntage nach Trinitatis|Trinity 6|28; 33, 101, 143
+E Christ, unser HErr, zum Jordan kam
+G Durch Adams Fall ist ganz verderbt
+G Es ist das Heil uns kommen her
+@212|Am siebenten Sonntage nach Trinitatis|Trinity 7|47; 23, 103, 111, 132
+E Erbarm Dich mein, o Herre Gott
+E Es spricht der Unweisen Mund wohl
+G Lobet den Herren, denn er ist sehr freundlich
+G Nun lasst uns Gott, dem Herren
+G Danket dem HErren, denn er ist
+G Vater unser im Himmelreich
+G Warum betrübst Du Dich, mein Herz
+@214|Am achten Sonntage nach Trinitatis|Trinity 8|48; 81, 139
+E Komm, Gott Schöpfer, heiliger Geist
+E Kommt her zu mir, spricht Gottes Sohn # stanza 11
+G Ach Gott vom Himmel, sieh darein
+G O Herre Gott, Dein göttlich Wort
+G Vater unser im Himmelreich # stanzas 2 and 9
+@217|Am neunten Sonntage nach Trinitatis|Trinity 9|54; 4, 41, 9
+E Mensch, willt Du leben seliglich
+E Ich ruf zu Dir, Herr JEsu Christ, ich bitt # stanza 5
+G Ach Gott, thu Dich erbarmen
+G Allein zu Dir, HErr JEsu Christ
+G Es ist gewisslich an der Zeit
+G HErr Christ, der einig Gotts Sohn
+@219|Am zehnten Sonntage nach Trinitatis|Trinity 10|55; 59, 94, 134
+E Komm, heiliger Geist, HErre Gott
+E Nun bittten wir den heiligen Geist
+E Es woll uns Gott genädig sein
+G An Wasserflüssen Babylon
+G Aus tiefer Noth
+G Hilf Gott, wie geht es immer zu
+G Nimm von uns, HErr
+@230|Am elften Sonntage nach Trinitatis|Trinity 11|68; 31, 32, 38
+E O HErre Gott, Dein göttlich Wort
+E Durch Adams Fall # stanzas 8 and 9
+E HErr Christ, der einig Gotts Sohn
+G Allein zu Dir, HErr JEsu Christ
+G Aus tiefer Noth
+G Erbarm Dich mein, o HErre Gott
+G Es ist das Heil uns kommen her
+@232|Am zwölften Sonntage nach Trinitatis|Trinity 12|70; 39, 115, 138
+E HErr Gott, Dich loben wir
+E Sei Lob und Ehr
+E Es ist das Heil # stanza 9
+G Durch Adams Fall
+G Fröhlich wollen wir Alleluja singen
+G Nun lob mein Seel
+@235|Am dreizehnten Sonntage nach Trinitatis|Trinity 13|74; 18, 32, 38
+E Es ist das Heil uns kommen her
+E Allein zu Dir, HErr JEsu Christ
+G Dies sind die heilgen zehn Gebot
+G Ich dank Dir, lieber Herre
+G Nun freut euch, lieben Christen gmein
+@237|Am vierzehnten Sonntage nach Trinitatis|Trinity 14|84; 92, 136, 145
+E Erbarm Dich mein, o HErre Gott
+E Komm, Gott Schöpfer, heiliger Geist
+G Aus tiefer Noth
+G Nun lob, mein Seel
+G Vater unser im Himmelreich
+G Wenn wir in höchsten Nöthen sein
+@240|Am fünfzehnten Sonntage nach Trinitatis|Trinity 15|86; 38, 62, 147
+E Es sind doch selig alle die
+E Es spricht der Unweisen Mund wohl
+E Ich ruf zu Dir, HErr JEsu Christ
+G Warum betrübst Du Dich, mein Herz
+G Wo Gott zum Haus nicht gibt
+@242|Am sechszehnten Sonntage nach Trinitatis|Trinity 16|86; 39, 90, 116
+E HErr Christ, der einig Gotts Sohn
+E Mag ich Unglück nicht widerstahn
+E Ach Gott vom Himmel # stanza 5
+E Allein zu Dir, HErr JEsu Christ # stanza 4
+G HErr JEsu Christ, wahr Mensch
+G Hört auf mit Weinen und Klagen
+G Mit Fried und Freud ich fahr dahin
+G Mitten wir im Leben sind
+G Wenn mein Stündlein vorhanden ist
+@244|Am siebzehnten Sonntage nach Trinitatis|Trinity 17|119:113-144; 75, 131, 135
+E Kommt her zu mir, spricht Gottes Sohn
+E Nun bitten wir den heilgen Geist
+E Wir glauben all an Einen Gott
+G Meine Seele erhebt den Herren
+G Wär Gott nicht bei uns diese Zeit
+G Wo Gott, der HErr, nicht bei uns hält
+G Dies sind die heilgen zehn Gebot # stanzas 4 and 12
+@246|Am achtzehnten Sonntage nach Trinitatis|Trinity 18|122; 10, 11, 46, 110
+E Erhalt uns, HErr
+E Ich ruf zu Dir, HErr JEsu Christ
+E O HErre Gott, Dein göttlich Wort
+G Allein zu Dir, HErr JEsu Christ
+G Es ist das Heil uns kommen her
+G HErr Christ, der einig Gotts Sohn
+G Nun freut euch, lieben Christen, gmein
+@248|Am neunzehnten Sonntage nach Trinitatis|Trinity 19|78; 28, 32, 135
+E Erbarm Dich mein, o HErre Gott
+E HErr Christ, der einig Gotts Sohn # stanzas 4 and 5
+G Durch Adams Fall
+G Nimm von uns, lieber HErre
+G So wahr ich leb, spricht Gott, der HErr
+@250|Am zwanzigsten Sonntage nach Trinitatis|Trinity 20|119:49-64; 48; 45, 99, 103
+E Es spricht der Unweisen Mund wohl
+E Ich dank Dir, lieber HErre
+E Nun lob, mein Seel, den HErren
+G Ach Gott vom Himmel, sieh darein
+G Hilf Gott, wie geht das immer zu
+G Nun freut euch, lieben Christen, gmein
+@252|Am einundzwanzigsten Sonntage nach Trinitatis|Trinity 21|119:81-112; 84, 86, 88
+E Ein feste Burg ist unser Gott
+E Gott, der Vater, wohn uns bei
+G HErr Christ, der einig Gotts Sohn
+G Ich ruf zu Dir, HErr JEsu Christ
+G Vater unser im Himmelreich
+G Wenn wir in höchsten Nöthen sein
+@255|Am zweiundzwanzigsten Sonntage nach Trinitatis|Trinity 22|130; 7, 25, 32
+E Es woll uns Gott genädig sein
+E Durch Adams Fall # stanza 8
+G Allein zu Dir, HErr JEsu Christ
+G Aus tiefer Noth
+G Erbarm Dich mein, o HErre Gott
+G O HErre Gott, begnade mich
+G Vater unser im Himmelreich # stanzas 6 and 9
+@257|Am dreiundzwanzigsten Sonntage nach Trinitatis|Trinity 23|85; 3, 20, 75
+E Herzlich thut mich erfreuen die liebe Sommerzeit # stanzas 1 to 4
+E Wer hie das Elend bauen will
+E Kommt her zu mir, spricht Gottes Sohn # stanzas 15 and 16
+G Erhalt uns, HErr, bei Deinem Wort
+G In Dich hab ich gehoffet, HErr
+G Wär Gott nicht mit uns diese Zeit
+G Wo Gott, der HErr, nicht bei uns hält
+@259|Am vierundzwanzigsten Sonntage nach Trinitatis|Trinity 24|95, 25; (85, 97); 28, 55, 90, 145
+E HErr Gott, Dich loben wir
+E Komm, heiliger Geist, HErre Gott
+E Vater unser im Himmelreich
+G Durch Adams Fall ist ganz verderbt
+G HErr JEsu Christ, wahr Mensch und Gott
+G Mitten wir im Leben sind
+G Mit Fried und Freud
+G Wenn mein Stündlein vorhanden ist
+@262|Am fünfundzwanzigsten Sonntage nach Trinitatis|Trinity 25|31, 85; 26, 47, 63
+E Es ist gewisslich an der Zeit
+E Hört auf mit Weinen und Klagen
+E Mit Fried und Freud
+G Ach Gott, thu Dich erbarmen
+G Ach Gott vom Himmel, sieh darein
+G Es wird schier der letzte Tag herkommen
+G Ihr lieben Christen, freuet euch
+G Wacht auf, ihr Christen alle
+@266|Am sechsundzwanzigsten Sonntage nach Trinitatis|Trinity 26|54, 98; (85, 97); 11, 13, 21, 51
+E Wacht auf, ihr Christen alle
+G Es ist gewisslich an der Zeit
+G Es wird schier der letzte Tag herkommen
+G Gott hat das Evangelium gegeben
+@271|Am siebenundzwanzigsten Sonntage nach Trinitatis|Trinity 27|8, (85); 16, 27, 45
+E O HErre Gott, Dein göttlich Wort
+G Es spricht der Unweisen Mund wohl
+G HErr Gott, Dich loben wir
+G Jesaia dem Propheten das geschah
+G Wie schön leuchtet der Morgenstern
+G Kommt her zu mir, spricht Gottes Sohn # stanzas 15 and 16
+@276|Am Tage St. Andreä, des Apostels, 30. November|St Andrew (30 Nov)|19; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E O HErre Gott, Dein göttlich Wort
+E Erhalt uns, HErr, bei Deinem Wort
+G HErr Gott, Dich loben wir
+G So wahr ich leb, spricht Gott, der HErr
+@278|Am Tage St. Thomae, des Apostels, 21. December|St Thomas (21 Dec)|19; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E Es woll uns Gott genädig sein
+E Nun freut euch, lieben Christen, gmein
+G Allein zu Dir, HErr JEsu Christ
+G Ich ruf zu Dir, HErr JEsu Christ
+G Aus tiefer Noth # stanza 5
+@281|Am Tage St. Stephani, des Erzmärtyrers, 26. December|St Stephen (26 Dec)|119:1-32; 1, 2, 3, 4, 5, 8, 11, 15, 21
+E Ist, JEsu, es Dein Wille
+E Selig, ja selig, wer willig erträget
+E Warum sollt ich mich denn grämen
+G Ach Gott, wie manches Herzeleid
+G Ach, lieben Christen, seid getrost
+G In Dich hab ich gehoffet, HErr
+@284|Am Tage St. Johannis, des Apostels, 27. December|St John the Evangelist (27 Dec)|92; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E Ach komm, o Sonne meiner Seele
+E HErr, aller Weisheit Quell und Grund
+E O Gott, Du frommer Gott
+G Auf, auf, mein Herz, und du, mein ganzer Sinn
+G Herzlich lieb hab ich Dich, o HErr
+G JEsu, meine Liebe
+@286|Am Tage der unschuldigen Kindlein, 28. December|Holy Innocents (28 Dec)|8; 1, 2, 3, 15, 16, 24, 33, 34, 46
+E Der Bräutgam wird bald rufen
+E Ermuntert euch, ihr Frommen
+G Was fürchtst du, Feind Herodes, sehr
+G Wo Gott, der HErr, nicht bei uns hält
+@289|Am Tage St. Pauli Bekehrung, 25. Januar|Conversion of St Paul (25 Jan)|19; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E O HErre Gott, Dein göttlich Wort
+E Wo Gott, der HErr, nicht bei uns wär
+E Wär Gott nicht mit uns diese Zeit
+E Ein feste Burg # stanza 4
+G HErr Gott, Dich loben wir
+G Mag ich Unglück nicht widerstahn
+G Kommt her zu mir, spricht Gottes Sohn # stanza 11
+@292|Am Tage Marien Reinigung, 2. Februar|Purification of Mary (2 Feb)|48; 25, 66, 90; 8, 19, 24, 45, 46, 87, 96, 97, 98
+E Christum wir sollen loben schon
+E Erbarm Dich mein, o HErre Gott
+E Ach Gott vom Himmel # stanza 5
+G Gelobet seist Du, JEsu Christ
+G HErr JEsu Christ, wahr Mensch und Gott
+G Mit Fried und Freud ich fahr dahin
+G Wenn mein Stündlein vorhanden ist
+@294|Am Tage St. Matthias, des Apostels, 24. (Schaltjahr 25.) Februar|St Matthias (24 Feb)|19; 19, 34, 4, 47, 61, 64, 75, 97, 99
+E Erhalt uns, HErr, bei Deinem Wort
+E Hilf, Gott, dass mir gelinge # stanzas 2 and 3
+G Kommt her zu mir, spricht Gottes Sohn
+G Nun lob mein Seel den HErren
+@297|Am Tage Marien Verkündigung, 25. März|Annunciation (25 March)|19, 45; 8, 19, 24, 45, 46, 87, 96, 97, 98; 72, 118, 132
+E Christum wir sollen loben schon
+E Des heilgen Geistes reiche Gnad
+E Es spricht der Unweisen Mund
+G Lob sei dem allmächtgen Gott
+G Nun bitten wir den heilgen Geist
+G Nun freut euch, lieben Christen, gmein
+@299|Am Tage St. Philippi und Jakobi, der Apostel, 1. Mai|SS Philip and James (1 May)|33; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E Es spricht der Unweisen Mund wohl
+E Weltlich Ehr und zeitlich Gut
+G Mag ich Unglück nicht widerstahn
+G Nun freut euch, Gottes Kinder all # stanzas 4 to 6
+@302|Am Tage St. Johannis, des Täufers, 24. Juni|St John the Baptist (24 June)|92; 1, 2, 3, 4, 5, 8, 15, 21, 34; 1, 2, 4, 34, 42, 103, 118
+E Fröhlich wolln wir Alleluja singen
+E Nun lob mein Seel den HErren
+E So wahr ich leb, spricht Gott, der HErr
+G Christ, unser HErr, zum Jordan kam
+G Gelobet sei der HErr, der Gott Israel
+G Nun freut euch, lieben Christen, gmein
+@305|Am Tage St. Petri und Pauli, der Apostel, 29. Juni|St Peter and St Paul (29 June)|19; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E Aus meines Herzens Grunde
+E Hilf, Gott, wie geht das immer zu
+E Wo Gott, der HErr, nicht bei uns hält
+G HErr Christ, der einig Gottes Sohn
+G So wahr ich leb, spricht Gott, der HErr
+G Vater unser im Himmelreich # stanzas 3 and 9
+@308|Am Tage Marien Heimsuchung, 2. Juli|Visitation of Mary (2 July)|45, (19, 98); 8, 19, 24, 45, 46, 87, 96, 97, 98; 2, 13, 89, 92, 103
+E Es sind doch selig alle die
+E Ich ruf zu dir, HErr JEsu Christ
+E Mensch, willt du leben seliglich
+G Meine Seele erhebt den HErrn
+G Nun freut euch, lieben Christen, gmein
+G Nun lob mein Seel den HErren
+G Christum wir sollen loben schon # stanzas 5 and 8
+@311|Am Tage Mariä Magdalenä, 22. Juli|St Mary Magdalene (22 July)|119:81-96, 45; 8, 19, 24, 45, 46, 48, 96, 97, 98
+E Wohl dem, der in Gotts Furchte steht
+G Aus tiefer Noth schrei ich zu Dir
+G Erbarm dich mein, o HErre Gott
+@313|Am Tage St. Jacobi d. A., des Apostels, 25. Juli|St James (25 July)|19; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E Ach Gott, mit Deiner Hilf erschein
+E Durch Adams Fall ist ganz verderbt
+E Nun freut euch, lieben Christen, gmein
+G Ich hab mein Sach Gott heimgestellt
+G Warum betrübst du dich, mein Herz # stanza 11
+@316|Am Tage St. Laurentii, des Archidiaconen, 10. August|St Lawrence (10 Aug)|96; 1, 2, 3, 4, 5, 8, 15, 17, 21
+E Herzlich lieb hab ich Dich, o HErr
+E O Gott, Du frommer Gott
+G Ach sagt mir nichts von Gold und Schätzen
+G Mir nach, spricht Christus, unser Held
+G Schatz über alle Schätze
+@318|Am Tage St. Bartholomäi, des Apostels, 24. August|St Bartholomew (24 Aug)|19; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E Gott, der Vater, wohn uns bei
+E HErr Gott, Dich loben wir
+G O HErre Gott, Dein göttlich Wort
+G Kommt her zu mir, spricht Gottes Sohn # "V. 14 ff.": stanza 14 and following
+@321|Am Tage der Enthauptung Johannis des Täufers, 29. August|Beheading of St John the Baptist (29 Aug)|92; 1, 2, 3, 4, 5, 8, 11, 15, 21
+E Ach Gott vom Himmel, sieh darein
+E Es spricht der Unweisen Mund wohl
+E Wo Gott, der HErr, nicht bei uns hält
+G Mag ich Unglück nicht widerstahn
+G Von Gott will ich nicht lassen
+G Warum sollt ich mich denn grämen
+G Was mein Gott will, das gscheh allzeit
+@323|Am Tage St. Matthäi, des Apostels, 21. September|St Matthew (21 Sept)|37; 19, 34, 45, 47, 61, 64, 75, 97, 99
+- Komm, heiliger Geist, HErre Gott
+- Hilf Gott, dass mir gelinge # stanza 11
+- Nun freut euch, lieben Christen, gmein # stanzas 9 and 10
+@326|Am Tage Michaelis, des Erzengels, 29. September|St Michael (29 Sept)|103; 8, 11, 15, 19, 24, 34, 96, 97, 103; 28, 32, 134; 94, 91, 138
+E Ein feste Burg ist unser Gott
+E Nun lob, mein Seel, den HErren
+G Aus meines Herzens Grunde
+G Christ, der Du bist der helle Tag
+G HErr Gott, Dich loben wir
+G Jesaia, dem Propheten, das geschah
+@328|Am Tage St. Simonis und Judä, der Apostel, 28. October|SS Simon and Jude (28 Oct)|79; 19, 34, 45, 47, 61, 64, 75, 97, 99
+E Nun lob, mein Seel, den HErren
+E Ach Gott vom Himmel, sieh darein # stanzas 5 and 6
+G Ich dank dir, lieber HErre
+G In dich hab ich gehoffet, HErr
+G Wo Gott, der HErr, nicht bei uns hält
+@331|Am Tage aller Heiligen, 1. November|All Saints (1 Nov)|33; 1, 4, 8, 15, 24, 32, 34, 61, 97
+E HErr Gott, Dich loben wir
+E Jesaia, dem Propheten, das geschah
+G Es sind doch selig alle die
+G Mag ich Unglück nicht widerstahn
+@333|Am Kirchweihtage|Church Dedication|84; 24, 46, 48, 84, 87, 88, 91, 96, 99; 26, 27, 122
+E HErr, wer wird in der Hütten Dein
+E Vater unser im Himmelreich
+G Allein zu Dir, HErr Jesu Christ
+G Erbarm dich mein, o HErre Gott
+@335|Am Gedächtnistage der Reformation|Reformation (31 Oct)|48, 87, 125
+E O HErre Gott, Dein göttlich Wort
+E HErr Zebaoth, Dein heilig Wort
+E Wir Menschen sind zu dem, o Gott
+G Ein feste Burg ist unser Gott
+G Ach Gott vom Himmel, sieh darein
+G Es spricht der Unweisen Mund wohl
+G Wo Gott, der HErr, nicht bei uns hält
+G Ach bleib bei uns, HErr JEsu Christ
+G Hilf Gott mein HErr, wo kommts doch her
