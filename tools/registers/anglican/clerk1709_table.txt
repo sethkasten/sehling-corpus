@@ -1,0 +1,75 @@
+# B[enjamin] P[ayne], The Parish-Clerk's Guide: or, the Singing Psalms Used in the Parish-Churches Suited to the Feasts and Fasts of the Church of England (London, 1709), pp. 44-45: "Psalms suited for the Feasts and Fasts of the Church, &c.".
+# The psalms are the Old Version (Sternhold and Hopkins). The Guide gives only the psalm and its verses; the first lines are those of the first verse named, read from The Whole Book of Psalms of 1705 and from Playford's of 1713. No place in the service is named.
+# Pp. 46-47 add 43 "Short Portions of the Psalms for Sundays, &c. which may be Sung between the First and Second Service", for any Sunday; they are not tied to days and are not listed here.
+# day label | day as printed | printed page | psalm and verses | first line of the portion | note      (PDF page = printed page + 2)
+Christmas|Christmas-Day|44|Ps. 19:1-6|The heavens and the firmament|
+Christmas|Christmas-Day|44|Ps. 45:1-10, 18|My heart doth take in hand|
+Christmas|Christmas-Day|44|Ps. 85:9-end|For why? his help is still at hand|
+Christmas|Christmas-Day|44|Ps. 89:25-30, 53|My truth and mercy also shall|
+Christmas|Christmas-Day|44|Ps. 100|All people that on earth do dwell|
+Christmas|Christmas-Day|44|Ps. 132:7-11|We will assay and go into|
+Christmas|Christmas-Day|44|Ps. 118:21-end|I will give thanks to thee, O Lord|
+Christmas|Christmas-Day|44|Song of Zachariah, from "O Child, &c."|And thou, O child, which now art born|
+Christmas|Christmas-Day|44|Song of Simeon|O Lord, because my heart's desire|
+Ash Wednesday|Ash-Wednesday|44|Ps. 6|Lord, in thy wrath reprove me not|"Note, That the Penitential Psalms are proper throughout all the Time of Lent."
+Ash Wednesday|Ash-Wednesday|44|Ps. 32|The man is blest whose wickedness|
+Ash Wednesday|Ash-Wednesday|44|Ps. 38:17-end|And I am ready for to halt|
+Ash Wednesday|Ash-Wednesday|44|Ps. 102:8-12|Lo, daily in reproachful wise|
+Ash Wednesday|Ash-Wednesday|44|Ps. 130:1-4|Lord, to thee I make my moan|
+Ash Wednesday|Ash-Wednesday|44|Ps. 143:3-7|The enemy pursued my soul|
+Good Friday|Good-Friday|44|Ps. 22:7-8, 17-19|All men despise as they behold|
+Good Friday|Good-Friday|44|Ps. 40:8-12|Burnt off'rings thou delight'st not in|
+Good Friday|Good-Friday|44|Ps. 54|God, save me for thy holy Name|
+Good Friday|Good-Friday|44|Ps. 69:11-14, 23, 35|Though I do fast, my flesh to chaste|
+Good Friday|Good-Friday|44|Ps. 88:3-10, 19|For why? with woe my heart is fill'd|
+Good Friday|Good-Friday|44|Apostles' Creed, 3rd and 4th staves|Because mankind to Satan was|the hymn begins "All my belief and confidence"
+Palm Sunday|Palm-Sunday|44|Ps. 8|O God our Lord, how wonderful|
+Easter|Easter-Day|45|Ps. 2:6-end|I have anointed him my King|
+Easter|Easter-Day|45|Ps. 56:8-end|Thou seest how oft they made me flee|
+Easter|Easter-Day|45|Ps. 111|With heart I do accord|
+Easter|Easter-Day|45|Ps. 113|Ye children which do serve the Lord|
+Easter|Easter-Day|45|Ps. 114|When Israel by God's command|
+Easter|Easter-Day|45|Ps. 118:21-25|I will give thanks to thee, O Lord|printed "178", an error for 118
+Easter|Easter-Day|45|Ps. 16:7-end|I thank the Lord that caused me|
+Easter|Easter-Day|45|Ps. 57:9-end|My heart is set to laud the Lord|
+Easter|Easter-Day|45|Apostles' Creed|All my belief and confidence|
+Ascension|Ascension-Day|45|Ps. 8|O God our Lord, how wonderful|
+Ascension|Ascension-Day|45|Ps. 15|Within thy tabernacle, Lord|
+Ascension|Ascension-Day|45|Ps. 21:1-6, 13|O Lord, how joyful is the King|
+Ascension|Ascension-Day|45|Ps. 47|Ye people all with one accord|
+Ascension|Ascension-Day|45|Ps. 48|Great is the Lord, and with great praise|
+Ascension|Ascension-Day|45|Ps. 108:1-5|O God, my heart prepared is|
+Ascension|Ascension-Day|45|Ps. 68:3-4, 18-19|But righteous men before the Lord|
+Pentecost|Whit-Sunday|45|Ps. 48|Great is the Lord, and with great praise|
+Pentecost|Whit-Sunday|45|Ps. 68:3-4, 18-19|But righteous men before the Lord|
+Pentecost|Whit-Sunday|45|Ps. 104:1-4|My soul, praise the Lord, speak good of his Name|
+Pentecost|Whit-Sunday|45|Ps. 135:1-7|O praise the Lord, praise him, praise him|
+Pentecost|Whit-Sunday|45|Ps. 47:1-6|Ye people all with one accord|
+Pentecost|Whit-Sunday|45|Ps. 51:10-13|O God, create in me a heart|
+Pentecost|Whit-Sunday|45|Ps. 143:8-end|Let me thy loving kindness in|
+Trinity Sunday|Trinity-Sunday|45|Athanasius's Creed|What man soever he be that|
+All Saints (1 Nov)|All-Saints-Day|45|Ps. 145:1-12|Thee will I laud, my God and King|
+All Saints (1 Nov)|All-Saints-Day|45|Ps. 149|Sing ye unto the Lord our God|
+St Michael (29 Sept)|S. Michael and all Angels: Vide Angels|37|Ps. 34:7|The angel of the Lord doth pitch|
+St Michael (29 Sept)|S. Michael and all Angels: Vide Angels|37|Ps. 35:5|Let them disperse and flee abroad|
+St Michael (29 Sept)|S. Michael and all Angels: Vide Angels|37|Ps. 68:17|God's army is two millions|
+St Michael (29 Sept)|S. Michael and all Angels: Vide Angels|37|Ps. 78:25|When earthly men with angels' food|
+St Michael (29 Sept)|S. Michael and all Angels: Vide Angels|37|Ps. 91:11-12|For why? unto his angels all|
+St Michael (29 Sept)|S. Michael and all Angels: Vide Angels|37|Ps. 103:20-21|Ye angels which are great in pow'r|
+St Michael (29 Sept)|S. Michael and all Angels: Vide Angels|37|Ps. 104:4|He maketh his spirits as heralds to go|
+St Michael (29 Sept)|S. Michael and all Angels: Vide Angels|37|Ps. 148, first part|Give laud unto the Lord|
+Gunpowder Plot (5 Nov)|Fifth of November|45|Ps. 124|Now Israel may say, and that truly|
+Gunpowder Plot (5 Nov)|Fifth of November|45|Ps. 125|Such as in God the Lord do trust|
+Gunpowder Plot (5 Nov)|Fifth of November|45|Ps. 129|Oft they, now Israel may say|
+King Charles the Martyr (30 Jan)|King Charles the Martyr, Jan. 30. Anno 1648|45|Ps. 5:3-9|Hear me betime, Lord, tarry not|
+King Charles the Martyr (30 Jan)|King Charles the Martyr, Jan. 30. Anno 1648|45|Ps. 59:1-5|Send aid and save me from my foes|
+King Charles the Martyr (30 Jan)|King Charles the Martyr, Jan. 30. Anno 1648|45|Ps. 94, first part, and 19-end|O Lord, thou dost revenge all wrong|
+King Charles the Martyr (30 Jan)|King Charles the Martyr, Jan. 30. Anno 1648|45|Ps. 140|Lord, save me from the evil man|
+Restoration of Charles II (29 May)|Restauration of King Charles the Second, May 29. 1660|45|Ps. 18:15-20, 34-39, 45|And from above the Lord sent down|
+Restoration of Charles II (29 May)|Restauration of King Charles the Second, May 29. 1660|45|Ps. 21|O Lord, how joyful is the King|
+Restoration of Charles II (29 May)|Restauration of King Charles the Second, May 29. 1660|45|Ps. 61:5-end|The Lord doth my desire regard|
+Restoration of Charles II (29 May)|Restauration of King Charles the Second, May 29. 1660|45|Ps. 144:9-end|A new song will I sing, O God|
+Fire of London (2 Sept)|Fire of London, September 2. 1666|45|Ps. 50:1 etc.|The mighty God, th' Eternal hath thus spoke|
+Fire of London (2 Sept)|Fire of London, September 2. 1666|45|Ps. 105:32 etc.|He gave them cold and stony hail|
+Fire of London (2 Sept)|Fire of London, September 2. 1666|45|Ps. 106, second part|The waters did them overwhelm|
+Fire of London (2 Sept)|Fire of London, September 2. 1666|45|Ps. 97:3|Yea, fire and heat at once do run|

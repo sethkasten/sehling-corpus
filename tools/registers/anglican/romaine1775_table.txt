@@ -17,7 +17,7 @@ Christmas|Christmas Day|1|85|174|I'll hear what God the Lord doth say
 Christmas|Christmas Day|2|45|175|My heart doth take in hand
 Christmas|Christmas Day|A|19|176|The heav'ns and firmament on high
 St Stephen (26 Dec)|St. Stephen|1|72|178|God taketh pity on the poor
-St John Evangelist (27 Dec)|St. John|1|89|179|Greatly blest the people are
+St John the Evangelist (27 Dec)|St. John|1|89|179|Greatly blest the people are
 Holy Innocents (28 Dec)|Innocents Day|1|68|180|Sing praise, sing praise unto the Lord
 Sunday after Christmas|The Sunday after Christmas|1|19|181|God's law is perfect and converts
 Sunday after Christmas|The Sunday after Christmas|2|110|182|Jehovah said unto my Lord

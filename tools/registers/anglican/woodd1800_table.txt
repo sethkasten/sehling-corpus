@@ -1,4 +1,4 @@
-# Basil Woodd, The Psalms of David and other Portions of the Sacred Scriptures, arranged according to the Order of the Church of England for every Sunday in the Year (London, c. 1800): "An Arrangement of Select Psalms and Hymns, According to the Sundays, &c. throughout the Year".
+# Basil Woodd, The Psalms of David, and other Portions of the Sacred Scriptures, selected from various Authors, and adapted to the Service of the Church of England, 3rd ed. (London: Watts and Bridgewater, 1800; first ed. 1794): "An Arrangement of Select Psalms and Hymns, According to the Sundays, &c. throughout the Year".
 # "Where the subject of the day is determinate, the selection is made accordingly; in other cases it is generally adapted to the Epistle and Gospel for the day." No place in the service is named.
 # day label | day as printed | the pages and psalms named, in order (Psa. N = psalm, a bare number = a page)
 Advent 1|Advent Sundays 1|99, Psa. 40

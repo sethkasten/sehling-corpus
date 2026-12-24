@@ -116,5 +116,5 @@ Good Friday|Good Friday|112|1|35|2 verses from v. 11|False witnesses with forg'd
 Good Friday|Good Friday|112|2|18|4, 6, 7, 15|By floods of wicked men distress'd
 Ascension|Ascension Day|114|-|47|2 verses from v. 5|God is gone up, our Lord and King
 Restoration of Charles II (29 May)|May Twenty-ninth|115|-|107|4 verses from v. 1|To God your grateful voices raise
-5 November|Fifth of November|116|-|66|3 verses from v. 8|O all ye nations, bless our God
+Gunpowder Plot (5 Nov)|Fifth of November|116|-|66|3 verses from v. 8|O all ye nations, bless our God
 King Charles the Martyr (30 Jan)|Thirtieth of January|117|-|94|4 verses from v. 20|Wilt thou, who art a God most just
