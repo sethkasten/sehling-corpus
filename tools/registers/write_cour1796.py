@@ -27,7 +27,7 @@ OWN = {'Ach stirbt denn so mein allerl.': ('same', 'Ach stirbt denn so mein', 'L
        "Herr Jesu Christ, mein's Leb.": ('idx', 'TLH 148'), 'Hört auf zu weinen und': ('idx', 'ELH 480'), 'Herr Jesu Christ, mein Trost': ('idx', 'KELG 238'), 'Der Glaube macht allein ger.': ('idx', 'WELS12 406'),
        'Du Lebens Brod, Herr Jesu': ('idx', 'LSB 625'), 'Ich hab mich Gott ergeben': ('idx', 'WELS12 624'), 'Litaney': ('lex', 'Die deutsche Litanei'),
        'Ach Gott, wem soll ichs klag.': ('same', 'Ach GOtt wem soll ichs klagen, daß ich so elend bin', 'Riga_1643_Register'),
-       'Jesu, du hast mein vergessen': ('same', 'JEsu, hast du mein vergessen', 'Coburg_1763_Register'), 'Sey Lob, Preis, Ehr': ('same', 'Sey Lob/Ehr/Preiß und Herrligkeit', 'Reval_1673_Register'),
+       'Gott heilger Geist, hilf uns': ('idx', 'LSB 693'), 'Jesu, du hast mein vergessen': ('same', 'JEsu, hast du mein vergessen', 'Coburg_1763_Register'), 'Sey Lob, Preis, Ehr': ('same', 'Sey Lob/Ehr/Preiß und Herrligkeit', 'Reval_1673_Register'),
        'Gott ist mein Glück': ('same', 'GOtt ist mein heyl, mein hülff', 'Marburg_1750_Verzeichniss'), 'Kommt ihr traurigen G.': ('same', 'Kommt, ihr traurigen Gemühter', 'Cruger_1662_Register'),
        'Komm Sterblicher, betrachte': ('same', 'Komm, Sterblicher! betrachte', 'Hermannstadt_1770_Seasonal_Hymns'), 'Schweige, mein Gemüth, nicht': ('same', 'Schweige mein Gemüth', 'Noerdlingen_1746_Register'),
        'Herr, ich denk an jene Zeit': ('same', 'HErr, ich denck an jene Zeit', 'Striegau_1749_Register'),

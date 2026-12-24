@@ -95,7 +95,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **44,485 prescriptions** from **184 witnesses**, 148 of them Lutheran and thirty-six the
+The database holds **44,685 prescriptions** from **185 witnesses**, 149 of them Lutheran and thirty-six the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -103,7 +103,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 43,658 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 43,858 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -201,7 +201,7 @@ The hymnals and compilations below are Lutheran too.
 ### The hymnal and compilation sources
 
 The table counts the rows whose source names the list. A row that two compilations attest counts for both, so the
-column adds up to 53 more than the 43,658 rows. The sections after the table describe the sources one by one. What a
+column adds up to 53 more than the 43,858 rows. The sections after the table describe the sources one by one. What a
 section says under "What it shows." about the other witnesses counts those that were loaded when it was written: a list
 loaded later is not in the figures. When names of hymns are corrected the figures are counted anew among the same
 witnesses, last in December 2026.
@@ -244,6 +244,7 @@ witnesses, last in December 2026.
 | The Lauban hymnal, *Neues Laubanisches Gesang-Buch* (Lauban, 1795), its fourth register, of hymns on the Gospels and Epistles | 981 | 1 | The book's hymns that the register sets on the Gospel (three to twelve) and on the Epistle (two to ten) of each Sunday and feast, and on the morning and vesper services of Maundy Thursday and Good Friday, by number and first line, cut short as the register prints it, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
 | The Frankfurt an der Oder hymnal, *Geistliche Lieder D. M. Luth.* (Andreas Eichorn, 1590), its register of hymns for the Sundays and feasts | 185 | 1 | One to ten hymns that one may sing on each Sunday and feast, some days sharing a heading (this database's combined days), by first line and the book's leaf; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
 | Nikolaus Herman, *Die Sontags Euangelia vnd von den fürnemsten Festen vber das gantze Jar* (Wittenberg, 1561; Wolkan's reprint, 1895), its songs on the Sunday Gospels and the feasts | 94 | 1 | Herman's song on the Gospel of each Sunday, Advent to the 27th Sunday after Trinity, and his songs for the feasts of Christ and of the saints, with more for Christmas, Easter, the Ascension and Pentecost, by Wolkan's number and first line, with a literal English gloss; an old German witness, but a book of songs for the home and school, loaded after Appendix 8.A was frozen, which it does not count |
+| Bartholomaeus Ringwaldt, *Die Euangelia Auff alle Sontag vnd Fest / durchs gantze Jar* (Frankfurt an der Oder, 1582), his songs on the Gospels | 200 | 1 | Ringwaldt's song on the Gospel of each Sunday, Advent to the 26th Sunday after Trinity, and of the feasts and saints' days, each with its prayer, and more songs for Christmas, the Supper, the Passion, Easter, the Ascension and weddings, with Psalms 23, 51 and 130, by first line, tune and the page of the scan, with a literal English gloss; the workbook takes the songs and the three prayers that later books have as hymns; an old German witness, but one poet's book of new songs, loaded after Appendix 8.A was frozen, which it does not count |
 | The Dresden court chapel, its orders of worship in the court diaries of Elector Johann Georg II (c. 1650-80; Frandsen's compilation, JSCM Instrumenta 5), the chorale after the Epistle in the morning service | 141 | 1 | The chorale after the Epistle, the de tempore hymn of the Saxon order, of the morning service of each Sunday and feast, year by year, by Frandsen's incipit and the page of her compilation, with the years in the note; the CSV also keeps the day's other chorales (introit, before and after the sermon; 531 rows in all), which are not loaded; an old German witness, a record of what one chapel sang rather than a book's list, loaded after Appendix 8.A was frozen, which it does not count |
 | The Marburg hymnal, *Marburger Gesangbüchlein* (1702), its register of the psalms and songs for the feasts and Sundays | 144 | 1 | One to five songs that one may sing on each Sunday and feast, Advent to the 26th Sunday after Trinity, with the songs its rubrics set on the great feasts after the Epistle and after the sermon, after the Passion sermons and at the prayer-day sermons, by first line and the page of the book, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
 | The Strassburg hymnal, *Kirchen-Gesangbuch* (Strassburg: Paul Ledertz, 1616), its register of the church songs for the Sunday and feast Gospels | 179 | 1 | One to nine songs that one may sing on each Sunday and feast, Advent to the 27th Sunday after Trinity, some days sharing a heading (this database's combined days), its cross-references to the Christmas, Easter and Ascension songs expanded, by first line and the page of the book, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
@@ -2327,8 +2328,8 @@ are `Holy Monday`, `Maundy Thursday` ("Gr. D.") and `Good Friday` ("Ch. Fr.").
 | Judica | *Der am Kreuz ist meine Liebe* (WELS12 440) | *O du Liebe meiner Liebe* (WELS12 149), or *O Haupt voll Blut und Wunden* (WELS12 164) |
 | Holy Week | *Seele, mach dich eilend auf* (WELS12 172, 'probable'), or "Als Jesus an des Kreuzes Stamm" | Maundy Thursday, *Hilf Gott, dass mir gelinge*; Good Friday, *Christus, der uns selig macht* |
 
-**Names.** A hymn is named by the lexicon (60 rows), else by the Lutheran Hymn Index's row (59), else by another
-list's spelling (`same_as`, 9), else by its own first line as the register gives it (95). Five namings are
+**Names.** A hymn is named by the lexicon (60 rows), else by the Lutheran Hymn Index's row (60), else by another
+list's spelling (`same_as`, 9), else by its own first line as the register gives it (94). Five namings are
 'probable': WELS12 172 for "Seele! mach dich eilend auf" (the index has "Seele, mach dich eilig auf"); WELS12 629 for
 "Herr Jesu Christ! mein Herr und Gott" and KELG 424 for "O wie selig seyd ihr doch", where the register gives only the
 first line and the index the hymn of that first line; Sartorius's spelling for Pentecost's "Komm, Gott Schöpfer heil'ger
@@ -2340,12 +2341,12 @@ checked one by one, and these were kept apart: "Als Jesus an des Kreuzes Stamm" 
 stund*, which the book prints too (p. 140); "Christus ist erstanden von des" (Easter; KELG 100) from *Christ ist
 erstanden*; and "Gott Lob! die Stund ist kommen" (KELG 405) from *Gottes Sohn ist kommen*.
 
-**What it shows.** Its 223 rows give 207 hymns, 115 of them another witness's (125 rows). 46 rows give a hymn that
+**What it shows.** Its 223 rows give 207 hymns, 116 of them another witness's (126 rows). 47 rows give a hymn that
 another witness gives on the same occasion: the old hymns of the feasts and seasons, *Gott der Vater wohn uns bei* on
 Trinity Sunday, *Herr Gott, dich loben alle wir* among the angels, *Was fürchtst du, Feind Herodes, sehr* at the
 Epiphany, *Christ fuhr gen Himmel* and *Nun freut euch, Gottes Kinder, all* at the Ascension, the Pentecost hymns,
-and Good Friday's *Christus, der uns selig macht*. Of its other 92 hymns, 11 are rows of the index that no other
-witness gives, and 81 keep their own first lines, most of them later German hymns that the index lacks.
+and Good Friday's *Christus, der uns selig macht*. Of its other 91 hymns, 11 are rows of the index that no other
+witness gives, and 80 keep their own first lines, most of them later German hymns that the index lacks.
 
 **Appendix 8.A.** It is an old German witness, but a hymnal arranged by doctrine, whose headings are its sections, not
 a choice of hymn for a day. The table counts it only on Maundy Thursday and Good Friday, the two days of the table on
@@ -2911,6 +2912,88 @@ witness gives the same hymn on the same day: Schein's *Cantional* (1627) most of
 **Appendix 8.A.** It is an old German witness, but a book of songs for the home and school, like the Laurenti and
 Wernigerode books, and it was loaded after the appendix was frozen. It is in `LATER` in `appendix_8a.py` and is not
 counted.
+
+#### Ringwaldt's Evangelia (1582)
+
+Bartholomaeus Ringwaldt, pastor at Langfeldt in the Neumark, turned the Gospel of each Sunday and feast into a song, as
+Herman had twenty years before: *Die Euangelia / Auff alle Sontag vnd Fest / durchs gantze Jar / Neben etlichen
+Busspsalmen / in Reim vnd Gesangweise vertiret / angeneme vnd sehr nützlich / zu lesen vnd zu singen* (Frankfurt an der
+Oder: Johan Eichorn, 1582). The copy is the Staatsbibliothek zu Berlin's (Hb 1440 s, from the Stolberg library at
+Wernigerode; PPN896382192), in two PDFs in the repository
+(`Hymnal Index/Hymnal PDFs for hotd/Ringwaldt_1582_pages_001-279.pdf` and `Ringwaldt_1582_pages_280-557.pdf`). They have
+no text layer, and the book has no index, no page numbers and no numbers on its songs, so every heading and first line
+was found and read on the page images. "PDF p." in the rows counts the two PDFs as one, 1-557: page 280 is the first page
+of the second.
+
+The dedication to Abraham von Grüneberg is dated Langfeldt, 28 November 1581. Ringwaldt gives the work as three years'
+labour and as his confession, "wie ich meinen einfeltigen Bawern die Euangelia außgeleget". He made it also to answer the
+charge that village pastors study nothing. He does not only retell the text but explains it, above all in the prayers he
+hung on each Gospel ("in den gebetlein / welche ich an ein jeglich Euangelion gehencket"), which sum it up.
+
+The book has:
+- a song on the Gospel of each Sunday, Advent to the 26th Sunday after Trinity, and of the feasts, 91 in all.
+  Christmas (Luke 2 and John 1), New Year (two songs on the same Gospel) and Pentecost (Acts 2 and John 14) have two
+  each. The saints' days stand in their places among the Sundays: St Stephen, St John and the Innocents, the
+  Conversion of St Paul, St Matthias, SS Philip and James, St John the Baptist, SS Peter and Paul, Mary Magdalene, St
+  James, St Bartholomew, St Matthew, St Michael, SS Simon and Jude, All Saints, St Catherine, St Andrew, St Nicholas and
+  St Thomas, with the Purification, the Annunciation, the Visitation and Corpus Christi. The Passion has songs but no
+  Gospel of its own;
+- a prayer after nearly every Gospel song, as a rule to the song's tune: 80. Four are a closing stanza with no heading of
+  its own. After five of the songs an admonition ("Ein vermanung") stands in the prayer's place;
+- 24 other songs:
+  - six for Christmas, a second on the Supper, two on the Passion, four for Easter and two for the Ascension;
+  - a call to repentance before the Last Day (Advent 2), a song on baptism (the Sunday after New Year, whose Gospel is
+    Christ's baptism), two for weddings after Cana's Gospel ("Vom Ehestande" and "nach der Traw"), and one for a mother's
+    churching after the Purification's;
+  - Psalm 130 (Reminiscere), Psalm 23 (Misericordias Domini) and Psalm 51 (the 11th Sunday after Trinity), and the
+    Magnificat, which stands under its own heading inside the Visitation's song.
+
+The Gospels in four-line stanzas may take any tune one likes, Ringwaldt says in a note to the reader, and he names
+*Erhalt uns, Herr* and four others. The rest name theirs. Of the 91 Gospel songs 26 are to *Nun freut euch, lieben
+Christen gmein*, 22 to *Es ist das Heil uns kommen her*, seven to *Wo Gott der Herr nicht bei uns hält* and five to *Ach
+Gott vom Himmel sieh darein*; 11 name no tune. The CSV gives the tune of each (`tune`).
+
+**Days.** The songs of the Supper ("Vom Sacrament des Altars") and of the Passion print no day. They stand between Palm
+Sunday and Easter, and are loaded on Maundy Thursday and Good Friday, with a note. The two wedding songs are on
+`Wedding`. `Corpus Christi` is new to the database, and Krusemark's "Body and Blood of Christ", the same feast, now takes
+that label (`day_labels.py`). Six headings print a wrong chapter, and the note gives the right one: St John the
+Evangelist's "Johan. 20" (John 21), the Annunciation's "Luce 2" (Luke 1), Jubilate's "Johan. 20" (John 16), and the 11th,
+25th and 26th Sundays after Trinity's "Luce 11", "Matth. 25" and "Matth. 26" (Luke 18, Matthew 24 and 25). The 3rd Sunday
+after Epiphany's "Luce 7" is no misprint: the song tells the leper and the centurion as Luke does.
+
+`merge_hymnals.py` loads all of it, 200 rows on 90 days (`hymn_tables/Ringwaldt_1582_Evangelia.csv`, written by
+`tools/registers/write_ringwaldt1582.py` from the transcription beside it), as the witness `Ringwaldt, Die Evangelia
+(1582)`, with sources such as `Ringwaldt, Die Evangelia (1582) (via his songs on the Gospels of the Sundays and feasts;
+item 1, Gospel, Gospel song, PDF p. 20)`. The part tells a Gospel song from a prayer, an admonition and another song.
+`hymns.xlsx` takes the 91 Gospel songs, the 24 other songs and three of the prayers, 118 rows. The other 77 prayers and
+the five admonitions belong to the song before them and are in `hymns.db` only.
+
+**Names.** Three of the prayers became hymns of later books:
+- "O Heilger Geist du höchstes Gut", which stands after Exaudi's prayer: the index's *O Holy Ghost, Thou Gift Divine* (ELH
+  26);
+- "GOtt heilger Geist hilff vns mit grund", on Trinity Sunday: *O Holy Spirit, Grant Us Grace* (LSB 693);
+- "GOtt Vater der du deiner schar", the 7th Sunday after Trinity's prayer for the crops: named as the Hermannstadt hymnal
+  (1770) names it, *Gott Vater, der du deiner Schaar*, which has it for the crops too.
+
+Four rows of later lists now take these names too: those of the Coburg, Hermannstadt and Courland hymnals, and the Riga
+church handbook's "O HErr GOtt/ der du deiner Schaar" (*probable*). The other 197 keep their own first lines, 12 of them
+with the second line as well (`original`), since the first alone would not tell the song. They are not the hymns they
+might be taken for:
+- "HERr Jesu Christ/ du höchstes gut" (St Stephen) goes on "von dem all gnad entsprisset". It is not his later *Herr Jesu
+  Christ, du höchstes Gut, du Brunnquell aller Gnaden*;
+- "FRew dich du werde Christenheit" opens two different songs, at Christmas and at Easter, and neither is the old Easter
+  song of that opening;
+- three prayers open "Wir danken dir, Herr Jesu Christ" and go on otherwise than the known hymns do;
+- the Psalm 23 opens with the lines of Meuslin's *Der Herr ist mein getreuer Hirt* and goes its own way from the fifth.
+
+**What it shows.** The 118 rows of the workbook give 118 hymns, and three of them, the prayers above, are another
+witness's. No other list in the database has any of his Gospel songs. One hymn-and-day pair is shared: *O Heiliger Geist,
+du höchstes Gut* on Exaudi, with the Coburg hymnal (1763) and the Ohio Synod's (1870). So as far as these lists show,
+later hymnals took the short prayers of this book, not the long songs that retell the Gospel. Two of the hymns have an
+English title.
+
+**Appendix 8.A.** It is an old German witness, but one poet's book of new songs, like Herman's, and it was loaded after the
+appendix was frozen. It is in `LATER` in `appendix_8a.py` and is not counted.
 
 #### The Dresden court chapel (c. 1650-80)
 
@@ -3978,14 +4061,14 @@ For the pulpit song of Pentecost it prints no page; the song is on p. 230 (noted
 (1763)`, with sources such as `Coburg hymnal (1763) (via its register of the songs and psalms that agree with the
 Gospels and Epistles of the Sundays and feasts; item 1, Gospel, p. 494, PDF p. 15)`.
 
-**Names.** 414 rows are named by the lexicon, 213 by the Lutheran Hymn Index's row, 90 by another list's spelling, 21 by
+**Names.** 414 rows are named by the lexicon, 214 by the Lutheran Hymn Index's row, 89 by another list's spelling, 21 by
 a fuller form of the first line, and 180 keep their own first line, with a literal English gloss.
 
-**What it shows.** Its 918 rows give 298 hymns, 241 of them another witness's. On 544 of its 865 hymn-and-day pairs
+**What it shows.** Its 918 rows give 298 hymns, 242 of them another witness's. On 544 of its 865 hymn-and-day pairs
 another witness gives the same hymn on the same day: the Freylinghausen hymnal most often (309), then the Hildburghausen
 hymnal (301), the Nördlingen hymnal (247), the Meiningen hymnal (223), the Altenburg hymnal (201) and the Striegau
 hymnal (172). *Herr Christ, der einig Gotts Sohn* (22 rows), *Kommt her zu mir, spricht Gottes Sohn* (17) and *Ich ruf
-zu dir, Herr Jesu Christ* (16) are the commonest. 154 of its hymns have an English title.
+zu dir, Herr Jesu Christ* (16) are the commonest. 155 of its hymns have an English title.
 
 **Appendix 8.A.** It is an old German witness, but it was loaded after the appendix was frozen. It is in `LATER` in
 `appendix_8a.py` and is not counted.
@@ -4267,11 +4350,11 @@ Judica, is noted in its row.
 handbook (1708)`, with sources such as `Riga church handbook (1708) (via its psalms and songs after the Epistle for the
 Sundays, feasts and prayer days; item 1, PDF p. 72)`, where the PDF page is the image of the scan.
 
-**Names.** 167 rows are named by the lexicon, 19 by the Lutheran Hymn Index's row, 38 as another witness names the song,
-and one by its Latin original. 41 rows, with 21 songs that no other witness names, keep their own first line, among them
+**Names.** 167 rows are named by the lexicon, 19 by the Lutheran Hymn Index's row, 39 as another witness names the song,
+and one by its Latin original. 40 rows, with 20 songs that no other witness names, keep their own first line, among them
 *Der grosse Tag des HErren*, *Wir sagen dir/ HErr JEsu Christ* and *Heb hoch des HErren Herrligkeit*.
 
-**What it shows.** Its 266 rows give 119 hymns, 98 of them another witness's. On 195 of its 266 hymn-and-day pairs
+**What it shows.** Its 266 rows give 119 hymns, 99 of them another witness's. On 195 of its 266 hymn-and-day pairs
 another witness gives the same hymn on the same day: the Finnish handbook of 1694 most often (157), then the Swedish
 hymnal (134), the Meiningen hymnal (65), the Reval hymnal (53), and the Coburg hymnal and the Marburg hymnal of 1750 (51
 each). *Nun freut euch, lieben Christen gmein* (8 days), *Allein zu dir, Herr Jesu Christ* and *Herr Christ, der einig
@@ -4459,7 +4542,7 @@ German first lines or over the songs. Each row's note gives the German line.
 | Tallinn 1721 | 209 | 78 | 26 | 5 |
 | Riga 1764 | 387 | 171 | 150 | 34 |
 | Tartu 1783 | 295 | 330 | 158 | 25 |
-| Courland 1796 | 320 | 185 | 104 | 86 |
+| Courland 1796 | 320 | 186 | 104 | 85 |
 
 Some songs have no German original. Eight in the Courland hymnal and six in Riga's, five of them the same, are Latvian
 poems, mostly marked "C. F." for Christoph Fürecker, as *Kungs Jesus Krist, ne warru mist* and *Deews, mihļais Tehws, mans
@@ -4473,7 +4556,7 @@ radditais*. Five in Tartu are Estonian, among them *Tulge risti innimisse*, on t
 | Tallinn 1721 | 124 | 120 | 318 | 292 | Freylinghausen (169), Hildburghausen (157), Coburg (129) | 103 |
 | Riga 1764 | 225 | 183 | 742 | 494 | Riga 1643 (241), Meiningen (188), Striegau (165) | 133 |
 | Tartu 1783 | 172 | 161 | 794 | 484 | Hildburghausen (266), Freylinghausen (216), Nördlingen (171) | 123 |
-| Courland 1796 | 215 | 175 | 695 | 447 | Riga 1643 (208), Meiningen (170), Striegau (156) | 123 |
+| Courland 1796 | 215 | 175 | 695 | 447 | Riga 1643 (208), Meiningen (170), Striegau (156) | 124 |
 
 - *One Latvian list for a century and a half.* The Latvian list of 1764 keeps 241 of the 431 pairs of Riga's German list of
   1643, and 154 of the 215 in Mancelius's Latvian list of that year. On 24 of Mancelius's 58 days every song he names is
@@ -6146,9 +6229,9 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 3,521 of the workbook's 8,729 hymns, and 30,265 of its 41,894
+So 3,522 of the workbook's 8,841 hymns, and 30,270 of its 42,012
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
-the table (57 from the index, 65 from *Hymnoglypt*), 3,111 whose own title
+the table (57 from the index, 65 from *Hymnoglypt*), 3,112 whose own title
 is English, and 97 by rules 4 and 5. Before, 334 had one.
 
 The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of

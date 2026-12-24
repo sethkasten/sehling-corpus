@@ -18,6 +18,7 @@ SPELLINGS = {
     'Quinquagesima (Esto mihi)': 'Quinquagesima (Estomihi)',
     'Lent 4 (Mid-Lent / Laetare)': 'Lent 4 (Laetare)',
     'Easter 5 (Rogate/Vocem jucunditatis)': 'Easter 5 (Rogate)',
+    'Body and Blood of Christ': 'Corpus Christi',
     'Trinity xxiiii': 'Trinity 24',
     'St Michael (29 September)': 'St Michael (29 Sept)',
 }

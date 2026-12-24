@@ -319,6 +319,20 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   where the book has a first line twice, by its first two lines (original). An old German witness, but a book of songs
   for the home and school, like the Laurenti and Wernigerode books, and loaded after Appendix 8.A was frozen, which does
   not count it (LATER in appendix_8a.py).
+- Bartholomaeus Ringwaldt's "Die Euangelia Auff alle Sontag vnd Fest / durchs gantze Jar / Neben etlichen Busspsalmen / in
+  Reim vnd Gesangweise vertiret" (Frankfurt an der Oder: Johan Eichorn, 1582; the copy of the Staatsbibliothek zu Berlin,
+  PPN896382192, in two PDFs of the repository, "PDF p." counting the pages of both in one, 1-557), read by eye on the page
+  images. Ringwaldt, pastor at Langfeldt, put the Gospel of each Sunday and feast, Advent to the 26th Sunday after Trinity
+  with the saints' days in their places, into a song with a prayer after it. The book has no index and no numbers. Each
+  row has its part: the Gospel song; the prayer (or, on five days, an admonition); another song (six for Christmas, a
+  second on the Supper, two on the Passion, four for Easter, two for the Ascension, one on baptism, two for weddings, one for
+  churching, an Advent call to repentance, and Psalms 23, 51 and 130 and the Magnificat); and three prayers that later
+  books have as hymns. Songs with no day in the book: the Supper's are on Maundy Thursday and the Passion's on Good Friday,
+  by their place, and the wedding songs under 'Wedding'. New to the database: 'Corpus Christi'. A song is named by its own
+  first line, or by its first two where another song begins like it (original); the three later hymns by the Lutheran Hymn
+  Index's row or by another list's spelling. hymns.db has every row; hymns.xlsx takes the songs and the three later hymns,
+  not the other prayers and the admonitions (WORKBOOK_PARTS). An old German witness, but one poet's book of new songs, like
+  Herman's, and loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
 - The Dresden court chapel, ca. 1650-1680: the orders of worship in the court diaries (Hofdiarien) of Elector Johann
   Georg II, as Mary E. Frandsen compiles them in "The Compilation--Complete Liturgical Year" of her "Worship Culture in
   a Seventeenth-Century Lutheran Court Chapel: Sacred Music, Chorales, and Liturgical Practices at the Dresden Court,
@@ -934,6 +948,8 @@ LISTS = [
      'its register of hymns for the Sundays and feasts', set()),
     ('Herman, Die Sontags Evangelia (1561)', 'Herman_1561_Sontags_Evangelia.csv',
      'its songs on the Sunday Gospels and the feasts', {'St Dorothea (6 Feb)', 'SS Philip and James (1 May)'}),
+    ('Ringwaldt, Die Evangelia (1582)', 'Ringwaldt_1582_Evangelia.csv', 'his songs on the Gospels of the Sundays and feasts',
+     {'Corpus Christi', 'Wedding', 'St Nicholas (6 Dec)', 'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),
     ('Dresden court chapel (c. 1650-80)', 'Dresden_Court_1650-80_Chorales.csv',
      "Frandsen's compilation of the court diaries' orders of worship, the chorales of the morning service",
      {'Day of Repentance (Bußtag)', 'SS Simon and Jude (28 Oct)',
@@ -1076,6 +1092,9 @@ FRANKFURT_ODER = 'Frankfurt an der Oder hymnal (1590)'
 # an old German book of songs on the Gospels of the Sundays and feasts, for the home and school; loaded after Appendix
 # 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 HERMAN = 'Herman, Die Sontags Evangelia (1561)'
+# an old German book of one pastor's songs on the Gospels of the Sundays and feasts; loaded after Appendix 8.A was
+# frozen, and so not counted in it (LATER in appendix_8a.py)
+RINGWALDT = 'Ringwaldt, Die Evangelia (1582)'
 # the chorales of the Dresden court chapel's morning service, year by year, as Frandsen compiles them from the court
 # diaries; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 DRESDEN = 'Dresden court chapel (c. 1650-80)'
@@ -1157,7 +1176,8 @@ NO_SCAN = {MANCELIUS}      # read in a transcription without page images: its ro
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
 # the places in the service that the workbook takes of a list whose every place hymns.db has: the chief hymn's
 WORKBOOK_PARTS = {KERN: ('chief hymn', 'chief and closing hymn', 'opening, chief or closing hymn'),
-                  ALTENHAUSEN: ('chief hymn', 'opening or chief hymn')}
+                  ALTENHAUSEN: ('chief hymn', 'opening or chief hymn'),
+                  RINGWALDT: ('Gospel song', 'another song', 'prayer, a hymn in later books')}
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
