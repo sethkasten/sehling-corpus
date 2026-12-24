@@ -1,0 +1,524 @@
+# the first lines of the Reuß hymnal's hymns (20th edition, Greiz 1897) that its register of the Gospels and Epistles names: number|first line (the machine text of the hymns, corrected from the page images)
+1|Erhebt den Herrn, ihr Frommen
+4|Das ist ein teures Wort, daß Jesus Christus kommen
+5|Gedanke, der uns Leben giebt
+6|Gott sei Dank in aller Welt
+7|Jesu, komm doch selbst zu mir
+8|Kommst du, kommst du, Licht der Heiden
+9|Liebes Herz, bedenke doch deines Jesu große Güte
+10|Lob sei dem allerhöchsten Gott
+11|Mit Ernst, ihr Menschenkinder
+12|Heiland, den uns Gott verhieß
+14|Warum willst du draußen stehen
+15|Wie soll ich dich empfangen
+16|Jesus ist gekommen! dankt ihm, seine Frommen
+17|Wachet auf! ruft uns die Stimme
+18|Lob, Ehre, Preis und Dank sei dir
+20|Freut euch, Zions Töchter
+21|Auf! freuet euch von Herzensgrund
+27|Du wesentliches Wort, vom Anfang her gewesen
+34|Ew'ge Liebe, mein Gemüte
+36|Also hat Gott die Welt geliebt, daß er aus freiem Trieb
+40|Lobt Gott, ihr Christen allzugleich
+43|O Liebe, die den Himmel hat zerrissen
+44|O Fürstenkind aus Davids Stamm
+47|Preis unserm Gott! der Herr ist groß
+50|Wie sollen wir dir, Vater, danken
+54|Das Jahr ist nun zu Ende
+56|Du Gott, du bist der Herr der Zeit
+61|Nun laßt uns gehn und treten
+64|Wir kommen, Vater, wieder
+65|Unwiederbringlich schnell entfliehn
+67|Auf, ihr Völker, lobet Gott
+71|Erhebt euch, Feinde Gottes, nicht
+75|Gott Lob! mein Jesus macht mich rein
+81|Gelobet seist du, Gottes Sohn
+83|O großer König, Jesus Christ
+84|Ich preise dich und singe dir, Versöhner aller Sünder
+86|Christe, du Lamm Gottes
+88|Seele, diese heil'ge Zeit
+90|Der du voll Blut und Wunden
+91|Dir, Jesu, will ich täglich singen
+92|Fließt, ihr Augen, fließt von Thränen
+96|Herr, stärke mich, dein Leiden zu bedenken
+100|Der am Kreuz ist meine Liebe
+101|Jesu, deine tiefen Wunden
+103|Jesu, meiner Seelen Licht, Ursprung meiner Freuden
+104|Mein Erlöser, Gottes Sohn, der du für mich littest
+106|O du mein Mittler und mein Gott
+109|Meine Seel', ermuntre dich, deines Jesu Lieb' bedenke
+110|So gehst du, Jesu, williglich
+113|Wenn alle untreu werden
+114|O Gottes Sohn, Herr Jesu Christ, du ein'ger Grund zum Leben
+115|Marter Gottes! wer kann dein vergessen
+122|Heute, sprach mein Heiland, heute
+124|Es ist vollbracht! ruft nach dem Leiden
+126|Ein Lamm geht hin und trägt die Schuld
+129|Der du uns mit deinem Blute
+130|Verstummtes Lamm, das vor dem Scherer schweiget
+131|Wenn meine Sünd' mich kränken
+134|Bringt Preis und Ruhm dem Heiland dar
+148|Wenn der Gedanke mich erschreckt
+149|Jesus lebt, mit ihm auch ich
+152|Lobt den Höchsten! Jesus lebet
+153|Christus, Christus tröstet mich
+158|Auf diesen Tag bedenken wir
+160|Gott fähret auf gen Himmel
+161|Herr Jesu Christ, zieh uns dir nach
+162|Mein Jesus triumphieret
+163|Über aller Himmel Heere
+164|O heiliger Geist, o heiliger Gott
+165|Wer durch den Glauben lebet
+166|Gott Vater, sende deinen Geist
+167|Heil'ger Geist, du Himmelslehrer
+168|Dir, Vater, dankt mein Herz und singt
+169|Geist des Vaters, komm hernieder
+172|Geist vom Vater und vom Sohne
+173|Du, der Frommen beste Freude
+174|Komm, o komm, du Geist des Lebens
+175|Komm, Tröster, komm hernieder
+176|Nun bitten wir den heiligen Geist
+177|Gott, der uns als Vater liebet
+179|O heil'ger Geist, kehr' bei uns ein
+180|O Gott, o Geist, o Licht des Lebens
+181|Nun preiset alle Gott! sein Rat ist ganz vollendet
+183|Schmückt das Fest mit Maien
+184|O heiliger und guter Geist
+185|Wer giebt gebeugten, bangen Sündern
+186|Allein Gott in der Höh' sei Ehr'
+188|Auf, auf, mein Herz und du mein ganzer Sinn
+189|Gott Vater, Sohn und Geist, du bist der Gott, den wir verehren
+191|Gott der Vater wohn' uns bei
+193|Lobe den Herren, o meine Seele
+195|Preis ihm! er schuf und er erhält
+196|Mein Glück im kurzen Raum der Zeit
+197|Es lag die ganze Welt mit Zorn und Fluch beladen
+198|Noch nie hast du dein Wort gebrochen
+199|Weicht, ihr Berge! fallt, ihr Hügel
+200|Wie wohl läßt Jesus uns geschehen
+202|Sichrer Mensch! noch ist es Zeit
+203|Das sei alle meine Tage
+205|Wie schön leuchtet der Morgenstern
+206|Kommt, Menschen, her und schauet
+207|Gott, deine Gnad' ist unser Leben
+214|Ach, mein Jesu, welch Verderben
+215|Gott, der kein Böses thut
+216|Ach, wird denn dein Erlöster nie frei
+218|Gott, wie verderbt ist von Natur
+219|O Jesu, meine Zuversicht
+220|Seinem eignen Herzen heucheln
+221|Ach Gott und Herr, wie groß und schwer
+222|Wo soll ich fliehen hin
+223|Der Hang zum Bösen wohnt in mir
+224|Immanuel, des Güte nicht zu zählen
+225|Liebster Jesu! in den Tagen deiner Niedrigkeit
+226|Wer bin ich? welche wicht'ge Frage
+228|Noch schauen wir im dunkeln Wort
+229|Mein Herz, ermuntre dich zum Preise
+230|Also hat Gott die Welt geliebet, daß er sein eingebornes Kind
+231|Getreuer Gott! wie viel Geduld
+232|Dich zu erzürnen, Gott, konnt' ich mich, leider! selbst erkühnen
+233|Wer machte diese ganze Welt
+234|Allmächtig großer Gott, wer kann dich g'nug erheben
+235|Wie treu, mein guter Hirte
+236|Jauchzt, Himmel! Erde, freue dich
+238|Mein Geist und Sinn ist hoch erfreut
+239|O Liebesglut, wie soll ich dich
+240|Gott, du bist die Liebe
+241|Seelenbräutigam, Jesu, Gotteslamm
+242|Liebe, die du mich zum Bilde
+243|Sollt' ich meinem Gott nicht singen
+244|Womit soll ich dich wohl loben
+245|O mein Jesu, voller Liebe
+246|Ach bleib bei uns, Herr Jesu Christ
+247|Ach bleib mit deiner Gnade
+248|Ach Gott, vom Himmel sieh darein
+249|Herr, dein Wort, die edle Gabe
+250|Soll dein verderbtes Herz zur Heiligung genesen
+251|Gott ist mein Hort, und auf sein Wort
+252|Herr, mein Licht, erleuchte mich
+253|Fahre fort, Zion, fahre fort im Licht
+254|Es wolle Gott uns gnädig sein
+255|Kein Lehrer ist dir, Jesu, gleich
+257|Gott redet und ruft aller Welt
+258|Verzage nicht, du Häuflein klein
+259|O Jesu, Licht und Heil der Welt
+260|Herr, ich preise dein Erbarmen
+261|Herr Jesu Christ, dich zu uns wend'
+262|Dein Wort, o Höchster, ist vollkommen
+263|Mein Gott, du wohnst in einem Lichte
+264|Dein Wort, o Herr, ist milder Tau
+265|Jesu, komm mit deinem Vater
+266|Gelobet seist du, o Gott, für deines Wortes Lehre
+268|Nun, Gott Lob! es ist vollbracht
+270|Erhalt uns, Herr, bei deinem Wort
+271|Lobsingt, ihr Völker, preist den Sohn
+272|Du hast auch mir zur Seligkeit
+273|Treuer Hirte deiner Herde
+274|Wort aus Gottes Munde
+275|Die Feinde deines Kreuzes drohn
+276|Wir Menschen sind zu dem, o Gott
+277|Wenn Christus seine Kirche schützt
+278|Mag doch der Spötter Heer
+279|Trostvoll, o mein Heiland, ist deines Wortes Gnadenlehre
+280|Dies ist der Tag, dem großen Gott geweihet
+283|Gott Vater, Sohn und heil'ger Geist, du Gott von großer Güte
+284|Ich bin getauft auf deinen Namen
+285|O Gott, da ich gar keinen Rat
+287|Du unerforschlich Meer der Gnaden
+288|Gelobt seist du, Herr Zebaoth
+289|Halt im Gedächtnis Jesum Christ
+291|Du Lebensbrot, Herr Jesu Christ
+293|Ich komme, Herr, und suche dich
+296|Ich preise dich, o Herr, mein Heil
+301|Du, Herr, hast aus Barmherzigkeit
+302|Mein Jesu, der du vor dem Scheiden
+304|Jesu, Freund der Menschenkinder
+306|Komm, mein Herz! aus Jesu Leiden
+310|Alles ist an Gottes Segen
+311|Auf Gott, und nicht auf meinen Rat
+312|Befiehl du deine Wege
+313|Fürwahr, du bist, o Gott, verborgen
+314|Was ist mein Leben auf der Erde
+316|Gedenke mein, ach Vater
+318|Gott, der wird's wohl machen
+319|So führst du doch recht selig, Herr, die Deinen
+320|Gott, deine weise Macht erhält
+321|Gott lebt! wie kann ich traurig sein
+322|Gott ist getreu! sein Herz, sein Vaterherz
+323|Herr, mein Licht, mein Heil und Leben
+324|Ich hab' in Gottes Herz und Sinn
+325|Gott lebet noch! ich sorge nicht
+326|Ich singe dir mit Herz und Mund
+327|Ich weiß, mein Gott, daß all mein Thun
+328|Geh' aus, mein Herz, und suche Freud'
+329|In allen meinen Thaten
+330|Lob sei Gott, der den Frühling schafft
+331|Meine Hoffnung stehet feste
+332|Mein Gott, du weißt am allerbesten
+333|Sollt' ich meinem Gott nicht trauen
+335|Wenn ich, o Schöpfer, deine Macht
+336|Noch immer wechseln ordentlich
+337|Warum willst du doch für morgen
+338|Wer nur den lieben Gott läßt walten
+339|Sei zufrieden, mein Gemüte
+340|Treu ist Gott! Nehmt's doch zu Herzen
+341|Aus tiefer Not, o Herr, mit schwerem Herzen
+344|Dein bin ich, Herr, dir will ich mich
+346|Allein zu dir, Herr Jesu Christ
+347|Aus tiefer Not schrei' ich zu dir
+348|Gott! dir gefällt kein gottlos Wesen
+349|Gott, hilf mir, daß ich Buße thue
+350|Großer Gott im Himmelsthrone
+353|Herr Jesu Christ, du höchstes Gut
+354|Herr, höre mein Gebet um deiner Wahrheit willen
+355|Gott, werd' ich stets von Seufzen müde
+357|Jesu, der du meine Seele
+358|Jesu, süßes Licht der Gnaden
+359|Ich erhebe mein Gemüte sehnsuchtsvoll
+361|Wie teuer, Gott, ist deine Güte
+362|O Vater der Barmherzigkeit, ich falle dir zu Fuße
+364|Wir liegen hier zu deinen Füßen
+365|Schaff in mir, Gott, ein reines Herz
+367|Was ist des Menschen Leben? ach, Schuld, gehäuft auf Schuld
+368|Mitten wir im Leben sind
+369|So wahr ich lebe! spricht dein Gott
+371|Hier ist mein Herz! Mein Gott, ich geb' es dir
+375|Dich, Jesum, laß ich ewig nicht
+376|Schweiget, bange Zweifel, schweiget
+377|So hoff' ich denn mit festem Mut
+378|Ich weiß und bin's gewiß, daß ich erlöst bin
+379|Ich soll zum Leben dringen
+380|Der Glaub' ist eine Zuversicht
+381|Der Glaub' ist Gottes Werk und Gab'
+382|Ach, bleib bei uns, bleib bei uns, Jesu Christ
+383|Was wär' ich ohne dich gewesen
+384|Herr, allerhöchster Gott, von dem wir alle Gaben
+385|Ich habe nun den Grund gefunden
+386|Ich weiß, an wen ich gläube: mein Jesus ist des Glaubens Grund
+387|Mein Jesu, dem die Seraphimen
+388|König, dem kein König gleichet
+389|Schwing dich auf, o meine Seele
+390|Versucht und prüft euch selbst
+391|Ich weiß, an wen mein Herz sich hält
+392|Wir gläuben all' an einen Gott
+394|Ich komme, Friedensfürst, zu dir
+395|Der Sohn ist meine Heiligkeit
+396|Wie selig, Herr, ist der Gerechte
+397|Auf, auf, o Mensch! es ist nun Zeit
+398|Zu dir ist meine Seele stille
+399|Wie getrost und heiter
+401|Jesus nimmt die Sünder an
+402|Ihr armen Sünder, kommt zu Hauf'
+403|Mein Heiland nimmt die Sünder an
+405|Schwing' dich auf zu deinem Gott
+407|Wie groß ist unsre Seligkeit
+408|Ach höchster Gott, verleihe mir
+409|Bald oder spät des Todes Raub
+410|Bewahre mich, o Freund der Seelen
+411|Erfüllt, mein Gott, mit Zuversicht
+412|Himmelan, nur himmelan
+413|Erbarm' dich, Herr! mein schwaches Herz
+414|Ein reines Herz, Herr, schaff' in mir
+415|Herr, lehr' mich thun nach deinem Wohlgefallen
+416|Herzallerliebster Gott, der du mir dieses Leben
+417|Du, der Herz und Nieren kennet
+418|Hilf mir, mein Gott, hilf, daß nach dir
+420|Was hilft es mir, ein Christ zu sein
+421|Ich danke dir, mein Gott, daß du mir hast gegeben
+422|Ich ruf zu dir, Herr Jesu Christ
+423|Bewahre mich, Herr, daß der Wahn
+424|Jesus selbst, mein Licht und Leben
+425|Allen Christen und auch mir
+426|Kommt und laßt euch Jesum lehren
+427|Mein Gott, ach lehre mich erkennen
+428|Mein Gott, das Herz ergeb' ich dir
+429|Der du die Liebe selber bist
+430|O Gott, du frommer Gott
+431|Gieb mir, o Gott, ein Herz, das jeden Menschen liebet
+432|Du liebst, o Gott, Gerechtigkeit
+433|Du, aller Menschen Vater
+434|Seelen, laßt uns Gutes thun
+435|Sieh, wie lieblich und wie fein
+436|Wohl dem, der richtig wandelt
+437|Merk, Seele, dir das große Wort
+438|Nie will ich wieder fluchen
+439|Dein Heil, mein Geist, nicht zu verscherzen
+443|Kyrie eleison (Allgemeine Litanei)
+447|Gott, deine Güte reicht so weit
+449|Die Gnade sei mit allen, die Gnade unsers Herrn
+450|Laß mich dein sein und bleiben
+451|Nicht, daß ich's schon ergriffen hätte
+452|Ringe recht, wenn Gottes Gnade
+453|Wenn ich, o Gott, von dir geführt
+454|Mache dich, mein Geist, bereit
+455|Lehre mich, Herr, recht bedenken
+456|Es eilt der letzte von den Tagen
+457|Herr, ich hab' aus deiner Treu'
+458|Nach meiner Seelen Seligkeit
+459|Hier ist noch unsre Prüfungszeit
+460|Ach, laß dich doch, o Seele, nicht so blenden
+461|Laß mich, o Herr, in allen Dingen
+462|Rüstet euch, ihr Christenleute
+464|Herr, höre mein Gebet und laß es dir gefallen
+465|Verlaß mich nicht, bis ich erkalte
+466|O Durchbrecher aller Bande
+467|In dich hab' ich gehoffet, Herr
+468|Zeuch, Israel, zu deiner Ruh'
+471|Schaffet, schaffet, Menschenkinder
+472|Schau, lieber Gott, wie meine Feind'
+473|Ach, die zweifelnden Gedanken
+474|Vom Ziele fern, wonach ich ringe
+475|Ihr Mitgenossen, auf zum Streit
+477|Wo eilt ihr hin, ihr Lebensstunden
+478|Ich lass' dich nicht, du mußt mein Jesus bleiben
+479|Wie mannigfaltig sind die Gaben
+480|Nun, so will ich denn mein Leben
+481|Wie wichtig ist doch der Beruf
+482|Es kostet viel, ein Christ zu sein
+483|Es ist nicht schwer, ein Christ zu sein
+484|Was ich nur Gutes habe, ist deine milde Gabe
+485|Herr, lehre mich gewissenhaft
+486|Laß mich doch nie, o Gott, den Schätzen dieser Erden
+488|Kommt, Kinder, laßt uns gehen
+489|Zur Arbeit, nicht zum Müßiggang
+490|Allen, welche nicht vergeben
+491|Du Vater deiner Menschenkinder
+493|Auf, hinauf zu deiner Freude
+494|Hier ist mein Herz, Herr, nimm es hin
+495|Der du mich als ein Vater liebst
+496|Eins ist not, ach Herr, dies eine
+497|Sohn Gottes und des Menschen Sohn
+498|An dich, mein Gott, zu denken
+499|Herzlich lieb hab' ich dich, o Herr
+503|Ich will dich lieben, meine Stärke
+504|Ach, sagt mir nichts von Gold und Schätzen
+505|Gut und heilig ist dein Wille
+506|Jesu, meine Freude, selbst auch, wenn ich leide
+507|Eines wünsch' ich mir vor allem andern
+508|Die Erd' ist, Jesu Christe, dein
+509|Gott, vor dessen Angesichte
+510|Mein Leib soll, Gott, dein Tempel sein
+511|Ich will dich immer treuer lieben
+513|Sollt' ich jetzt noch, da mir schon
+514|Von ganzem Herzen lieb' ich dich
+515|Quelle der Vollkommenheiten
+516|Meinen Jesum laß ich nicht! Weil er sich für mich gegeben
+517|Wie sollt' ich meinen Gott nicht lieben
+519|Wer Gottes Wort nicht hält, und spricht
+520|Wie groß ist des Allmächt'gen Güte
+522|So jemand spricht: ich liebe Gott
+523|O Jesu, Jesu, Gottes Sohn
+524|Jesu, frommer Menschenherden
+526|O wie selig sind die Seelen
+527|Saget mir von keinem Lieben
+528|Wie dank' ich's, Heiland, deiner Liebe
+529|Seele, was ermüd'st du dich
+531|Wie könnt' ich sein vergessen
+532|Wollt ihr wissen, was mein Preis
+533|Gott, heilig sei dein Nam' und Recht
+535|So weit, Herr, deine Himmel reichen
+537|O Jesu, wahrer Frömmigkeit
+538|Mir nach, spricht Christus, unser Held
+539|Herr, deine Sanftmut ist nicht zu ermessen
+540|Heiligster Jesu, Heil'gungsquelle
+541|Laß, o Jesu, mich empfinden
+544|Lasset uns mit Jesu ziehen
+546|Deinen Frieden gieb uns, Herr
+547|Herr, bei jedem Wort' und Werke
+549|Christ, alles, was dich kränket
+550|Sollt' es gleich bisweilen scheinen
+551|Von dir, o Vater, nimmt mein Herz
+552|Er wird es thun, der fromme treue Gott
+553|Nein, ich will nicht sorgen
+554|Fortgekämpft und fortgerungen
+555|Was ist's, daß ich mich quäle
+556|Jesu, Jesu, stärke mich
+558|Die Bahn ist rauh, auf der ich hier
+559|O Christ, in diesen Pilgrimstagen
+560|Gekreuzigter, zu deinen Füßen
+561|Gott ist und bleibt getreu
+566|Je größer Kreuz, je näher Himmel
+567|Herr, mache meine Seele stille
+569|Wie gnädig warst du, Gott, vor alters deinem Lande
+570|Du, Gott, der unsre Zuflucht ist
+571|Wenn wir in höchsten Nöten sein
+599|Befiehl dem Höchsten deine Wege
+603|Ich hab' in guten Stunden
+604|Gott der Wahrheit, dessen Treue
+606|Wer Gott vertraut, hat wohlgebaut
+608|Sei getrost, o Seele, und verzage nicht
+609|Gottes Wille, Gottes Rat
+615|Wenn hat Gott den verlassen
+617|Du sorgst, o Gott! was helfen bange Sorgen
+618|Meine Seele bleibet stille
+622|Wie Gott mich führt, so will ich gehn
+623|Was soll ich ängstlich klagen
+624|Sei Gott getreu, halt' seinen Bund
+625|Von Gott will ich nicht lassen
+626|Was Gott thut, das ist wohlgethan
+627|Was mein Gott will, gescheh allzeit
+629|Welch Trostwort hör' ich von der Höhe
+630|Es hilft uns unser Gott, er höret unser Flehen
+632|Sieh, hier bin ich, Ehrenkönig
+634|Vom Geräusch der Welt geschieden
+635|O welch ein Trost für meine Seele
+636|Ein' feste Burg ist unser Gott
+637|Deines Gottes freue dich
+639|Ach, mein Herr Jesu, dein Nahesein
+640|Mein Glaub' ist meines Lebens Ruh'
+641|Wer, o mein Gott, aus dir geboren
+642|Ich will dich noch im Tod erheben
+643|Mein Salomo, dein freundliches Regieren
+644|Wer Gottes Wege geht
+645|Ich weiß von keinem andern Grunde
+646|Aus Gnaden soll ich selig werden
+647|Ist Gott für mich, so trete
+648|Umschließ' mich ganz mit deinem Frieden
+649|Unerforschlich sei mir immer
+650|Jesu, du bist unser Friede
+651|Mein Auge sieht, o Gott, nach dir
+652|Erhebe dich und suche nie
+653|Gelobt sei Gott! Ich bin ein Christ
+654|Gedenk', o meine Seele, daß du für Gott erschaffen bist
+655|Warum sollt' ich mich denn grämen
+656|Was beweget mich zu trauern
+658|Nicht um ein flüchtig Gut der Zeit
+659|Wie wohl ist mir, o Freund der Seelen
+662|Auf, mein Herz, mit allen Frommen
+663|Du bist's, dem Ehr und Ruhm gebührt
+665|Ich will dem Schöpfer Lob und Ruhm
+666|Dir, Gott, dir will ich fröhlich singen
+667|Lobt Gott, der uns erschaffen hat
+668|O könnt' ich dich, mein Gott, recht preisen
+669|Halleluja! Lob, Preis und Ehr
+670|Herr Gott, dich loben wir
+671|Nun preiset alle Gottes Barmherzigkeit
+672|Ich will, so lang ich lebe hier
+676|Lobe den Höchsten, den mächtigen König der Ehre
+679|Nun danket alle Gott
+681|Gott, dessen starke Hand die Welt erschaffen hat
+683|Sei Lob und Ehr dem höchsten Gut
+684|Herr, wir singen deiner Ehre
+685|Jesu, meiner Seele Leben
+687|O daß ich tausend Zungen hätte
+690|Ich preise dich und singe, Herr, deiner Liebe Rat
+692|Du milder Geber aller Gaben
+693|Preist, Christen, mit Zufriedenheit
+694|O daß doch bei der reichen Ernte
+697|Dich seh' ich wieder, Morgenlicht
+699|Noch erleuchtet mich dein Licht
+701|Mein erster Wunsch, mein innigstes Bestreben
+702|Dir, Vater, dir, mein Heil, o Sohn
+703|Fang dein Werk mit Jesu an
+705|Zu deinem Throne nah' ich mich
+708|Gott des Himmels und der Erden
+715|Jesu Güte hat kein Ende
+716|Wie wird es heute mir ergehen
+719|Mein Gott, nun ist es wieder Morgen
+721|Hüter! wird die Nacht der Sünden
+727|O Jesu, wahres Licht! nun ist die Nacht vergangen
+728|Liebster Jesu! deiner Gnaden sag' ich Dank
+741|Der Tag ist wieder hin, und diesen Teil des Lebens
+742|Mit Preis und Danke werf' ich mich
+744|Nun ruhen alle Wälder
+749|Auf, o Seele! werde munter
+753|Nacht und Stille schließen wieder
+754|Mein Vater, lehre mich stets meine Tage zählen
+769|Gott sorgt für uns! O singt ihm Dank
+771|Lobt und erhöht des großen Gottes Güte
+772|O Gott, von dem wir alles haben
+774|Christ, sei wachsam, sei bereit
+775|Meine Lebenszeit verstreicht
+776|Wenn du mich rufest, Herr, zu dir
+777|In Gottes Rat ergeben
+779|Bedenke, Mensch, das Ende
+780|Ich bin ein Pilger in der Zeit
+787|Mein Jesus ist mein Leben
+788|Dich krönte Gott mit Freuden
+789|Geht nun hin und grabt mein Grab
+791|Ich weiß, es wird mein Ende kommen
+792|In Christi Wunden schlaf' ich ein
+794|Wie fleucht dahin der Menschen Zeit
+796|Die Frommen wandeln ruhig fort
+802|Herr, ich bin dein Eigentum
+804|Hier ist nur mein Prüfungsstand
+808|Ja, Christus ist mein Leben
+809|Wie sanft sehn wir den Frommen
+812|Herr, wie du willst, so schick's mit mir
+821|Ist einstens unsre Wallfahrt aus
+822|Wenn meine Zeit vorhanden ist
+823|Der letzte meiner Tage
+824|Hat Gott uns Jesum auferweckt
+827|Jesus, meine Zuversicht
+834|Mein Heiland lebt! er hat die Macht
+839|Gerechter Gott, vor dein Gericht
+841|Am jüngsten Tag, wenn dein Gericht
+842|Warne, Jesu, warne doch
+843|Ich denk' an dein Gerichte
+844|Noch wallen wir im Thränenthal
+845|O Ewigkeit, du Donnerwort
+846|Am Tage, da mein Heiland spricht
+847|Auf dein' Zukunft, Herr Jesu Christ
+848|Wachet auf vom Schlaf, ihr Sünder
+849|Der unsre Menschheit an sich nahm
+850|Ach, ewig wird die Strafe sein
+852|Nach einer Prüfung kurzer Tage
+855|Es ist noch eine Ruh vorhanden für jeden gottergebnen Geist
+856|Es ist noch eine Ruh vorhanden; auf, müdes Herz
+857|Jerusalem, du schöne
+858|Mein ganzer Geist, Gott, wird entzückt
+859|Hilf, mein Jesu, daß ich hier
+863|Jesus, gieb hier in der Zeit
+867|Wie wird uns sein, wenn endlich nach dem schweren
+872|Thut mir auf die schöne Pforte
+873|Gott, versiegle nun das Wort
+876|Von dir, du Gott der Einigkeit
+877|O selig Haus, wo man dich aufgenommen
+878|Ihr Eltern, hört, was Christus spricht
+882|Wach auf! du Geist der ersten Zeugen
+883|Walte, walte nah und fern
+884|Herr, wie sind noch viele Heiden
+885|Eine Herde und ein Hirt
+888|Laßt mich gehn, laßt mich gehn
+890|Segne und behüte uns mit deiner Güte
