@@ -679,6 +679,19 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   or the other lists' titles, else by its own first line. The four hymns that it gives for the pulpit on the great feasts
   (p. 62) are not loaded. An old German witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in
   appendix_8a.py).
+- The German hymnal of Riga in its printing of 1643 ("Vollständiges Rigisches Gesangbüchlein", Riga: Gerhard Schröder;
+  Göttingen, 8 H E RIT I, 12936 [3], PPN786644508; "PDF p." of these rows is the scan's image): its "Verzeichniß der
+  Gesänge so auff die Fest vñ Sontägliche Evangelien durchs gantze Jahr sich schicken zu singen" (images 527-546), which
+  names one to twelve songs for each Sunday and feast by first line and page, beside the parts of the book that the day
+  sings (the Christmas songs, the Easter songs); a part that it names without a song gives no row. The songs that a day
+  takes from another day of the list ("Singet man die Psalmen so am ersten Sontag des Advents gesungen werden") are written
+  out with a note. Three misprinted pages are corrected from the hymnal's alphabetical register (noted). Named by the
+  lexicon, the index or the other lists' titles, else by the song's first line on its page.
+- Georg Mancelius's Latvian hymnal, "Lettische Geistliche Lieder vnd Psalmen" (Riga: Gerhard Schröder, 1643), in the
+  transcription of the University of Latvia's corpus of early written Latvian (senie.korpuss.lv, Manc1643_LGL), which has
+  no page images: its list of the same title (pp. 405B-411B), a shorter form of the German hymnal's, which names the
+  Latvian songs by the German titles that stand over them, and page; each row's note gives the Latvian first line. Both
+  lists are old witnesses loaded after Appendix 8.A was frozen, which does not count them (LATER in appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -944,6 +957,10 @@ LISTS = [
     ('Riga church handbook (1708)', 'Riga_1708_Handbook_Songs.csv',
      'its psalms and songs after the Epistle for the Sundays, feasts and prayer days',
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),
+    ('Riga hymnal (1643)', 'Riga_1643_Register.csv',
+     'its list of the songs that suit the Gospels of the feasts and Sundays', set()),
+    ("Mancelius's Latvian hymnal (1643)", 'Mancelius_1643_Register.csv',
+     'its list of the songs that suit the Gospels of the feasts and Sundays', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -1042,6 +1059,12 @@ CITHARA_1737 = 'Cithara Sanctorum (Leipzig, 1737)'
 # Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
 SWEDISH_1695 = 'Swedish hymnal (1695)'
 RIGA_1708 = 'Riga church handbook (1708)'
+# the two hymnals printed at Riga in 1643 with one list of songs for the Sundays and feasts, the fuller in the German
+# book, the shorter in the Latvian; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in
+# appendix_8a.py)
+RIGA_1643 = 'Riga hymnal (1643)'
+MANCELIUS = "Mancelius's Latvian hymnal (1643)"
+NO_SCAN = {MANCELIUS}      # read in a transcription without page images: its rows give the book's page alone
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
@@ -1068,6 +1091,8 @@ def source(witness, via, e):
         page = f'PDF p. {e["pdf_page"]}'
     elif e.get('pdf_page_1899'):
         page = f'page missing from the scan; 1899 printing, PDF p. {e["pdf_page_1899"]}'
+    elif witness in NO_SCAN:
+        return f'{witness} (via {via}; item {e["seq"]}, {series}p. {e["page"]})'
     else:
         page = 'page missing from the scan'
     if e['number']:
