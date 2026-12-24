@@ -43,6 +43,6 @@ The lexicon gives one for its hymns; the others take one from `suggest()` or fro
 
 | Book | Scripts | State |
 |---|---|---|
-| Brieg 1763 (MDZ bsb11288554) | `parse_br1763.py`, `br_heads.py`, `fix_br1763.py`, `br_name.py`, `write_br1763.py`, `br1763_gloss.py` | written (`Brieg_1763_Register.csv`) |
-| Silesia 1787 (MDZ bsb10590338) | `parse_sl1787.py`, `fix_sl1787.py`, `sl_alpha.py`, `sl_check.py`, `sl_check2.py`, `sl_body.py`, `sl_resolve.py`, `sl_correct.py`, `write_sl1787.py`, `sl1787_gloss.py` | written (`Silesia_1787_Register.csv`) |
-| Cithara Sanctorum 1737 (Francke Foundations, VD18 10750436-001) | `cith_crop.py` (column crops of the page images), `cith1737_draft.txt` (read by eye: the days, readings, psalms, prayers and songs, and the first lines read in the hymnal's body), `cith1737_german.txt` (the hymnal's register of German originals), `write_cith1737.py`, `cith1737_gloss.py` | written (`Cithara_1737_Register.csv`) |
+| Brieg 1763 (MDZ bsb11288554) | `parse_br1763.py`, `br_heads.py`, `fix_br1763.py`, `br_name.py`, `write_br1763.py`, `br1763_gloss.py` | loaded by `merge_hymnals.py` as `Brieg hymnal (1763)` (`Brieg_1763_Register.csv`) |
+| Silesia 1787 (MDZ bsb10590338) | `parse_sl1787.py`, `fix_sl1787.py`, `sl_alpha.py`, `sl_check.py`, `sl_check2.py`, `sl_body.py`, `sl_resolve.py`, `sl_correct.py`, `write_sl1787.py`, `sl1787_gloss.py` | loaded by `merge_hymnals.py` as `Silesian hymnal (1787)` (`Silesia_1787_Register.csv`) |
+| Cithara Sanctorum 1737 (Francke Foundations, VD18 10750436-001) | `cith_crop.py` (column crops of the page images), `cith1737_draft.txt` (read by eye: the days, readings, psalms, prayers and songs, and the first lines read in the hymnal's body), `cith1737_german.txt` (the hymnal's register of German originals), `write_cith1737.py`, `cith1737_gloss.py` | loaded by `merge_hymnals.py` as `Cithara Sanctorum (Leipzig, 1737)` (`Cithara_1737_Register.csv`) |

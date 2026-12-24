@@ -73,7 +73,9 @@ LATER = {merge_hymnals.MARBURG, merge_hymnals.GOTHA, merge_hymnals.LEIPZIG, merg
          merge_hymnals.WAGNER, merge_hymnals.KINGO, merge_hymnals.DRESDEN_1726, merge_hymnals.NUERNBERG,
          merge_hymnals.ALTDORF, merge_hymnals.WEISSENFELS, merge_hymnals.GREIZ, merge_hymnals.GERA,
          merge_hymnals.NOERDLINGEN, merge_hymnals.HILDBURGHAUSEN, merge_hymnals.SCHWEINFURT, merge_hymnals.FRANKFURT_MAIN,
-         merge_hymnals.SCHLEUSINGEN, merge_hymnals.STRIEGAU, merge_hymnals.NUERNBERG_1778}
+         merge_hymnals.SCHLEUSINGEN, merge_hymnals.STRIEGAU, merge_hymnals.NUERNBERG_1778,
+         merge_hymnals.FREYLINGHAUSEN, merge_hymnals.COBURG, merge_hymnals.ALTENBURG, merge_hymnals.BRAUNSCHWEIG,
+         merge_hymnals.BRIEG, merge_hymnals.SILESIA, merge_hymnals.CITHARA_1737}
 # the lists of Thompson's dissertation that are not Sehling orders, which --stats sets aside
 THOMPSON = {w for w, sehling in _TW.values() if not sehling}
 

@@ -1709,7 +1709,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 27,147 prescriptions from 142 witnesses, in two layers that must be kept apart.
+The database holds 33,130 prescriptions from 149 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1717,7 +1717,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 26,320 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 32,303 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1821,6 +1821,21 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   - the register of the Nürnberg hymnal of 1778, of the songs that agree with the chief teachings of the
     Gospels and Epistles of the Sundays and feasts, about three on each (its reprint of 1784 has the
     same register);
+  - Johann Anastasius Freylinghausen's *Geist-reiches Gesang-Buch* (Halle, 1705), the hymnal of Halle
+    Pietism, its second register, of the songs that agree with the Gospels and Epistles of the Sundays
+    and feasts, about seven on each;
+  - the register of the Coburg hymnal of 1763, of the songs and psalms that agree with the Gospels and
+    Epistles of the Sundays and feasts, about seven on the Gospel and five on the Epistle, their first
+    lines cut to a word or two, with the song for the pulpit on thirteen feasts;
+  - the register of the Altenburg hymnal of 1760, of the songs on the Epistles and Gospels of the
+    Sundays and feasts, about six on the Epistle and eight on the Gospel, cited by the book's columns,
+    with single stanzas at the end of the day;
+  - the second register of the Braunschweig hymnal of 1754, of the songs on the Gospels of the Sundays
+    and feasts, one to ten a day, with a song for the harvest thanksgiving at Michaelmas;
+  - the second register of the Brieg hymnal of 1763, on the Sundays and feasts, one list a day of five
+    to eighteen songs and single stanzas;
+  - the register of the Silesian hymnal of 1787 (Breslau), of the songs and single stanzas on the
+    Gospels and Epistles of the Sundays and feasts, about eight on the Gospel and three on the Epistle;
   - Selnecker's own account of the scheme he kept;
   - four lists that Jason Thompson transcribes in his dissertation (*A Handbook for
     Reconstructing 16th Century Lutheran Masses*, Indiana University, 2013): Antwerp 1567,
@@ -1840,6 +1855,10 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   - two Slovak lists of hymns for the Sundays after Trinity, in Czech, from Peter Ruščin's table
     of 2023: the register of the *Cithara Sanctorum* printed at Levoča in 1674, and a manuscript
     hymnal of c. 1674–1720;
+  - the first register of the *Cithara Sanctorum* printed at Leipzig in 1737, of the psalms, prayers and
+    songs for the Gospel and the Epistle of each Sunday and feast of the whole year, in Czech, about
+    four songs on the Gospel and three on the Epistle, each named by the German or Latin song it
+    translates where the hymnal's register of its German songs gives one;
   - the table of hymns for the Epistle and the Gospel of each Sunday and festival in the
     *Gesangbuch für die Evangelisch-Lutherische Kirche* (Elberfeld, 1898), three hymns to each
     reading;
