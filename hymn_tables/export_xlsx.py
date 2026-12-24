@@ -710,6 +710,16 @@ def main():
          'general days of thanksgiving, fasting and prayer, Advent to the 27th Sunday after Trinity; 266 rows on 80 '
          'days, one witness; by first line and page, with a literal English gloss; named as the Dresden hymnal\'s songs are. '
          'An old German witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Riga hymnal (1643): the "Vollständiges Rigisches Gesangbüchlein" (Riga: Gerhard Schröder, 1643), the city\'s German '
+         'hymnal, its list of the songs that suit the Gospels of the feasts and Sundays: one to twelve to a day, beside the '
+         'parts of the book that the day sings, Advent to the 27th Sunday after Trinity; 433 rows on 68 days, one witness; '
+         'by first line and page, with a literal English gloss; named as the Dresden hymnal\'s songs are. An old German '
+         'witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Mancelius\'s Latvian hymnal (1643): "Lettische Geistliche Lieder vnd Psalmen" (Riga: Gerhard Schröder, 1643), by '
+         'Georg Mancelius, court preacher of Courland: a shorter form of the Riga hymnal\'s list, one to eight songs to a '
+         'day; 216 rows on 58 days, one witness; by the German title that stands over the Latvian song, and page, with a '
+         'literal English gloss. An old witness for songs in Latvian, loaded after Appendix 8.A was frozen, which it does '
+         'not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '
