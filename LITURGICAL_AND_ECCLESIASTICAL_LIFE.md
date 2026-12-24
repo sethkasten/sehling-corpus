@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 42,363 prescriptions from 177 witnesses, in two layers that must be kept apart.
+The database holds 44,485 prescriptions from 184 witnesses, in two layers that must be kept apart.
 Thirty-six of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Thirty-six of the witnesses are Anglican lists, loaded for comparison and flagge
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 41,536 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 43,658 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1941,6 +1941,15 @@ Thirty-six of the witnesses are Anglican lists, loaded for comparison and flagge
     Book, for the Use of Evangelical Lutheran Congregations* (Philadelphia, 1868; printing of 1900),
     from five to fifty-three hymns to each, with no chief hymn among them, each named by its row of
     the Lutheran Hymn Index;
+  - seven other Lutheran lists of the nineteenth century: Paul Henkel's hymns on the Gospels in his *Gesang-Buch*
+    (New Market, Virginia, second edition, 1812), and on the Gospels and Epistles in his *Church Hymn Book*
+    (second edition, 1838); the psalm for the High Mass of each Sunday and feast in the Danish *Psalmebog til
+    Kirke- og Huus-Andagt* (1855); Wilhelm Löhe's hymns for the Epistle and the Gospel of each day (*Die
+    Episteln und Evangelien des Kirchenjahres*, Nürnberg, 1861), taken from the lists of older Lutheran books;
+    the Ohio Synod's hymns for the pericopes (*Gesang-Buch*, Columbus, 1870); the opening and chief hymns sung at
+    Altenhausen, a village near Magdeburg, about 1870, as its organist recalled them in 1902; and the opening hymn,
+    chief hymn (*Hauptlied*) and closing stanzas that F. Kern of Altdorf proposed in 1885 for the Gospel and
+    the Epistle of each Sunday and feast in Bavaria;
   - for comparison, thirty-six Anglican lists, flagged as such: George Wither's songs for the feasts,
     the saints' days, Rogation and the Ember weeks (*The Hymnes and Songs of the Church*, 1623), the psalms
     of the Old Version that *The Parish-Clerk's Guide* (1709) finds suited to the feasts and fasts, Thomas Ken's poems for the Sundays and
