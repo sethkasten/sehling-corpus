@@ -192,6 +192,8 @@ NUM_FORCE = {
     79: ('idx', 'LSB 897'), 406: ('idx', 'ELHal 283'),
     400: ('orig', 'Jesus Christus, Gottes Lamm'), 595: ('orig', 'Durch Adams Fall und'), 1236: ('orig', 'Triumph, Triumph, des'),
     906: ('lex', 'Nun lob, mein Seel, den Herren'),
+    # not "Hilf Gott, wie geht das immer zu" (Magdeburg 1817, p. 236, prints the song in full)
+    529: ('same', ('Hilff GOtt, wie gehts doch jetzo zu', 'Freylinghausen hymnal (1705) names it so')),
     309: ('own', None), 708: ('own', None)}
 NUM_LEXNO = {656}             # "Du bist ja, Jesu, meine Freude" is not "Jesu, meine Freude"
 # the German first lines, as the register of German originals cuts them, in the spelling of the other lists

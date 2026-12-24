@@ -228,7 +228,7 @@ O GOtt du frommer GOtt|456
 G Matth. 8, 1-13
 Ach GOtt, es hat mich ganz|240
 Du Lebensbrot, HErr JEsu|319
-Durch Adams Fall|245
+Durch Adams Fall|246
 HErr, dir trau ich all mein|446
 JEsu, stärke meinen Glaub.|260
 Immanuel, deß Güte nicht|249
@@ -510,20 +510,20 @@ Wohl mir, Jesu, du bist todt|139
 G Marc. 16, 1-8
 Ach Gott! mich drückt ein|140
 Auf, auf, mein Herz, mit Fr.|141
-Erschienen ist der herrliche|14?
-Jesus, meine Zuversicht|65?
+Erschienen ist der herrliche|144
+Jesus, meine Zuversicht|652
 O auferstandner Siegesf.|154
-Wach auf, mein Herz, d. N.|16?
+Wach auf, mein Herz, d. N.|161
 E 1 Cor. 5, 6-8
 Christ lag in Todesbanden|144
-Erschienen ist der herrliche|14?
-Ihr Christen, seht, daß ihr|14?
+Erschienen ist der herrliche|144
+Ihr Christen, seht, daß ihr|148
 Kommt, seyd gefaßt zum L.|149
 Lobsinget Gott, weil Jesus C.|151
 Mein Jesu, schönstes Leben|152
 ## Am II. Ostertage.|Easter Monday
 G Luc. 24, 13-35
-Erschienen ist der herrliche|14?
+Erschienen ist der herrliche|144
 Jesu, der du Thor und Riegel|146
 @29
 Kommt, danket dem Helden|148
@@ -1139,7 +1139,7 @@ Wer ist wol wie du, Jesu|86
 Wo Gott der Herr nicht bey|231
 E 1 Cor. 1, 4-9
 Herr Christ, der ein'ge Gottes|52
-Höchste Lust und Herzv.|38?
+Höchste Lust und Herzv.|380
 Meinen Jesum laß ich nicht|514
 Nun lob', mein' Seel, den|598
 Wie schön leuchtet der Morg.|406
@@ -1150,7 +1150,7 @@ Der Gnadenbrunn fleusst|330
 Herr Jesu, Gnadensonne|448
 Jesu, Kraft der blöden|249
 Nun lob, mein' Seel', den|598
-O Ursprung des Lebens|37?
+O Ursprung des Lebens|373
 E Ephes. 4, 22-28
 Herr Christ, der ein'ge Gottes|52
 Herr Jesu, Gnadensonne|448
@@ -1159,7 +1159,7 @@ O Gott, da ich gar keinen|272
 O Gott, mein Schöpfer|512
 ## Am 20. Sonntage nach Trinitatis.|Trinity 20
 G Matth. 22, 1-14
-Der alle Sünder zu sich lad't|31?
+Der alle Sünder zu sich lad't|316
 @37
 Erleucht mich, Herr, mein|234
 Hilf Gott, wie gehts doch|236
@@ -1307,6 +1307,6 @@ Es ist gewißlich an der Zeit|655
 Es wird schier der letzte Tag|656
 Gott hat das Evangelium|657
 Ists, oder ist mein Geist entz.|665
-Sieg, Sieg, mein Kampf ist|66?
+Sieg, Sieg, mein Kampf ist|668
 So wahr ich lebe, spricht m.|298
 Wach auf, wach auf, du sichre|658

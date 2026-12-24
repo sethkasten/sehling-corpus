@@ -5,12 +5,15 @@
                                       in the printing of 1890 (the second, unchanged)
   Goerlitz_1807_Anweisung.csv         Das vermehrte Görlitzische Gesang-Buch (Görlitz, 1807): hymns for the Gospel and
                                       the Epistle of each day
+  Magdeburg_1817_Register.csv         the Magdeburg hymnal (Faber, 1817): hymns for the Gospel and the Epistle of each day,
+                                      cited by the page of the hymnal
   Reuss_1897_Verzeichnis.csv          Gesangbuch für die Fürstlich Reuß-Plauischen Lande Älterer Linie (20th ed., Greiz,
                                       1897): hymns and stanzas for the Gospel and the Epistle of each day
 
 They are named as write_1800s.py names its seven, by names_1800s.txt and, first, names_1800s_2.txt (the same columns).
 pdf_page is the page of the archive.org PDF, which is also the page of its djvu.xml. `python3.13 write_1800s_2.py`
 writes all of them; with a name (norw ...) one."""
+import re
 import sys
 import write_1800s as W
 
@@ -128,6 +131,35 @@ def goerlitz():
     flush(); close()
     W.save('Goerlitz_1807_Anweisung.csv', out)
 
-ALL = {'norw': norw, 'reuss': reuss, 'goer': goerlitz}
+# pages the register misprints: (opening, page printed): (page of the hymn, note)
+MAGD_FIX = {
+    ('Tröstet, tröstet meine Lieben', '204'): ('205', 'The register prints p. 204'),
+    ("O Heil'ger Geist, o heil'ger Gott", '158'): ('185', 'The register prints p. 158'),
+    ('O du allertiefste Liebe', '445'): ('454', 'The register prints p. 445')}
+MAGD_DAY_FIX = {
+    ('Pentecost Monday', 'Freuet euch, ihr Christen alle', '49'): ('174', 'The register prints p. 49, the Christmas hymn that '
+        'opens with the same words; the hymn of p. 174, on the gift of the Holy Ghost, fits the Epistle (Acts 10)')}
+def magdeburg():
+    """each hymn the register names with its first line and the page of the hymnal: the register gives no hymn numbers"""
+    import difflib
+    L = {}; key = lambda s: re.sub('[^a-z]', '', re.sub('^wie menschen', 'wir menschen', re.sub(r'h\.', 'heiliger', s.lower())
+        .replace('ä', 'a').replace('ö', 'o').replace('ü', 'u').replace('ß', 'ss').replace('jugend', 'tugend').replace('wann ich', 'wenn ich')))
+    for n, l in W.numbered('magdeburg1817_lines.txt').items(): L.setdefault(n.rstrip('abcdefgh'), []).append(l)
+    out = []; pdf = printed = day = rd = ''
+    for l in open('magdeburg1817_draft.txt', encoding='utf-8'):
+        l = l.rstrip('\n')
+        if not l or l.startswith('# '): continue
+        if l[0] == '@': pdf = l[1:]
+        elif l.startswith('## '): printed, day = l[3:].split('|'); rd = ''
+        elif re.match('[GE] ', l): rd = {'G': 'Gospel', 'E': 'Epistle'}[l[0]]
+        else:
+            t, p = l.rsplit('|', 1); note = ''
+            p, note = MAGD_DAY_FIX.get((day, t, p)) or MAGD_FIX.get((t, p)) or (p, '')
+            a = key(t.rstrip('.')); c = sorted(((difflib.SequenceMatcher(None, a, key(x)[:len(a)], autojunk=False).ratio(), x) for x in L[p]), reverse=True)
+            assert c[0][0] > .7 and (len(c) == 1 or c[0][0] - c[1][0] > .08), (day, t, p, c[:3])
+            out.append(W.row(printed, day, rd, '', '', p, pdf, c[0][1], note))
+    W.save('Magdeburg_1817_Register.csv', out)
+
+ALL = {'norw': norw, 'reuss': reuss, 'goer': goerlitz, 'magd': magdeburg}
 if __name__ == '__main__':
     for k in sys.argv[1:] or ALL: ALL[k]()
