@@ -14,16 +14,16 @@ import sys
 import regkit as K, baltkit as B
 K.exclude_from('Courland_1796_Register')
 FULL = {   # the register cuts its lines; the whole German line, as printed over the song
-    'Ach stirbt denn so mein allerl.': 'Ach! stirbt denn so mein allerliebstes', 'Komm Gott heilger Geist mit': 'Komm, Gott heilger Geist! mit Wonn', 'Mein Herz und Seel den Herr.': 'Mein Herz und Seel den Herren hoch',
+    'Ach stirbt denn so mein allerl.': 'Ach! stirbt denn so mein allerliebstes Leben', 'Komm Gott heilger Geist mit': 'Komm, Gott heilger Geist! mit Wonn', 'Mein Herz und Seel den Herr.': 'Mein Herz und Seel den Herren hoch',
     'Ehr und Dank sey dir ges.': 'Ehr und Dank sey dir gesungen', 'Ihr Kinder, kommet her zu m.': 'Ihr Kinder! kommet her zu mir', 'Mein Gott, ich lob und preise': 'Mein Gott, ich lob und preise dich',
     'Des Höchsten Kind trug': 'Des Höchsten Kind trug wahrlich',
     'Mein Schöpfer, Gott mein H.': 'Mein Schöpfer Gott mein Heil', 'Ich hab oft bey mir selbst g.': 'Ich hab offt bey mir selbst',
     'Was Lobes solln wir dir': "Was Lobes sol'n wir dir", 'Wer wohl auf ist und g.': 'Wer wohl auf ist und gesund', "Ach hätt' die Welt ein End": "Ach hätt' die Welt ein End", 'Allein auf Gott setz dein': 'Allein auf Gott setz dein Vertraun',
-    'Soll ich denn, Jesu, mein L.': 'Sollt ich denn, Jesu, mein Leben', 'Du siehest Mensch wie fort': 'Du siehest, Mensch, wie fort und fort', 'O Ewigkeit, o Ewigkeit, wie': 'O Ewigkeit! o Ewigkeit! wie lang bist',
+    'Soll ich denn, Jesu, mein L.': 'Soll ich denn, Jesu, mein Leben in Trauren', 'Du siehest Mensch wie fort': 'Du siehest, Mensch, wie fort und fort', 'O Ewigkeit, o Ewigkeit, wie': 'O Ewigkeit! o Ewigkeit! wie lang bist',
     'Mir bricht für Bangigkeit': 'Mir bricht für Bangigkeit der Schweiß', 'Fließt ihr Thränen fließt u.': 'Fließt ihr Thränen, fließt und schießet', 'Gott herrschet und hält bey': 'Gott herrschet und hält bey uns Haus',
-    'Wie wird mir dann, ach dann': 'Wie wird mir dann, ach dann mir seyn', 'Auferstehn, ja auferstehn wirst': 'Auferstehn, ja auferstehn wirst du', "Ach Gott, mein' Seel thut": "Ach Gott! mein' Seel thut herzlich zu",
+    'Wie wird mir dann, ach dann': 'Wie wird mir dann, ach dann mir seyn', 'Auferstehn, ja auferstehn wirst': 'Auferstehn, ja auferstehn wirst du', "Ach Gott, mein' Seel thut": "Ach Gott! mein' Seel thut herzlich zu dir schreyen",
     'Herr, wie lange willt du mein': 'Herr, wie lange willt du mein vergessen'}
-OWN = {'Aus tiefer Noth laßt uns zu': ('same', 'Aus tieffer not last vns zu Gott', 'Vopelius_1682_Kirchen_Ordnung'), 'Jesu, meines Lebens Leben': ('idx', 'LSB 420'),
+OWN = {'Ach Vater, unser Gott': ('orig', 'Ach Vater unser GOtt, der du'), 'Aus tiefer Noth laßt uns zu': ('same', 'Aus tieffer not last vns zu Gott', 'Vopelius_1682_Kirchen_Ordnung'), 'Jesu, meines Lebens Leben': ('idx', 'LSB 420'),
        "Herr Jesu Christ, mein's Leb.": ('idx', 'TLH 148'), 'Hört auf zu weinen und': ('idx', 'ELH 480'), 'Herr Jesu Christ, mein Trost': ('idx', 'KELG 238'), 'Der Glaube macht allein ger.': ('idx', 'WELS12 406'),
        'Du Lebens Brod, Herr Jesu': ('idx', 'LSB 625'), 'Ich hab mich Gott ergeben': ('idx', 'WELS12 624'), 'Litaney': ('lex', 'Die deutsche Litanei'),
        'Ach Gott, wem soll ichs klag.': ('same', 'Ach GOtt wem soll ichs klagen, daß ich so elend bin', 'Riga_1643_Register'),

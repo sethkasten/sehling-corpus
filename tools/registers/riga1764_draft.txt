@@ -1,0 +1,885 @@
+# The Sunday list of the Riga Latvian hymnal of 1764 (National Library of Latvia, gramatas.lndb.lv 1284834, images 776-830): "Register über
+# die Gesänge, so sich in diesem Gesangbuche auf alle Sonn- und Feyertags-Evangelien, so wohl zu Hause, als in der Kirchen, durchs gantze
+# Jahr zu singen schicken", German on the left pages (even images) and Latvian on the right; the German pages, read by eye.
+# [n] the image; @ a day as headed; > a direction, or a part of the book sung there; else a song | its page or pages ("472.446": two versions)
+[776]
+@ Am 1. Advent.
+> Von der Menschwerdung JEsu Christ. p. 1-12
+HErr Christ der einge GOttes Sohn | 308
+Nun freut euch lieben Christen | 309
+HErr GOtt dich loben wir | 354.342
+Als Christus zu Jerusalem | 110
+Noch ein Palm-Sonntags-Lied | 134
+Noch ein ander Hymnus | 114
+@ 2. Advent.
+Es ist gewißlich an der Zeit | 607
+Wacht auf ihr Christen alle | 610
+O Ewigkeit, du Donner-Wort | 593
+Mir bricht vor Bangigkeit | 603
+Ach hätt die Welt ein Ende | 371
+Ich bin ja HErr in deiner Macht | 553.566
+Wollt ihr euch nun, o ihr fromme Christen | 601
+Allenthalben wo ich gehe | 83
+Du siehest Mensch wie fort und fort | 546.577
+Die Zeit ist nunmehr nah | 399
+Hie habt ihr fromme Christen | 382
+@ 3. Advent.
+> Die Lieder von der Menschwerdung JEsu Christi.
+Wie schön leuchtet der Morgenstern | 353
+Durch Adams Fall ist gantz verderbt | 314
+HErr Christ der einge GOttes | 308
+Ach GOtt wie manches Hertzeleyd | 415
+[778]
+In dich hab ich gehoffet | 472.446
+Mag ich Unglück nicht wiederstahn | 455
+Hertzlich lieb hab ich dich, o HErr | 568.569
+HErr wie lange willt du mein | 447
+@ 4. Advent.
+> Lieder von der Menschwerdung JEsu Christi.
+O welch ein unvergleichlich Gut | 254
+Christ unser HErr zum Jordan | 256
+Nun freut euch lieben Christen | 309
+Ich ruff zu dir HErr JEsu Christ | 403
+Erhalt uns HErr bey deinem | 503.487
+Es ist das Heyl uns kommen | 311
+Ein Erinnerungs-Lied. C. F. | 390
+Was willt du armes Leben | 559
+Preiß meine Seele GOtt | 367
+@ 1. Heil. Christ-Tag.
+> Lieder von der Gebuhrt Christi. p. 16-46
+Diß ist der Tag der Ehren | 14
+Wie schön leuchtet der Morgenstern | 353
+JEsu! JEsu! du mein Leben | 73
+Allein GOtt in der Höh sey Ehr | 211.205.206
+Nun freut euch lieben Christen | 309
+Gelobet sey der HErr | 213
+@ 2. Heil. Christ-Tag.
+> Weihnacht-Lieder.
+Allein zu dir HErr JEsu Christ | 298.297
+Treuer Wächter Israel | 518
+Kommt her zu mir spricht GOttes Sohn | 401
+Von GOtt will ich nicht lassen | 398
+Ach lieben Christen seyd getrost | 375
+Sollt es gleich bisweilen scheinen | 421
+[780]
+@ 3. Heil. Christ-Tag.
+> Weihnacht-Lieder.
+Hertzlich lieb hab ich dich | 368.369
+JEsu meine Freude | 70
+O JEsu süß wer dein | 74
+Ich ruff zu dir HErr JEsu Christ | 403
+Meinen JEsum laß ich nicht | 62
+@ Sonnt. nach dem Christ-Tag.
+> Weihnacht-Lieder.
+Der Glaube macht allein gerecht | 313
+O HErre GOtt dein göttlich Wort | 507
+Es ist das Heyl uns kommen her | 311
+HErr Christ der einige GOttes Sohn | 308
+Durch Adams Fall ist | 314
+Allein zu dir HErr JEsu Christ | 298.297
+Nun lob mein Seel | 362.366
+Erhalt uns HErr bey deinem Wort | 503.487
+Was mein GOtt will | 464.465
+Woll dem der in Gottesfurcht | 383
+@ Neu-Jahr.
+> Neu Jahrs-Lieder. p. 48-60.
+Was Lobes solln wir dir | 350
+JEsu JEsu du mein Leben | 73
+O JEsu süß wer dein gedenckt | 74
+Ich singe dir mit Hertz | 344.356
+Nun dancket alle GOtt | 356
+Nun lob mein Seel den HErren | 362.366
+Preiß meine Seel GOtt deinen HErren | 367
+Von GOtt will ich nicht lassen | 398
+Ach GOtt wie manches Hertzeleyd | 415
+Es woll uns GOtt genädig seyn | 500.488
+[782]
+@ Sonntag nach Neu-Jahr.
+> Neu-Jahrs und Weihnachts-Lieder.
+Ehr und Danck sey dir gesungen | 221
+Treuer Wächter Israel | 518
+Christum wir sollen loben | 23.40
+HErr Christ der einge GOttes Sohn | 308
+Es spricht der Unweisen Mund | 510.499
+Ach GOtt vom Himmel sieh darein | 477
+Wär GOtt nicht mit uns diese Zeit | 499
+Wer in dem Schutz des Höchsten | 533
+Keinen hat GOtt verlassen | 420
+@ H. 3. König.
+> Weihnacht-und Neu-Jahrs-Lieder.
+HErr Christ man danckt dir insgemein | 85
+Freude, Freude grosse Freude | 86
+Was fürchst du Feind Herodes sehr | 84.85
+Wo GOtt der HErr nicht bey uns hält | 488
+Wie schön leuchtet der Morgenstern | 353
+Ach GOtt wie manches Hertzeleyd | 415
+Ach GOtt erhör mein Seuffzen | 411
+Was mein GOtt will, das gescheh | 464.465
+@ 1. Sonnt. nach H. 3. König.
+> Kan man die Weihnacht-Lieder bis Lichtmessen singen
+Ihr Kinder kommet her zu mir | 231
+HErr deine Rechte und Gebot | 232
+JEsu du mein liebstes Leben | 63
+Wohl dem Menschen der nicht wandelt | 392
+Diß sind die Heil. Zehn Gebot | 236
+HErr Christ der einge GOttes Sohn | 308
+Wie schön leuchtet der Morgenstern | 353
+[784]
+Allein zu dir HErr JEsu Christ | 298.297
+Warum sollt ich mich denn grämen | 385
+Zion klagt mit Angst und Schmertzen | 474
+Sollt es gleich bisweilen scheinen | 421
+Catechismus-Lied. C. F. | 229
+Ach GOtt wie manches Hertzeleyd | 415
+@ 2. Sonnt. nach H. 3. König.
+In allen meinen Thaten | 380
+Verzage nicht, o frommer Christ | 459
+Wer GOtt vertraut, hat wohl gebaut | 493
+Vom unordentlichen Fressen und Sauffen | 405
+Ich ruff zu dir HErr JEsu Christ | 403
+Von GOtt will ich nicht lassen | 398
+Warum betrübst du dich mein Hertz | 384
+Wie schön leuchtet der Morgenstern | 353
+Wohl dem der in Gottesfurcht | 383
+Wer nur den lieben GOtt läst walten | 442.441
+Keinen hat GOtt verlassen | 420
+@ 3. Sonnt. nach H. 3. König.
+GOtt ist mein Heil, Glück | 428
+Treuer GOtt ich muß dir klagen | 289
+Keinen hat GOtt verlassen | 420
+Ich hab in GOttes Hertz und Sinn | 378
+Ich hab offt bey mir selbst gedacht | 375
+Allein zu dir HErr JEsu Christ | 298.297
+Vater unser im Himmelreich | 249.248
+Es woll' uns GOtt genädig seyn | 500.488
+Durch Adams Fall ist gantz | 314
+Erbarm dich mein, o HErre GOtt | 269.387
+Allein auf GOtt setz dein Vertraun | 372.409
+Wer wohl auf ist und gesund | 363.368
+O Vater der Barmhertzigkeit | 260.261
+Was mein GOtt will das gescheh | 464.465
+[786]
+@ 4. Sonnt. nach Heil. 3. König.
+Ach GOtt mein Seel thut hertzlich zu | 485
+Christe du Beystand deiner Creutz Gemeine | 493
+Soll ich denn JEsu mein Leben in Trauren | 422
+Bin ich allein ein Fremdling | 423
+HErr wie lange willt du doch | 449
+HErr der du vormahls hast dein Land | 520
+Ach GOtt vom Himmel sieh darein | 477
+Wo GOtt der HErr nicht bey uns | 288
+Wär GOtt nicht mit uns diese Zeit | 499
+Wenn wir in höchsten Nöthen seyn | 437
+Wer in dem Schutz des Höchsten | 533
+Auf meinen lieben GOtt | 576.571
+Schwing dich auf zu deinen GOtt | 475
+Ich ruf zu dir HErr JEsu Christ | 403
+HErr, wie lange willt du mein | 447
+@ 5. Sonnt. nach H. 3. König.
+Hertzlich lieb hab ich dich, o HErr | 568.569
+O du allersüßte Freude | 189
+Wollt ihr euch nun, o ihr fromme Christen | 601
+O HErre GOtt dein göttlich Wort | 507
+Ein feste Burg ist unser GOtt | 511.486
+GOtt der Vater wohn uns bey | 204
+Es spricht der Unweisen Mund wohl | 510.499
+HErr JEsu Christ dich zu uns | 225.226
+Ein Lied zum Anfang des Gottesdienstes C. F. | 223
+Erhalt uns HErr bey deinem Wort | 503.487
+Es woll' uns GOtt genädig seyn | 500.488
+@ 6. Sonnt. nach H. 3. König.
+> Vom jüngsten Tage und ewigen Leben 590.610
+Wie schön leuchtet der Morgenstern | 353
+Es woll' uns GOtt genädig seyn | 500.488
+[788]
+Wie nach einer Wasserqvelle | 492
+HErr Christ thu mir verleihen | 596
+Kommt her zu mir spricht GOttes Sohn | 401
+Hertzlich lieb hab ich dich, o HErr | 568.569
+O JEsu süß, wer dein gedenckt | 74
+JEsu meine Freude | 70
+@ Lichtmessen.
+Mein Schöpffer GOtt mein Heyl | 341
+Allenthalben wo ich gehe | 83
+Treuer Wächter Israel | 518
+JEsu du mein liebstes Leben | 63
+Ich hab mich GOtt ergeben | 572
+Wenn mein Stündlein verhanden ist | 556
+Mit Fried und Freud ich fahr | 87
+Ich hab mein Sach GOtt heimgestellt | 551
+HErr nun lässest du deinen Diener | 89
+Freu dich sehr, o meine Seele | 549
+Du, o schönes Welt-Gebäude | 399
+Ach wie nichtig, ach wie flüchtig | 572
+O JEsu Christ, meins Lebens-Licht | 560
+Christum wir sollen loben schon | 23.40
+HErr Christ der einge GOttes Sohn | 308
+@ Septuagesima.
+Wohl dem Menschen der nicht wandelt | 392
+O GOtt mein Schöpffer edler Fürst | 396
+Kommt ihr traurigen Gemüther | 457
+Durch Adams Fall ist gantz verderbt | 314
+Es ist das Heyl uns kommen her | 311
+Kommt her zu mir spricht GOttes Sohn | 401
+Es spricht der Unweisen Mund | 510.499
+Ich ruf zu dir, HErr JEsu Christ | 403
+Ach GOtt wie manches Hertzeleyd | 415
+JEsu meine Freude | 70
+[790]
+O Mensch wollest bedencken | 98
+GOtt Vater in dem Himmelreich | 429
+@ Sexagesima.
+JEsu, JEsu, du mein Leben | 73
+Hie habt ihr fromme Christen | 382
+O HErre GOtt dein göttlich Wort | 507
+Erhalt uns HErr bey deinem Wort | 503.487
+Ach GOtt vom Himmel sieh darein | 477
+Vater unser im Himmelreich | 248.249
+Es woll' uns GOtt genädig seyn | 500.488
+Ich ruff zu dir HErr JEsu Christ | 403
+Gelobet sey GOtt unser GOtt | 228
+Lied beym Gottesdiensts Anfang | 223
+HErr JEsu Christ dich | 225.226
+@ Qvinqvagesima.
+> Fängt man an die Paßions-Gesänge, so auch folgende Sonntägliche
+JEsu Glantz der Ewigkeit | 381
+Wend ab deinen Zorn lieber GOtt | 458.419
+Ach GOtt wem soll ichs klagen | 437
+Lied vom unordentl. Fressen und Sauffen | 405
+HErr gib daß mäßig fasten wir | 118.132
+Erbarm dich mein, o HErre GOtt | 269.287
+Allein zu dir HErr JEsu Christ | 298.297
+Wer wohl auf ist und gesund | 363.368
+Kommt her zu mir spricht GOttes Sohn | 401
+Durch Adams Fall ist gantz verderbt | 314
+Aus tieffer Noth schrey ich zu dir | 276.272.277
+Ach GOtt wie manches Hertzeleyd | 415
+@ Invocavit.
+HErr GOtt dich loben alle wir | 219.220
+Wer in dem Schutz des Höchsten ist | 533
+[792]
+Auf den Nebel folgt die Sonne | 351
+Ach Vater unser GOtt, der du | 244
+GOtt der Vater wohn uns bey | 204
+Ein feste Burg ist unser GOtt | 511.486
+Vater unser im Himmelreich | 249.248
+Wer in dem Schutz des Höchsten ist | 533
+JEsu meine Freude | 70
+Von GOtt will ich nicht lassen | 398
+Ich dancke dir GOtt lieber HErr | 619
+@ Reminiscere.
+Ach GOtt mein Seel thut hertzlich | 485
+GOtt ist mein Heil, Glück | 428
+Treuer GOtt ich muß dir klagen | 289
+Bin ich allein ein Fremdling auf der | 423
+JEsu hast du mein vergessen | 426
+Ich ruf zu dir, HErr JEsu Christ | 403
+Aus tieffer Noth, last uns | 270
+In dich hab ich gehoffet HErr | 472.446
+O Christe Morgensterne | 294
+Allein zu dir HErr JEsu Christ | 298.297
+Ein feste Burg ist unser GOtt | 511.486
+Schwing dich auf zu deinem GOtt | 475
+Zion klagt mit Angst und Schmertzen | 474
+O Vater der Barmhertzigkeit | 260.261
+@ Oculi.
+Wohl dem Menschen der nicht wandelt | 392
+Ach Vater unser GOtt, der du | 244
+Liebster JEsu Trost der Hertzen | 81
+Ein feste Burg ist unser GOtt | 511.486
+GOtt der Vater wohn uns bey | 204
+Vater unser im Himmelreich | 249.248
+Wo GOtt der HErr nicht bey uns hält | 488
+[794]
+Ich bin ja HErr in deiner Macht | 553.566
+Wir dancken dir, o gütiger GOtt | 686.687
+Allein zu dir HErr JEsu Christ | 298.297
+JEsu meine Freude | 70
+Was mein GOtt will das gescheh | 464.465
+Christ, der du bist der helle Tag | 703
+@ Lätare.
+Nicht so traurig nicht so sehr | 387
+Verzage nicht, o frommer Christ | 459
+Warum betrübst du dich mein Hertz | 384
+Was kan uns kommen an für Noth | 443
+O Mensch wollest bedencken | 98
+Von GOtt will ich nicht lassen | 398
+GOtt ist mein Hirt ich darf nicht Mangel leiden | 455
+Preiß meine Seele GOtt | 367
+Wer nur den lieben GOtt läst walten | 442.441
+Zweyerley bitt ich von dir | 375
+@ Judica.
+Des Höchsten Kind trug warlich | 311
+Christe du Beystand deiner Creutz-Gemeine | 493
+Ach GOtt meine Seel thut hertzlich zu | 485
+Ach GOtt vom Himmel sieh darein | 477
+Durch Adams Fall ist gantz verderbt | 314
+Es spricht der Unweisen Mund | 510.499
+Erhalt uns HErr bey deinem | 503.487
+In dich hab ich gehoffet HErr | 472.446
+HErr JEsu Christ wahr'r Mensch | 562.561
+Mag ich Unglück nicht wiederstahn | 455
+@ Mariä Verkündigung.
+Hie habt ihr fromme Christen | 382
+Lob sey dem Allmächtigen | 10
+Nun freut euch lieben Christen | 309
+[796]
+Diß ist der Tag der Ehren | 14
+HErr Christ der einge GOttes Sohn | 308
+Meine Seele erhebet | 5.15
+Nun komm der Heyden Heyland | 7.6
+Wie schön leuchtet der Morgenstern | 353
+Nun lob mein Seel | 362.366
+JEsu der du meine Seele | 274
+Wo soll ich hin, ich weiß vor Angst | 119
+@ Palm-Sonntag.
+> Singet man die 3. Palm-Sonntags-Lieder 110.114.134
+> Und, wann an diesem Sonntage an vielen Orten vom Heil. Nachtmahl geprediget wird, so schicken sich auch folgende
+O Honig-süsse Speiß | 328
+Ich dancke dem HErrn von gantzem | 724
+Wie wohl hast du gelabet | 334
+Schmücke dich, o liebe Seele | 322
+O JEsu du mein Bräutigam | 319
+Es ist das Heyl uns kommen her | 311
+Nun lob mein Seel | 362.366
+Was kan uns kommen an für Noth | 443
+Hertzlich lieb hab ich dich, o HErr | 568.569
+Wie schön leuchtet der Morgenstern | 353
+@ Grünen-Donnerstage.
+JEsu, der du meine Seele | 274
+O Mensch wollest bedencken | 98
+Hilf GOtt daß mirs gelinge | 102
+Christus der uns selig macht | 116.117
+Mein' Sünd' ich beicht und klage | 301
+O Christe Morgensterne | 294
+[798]
+Ich weiß ein Blümlein | 381
+Es ist das Heyl uns kommen | 311
+@ Stillen Freytage.
+Grundgütigster Liebhaber | 113
+Ach stirbt denn so mein allerliebstes | 90
+O Welt! sieh hier dein Leben | 132
+Hilf GOtt daß mirs gelinge | 102
+Hertzliebster JEsu, was hast du verbrochen | 96
+Wenn meine Sünd mich kräncken | 108
+Christus der uns selig macht | 116.117
+JEsu Leiden, Pein und Tod | 123
+JEsu meines Lebens Leben | 105
+O Traurigkeit, o Hertzeleyd | 104
+> Item andere Gesänge vom Leiden Christi, und vom Tod und Sterben.
+@ Ostern.
+> Die Oster-Gesänge von p. 139-167.
+Nun freut euch lieben Christen | 309
+HErr GOtt dich loben wir | 354.342
+Wenn mein Stündlein verhanden | 556
+Zu dieser Osterlichen Zeit | 161
+Christo dem wahren Passah Lamm | 147
+Weil unser Trost der HErre Christ | 150
+GOtt sey gedanckt in Ewigkeit | 167
+@ 2. Heil. Oster Tage.
+> Oster-Gesänge.
+Durch Adams Fall ist gantz verderbt | 314
+Es ist das Heyl uns kommen her | 311
+Ach bleib bey uns HErr JEsu Christ | 693.675
+JEsu meine Freude | 70
+Sollt es gleich bisweilen scheinen | 421
+Schwing dich auf zu deinen GOtt | 475
+[800]
+@ 3. Heil. Oster-Tage.
+> Oster-Gesänge.
+Allein GOtt in der Höh sey Ehr | 211.205.206
+Keinen hat GOtt verlassen | 420
+JEsus Christus unser HErr und Heyland | 145
+Von GOtt will ich nicht lassen | 398
+Was Lobes solln wir dir | 350
+Ach GOtt wie manches Hertzeleyd | 415
+@ Qvasimodogeniti.
+> Oster-Gesänge.
+Der Glaube macht allein gerecht | 313
+Wer GOtt vertraut hat wohl | 493
+In allen meinen Thaten | 380
+Kommt her zu mir spricht GOttes Sohn | 401
+Allein zu dir HErr JEsu Christ | 298.297
+Ich ruf zu dir HErr JEsu Christ | 403
+Nun dancket alle GOtt | 356
+O Christe Morgensterne | 294
+Mitten wir im Leben sind | 589
+Warum sollt ich mich denn grämen | 385
+@ Misericordias.
+> Oster-Gesänge.
+JEsu! JEsu du mein Leben | 73
+Was kan uns kommen an für Noth | 443
+Hertzlich lieb hab ich dich | 568.569
+Nun freut euch lieben Christen | 309
+Von GOtt will ich nicht lassen | 398
+GOtt ist mein Hirt, ich darf | 455
+Es woll' uns GOtt genädig seyn | 500.488
+Nun lob mein Seel den HErren | 362.366
+Ach GOtt wie manches Hertzeleyd | 415
+[802]
+@ Jubilate.
+> Oster-Gesänge.
+Ursprung wahrer Freuden | 186
+JEsu komm doch selbst zu mir | 82
+Soll ich denn JEsu mein Leben in Trauren | 422
+Allein zu dir HErr JEsu Christ | 298.297
+Mag ich Unglück nicht widerstahn | 455
+Wenn wir in höchsten Nöthen seyn | 437
+Keinen hat GOtt verlassen | 420
+Kommt her zu mir spricht GOttes Sohn | 401
+Freu dich sehr, o meine Seele | 549
+Ich hab mein Sach GOtt heimgestellt | 551
+Von GOtt will ich nicht lassen | 398
+JEsu meine Freude | 70
+@ Cantate.
+> Oster-Gesänge.
+Sollt ich meinen GOtt nicht singen | 346
+O du allersüßte Freude | 189
+Nun freut euch lieben Christen gemein | 309
+HErr GOtt dich loben wir | 354.342
+Es ist das Heyl uns kommen her | 311
+Es woll' uns GOtt genädig seyn | 500.488
+Ich singe dir mit Hertz und Mund | 344.356
+Nun lob mein Seel den HErren | 362.366
+Durch Adams Fall ist gantz | 314
+Erhalt uns HErr bey deinem Wort | 503.487
+Preiß meine Seel GOtt deinen HErren | 367
+@ Rogate.
+> Oster-Gesänge.
+Treuer Wächter Israel | 518
+Ach GOtt mein Seel thut hertzlich | 485
+Ach Vater unser GOtt, der du | 244
+[804]
+Vater unser im Himmelreich | 249.248
+GOtt Vater in dem Himmelreich | 429
+Nimm von uns HErr du getreuer GOtt | 522.513
+Wenn wir in höchsten Nöthen seyn | 437
+Zu dir allein in dieser Noth | 470
+Litaney | 450
+Ein Lied zu der Heil. Dreyeinigkeit. C. F. | 203
+Aus tiefer Noth schrey ich zu dir | 276.272.277
+@ Himmelfahrt.
+> Himmelfahrts-Lieder. pag. 168.179
+Nun freut euch lieben Christen | 309
+Frohlockt mit Freud ihr Völcker all | 171
+Ich weiß ein ewiges Himmelreich | 554
+Freu dich sehr, o meine Seele | 549
+Was wilt du armes Leben | 559
+HErr JEsu Christ meins Lebens Licht | 560
+O JEsu süß, wer dein gedenckt | 74
+JEsus Christus unser HErr und Heyland | 145
+@ Exaudi.
+HErr wie du wilt so schicks mit mir | 494
+Christe du Beystand deiner Creutz-Gemeine | 493
+Wo GOtt der HErr nicht bey uns hält | 488
+Wär GOtt nicht mit uns diese Zeit | 499
+O HErre GOtt dein göttlich Wort | 507
+Was mein GOtt will das gescheh | 464.465
+Mag ich Unglück nicht widerstahn | 455
+In dich hab ich gehoffet HErr | 472.446
+Erhalt uns HErr bey deinem Wort | 503.487
+@ 1. Heil. Pfingsten.
+> Pfingst-Lieder. p. 180. bis 199.
+Nun freut euch lieben Christen | 309
+JEsu meine Freude | 70
+[806]
+Hertzlich lieb hab ich dich, o HErr | 568.569
+Es ist das Heyl uns kommen her | 311
+Komm himmlisches Licht | 194
+Komm, o heiliger Geist mit Wonn | 191
+@ 2. H. Pfingsten.
+> Pfingst-Lieder.
+Weg mein Hertz mit den Gedanken | 282
+Allein zu dir HErr JEsu Christ | 298.297
+Ich ruf zu dir HErr JEsu Christ | 403
+Es ist das Heyl uns kommen her | 311
+Wie schön leuchtet der Morgenstern | 353
+Nun lob meine Seel den HErren | 362.366
+Du, o schönes Welt-Gebäude | 399
+Wie nach einer Wasser-Quelle | 492
+Nun freut euch lieben Christen | 309
+@ 3. H. Pfingstngsten.
+> Pfingst-Lieder.
+Des Höchsten Kind trug wahrlich | 311
+Ach GOtt wie manches Hertzeleyd | 415
+Was kan uns kommen an für Noht | 443
+Ein feste Burg ist unser GOtt | 511.486
+Es woll' uns GOtt genädig seyn | 500.488
+Wer nur den lieben GOtt läst walten | 442.441
+Komm o heilger Geist mit Wonn | 191
+@ Trinitatis.
+> Gesänge von der heil. Dreyeinigkeit. p. 200. bis 211
+HErr GOtt dich loben wir | 354.342
+Es woll uns GOtt genädig seyn | 500.488
+GOtt der Vater wohn uns bey | 204
+Erhalt uns HErr bey deinem Wort | 503.487
+Nun freut euch lieben Christen | 309
+Es ist das Heyl uns kommen her | 311
+[808]
+Wie schön leuchtet der Morgenstern | 353
+HErr Christ der einge GOttes Sohn | 308
+@ 1. Nach Trinitatis.
+O Ewigkeit, o Ewigkeit wie lang bist du | 591
+O GOtt mein Schöpffer edler Fürst | 396
+Lied vom unordentl. Fressen und Sauffen | 405
+Hie habt ihr fromme Christen | 382
+Lieb GOtt für allen Dingen | 403
+Warum betrübst du dich mein Hertz | 384
+Zweyerley bitt ich von dir | 375
+Allein zu dir HErr JEsu Christ | 298.297
+Von GOtt will ich nicht lassen | 398
+O Ewigkeit du Donner-Wort | 593
+Du, o schönes Welt-Gebäude | 399
+Kommt her zu mir spricht GOttes Sohn | 401
+Es spricht der Unweisen Mund | 510.499
+@ 2. Trinitatis.
+Wachet auf, rufft uns die Sitmme | 590
+Wohl dem Menschen der nicht wandelt | 392
+Was kan uns kommen an für Noth | 443
+Wie schön leuchtet der Morgenstern | 353
+Von GOtt will ich nicht lassen | 398
+Es spricht der Unweisen Mund | 510.499
+Ach GOtt vom Himmel sieh darein | 477
+O HErre GOtt dein göttlich Wort | 507
+Es woll' uns GOtt genädig seyn | 500.488
+Kommt her zu mir spricht GOttes Sohn | 401
+@ 3. Trinitatis.
+> Die Buß-Gesänge. p. 260-299.
+Weg mein Hertz mit den Gedancken | 282
+Liebster JEsu Trost der Hertzen | 81
+Ich will meinem GOtte klagen | 301
+Ach GOtt wem soll ichs klagen | 437
+[810]
+Ach was soll ich Sünder machen | 61
+Nun lob meine Seel | 362.366
+Es ist das Heyl uns kommen her | 311
+Komm o heilger Geist mit Wonn | 191
+Ein Lied zu den Dreyeinigen GOtt | 203
+Sey Lob, Ehr, Preiß und Herrlichkeit | 206
+Durch Adams Fall ist gantz verderbt | 314
+@ Johannis-Fest.
+Gelobet sey Israels GOtt | 214
+GOtt sey gelobt mit Freuden | 212
+Tröstet, tröstet meine Lieben | 216
+Gelobet sey der HErr | 213
+Christ unser HErr zum Jordan kam | 256
+Preiß meine Seele GOtt | 367
+Wie schön leuchtet der Morgenstern | 353
+Lieb GOtt für allen Dingen | 403
+@ Mariä Heimsuchung.
+Mein Hertz und Seel den Herren hoch erhebet | 216
+Meine Seele erhebt den HErren | 5
+Nun lob mein Seel | 362.366
+Wie schön leuchtet der Morgenstern | 353
+Wer nur den lieben GOtt läst walten | 442.441
+Diß ist der Tag der Ehren | 14
+@ 4. Trinitatis.
+HErr deine Rechte und Gebot | 232
+O heilger Geist kehr bey uns ein | 188
+O GOtt mein Schöpffer edler Fürst | 396
+Diß sind die heilgen zhn Gebot. | 236
+Es ist das Heyl uns kommen her | 311
+Durch Adams Fall ist gantz verderbt | 314
+Ich ruf zu dir HErr JEsu Christ | 403
+Catechismus-Lied | 229
+[812]
+Nun bitten wir den heilgen Geist | 195.183
+Hertzlich lieb hab ich dich, o HErr | 568.569
+@ 5. Trinitatis.
+Verzage nicht, o frommer Christ | 459
+Ich weiß mein GOtt, daß all mein Thun | 394
+In allen meinen Thaten | 380
+Nicht so traurig nicht so sehr | 387
+O HErre GOtt dein göttlich Wort | 507
+Von allen Menschen abgewandt | 285
+Warum betrübst du dich mein Hertz | 384
+Von GOtt will ich nicht lassen | 398
+Keinen hat GOtt verlassen | 420
+Vater unser im Himmelreich | 249.248
+Wer nur den lieben GOtt läst walten | 441.442
+Es woll' uns GOtt genädig seyn | 500.488
+Preiß meine Seele GOtt | 367
+@ 6. Trinitatis.
+Du Lebens-Brod HErr JEsu Christ | 317.320
+Der Glaube macht allein gerecht | 313
+Lieb GOtt für allen Dingen | 403
+Diß sind die heilgen zehn Gebot | 236
+Catechismus-Lied | 229
+Es ist das Heyl uns kommen her | 311
+Ich ruf zu dir HErr JEsu Christ | 403
+Ach hätt die Welt ein Ende | 371
+Ich danck von dir lieber HErre | 615
+@ 7. Trinitatis.
+> (Von der Verklärung Christi) schicken sich folgende
+Ach Vater unser GOtt | 244.480
+Zweyerley bitt ich von dir | 375
+Verzage nicht, o frommer Christ | 459
+Vater unser im Himmelreich | 249.248
+[814]
+Von GOtt will ich nicht lassen | 398
+Wenn wir in höchsten Nöthen seyn | 437
+HErr Christ thu mir verleihen | 506
+O JEsu süß wer dein gedenkt | 74
+Hertzlich lieb hab ich dich, o HErr | 568.569
+Meinen JEsum laß ich nicht | 62
+JEsu meine Freude | 70
+Wie nach einer Wasser-Quelle | 492
+Wie schön leuchtet der Morgenstern | 353
+Kommt her zu mir spricht GOttes Sohn. | 401
+@ 8. Trinitatis.
+Erhalt uns HErr bey deinem Wort | 503.487
+O HErre GOtt dein göttlich Wort | 507
+Ach GOtt vom Himmel sieh darein | 477
+Es spricht der Unweisen Mund | 510.499
+Ein feste Burg ist unser GOtt | 511.486
+In dich hab ich gehoffet HErr | 472.446
+Es woll' uns GOtt genädig seyn | 500.488
+@ 9. Trinitatis.
+Hie habt ihr fromme Christen | 382
+Ach was soll ich Sünder machen | 61
+Ich habs verdient was will ich doch | 434
+Du liebe Unschuld du, wie | 407
+Warum betrübstu dich mein Hertz | 384
+Es ist gewißlich an der Zeit | 607
+Eebarm dich mein, o HErre GOtt | 269.287
+O Christe Morgensterne | 294
+Wend ab deinen Zorn | 458.419
+Ich ruf zu dir HErr JEsu Christ | 403
+Allein zu dir HErr JEsu Christ | 298.297
+HErr ich denck an jene Zeit | 565
+Ach wie elend ist unser Zeit | 545.576
+Hertzlich lieb hab ich dich | 568.569
+[816]
+@ 10. Trinitatis
+Treuer Wächter Israel | 518
+Ach GOtt vom Himmel sieh darein | 477
+Zu dir allein in dieser Noth | 470
+Ach lieben Christen seyd getrost | 575
+An Wasserflüssen Babylon | 463
+Aus tiefer Noth last uns | 270
+Wend ab deinen Zorn | 458.419
+Wenn wir in höchsten Nöthen seyn | 437
+Du Frieden-Fürst HErr JEsu Krist | 523
+Nimm von uns HErr du getreuer | 522.513
+Erbarm dich mein, o HErre GOtt | 269.287
+HErr wie lange wilt du mein | 447.449
+@ 11. Trinitatis.
+HErr ich habe mißgehandelt | 278
+JEsu der du meine Seele | 274
+Ach GOtt wem soll ichs klagen | 437
+Erinnerungs-Lied. C. F. | 390
+Es ist das Heyl uns kommen her | 311
+Ich ruf zu dir HErr JEsu Christ | 403
+Es woll' uns GOtt genädig seyn | 500.488
+O HErre GOtt begnade mich | 267
+Aus tieffer Noth schrey ich zu dir | 272.276.277
+Schwing dich auf zu deinen GOtt | 475
+Buß-Lied. C. F. | 279
+O Vater der Barmhertzigkeit | 260.261
+@ 12. Trinitatis.
+Alle Welt was kreucht und webet | 365
+Auf den Nebel folgt die Sonne | 351
+O GOtt mein Schöpffer edler Fürst | 396
+Nun lob mein Seel den HErren | 362.366
+Wer wohl auf ist und gesund | 363.368
+Durch Adams Fall ist gantz verderbt | 314
+[818]
+Erbarm dich mein, o HErre GOtt | 269.87
+Was mein GOtt will | 464.465
+Allein zu dir HErr JEsu Christ | 298.297
+Wenn wir in höchsten Nöthen seyn | 437
+Ich singe dir mit Hertz und Mund | 344.356
+@ 13. Trinitatis.
+JEsu du mein liebstes Leben | 63
+Hertzlich lieb hab ich dich, o HErr | 568.569
+Es ist das Heyl uns kommen her | 311
+Durch Adams Fall ist gantz verderbt | 314
+Nun freut euch lieben Christen | 309
+Allein zu dir HErr JEsu Christ | 298.297
+Ich danck dir lieber HErre | 615
+Von allen Menschen abgewandt | 285
+Wie schön leuchtet der Morgenstern | 353
+@ 14. Trinitatis.
+Soll ich denn JEsu mein Leben in Trauren | 422
+Bin ich allein ein Fremdling | 423
+Mein Schöpffer GOtt mein Heyl | 341
+Erbarm dich mein, o HErre GOtt | 269.287
+O HErre GOtt begnade mich | 267
+Wenn wir in höchsten Nöthen seyn | 437
+Wo soll ich fliehen hin | 273.295
+Ich weiß ein Blümlein | 381
+Ich ruf zu dir HErr JEsu Christ | 403
+Nun lob mein Seel den HErren | 362.366
+Wer wohl auf ist und gesund | 363.368
+O Vater der Barmhertzigkeit | 260.261
+@ 15. Trinitatis.
+Nicht so traurig nicht so sehr | 387
+Verzage nicht, o frommer Christ | 459
+Wer GOtt vertraut hat wohl gebaut | 493
+[820]
+Warum betrübst du dich | 384
+Wer nur den lieben GOtt läst walten | 441.442
+Von GOtt will ich nicht lassen | 398
+Vater unser im Himmelreich | 249.248
+Zweyerley bitt ich von dir | 375
+O Mensch wollest bedencken | 98
+In dich hab ich gehoffet HErr | 472.446
+Keinen hat GOtt verlassen | 420
+Ich singe dir mit Hertz und Mund | 344.356
+@ 16. Trinitatis.
+> Lieder vom Tod und Sterben pag. 544-582
+O! wie selig seyd ihr doch ihr Frommen | 588
+Wer weiß wie nahe mir mein Ende | 580
+Hertzlich thut mich verlangen | 578
+HErr JEsu Christ du höchstes Gut | 293
+Kommt her zu mir spricht GOttes Sohn | 401
+HErr JEsu Christ ich weiß gar wohl | 557
+Hört auf mit Trauren und Klagen | 587
+Mir bricht vor Bangigkeit der Schweiß | 603
+HErr Christ thu mir verleihen | 596
+Du, o schönes Welt Gebäude | 399
+Warum sollt ich mich denn grämen | 385
+@ 17. Trinitatis.
+Uhrsprung wahrer Freuden | 186
+Wo GOtt der HErr nicht bey uns hält | 488
+Wär GOtt nicht mit uns diese Zeit | 499
+Allein auf GOtt setz dein Vertraun | 366
+Diß sind die heilgen zehn Gebot | 236
+HErr JEsu Christ dich zu uns wend | 225.226
+Lieb GOtt für allen Dingen | 403
+[822]
+Nun lob mein Seel den HErren | 362.366
+O Christe Morgensterne | 294
+@ 18. Trinitatis.
+Lieb GOtt für allen Dingen | 403
+Catechismus-Lied. C. F. | 229
+Es ist das Heyl uns kommen her | 311
+Durch Adams Fall ist gantz verderbt | 314
+HErr Christ der einge GOttes Sohn | 308
+Nun freut euch lieben Christen | 309
+Nun lob mein Seel den HErren | 362.366
+Hertzlich lieb hab ich dich | 568.569
+O HErre GOtt dein göttlich Wort | 507
+@ 19. Trinitatis.
+O Christe Morgensterne | 294
+HErr JEsu Christ mein Trost und Licht | 303
+Auf den Nebel folgt die Sonn | 351
+Weg mein Hertz mit den Gedancken | 282
+Allein zu dir HErr JEsu Christ | 298.297
+Aus tiefer Noth schrey ich zu dir | 272.276.277
+Ach GOtt vom Himmel sieh darein | 477
+Mag ich Unglück nicht wiederstahn | 455
+Nun lob mein Seel | 362.366
+Nun freut euch lieben Christen | 309
+Erbarm dich mein, o HErre GOtt | 269.287
+Wo soll ich fliehen hin | 273.295
+Meine Sünd ich beicht und klage | 301
+@ 20. Trinitatis.
+Wachet auf, ruft uns die Stimme | 590
+Kommt ihr traurigen Gemüther | 457
+GOtt ist mein Hirt | 455
+Was kan uns kommen an für Noth | 443
+HErr Christ thu mir verleihen | 596
+[824]
+Kommt her zu mir spricht | 401
+Von GOtt will ich nicht lassen | 398
+Ach GOtt vom Himmel sieh darein | 477
+Wacht auf ihr Christen alle | 610
+Wie schön leuchtet der Morgenstern | 353
+@ Michaelis.
+GOtt dir sey Danck gegeben | 218
+Ehr und Danck sey dir gesungen | 221
+Ein feste Burg ist unser GOtt | 511.486
+Wer in dem Schutz des Höchsten ist | 533
+Hertzlich lieb hab ich dich, o HErr | 568.569
+Christ der du bist der helle Tag | 703
+HErr GOtt dich loben alle wir | 220.219
+HErr GOtt dich loben wir | 354.342
+Nun lob mein Seel den HErren | 362.366
+JEsu meine Freude | 70
+Wär GOtt nicht mit uns diese Zeit | 499
+@ 21. Trinitatis.
+Wenn wir in höchsten Nöthen seyn | 437
+Wer GOtt vertraut hat wohl gebaut | 493
+Alle Menschen müssen sterben | 582
+Ich ruf zu dir HErr JEsu Christ | 403
+Allein zu dir HErr JEsu Christ | 298.297
+Wend ab deinen Zorn | 458.419
+Was mein GOtt will das gescheh | 464.465
+Keinen hat GOtt verlassen | 420
+In dich hab ich gehoffet HErr | 472.446
+Ich hab mein Sach GOtt heimgestellt | 551
+Ach lieben Christen seyd getrost | 575
+Wer nur den lieben GOtt läst walten | 442.441
+@ 22. Trinitatis.
+HErr ich habe mißgehandelt | 278
+[826]
+Ach GOtt mein Seel thut hertzlich zu dir schreyen | 485
+Mein GOtt ich lob und preise dich | 304
+Mein GOtt nun bin ich abermahl | 305
+Wo soll ich fliehen hin | 273.295
+Erbarm dich mein, o HErre GOtt | 269.287
+Nimm von uns HErr du getreuer GOtt | 522.513
+O HErre GOtt begnade mich | 267
+Ich ruf zu dir HErr JEsu Christ | 403
+Vater unser im Himmelreich | 249.248
+Ach GOtt und HErr | 280.268
+Von allen Menschen abgewand | 285
+O Vater der Barmhertzigkeit | 260.261
+@ 23. Trinitatis.
+Wohl dem Menschen der nicht wandelt | 392
+Christe du Beystand deiner Creutz-Gemeine | 493
+Wo GOtt der HErr nicht bey uns hält | 488
+Wär GOtt nicht mit uns diese Zeit | 499
+In dich hab ich gehoffet HErr | 446.472
+Hertzlich lieb hab ich dich, o HErr | 568.569
+Erhalt uns HErr bey deinem Wort | 503.487
+Verleih uns Frieden | 487.504
+Keinen hat GOtt verlassen | 420
+@ 24. Trinitatis.
+Wer weiß wie nahe mir mein Ende | 580
+O wie selig seyd ihr doch ihr Frommen | 588
+Mitten wir im Leben sind | 389
+Ich habs verdient was will ich doch | 434
+Bin ich allein ein Fremdling auf der | 423
+Freut euch GOttes Kinder | 141.155
+Ach lieben Christen seyd getrost | 575
+Kommt her zu mir spricht GOttes Sohn | 401
+Keinen hat GOtt verlassen | 420
+[828]
+Sollt es gleich bisweilen scheinen | 421
+Aus tiefer Noth, last uns | 270
+Nun lob mein Seel den HErren | 362.366
+Ach wie elend ist unser Zeit | 345.576
+Ich hab mein Sach GOtt heimgestellt | 551
+> und andere Sterbe-Lieder.
+@ 25. Trinitatis.
+> Die Gesänge vom jüngsten Tage p. 590. bis 610.
+HErr ich denck an jene Zeit | 565
+O Ewigkeit, du Donner-Wort | 593
+Ach hätt die Welt ein Ende | 365
+Ach GOtt wie manches Hertzeleyd | 415
+Es spricht der Unweisen Mund | 510.499
+Ach wie nichtig, ach wie flüchtig | 572
+Nimm von uns HErr du getreuer GOtt | 513.522
+Erhalt uns HErr bey deinem Wort | 503.487
+@ 26. Trinitatis.
+> Die Gesänge vom Jüngsten Tage und ewigen Leben.
+Mag ich Unglück nicht wiederstahn | 455
+HErr wie lange willt du mein | 447
+Wie schön leuchtet der Morgenstern | 353
+Ach GOtt wie manches Hertzeleyd | 415
+O JEsu süß wer dein gedenckt | 74
+Meinen JEsum laß ich nicht | 62
+Wie nach einer Wasser-Qvelle | 492
+@ 27. Trinitatis.
+> Vom Jüngsten Gericht und ewigen Leben, und wann das Evangelium von den zehen Jungfrauen geprediget wird, singet man auch diese
+Wollt ihr euch nun, o ihr fromme Christen | 601
+[830]
+Hertzlich lieb hab ich dich, o HErr | 568.569
+Ich weiß ein ewigs Himmelreich | 554
+Ich hab mein Sach GOtt heimgestellt | 551
+Ich bin ja HErr in deiner Macht | 553.566
+Was willt du armes Leben | 559
+Freu dich sehr, o meine Seele | 549
+Hertzlich thut mich verlangen | 578
