@@ -5,6 +5,8 @@
                                       in the printing of 1890 (the second, unchanged)
   Goerlitz_1807_Anweisung.csv         Das vermehrte Görlitzische Gesang-Buch (Görlitz, 1807): hymns for the Gospel and
                                       the Epistle of each day
+  Lueneburg_1800_Register.csv         Lüneburgisches Gesangbuch (12th ed., Lüneburg: Stern, 1800): hymns for the Gospel and
+                                      the Epistle of each day, first with their openings, then further ones by number only
   Magdeburg_1817_Register.csv         the Magdeburg hymnal (Faber, 1817): hymns for the Gospel and the Epistle of each day,
                                       cited by the page of the hymnal
   Reuss_1897_Verzeichnis.csv          Gesangbuch für die Fürstlich Reuß-Plauischen Lande Älterer Linie (20th ed., Greiz,
@@ -160,6 +162,54 @@ def magdeburg():
             out.append(W.row(printed, day, rd, '', '', p, pdf, c[0][1], note))
     W.save('Magdeburg_1817_Register.csv', out)
 
-ALL = {'norw': norw, 'reuss': reuss, 'goer': goerlitz, 'magd': magdeburg}
+# hymns the register cites by a wrong number: (day, opening or number printed): (number of the hymn, note)
+LUEN_FIX = {
+    ('Palm Sunday', '175 O lamm'): ('115', 'The register prints no. 175, a hymn on the burial of Christ; *O Lamm Gottes* is no. 115'),
+    ('Lent 3 (Oculi)', '380 O seele'): ('384', 'The register prints no. 380, which is *Gott ist mein Hort*; the hymn named is no. 384'),
+    ('Septuagesima', '1000b'): ('1001b', 'The register prints no. 1000 b; only no. 1001 has a second hymn so marked')}
+LUEN_DAY = {
+    'Lent 5 (Judica)': 'The register heads it "Am Sonntage Lätare, vorhin am Sonntage Judica" (on Laetare, formerly on Judica), with '
+        "Judica's Gospel, John 8, 46-59",
+    'Reformation (31 Oct)': 'For the morning sermon (Ps. 119, 29-52) on the 20th Sunday after Trinity, kept "als am Reformations-Feste"',
+    'Trinity 20': 'The register keeps the day "als am Reformations-Feste"; these hymns stand under its Epistle'}
+def lueneburg():
+    """each hymn with its first line and number; part tells those the register names with their openings from the further
+    ones it gives by number only; the parts of the hymnal it refers to are noted on the reading's hymns, not written out"""
+    L = W.numbered('lueneburg1800_lines.txt'); out = []; pdf = printed = day = rd = lec = ''; block = []; secs = []; have = set()
+    def flush():
+        nonlocal block, secs
+        add = 'the register adds: ' + '; '.join(secs) if secs else ''
+        if secs and not block: raise SystemExit((day, rd, secs))
+        for p, n, part, note in block:
+            nt = [x for x in (note, LUEN_DAY.get(day, ''), lec, add) if x]
+            out.append(W.row(printed, day, rd, part, n, '', p, L[n], '. '.join(x[:1].upper() + x[1:] for x in nt)))
+        block, secs = [], []
+    def add(n, part, note, key):
+        n, fx = LUEN_FIX.get((day, key), (n, ''))
+        if (day, rd, n) in have: twice.append((day, rd, n)); return
+        have.add((day, rd, n)); block.append((pdf, n, part, '. '.join(x for x in (fx, note) if x)))
+    twice = []
+    for l in open('lueneburg1800_draft.txt', encoding='utf-8'):
+        l = l.rstrip('\n')
+        if not l or l.startswith('# '): continue
+        if l[0] == '@': pdf = l[1:]
+        elif l.startswith('## '): flush(); printed, day = l[3:].split('|'); rd = lec = ''
+        elif re.match('[GELVN] ', l):
+            flush(); rd = {'G': 'Gospel', 'E': 'Epistle', 'L': 'Epistle'}.get(l[0], '')
+            lec = 'the lesson in the Epistle\'s place ("Lect."): ' + l[2:] if l[0] == 'L' else \
+                'for the morning lesson ("Vorm."): ' + l[2:] if l[0] == 'V' and day == 'Palm Sunday' else ''
+        elif l[0] == '~': secs.append('"' + l[2:].replace('GOtt', 'Gott').replace('JEsu', 'Jesu') + '"')
+        elif l[0] == '=':
+            for x in l[1:].split():
+                m = re.fullmatch(r'(\d+b?)(?:-(\d+)|(\+))?', x); assert m, (day, x)
+                add(m[1], 'number only', f'and the following to no. {m[2]}' if m[2] else 'and the following' if m[3] else '', x)
+        else:
+            m = re.fullmatch(r'(\d+)(\+?) (.*?)(?: \[bis (.*)\])?', l); assert m, (day, l)
+            add(m[1], 'with opening', f'and the following to no. {m[4]}' if m[4] else 'and the following' if m[2] else '',
+                m[1] + ' ' + ' '.join(m[3].split()[:2]))
+    flush(); print('named twice for one reading, written once:', twice)
+    W.save('Lueneburg_1800_Register.csv', out)
+
+ALL = {'norw': norw, 'reuss': reuss, 'goer': goerlitz, 'magd': magdeburg, 'luen': lueneburg}
 if __name__ == '__main__':
     for k in sys.argv[1:] or ALL: ALL[k]()
