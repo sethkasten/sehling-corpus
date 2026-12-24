@@ -1,0 +1,267 @@
+seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,Dom. I. Advent.,Advent 1,,,,,72,Ach wir armen Sünder!,O we poor sinners,,German,certain,O wir armen Sünder,,,,
+2,Dom. I. Advent.,Advent 1,,,,,72,Durch Adams Fall ist gantz verderbt,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+3,Dom. I. Advent.,Advent 1,,,,,72,Auff/ auff/ ihr Reichsgenossen,"Arise, arise, ye fellow citizens (of the kingdom)",,German,certain,,TLH 69,"Arise, Sons of the Kingdom",,
+4,II. Advent.,Advent 2,,,,,72,O GOtt/ verleih mir deine Gnad,"O God, grant me thy grace",,German,certain,"O Gott, verleih mir deine Gnad",,,,
+5,II. Advent.,Advent 2,,,,,72,Der grosse Tag des HErren,The great day of the Lord,,German,,,,,,
+6,II. Advent.,Advent 2,,,,,72,Wacht auff/ ihr Christen alle,"Wake up, all ye Christians",,German,certain,,,,"Wacht auf, ihr Christen alle",Named as Marburg hymnal (1750) names it so.
+7,III. Advent.,Advent 3,,,,,72,JEsus ist der schönste Nahm,Jesus is the fairest name,,German,certain,,,,Jesus ist der schönste Nam',Named as Elberfeld hymnal (1898) names it so.
+8,III. Advent.,Advent 3,,,,,73,Allein zu dir/ HErr JEsu Christ,"In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+9,III. Advent.,Advent 3,,,,,73,Der HErr sprach in sein'm höchsten Thron,The Lord spoke on his highest throne,,German,certain,,,,Der HErr sprach in seim höchsten thron,Named as Marburg hymnal (1750) names it so.
+10,IV. Advent.,Advent 4,,,,,73,Christ unser HErr zum Jordan kam,Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,
+11,IV. Advent.,Advent 4,,,,,73,HErr CHrist/ der ein'ge GOttes Sohn,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+12,IV. Advent.,Advent 4,,,,,73,O JEsu süß/ wer dein gedenckt,"O sweet Jesus, he who thinks of thee",,German,certain,,KELG 258,"O Jesus Sweet, to Think on Thee",,
+13,Auff Weynachten.,Christmas,,,,,73,Lobt GOtt ihr Christen all'zugleich,"Praise God, ye Christians, all together",,German,certain,"Lobt Gott, ihr Christen, allzugleich",,,,
+14,Auff Weynachten.,Christmas,,,,,73,Nun komm der Heyden Heyland,"Now come, Savior of the heathen",,German,certain,"Nun komm, der Heiden Heiland",,,,
+15,Auff Weynachten.,Christmas,,,,,73,Ein Kindelein so löbelich,A little child so praiseworthy,,German,certain,Ein Kindelein so löbelich,,,,
+16,Auff Weynachten.,Christmas,,,,,73,CHristum wir sollen loben schon,Christ we should indeed praise,,German,certain,Christum wir sollen loben schon,,,,
+17,Auff Weynachten.,Christmas,,,,,73,Wir sagen dir/ HErr JEsu CHrist,"We say to thee, Lord Jesus Christ",,German,,,,,,
+18,Auff Weynachten.,Christmas,,,,,73,Gelobet seystu/ JEsu CHrist,"Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+19,Auff Weynachten.,Christmas,,,,,73,Nun freut euch liebe Christen Gemein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+20,Auff Weynachten.,Christmas,,,,,73,Rühm du wehrte Christenheit!,"Rejoice, thou worthy Christendom",Resonet in laudibus,Latin,probable,,,,,"The German song that Högmarck (1736) names beside ""All then ganska Christenhet"", no. 129 of the Swedish hymnal of 1695, both drawn from the Latin."
+21,Auff Weynachten.,Christmas,,,,,73,Nun ist es Zeit zu singen hell,Now is the time to sing out clear,,German,certain,,,,"Nun ist es Zeit, zu singen hell","Named as Vopelius, Neu Leipziger Gesangbuch (1682) names it so."
+22,Am Neuen-Jahrs-Tage.,New Year (Circumcision),,,,,73,Lobt GOtt ihr Christen,"Praise God, ye Christians, all together",,German,certain,"Lobt Gott, ihr Christen, allzugleich",,,,
+23,Am Neuen-Jahrs-Tage.,New Year (Circumcision),,,,,73,Helfft mir GOtts Güte preisen,Help me praise God's goodness,,German,certain,Helft mir Gotts Güte preisen,,,,
+24,Am Neuen-Jahrs-Tage.,New Year (Circumcision),,,,,73,JEsus ist der schönste Nahm,Jesus is the fairest name,,German,certain,,,,Jesus ist der schönste Nam',Named as Elberfeld hymnal (1898) names it so.
+25,Von der Tauffe Christi.,Baptism of Christ (Octave of Epiphany),,,,,73,CHrist unser HErr zum Jordan kam,Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,"Between New Year and Epiphany, where the Swedish hymnal of 1695 has the Gospel of Christ's baptism on the Sunday after New Year."
+26,Von der Tauffe Christi.,Baptism of Christ (Octave of Epiphany),,,,,73,Wir sagen dir/ HErr JEsu Christ,"We say to thee, Lord Jesus Christ",,German,,,,,,"Between New Year and Epiphany, where the Swedish hymnal of 1695 has the Gospel of Christ's baptism on the Sunday after New Year."
+27,Von der Tauffe Christi.,Baptism of Christ (Octave of Epiphany),,,,,73,HErr CHrist/ der ein'ge GOttes Sohn,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,"Between New Year and Epiphany, where the Swedish hymnal of 1695 has the Gospel of Christ's baptism on the Sunday after New Year."
+28,Am Tage der H. 3. Könige.,Epiphany,,,,,74,Lobt GOtt ihr Christen allzugleich,"Praise God, ye Christians, all together",,German,certain,"Lobt Gott, ihr Christen, allzugleich",,,,
+29,Am Tage der H. 3. Könige.,Epiphany,,,,,74,Ein Kind gebohrn zu Betlehem,A child born in Bethlehem,,German,certain,Ein Kind geborn zu Bethlehem,,,,
+30,Am Tage der H. 3. Könige.,Epiphany,,,,,74,Wie schön leuchtet der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+31,I. post Epiphan.,Epiphany 1,,,,,74,HErr CHrist/ der ein'ge GOttes Sohn,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+32,I. post Epiphan.,Epiphany 1,,,,,74,Der HErr sprach in sein'm höchsten Thron,The Lord spoke on his highest throne,,German,certain,,,,Der HErr sprach in seim höchsten thron,Named as Marburg hymnal (1750) names it so.
+33,I. post Epiphan.,Epiphany 1,,,,,74,Gelobet seystu/ JEsu Christ,"Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+34,II. post Epiphan.,Epiphany 2,,,,,74,Wohl dem/ der in GOttesfurcht steht,Blessed is he who stands in the fear of God,,German,certain,"Wohl dem, der in Gottes Furcht steht",,,,
+35,II. post Epiphan.,Epiphany 2,,,,,74,Man spricht: wen GOtt erfreut,They say: whom God gladdens,,German,certain,,,,Man spricht: Wen Gott erfreut,Named as Swedish hymnal (1695) names it so.
+36,II. post Epiphan.,Epiphany 2,,,,,74,In dich hab ich gehoffet/ HErr,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,
+37,III. post Epiphan.,Epiphany 3,,,,,74,Kommt her zu mir/ spricht GOttes Sohn,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+38,III. post Epiphan.,Epiphany 3,,,,,74,JEsus ist der schönste Nahm,Jesus is the fairest name,,German,certain,,,,Jesus ist der schönste Nam',Named as Elberfeld hymnal (1898) names it so.
+39,III. post Epiphan.,Epiphany 3,,,,,74,Allein zu dir/ HErr JEsu Christ,"In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+40,IV. post Epiphan.,Epiphany 4,,,,,74,Wo GOtt der HErr nicht bey uns hält,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+41,IV. post Epiphan.,Epiphany 4,,,,,74,O GOtt/ verleih mir deine Gnad,"O God, grant me thy grace",,German,certain,"O Gott, verleih mir deine Gnad",,,,
+42,IV. post Epiphan.,Epiphany 4,,,,,74,O HErre GOtt/ dein Göttlich Wort,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+43,V. post Epiphan.,Epiphany 5,,,,,74,O HErre GOtt/ dein Göttlich Wort,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+44,V. post Epiphan.,Epiphany 5,,,,,74,Wohl auff/ ô Volck das GOtt erkohrn,"Up now, O people whom God has chosen",,German,,,,,,
+45,V. post Epiphan.,Epiphany 5,,,,,74,Erhalt uns/ HErr/ bey deinem Wort,"Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,
+46,VI. post Epiphan. besiehe Dom. XXVII. Trin.,Epiphany 6,,,,,75,Wolt ihr euch nun/ ô ihr frommen Christen,"Would ye now, O ye good Christians",,German,,,,,,"The list sends this Sunday to the 27th after Trinity, whose songs these are: ""Eben diese Lieder werden gesungen am VI. Epiphan. wenn dieser Sonntag einfält""."
+47,VI. post Epiphan. besiehe Dom. XXVII. Trin.,Epiphany 6,,,,,75,Wacht auff/ ihr Christen alle,"Wake up, all ye Christians",,German,certain,,,,"Wacht auf, ihr Christen alle","The list sends this Sunday to the 27th after Trinity, whose songs these are: ""Eben diese Lieder werden gesungen am VI. Epiphan. wenn dieser Sonntag einfält"". Named as Marburg hymnal (1750) names it so."
+48,VI. post Epiphan. besiehe Dom. XXVII. Trin.,Epiphany 6,,,,,75,HErr JEsu Christ/ wahr'r Mensch und GOtt,"Lord Jesus Christ, true man and God",,German,certain,"Herr Jesu Christ, wahr Mensch und Gott",,,,"The list sends this Sunday to the 27th after Trinity, whose songs these are: ""Eben diese Lieder werden gesungen am VI. Epiphan. wenn dieser Sonntag einfält""."
+49,Septuages.,Septuagesima,,,,,75,Kommt her zu mir/ spricht GOttes Sohn,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+50,Septuages.,Septuagesima,,,,,75,Befiehl du deine Wege,Commit thy ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+51,Septuages.,Septuagesima,,,,,75,Zu dir von Hertzens-Grunde,To thee from the bottom of my heart,,German,certain,,,,Zu dir von Hertzen-Grunde,"The list adds ""(Buß-Lied.)"", a song of repentance. Named as Striegau hymnal (1749) names it so."
+52,Sexagesimæ.,Sexagesima,,,,,75,Es ist das Heyl uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+53,Sexagesimæ.,Sexagesima,,,,,75,Ach GOtt vom Himmel sieh darein,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+54,Sexagesimæ.,Sexagesima,,,,,75,O JEsu süß/ wer dein gedenckt,"O sweet Jesus, he who thinks of thee",,German,certain,,KELG 258,"O Jesus Sweet, to Think on Thee",,
+55,Esto mihi.,Quinquagesima (Estomihi),,,,,75,Ach wir armen Sünder,O we poor sinners,,German,certain,O wir armen Sünder,,,,
+56,Esto mihi.,Quinquagesima (Estomihi),,,,,75,Aus tieffer Noht schrey ich zu dir,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+57,Esto mihi.,Quinquagesima (Estomihi),,,,,75,Durch Adams Fall ist gantz verderbt,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+58,Invocavit.,Lent 1 (Invocavit),,,,,75,Ein feste Burg ist unser GOtt,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+59,Invocavit.,Lent 1 (Invocavit),,,,,75,Wer in dem Schutz des Höchsten ist,He who is in the shelter of the Most High,,German,certain,,,,Wer in dem schutz des höchsten ist,Named as Dresden court chapel (c. 1650-80) names it so.
+60,Invocavit.,Lent 1 (Invocavit),,,,,75,In dich hab ich gehoffet HErr,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,
+61,Reminiscere.,Lent 2 (Reminiscere),,,,,75,Ich ruff zu dir/ HErr JEsu CHrist,"I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+62,Reminiscere.,Lent 2 (Reminiscere),,,,,75,Was mein GOtt will/ das gescheh,"What my God wills, may that be done always",,German,certain,"Was mein Gott will, das gscheh allzeit",,,,
+63,Reminiscere.,Lent 2 (Reminiscere),,,,,75,O Vater der Barmhertzigkeit,O Father of mercy,,German,probable,,WELS12 363,"O Father Merciful, Most High",,"The prayer days' songs give the same opening a word further, ""ich falle""."
+64,Oculi.,Lent 3 (Oculi),,,,,75,Wer in dem Schutz des Höchsten ist,He who is in the shelter of the Most High,,German,certain,,,,Wer in dem schutz des höchsten ist,Named as Dresden court chapel (c. 1650-80) names it so.
+65,Oculi.,Lent 3 (Oculi),,,,,75,In dich hab ich gehoffet HErr,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,
+66,Oculi.,Lent 3 (Oculi),,,,,75,Ein feste Burg ist unser GOtt,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+67,Lætare.,Lent 4 (Laetare),,,,,76,O Mensch/ wollest bedencken,"O man, wouldst thou consider",,German,certain,,,,O Mensch wollest bedencken,Named as Reval hymnal (1673) names it so.
+68,Lætare.,Lent 4 (Laetare),,,,,76,Warumb betrübstu dich/ mein Hertz,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
+69,Lætare.,Lent 4 (Laetare),,,,,76,GOtt ist mein Hirt/ ich darff nicht Mangel leiden,"God is my shepherd, I need suffer no want",,German,certain,,,,"GOtt ist mein hirt, ich darf nicht mangel leiden",Named as Braunschweig hymnal (1754) names it so.
+70,Judica.,Lent 5 (Judica),,,,,76,Ach GOtt vom Himmel sieh darein,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+71,Judica.,Lent 5 (Judica),,,,,76,Ach GOtt mein ein'ger Trost und Heyl,"Ah God, my only comfort and salvation",,German,,,,,,
+72,Judica.,Lent 5 (Judica),,,,,76,Von GOtt will ich nicht lassen,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,"Printed ""nicht nicht""."
+73,Palmarum.,Palm Sunday,,,,,76,JEsus ist der schönste Nahm,Jesus is the fairest name,,German,certain,,,,Jesus ist der schönste Nam',Named as Elberfeld hymnal (1898) names it so.
+74,Palmarum.,Palm Sunday,,,,,76,JEsus Christus unser Heyland/ der von uns den Zorn,"Jesus Christ, our Savior",,German,certain,"Jesus Christus, unser Heiland",,,,
+75,Palmarum.,Palm Sunday,,,,,76,HErr JEsu Christ! du höchstes Gut,"Lord Jesus Christ, thou highest good",,German,certain,"Herr Jesu Christ, du höchstes Gut",,,,
+76,In der Marter-Woche.,Holy Week,,,,,76,O Mensch! bewein dein Sünde groß,"O man, bewail thy great sin",,German,certain,"O Mensch, bewein dein Sünde groß",,,,
+77,In der Marter-Woche.,Holy Week,,,,,76,Merck auff/ ô Mensch/ was ich dir sag,"Mark, O man, what I tell thee",,German,,,,,,
+78,In der Marter-Woche.,Holy Week,,,,,76,HErr GOtt/ wie steck ich doch in Noht,"Lord God, how deep in need I am",,German,,,,,,
+79,In der Marter-Woche.,Holy Week,,,,,76,Hilff GOtt/ daß mirs gelinge,"Help, God, that I may succeed",,German,certain,"Hilf Gott, dass mir gelinge",,,,
+80,In der Marter-Woche.,Holy Week,,,,,76,Da JEsus an dem Creutze stund,When Jesus on the cross stood,,German,certain,Da Jesus an dem Kreuze stund,,,,
+81,In der Marter-Woche.,Holy Week,,,,,76,O Lamm GOttes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+82,Auff Ostern.,Easter,,,,,76,CHristus ist erstanden von des Todes-Banden,Christ is risen from the bonds of death,,German,certain,,KELG 100,Christ the Lord Is Risen Again,,
+83,Auff Ostern.,Easter,,,,,76,Zu dieser Osterlichen Zeit,At this Easter time,,German,,,,,,
+84,Auff Ostern.,Easter,,,,,76,CHrist lag in Todes-Banden,Christ lay in death's bonds,,German,certain,Christ lag in Todesbanden,,,,
+85,Auff Ostern.,Easter,,,,,76,Nun freut euch lieben Christen Gemein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+86,Auff Ostern.,Easter,,,,,76,Frölich wollen wir Halleluja singen,Joyfully will we sing Hallelujah,,German,certain,Fröhlich wolln wir Halleluja singen,,,,
+87,Auff Ostern.,Easter,,,,,76,Erstanden ist der Heilige Christ,The holy Christ is risen,,German,certain,Erstanden ist der heilige Christ,,,,
+88,Auff Ostern.,Easter,,,,,76,JEsus CHristus unser Heyland,"Jesus Christ, our Savior",,German,certain,"Jesus Christus, unser Heiland",,,,
+89,Qvasimod.,Easter 1 (Quasimodogeniti),,,,,77,CHristus ist erstanden von des Todes-Banden,Christ is risen from the bonds of death,,German,certain,,KELG 100,Christ the Lord Is Risen Again,,
+90,Qvasimod.,Easter 1 (Quasimodogeniti),,,,,77,HErr CHrist/ der ein'ge GOttes Sohn,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+91,Qvasimod.,Easter 1 (Quasimodogeniti),,,,,77,Frölich wollen wir Halleluja singen,Joyfully will we sing Hallelujah,,German,certain,Fröhlich wolln wir Halleluja singen,,,,
+92,Misericord. Domini.,Easter 2 (Misericordias Domini),,,,,77,O HErr/ dich thun wir ruffen an,"O Lord, on thee we call",,German,,,,,,
+93,Misericord. Domini.,Easter 2 (Misericordias Domini),,,,,77,Nun freut euch lieben Christen g'mein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+94,Misericord. Domini.,Easter 2 (Misericordias Domini),,,,,77,Von GOtt will ich nicht lassen,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
+95,Jubilate.,Easter 3 (Jubilate),,,,,77,Ich ruff zu dir/ HErr JEsu Christ,"I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+96,Jubilate.,Easter 3 (Jubilate),,,,,77,O GOtt/ verleih mir deine Gnad,"O God, grant me thy grace",,German,certain,"O Gott, verleih mir deine Gnad",,,,
+97,Jubilate.,Easter 3 (Jubilate),,,,,77,Was mein GOtt will/ das gescheh,"What my God wills, may that be done always",,German,certain,"Was mein Gott will, das gscheh allzeit",,,,
+98,Cantate.,Easter 4 (Cantate),,,,,77,Es ist das Heyl uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+99,Cantate.,Easter 4 (Cantate),,,,,77,Allein zu dir/ HErr JEsu Christ,"In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+100,Cantate.,Easter 4 (Cantate),,,,,77,Ein feste Burg ist unser GOtt,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+101,Rogate.,Easter 5 (Rogate),,,,,77,Vater unser im Himmelreich,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+102,Rogate.,Easter 5 (Rogate),,,,,77,Vater unser im Himmels-Thron,Our Father on heaven's throne,,German,,,,,,
+103,Rogate.,Easter 5 (Rogate),,,,,77,Ich ruff zu dir/ HErr JEsu Christ,"I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+104,Rogate.,Easter 5 (Rogate),,,,,77,Die Litaney,The German Litany,,German,certain,Die deutsche Litanei,,,,
+105,Himmelfahrt CHristi.,Ascension,,,,,77,Nun freut euch lieben Christen g'mein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+106,Himmelfahrt CHristi.,Ascension,,,,,77,CHrist fuhr gen Himmel,Christ went up to heaven,,German,certain,Christ fuhr gen Himmel,,,,
+107,Himmelfahrt CHristi.,Ascension,,,,,77,Wir dancken dir/ HErr JEsu Christ/ daß du gen,"We thank thee, Lord Jesus Christ, that thou to (heaven art gone)",,German,certain,"Wir danken dir, Herr Jesu Christ",,,,
+108,Exaudi.,Sunday after Ascension (Exaudi),,,,,78,Ein feste Burg ist unser GOtt,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+109,Exaudi.,Sunday after Ascension (Exaudi),,,,,78,In dich hab ich gehoffet/ HErr,"In thee have I hoped, Lord",,German,certain,"In dich hab ich gehoffet, Herr",,,,
+110,Exaudi.,Sunday after Ascension (Exaudi),,,,,78,O Vater der Barmhertzigkeit,O Father of mercy,,German,probable,,WELS12 363,"O Father Merciful, Most High",,"The prayer days' songs give the same opening a word further, ""ich falle""."
+111,Auff Pfingsten.,Pentecost,,,,,78,O du allersüste Freude,O thou sweetest joy,,German,certain,,ELH 20,"Holy Ghost, Dispel Our Sadness",,
+112,Auff Pfingsten.,Pentecost,,,,,78,Komm GOtt Schöpffer Heil. Geist,"Come, God Creator, Holy Spirit",,German,certain,"Komm, Gott Schöpfer, Heiliger Geist",,,,
+113,Auff Pfingsten.,Pentecost,,,,,78,Komm Heil. Geist/ HErre GOtt,"Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+114,Auff Pfingsten.,Pentecost,,,,,78,Nun bitten wir den Heil. Geist,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+115,Auff Pfingsten.,Pentecost,,,,,78,Jesaia dem Propheten,To Isaiah the prophet it happened,,German,certain,"Jesaja, dem Propheten, das geschah",,,,
+116,Auff Pfingsten.,Pentecost,,,,,78,Komm Heil. Geist/ erfüll die Hertzen,"Come, Holy Spirit, fill the hearts of thy faithful",,German,certain,"Komm, Heiliger Geist, erfüll die Herzen deiner Gläubigen",,,,
+117,Auff Pfingsten.,Pentecost,,,,,78,Es ist das Heyl uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+118,Auff Pfingsten.,Pentecost,,,,,78,Nun freut euch lieben Christen g'mein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+119,Auff Pfingsten.,Pentecost,,,,,78,Brunnqvell aller Güter,Fountain of all good things,,German,certain,,,,Brunnquell aller Güter,"Named as Crüger, Erneuertes Gesangbüchlein (1662) names it so."
+120,Auff Pfingsten.,Pentecost,,,,,78,Als JEsus CHristus GOttes Sohn,"When Jesus Christ, the Son of God",,German,certain,"Als Jesus Christus, Gottes Sohn",,,,
+121,Trinit.,Trinity Sunday,,,,,78,GOtt Vater aller Gütigkeit,"God, Father of all kindness",,German,,,,,,"Högmarck (1736) sets a German song of this opening beside no. 188 of the Swedish hymnal of 1695, ""O Fader wår, barmhertig och godh"", but calls them much unlike in sense."
+122,Trinit.,Trinity Sunday,,,,,78,GOtt der Vater wohn uns bey,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+123,Trinit.,Trinity Sunday,,,,,78,Sey Lob/ Ehr/ Preiß und Herrlichkeit,"Be praise, honour, glory and majesty",,German,certain,,,,Sey Lob/Ehr/Preiß und Herrligkeit,Named as Reval hymnal (1673) names it so.
+124,I. post Trinit.,Trinity 1,,,,,78,O Ewigkeit! du Donner-Wort,"O eternity, thou word of thunder",,German,certain,,ELHal 461,"Eternity, Thou Thunderous Word",,
+125,I. post Trinit.,Trinity 1,,,,,78,Der grosse Tag des HErren,The great day of the Lord,,German,,,,,,
+126,I. post Trinit.,Trinity 1,,,,,78,HErr JEsu Christ/ wahr Mensch und GOtt,"Lord Jesus Christ, true man and God",,German,certain,"Herr Jesu Christ, wahr Mensch und Gott",,,,
+127,II. post Trinit.,Trinity 2,,,,,78,Es spricht der Unweisen Mund wohl,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+128,II. post Trinit.,Trinity 2,,,,,78,Was kan uns kommen an für Noth,What distress can come upon us,,German,certain,Was kann uns kommen an für Not,,,,
+129,II. post Trinit.,Trinity 2,,,,,78,HErr JEsu Christ! du höchstes Gut,"Lord Jesus Christ, thou highest good",,German,certain,"Herr Jesu Christ, du höchstes Gut",,,,
+130,III. post Trinit.,Trinity 3,,,,,79,Weg Traurigkeit/ weich Ungedult,"Away, sadness; yield, impatience",,German,,,,,,
+131,III. post Trinit.,Trinity 3,,,,,79,Nun lob' mein Seel den HErren,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+132,III. post Trinit.,Trinity 3,,,,,79,O HErre GOtt/ begnade mich!,"O Lord God, show me grace",,German,certain,"O Herre Gott, begnade mich",,,,
+133,IV. post Trinit.,Trinity 4,,,,,79,Mensch/ wiltu leben seliglich,"Man, wouldst thou live blessedly",,German,certain,"Mensch, willst du leben seliglich",,,,
+134,IV. post Trinit.,Trinity 4,,,,,79,Kommt/ last euch den HErren lehren,"Come, let the Lord teach you",,German,certain,,KELG 277,Come and Hear Our Blessed Savior,,
+135,IV. post Trinit.,Trinity 4,,,,,79,O HErr/ wer wird sein' Wohnung han,"O Lord, who shall have his dwelling",,German,certain,"O Herr, wer wird sein Wohnung han",,,,
+136,V. post Trinit.,Trinity 5,,,,,79,Was kan uns kommen an für Noth,What distress can come upon us,,German,certain,Was kann uns kommen an für Not,,,,
+137,V. post Trinit.,Trinity 5,,,,,79,Warum betrübst du dich/ mein Hertz,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
+138,V. post Trinit.,Trinity 5,,,,,79,Es woll' uns GOtt genädig seyn,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+139,VI. post Trin.,Trinity 6,,,,,79,Es ist das Heyl uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+140,VI. post Trin.,Trinity 6,,,,,79,Nun freut euch lieben Christen g'mein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+141,VI. post Trin.,Trinity 6,,,,,79,Ach GOtt/ wem soll ichs klagen,"Ah God, to whom shall I lament it",,German,probable,,,,O Gudh hwem skal jagh klaga then sorg och eländ jagh drager,"The German of King Erik XIV's Swedish song, no. 249 of the Swedish hymnal of 1695, by Franciscus Rhodus (Högmarck, 1736). Named as Swedish hymnal (1695) names it so."
+142,VII. post Trin. Christi Verklärung.,Transfiguration,,,,,79,HErr CHrist/ der ein'ge GOttes Sohn,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,Kept on the seventh Sunday after Trinity.
+143,VII. post Trin. Christi Verklärung.,Transfiguration,,,,,79,Der HErr sprach in sein'm höchsten Thron,The Lord spoke on his highest throne,,German,certain,,,,Der HErr sprach in seim höchsten thron,Kept on the seventh Sunday after Trinity. Named as Marburg hymnal (1750) names it so.
+144,VII. post Trin. Christi Verklärung.,Transfiguration,,,,,79,Wie lieblich sind dort oben,"How lovely are, there above",,German,certain,,,,Wie lieblich sind,Kept on the seventh Sunday after Trinity. Named as Lüneburg hymnal (1694) names it so.
+145,VII. post Trin. Christi Verklärung.,Transfiguration,,,,,79,Nun lob mein' Seel den HErren,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,Kept on the seventh Sunday after Trinity.
+146,VIII. post Trinit.,Trinity 8,,,,,79,Ach GOtt/ vom Himmel sieh darein,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+147,VIII. post Trinit.,Trinity 8,,,,,79,O HErr/ dich thun wir ruffen an,"O Lord, on thee we call",,German,,,,,,
+148,VIII. post Trinit.,Trinity 8,,,,,79,O HErre GOtt/ dein Göttlich Wort,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+149,IX. post Trinit.,Trinity 9,,,,,79,O HErr/ wer wird sein' Wohnung han,"O Lord, who shall have his dwelling",,German,certain,"O Herr, wer wird sein Wohnung han",,,,
+150,IX. post Trinit.,Trinity 9,,,,,80,Thu Rechnung/ Rechnung will GOtt ernstlich,Give account; an account will God in earnest (have),,German,certain,,,,"Thu Rechnung, Rechnung",Named as Frankfurt am Main hymnal (1748) names it so.
+151,IX. post Trinit.,Trinity 9,,,,,80,Allein zu dir/ HErr JEsu Christ,"In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+152,X. post Trinit.,Trinity 10,,,,,80,Last uns zugleich jetzt Lob dem HErren geben,Let us now together give praise to the Lord,,German,,,,,,
+153,X. post Trinit.,Trinity 10,,,,,80,An Wasser-Flüssen Babylon,By the waters of Babylon,,German,certain,An Wasserflüssen Babylon,,,,
+154,X. post Trinit.,Trinity 10,,,,,80,O HErre GOtt/ dein Göttlich Wort,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+155,XI. post Trinit.,Trinity 11,,,,,80,Es ist das Heyl uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+156,XI. post Trinit.,Trinity 11,,,,,80,Mensch/ wiltu leben seliglich,"Man, wouldst thou live blessedly",,German,certain,"Mensch, willst du leben seliglich",,,,
+157,XI. post Trinit.,Trinity 11,,,,,80,O Vater der Barmhertzigkeit,O Father of mercy,,German,probable,,WELS12 363,"O Father Merciful, Most High",,"The prayer days' songs give the same opening a word further, ""ich falle""."
+158,XII. post Trinit.,Trinity 12,,,,,80,O GOtt/ verleih' mir deine Gnad,"O God, grant me thy grace",,German,certain,"O Gott, verleih mir deine Gnad",,,,
+159,XII. post Trinit.,Trinity 12,,,,,80,JEsus ist der schönste Nahm,Jesus is the fairest name,,German,certain,,,,Jesus ist der schönste Nam',Named as Elberfeld hymnal (1898) names it so.
+160,XII. post Trinit.,Trinity 12,,,,,80,Nun lob' mein Seel den HErren,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+161,XIII. post Trinit.,Trinity 13,,,,,80,Von allen Menschen abgewandt,Turned away from all men,,German,certain,Von allen Menschen abgewandt,,,,
+162,XIII. post Trinit.,Trinity 13,,,,,80,Ach! wir armen Sünder,O we poor sinners,,German,certain,O wir armen Sünder,,,,
+163,XIII. post Trinit.,Trinity 13,,,,,80,Es spricht der unweisen Mund,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+164,XIV. post Trinit.,Trinity 14,,,,,80,Durch Adams Fall ist gantz verderbt,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+165,XIV. post Trinit.,Trinity 14,,,,,80,Von GOtt will ich nicht lassen,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
+166,XIV. post Trinit.,Trinity 14,,,,,80,Zu dir von Hertzens-Grunde,To thee from the bottom of my heart,,German,certain,,,,Zu dir von Hertzen-Grunde,"The list adds ""(Buß-Lied.)"", a song of repentance. Named as Striegau hymnal (1749) names it so."
+167,XV. post Trinit.,Trinity 15,,,,,80,O Mensch/ wollest bedencken,"O man, wouldst thou consider",,German,certain,,,,O Mensch wollest bedencken,Named as Reval hymnal (1673) names it so.
+168,XV. post Trinit.,Trinity 15,,,,,80,Warum betrübstu dich/ mein Hertz,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
+169,XV. post Trinit.,Trinity 15,,,,,80,Befiehl du deine Wege,Commit thy ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+170,XVI. post Trinit.,Trinity 16,,,,,81,Ach! wir armen Sünder,O we poor sinners,,German,certain,O wir armen Sünder,,,,
+171,XVI. post Trinit.,Trinity 16,,,,,81,Der grosse Tag des HErren,The great day of the Lord,,German,,,,,,
+172,XVI. post Trinit.,Trinity 16,,,,,81,Was mein GOtt will/ das gescheh,"What my God wills, may that be done always",,German,certain,"Was mein Gott will, das gscheh allzeit",,,,
+173,XVII. post Trinit.,Trinity 17,,,,,81,Dis sind die heil'gen zehn Geboth,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
+174,XVII. post Trinit.,Trinity 17,,,,,81,Hilff GOtt/ wie geh't es immer zu,"Help God, how does this ever go on",,German,certain,"Hilf Gott, wie geht das immer zu",,,,
+175,XVII. post Trinit.,Trinity 17,,,,,81,Wo GOtt der HErr nicht bey uns hält,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+176,XVIII. post Trinit.,Trinity 18,,,,,81,Der HErr sprach in sein'm höchsten Thron,The Lord spoke on his highest throne,,German,certain,,,,Der HErr sprach in seim höchsten thron,Named as Marburg hymnal (1750) names it so.
+177,XVIII. post Trinit.,Trinity 18,,,,,81,Mensch/ wiltu leben seliglich,"Man, wouldst thou live blessedly",,German,certain,"Mensch, willst du leben seliglich",,,,
+178,XVIII. post Trinit.,Trinity 18,,,,,81,Wohl dem Menschen/ der nicht wandelt,Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
+179,XIX. post Trinit.,Trinity 19,,,,,81,Nun lob' mein Seel den HErren,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+180,XIX. post Trinit.,Trinity 19,,,,,81,Allein zu dir/ HErr JEsu Christ,"In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+181,XIX. post Trinit.,Trinity 19,,,,,81,Ach GOtt/ wem soll ichs klagen,"Ah God, to whom shall I lament it",,German,probable,,,,O Gudh hwem skal jagh klaga then sorg och eländ jagh drager,"The German of King Erik XIV's Swedish song, no. 249 of the Swedish hymnal of 1695, by Franciscus Rhodus (Högmarck, 1736). Named as Swedish hymnal (1695) names it so."
+182,XX. post Trinit.,Trinity 20,,,,,81,Es spricht der unweisen Mund wohl,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+183,XX. post Trinit.,Trinity 20,,,,,81,Ach GOtt/ vom Himmel sieh darein,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+184,XX. post Trinit.,Trinity 20,,,,,81,HErr JEsu Christ du höchstes Gut,"Lord Jesus Christ, thou highest good",,German,certain,"Herr Jesu Christ, du höchstes Gut",,,,
+185,XXI. post Trinit.,Trinity 21,,,,,81,Heb hoch des HErren Herrligkeit,Lift high the Lord's glory,,German,,,,,,
+186,XXI. post Trinit.,Trinity 21,,,,,81,JEsus ist der schönste Nahm,Jesus is the fairest name,,German,certain,,,,Jesus ist der schönste Nam',Named as Elberfeld hymnal (1898) names it so.
+187,XXI. post Trinit.,Trinity 21,,,,,81,Wenn wir in höchsten Nöhten seyn,When we are in the greatest distress,,German,certain,Wenn wir in höchsten Nöten sein,,,,
+188,XXII. post Trinit.,Trinity 22,,,,,81,GOtt/ der du aus lauter Gnaden,"God, who out of sheer grace",,German,,,,,,
+189,XXII. post Trinit.,Trinity 22,,,,,82,O HErre GOtt/ begnade mich,"O Lord God, show me grace",,German,certain,"O Herre Gott, begnade mich",,,,
+190,XXII. post Trinit.,Trinity 22,,,,,82,Aus tieffer Noth schrey ich zu dir,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+191,XXIII. post Trinit.,Trinity 23,,,,,82,Der HErr/ ô König/ steh dir bey,"The Lord stand by thee, O king",,German,,,,,,
+192,XXIII. post Trinit.,Trinity 23,,,,,82,Verleih uns Frieden gnädiglich,Grant us peace graciously,,German,certain,Verleih uns Frieden gnädiglich,,,,
+193,XXIII. post Trinit.,Trinity 23,,,,,82,GOtt unser Heyl/ beschirme du,"God our salvation, do thou shield",,German,,,,,,
+194,XXIV. post Trinit.,Trinity 24,,,,,82,Ich ruff zu dir/ HErr JEsu Christ,"I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+195,XXIV. post Trinit.,Trinity 24,,,,,82,HErr/ nicht schicke deine Rache,"Lord, do not send thy vengeance",,German,certain,,,,"HErr, nicht schicke deine rache",Named as Marburg hymnal (1750) names it so.
+196,XXIV. post Trinit.,Trinity 24,,,,,82,HErr/ straff mich nicht in deinem Zorn,"Lord, punish me not in thy wrath",,German,probable,,,,"Herr, straf mich nicht in deinem Zorn","More than one song on Psalm 6 opens so; on the 24th Sunday after Trinity it stands where the Swedish hymnal of 1695 has its no. 27, from the German of this opening. Named as Swedish hymnal (1695) names it so."
+197,XXV. post Trinit.,Trinity 25,,,,,82,O HErr/ dich thun wir ruffen an,"O Lord, on thee we call",,German,,,,,,
+198,XXV. post Trinit.,Trinity 25,,,,,82,O GOtt/ verleih' mir deine Gnad,"O God, grant me thy grace",,German,certain,"O Gott, verleih mir deine Gnad",,,,
+199,XXV. post Trinit.,Trinity 25,,,,,82,Ach GOtt/ thu dich erbarmen,"Ah God, have mercy",,German,certain,"Ach Gott, thu dich erbarmen",,,,
+200,XXVI. post Trinit.,Trinity 26,,,,,82,Wacht auff/ ihr Christen alle,"Wake up, all ye Christians",,German,certain,,,,"Wacht auf, ihr Christen alle",Named as Marburg hymnal (1750) names it so.
+201,XXVI. post Trinit.,Trinity 26,,,,,82,Wach auff! wach auff! du sich're Welt,"Wake up, wake up, thou heedless world",,German,certain,,,,"Wach auff, wach auff du",Named as Freylinghausen hymnal (1705) names it so.
+202,XXVI. post Trinit.,Trinity 26,,,,,82,Der grosse Tag des HErren,The great day of the Lord,,German,,,,,,
+203,XXVII. post Trinit.,Trinity 27,,,,,82,Wolt ihr euch nun/ ô ihr frommen Christen,"Would ye now, O ye good Christians",,German,,,,,,
+204,XXVII. post Trinit.,Trinity 27,,,,,82,Wacht auff/ ihr Christen alle,"Wake up, all ye Christians",,German,certain,,,,"Wacht auf, ihr Christen alle",Named as Marburg hymnal (1750) names it so.
+205,XXVII. post Trinit.,Trinity 27,,,,,82,HErr JEsu Christ/ wahr'r Mensch und GOtt,"Lord Jesus Christ, true man and God",,German,certain,"Herr Jesu Christ, wahr Mensch und Gott",,,,
+206,Auff alle Apostel- und der Heiligen Tage.,Common of Apostles,,,,,82,O HErre GOtt/ dein Göttlich Wort,"O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
+207,S. Andreæ.,St Andrew (30 Nov),,,,,83,Kommt her zu mir/ spricht GOttes Sohn,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+208,S. Andreæ.,St Andrew (30 Nov),,,,,83,Vater unser im Himmelreich,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+209,S. Thom.,St Thomas (21 Dec),,,,,83,Ich ruff zu dir/ HErr JEsu Christ,"I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
+210,S. Thom.,St Thomas (21 Dec),,,,,83,Allein zu dir/ HErr JEsu Christ,"In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+211,Convers. Pauli.,Conversion of St Paul (25 Jan),,,,,83,Wo GOtt der HErr nicht bey uns hält,If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+212,Convers. Pauli.,Conversion of St Paul (25 Jan),,,,,83,Bekehre du mich/ HErr,"Convert thou me, Lord",,German,,,,,,
+213,Purif.,Purification of Mary (2 Feb),,,,,83,Lobt GOtt/ ihr Christen/ allzugleich,"Praise God, ye Christians, all together",,German,certain,"Lobt Gott, ihr Christen, allzugleich",,,,
+214,Purif.,Purification of Mary (2 Feb),,,,,83,Wir sagen dir/ HErr JEsu Christ,"We say to thee, Lord Jesus Christ",,German,,,,,,
+215,Purif.,Purification of Mary (2 Feb),,,,,83,Wie schön leuchtet der Morgen-Stern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+216,S. Matthiæ.,St Matthias (24 Feb),,,,,83,Kommt her zu mir/ spricht GOttes Sohn,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+217,S. Matthiæ.,St Matthias (24 Feb),,,,,83,HErr Christ/ der ein'ge GOttes Sohn,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+218,Annunc.,Annunciation (25 March),,,,,83,Wir sagen dir/ HErr JEsu Christ,"We say to thee, Lord Jesus Christ",,German,,,,,,
+219,Annunc.,Annunciation (25 March),,,,,83,Nun freut euch lieben Christen g'mein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+220,Annunc.,Annunciation (25 March),,,,,83,Nun komm der Heyden Heyland,"Now come, Savior of the heathen",,German,certain,"Nun komm, der Heiden Heiland",,,,
+221,Phil. Jac.,SS Philip and James (1 May),,,,,83,Durch Adams Fall ist gantz verderbt,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+222,Phil. Jac.,SS Philip and James (1 May),,,,,83,Allein zu dir/ HErr JEsu Christ,"In thee alone, Lord Jesus Christ",,German,certain,"Allein zu dir, Herr Jesu Christ",,,,
+223,Joh. Bapt.,St John the Baptist (24 June),,,,,83,Nun freut euch lieben Christen g'mein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+224,Joh. Bapt.,St John the Baptist (24 June),,,,,83,Heb hoch des HErren Herrligkeit,Lift high the Lord's glory,,German,,,,,,
+225,Joh. Bapt.,St John the Baptist (24 June),,,,,83,Hertzlich thut mich erfreuen,It heartily gladdens me,,German,certain,,,,Hertzlich thut mich erfreuen,Named as Schweinfurt hymnal (1717) names it so.
+226,Pet. Paul.,St Peter and St Paul (29 June),,,,,84,Brunnqvell aller Güter,Fountain of all good things,,German,certain,,,,Brunnquell aller Güter,"Named as Crüger, Erneuertes Gesangbüchlein (1662) names it so."
+227,Pet. Paul.,St Peter and St Paul (29 June),,,,,84,HErr Christ/ der ein'ge GOttes Sohn,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+228,Visitat.,Visitation of Mary (2 July),,,,,84,Wir sagen dir/ HErr JEsu Christ,"We say to thee, Lord Jesus Christ",,German,,,,,,
+229,Visitat.,Visitation of Mary (2 July),,,,,84,Meine Seele erhebet den HErren,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,
+230,Visitat.,Visitation of Mary (2 July),,,,,84,Es woll' uns GOtt genädig seyn,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+231,S. Jacob.,St James (25 July),,,,,84,Ach GOtt/ vom Himmel sieh darein,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+232,S. Jacob.,St James (25 July),,,,,84,O HErre GOtt/ begnade mich!,"O Lord God, show me grace",,German,certain,"O Herre Gott, begnade mich",,,,
+233,S. Barthol.,St Bartholomew (24 Aug),,,,,84,O JEsu süß/ wer dein gedenckt,"O sweet Jesus, he who thinks of thee",,German,certain,,KELG 258,"O Jesus Sweet, to Think on Thee",,
+234,S. Barthol.,St Bartholomew (24 Aug),,,,,84,Von allen Menschen abgewandt,Turned away from all men,,German,certain,Von allen Menschen abgewandt,,,,
+235,S. Matthæi.,St Matthew (21 Sept),,,,,84,O HErre GOtt/ begnade mich!,"O Lord God, show me grace",,German,certain,"O Herre Gott, begnade mich",,,,
+236,S. Matthæi.,St Matthew (21 Sept),,,,,84,Kommt her zu mir/ spricht GOttes Sohn,"Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+237,S. Michaëlis.,St Michael (29 Sept),,,,,84,Nun lob' mein Seel den HErren,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+238,S. Michaëlis.,St Michael (29 Sept),,,,,84,Wer in dem Schutz des Höchsten,He who (is) in the shelter of the Most High,,German,certain,,,,Wer in dem schutz des höchsten ist,Named as Dresden court chapel (c. 1650-80) names it so.
+239,S. Michaëlis.,St Michael (29 Sept),,,,,84,Heb hoch des HErren Herrligkeit,Lift high the Lord's glory,,German,,,,,,
+240,S. Judæ.,SS Simon and Jude (28 Oct),,,,,84,O GOtt/ verleih mir deine Gnad,"O God, grant me thy grace",,German,certain,"O Gott, verleih mir deine Gnad",,,,
+241,S. Judæ.,SS Simon and Jude (28 Oct),,,,,84,Wohlauff/ ô Volck/ das GOtt erkohren,"Up now, O people whom God has chosen",,German,,,,,,
+242,Omn. Sanctor.,All Saints (1 Nov),,,,,84,Befiehl du deine Wege,Commit thy ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+243,Omn. Sanctor.,All Saints (1 Nov),,,,,84,O HErr! wer wird sein Wohnung han,"O Lord, who shall have his dwelling",,German,certain,"O Herr, wer wird sein Wohnung han",,,,
+244,Omn. Sanctor.,All Saints (1 Nov),,,,,84,Meine Seele erhebet den HErren,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,
+245,An Beth-Tagen.,Rogation days,,,,,85,GOTT Vater aller Gütigkeit,"God, Father of all kindness",,German,,,,,,"Högmarck (1736) sets a German song of this opening beside no. 188 of the Swedish hymnal of 1695, ""O Fader wår, barmhertig och godh"", but calls them much unlike in sense."
+246,An Beth-Tagen.,Rogation days,,,,,85,O HErr GOtt/ der du deiner Schaar,"O Lord God, who (hast promised) thy flock",,German,,,,,,
+247,An Beth-Tagen.,Rogation days,,,,,85,O Vater aller Frommen,O Father of all the godly,,German,certain,,,,O Vater aller Frommen,Named as Meiningen hymnal (1683) names it so.
+248,An Beth-Tagen.,Rogation days,,,,,85,Der HErr/ ô König! steh dir bey,"The Lord stand by thee, O king",,German,,,,,,
+249,An Beth-Tagen.,Rogation days,,,,,85,Vater unser im Himmelreich,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+250,An Beth-Tagen.,Rogation days,,,,,85,Vater unser im Himmels-Thron,Our Father on heaven's throne,,German,,,,,,
+251,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,GOTT unser Heyl/ beschirme du,"God our salvation, do thou shield",,German,,,,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+252,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Der HErr/ ô König! steh dir bey,"The Lord stand by thee, O king",,German,,,,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+253,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,HErr/ der du vormahls hast dein Land,"Lord, who formerly hast (looked upon) thy land",,German,certain,,WELS12 543,"Lord, Thou Didst Look upon Thy Land",,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+254,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Ach HErr/ mit deiner Hülff erschein,"Ah Lord, appear with thy help",,German,,,,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+255,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Wend ab deinem Zorn/ lieber GOtt,"Turn away thy wrath, dear God",,German,certain,,TL 200,"Turn Back Thy Wrath, Dear God",,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+256,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,HErr/ straff mich nicht in deinem Zorn,"Lord, punish me not in thy wrath",,German,probable,,,,"Herr, straf mich nicht in deinem Zorn","The songs that agree with the texts are sung, ""als diese nachfolgende oder andere"". More than one song on Psalm 6 opens so; on the 24th Sunday after Trinity it stands where the Swedish hymnal of 1695 has its no. 27, from the German of this opening. Named as Swedish hymnal (1695) names it so."
+257,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,HErr/ nicht schicke deine Rache,"Lord, do not send thy vengeance",,German,certain,,,,"HErr, nicht schicke deine rache","The songs that agree with the texts are sung, ""als diese nachfolgende oder andere"". Named as Marburg hymnal (1750) names it so."
+258,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Von allen Menschen abgewandt,Turned away from all men,,German,certain,Von allen Menschen abgewandt,,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+259,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,O Vater der Barmhertzigkeit/ ich falle,"O Father of mercy, I fall",,German,certain,,WELS12 363,"O Father Merciful, Most High",,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+260,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Wenn wir in höchsten Nöhten seyn,When we are in the greatest distress,,German,certain,Wenn wir in höchsten Nöten sein,,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+261,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Zu dir allein in dieser Noht,To thee alone in this distress,,German,,,,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+262,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,HErr/ der du erforschest mich,"Lord, who searchest me",,German,probable,"Herr Gott, der du erforschest mich",,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere"". Psalm 139; without the ""Gott"" of the hymn's opening."
+263,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Heb hoch des HErren Herrligkeit,Lift high the Lord's glory,,German,,,,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+264,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Nun lob' mein Seel den HErren,"Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+265,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,Last uns zugleich jetzt Lob dem HErren geben,Let us now together give praise to the Lord,,German,,,,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."
+266,An denen allgemeinen Danck- Fast- und Beth-Tagen,"Days of public thanksgiving, fasting and prayer",,,,,85,O HErre GOtt/ begnade mich!,"O Lord God, show me grace",,German,certain,"O Herre Gott, begnade mich",,,,"The songs that agree with the texts are sung, ""als diese nachfolgende oder andere""."

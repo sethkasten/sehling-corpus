@@ -659,6 +659,26 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   as the Levoča Cithara of 1674 (Ruščin's table) names the same Czech first line; else by its own fullest first line, in
   Czech. Misprinted numbers are corrected from the body of the hymnal (noted). An old witness in Czech, loaded after
   Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
+- The Swedish hymnal of 1695, "Then Swenska Psalm-Boken", in its printing with tunes ("Koralpsalmboken", Stockholm:
+  Burchardi Tryckeri, 1697; Gothenburg University Library, GUPEA 2077/62592; "PDF p." of these rows is the page's place
+  in the scan at archive.org, 1,207 leaves): the three psalms (one to four) that its section of the Epistles and Gospels
+  prints between the Epistle and the Gospel of each Sunday and feast, by first line and the page of the psalm (leaves
+  872-1015). The "no." of these rows is the psalm's number in the hymnal. The second, third and fourth days of Christmas
+  are St Stephen's, St John's and the Holy Innocents' days, and the fourth days of Easter and Pentecost are new to the
+  database ('Easter Wednesday', 'Pentecost Wednesday'). Every psalm is read on the page the list cites; a psalm is
+  named by the German, Latin or Danish song it comes from, as Högmarck's Psalmopoeographia (1736) gives it, by the
+  lexicon, the Lutheran Hymn Index or the other lists' titles; a psalm first written in Swedish by its own first line.
+  An old witness in Swedish, loaded after Appendix 8.A was frozen, which does not count it (LATER in appendix_8a.py).
+- The Hand-Buch of 1708, the Swedish realm's church handbook of 1693 in German for the German congregations of Livonia
+  ("Hand-Buch, Worinnen verfasset ist, welcher gestalt Der Gottes-Dienst ... in unseren Schwedischen Versammlungen
+  gehalten und verrichtet werden soll", Riga: Nöller, 1708; Göttingen, DD2002 A 412, PPN882065254; "PDF p." of these
+  rows is the scan's image, the book's page and 28): the "Psalmen und Lobgesänge" that stand in its order of service
+  after the Epistle, "an denen Sonn- Fest- Heiligen- und grossen Beth-Tagen zu singen" (pp. 44-57), by first line alone:
+  three for most Sundays, more for the great feasts, two or three for the saints' days, with the Holy Week, all apostles
+  and saints, the prayer days, and the general days of thanksgiving, fasting and prayer. Named by the lexicon, the index
+  or the other lists' titles, else by its own first line. The four hymns that it gives for the pulpit on the great feasts
+  (p. 62) are not loaded. An old German witness, loaded after Appendix 8.A was frozen, which does not count it (LATER in
+  appendix_8a.py).
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -918,6 +938,12 @@ LISTS = [
     ('Cithara Sanctorum (Leipzig, 1737)', 'Cithara_1737_Register.csv',
      'its first register, of the psalms and songs for the Gospels and Epistles of the Sundays and feasts',
      {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)', 'St Luke (18 Oct)'}),
+    ('Swedish hymnal (1695)', 'Swedish_1695_Psalms_of_the_Day.csv',
+     'its psalms between the Epistle and the Gospel of each Sunday and feast',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)', 'Easter Wednesday', 'Pentecost Wednesday'}),
+    ('Riga church handbook (1708)', 'Riga_1708_Handbook_Songs.csv',
+     'its psalms and songs after the Epistle for the Sundays, feasts and prayer days',
+     {'SS Philip and James (1 May)', 'SS Simon and Jude (28 Oct)'}),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -1011,6 +1037,11 @@ BRAUNSCHWEIG = 'Braunschweig hymnal (1754)'
 BRIEG = 'Brieg hymnal (1763)'
 SILESIA = 'Silesian hymnal (1787)'
 CITHARA_1737 = 'Cithara Sanctorum (Leipzig, 1737)'
+# the psalms between the Epistle and the Gospel in the Swedish realm: the Swedish hymnal of 1695, and the handbook of
+# 1693 in German for Livonia (1708), whose list goes song by song with the Finnish handbook's of 1694; loaded after
+# Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+SWEDISH_1695 = 'Swedish hymnal (1695)'
+RIGA_1708 = 'Riga church handbook (1708)'
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}

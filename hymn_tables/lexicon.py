@@ -144,7 +144,10 @@ L = [
   'In thee alone, Lord Jesus Christ', 'In Thee Alone, O Christ, My Lord', None),
  ('Ich ruf zu dir, Herr Jesu Christ', [r'ic?k?h? r[ou][fp]e? [zt][uo] d[ir]+,? herre?e?,? jesu'],
   'I call to thee, Lord Jesus Christ', 'I Call to Thee, Lord Jesus Christ', None),
- ('Herr, wer wird wohnen in deiner Hütte', [r'herre?,? wo?e?[lr]+ we?[ir]+t? wa?o[hn]+e?n', r'o herr,? wer wird'],
+ # Dachstein's Psalm 15 (Strassburg, 1525) must be tried before the hymn after it, on the same psalm
+ ('O Herr, wer wird sein Wohnung han', [r'^o herre?,? wer wird (sein )?wohnung'],
+  'O Lord, who shall have his dwelling', None, None),
+ ('Herr, wer wird wohnen in deiner Hütte', [r'herre?,? wo?e?[lr]+ we?[ir]+t? wa?o[hn]+e?n'],
   'Lord, who shall dwell in thy tent', None, None),
  ('O Herre Gott, dein göttlich Wort', [r'o herre? go[dt]+,? d[ie]n? g[oö][dt]+l'],
   'O Lord God, thy divine word', 'O Lord God, Thy Divine Word', None),

@@ -1,0 +1,124 @@
+# The 116 psalms that Then Swenska Psalm-Boken (1695) names for the Sundays and feasts, and the Litany.
+# number | page | opening at the psalm (read on its page) | kind | name | language of the original | confidence | literal English | note
+# kind: lex = a lexicon title; idx = a row of the Lutheran Hymn Index; same = the title of the same hymn in another list,
+#   as "title @ that list's CSV"; orig = the original's first line; own = born Swedish, named by its own first line;
+#   none = not identified (a German original is reported, but not found, or is judged another hymn).
+# The originals are those named by Lars Högmarck, Psalmopoeographia (Stockholm, 1736), who goes through all 413 psalms:
+# certain where he names the original without reserve, probable where he has a reserve or only compares.
+1|1|Theße äro the tijo Budh, Som oß gaf sielfwer HErren Gudh|lex|Dies sind die heilgen zehn Gebot|German|certain|These are the ten commandments|
+2|3|Then som wil en Christen heta, Och rätt thet namnet bära|own|Then som wil en Christen heta|Swedish|certain|He who would be called a Christian|Olaus Petri's (Högmarck)
+9|22|Fader wår som i Himlom äst, Wåra brister wetst tu aldrabäst|lex|Vater unser im Himmelreich|German|certain|Our Father, who art in heaven|
+10|24|O Fader wår högt öfwer oß i himmelrik, Och wil förty i Andanom|orig|Ach Vater unser, der du bist im Himmelreich|German|certain|O our Father, high above us|
+11|26|Himmelske Fader frome, Helgat warde titt Namn|same|O Vater aller Frommen @ Meiningen_1683_Register|German|certain|O good heavenly Father|
+12|26|Wår HErre Christ kom til Jordan, Alt som Gudh Fader wille|lex|Christ, unser Herr, zum Jordan kam|German|certain|Our Lord Christ came to the Jordan|
+14|31|JEsus Christus är wår hälsa, Som oß alla wille frälsa|lex|Jesus Christus, unser Heiland|German|certain|Jesus Christ is our salvation|
+22|44|Säll är then man som icke går På the otrognas bahne (Ps 1)|none|Säll är then man som icke går|Swedish||Blessed is the man who does not walk|Psalm 1, Arrhenius's (Högmarck, who sets the German "Wohl dem Menschen, der wandelt nicht" beside it as the nearest, but finds "a marked difference" between them in words, stanzas and metre)
+24|47|O HErre hwad en mächtig hoop Fiender sigh vphäfwa Mot migh (Ps 3)|orig|Ach wie groß ist der Feinde Rott|German|certain|O Lord, what a mighty host|
+26|50|Vthi tin stora wrede, För min synd stygg och lede, Straffa migh icke Gudh (Ps 6)|orig|In deinem großen Zoren|German|certain|In thy great wrath|
+27|53|Ach HErre straffa icke migh Vthi tin stora wrede (Ps 6)|orig|Herr, straf mich nicht in deinem Zorn|German|probable|Ah Lord, punish me not|Högmarck finds some difference between the Swedish and this German, but counts them kin
+31|60|O HErre Gudh af Himmelrijk, Wij må thet alle klaga (Ps 12)|lex|Ach Gott, vom Himmel sieh darein|German|certain|O Lord God of heaven, we (must all lament it)|Two psalms begin "O HErre Gudh af Himmelrijk": no. 31 (p. 60) and no. 190 (p. 364)
+34|65|Then ogudachtige säger så: Then rätta Gudh jagh tienar (Ps 14)|lex|Es spricht der Unweisen Mund wohl|German|certain|The ungodly man says thus|
+35|66|HErre ho skal ewinnerlig I tine hyddo blifwa (Ps 15)|lex|O Herr, wer wird sein Wohnung han|German|certain|Lord, who shall for ever|
+40|80|Hwad kan migh stå til trång och nödh, Ty HErren Gudh migh föder (Ps 23)|lex|Was kann uns kommen an für Not|German|certain|What distress and need can befall me|
+46|91|På tigh hoppas jagh, o HErre kär, Hielp at jagh ey på skam kommer (Ps 31)|lex|In dich hab ich gehoffet, Herr|German|certain|In thee I hope, O Lord dear|
+48|95|Låt thet icke förtryta tigh, Om the än finnas marge (Ps 37)|orig|Erzürn dich nicht, o frommer Christ|German|certain|Let it not vex thee|
+52|103|Säll är then man som hafwer kär Then elända och then arma (Ps 41)|orig|Wohl mag der sein ein selig Mann|German|certain|Blessed is the man who holds dear|
+56|113|Wår Gudh är oß en wäldig borg, Han är wår sköld och wärja (Ps 46)|lex|Ein feste Burg ist unser Gott|German|certain|Our God is to us a mighty fortress|
+57|114|Gudh är wår starckhet och tilflycht, Wår hielp i nöder alla (Ps 46)|none|Gudh är wår starckhet och tilflycht|Swedish||God is our strength and refuge|Psalm 46; Högmarck: the song that "others say" it is taken from "cannot be found again"
+59|119|O HErre Gudh giör nådh medh migh (Ps 51)|lex|O Herre Gott, begnade mich|German|certain|O Lord God, show me grace|
+61|123|Hwij berömmer tu fast tigh Af myckna ondsko tine (Ps 52)|none|Hwij berömmer tu fast tigh|Swedish||Why dost thou boast so much|Psalm 52, Thomæus's (Högmarck, who sets beside it a German "Wie trotzest du" of Luther's, not identified)
+64|130|Hielp Gudh vthaf tin nådes thron: Wår böön låt tigh behaga (Ps 61)|same|Hilff GOtt, aus deinem gnaden-thron @ Marburg_1750_Verzeichniss|German|certain|Help, God, from thy throne of grace|
+67|134|Gudh ware oß barmhertig och mild (Ps 67)|lex|Es wolle Gott uns gnädig sein|German|certain|God be merciful to us and kind|
+75|156|Gudh står i Gudz Församling, Och talar theßa orden (Ps 82)|own|Gudh står i Gudz Församling|Swedish|certain|God stands in God's congregation|Psalm 82; Högmarck names no original
+80|168|Then som vnder hans beskärm boor, Som högst är öfwer alla (Ps 91)|orig|Wer sich des Höchsten Schirm vertraut|German|certain|He who dwells under his protection|
+86|179|Min siäl skal lofwa HErran, Mitt hierta skal ock prisa hans Namn (Ps 103)|lex|Nun lob, mein Seel, den Herren|German|certain|My soul shall praise the Lord|
+87|181|Lofwa Gudh, min siäl, i alla stund (Ps 103)|own|Lofwa Gudh, min siäl, i alla stund|Swedish|certain|Praise God, my soul, at all times|Psalm 103 "in another way"; Högmarck names no original
+88|184|HErren vthi sin högsta thron Sade til Christum min HErra (Ps 110)|same|Der HErr sprach in seim höchsten thron @ Marburg_1750_Verzeichniss|German|certain|The Lord on his highest throne|
+94|192|Tå migh går sorg och nödh vppå, Til hwem skal jagh migh wända (Ps 120)|own|Tå migh går sorg och nödh vppå|Swedish|certain|When sorrow and need come upon me|Psalm 120, "first written in Swedish" (Högmarck)
+96|194|Vtan HErren faller oß til, När fienderna mot oß strida (Ps 124)|lex|Wo Gott der Herr nicht bei uns hält|German|certain|Unless the Lord takes our side|
+98|198|Säll är then man som fruchtar Gudh, Och gierna wandrar i hans budh (Ps 128)|lex|Wohl dem, der in Gottes Furcht steht|German|certain|Blessed is the man who fears God|
+99|199|Af diupsens nödh ropar jagh til tigh (Ps 130)|lex|Aus tiefer Not schrei ich zu dir|German|certain|Out of the depth of need I cry (to thee)|
+100|201|Til tigh af hiertans grunde I min nödh ropar jagh (Ps 130)|same|Zu dir von Hertzen-Grunde @ Striegau_1749_Register|German|probable|To thee from the bottom of my heart|Psalm 130, Wallius's; Högmarck names "Aus diesen tiefen Grunden", which "seems to have something in common" with it, but the Riga handbook of 1708, whose German list follows the Swedish one, has "Zu dir von Hertzens-Grunde" in its places
+102|203|Widh the älfwer i Babylon (Ps 137)|lex|An Wasserflüssen Babylon|German|certain|By the rivers of Babylon|
+109|219|Jerusalem tu helga stadh, Prisa tin Gudh medh gamman (Ps 147)|own|Jerusalem tu helga stadh|Swedish|certain|Jerusalem, thou holy city|Psalm 147; Högmarck found it in no German hymnal, though some give it to Selnecker. The Danish "Jerusalem du hellige Stad" (Jesperssøn's Graduale, 1573, p. 119), on the same psalm, goes on in other words
+113|225|Min siäl prisar storliga HErran (Magnificat, Luke 1:46)|lex|Mein Seel erhebt den Herren|German|certain|My soul greatly praises the Lord|The Magnificat, put into Swedish by Laurentius Andreæ (Högmarck)
+116|230|Frögda tigh tu Christi brudh, Emot tin HErra och Gudh: Förhanden är hans nåde|idx|TLH 57|Danish|certain|Rejoice, thou bride of Christ|"Translated from the Danish: Fryd dig du Christi brud, with which it wholly agrees" (Högmarck)
+118|233|Esaie Prophetenom hände thet så|lex|Jesaja, dem Propheten, das geschah|German|certain|To Isaiah the prophet (it befell)|
+119|235|Christus then rätte HErren, Gudz Son i ewighet|lex|Herr Christ, der einig Gotts Sohn|German|certain|Christ the true Lord|
+120|236|O JEsu Christ som mandom tog I rene jungfru lifwe|same|O Jesu Christ, som mandom tog @ Finland_2021_Hymns_of_the_Day|Swedish|certain|O Jesus Christ, who took manhood|Laurentius Petri's (Högmarck); the Finnish Evankeliumikirja gives it to Olaus Petri (1526)
+121|238|Werldenes Frälsare kom här; Låt see at Jungfru moder är|lex|Nun komm, der Heiden Heiland|German|certain|Saviour of the world, come here|Högmarck names the German and the Latin, "Veni redemptor gentium"
+122|239|Wij lofwom Christ en Konung båld, Af Solsens vpgång är hans wäld|lex|Christum wir sollen loben schon|German|certain|We praise Christ, a mighty King|Högmarck names the German and the Latin, "A solis ortus cardine"
+125|243|Lofwad ware tu JEsu Christ|lex|Gelobet seist du, Jesu Christ|German|certain|Praised be thou, Jesus Christ|
+126|245|Alle Christne frögda sigh i thenna högtijd, Halleluja. Then som högsta Kronona bär|orig|Laetabundus|Latin|certain|All Christians rejoice|The Christmas sequence, "Laetabundus exsultet fidelis chorus"
+127|247|Een Jungfru födde ett barn i dagh, Thet wij skole prisa och ähra|lex|Ein Kindelein so löbelich|German|certain|A virgin bore a child today|
+128|249|Hwar Christtrogen frögde sigh Vthaf hiertat innerlig|orig|Resonet in laudibus|Latin|certain|Let every faithful Christian rejoice|The Swedish agrees with the Latin "most closely" (Högmarck)
+129|251|All then ganska Christenhet Prisar Gudz barmhertighet, För hans stora kärlighet|orig|Resonet in laudibus|Latin|probable|All the whole of Christendom|Drawn from the same Latin song as no. 128 (Högmarck, who names the German "Rühm dich, du werte Christenheit", much like the Swedish); word for word the Danish "All den gantske Christenhed" of Jesperssøn's Graduale (1573, p. 61): the refrain is the Latin's, the stanzas are its own
+131|255|Så skiön lyser then Morgonstiern|lex|Wie schön leuchtet der Morgenstern|German|certain|So fair shines the morning star|
+132|258|Af Himmels högd jagh kommen är|lex|Vom Himmel hoch da komm ich her|German|certain|From heaven's height I am come|
+134|262|Frögder eder alle I thenna Christenhet, Thet hafwer een reen Jungfru Födt all wår salighet|own|Frögder eder alle i thenna Christenhet|Swedish|certain|Rejoice, all of you, in this (Christendom)|Högmarck takes its rhymes to come from a Latin song, not found; it stands "neither in German nor in Danish"
+140|274|Wälsignat ware JEsu Namn, Och prisat vtan ända|own|Wälsignat ware JEsu Namn|Swedish|certain|Blessed be Jesus' name|Thomæus's (Högmarck, who rejects "an old saying" that Luther wrote it)
+142|277|HErre JEsu Christ, min Frälsare tu äst, På tigh jagh hoppas allena|idx|TLHy 278|Danish|certain|Lord Jesus Christ, thou art my Saviour|
+146|282|Ett barn är födt i Bethlehem|lex|Puer natus in Bethlehem|Latin|certain|A child is born in Bethlehem|
+147|284|O Gudh wår Fader i ewighet, Vtan all begynnelse och ända|same|O Gud vor Fader i euighed @ Jespersson_1573_Graduale_Hymns|Danish|certain|O God our Father in eternity|A hymn on the Creed; word for word the Danish of Jesperssøn's Graduale (1573, p. 176). Högmarck gives it to "Gyllenstern", with its opening in German ("O Gott Vater in Ewigkeit")
+148|291|Hielp Gudh at jagh nu kunde, Tu ädle Skapare min|lex|Hilf Gott, dass mir gelinge|German|certain|Help, God, that I now may be able|
+149|294|JEsus vppå korßet stod, Honom förlop hans helga blodh|lex|Da Jesus an dem Kreuze stund|German|certain|Jesus stood upon the cross|
+162|319|Nu är kommen wår Påska-frögd, Wij lofwom Christ i Himmels högd|lex|Ad coenam agni providi|Latin|certain|Now is come our Easter joy|
+163|321|Christ låg i dödsens bandom|lex|Christ lag in Todesbanden|German|certain|Christ lay in the bonds of death|
+164|323|JEsus Christus han är worden Ett offer för oß alla|lex|Victimae paschali laudes|Latin|certain|Jesus Christ is become (an offering for us all)|The Easter sequence
+165|324|Gladelig wele wij Halleluja siunga, Medh kärlighetzens begierning|lex|Fröhlich wolln wir Halleluja singen|German|certain|Gladly will we sing Hallelujah|
+167|326|Vpstånden är wår HErre Christ, Halle Halleluja|lex|Erstanden ist der heilige Christ|German|certain|Risen is our Lord Christ|
+171|332|JEsus Christus wår Frälserman, Som döden öfwerwann|lex|Jesus Christus, unser Heiland, der den Tod überwand|German|certain|Jesus Christ our Saviour|
+175|340|JEsu! tu äst wår salighet, Alt wårt begär och kärlighet|lex|Iesu nostra redemptio|Latin|certain|Jesus, thou art our salvation|
+176|341|Vpfaren är wår HErre Christ, Halle Halleluja|orig|Ascendit Christus hodie|Latin|certain|Ascended is our Lord Christ|Högmarck names the Latin and the German, "Gefahren ist der Herre Christ"
+178|343|Wij begå nu then hugnelig tijd, Gudh Fader gaf af högden nidh|lex|Beata nobis gaudia|Latin|certain|We now keep the joyful time|
+179|345|Then Helge Andes nådh Regere alles wår rådh|orig|Sancti Spiritus adsit nobis gratia|Latin|certain|The grace of the Holy Spirit|The Pentecost sequence
+180|348|Kom Helge Ande HErre godh, Besök wår hiertan och gif oß modh|lex|Komm, Gott Schöpfer, Heiliger Geist|German|certain|Come, Holy Spirit, good Lord|
+181|349|Kom Helge Ande HErre Gudh, Vpfyll medh tine nåde godh The Christtrognas hierta|lex|Komm, Heiliger Geist, Herre Gott|German|certain|Come, Holy Spirit, Lord God|
+182|351|Nu bedie wij then Helga And|lex|Nun bitten wir den Heiligen Geist|German|certain|Now we pray the Holy Spirit|
+188|361|O Fader wår, barmhertig och godh, Som oß wille til tigh kalla|same|O Fader vår, barmhärtig och god @ Landstad_1903_High_Mass_Hymns|Swedish|certain|O our Father, merciful and good|Laurentius Petri's (Högmarck, who sets a German "Gott Vater aller Gütigkeit" beside it as "much unlike" in sense); Landstad's hymnal gives it to Olaus Petri
+189|363|HErre Gudh Fader stat oß bij|lex|Gott der Vater wohn uns bei|German|certain|Lord God, Father, stand by us|
+190|364|O HErre Gudh af Himmelrijk! Gif oß nådh til at prisa tigh|same|O Herre Gud af himmelrik' @ Finland_2021_Hymns_of_the_Day|Swedish|certain|O Lord God of heaven, give (us grace to praise thee)|"Sung on Sundays next after the confession of sins", and in Swedish already in 1600 (Högmarck)
+202|385|Een liknelse liuflig och klar, Nyttig för gamla och vnga (Matth. 20)|own|Een liknelse liuflig och klar|Swedish|certain|A parable, lovely and clear|On Matt 20; Olaus Petri's (Högmarck)
+203|388|Så högt haar Gudh oß til stoor frögd Then ganska werlden älskat (Johan. 3)|own|Så högt haar Gudh oß til stoor frögd|Swedish|certain|So highly has God, to our great joy, (loved the whole world)|On John 3; Kolmodin's recasting of an older Swedish psalm (Högmarck)
+204|390|Om en rijk man här siungom wij, Then härlig kläder hade (Luc. 16)|lex|Es war einmal ein reicher Mann|German|certain|Of a rich man we here sing|
+205|393|En riker man, wäldiger han, En bröllops kost tilredde (Luc. 14)|orig|Homo quidam rex nobilis|Latin|certain|A rich man, a mighty one|On Luke 14; the Latin song goes on "dives in caritate" (Högmarck)
+206|397|Gudh warder liknad widh en man, Hwilken twå söner hade (Luc. 15)|own|Gudh warder liknad widh en man|Swedish|certain|God is likened to a man|On Luke 15; Laurentius Petri's (Högmarck)
+208|403|Then som efter Gudz Rijke står, ther medh vmgår (Luc. 16)|none|Then som efter Gudz Rijke står|Swedish||He who seeks after God's kingdom|On Luke 16; from a German psalm of Luther's which "is not now to be found" (Högmarck)
+209|406|Högfärd är en odygd så stoor, Then Gudh kan aldrig lida (Luc. 10)|own|Högfärd är en odygd så stoor|Swedish|certain|Pride is so great a vice|On Luke 10; Högmarck names no original
+210|409|O Menniskia wil tu betänckia Min pina och bittra dödh (Matth. 6)|same|O Mensch wollest bedencken @ Reval_1673_Register|German|certain|O man, wilt thou consider|On Matt 6
+212|414|Enom Konung täcktes thet så, Sina tienare kalla (Matth. 18)|own|Enom Konung täcktes thet så|Swedish|certain|It pleased a king thus|On Matt 18; Laurentius Petri's (Högmarck)
+213|417|Waker vp i Christne alle, Waker vp medh ganska flijt (Matth. 25)|same|Wacht auf, ihr Christen alle @ Marburg_1750_Verzeichniss|German|certain|Wake up, all ye Christians|On Matt 25
+214|420|Himmelriket liknas widh tijo jungfrur, Som woro af olika sinne (Matth. 25)|own|Himmelriket liknas widh tijo jungfrur|Swedish|certain|The kingdom of heaven is likened to ten (virgins)|On Matt 25; a "very old" psalm, revised by Swedberg (Högmarck)
+215|421|Kommer hijt til migh säger Gudz Son|lex|Kommt her zu mir, spricht Gottes Sohn|German|certain|Come hither to me, says God's (Son)|
+217|430|Af Adams fall är platt förderft|lex|Durch Adams Fall ist ganz verderbt|German|certain|By Adam's fall is utterly corrupted|
+218|433|Ach wij syndare arme! wår mißgierning stoor|lex|O wir armen Sünder|German|certain|Ah, we poor sinners|
+219|434|Hwar man må nu wäl glädia sigh, Här är stoor frögd på färde|lex|Nun freut euch, lieben Christen gmein|German|certain|Everyone may now well be glad|
+220|437|Gudh af sine barmhertighet Hafwer oß til nåde tagit|lex|Es ist das Heil uns kommen her|German|certain|God of his mercy|
+222|442|O HErre Gudh, tin helga Ord Hafwa förgäten legat|same|O Herre Gud, din helga ord @ Finland_2021_Hymns_of_the_Day|Swedish|certain|O Lord God, thy holy word|Laurentius Petri's (Högmarck); the Finnish Evankeliumikirja gives it to Olaus Petri (1536). No. 225, "O HErre Gudh tin helga Budh", is another psalm
+223|445|Frögder eder i thenna tijd, I som Christum bekänna|orig|Freut euch, freut euch in dieser Zeit|German|probable|Rejoice in this time|Högmarck names no original; the German song on the spread of God's word opens so, and the end of the first stanza ("För onda och för froma"; "den Bösen als den Frommen") and the stanzas on Adam and Noah answer to it
+225|453|O HErre Gudh tin helga Budh Äro förmörckad blifne|lex|O Herre Gott, dein göttlich Wort|German|certain|O Lord God, thy holy commandments|No. 222, "O HErre Gudh, tin helga Ord", is another psalm
+229|462|Ach! blif hos oß o JEsu Christ! Ty afton är nu kommen wist|lex|Ach bleib bei uns, Herr Jesu Christ|German|certain|Ah, stay with us|
+237|475|Gudh Fader wilje wij prisa, Och JEsum hans enda Son (Om Antichristo)|own|Gudh Fader wilje wij prisa|Swedish|certain|God the Father will we praise|Laurentius Petri's, on the Antichrist (Högmarck)
+240|482|Allena til tigh, HErre JEsu Christ|lex|Allein zu dir, Herr Jesu Christ|German|certain|To thee alone, Lord Jesus Christ|
+248|497|Beklaga af alt mitt sinne Må jagh medh Konung Dawid|same|Beklage aff all min sinde @ Jespersson_1573_Graduale_Hymns|Danish|certain|Lament with all my mind|Högmarck gives it to King Erik XIV; the Danish stood in Jesperssøn's Graduale in 1573 (p. 355)
+249|499|O Gudh! hwem skal jagh klaga Then sorg och eländ jagh drager|own|O Gudh hwem skal jagh klaga then sorg och eländ jagh drager|Swedish|certain|O God, to whom shall I lament (the sorrow and misery I bear)|King Erik XIV's, put into German by Franciscus Rhodus, "Ach Gott, wem soll ichs klagen" (Högmarck). No. 250 (p. 500) begins alike
+250|500|O Gudh hwem skal jagh klaga? Min synd är swår och stoor|own|O Gudh hwem skal jagh klaga, min synd är swår och stoor|Swedish|certain|O God, to whom shall I lament? (My sin is heavy and great)|Palmcrona's (Högmarck). No. 249 (p. 499) begins alike
+251|502|En syndig man, som låg i syndsens dwala|own|En syndig man som låg i syndsens dwala|Swedish|certain|A sinful man, who lay (in the stupor of sin)|Högmarck names no original
+252|504|Min högsta skatt o JEsu kär! Tu källa rijk af nåde|lex|Herr Jesu Christ, du höchstes Gut|German|certain|My highest treasure, O Jesus dear|
+260|521|Allena til Gudh sätt titt hopp fast, Ty menniskiors hielp går han medh hast|orig|Allein auf Gott setz dein Vertraun|German|certain|On God alone set thy hope|The "golden A.B.C."
+262|527|Hwad min Gudh wil altijd thet skeer|lex|Was mein Gott will, das gscheh allzeit|German|certain|What my God wills, (that ever comes to pass)|
+280|566|O Gudh förlän migh tina nådh! gif hielp och rådh|lex|O Gott, verleih mir deine Gnad|German|certain|O God, grant me thy grace|
+281|568|Jagh ropar til tigh, o HErre Christ|lex|Ich ruf zu dir, Herr Jesu Christ|German|certain|I cry to thee, O Lord Christ|
+282|570|Mitt hierta hwij grämer tu tigh|lex|Warum betrübst du dich, mein Herz|German|certain|My heart, why dost thou fret|
+283|573|Från Gudh wil jagh eij skiljas|lex|Von Gott will ich nicht lassen|German|certain|From God I will not be parted|
+286|580|Sorgen för glädien går, Gemeent hwart åhr från åhr|orig|Man spricht: Wen Gott erfreut|German|certain|Sorrow goes before joy|Forsius's translation (Högmarck)
+295|599|Bewara oß Gudh i tin Ord, Slå nidh Påfwens och Turckens mord|lex|Erhalt uns, Herr, bei deinem Wort|German|certain|Keep us, God, in thy word|
+307|621|När wij i högsta nöden stå|lex|Wenn wir in höchsten Nöten sein|German|certain|When we stand in the utmost need|
+310|628|Förläna oß Gudh så nådelig Frijd i wåra dagar|lex|Verleih uns Frieden gnädiglich|German|certain|Grant us, God, so graciously (peace in our days)|
+312|630|På tigh, o HErre käre! Jagh altijd förlåter migh|own|På tigh o HErre käre|Swedish|certain|On thee, O dear Lord|Andreæ's, whose name the stanzas' initials give (Högmarck)
+380|751|Medan man lefwer i werlden säll, Skal man besinna och achta fullwäl, At döden wil oß fresta|own|Medan man lefwer i werlden säll|Swedish|certain|While one lives happy in the world|Paulinus Gothus's; "none is found among the foreign psalms that answers to it" (Högmarck)
+383|759|O JEsu Christ sann Gudh och Man! Som borttog synd och dödsens band|lex|Herr Jesu Christ, wahr Mensch und Gott|German|certain|O Jesus Christ, true God and man|
+403|805|Wak vp af synden tu Christendom, Om tigh skal salighet hända|same|Vak upp af synden, du christendom! @ Finland_2021_Hymns_of_the_Day|Swedish|certain|Wake up from sin, thou Christendom|Georgius Marci's (Högmarck)
+410|824|I Himmelen, I Himmelen, Ther Gudh sielfwer boor|idx|ELW 630|Swedish|certain|In heaven, in heaven, where (God himself dwells)|
+412|830|Migh giör stoor lust och glädie|same|Hertzlich thut mich erfreuen @ Schweinfurt_1717_Register|German|certain|It gives me great delight and gladness|
+Lit||Litanien|lex|Die deutsche Litanei|German|certain|The Litany|
