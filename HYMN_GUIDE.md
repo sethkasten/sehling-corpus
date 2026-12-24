@@ -744,19 +744,17 @@ the Swedish list, as *Isä Jumala kijttäkäm* has *Gudh Fader wilje wij prisa*.
 The third holds hymns whose original is not known, spelled as one of the other
 handbooks spells them, so that the four agree. The last column has the hymns
 that stand in one handbook only or lack an original, among them the Athanasian
-Creed in verse and the Nunc dimittis. Two choices are the editor's:
+Creed in verse and the Nunc dimittis. Two hymns call for a word:
 
 - *Tule Pyhä Hengi luoja*, the Veni Creator, is counted as Luther's German
-  version of it, *Komm, Gott Schöpfer, Heiliger Geist*;
-- *Jos eij HErra auta meitä*, a Psalm 124 hymn, is counted as Luther's *Wär
-  Gott nicht mit uns diese Zeit*, the commoner of the two German Psalm 124
-  hymns on Epiphany 4. Its text in the old Finnish hymnal (no. 85, seven
-  stanzas) has since shown that it is the other one, Jonas's *Wo Gott der Herr
-  nicht bei uns hält*: the raging enemies of the first stanza, the waves that
-  thirst for blood and God's name made a cloak for knavery are Jonas's. The
-  Swedish and the Riga lists have Jonas's hymn on the same three days, Epiphany
-  4, Trinity 17 and the Conversion of St Paul. The editor's choice stands until
-  the editor changes it.
+  version of it, *Komm, Gott Schöpfer, Heiliger Geist*, by the editor's choice;
+- *Jos eij HErra auta meitä*, a Psalm 124 hymn, was counted until December 2026
+  as Luther's *Wär Gott nicht mit uns diese Zeit*. Its text in the old Finnish
+  hymnal (no. 85, seven stanzas) shows that it is the other German hymn on the
+  psalm, Jonas's *Wo Gott der Herr nicht bei uns hält*: the enemies who would
+  swallow us, the waves that thirst for blood and God's name made a cloak for
+  knavery are Jonas's. The Swedish and the Riga lists have Jonas's hymn on the
+  same three days, Epiphany 4, Trinity 17 and the Conversion of St Paul.
 
 **Days.** The 1614, 1629 and 1669 handbooks give one hymn to a day, now and
 then two; the 1694 handbook three or four to most days, and twelve at
@@ -788,15 +786,16 @@ day do for any witness. The days take this database's labels:
 **What they show.** The handbooks sing many of the German *de tempore* hymns
 in Finnish on the same days. Of the 60 days of Appendix 8.A for which it
 gives a hymn, the 1614 handbook gives on 27 a hymn that the German witnesses
-give for the day, and on 11 the table's leading hymn: *Wohl dem, der in
-Gottes Furcht steht* on Epiphany 2, *Wär Gott nicht mit uns* on Epiphany 4,
-*Es ist das Heil uns kommen her* on Septuagesima and Trinity 6, *Ein feste
-Burg* on Invocavit, *Ich ruf zu dir* on Reminiscere, *Vater unser* on Rogate,
-*Komm, Heiliger Geist* at Pentecost, *Es war einmal ein reicher Mann* on
-Trinity 1, *Ach Gott, vom Himmel* on Trinity 8 and *Nun lob, mein Seel* on St
-Michael's Day. The 1629 handbook agrees on 26 days and the 1669 handbook on
-27, each with the same 11 leading hymns; the 1694 handbook agrees on 47 of 62,
-and has the leading hymn on 23.
+give for the day, and on ten the table's leading hymn: *Wohl dem, der in
+Gottes Furcht steht* on Epiphany 2, *Es ist das Heil uns kommen her* on
+Septuagesima and Trinity 6, *Ein feste Burg* on Invocavit, *Ich ruf zu dir* on
+Reminiscere, *Vater unser* on Rogate, *Komm, Heiliger Geist* at Pentecost, *Es
+war einmal ein reicher Mann* on Trinity 1, *Ach Gott, vom Himmel* on Trinity 8
+and *Nun lob, mein Seel* on St Michael's Day. On Epiphany 4 it has the second
+of the table's two hymns, *Wo Gott der Herr nicht bei uns hält*. The 1629
+handbook agrees on 26 days and the 1669 handbook on 27, each with the same ten
+leading hymns; the 1694 handbook agrees on 47 of 62, and has the leading hymn
+on 23.
 
 Most of the other Finnish hymns are in the Swedish hymnal, and many of these
 retell the day's Gospel: *Taivan waldacunda on wedhetty* (the labourers in the
@@ -817,17 +816,16 @@ days. They would add a hymn on seven: *Es ist das Heil* on Sexagesima, *Christ,
 unser Herr, zum Jordan kam* on Advent 4, *Ich ruf zu dir* on Jubilate, *O Herre
 Gott, begnade mich* on Trinity 3, *Nun lob, mein Seel* on Trinity 19, *Nun
 komm, der Heiden Heiland* at the Annunciation, and *Riemuitcan Maa Taiwas
-wahwast* on the apostles' days. On ten others hymns would fall below the line:
-*Ihr lieben Christen, freut euch nun* on Advent 2 and the last Sundays, *Vom
-Himmel kam der Engel Schar* on Christmas Day, *Wo Gott der Herr* on Epiphany 4
-and Lent 5 (which would then have no hymn), *Christe, der du bist Tag und
-Licht* and *Ich ruf zu dir* on Invocavit, *Ein feste Burg* on Reminiscere,
-*Gott der Vater wohn uns bei* on Oculi, *Nun freut euch, lieben Christen
-gmein* on Palm Sunday and *Kommt her zu mir* on Trinity 1. The book's §8.A.4
-still gives the 14 days of the time before the hymns were named; it is left as
-it is until the appendix is taken up again. (Before Sartorius's list was
-counted, Trinity 17 would also have gained *Wär Gott nicht mit uns diese Zeit*,
-which his list has given it.)
+wahwast* on the apostles' days. On Epiphany 4 the two hymns on Psalm 124,
+Luther's and Jonas's, would stand level, with 15 of 27 witnesses each. On nine
+others hymns would fall below the line: *Ihr lieben Christen, freut euch nun*
+on Advent 2 and the last Sundays, *Vom Himmel kam der Engel Schar* on Christmas
+Day, *Wo Gott der Herr* on Lent 5 (which would then have no hymn), *Christe,
+der du bist Tag und Licht* and *Ich ruf zu dir* on Invocavit, *Ein feste Burg*
+on Reminiscere, *Gott der Vater wohn uns bei* on Oculi, *Nun freut euch, lieben
+Christen gmein* on Palm Sunday and *Kommt her zu mir* on Trinity 1. The book's
+§8.A.4 still gives the 14 days of the time before the hymns were named; it is
+left as it is until the appendix is taken up again.
 
 `merge_finnish.py` loads the four lists after `merge_sbh.py`, with sources
 such as `Finnish handbook (1694) (via its gradual hymns; item 47, PDF p.
@@ -2441,7 +2439,7 @@ The resolver's matches were checked one by one. Three that it would have made by
   register sets it beside the Magnificat itself on the Visitation ("Meine seel erhebt den HErren", no. 97, which is
   the lexicon's *Mein Seel erhebt den Herren*).
 
-**What it shows.** Its 417 rows give 143 hymns, 109 of them another witness's. 237 rows give a hymn that another
+**What it shows.** Its 417 rows give 143 hymns, 109 of them another witness's. 238 rows give a hymn that another
 witness gives on the same day, most of them with the old German hymnals: the Darmstadt Cantional (96), Vopelius (75),
 Magdeburg 1632 and Stiphelius (70 each), Erhardi (69) and the Leipzig *Kirchenandachten* (62). The hymns it names most
 are the old core of the Reformation: *Allein zu dir, Herr Jesu Christ* (17 days), *Durch Adams Fall ist ganz verderbt*
@@ -2513,7 +2511,7 @@ hymnal's spellings, which keep their own first lines too. "Sollt ich meinem Gott
 praise) is taken, as `probable`, for Gerhardt's *Sollt ich meinem Gott nicht singen* (WELS12 73), not *Sollt ich
 meinem Gott nicht trauen*.
 
-**What it shows.** Its 549 rows give 248 hymns, 101 of them another witness's. 273 rows give a hymn that another
+**What it shows.** Its 549 rows give 248 hymns, 101 of them another witness's. 272 rows give a hymn that another
 witness gives on the same day: the Marburg hymnal most often (132), then the Darmstadt Cantional (100), Stiphelius
 (95), Vopelius (90), Ludecus (81) and Magdeburg 1632 (79). The hymns it names most are the old core: *Ich ruf zu dir,
 Herr Jesu Christ* (18 days), *Kommt her zu mir, spricht Gottes Sohn* (16), and *Durch Adams Fall*, *Allein zu dir*, *Es
@@ -4163,18 +4161,18 @@ hymn, and 65 by the original itself. Five rows keep their Swedish line: nos. 22,
 Högmarck could not find or thought very unlike.
 
 **What it shows.** Its 256 rows give 116 hymns, 111 of them another witness's. On 231 of its 256 hymn-and-day pairs
-another witness gives the same hymn on the same day: the Finnish handbook of 1694 most often (209), then the Riga
-handbook (134), the Finnish handbooks of 1614 and 1669 (62 each) and 1629 (58), the Meiningen hymnal (57) and the Striegau
+another witness gives the same hymn on the same day: the Finnish handbook of 1694 most often (212), then the Riga
+handbook (134), the Finnish handbooks of 1614 and 1669 (64 each) and 1629 (60), the Meiningen hymnal (57) and the Striegau
 hymnal (43). *Nun freut euch, lieben Christen gmein* (9 days), *Herr Christ, der einig Gotts Sohn* and the sequence
 *Laetabundus* (7 each), *O Gott, verleih mir deine Gnad* and *Wälsignat ware JEsu Namn* (6 each) are the commonest. 67 of
 its hymns have an English title.
 
-- *One list with the Finnish.* On the 75 days that both have, 209 of the hymnal's 220 hymns are in the Finnish handbook
-  of 1694 on the same day; 44 days are wholly alike, and none is without a common hymn. (Some of the Finnish hymns were
+- *One list with the Finnish.* On the 75 days that both have, 212 of the hymnal's 220 hymns are in the Finnish handbook
+  of 1694 on the same day; 46 days are wholly alike, and none is without a common hymn. (Some of the Finnish hymns were
   identified by their place in this list, so the agreement is partly presumed.)
-- *The first psalm is the old gradual hymn.* The Finnish handbook of 1614 gives most days one hymn. On 53 of the 63 days
+- *The first psalm is the old gradual hymn.* The Finnish handbook of 1614 gives most days one hymn. On 55 of the 63 days
   it shares with the Swedish list, that hymn is the first of the Swedish three; in the handbook of 1694 the first hymn
-  is the same on 72 of 75 days.
+  is the same on 74 of 75 days.
 - *Songs on the Gospels.* The hymnal has a group of psalms on certain Sunday Gospels ("Öfwer några Söndags Evangelier",
   nos. 202-214). They stand on those Sundays: the labourers in the vineyard on Septuagesima (202), the rich man and
   Lazarus on Trinity 1 (204), the great supper on Trinity 2 and again at the wedding feast on Trinity 20 (205), the lost
@@ -4222,7 +4220,7 @@ and one by its Latin original. 41 rows, with 21 songs that no other witness name
 *Der grosse Tag des HErren*, *Wir sagen dir/ HErr JEsu Christ* and *Heb hoch des HErren Herrligkeit*.
 
 **What it shows.** Its 266 rows give 119 hymns, 98 of them another witness's. On 195 of its 266 hymn-and-day pairs
-another witness gives the same hymn on the same day: the Finnish handbook of 1694 most often (154), then the Swedish
+another witness gives the same hymn on the same day: the Finnish handbook of 1694 most often (157), then the Swedish
 hymnal (134), the Meiningen hymnal (65), the Reval hymnal (53), and the Coburg hymnal and the Marburg hymnal of 1750 (51
 each). *Nun freut euch, lieben Christen gmein* (8 days), *Allein zu dir, Herr Jesu Christ* and *Herr Christ, der einig
 Gotts Sohn* (7 each), *O Gott, verleih mir deine Gnad* and *Jesus ist der schönste Nam'* (6 each) are the commonest. 77 of

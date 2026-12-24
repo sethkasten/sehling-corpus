@@ -29783,7 +29783,7 @@ Spirit Let Us Pray."
 
 Elsewhere the book now chose for the pastor. The Finnish church handbook of 1614 names a gradual hymn
 for each Sunday. The Swedish hymnal of 1695 prints three psalms for most Sundays between the epistle
-and the gospel of the day, and on 53 of the 63 days that the two share the hymn of 1614 is the first
+and the gospel of the day, and on 55 of the 63 days that the two share the hymn of 1614 is the first
 of them. The Riga handbook of 1708, the Swedish church handbook in German, lists three songs for most
 Sundays after its rule for the epistle. It follows the Swedish hymnal's list, and puts another German
 song where the Swedish psalm has no German original, or a less known one. Their lists are in
