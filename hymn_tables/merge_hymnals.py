@@ -692,6 +692,25 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   no page images: its list of the same title (pp. 405B-411B), a shorter form of the German hymnal's, which names the
   Latvian songs by the German titles that stand over them, and page; each row's note gives the Latvian first line. Both
   lists are old witnesses loaded after Appendix 8.A was frozen, which does not count them (LATER in appendix_8a.py).
+- Five hymnals of the Baltic lands, each with a register of the songs for the Sundays and feasts, old witnesses loaded after
+  Appendix 8.A was frozen, which does not count them (LATER in appendix_8a.py). "PDF p." of their rows is the scan's image.
+  The Estonian and Latvian songs are named by their German originals, as the hymnals give them in their registers of German
+  first lines or over the songs; each row's note gives the German line. Named by the lexicon, the index or the other lists'
+  titles, else by the original's first line.
+  - "Vollständiges Revalisches Gesang-Buch" (1706; Göttingen, PPN660949512), the German hymnal of Reval: "Das II. Register"
+    (images 1227-1236), one to nineteen songs a day on the Epistle and on the Gospel. It names a song by first line and page,
+    or by the number it bears in the book alone; such a number is looked up on the song pages. A run of numbers ("No. 635. biß
+    699") is a whole part of the book and gives no row: it stands in the notes of the day's rows. Eleven numbers and four
+    pages that it misprints are corrected with a note, the numbers by the book's subject register and the list's other days.
+  - "Eesti-Ma Kele Koddo- ning Kirko-Ramat" (Tallinn, 1721; DIGAR, nlib-digar:111522, and for one leaf that it lacks :100522,
+    "copy 2"), in Estonian: "II. Register", one to seven songs a day. Christmas, Palm Sunday and Easter name only a part of the
+    book and have no row.
+  - "Latwiska Dseesmu Grahmata" (Riga: Frölich, 1764; National Library of Latvia, 1284834), in Latvian: the register of the
+    songs on the Gospels, in German and in Latvian side by side (images 776-830), five to fifteen a day.
+  - "Tarto-Ma Kele Laulu-Ramat" (1783; DIGAR, nlib-digar:102325), in the Estonian of Tartu: "Register ehk Juhhataja" (pp.
+    311-324), the songs on the Gospel and on the Epistle, one to seventeen a day.
+  - "Kursemmes jauna un pilniga Dseesmu-Grahmata" (Mitau: Steffenhagen, 1796; National Library of Latvia, 1286629), the
+    Latvian hymnal of Courland: its register of the songs for the feasts and Sundays (pp. 663-672), three to fifteen a day.
 - Guðbrandur Þorláksson's "Vísnabók" ("Ein ný vísnabók", Hólar, 1612; "Guðbrands (1612).pdf"): its first part,
   "Sunnudaga guðspjöll í psálma snúin árið um kring, með ýmsu psálma og hymna lagi" (PDF pp. 13-81; the book's
   pp. 1-69), the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, with
@@ -961,6 +980,11 @@ LISTS = [
      'its list of the songs that suit the Gospels of the feasts and Sundays', set()),
     ("Mancelius's Latvian hymnal (1643)", 'Mancelius_1643_Register.csv',
      'its list of the songs that suit the Gospels of the feasts and Sundays', set()),
+    ('Reval hymnal (1706)', 'Reval_1706_Register.csv', 'its register of songs on the Epistles and Gospels', set()),
+    ('Tallinn hymnal (1721)', 'Tallinn_1721_Register.csv', 'its register of songs for the Sundays and feasts', set()),
+    ('Riga hymnal (1764)', 'Riga_1764_Register.csv', 'its register of songs on the Sunday and feast Gospels', set()),
+    ('Tartu hymnal (1783)', 'Tartu_1783_Register.csv', 'its register of songs on the Gospels and Epistles', set()),
+    ('Courland hymnal (1796)', 'Courland_1796_Register.csv', 'its register of songs for the feasts and Sundays', set()),
     ('Guðbrandur, Vísnabók (1612)', 'Visnabok_1612_Gospel_Psalms.csv', 'its psalms on the Sunday Gospels', set()),
     ('Riga church order (1592)', 'Riga_1592_Seasonal_Songs.csv', 'its songs for the seasons', set()),
     # the same witness: the order of 1530 that it reprints, on the leaves its copy lacks, as Sehling prints it
@@ -1064,6 +1088,14 @@ RIGA_1708 = 'Riga church handbook (1708)'
 # appendix_8a.py)
 RIGA_1643 = 'Riga hymnal (1643)'
 MANCELIUS = "Mancelius's Latvian hymnal (1643)"
+# hymnals of the Baltic lands in German (Reval 1706), Estonian (Tallinn, Tartu) and Latvian (Riga 1764, Courland) whose
+# registers name the songs that suit each Sunday and feast; loaded after Appendix 8.A was frozen, and so not counted in
+# it (LATER in appendix_8a.py)
+REVAL_1706 = 'Reval hymnal (1706)'
+TALLINN = 'Tallinn hymnal (1721)'
+RIGA_1764 = 'Riga hymnal (1764)'
+TARTU = 'Tartu hymnal (1783)'
+COURLAND = 'Courland hymnal (1796)'
 NO_SCAN = {MANCELIUS}      # read in a transcription without page images: its rows give the book's page alone
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)

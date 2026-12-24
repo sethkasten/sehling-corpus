@@ -55,7 +55,7 @@ OWN = {
     # the songs the Courland hymnal of 1796 also has
     'Ach GOtt mein': (('same', "Ach Gott! mein' Seel thut herzlich zu dir schreyen", 'Courland_1796_Register'), 'Ah God, my soul from the heart cries to thee'),
     'Ach hätt die': (('same', "Ach hätt' die Welt ein End", 'Courland_1796_Register'), 'Ah, had the world an end'),
-    'Ach stirbt': (('same', 'Ach! stirbt denn so mein allerliebstes Leben', 'Courland_1796_Register'), 'Ah, dies then so my dearest [life]'),
+    'Ach stirbt': (('same', 'Ach stirbt denn so mein', 'Leipzig_1767_Zweytes_Register'), 'Ah, dies then so my dearest [life]'),
     'Bin ich allein': (('same', 'Bin ich allein ein Fremdling', 'Courland_1796_Register'), 'Am I alone a stranger'),
     'Des Höchsten Kind': (('same', 'Des Höchsten Kind trug wahrlich', 'Courland_1796_Register'), 'The Child of the Highest truly bore'),
     'Diß ist der Tag der': (('same', 'Dies ist ein Tag der Ehren', 'Courland_1796_Register'), 'This is the day of honour'),
