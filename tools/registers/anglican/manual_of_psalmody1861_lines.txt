@@ -1,0 +1,234 @@
+# number | first line
+1|Day of wrath, day of mourning
+2|Think, kind Jesu, my salvation
+3|Thou Judge of quick and dead
+4|And will the Judge descend
+5|Great God! what do I see and hear
+6|Great God, what do I see and hear
+7|Hark! a thrilling voice is sounding
+8|That great day of wrath and terror
+9|When the Lord on that dread day
+10|In the sun, and moon, and stars
+11|Lo! He comes with clouds descending
+12|Lo! He cometh, countless trumpets
+13|Angels from the realms of glory
+14|Hail! Thou wondrous Infant Stranger
+15|Hark! what mean those holy voices
+16|Come, Saviour, long expected
+17|Hark! the herald angels sing
+18|Hail the heaven-born Prince of Peace
+19|While shepherds watched their flocks by night
+20|High, let us swell our tuneful notes
+21|Ye who the name of Jesus bear
+22|How sweet the name of Jesus sounds
+23|While, with ceaseless course, the sun
+24|Time by moments steals away
+25|O happy day, when first was poured
+26|Great God! we sing that mighty hand
+27|Lo! in the east appears a light
+28|Jesus shall reign where'er the sun
+29|O'er the gloomy hills of darkness
+30|O'er the realms of pagan darkness
+31|Great Lord of earth and skies
+32|Arise, O Lord, and shine
+33|Lord, the heavens declare Thy glory
+34|Heaven declares its Maker's glory
+35|Ye sons of men, prepare the plough
+36|Long have we heard the joyful sound
+37|Happy the heart where graces reign
+38|Father of mercies! send Thy grace
+39|Saviour, when in dust to Thee
+40|When our heads are bowed with woe
+41|Have mercy. Lord, on me
+42|To God, in whom I trust
+43|Almighty Father, God of grace
+44|O Lord, turn not from us Thy face
+45|O Thou, from whom all goodness flows
+46|O that the Lord would guide my ways
+47|See what unbounded zeal and love
+48|Jesus, exalted far on high
+49|Hosannah to the living Lord
+50|Ride on, ride on in majesty
+51|Behold, where in a mortal frame
+52|Dark was the night, and cold the ground
+53|Full of trembling expectations
+54|Great High Priest, we see Thee stooping
+55|How blest the man, whose conscious grief
+56|With fast and prayer for sinful man
+57|The morning dawns upon the place
+58|King of angels, Lord of grace
+59|Hark! the voice of love and mercy
+60|Come, ye sinners, poor and wretched
+61|The happy morn is come
+62|All hail, triumphant Lord
+63|Jesus Christ is risen to day
+64|Christ the Lord is risen to day
+65|Hail the day that sees Him go
+66|Master, Lord, to Thee, we cry
+67|The Saviour stood on Olivet
+68|O Thou, gone up our Harbinger
+69|Lift up your heads, eternal gates
+70|Whence those unusual bursts of joy
+71|Where high the heavenly temple stands
+72|Come magnify the Saviour's love
+73|Creator Spirit, by whose aid
+74|O Spirit of the living God
+75|Come gracious Spirit, Heavenly Dove
+76|Come Holy Ghost, Creator, come
+77|Be present, Holy Trinity
+78|Almighty God, whose love displayed
+79|Father of Heaven! whose love profound
+80|We praise, we worship Thee, O God
+81|Be Thou exalted, mighty God
+82|Sweet is the work my God my King
+83|Our God is love, and all his saints
+84|O Thou, who didst with love untold
+85|O for a closer walk with God
+86|O God of Hosts, the mighty Lord
+87|Blessed be Thy love, good Lord
+88|O what if we are Christ's
+89|O where shall rest be found
+90|Light of the anxious heart
+91|The Lord Himself, the mighty Lord
+92|Lord, who's the happy man that may
+93|O Thou, to whom all creatures bow
+94|The heavens declare Thy glory, Lord
+95|The heavens declare Thy glory, Lord
+96|With glory clad, with strength arrayed
+97|O come, loud anthems let us sing
+98|Before Jehovah's awful throne
+99|Lord of the worlds above
+100|To God, the mighty Lord
+101|Ye boundless realms of joy
+102|To God, the Father, yield
+103|My soul, inspired with sacred love
+104|From all that dwell below the skies
+105|Eternal God, Almighty Cause
+106|O praise the Lord in that blest place
+107|Help us, Lord, Thy yoke to wear
+108|Thou, Lord, by strictest search
+109|Sweet are the seasons when we wait
+111|Come ye who love the Lord
+112|Behold, how good a thing
+113|Ye holy angels bright
+114|Look up to yonder world
+115|Come Holy Spirit from above
+116|Ye saints and servants of the Lord
+117|O God, my gracious God, to Thee
+118|Happy the man whose hopes rely
+119|Jesus, Lord, we kneel before Thee
+120|In Thy name, O Lord, assembling
+121|Day of judgment, day of wonders
+122|Lead us, Heavenly Father, lead us
+123|Eternal Source of every joy
+124|Thee we adore. Eternal Lord
+125|The spacious firmament on high
+126|Father of all! whose powerful voice
+127|Behold the amazing gift of love
+128|O Thou, by whose Almighty hand
+129|Father of all and God of love
+130|Author of good, to Thee I turn
+131|Jesu, Creator of the world
+132|Jesu! how sweet that holy name
+133|O Thou, to whose all-searching sight
+134|Jesu, the weary wanderer's rest
+135|Saviour, through the desert lead us
+136|Guide us, O Thou great Jehovah
+137|Keep us, Lord, O keep us ever
+138|O our Saviour, be Thou near us
+139|O render thanks to God above
+140|Praise ye the Lord, 'tis good to raise
+141|With one consent let all the earth
+142|All people that on earth do dwell
+143|Come let us join our cheerful songs
+144|Sing to the Lord a new-made song
+145|Through all the changing scenes of life
+146|O render thanks and bless the Lord
+147|In stature grows the heavenly Child
+148|O Thou, to whose all-seeing eye
+150|O Thou, whose mercy, truth, and love
+151|Try us, O God, and search the ground
+152|Thou art the way, to Thee alone
+153|Lord, when we bend before Thy throne
+154|Lord, teach us how to pray aright
+155|Whom have we. Lord, in heaven
+156|Thy way, O God, is in the sea
+157|Give me the wings of faith to rise
+158|Jesus, our Lord, how rich Thy grace
+159|O God, my heart is fully bent
+160|Let all the lands with shouts of joy
+161|Though Holy, Holy, Holy, Lord
+162|Thee I'll extol, my God and King
+164|In His temple now behold Him
+166|He who once in righteous vengeance
+167|Far from these narrow scenes of night
+169|Beyond this glittering starry sky
+170|How bright these glorious spirits shine
+171|O help us, Lord, in all our need
+172|There is a book who runs may read
+173|How blest is he who ne'er consents
+175|Lord, hear my prayer, and to my cry
+176|Before Thy mercy-seat, O Lord
+177|When all Thy mercies, O my God
+178|Thou boundless Source of every good
+179|Lo! round the throne at God's right hand
+180|How blessed the state of saints above
+181|Thy mercies, Lord, shall be my song
+182|No change of times shall ever shock
+183|O Thou, the contrite sinner's friend
+184|O holy Saviour, Friend unseen
+185|My God, my Father, while I stray
+186|Almighty Father, robed with light
+187|Ruler of the hosts of light
+188|Ere the waning light decay
+189|Jesu! lover of my soul
+190|Come, my soul, thy suit prepare
+191|Glory to Thee, O Lord
+192|To bless Thy chosen race
+193|O bless the Lord, my soul
+194|The Lord, the Sovereign King
+195|O God, we praise Thee and confess
+196|Father, whate'er of earthly bliss
+197|O Lord! with awe the path we trace
+199|We saw Thee not when Thou didst come
+200|Lo! God is here, let us adore
+201|When gathering clouds around I view
+202|When struggling passions rage within
+204|Jesus, Lord, we look to Thee
+205|Holy Ghost! whose fire celestial
+208|Thy presence, gracious Lord, afford
+209|God of our life, our souls defend
+210|O God, to Thee we raise our eyes
+211|Heal us, Emmanuel! hear our prayer
+212|O listen to the parting words
+213|O God, our help in ages past
+214|Father! how wide Thy glory shines
+215|Grateful notes and numbers bring
+216|Songs of praise the angels sang
+217|Sovereign Ruler of the skies
+218|Glory be to God on high
+219|O loud are the strains
+220|O praise ye the Lord, prepare your glad voice
+221|May we Thy precepts, Lord, fulfil
+222|O God, Thy saving grace impart
+223|Father of all! we bow to Thee
+224|Father! to Thee my soul I lift
+225|How blessed are they who always keep
+226|How happy is the man that hears
+227|The Son of God goes forth to war
+228|How beautiful the feet that bring
+229|Jerusalem, our happy home
+230|Jerusalem! Jerusalem
+231|O Thou, who hast at Thy command
+232|How blessed is he whom holy love
+233|Is there a brighter world than this
+234|What sinners value I resign
+235|Almighty God, Thy word is cast
+236|The angel comes, he comes to reap
+237|O God of our salvation, Lord
+238|When most we need His helping hand
+239|Rock of ages, cleft for me
+240|Holy Lord, our hearts prepare
+241|Love divine, all love excelling
+242|Praise the Lord, ye heavens adore Him
+248|Almighty God! Thy throne above

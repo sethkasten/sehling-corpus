@@ -1,0 +1,98 @@
+# J. R. Woodford, Hymns arranged for the Sundays and Holy-days of the Church of England (1855): "Hymns for Sundays" and "Hymns for Holy Days".
+# day label | day as printed | PDF page | morning 1 2 | evening 1 2
+# 29p: the table prints 39, an Easter hymn; read as 29. No. 54 stood on pp. 60-61, which the scan lacks: its first line is unknown
+Advent 1|Sundays in Advent: 1|10|1 3|5 1
+Advent 2|2|10|2 1|3 5
+Advent 3|3|10|4 98|98 1
+Advent 4|4|10|2 1|3 5
+Sunday after Christmas|Sundays after Christmas: 1|10|6 8|7 9
+Christmas 2|2|10|6 8|7 9
+Epiphany 1|Sundays after Epiphany: 1|10|19 17|16 18
+Epiphany 2|2|10|18 16|17 5
+Epiphany 3|3|10|19 17|16 18
+Epiphany 4|4|10|18 16|17 19
+Epiphany 5|5|10|57 19|18 5
+Epiphany 6|6|10|54 62|19 61
+Septuagesima|Septuagesima|10|20 79|21 22
+Sexagesima|Sexagesima|10|20 75|60 63
+Quinquagesima|Quinquagesima|10|21 87|20 22
+Lent 1|Sundays in Lent: 1|10|23 52|23 24
+Lent 2|2|10|51 69|26 24
+Lent 3|3|10|25 23|52 24
+Lent 4|4|10|26 71|25 24
+Lent 5|5|10|82 51|69 24
+Palm Sunday|6|10|27 29|28 24
+Easter|Easter Day|10|36 35|36 38
+Easter 1|Sundays after Easter: 1|10|37 40|35 38
+Easter 2|2|10|39 54|40 35
+Easter 3|3|10|37 54|38 40
+Easter 4|4|10|35 39|54 38
+Easter 5|5|10|37 38|40 54
+Ascension 1|Sunday after Ascension|11|41 43|42 44
+Pentecost|Whit Sunday|11|45 46|45 46
+Trinity Sunday|Trinity Sunday|11|47 48|47 48
+Trinity 1|Sundays after Trinity: 1|11|47 87|48 87
+Trinity 2|2|11|57 53|66 50
+Trinity 3|3|11|72 69|73 63
+Trinity 4|4|11|74 78|79 62
+Trinity 5|5|11|80 71|81 64
+Trinity 6|6|11|57 54|51 67
+Trinity 7|7|11|75 58|69 68
+Trinity 8|8|11|84 77|71 5
+Trinity 9|9|11|72 79|60 61
+Trinity 10|10|11|74 69|59 64
+Trinity 11|11|11|87 53|54 50
+Trinity 12|12|11|80 78|51 63
+Trinity 13|13|11|75 60|58 62
+Trinity 14|14|11|57 55|85 92
+Trinity 15|15|11|72 58|66 76
+Trinity 16|16|11|74 52|54 67
+Trinity 17|17|11|75 49|53 22
+Trinity 18|18|11|80 39|52 5
+Trinity 19|19|11|84 25|49 92
+Trinity 20|20|11|87 53|51 70
+Trinity 21|21|11|57 54|49 68
+Trinity 22|22|11|72 55|54 67
+Trinity 23|23|11|74 60|58 64
+Trinity 24|24|11|75 59|83 63
+Trinity 25|25|11|80 82|59 62
+Trinity 26|26|11|84 83|86 61
+St Andrew|St. Andrew|12|93 58|94 58
+St Thomas|S. Thomas|12|93 58|94 58
+Christmas|Christmas Day|12|6 8|7 9
+St Stephen|S. Stephen|12|10 94|10 94
+St John Evangelist|S. John|12|11 58|12 58
+Holy Innocents|Innocents' Day|12|13 14|13 14
+New Year (Circumcision)|Circumcision|12|15 8|15 9
+Epiphany|Epiphany|12|16 17|19 18
+Conversion of St Paul|Conversion of S. Paul|12|93 94|93 94
+Purification|Purific. of B. V. Mary|12|95 96|95 96
+St Matthias|S. Matthias|12|93 94|93 94
+Annunciation|Annunciation|12|96 51|96 5
+Holy Week Monday|Monday before Easter|12|29 32|31 32
+Holy Week Tuesday|Tuesday|12|28 32|30 32
+Holy Week Wednesday|Wednesday|12|30 29|29p 32
+Maundy Thursday|Thursday|12|29 31|31 32
+Good Friday|Good Friday|12|29 31|88 32
+Holy Saturday|Easter Eve|12|33 34|33 34
+Easter Monday|Monday in Easter Week|12|35 40|38 37
+Easter Tuesday|Tuesday in Easter Week|12|37 38|39 40
+St Mark|S. Mark|12|97 66|97 66
+SS Philip and James|SS. Philip and James|12|93 94|93 94
+Ascension|Ascension Day|12|41 42|41 42
+Pentecost Monday|Monday in Whitsun Week|12|45 46|45 46
+Pentecost Tuesday|Tuesday in Whitsun Week|12|45 46|45 46
+St Barnabas|S. Barnabas|12|93 94|93 94
+St John Baptist|S. John Baptist|12|98 4|98 4
+St Peter|St. Peter|12|93 94|93 94
+St James|S. James|12|93 94|93 94
+St Bartholomew|S. Bartholomew|12|93 94|93 94
+St Matthew|S. Matthew|12|97 58|97 58
+St Michael|S. Michael|12|99 81|99 81
+St Luke|S. Luke|12|97 58|97 58
+SS Simon and Jude|SS. Simeon and Jude|12|93 94|93 94
+All Saints|All Saints|12|100 58|100 83
+Ash Wednesday|Ash Wednesday|12|23 52|23 52
+Dedication|Dedication of a Church|12|88 89|88 89
+# "Hymn 90, for 'Ember Week,' ... may also be used at discretion, instead of the ordinary Hymns for the Sunday"
+Ember Days|Ember Week|9|90|

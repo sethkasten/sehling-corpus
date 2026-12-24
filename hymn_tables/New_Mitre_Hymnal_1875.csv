@@ -173,7 +173,7 @@ seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_lan
 172,4th Sunday after Trinity,,155,,13,There is a land of rest,,,,,Trinity 4,,,,
 173,5th Sunday after Trinity,,107,,13,"Lord God, the Holy Ghost",,,,certain,Trinity 5,,LBW 162,"Lord God, the Holy Ghost",
 174,5th Sunday after Trinity,,108,,13,"Soldiers of Christ, arise!",,,,certain,Trinity 5,,TLH 450,"Soldiers of Christ, Arise",
-175,5th Sunday after Trinity,,159,,13,Let all on earth with songs rejoice,,,,,Trinity 5,,,,
+175,5th Sunday after Trinity,,159,,13,Let all on earth with songs rejoice,,Exultet orbis gaudiis,Latin,certain,Trinity 5,,,,
 176,5th Sunday after Trinity,,180,,13,"Go forward, Christian soldier",,,,,Trinity 5,,,,
 177,6th Sunday after Trinity,,109,,13,"Nearer, my God, to Thee",,,,certain,Trinity 6,,TLH 533,"Nearer, My God to Thee",
 178,6th Sunday after Trinity,,153,,13,"Jerusalem, my happy home",,,,certain,Trinity 6,,LSB 673,"Jerusalem, My Happy Home",
@@ -231,7 +231,7 @@ seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_lan
 230,19th Sunday after Trinity,,136,,13,"Jesus, Refuge of my soul",,,,probable,Trinity 19,,TLH 345,"Jesus, Lover of My Soul","Wesley's ""Jesus, lover of my soul"", altered"
 231,19th Sunday after Trinity,,142,,13,Weary of earth and laden with my sin,,,,certain,Trinity 19,,TLHy 484,Weary of Earth and Laden with My Sin,
 232,19th Sunday after Trinity,,146,,13,Jehovah hath spoken,,,,,Trinity 19,,,,
-233,20th Sunday after Trinity,,137,,13,See the leaves around us falling,,,,probable,Trinity 20,,TBW67 375,The Leaves Around Me Falling,"Horne's hymn, altered"
+233,20th Sunday after Trinity,,137,,13,See the leaves around us falling,,,,,Trinity 20,,,,"Horne's hymn, altered"
 234,20th Sunday after Trinity,,138,,13,Sing we merrily to God,,,,,Trinity 20,,,,
 235,20th Sunday after Trinity,,102,,13,"O God, my inmost soul convert",,,,probable,Trinity 20,,CHL 692,"O God, Mine Inmost Soul Convert","the index's first line has ""mine inmost"""
 236,20th Sunday after Trinity,,21,,13,Day of wrath! O dreadful day,,"Dies irae, dies illa",Latin,certain,Trinity 20,,,,a version of the Dies irae that the index lacks

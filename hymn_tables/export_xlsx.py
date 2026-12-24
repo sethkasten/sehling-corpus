@@ -278,8 +278,8 @@ def main():
         ('Compare by day — every hymn proposed for each day, with how many witnesses back it. Start here.', BODY),
         ('Matrix — one row per day, one column per witness.', BODY),
         ('All prescriptions — the full table, one row per prescription (of Jesperssøn\'s Gradual, the two parts its '
-         'entry below names, of Bornemisza\'s postil, the day\'s own songs, and of three Anglican lists, the morning\'s '
-         'psalm or hymn, as their entry says), with autofilter.', BODY),
+         'entry below names, of Bornemisza\'s postil, the day\'s own songs, and of ten Anglican lists, the morning\'s '
+         'psalms or hymns or the first hymn of the day, as their entry says), with autofilter.', BODY),
         ('Witnesses — who each witness is, which document they were read from, and its church tradition.', BODY),
         ('', BODY),
         ('Two layers of evidence — do not flatten them', BOLD),
@@ -843,7 +843,23 @@ def main():
          '1800, one to four to a day, chosen anew in his edition of 1821, which is a witness of its own: the two agree on a '
          'day\'s hymn only eight times; the psalm or hymn before the morning sermon in Thomas Hartwell Horne\'s "Manual of '
          'Parochial Psalmody" (1829), and in the "Table of Approximate Use" of George Rorison\'s "Hymns adapted to the Church '
-         'Services" (second edition, 1860), whose other places in the service, morning and evening, are in hymns.db only. A '
+         'Services" (second edition, 1860), whose other places in the service, morning and evening, are in hymns.db only; '
+         'the psalms and hymns that the index of Thomas Cotterill\'s "Selection of Psalms and Hymns" (1829) finds '
+         'applicable to each Sunday\'s lessons, collect, Epistle or Gospel, one to nine, by page (of two pieces that begin '
+         'on a page, the one that suits the day, or both); the one or two psalms and hymns of each Sunday and holy day in '
+         'Henry Alford\'s "Psalms and Hymns" (1844), and the first of the four hymns, meant for the Introit, in his "Year '
+         'of Praise" (1867), with the one hymn of the lesser days; the two morning hymns of James Russell Woodford\'s '
+         '"Hymns, arranged for the Sundays and Holy-days" (1855); the four hymns proper to each Sunday, one or two on '
+         'other days, of "A Church Hymn Book" by three clergymen (1855); the first of the four or so hymns of each day in '
+         'Thomas Darling\'s "Hymns for the Church of England" (1860), which he calls the most appropriate where only one is'
+         ' wanted; the two morning hymns of B. P. Carlyle\'s "Manual of Psalmody" (second edition, 1861), and all that it '
+         'gives the holy days; the morning hymns of the "Church Hymn Book" of the dioceses of Toronto and Ontario (third '
+         'edition, 1863) and of William Mercer\'s "Church Psalter and Hymn Book" (1864), with their alternatives; the hymns'
+         ' that W. E. Green\'s "Book of Church Hymns" (1865) prints under each day, mostly three; the eight hymns that the '
+         'Hymnal Companion to the Book of Common Prayer (1877) suggests for each Sunday, and four or so for the holy days;'
+         ' and the hymns that the Westminster Abbey Hymn-Book (1883) prints under each day, those of the Sundays after '
+         'Trinity left out because the book does not divide them by Sunday. The other hymns of Woodford, Darling, Carlyle,'
+         ' Toronto, Mercer, Green and Alford, with their places in the service, are in hymns.db only. A '
          'psalm is named by the first line sung, so that two portions of one psalm, or its Old Version and its New, are two hymns. '
          'Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '

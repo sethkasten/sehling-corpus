@@ -1,0 +1,96 @@
+# E. H. Bickersteth, ed., The Hymnal Companion to the Book of Common Prayer, with accompanying tunes, rev. ed. (London: Sampson Low, 1877), pp. xxii-xxiv:
+# "Psalms and Hymns proper for Sundays", "... for Holy Days". day label | day as printed | page | PDF page | numbers (* = "with proper stanza"; 239a, b, c = the parts 239 1, 2, 3)
+Advent 1|First Sunday of Advent|xxii|24|54 64 71 517 67 115 61 13
+Advent 2|Second|xxii|24|45 72 263 58 261 63 260 66
+Advent 3|Third|xxii|24|55 62 68 113 59 211 69 30
+Advent 4|Fourth|xxii|24|8 56 60 116 368 65 57 70
+Sunday after Christmas|First Sund. after Christmas|xxii|24|1 80 527 82 81 83 84 85
+Christmas 2|Second|xxii|24|537 90 529 203 232 299 302 21
+Epiphany 1|First Sunday after Epiphany|xxii|24|3 93 94 88 112 89 264 214
+Epiphany 2|Second|xxii|24|95 228 311 100 114 369 376 16
+Epiphany 3|Third|xxii|24|96 245 312 101 117 395 370 277
+Epiphany 4|Fourth|xxii|24|97 285 356 106 118 453 475 23
+Epiphany 5|Fifth|xxii|24|98 291 450 107 318 465 498 28
+Epiphany 6|Sixth|xxii|24|490 403 122 108 397 458 466 530
+Septuagesima|Septuagesima Sunday|xxii|24|127 259 140 528 470 262 496 17
+Sexagesima|Sexagesima Sunday|xxii|24|134 46 205 292 365 147 378 339
+Quinquagesima|Quinquagesima Sunday|xxii|24|123 212 158 373 461 145 133 32
+Lent 1|First Sunday in Lent|xxii|24|5 35 119 380 488 138 150 19
+Lent 2|Second|xxii|24|155 382 121 128 467 139 126 11
+Lent 3|Third|xxii|24|156 148 489 129 135 385 305 281
+Lent 4|Fourth|xxii|24|36 149 387 130 136 141 468 25
+Lent 5|Fifth|xxii|24|144 526 124 131 37 175 389 142
+Palm Sunday|Sixth|xxii|24|160 137 125 132 161 159 162 143
+Easter|Easter Day|xxii|24|177 180 186 182 187 179 183 185
+Easter 1|First Sunday after Easter|xxii|24|7 181 184 178 188 268 273 24
+Easter 2|Second|xxii|24|189 195 53 325 358 451 499 197
+Easter 3|Third|xxii|24|190 202 359 287 452 504 513 198
+Easter 4|Fourth|xxii|24|191 246 497 303 360 517 523 366
+Easter 5|Fifth|xxii|24|192 252 237 341 505 361 514 549
+Ascension 1|Sunday after Ascension Day|xxii|24|221 218 219 220 224 240 234 238
+Pentecost|Whitsunday|xxii|24|241 242 44 244 249 251 253 537
+Trinity Sunday|Trinity Sunday|xxii|24|33 254 516 257 526 34 258 256
+Trinity 1|First Sunday after Trinity|xxii|24|6 223 265 298 520 541 362 26
+Trinity 2|Second|xxii|24|2 204 226 266 371 506 534 550
+Trinity 3|Third|xxii|24|199 332 267 372 10 239a 522 227
+Trinity 4|Fourth|xxii|24|201 508 269 229 333 239b 373 313
+Trinity 5|Fifth|xxii|24|9 334 270 374 524 239c 16 29
+Trinity 6|Sixth|xxii|24|209 357 509 271 542 18 335 230
+Trinity 7|Seventh|xxii|24|491 336 233 274 510 72 140 13
+Trinity 8|Eighth|xxii|24|11 275 525 531 337 82 167 236
+Trinity 9|Ninth|xxii|24|10 304 276 494 338 83 471 31
+Trinity 10|Tenth|xxii|24|206 306 278 546 71 342 502 483
+Trinity 11|Eleventh Sun. after Trinity|xxiii|25|345 14 279 307 93 404 85 27
+Trinity 12|Twelfth|xxiii|25|512 308 280 235 464 142 535 343
+Trinity 13|Thirteenth|xxiii|25|193 346 282 309 425 197 238 473
+Trinity 14|Fourteenth|xxiii|25|12 314 286 394 500 340 263 283
+Trinity 15|Fifteenth|xxiii|25|194 284 315 113 434 202 311 20
+Trinity 16|Sixteenth|xxiii|25|492 48 288 316 474 281 323 440
+Trinity 17|Seventeenth|xxiii|25|133 49 301 289 503 253 317 15
+Trinity 18|Eighteenth|xxiii|25|507 47 169 290 319 441 354 214
+Trinity 19|Nineteenth|xxiii|25|3 51 515 293 285 320 360 367
+Trinity 20|Twentieth|xxiii|25|207 294 191 224 321 467 475 18
+Trinity 21|Twenty first|xxiii|25|511 495 233 295 518 322 523 476
+Trinity 22|Twenty-second|xxiii|25|208 519 273 296 326 19 287 264
+Trinity 23|Twenty-third|xxiii|25|501 493 205 244 251 327 300 447
+Trinity 24|Twenty-fourth|xxiii|25|210 225 330 227 521 266 469 215
+Trinity 25|Twenty-fifth|xxiii|25|4 297 200 310 344 329 533 22
+Trinity 26|Twenty-sixth|xxiii|25|213 324 460 520 331 337 231 216
+St Andrew|St. Andrew|xxiii|25|110 318 351 353*
+St Thomas|St. Thomas|xxiii|25|265 268 353* 357
+Christmas|Nativity of Christ|xxiii|25|76 73 78 79 77 74 75 367
+St Stephen|St. Stephen|xxiii|25|220 352 353* 368
+St John Evangelist|St. John Evangelist|xxiii|25|9 295 360 353*
+Holy Innocents|Innocents' Day|xxiii|25|347 353* 443 445
+New Year (Circumcision)|Circumcision|xxiii|25|86 87 303 309
+Epiphany|Epiphany|xxiii|25|91 92 99 102 103 110 527
+Conversion of St Paul|Conversion of St. Paul|xxiii|25|310 322 353* 359
+Purification|Presentation of Christ|xxiii|25|95 96 348 349
+St Matthias|St. Matthias|xxiii|25|325 351 353* 363
+Annunciation|The Annunciation|xxiii|25|74 81 304 350
+Ash Wednesday|Ash Wednesday|xxiii|25|120 488 489 136 146 156 137 149
+Holy Week Monday|Monday before Easter|xxiii|25|134 138 163 488
+Holy Week Tuesday|Tuesday before Easter|xxiii|25|124 281 307 312
+Holy Week Wednesday|Wednesday before Easter|xxiii|25|129 133 140 476
+Maundy Thursday|Thursday before Easter|xxiii|25|164 171 172 489
+Good Friday|Good Friday|xxiii|25|166 170 173 547 165 163 167 168
+Holy Saturday|Easter Even|xxiii|25|174 176 475
+Easter Monday|Monday in Easter Week|xxiii|25|6 498 513 517
+Easter Tuesday|Tuesday in Easter Week|xxiii|25|2 181 499 504
+St Mark|St. Mark|xxiii|25|285 353* 359 361
+SS Philip and James|SS. Philip and James|xxiii|25|352 353* 355 370
+Ascension|Ascension Day|xxiii|25|217 218 222 224 225 226 227 237
+Pentecost Monday|Monday in Whitsun Week|xxiii|25|243 248 252 546
+Pentecost Tuesday|Tuesday in Whitsun Week|xxiii|25|247 250 246 245
+St Barnabas|St. Barnabas|xxiv|26|293 351 353* 374
+St John Baptist|St. John Baptist|xxiv|26|320 338 341 353*
+St Peter|St. Peter|xxiv|26|353* 354 368 370
+St James|St. James|xxiv|26|234 309 353* 361
+St Bartholomew|St. Bartholomew|xxiv|26|325 353* 355 358
+St Matthew|St. Matthew|xxiv|26|353* 304 311 315
+St Michael|St. Michael and All Angels|xxiv|26|364 365 366 367 24
+St Luke|St. Luke|xxiv|26|121 353* 373 374
+SS Simon and Jude|SS. Simon and Jude|xxiv|26|353* 319 321 322
+All Saints|All Saints|xxiv|26|354 368 369 370 452 480 494 528
+Ember Days|The Ember Days|xxiv|26|42 537 538 539 550
+Rogation Days|Rogation Days|xxiv|26|38 39 40 41

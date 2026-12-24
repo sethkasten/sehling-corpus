@@ -1,0 +1,92 @@
+# Henry Alford, ed., with Robert Hake and T. E. Jones, The Year of Praise, being Hymns, with Tunes, for the Sundays and Holidays of the Year (London: Strahan, 1867):
+# the hymns printed under each day, numbered i-iv within it. day label | day as printed | first hymn | last hymn
+Advent 1|First Sunday in Advent|1|4
+Advent 2|Second Sunday in Advent|5|8
+Advent 3|Third Sunday in Advent|9|12
+Advent 4|Fourth Sunday in Advent|13|16
+Christmas|Christmas Day|17|20
+St Stephen|St Stephen's Day|21|21
+St John Evangelist|St John's Day|22|22
+Holy Innocents|The Innocents' Day|23|23
+Sunday after Christmas|Sunday after Christmas|24|27
+New Year (Circumcision)|The Circumcision of Christ|28|31
+Epiphany|The Epiphany|32|35
+Epiphany 1|First Sunday after Epiphany|36|39
+Epiphany 2|Second Sunday after Epiphany|40|43
+Epiphany 3|Third Sunday after Epiphany|44|47
+Epiphany 4|Fourth Sunday after Epiphany|48|51
+Epiphany 5|Fifth Sunday after Epiphany|52|55
+Epiphany 6|Sixth Sunday after Epiphany|56|59
+Septuagesima|Septuagesima Sunday|60|63
+Sexagesima|Sexagesima Sunday|64|67
+Quinquagesima|Quinquagesima Sunday|68|71
+Ash Wednesday|Ash Wednesday|72|72
+Lent 1|First Sunday in Lent|73|76
+Lent 2|Second Sunday in Lent|77|80
+Lent 3|Third Sunday in Lent|81|84
+Lent 4|Fourth Sunday in Lent|85|88
+Lent 5|Fifth Sunday in Lent|89|92
+Palm Sunday|Sunday next before Easter|93|96
+Holy Week Monday|Monday before Easter|97|97
+Holy Week Tuesday|Tuesday before Easter|98|98
+Holy Week Wednesday|Wednesday before Easter|99|99
+Maundy Thursday|Thursday before Easter|100|100
+Good Friday|Good Friday|101|104
+Holy Saturday|Easter Even|105|105
+Easter|Easter Day|106|109
+Easter Monday|Monday in Easter Week|110|110
+Easter Tuesday|Tuesday in Easter Week|111|111
+Easter 1|First Sunday after Easter|112|115
+Easter 2|Second Sunday after Easter|116|119
+Easter 3|Third Sunday after Easter|120|123
+Easter 4|Fourth Sunday after Easter|124|127
+Easter 5|Fifth Sunday after Easter|128|131
+Ascension|Ascension Day|132|133
+Ascension 1|Sunday after Ascension Day|134|137
+Pentecost|Whit Sunday|138|141
+Pentecost Monday|Monday in Whitsun Week|142|142
+Pentecost Tuesday|Tuesday in Whitsun Week|143|143
+Trinity Sunday|Trinity Sunday|144|147
+Trinity 1|First Sunday after Trinity|148|151
+Trinity 2|Second Sunday after Trinity|152|155
+Trinity 3|Third Sunday after Trinity|156|159
+Trinity 4|Fourth Sunday after Trinity|160|163
+Trinity 5|Fifth Sunday after Trinity|164|167
+Trinity 6|Sixth Sunday after Trinity|168|171
+Trinity 7|Seventh Sunday after Trinity|172|175
+Trinity 8|Eighth Sunday after Trinity|176|179
+Trinity 9|Ninth Sunday after Trinity|180|183
+Trinity 10|Tenth Sunday after Trinity|184|187
+Trinity 11|Eleventh Sunday after Trinity|188|191
+Trinity 12|Twelfth Sunday after Trinity|192|195
+Trinity 13|Thirteenth Sunday after Trinity|196|199
+Trinity 14|Fourteenth Sunday after Trinity|200|203
+Trinity 15|Fifteenth Sunday after Trinity|204|207
+Trinity 16|Sixteenth Sunday after Trinity|208|211
+Trinity 17|Seventeenth Sunday after Trinity|212|215
+Trinity 18|Eighteenth Sunday after Trinity|216|219
+Trinity 19|Nineteenth Sunday after Trinity|220|223
+Trinity 20|Twentieth Sunday after Trinity|224|227
+Trinity 21|Twenty-first Sunday after Trinity|228|231
+Trinity 22|Twenty-second Sunday after Trinity|232|235
+Trinity 23|Twenty-third Sunday after Trinity|236|239
+Trinity 24|Twenty-fourth Sunday after Trinity|240|243
+Trinity 25|Twenty-fifth Sunday after Trinity|244|247
+St Andrew|St Andrew's Day|248|248
+St Thomas|St Thomas the Apostle|249|249
+Conversion of St Paul|The Conversion of St Paul|250|250
+Purification|The Purification of St Mary|251|251
+St Matthias|St Matthias's Day|252|252
+Annunciation|The Annunciation of the Blessed Virgin Mary|253|253
+St Mark|St Mark's Day|254|254
+SS Philip and James|St Philip and St James's Day|255|255
+St Barnabas|St Barnabas the Apostle|256|256
+St John Baptist|St John the Baptist's Day|257|257
+St Peter|St Peter's Day|258|258
+St James|St James the Apostle|259|259
+St Bartholomew|St Bartholomew the Apostle|260|260
+St Matthew|St Matthew the Apostle|261|261
+St Michael|St Michael and All Angels|262|262
+St Luke|St Luke the Evangelist|263|263
+SS Simon and Jude|St Simon and St Jude, Apostles|264|264
+All Saints|All Saints' Day|265|265

@@ -59,8 +59,9 @@ The lexicon gives one for its hymns; the others take one from `suggest()` or fro
 
 ## The Anglican books (`anglican/`)
 
-Seven English books of 1709–1860, read in December 2026 from the scans of the Internet Archive. `<book>_table.txt` gives each
+Nineteen English and Canadian books of 1709–1883, read in December 2026 from the scans of the Internet Archive. `<book>_table.txt` gives each
 day and what the book names for it; `<book>_lines.txt`, where the table cites hymns by number or page, their first lines;
 `romaine1775_notes.txt`, Romaine's notes on his psalms, in full. The head of each file says how to read it. `rows.py` turns
-them into rows, `names.py` finds a first line in the Lutheran Hymn Index, and `write_lists.py` names the hymns and writes
-the seven CSVs that `merge_anglican.py` loads.
+them into rows, `names.py` finds a first line in the Lutheran Hymn Index, and `write_lists.py` names the hymns of the
+seven books of 1709–1860 loaded first and `write_lists_1829_1883.py` those of the twelve loaded after them; they write the
+CSVs that `merge_anglican.py` loads.

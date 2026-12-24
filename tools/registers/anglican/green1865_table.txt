@@ -1,0 +1,101 @@
+# W. E. Green, A Book of Church Hymns (London, 1865): the hymns printed under each day; no. 1 is headed "Morning.", no. 3 "Evening.", and after no. 3 stands
+# "The three preceding Hymns may be used throughout Advent." day label | day as printed | first hymn | last hymn
+Advent 1|First Sunday in Advent|1|5
+Advent 2|Second Sunday in Advent|6|8
+Advent 3|Third Sunday in Advent|9|11
+Advent 4|Fourth Sunday in Advent|12|14
+Christmas Eve|Christmas Eve|15|16
+Christmas|Christmas Day|17|23
+St Stephen|St Stephen's Day|24|25
+St John Evangelist|St John the Evangelist's Day|26|27
+Holy Innocents|The Innocents' Day|28|29
+Sunday after Christmas|Sunday after Christmas|30|32
+New Year (Circumcision)|The Circumcision|33|34
+Sunday after New Year|Sunday after the Circumcision|35|36
+Epiphany|The Epiphany|37|42
+Epiphany 1|First Sunday after the Epiphany|43|45
+Epiphany 2|Second Sunday after the Epiphany|46|48
+Epiphany 3|Third Sunday after the Epiphany|49|51
+Epiphany 4|Fourth Sunday after the Epiphany|52|53
+Epiphany 5|Fifth Sunday after the Epiphany|54|55
+Epiphany 6|Sixth Sunday after the Epiphany|56|57
+Septuagesima|Septuagesima Sunday|58|60
+Sexagesima|Sexagesima Sunday|61|63
+Quinquagesima|Quinquagesima Sunday|64|66
+Ash Wednesday|Ash Wednesday|67|69
+Lent 1|First Sunday in Lent|70|72
+Lent 2|Second Sunday in Lent|73|75
+Lent 3|Third Sunday in Lent|76|78
+Lent 4|Fourth Sunday in Lent|79|81
+Lent 5|Fifth Sunday in Lent|82|85
+Palm Sunday|Sunday next before Easter|86|89
+Holy Week Monday|Monday before Easter|90|91
+Holy Week Tuesday|Tuesday before Easter|92|93
+Holy Week Wednesday|Wednesday before Easter|94|95
+Maundy Thursday|Thursday before Easter|96|97
+Good Friday|Good Friday|98|101
+Holy Saturday|Easter Eve|102|105
+Easter|Easter Day|106|110
+Easter Monday|Easter Monday|111|111
+Easter Tuesday|Easter Tuesday|112|112
+Easter 1|First Sunday after Easter|113|115
+Easter 2|Second Sunday after Easter|116|118
+Easter 3|Third Sunday after Easter|119|121
+Easter 4|Fourth Sunday after Easter|122|124
+Easter 5|Fifth Sunday after Easter|125|127
+Ascension Eve|Ascension Eve|128|128
+Ascension|Ascension Day|129|132
+Ascension 1|Sunday after Ascension Day|133|136
+Whitsun Eve|Whitsun-Eve|137|139
+Pentecost|Whitsunday|140|144
+Whitsun week|Monday and Tuesday in Whitsun-week|145|145
+Trinity Sunday|Trinity Sunday|146|151
+Trinity 1|First Sunday after Trinity|152|154
+Trinity 2|Second Sunday after Trinity|155|157
+Trinity 3|Third Sunday after Trinity|158|160
+Trinity 4|Fourth Sunday after Trinity|161|163
+Trinity 5|Fifth Sunday after Trinity|164|166
+Trinity 6|Sixth Sunday after Trinity|167|169
+Trinity 7|Seventh Sunday after Trinity|170|172
+Trinity 8|Eighth Sunday after Trinity|173|175
+Trinity 9|Ninth Sunday after Trinity|176|178
+Trinity 10|Tenth Sunday after Trinity|179|181
+Trinity 11|Eleventh Sunday after Trinity|182|184
+Trinity 12|Twelfth Sunday after Trinity|185|187
+Trinity 13|Thirteenth Sunday after Trinity|188|190
+Trinity 14|Fourteenth Sunday after Trinity|191|193
+Trinity 15|Fifteenth Sunday after Trinity|194|196
+Trinity 16|Sixteenth Sunday after Trinity|197|199
+Trinity 17|Seventeenth Sunday after Trinity|200|202
+Trinity 18|Eighteenth Sunday after Trinity|203|205
+Trinity 19|Nineteenth Sunday after Trinity|206|208
+Trinity 20|Twentieth Sunday after Trinity|209|211
+Trinity 21|Twenty-first Sunday after Trinity|212|214
+Trinity 22|Twenty-second Sunday after Trinity|215|216
+Trinity 23|Twenty-third Sunday after Trinity|217|218
+Trinity 24|Twenty-fourth Sunday after Trinity|219|220
+Trinity 25|Twenty-fifth Sunday after Trinity|221|223
+St Andrew|St Andrew's Day|224|224
+St Thomas|St Thomas the Apostle|225|226
+Conversion of St Paul|The Conversion of St Paul|227|228
+Purification|The Purification of St Mary|229|229
+St Matthias|St Matthias's Day|230|230
+Annunciation|The Annunciation of the Blessed Virgin Mary|231|232
+St Mark|St Mark's Day|233|233
+SS Philip and James|St Philip and St James's Day|234|234
+St Barnabas|St Barnabas the Apostle|235|235
+St John Baptist|St John the Baptist's Day|236|237
+St Peter|St Peter's Day|238|238
+St James|St James the Apostle|239|239
+St Bartholomew|St Bartholomew the Apostle|240|240
+St Matthew|St Matthew the Apostle|241|241
+St Michael|St Michael and All Angels|242|243
+St Luke|St Luke the Evangelist|244|244
+SS Simon and Jude|St Simon and St Jude, Apostles|245|245
+All Saints|All Saints' Day|246|249
+Ember Days|Ember Weeks: Advent|281|281
+Ember Days|Ember Weeks: Lent|282|282
+Ember Days|Ember Weeks: Whitsuntide|283|283
+Ember Days|Ember Weeks: September|284|284
+Rogation Days|Rogation Days|285|286
+Transfiguration|The Transfiguration|351|351

@@ -1,0 +1,257 @@
+# number | first line | PDF page
+1|Wake! a voice is sounding nigh|17
+2|O Word Eternal! who wast God|18
+3|Maker of the starry sphere|19
+4|The Advent of our God|20
+5|Hosanna to the Living Lord|21
+6|The Lord will come! the earth shall quake|22
+7|Lo! He comes, with clouds descending|22
+8|Lord Jesu Christ, with us abide|24
+9|On Jordan's bank the Baptist's cry|24
+10|Jesus, Thy Church with longing eyes|25
+11|O Saviour, is Thy promise fled|26
+12|O come, O come, Emmanuel|27
+13|Come, Thou long-expected Jesus|28
+14|Hark! the glad sound! the Saviour comes|29
+15|Ye heavens, O haste your dews to shed|30
+16|Come, Lord Jesus, take Thy rest|31
+17|Hark! the herald angels sing|32
+18|While shepherds watched their flocks by night|33
+19|O come, all ye faithful|34
+20|Of the Father's Love begotten|35
+21|Bright and joyful is the morn|36
+22|God from on high hath heard|37
+23|Angels, from the realms of glory|38
+24|First of Martyrs, he whose name|39
+25|The Son of God goes forth to war|40
+26|Word Supreme, before creation|41
+27|Expelled by tyrant's harsh command|42
+28|The hymn for Infant Martyrs raise|43
+29|Glory to Thee, O Lord|44
+30|Behold from heaven a Saviour sent|45
+31|Joy to the world! the Lord is come|46
+32|Children of the Heavenly King|47
+33|O blessed day, when first was poured|48
+34|The Word, who dwelt above the skies|49
+35|'Tis for conquering kings to gain|50
+36|Jesus! Name of wondrous love|51
+37|Bethlehem! of noblest cities|52
+38|Hail the day, when in the sky|52
+39|Why, cruel Herod, quake with fear|53
+40|Sons of men, behold from far|54
+41|The race that long in darkness pined|55
+42|Jesu!—the very thought is sweet|56
+43|Bright was the guiding star that led|57
+44|In stature grows the heavenly Child|58
+45|Jesu! behold, the Wise from far|58
+46|Thou that art the Father's Word|60
+47|O Hand of bounty, largely spread|61
+48|Hail to the Lord's Anointed|61
+49|Holy Jesus, Saviour blest|63
+50|Behold! the Mountain of the Lord|64
+51|Oh for a thousand tongues to sing|65
+52|Jesu, lover of my soul|66
+53|Incarnate God, the soul that knows|67
+54|The angel comes, he comes to reap|68
+55|O Christ, the Light of heavenly day|68
+56|Songs of thankfulness and praise|69
+57|O very God of very God|71
+58|Creator of the world, to Thee|72
+59|There is a book, who runs may read|72
+60|Come, labour on|74
+61|Jesu, Creator of the world|75
+62|He who once in righteous vengeance|76
+63|Almighty God! Thy word is cast|77
+64|How blest were they who walked in love|77
+65|Lord of mercy and of might|78
+66|Great Mover of all hearts, whose Hand|79
+67|Once more the solemn season calls|80
+68|O merciful Creator, hear|81
+69|O Lord, turn not Thy face from me|81
+70|Forty days and forty nights|83
+71|Have mercy, Lord, on me|84
+72|With trembling awe we come|85
+73|Oh help us, Lord! each hour of need|85
+74|Christian! dost thou see them|86
+75|Lord, when we bend before Thy throne|87
+76|Jesu, Lord, we kneel before Thee|87
+77|O Christ, Redeemer, Saviour, Lord|89
+78|Lord, as to Thy dear Cross we flee|90
+79|Lord, in this Thy mercy's day|90
+80|Mourning o'er our great transgressions|91
+81|Come, ye souls, by sin afflicted|92
+82|The royal banner is unfurled|93
+83|Weep, holy Angels, lo! your God|94
+84|We sing the praise of Him who died|95
+85|Rock of Ages, cleft for me|96
+86|Now glory, praise, and honour be|97
+87|Ride on! ride on in majesty|98
+88|Now, my soul, thy voice upraising|99
+89|When I survey the wondrous Cross|100
+90|O Thou, who, through this holy week|101
+91|Sion's Daughter, weep no more|101
+92|Lord Jesu, when we stand afar|102
+93|Go to dark Gethsemane|103
+94|This day, remote from earth's rude noise|104
+95|Saviour, when in dust to Thee|104
+96|Now, my tongue, the mystery telling|106
+97|O the mystery, passing wonder|107
+98|See the destined day arise|108
+99|O come and mourn with me awhile|109
+100|Overwhelmed in depths of woe|110
+101|Behold the Lamb of God! Behold, believe, and live|111
+102|Resting from His work to-day|112
+103|Thou, sore oppress'd|113
+104|In the tomb behold He lies|114
+105|All is o'er; the pain, the sorrow|115
+106|Jesus Christ is risen to-day|116
+107|Christ the Lord is risen to-day|116
+108|Hallelujah! Hallelujah! Finished is the battle now|117
+109|At the Lamb's high feast we sing|118
+110|'Tis the Day of Resurrection|119
+111|He is risen, He is risen|120
+112|Come see the place where Jesus lay|121
+113|Christ the Lord is risen again|122
+114|Jesus lives! no longer now|123
+115|Come, and let us drink of that New River|124
+116|Jesus, the Shepherd of the sheep|125
+117|Saviour, we would be Thy sheep|126
+118|Lord, be Thou our strength in weakness|126
+119|Son of Man, to Thee we cry|127
+120|Jesus, Thy love unbounded|128
+121|We sing His love, who once was slain|129
+122|O Saviour, may we never rest|130
+123|O God, Thy grace and blessing give|131
+124|Mighty Saviour, gracious King|132
+125|Holy Jesus, in whose Name|132
+126|Hail, Thou once-despised Jesus|133
+127|Come Holy Ghost, Creator, come|135
+128|O Christ, our hope, our heart's desire|136
+129|Hail the day that sees Him rise|137
+130|O Thou eternal King most High|138
+131|Our Lord is risen from the dead|139
+132|The Saviour stood on Olivet|140
+133|The Head that once was crowned with thorns|141
+134|Where high the heavenly Temple stands|142
+135|O Christ, who hast prepared a place|143
+136|Thou art gone up on high|143
+137|Ruler of the hosts of light|144
+138|Come, Heavenly Spirit, come|145
+139|Holy Ghost! the Comforter|146
+140|Come, Holy Ghost, our souls inspire|148
+141|Come, mild and holy Dove|148
+142|Thou, who camest from above, Bringing light|150
+143|Creator Spirit, by whose aid|150
+144|Spirit of mercy, truth, and love|151
+145|Holy Ghost, dispel our sadness|152
+146|Holy, holy, holy, Lord God Almighty|153
+147|Mighty Father! Blessed Son|154
+148|Round the Lord in glory seated|154
+149|Parent of all, whose love displayed|155
+150|Father of heaven, whose love profound|156
+151|Have mercy on us, God most high|157
+152|We love Thee, Lord, yet not alone|158
+153|In glorious majesty, how great|158
+154|Our God is love; and all His saints|159
+155|Father of love, our Guide and Friend|160
+156|Walk in the light! so shalt thou know|161
+157|Saviour, Source of every blessing|162
+158|Who trusts in God, a strong abode|163
+159|Jesus, seek Thy wandering sheep|164
+160|Hark! through the courts of heaven|164
+161|God is love: His mercy brightens|165
+162|Light of the lonely pilgrim's heart|166
+163|Light of those whose dreary dwelling|167
+164|Jesu! guide our way|168
+165|How sweet, how heavenly is the sight|168
+166|We lift our eyes to yonder hills|169
+167|Blest be Thy love, dear Lord|170
+168|Lord Jesus, are we one with Thee|170
+169|With Christ we share a mystic grave|171
+170|Lord of power, Lord of might|172
+171|All wondering on the desert ground|173
+172|Captain of Israel's host, and Guide|174
+173|O blessing rich, for sons of men|175
+174|Abba, Father, while we sing|175
+175|O King of kings, before whose throne|176
+176|Jesus! lead us with Thy power|177
+177|O Lord, refresh Thy flock|178
+178|Guide me, O Thou great Jehovah|179
+179|O Lord! Thy wing outspread|179
+180|Did Christ o'er sinners weep|180
+181|Holy Ghost! whose fire celestial|181
+182|Creator of mankind|182
+183|Lord, like the publican, I stand|183
+184|Gracious Spirit, Love divine|183
+185|Lead us, heavenly Father, lead us|184
+186|When God of old came down from heaven|185
+187|As when the Hebrew prophet raised|186
+188|Hear, Holy Father, God of heaven|187
+189|O God! our fathers have declared|188
+190|How beauteous are their feet|189
+191|Our blest Redeemer, ere He breathed|189
+192|Lord! whose love, in power excelling|190
+193|Oh! for a heart to praise my God|191
+194|O Lord, how happy should we be|192
+195|Commit thou all thy griefs|193
+196|God moves in a mysterious way|194
+197|Through all the changing scenes of life|195
+198|O God of our salvation, Lord|196
+199|Come, Holy Ghost, Who ever One|196
+200|Oh, that the Lord would guide my ways|197
+201|Jesus, Lord, we look to Thee|198
+202|O Holy Spirit, Lord of grace|198
+203|Come, gracious Spirit, Heavenly Dove|199
+204|Faint not, Christian, though the road|200
+205|Lord, Thy children guide and keep|201
+206|Come, Holy Spirit, heavenly Dove|202
+207|Lord, may we never, save to One|203
+208|When on the Cross Thy life-blood streamed|204
+209|Ye servants of the Lord|205
+210|Lo, the feast is spread to-day|206
+211|Thou, who hast called us by Thy Word|207
+212|Soldiers of Christ, arise|207
+213|Oft in sorrow, oft in woe|208
+214|Oh! happy is the man who hears|209
+215|Dearer, Lord, Thy statutes far|210
+216|Almighty God, in humble prayer|211
+217|Let me be with Thee where Thou art|212
+218|The Lord of Might from Sinai's brow|212
+219|Oh! for a closer walk with God|213
+220|Friends and parents lingered weeping|214
+221|Lord, Thou hast known mine inmost mind|215
+222|Thou, Lord, the Living Bread|215
+223|On the mountain's top appearing|216
+224|O Jesus, Source of holiness|217
+225|O Thou, Who didst, with love untold|218
+226|We walk by faith, and not by sight|219
+227|The Spoiler fierce is lying low|220
+228|The great Apostle, called by grace|221
+229|Sion, ope thy hallowed dome|222
+230|Let all on earth with songs rejoice|223
+231|Praise we the Lord this day|224
+232|Virgin-born! we bow before Thee|225
+233|Christ's everlasting messengers|225
+234|O Jesu Lord, the Way, the Truth|226
+235|Brightly did the light divine|227
+236|When Christ the Lord would come on earth|228
+237|Lo! from the desert homes|229
+238|Creator of the rolling flood|230
+239|Oh what, if we are Christ's|231
+240|Blessed are they whose hearts are pure|232
+241|Jesus calls us o'er the tumult|233
+242|Around the throne of God a band|234
+243|Thine Angels, Christ! we laud in solemn lays|235
+244|Lift high the song of praise|235
+245|Let the Church of God rejoice|236
+246|Jerusalem, the holy|237
+247|How bright these glorious spirits shine|238
+248|What are these in bright array|239
+249|O God, in whom the happy dead|240
+281|O King of Salem, Prince of Peace|268
+282|O Lord, we come before Thee now|268
+283|The Saviour, when to heaven He rose|269
+284|Pour out Thy Spirit from on high|270
+285|Lord, in Thy Name Thy servants plead|271
+286|Lord, teach us how to pray aright|272
+351|Amongst His twelve Apostles|332

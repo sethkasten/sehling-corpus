@@ -65,10 +65,9 @@ NA={'What shall we render unto thee, thou glorious Lord':'What shall we render u
  }
 BYBOOK={('romaine','Behold how good a thing it is'):'Behold how good a thing it is, And how becoming well',('rorison','Behold how good a thing it is'):'Behold how good a thing it is, How fair a sight to see'}
 anglican=collections.defaultdict(list)
-for w,p,_v,_n in M.LISTS:
-    if p in NEW.values(): continue
+for w,p,_v,_n in M.LISTS[:17]:               # those loaded before these seven
     for e in M.entries(p): anglican[key(e['first_line'])].append((w,e))
-books={k:f() for k,f in rows.B.items()}
+books={k:f() for k,f in rows.B.items() if k in NEW}
 for k in books:
     for r in books[k]: r['first_line']=full.get(r['first_line'],r['first_line'])
 used=set()

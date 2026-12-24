@@ -1,0 +1,65 @@
+# Thomas Cotterill, A Selection of Psalms and Hymns for Public and Private Use, adapted to the Festivals of the Church of England (1829), pp. 269-270 (the second misprinted "207"):
+# "Index of Psalms and Hymns, applicable to the Lessons, Collects, Gospels, or Epistles, of every Sunday throughout the Year". day label | day as printed | page | PDF page | numbers
+# p. 207, Trinity 2, 7 and 9: numbers partly scraped in the copy, read on the image
+# The numbers are pages. Where two pieces begin on a page, the letter says which is taken (a the first, b the second): the one whose words suit the
+# lessons, collect, Epistle or Gospel of the day; "ab" where both suit it equally or neither clearly does, and then both are given.
+Advent 1|First Sunday in Advent|269|289|34 153 202a 234a
+Advent 2|Second|269|289|127 128 244b
+Advent 3|Third|269|289|71 204a 209
+Advent 4|Fourth|269|289|79b 107b
+Christmas|Christmas Day|269|289|60 61b 199a 200 201
+St Stephen|St. Stephen's Day|269|289|147
+Holy Innocents|Innocents' Day|269|289|202b
+Sunday after Christmas|Sunday after Christmas Day|269|289|199b
+Epiphany|Epiphany|269|289|26 27a 179a 203 247
+Epiphany 1|First Sunday after Epiphany|269|289|4ab
+Epiphany 2|Second|269|289|52 63
+Epiphany 3|Third|269|289|237a
+Epiphany 4|Fourth|269|289|98a 196
+Epiphany 5|Fifth|269|289|115a 152ab 245
+Epiphany 6|Sixth|269|289|241a 250
+Septuagesima|Septuagesima|269|289|224 233
+Sexagesima|Sexagessima|269|289|125b
+Quinquagesima|Quinquagesima|269|289|246a
+Lent 1|First Sunday in Lent|269|289|241b
+Lent 2|Second|269|289|88 5
+Lent 3|Third|269|289|50
+Lent 4|Fourth|269|289|67a 103b 104 217
+Lent 5|Fifth|269|289|84 208
+Palm Sunday|Sunday next before Easter|270|290|111 205
+Good Friday|Good Friday|270|290|63 64ab 65 205 206 207ab 208
+Easter|Easter Day|270|290|69 80 212 213ab 214 228
+Easter 1|First Sunday after Easter|270|290|73 89
+Easter 2|Second|270|290|12b 13 77b 149
+Easter 3|Third|270|290|69 242
+Easter 4|Fourth|270|290|117a 232b 243
+Easter 5|Fifth|270|290|103b 210ab
+Ascension|Ascension Day|270|290|14
+Ascension 1|Sunday after Ascension|270|290|82 83ab
+Pentecost|Whit-sunday|270|290|108 218b 223b
+Trinity Sunday|Trinity Sunday|270|290|90 94b 107a
+Trinity 1|First Sunday after Trinity|270|290|86b 97
+Trinity 2|Second|270|290|68 245
+Trinity 3|Third|270|290|119
+Trinity 4|Fourth|270|290|220 221a
+Trinity 5|Fifth|270|290|55ab 181
+Trinity 6|Sixth|270|290|79a
+Trinity 7|Seventh|270|290|95 103b 109a
+Trinity 8|Eighth|270|290|110 129a
+Trinity 9|Ninth|270|290|109a 124 207a
+Trinity 10|Tenth|270|290|16 225ab
+Trinity 11|Eleventh|270|290|72 168
+Trinity 12|Twelfth|270|290|27ab 71 138
+Trinity 13|Thirteenth|270|290|125a
+Trinity 14|Fourteenth|270|290|237a 220 221a 5
+Trinity 15|Fifteenth|270|290|207b 228
+Trinity 16|Sixteenth|270|290|219
+Trinity 17|Seventeenth|270|290|8b
+Trinity 18|Eighteenth|270|290|77a 160
+Trinity 19|Nineteenth|270|290|39 45
+Trinity 20|Twentieth|270|290|69 141 249ab
+Trinity 21|Twenty-first|270|290|131 143b
+Trinity 22|Twenty-second|270|290|85 117b
+Trinity 23|Twenty-third|270|290|16 19a
+Trinity 24|Twenty-fourth|270|290|88
+Trinity 25|Twenty-fifth|270|290|76 168 204b

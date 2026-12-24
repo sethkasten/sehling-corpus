@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Export the twenty-four Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
+"""Export the thirty-six Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
 readers of those lists: the hymns they give for the Sundays and holy days, with the days named as the Book of
 Common Prayer (1662) names them and in its order. It only reads hymns.db and the lists' CSVs (through
 export_xlsx.load() and merge_anglican); hymns.xlsx, the whole database's workbook, is export_xlsx.py's and
@@ -93,23 +93,70 @@ LISTS = [
   "Sundays, festivals and fasts, by their places in the service: after the third collect, before the Communion "
   "Service (the Introit) and before the sermon in the morning, and two places in the evening. The psalm or hymn "
   "before the morning sermon is given, with the passage of the day that it refers to."),
+ ('Cotterill, A Selection of Psalms and Hymns (1829)', 'Cotterill 1829', '1829', 'Church of England',
+  "Thomas Cotterill, A Selection of Psalms and Hymns for Public and Private Use, adapted to the Festivals of the "
+  "Church of England (1829): its 'Index of Psalms and Hymns, applicable to the Lessons, Collects, Gospels, or "
+  "Epistles, of every Sunday throughout the Year', one to nine for each. The index gives pages, not numbers. Where "
+  "two pieces begin on the page, the one that suits the day's lessons, collect, Epistle or Gospel is given, or both "
+  "where the choice is not clear, with a note."),
  ('Quebec, Psalms and Hymns (1834)', 'Quebec 1834', '1834', 'Church of England in Canada (Diocese of Quebec)',
   "A Selection of Psalms and Hymns for every Sunday and principal festival throughout the year, for the "
   "congregations of the Diocese of Quebec (Toronto, 1834): its general index gives each day three psalms of the "
   "New Version and one hymn (three at Christmas, two at Easter and Whitsun). The hymns are given."),
+ ('Alford, Psalms and Hymns (1844)', 'Alford 1844', '1844', 'Church of England',
+  "Henry Alford, vicar of Wymeswold, Psalms and Hymns, adapted to the Sundays and Holydays throughout the Year "
+  "(London: Rivington, 1844): the psalm and the hymn, or the one or two hymns, of each Sunday and holy day. Its "
+  "psalms are named by their number, its hymns numbered in Roman figures."),
  ('Stretton, Church Hymns (1850)', 'Stretton 1850', '1850', 'Church of England',
   "Henry Stretton, Church Hymns; or, Hymns for the Sundays, Festivals and other Seasons of the Ecclesiastical "
   "Year, as observed in the Church of England (London: Rivington, 1850): one to three hymns for each Sunday and "
   "holy day. Where a rubric lets a day's hymns serve the days after it, they are given on those days too. The "
   "hymns for Evensong and for occasions are not included."),
+ ('Woodford, Hymns, arranged for the Sundays and Holy-days (1855)', 'Woodford 1855', '1855', 'Church of England',
+  "James Russell Woodford, Hymns, arranged for the Sundays and Holy-days of the Church of England (London: Masters, "
+  "1855): its table gives each Sunday and holy day two hymns for the morning and two for the evening. The two of "
+  "the morning are given, with the hymn it has for the Ember Week. Its hymn 54, named for the morning of the sixth "
+  "Sunday after the Epiphany, the second and third after Easter, and the sixth and twenty-first after Trinity, is "
+  "on pages that the only scan lacks, and is left out."),
+ ('A Church Hymn Book, by three clergymen (1855)', 'Church Hymn Book 1855', '1855', 'Church of England',
+  "A Church Hymn Book, compiled by three clergymen (1855): its 'Hymns Proper for Sundays and Holy Days', four to a "
+  "Sunday, and one or two to most of the other days. No place in the service is named."),
+ ('Darling, Hymns for the Church of England (1860)', 'Darling 1860', '1860', 'Church of England',
+  "Thomas Darling, Hymns for the Church of England (London: Longman, 1860): its table gives each Sunday and holy "
+  "day four hymns or so, and says that 'when only one hymn is required for any day, the first hymn may be "
+  "considered as the one most appropriate for the day'. That first hymn is given."),
  ('Rorison, Hymns Adapted to the Church Services (1860)', 'Rorison 1860', '1860', 'Scottish Episcopal Church',
   "George Rorison, Hymns adapted to the Church Services throughout the Christian Year, with a selection of metrical "
   "psalms (2nd edition, London, 1860; first edition, 1850-51): its 'Table of Approximate Use throughout the Year', seven singings "
   "to each Sunday and holy day, four in the morning (after the third collect, before the Communion Service, before and "
   "after the sermon) and three in the evening. The hymn before the morning sermon is given."),
+ ('Carlyle, A Manual of Psalmody (1861)', 'Manual of Psalmody 1861', '1861', 'Church of England',
+  "B. P. Carlyle, A Manual of Psalmody (2nd edition, London: Haddon, 1861), for the parish of Cam, Gloucestershire: "
+  "its Calendar Index gives two psalms or hymns to each of the three services of a Sunday, and one list to each "
+  "holy day. The two of the Sunday morning are given, and all of the holy days'."),
+ ('A Church Hymn Book, Toronto (1863)', 'Toronto 1863', '1863', 'Church of England in Canada (Toronto and Ontario)',
+  "A Church Hymn Book for the use of Congregations of the United Church of England and Ireland, sanctioned by the "
+  "Bishops of Toronto and Ontario (3rd edition, Toronto: Rowsell, 1863): its table gives each Sunday and chief holy "
+  "day hymns for the morning and the evening. Those of the morning are given: two, sometimes with an alternative, "
+  "and from the first Sunday after Trinity mostly one, the second of the morning, as the book leaves the first to "
+  "be taken from its general hymns."),
  ('Wordsworth, The Holy Year (1864)', 'Wordsworth 1864', '1864', 'Church of England',
   "Christopher Wordsworth, The Holy Year (new edition, 1864): the hymns that its 'Calendar of Hymns for Sundays, "
   "Holydays, and other Occasions' gives each Sunday and holy day, his own and those of its supplement."),
+ ('Mercer, The Church Psalter and Hymn Book (1864)', 'Mercer 1864', '1864', 'Church of England',
+  "William Mercer, The Church Psalter and Hymn Book, with tunes, John Goss assisting (rearranged edition, London: "
+  "Nisbet, 1864): its table 'Hymns proper for Sundays and Holy Days' gives each Sunday and chief holy day three "
+  "hymns for the morning and three for the evening, with alternatives. The hymns of the morning are given, with "
+  "their alternatives."),
+ ('Green, A Book of Church Hymns (1865)', 'Green 1865', '1865', 'Church of England',
+  "W. E. Green, A Book of Church Hymns (1865): the hymns it prints under each Sunday and holy day, one to seven, "
+  "mostly three, many of them translated from the Latin. It marks a place in the service only at Advent: its first "
+  "hymn, for the morning, is given, and its third, for the evening, is not."),
+ ('Alford, The Year of Praise (1867)', 'Alford 1867', '1867', 'Church of England',
+  "Henry Alford, dean of Canterbury, The Year of Praise (London: Strahan, 1867): four hymns to each Sunday and "
+  "chief holy day and one to each other holy day. Its preface says that the first of the four 'in every case is "
+  "chosen with a view to the principal subject of the day, and is intended to serve as an Introit', sung 'when the "
+  "clergy go up to the Lord's Table for the Communion Service'. That first hymn is given."),
  ('Sarum Hymnal (1868)', 'Sarum Hymnal 1868', '1868', 'Church of England',
   "The Sarum Hymnal (Salisbury: Brown and Aylward; London: Simpkin, Marshall, 1868), edited by Earl Nelson, J. R. "
   "Woodford and E. A. Dayman: its Kalendar of hymns for the Sundays and holy days. The hymn or hymns 'After Third "
@@ -120,6 +167,15 @@ LISTS = [
   "The New Mitre Hymnal (1875): 'An arrangement of hymns for every Sunday throughout the year, exclusive of "
   "morning, evening, and sacramental hymns', four or more hymns to a Sunday, the first two those the book prints "
   "for the day."),
+ ('The Hymnal Companion to the Book of Common Prayer (1877)', 'Hymnal Companion 1877', '1877', 'Church of England',
+  "Edward Henry Bickersteth, The Hymnal Companion to the Book of Common Prayer (with tunes, London: Sampson Low, "
+  "1877): its tables to help the clergy choose suitable hymns, eight to each Sunday and great day and about four to "
+  "each other holy day. No place in the service is named, though the first is often a morning hymn and the last an "
+  "evening hymn. All are given."),
+ ('Westminster Abbey Hymn-Book (1883)', 'Westminster Abbey 1883', '1883', 'Church of England',
+  "The Westminster Abbey Hymn-Book, edited by John Troutbeck (London: Novello, 1883): the hymns it prints under "
+  "each Sunday from Advent to Trinity Sunday, mostly four, and under each holy day. The hymns of the Sundays after "
+  "Trinity stand among its general hymns, without a word which belongs to which Sunday, and are not included."),
  ('Common Praise (1893)', 'Common Praise 1893', '1893', 'Church of England',
   "Common Praise; Psalms, Hymns, and Spiritual Songs, for use in the Church of England (London: Church of England "
   "Book Society; twelfth edition, 1893; first edition 1879): its table 'Hymns appropriate for particular Sundays', "
@@ -168,6 +224,7 @@ DAYS = ([(f'Advent {i}', f'The {ORDINAL[i - 1]} Sunday in Advent') for i in rang
  ('St John the Evangelist (27 Dec)', "Saint John the Evangelist's Day (27 Dec)"),
  ('Holy Innocents (28 Dec)', "The Innocents' Day (28 Dec)"),
  ('Sunday after Christmas', 'The Sunday after Christmas Day'),
+ ("New Year's Eve (31 Dec)", "New Year's Eve (31 Dec)"),
  ('New Year (Circumcision)', 'The Circumcision of Christ (1 Jan)'),
  ('Sunday after New Year', "The Sunday after New Year's Day"),
  ('Christmas 2', 'The Second Sunday after Christmas'),
@@ -193,8 +250,10 @@ DAYS = ([(f'Advent {i}', f'The {ORDINAL[i - 1]} Sunday in Advent') for i in rang
  ('Easter Wednesday', 'Wednesday in Easter Week')]
  + [(f'Easter {i} ({EASTER[i - 1]})', f'The {ORDINAL[i - 1]} Sunday after Easter') for i in range(1, 6)] + [
  ('Rogation days', 'The Rogation Days'),
+ ('Ascension Eve', 'The Eve of the Ascension'),
  ('Ascension', 'Ascension Day'),
  ('Sunday after Ascension (Exaudi)', 'The Sunday after Ascension Day'),
+ ('Pentecost Vigil', 'Whitsun Eve'),
  ('Pentecost', 'Whitsunday'),
  ('Pentecost Monday', 'Monday in Whitsun Week'),
  ('Pentecost Tuesday', 'Tuesday in Whitsun Week'),
@@ -252,7 +311,7 @@ def load():
         if traditions.tradition(r['wit']) != 'Anglican':
             continue
         if r['wit'] not in SHORT:
-            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the twenty-four lists')
+            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the thirty-six lists')
         if r['occ'] not in DAY:
             raise SystemExit(f'export_anglican_xlsx: no Prayer Book name for the day {r["occ"]!r}')
         e = M._entry(r['src'])
@@ -288,7 +347,7 @@ def main():
     days = sorted({r['occ'] for r in rows}, key=DAY_ORDER.get)
     n = len(rows)
     wb = Workbook()
-    wb.properties.title = 'Hymns for the Sundays and holy days in twenty-four Anglican lists, 1623-1940'
+    wb.properties.title = 'Hymns for the Sundays and holy days in thirty-six Anglican lists, 1623-1940'
     wb.properties.creator = 'hymn_tables/export_anglican_xlsx.py'
 
     # ---------------- All entries ----------------
@@ -375,12 +434,12 @@ def main():
             c.font, c.alignment = BODY, (WRAP if c.column in (3, 4) else TOP)
         ls.cell(row=i, column=5).number_format = ls.cell(row=i, column=6).number_format = '0'
     total = len(LISTS) + 2
-    ls.cell(row=total, column=1, value='All twenty-four').font = BOLD
+    ls.cell(row=total, column=1, value='All thirty-six').font = BOLD
     c = ls.cell(row=total, column=5, value=f'=SUM(E2:E{total - 1})')
     c.font, c.number_format = BOLD, '0'
     c = ls.cell(row=total, column=6, value=f'=COUNTA(Matrix!A2:A{mx_last})')
     c.font, c.number_format = BOLD, '0'
-    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all twenty-four, the days '
+    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all thirty-six, the days '
             'on which any of them does.').font = BODY
 
     # ---------------- Read me ----------------
@@ -388,14 +447,14 @@ def main():
     rm.column_dimensions['A'].width = 110
     rm.column_dimensions['B'].width = 10
     text = [
-     ('Hymns for the Sundays and holy days in twenty-four Anglican lists, 1623–1940', TITLE),
+     ('Hymns for the Sundays and holy days in thirty-six Anglican lists, 1623–1940', TITLE),
      ('', BODY),
-     ('This workbook gathers the hymns that twenty-four books and lists of the Church of England and of the Anglican '
+     ('This workbook gathers the hymns that thirty-six books and lists of the Church of England and of the Anglican '
       'churches of Canada and the United States give for the Sundays and holy days of the Prayer Book year, from '
       'George Wither\'s Hymnes and Songs of the Church (1623) to the Hymnal 1940 of the Episcopal Church. The sheet '
       'Lists says what each book is and what is taken from it: a book\'s hymns for each day, or, where it gives '
       'several services, the hymn of one place in the service (the Sequence before the Gospel, the morning hymn '
-      'before the sermon, the hymn after the third collect of Morning Prayer).', BODY),
+      'before the sermon, the Introit, the hymn after the third collect of Morning Prayer) or the hymns of the morning.', BODY),
      ('They were transcribed for a study of the hymns that the Lutheran church orders and hymnals of the sixteenth '
       'century and after assign to the Sundays and feasts, in which they stand beside the Lutheran lists for '
       'comparison. This workbook has them alone.', BODY),
@@ -408,13 +467,14 @@ def main():
       'hymn\'s number and page, the author where the book gives one, what the book says of the choice (Romaine\'s '
       'notes, in full, and the passage of the day that Horne names), and the transcriber\'s notes. Filter it by list '
       'or by day.', BODY),
-     ('Lists: the twenty-four books, oldest first, and what is taken from each.', BODY),
+     ('Lists: the thirty-six books, oldest first, and what is taken from each.', BODY),
      ('On All entries, No. is the hymn\'s number in its book, or the psalm and its verses. Page is the book\'s page: '
-      'the hymn\'s, for the lists that cite their hymns by page (Ken, both of Woodd\'s, Heber, Layman, Stretton) and for '
+      'the hymn\'s, for the lists that cite their hymns by page (Ken, both of Woodd\'s, Heber, Layman, Cotterill, Stretton) and for '
       'Wither\'s songs, Smart\'s hymns, and Romaine\'s and Drummond and Miller\'s psalms; for the Parish-Clerk\'s '
-      'Guide\'s, Lowrie\'s, Songs of Praise\'s, the Book of Common Praise\'s and the Hymnal 1940\'s, the page of the table that gives '
+      'Guide\'s, Lowrie\'s, Songs of Praise\'s, the Book of Common Praise\'s and the Hymnal 1940\'s, and '
+      'for Alford\'s of 1844, the Manual of Psalmody\'s and the Hymnal Companion\'s, the page of the table that gives '
       'the list. The Sarum Hymnal\'s Kalendar is unpaged, and its entries have none; '
-      'nor have Horne\'s and Rorison\'s, cited by number.', BODY),
+      'nor have those of the other books that number their hymns.', BODY),
      ('', BODY),
      ('Days', HEAD),
      ('The days are named as the Book of Common Prayer (1662) names them, where it has them, and run in its order: the Sundays and '
@@ -445,8 +505,11 @@ def main():
       'give metrical psalms and no hymns, and Horne mostly psalms: a psalm is named by the first line sung, so two '
       'lists that give different verses of one psalm, or the Old Version and the New, stand as different hymns. '
       'Horne\'s and Rorison\'s are the psalm or hymn before the morning sermon, and Romaine\'s and Drummond and '
-      'Miller\'s the two psalms of the morning, whose places in the service their books do not name. Common Praise gives seven hymns it finds appropriate for each '
-      'Sunday, and the New Mitre Hymnal four or more; the others one to a few. Lowrie\'s, Douglas\'s, the Book of '
+      'Miller\'s the two psalms of the morning, whose places in the service their books do not name. Woodford\'s, the Manual of '
+      'Psalmody\'s, Toronto\'s and Mercer\'s are the hymns of the morning, the Manual\'s with every hymn of the holy days; Darling\'s '
+      'is the one hymn his book would have sung where one is wanted, and Alford\'s of 1867 the Introit. The Hymnal Companion gives '
+      'eight hymns for the whole of a Sunday, Common Praise seven it finds appropriate for each '
+      'Sunday, and the New Mitre Hymnal, the Church Hymn Book of 1855 and Westminster Abbey four or so; the others one to a few. Lowrie\'s, Douglas\'s, the Book of '
       'Common Praise\'s and the Hymnal 1940\'s are the hymn of one place in the service, chosen by number in their '
       'hymnals, and so are the Sarum Hymnal\'s, the hymn or hymns after the third collect of Morning Prayer, which '
       'its preface says suit the teaching of the Epistle and Gospel and the morning lessons; Songs of Praise marks a hymn for the day\'s Gospel and gives none for the great days.', BODY),

@@ -37,6 +37,18 @@ NOT_LUTHERAN = {
     'Woodd, An Arrangement of Select Psalms and Hymns (1800)': 'Anglican',
     'Horne, A Manual of Parochial Psalmody (1829)': 'Anglican',
     'Rorison, Hymns Adapted to the Church Services (1860)': 'Anglican',
+    'Cotterill, A Selection of Psalms and Hymns (1829)': 'Anglican',
+    'Alford, Psalms and Hymns (1844)': 'Anglican',
+    'Woodford, Hymns, arranged for the Sundays and Holy-days (1855)': 'Anglican',
+    'A Church Hymn Book, by three clergymen (1855)': 'Anglican',
+    'Darling, Hymns for the Church of England (1860)': 'Anglican',
+    'Carlyle, A Manual of Psalmody (1861)': 'Anglican',
+    'A Church Hymn Book, Toronto (1863)': 'Anglican',
+    'Mercer, The Church Psalter and Hymn Book (1864)': 'Anglican',
+    'Green, A Book of Church Hymns (1865)': 'Anglican',
+    'Alford, The Year of Praise (1867)': 'Anglican',
+    'The Hymnal Companion to the Book of Common Prayer (1877)': 'Anglican',
+    'Westminster Abbey Hymn-Book (1883)': 'Anglican',
 }
 
 def tradition(witness):

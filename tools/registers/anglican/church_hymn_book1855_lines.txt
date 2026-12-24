@@ -1,0 +1,190 @@
+# number | first line
+1|Hark a thrilling voice is sounding
+2|Day of judgment, day of wonders
+3|The Lord shall come, the earth shall quake
+4|Great God! what do I see and hear
+5|A blessed hope is given
+6|Thou Judge of quick and dead
+7|What though the people rage
+8|Lo! He comes, with clouds descending
+9|Lord Jesus who shalt come with power
+10|His kingdom comes! ye saints rejoice
+11|Joy to the world! the Lord is come
+12|Jesu, at Thy approach
+13|Hosanna to the living Lord
+14|Behold the mountain of the Lord
+15|Saviour, hasten Thine appearing
+16|Hark! the song of Jubilee
+17|Christians, awake, salute the happy morn
+18|Bright and joyful is the morn
+19|Hark the herald-angels sing
+20|Angels, from the realms of glory
+21|Thee we adore, eternal Lord!
+22|Blest are the pure in heart
+23|Glory to Thee, O Lord
+24|High let us swell our tuneful notes
+25|O come all ye faithful
+26|Jesu, Creator of the world
+27|Once with water we were washed
+28|The year begins with Thee
+29|From Heaven descending to fulfil
+30|Jesus, hail! Thou great I AM
+31|Jesus! name of wondrous love
+32|O Thou, Who by a star didst guide
+33|Hail, Thou source of every blessing
+34|In stature grows the heavenly child
+35|In duty and in suffering too
+36|Our hearts by nature full of sin
+37|To greet His birth the wise men went
+38|Lord, whose Love in power excelling
+39|My great Redeemer and my Lord
+40|Beset with snares on every hand
+41|Maker of all things mighty Lord!
+42|Our God is love; and all His saints
+43|Christ, whose glory fills the skies
+44|Oh for a thousand tongues to sing
+45|How sweet the name of Jesus sounds
+46|Creator of mankind
+47|Thou who didst leave Thy Father's breast
+48|Heirs of immortal life
+49|Give to our God immortal praise
+50|O grant me, Lord, myself to see
+51|Great God, to Thee our song we raise
+52|Almighty God! Thy word is cast
+53|O God of our salvation, Lord
+54|O God, our Saviour and our King
+55|Love suffers long, is just, sincere
+56|The solemn season calls us now
+57|O Lord! turn not Thy face away
+58|O help us, Lord; each hour of need
+59|Direct me in Thy truth
+60|Put thou thy trust in God
+61|From Thee, O God of purity
+62|God moves in a mysterious way
+63|Be Thou our guardian, Thou our guide
+64|O Lord of earth, of air, and sea
+65|When gathering clouds around I view
+66|O first in sorrow, first in pain
+67|Oh what unbounded zeal and love
+68|Ride on! ride on in majesty
+69|O Thou who through this holy week
+70|Rejected and despised of men
+71|O Thou who hast our sorrows borne
+72|Now, my soul, thy voice upraising
+73|Mighty God! while angels bless Thee
+74|Saviour, when in dust to Thee
+75|By types and figures, many a year
+76|See the destined day arise
+77|Hark! the voice of love and mercy
+78|Rock of Ages! cleft for me
+79|When I survey the wondrous cross
+80|Jesu, Thy soul for ever blest
+81|Jesus Christ is risen to-day
+82|Oh joyful sound! Oh glorious hour
+83|Christ the Lord is risen to-day
+84|Since Christ, our passover, is slain
+85|O Thou the heaven's eternal King
+86|The Saviour lives, no more to die
+87|Christ, from whom all blessings flow
+88|O let triumphant faith dispel
+89|The God of love my Shepherd is
+90|The Lord my pasture shall prepare
+91|Jesu, the very thought of Thee
+92|Jesu, Refuge of my soul
+93|Thou art the way— to Thee alone
+94|Jesu, Redeemer, Lamb of God!
+95|Father of mercies, Fount of love
+96|Though earth Thy footstool, heaven Thy throne
+97|Father of peace, and God of love
+98|Hail! the day that sees Him rise
+99|Master, Lord to Thee we cry
+100|Where high the heavenly temple stands
+101|Hail, Thou once despised Jesus
+102|O Christ who hast prepared a place
+103|Rejoice! the Lord is King
+104|Creator, Spirit, by whose aid
+105|Sing praise, sing praise, unto the Lord
+106|Let songs of praises fill the sky
+107|Come, Holy Ghost, Eternal God
+108|Creator Spirit, Power divine
+109|O Thou good Shepherd of the sheep
+110|Thrice Holy God of wondrous might!
+111|O Thou whom neither time nor space
+112|Almighty Father, just and good
+113|We know that there is one great God
+114|Father of Heaven, whose love profound
+115|All that we know of God above
+116|Lovest thou not? alas! to thee
+117|Eternal God! we look to Thee
+118|Hark, through the courts of heaven
+119|O God, who madest earth and sky
+120|Hear what God the Lord hath spoken
+121|Lead us, Heavenly Father, lead us
+122|Lord! all I am is known to Thee
+123|On Thee, O God of purity
+124|Hark, my soul! it is the Lord
+125|Baptized into the Saviour's name
+126|The earth, O Lord, is full of Thee
+127|O God of Jacob, by whose hand
+128|Come, gracious Spirit, heavenly Dove
+129|O God the refuge of my soul
+130|I'm not ashamed to own the Lord
+131|When Israel left the Egyptian's land
+132|Almighty Father, robed with light
+133|This is the temple of the Lord
+134|Jerusalem! Jerusalem!
+135|Prayer is the soul's sincere desire
+136|O Christ! our Hope, our heart's desire
+137|Thou boundless source of every good
+138|Happy the man whose hopes rely
+139|O Thou from whom all goodness flows
+140|For faith Thy gift, O Lord
+141|O God, the strength of every heart
+142|Holy Spirit, in our breast
+143|Lord, teach us how to pray aright
+144|As through this wilderness I stray
+145|Father, 'tis Thine each day to yield
+146|O God, our Help in ages past
+147|When earthly joys glide fast away
+148|May we Thy precepts Lord fulfil
+149|Lord, that I may learn of Thee
+150|'Tis a pleasant thing to see
+151|Oh! for a heart to praise my God
+152|In Thine Image Thou didst make us
+153|Oh that the Lord would guide my ways
+154|Father, to Thee my soul I lift
+155|Oh! bless the Lord, my soul
+156|Thou Refuge of my weary soul
+157|Soldiers of Christ, arise
+158|Oft in danger, oft in woe
+159|Giver of each perfect gift
+160|Come, sound His praise abroad
+161|Author of good! to Thee we turn
+162|Be with us, Lord, where'er we go
+163|With joy we meditate the grace
+164|O Thou, to Whose all-searching sight
+165|Oh that the Lord's salvation
+166|Songs of praise the Angels sang
+167|Jesus shall reign where'er the Sun
+186|Lord, pour Thy Spirit from on high
+187|Come, Holy Ghost, our souls inspire
+188|O our Father, hear us now
+189|Lord, in this time of sacred rest
+190|This is the day the light was made
+191|Father! Who the light this day
+192|This day the light of heavenly birth
+194|O God how endless is Thy love!
+197|To Thy temple we repair
+199|How pleasant is thy dwelling-place
+200|Lord, when we bend before Thy throne
+201|All people that on earth do dwell
+202|Before Jehovah's awful Throne
+203|High in the heavens, eternal God
+205|Ye servants of God, your Master proclaim
+206|Thou God, all glory, honour, power
+207|Come, let us join our cheerful songs
+208|Let us with a gladsome mind
+214|The spacious firmament on high
+218|O worship the King, all glorious above
+222|God of eternal love
+223|O Thou who camest from above

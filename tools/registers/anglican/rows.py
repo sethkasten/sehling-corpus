@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""The rows of the seven Anglican books of 1709-1860, as dicts, from the transcriptions beside this script
+"""The rows of nineteen Anglican books of 1709-1883, as dicts, from the transcriptions beside this script
 (<book>_table.txt: the days and what each names; <book>_lines.txt: the first lines of its numbers or pages)."""
 import os, re
 T = os.path.join(os.path.dirname(os.path.abspath(__file__)), '')
@@ -85,7 +85,104 @@ def smart():
 def clerk():
     return [dict(day=d,day_printed=pr,use='',slot='',number=ref,page=pg,pdf_page=str(int(pg)+2),first_line=fl,version='Old Version',note=n)
             for d,pr,pg,ref,fl,n in tab('clerk1709_table.txt')]
-B=dict(clerk=clerk,smart=smart,romaine=romaine,drummond=drummond,woodd=woodd,horne=horne,rorison=rorison)
+# --- the twelve books of 1829-1883: their tables' short day labels, as the database has them
+DAY={**{f'Easter {i+1}':f'Easter {i+1} ({x})' for i,x in enumerate(('Quasimodogeniti','Misericordias Domini','Jubilate','Cantate','Rogate'))},
+ **{f'Lent {i+1}':f'Lent {i+1} ({x})' for i,x in enumerate(('Invocavit','Reminiscere','Oculi','Laetare','Judica'))},
+ 'Quinquagesima':'Quinquagesima (Estomihi)','Ascension 1':'Sunday after Ascension (Exaudi)','Holy Week Monday':'Holy Monday','Holy Week Tuesday':'Holy Tuesday',
+ 'Holy Week Wednesday':'Holy Wednesday','Dedication':'Church Dedication','Ember Days':'Ember weeks','Rogation Days':'Rogation days','St Andrew':'St Andrew (30 Nov)',
+ 'St Thomas':'St Thomas (21 Dec)','St Stephen':'St Stephen (26 Dec)','St John Evangelist':'St John the Evangelist (27 Dec)','Holy Innocents':'Holy Innocents (28 Dec)',
+ 'Conversion of St Paul':'Conversion of St Paul (25 Jan)','Purification':'Purification of Mary (2 Feb)','St Matthias':'St Matthias (24 Feb)','Annunciation':'Annunciation (25 March)',
+ 'St Mark':'St Mark (25 April)','SS Philip and James':'SS Philip and James (1 May)','St Barnabas':'St Barnabas (11 June)','St John Baptist':'St John the Baptist (24 June)',
+ 'St Peter':'St Peter and St Paul (29 June)','St James':'St James (25 July)','St Bartholomew':'St Bartholomew (24 Aug)','St Matthew':'St Matthew (21 Sept)','St Michael':'St Michael (29 Sept)',
+ 'St Luke':'St Luke (18 Oct)','SS Simon and Jude':'SS Simon and Jude (28 Oct)','All Saints':'All Saints (1 Nov)',"Saints' Days":"Saints' days (common)","New Year's Eve":"New Year's Eve (31 Dec)",
+ 'Whitsun Eve':'Pentecost Vigil'}
+NTH=('first','second','third','fourth')
+def lines(f): return {r[0]:r[1:] for r in tab(f)}
+def row(day,pr,use,number,line,pdf,page='',note=''):
+    return dict(day=DAY.get(day,day),day_printed=pr,use=use,slot=use,number=number,page=page,pdf_page=str(pdf),first_line=line,note=note)
+def choices(day,pr,service,x,L,pdf,page='',start=0,notes={}):
+    """a service's hymns in order, "a/b" being two given for one place"""
+    out=[]
+    for i,p in enumerate(x.split()):
+        a=p.split('/')
+        for n in a:
+            no=n.replace('.',', part ')
+            nt=['one of '+{2:'two',3:'three'}[len(a)]+' given for the place'] if len(a)>1 else []
+            if notes.get((day,n)): nt.append(notes[day,n])
+            out.append(row(day,pr,f'{service}, {NTH[i+start]} hymn',no,L[n][0],pdf,page,'; '.join(nt)))
+    return out
+def cotterill():
+    L=lines('cotterill1829_lines.txt'); out=[]
+    for day,pr,_pg,_pdf,x in tab('cotterill1829_table.txt'):
+        for k in x.split():
+            m=re.match(r'(\d+)([ab]*)$',k); p=m[1]
+            nt={'':'','ab':'the table gives the page, on which two pieces begin; both are given'}.get(m[2],'the table gives the page, on which two pieces begin; this one suits the day')
+            for c in (m[2] or ' '): out.append(row(day,pr,'','',L[(p+c).strip()][0],int(p)+20,p,nt))
+    return out
+def alford44():
+    return [row(day,pr,'',no,l,pdf,pg) for day,pr,pg,pdf,no,l in tab('alford1844_table.txt')]
+def woodford():
+    L=lines('woodford1855_lines.txt'); out=[]
+    for day,pr,pdf,m,e in tab('woodford1855_table.txt'):
+        for s,x in (('Morning',m),('Evening',e)):
+            for i,n in enumerate(x.split()):
+                if n=='54': continue          # pp. 60-61, with this hymn, are missing from the scan
+                nt=''
+                if n=='29p': n,nt='29','the table prints 39, an Easter hymn; read as 29'
+                out.append(row(day,pr,'' if day=='Ember Days' else f'{s}, {NTH[i]} hymn',n,L[n][0],pdf,'',nt))
+    return out
+def churchhymnbook():
+    L=lines('church_hymn_book1855_lines.txt')
+    return [row(day,pr,'',n,L[n][0],pdf) for day,pr,pdf,x in tab('church_hymn_book1855_table.txt') for n in x.split()]
+def manual():
+    L=lines('manual_of_psalmody1861_lines.txt'); out=[]
+    for r in tab('manual_of_psalmody1861_table.txt'):
+        day,pr,pg,pdf=r[:4]
+        if len(r)==5: out+=[row(day,pr,'',n,L[n][0],pdf,pg) for n in r[4].split()]
+        else:
+            for s,x in zip(('Morning','Afternoon','Evening'),r[4:]): out+=choices(day,pr,s,x,L,pdf,pg)
+    return out
+def rom(s):
+    v=dict(i=1,v=5,x=10,l=50,c=100); n=0
+    for a,b in zip(s,s[1:]+' '): n+=-v[a] if v.get(b,0)>v[a] else v[a]
+    return str(n)
+def darling():
+    L=lines('darling1860_lines.txt'); out=[]
+    for day,pr,pdf,x in tab('darling1860_table.txt'):
+        for i,n in enumerate(x.split()): out.append(row(day,pr,'First hymn' if not i else 'Further hymn',rom(n),L[rom(n)][0],pdf))
+    return out
+def toronto():
+    L=lines('toronto1863_lines.txt'); out=[]
+    for day,pr,pdf,m,e in tab('toronto1863_table.txt'):
+        after=re.match(r'Trinity \d',day)          # the table's own hymn is the second of the morning, the first of the evening
+        out+=choices(day,pr,'Morning',m,L,pdf,start=1 if after else 0)+choices(day,pr,'Evening',e,L,pdf)
+    return out
+def mercer():
+    L=lines('mercer1864_lines.txt'); out=[]
+    for day,pr,pdf,m,e in tab('mercer1864_table.txt'): out+=choices(day,pr,'Morning',m,L,pdf)+choices(day,pr,'Evening',e,L,pdf)
+    return out
+def companion():
+    L=lines('hymnal_companion1877_lines.txt'); out=[]
+    for day,pr,pg,pdf,x in tab('hymnal_companion1877_table.txt'):
+        for n in x.split():
+            nt='with the proper stanza for the day' if n[-1]=='*' else ''
+            if (day,n)==('Quinquagesima','373'): nt='the middle figure is damaged in the print'
+            n=n.strip('*'); out.append(row(day,pr,'',re.sub(r'([abc])$',lambda m:', part '+str('abc'.index(m[1])+1),n),L[n][0],pdf,pg,nt))
+    return out
+def spans(stem,use):
+    """a book whose hymns are printed under their days: the first and last of each day"""
+    L=lines(stem+'_lines.txt'); out=[]
+    for day,pr,a,b in tab(stem+'_table.txt'):
+        for i,n in enumerate(range(int(a),int(b)+1)):
+            for d in (('Pentecost Monday','Pentecost Tuesday') if day=='Whitsun week' else (day,)):
+                u,nt=use(day,n,i,int(b)-int(a)+1); out.append(row(d,pr,u,str(n),L[str(n)][0],L[str(n)][1],'',nt))
+    return out
+def alford67(): return spans('alford1867',lambda d,n,i,k:('' if k==1 else ('First hymn, the Introit','Second hymn','Third hymn','Fourth hymn')[i],''))
+def abbey(): return spans('westminster1883',lambda d,n,i,k:('',''))
+def green(): return spans('green1865',lambda d,n,i,k:({1:'Morning',3:'Evening'}.get(n,''),'may be used throughout Advent' if n<4 else ''))
+B=dict(clerk=clerk,smart=smart,romaine=romaine,drummond=drummond,woodd=woodd,horne=horne,rorison=rorison,
+       cotterill=cotterill,alford44=alford44,woodford=woodford,churchhymnbook=churchhymnbook,darling=darling,manual=manual,toronto=toronto,mercer=mercer,
+       green=green,alford67=alford67,companion=companion,abbey=abbey)
 if __name__=='__main__':
     import collections
     for k,f in B.items():

@@ -1,0 +1,150 @@
+seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_language,confidence,day,lexicon,index_ref,index_title,named_as,note
+1,First Sunday in Advent,,,34,54,Joy to the world! the Lord is come,,,,certain,Advent 1,,LSB 387,Joy to the World,,
+2,First Sunday in Advent,,,153,173,"Lo! He comes, in clouds descending",,,,probable,Advent 1,,LSB 336,Lo! He Comes with Clouds Descending,,
+3,First Sunday in Advent,,,202,222,Hark the glad sound! the Saviour comes,,,,certain,Advent 1,,LSB 349,Hark the Glad Sound,,"the table gives the page, on which two pieces begin; this one suits the day"
+4,First Sunday in Advent,,,234,254,"Servants of God! awake, arise",,,,,Advent 1,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+5,Second,,,127,147,When Israel through the desert pass'd,,,,certain,Advent 2,,ELH 231,When Israel Through the Desert Passed,,
+6,Second,,,128,148,"God, in the Gospel of his Son",,,,certain,Advent 2,,CHL 209,"God, in the Gospel of His Son",,
+7,Second,,,244,264,See the vineyard lately planted,,,,probable,Advent 2,,CBUELC 271,See the Vineyard Thou Hast Planted,,"the table gives the page, on which two pieces begin; this one suits the day"
+8,Third,,,71,91,O for a thousand tongues to sing,,,,certain,Advent 3,,LSB 528,"Oh, for a Thousand Tongues to Sing",,
+9,Third,,,204,224,O Saviour! is thy promise fled,,,,,Advent 3,,,,"Oh Saviour, is thy promise fled?","the table gives the page, on which two pieces begin; this one suits the day"
+10,Third,,,209,229,Jesus! Refuge of the soul,,,,probable,Advent 3,,TLH 345,"Jesus, Lover of My Soul",,
+11,Fourth,,,79,99,Rejoice! the Lord is King,,,,certain,Advent 4,,ELH 376,"Rejoice, the Lord Is King",,"the table gives the page, on which two pieces begin; this one suits the day"
+12,Fourth,,,107,127,"Before thy throne of grace, O Lord",,,,,Advent 4,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+13,Christmas Day,,,60,80,Hark! the herald angels sing,,,,certain,Christmas,,LSB 380,Hark! the Herald Angels Sing,,
+14,Christmas Day,,,61,81,"Ye saints! awake, and angels join",,,,,Christmas,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+15,Christmas Day,,,199,219,"He, who the earth's foundation laid",,,,,Christmas,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+16,Christmas Day,,,200,220,O Saviour! whom this holy morn,,,,probable,Christmas,,TBW07 138,"O Saviour, Whom That Holy Morn",,
+17,Christmas Day,,,201,221,Lord of mercy and of might,,,,certain,Christmas,,TBW07 327,Lord of Mercy and of Might,,
+18,St. Stephen's Day,,,147,167,As some tall rock amidst the waves,,,,,St Stephen (26 Dec),,,,,
+19,Innocents' Day,,,202,222,"Weep, weep not o'er thy children's tomb",,,,,Holy Innocents (28 Dec),,,,Oh weep not o'er thy children's tomb,"the table gives the page, on which two pieces begin; this one suits the day"
+20,Sunday after Christmas Day,,,199,219,"Come, Thou long expected Jesus",,,,certain,Sunday after Christmas,,LSB 338,"Come, Thou Long-Expected Jesus",,"the table gives the page, on which two pieces begin; this one suits the day"
+21,Epiphany,,,26,46,"With mercy, God of grace",,,,,Epiphany,,,,,
+22,Epiphany,,,27,47,"Jesus shall reign, where'er the sun",,,,certain,Epiphany,,LSB 832,Jesus Shall Reign,,"the table gives the page, on which two pieces begin; this one suits the day"
+23,Epiphany,,,179,199,When marshall'd on the heavenly plain,,,,probable,Epiphany,,TBW67 76,"When, Marshalled on the Nightly Plain",,"the table gives the page, on which two pieces begin; this one suits the day"
+24,Epiphany,,,203,223,"Light of those, whose dreary dwelling",,,,certain,Epiphany,,CBUELC 125,Light of Those Whose Dreary Dwelling,,
+25,Epiphany,,,247,267,Mark'd as the purpose of the skies,,,,,Epiphany,,,,,
+26,First Sunday after Epiphany,,,4,24,"Return, my wandering heart, return",,,,probable,Epiphany 1,,CHL 336,"Return, My Roving Heart, Return",,"the table gives the page, on which two pieces begin; both are given"
+27,First Sunday after Epiphany,,,4,24,In vain the thoughtless world enquires,,,,,Epiphany 1,,,,,"the table gives the page, on which two pieces begin; both are given"
+28,Second,,,52,72,O Zion! when we think on Thee,,,,probable,Epiphany 2,,TBW67 117,O Zion! When I Think of Thee,,
+29,Second,,,63,83,"Awake, O sword, the Father cried",,,,,Epiphany 2,,,,"""Awake, O sword,"" the Father cries",
+30,Third,,,237,257,"Lord! whose grace, in power excelling",,,,,Epiphany 3,,,,"Lord! whose love, in power excelling","the table gives the page, on which two pieces begin; this one suits the day"
+31,Fourth,,,98,118,Afflicted saint! to Christ draw near,,,,certain,Epiphany 4,,CW21 867,"Afflicted Saint, to Christ Draw Near",,"the table gives the page, on which two pieces begin; this one suits the day"
+32,Fourth,,,196,216,Life's voyage is of awful length,,,,,Epiphany 4,,,,,
+33,Fifth,,,115,135,"Try us, O God! and search the ground",,,,,Epiphany 5,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+34,Fifth,,,152,172,While sinners utter boasting words,,,,,Epiphany 5,,,,When sinners utter boasting words,"the table gives the page, on which two pieces begin; both are given"
+35,Fifth,,,152,172,The word of Christ our Lord,,,,,Epiphany 5,,,,,"the table gives the page, on which two pieces begin; both are given"
+36,Fifth,,,245,265,Our God is love: and all his saints,,,,certain,Epiphany 5,,SBH 457,"Our God Is Love, and All His Saints",,
+37,Sixth,,,241,261,Deluded souls! that dream of heaven,,,,certain,Epiphany 6,,ELHal 212,"Deluded Souls, That Dream of Heav'n",,"the table gives the page, on which two pieces begin; this one suits the day"
+38,Sixth,,,250,270,"In the sun, and moon, and stars",,,,,Epiphany 6,,,,,
+39,Septuagesima,,,224,244,O Israel! to thy tents repair,,,,,Septuagesima,,,,,
+40,Septuagesima,,,233,253,"Awake, my zeal, awake, my love",,,,,Septuagesima,,,,,
+41,Sexagessima,,,125,145,"Ye sons of earth, prepare the plough",,,,,Sexagesima,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+42,Quinquagesima,,,246,266,Of all the graces that adorn,,,,,Quinquagesima (Estomihi),,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+43,First Sunday in Lent,,,241,261,"My great Redeemer, and my Lord",,,,probable,Lent 1 (Invocavit),,CBUELC 150,"My Dear Redeemer, and My Lord",,"the table gives the page, on which two pieces begin; this one suits the day"
+44,Second,,,88,108,"Heal us, Emmanuel! here we are",,,,,Lent 2 (Reminiscere),,,,,
+45,Second,,,5,25,"On Thee, O God of purity",,,,,Lent 2 (Reminiscere),,,,,
+46,Third,,,50,70,"How great the joy, how blest the sight",,,,,Lent 3 (Oculi),,,,,
+47,Fourth,,,67,87,"From Sinai's mount, in might array'd",,,,,Lent 4 (Laetare),,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+48,Fourth,,,103,123,Manna to Israel well supplied,,,,,Lent 4 (Laetare),,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+49,Fourth,,,104,124,When Hagar found the water spent,,,,,Lent 4 (Laetare),,,,,
+50,Fourth,,,217,237,Not to the terrors of the Lord,,,,certain,Lent 4 (Laetare),,CHL 515,Not to the Terrors of the Lord,,
+51,Fifth,,,84,104,"Fulfil thy promise, gracious Lord",,,,,Lent 5 (Judica),,,,,
+52,Fifth,,,208,228,Not all the blood of beasts,,,,certain,Lent 5 (Judica),,LSB 431,Not All the Blood of Beasts,,
+53,Sunday next before Easter,,,111,131,Jesus! exalted far on high,,,,certain,Palm Sunday,,CBUELC 154,Jesus! Exalted Far on High,,
+54,Sunday next before Easter,,,205,225,Why are these direful omens sent,,,,,Palm Sunday,,,,,
+55,Good Friday,,,63,83,"Awake, O sword, the Father cried",,,,,Good Friday,,,,"""Awake, O sword,"" the Father cries",
+56,Good Friday,,,64,84,To our Redeemer's glorious name,,,,certain,Good Friday,,TLH 363,To Our Redeemer's Glorious Name,,"the table gives the page, on which two pieces begin; both are given"
+57,Good Friday,,,64,84,Behold! a fountain freely flows,,,,,Good Friday,,,,,"the table gives the page, on which two pieces begin; both are given"
+58,Good Friday,,,65,85,Now let us join with hearts and tongues,,,,,Good Friday,,,,,
+59,Good Friday,,,205,225,Why are these direful omens sent,,,,,Good Friday,,,,,
+60,Good Friday,,,206,226,Hark! the voice of love and mercy,,,,certain,Good Friday,,CHL 141,Hark! the Voice of Love and Mercy,,
+61,Good Friday,,,207,227,Rock of ages! cleft for me,,,,certain,Good Friday,,LSB 761,"Rock of Ages, Cleft for Me",,"the table gives the page, on which two pieces begin; both are given"
+62,Good Friday,,,207,227,When we survey the wondrous cross,,,,probable,Good Friday,,LSB 425,When I Survey the Wondrous Cross,,"the table gives the page, on which two pieces begin; both are given"
+63,Good Friday,,,208,228,Not all the blood of beasts,,,,certain,Good Friday,,LSB 431,Not All the Blood of Beasts,,
+64,Easter Day,,,69,89,"Come ye who love the Lord, And feel his quickening power",,,,,Easter,,,,,
+65,Easter Day,,,80,100,"Jesus, rising from the dead",,,,,Easter,,,,,
+66,Easter Day,,,212,232,He dies! the Friend of sinners dies,,,,certain,Easter,,CBUELC 190,"He Dies, the Friend of Sinners Dies",,
+67,Easter Day,,,213,233,The happy morn is come,,,,certain,Easter,,CBUELC 610,The Happy Morn Is Come,,"the table gives the page, on which two pieces begin; both are given"
+68,Easter Day,,,213,233,Christ our Lord is risen to day,,,,probable,Easter,,LSB 469,Christ the Lord Is Risen Today,,"the table gives the page, on which two pieces begin; both are given"
+69,Easter Day,,,214,234,The Sun of Righteousness appears,,,,,Easter,,,,,
+70,Easter Day,,,228,248,Oh! from the world's vile slavery,,,,certain,Easter,,CHL 636,O from the World's Vile Slavery,,
+71,First Sunday after Easter,,,73,93,Lord! we confess our numerous faults,,,,certain,Easter 1 (Quasimodogeniti),,TLH 382,"Lord, We Confess Our Numerous Faults",,
+72,First Sunday after Easter,,,89,109,Faith adds new charms to earthly bliss,,,,certain,Easter 1 (Quasimodogeniti),,CHL 294,Faith Adds New Charms to Earthly Bliss,,
+73,Second,,,12,32,Jehovah all our wants supplies,,,,,Easter 2 (Misericordias Domini),,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+74,Second,,,13,33,The Lord my pasture shall prepare,,,,certain,Easter 2 (Misericordias Domini),,TLH 368,The Lord My Pasture Shall Prepare,,
+75,Second,,,77,97,Jesus! Shepherd of the sheep,,,,,Easter 2 (Misericordias Domini),,,,"Jesus! Shepherd of the sheep, Powerful is thine arm to keep","the table gives the page, on which two pieces begin; this one suits the day"
+76,Second,,,149,169,How blest the righteous are,,,,,Easter 2 (Misericordias Domini),,,,,
+77,Third,,,69,89,"Come ye who love the Lord, And feel his quickening power",,,,,Easter 3 (Jubilate),,,,,
+78,Third,,,242,262,There is a land of pure delight,,,,certain,Easter 3 (Jubilate),,SBH 583,There Is a Land of Pure Delight,,
+79,Fourth,,,117,137,Father! to Thee our souls we lift,,,,probable,Easter 4 (Cantate),,CBUELC 415,"Father, to Thee My Soul I Lift",,"the table gives the page, on which two pieces begin; this one suits the day"
+80,Fourth,,,232,252,"Come, Holy Spirit! come",,,,certain,Easter 4 (Cantate),,TLH 225,"Come, Holy Spirit, Come",,"the table gives the page, on which two pieces begin; this one suits the day"
+81,Fourth,,,243,263,From Egypt lately come,,,,,Easter 4 (Cantate),,,,From Egypt's bondage come,
+82,Fifth,,,103,123,Manna to Israel well supplied,,,,,Easter 5 (Rogate),,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+83,Fifth,,,210,230,"Can it, Redeemer! ever be",,,,,Easter 5 (Rogate),,,,,"the table gives the page, on which two pieces begin; both are given"
+84,Fifth,,,210,230,O Lord! how merciful art Thou,,,,,Easter 5 (Rogate),,,,,"the table gives the page, on which two pieces begin; both are given"
+85,Ascension Day,,,14,34,"Lift up your heads, ye heavenly gates",,,,,Ascension,,,,,
+86,Sunday after Ascension,,,82,102,"He, who on earth as man was known",,,,,Sunday after Ascension (Exaudi),,,,,
+87,Sunday after Ascension,,,83,103,"The Lord, who once on Calvary bled",,,,,Sunday after Ascension (Exaudi),,,,,"the table gives the page, on which two pieces begin; both are given"
+88,Sunday after Ascension,,,83,103,When Jesus from the vanquish'd grave,,,,,Sunday after Ascension (Exaudi),,,,,"the table gives the page, on which two pieces begin; both are given"
+89,Whit-sunday,,,108,128,Holy Ghost! dispel our sadness,,,,certain,Pentecost,,ELH 20,"Holy Ghost, Dispel Our Sadness",,
+90,Whit-sunday,,,218,238,"Come, Holy Spirit! Heavenly Dove",,,,certain,Pentecost,,ELHB 255,"Come, Holy Spirit, Heavenly Dove",,"the table gives the page, on which two pieces begin; this one suits the day"
+91,Whit-sunday,,,223,243,Eternal Spirit! by whose aid,,,,,Pentecost,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+92,Trinity Sunday,,,90,110,Father of heaven! whose love profound,,,,certain,Trinity Sunday,,TLH 242,"Father of Heaven, Whose Love Profound",,
+93,Trinity Sunday,,,94,114,"Great the joy, the union sweet",,,,,Trinity Sunday,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+94,Trinity Sunday,,,107,127,"How blest thy creature is, O God",,,,,Trinity Sunday,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+95,First Sunday after Trinity,,,86,106,Ye saints! who know and fear the Lord,,,,,Trinity 1,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+96,First Sunday after Trinity,,,97,117,Children of the heavenly King,,,,certain,Trinity 1,,TLHy 458,Children of the Heavenly King,,
+97,Second,,,68,88,"Blow ye the trumpet, blow",,,,certain,Trinity 2,,HCSS 93,"Blow Ye the Trumpet, Blow",,
+98,Second,,,245,265,Our God is love: and all his saints,,,,certain,Trinity 2,,SBH 457,"Our God Is Love, and All His Saints",,
+99,Third,,,119,139,When his lost sheep the Shepherd finds,,,,,Trinity 3,,,,,
+100,Fourth,,,220,240,What adverse natures dwell within,,,,,Trinity 4,,,,,
+101,Fourth,,,221,241,What different powers of grace and sin,,,,,Trinity 4,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+102,Fifth,,,55,75,In all the ways and works of God,,,,,Trinity 5,,,,,"the table gives the page, on which two pieces begin; both are given"
+103,Fifth,,,55,75,"Happy the man, whose hopes rely",,,,,Trinity 5,,,,,"the table gives the page, on which two pieces begin; both are given"
+104,Fifth,,,181,201,By whom was David taught,,,,,Trinity 5,,,,,
+105,Sixth,,,79,99,Holy Lamb! who Thee receive,,Du heiliges Kind,German,certain,Trinity 6,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+106,Seventh,,,95,115,"Come, let us seek the grace of God",,,,,Trinity 7,,,,,
+107,Seventh,,,103,123,Manna to Israel well supplied,,,,,Trinity 7,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+108,Seventh,,,109,129,"Guide us, O Thou great Jehovah",,,,probable,Trinity 7,,LSB 918,"Guide Me, O Thou Great Redeemer",,"the table gives the page, on which two pieces begin; this one suits the day"
+109,Eighth,,,110,130,Eternal Spirit! Source of truth,,,,,Trinity 8,,,,"Eternal Spirit, God of truth",
+110,Eighth,,,129,149,"Too many, Lord! abuse thy grace",,,,,Trinity 8,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+111,Ninth,,,109,129,"Guide us, O Thou great Jehovah",,,,probable,Trinity 9,,LSB 918,"Guide Me, O Thou Great Redeemer",,"the table gives the page, on which two pieces begin; this one suits the day"
+112,Ninth,,,124,144,"When Israel, by divine command",,,,,Trinity 9,,,,,
+113,Ninth,,,207,227,Rock of ages! cleft for me,,,,certain,Trinity 9,,LSB 761,"Rock of Ages, Cleft for Me",,"the table gives the page, on which two pieces begin; this one suits the day"
+114,Tenth,,,16,36,O Lord our Rock! to Thee we fly,,,,,Trinity 10,,,,,
+115,Tenth,,,225,245,Though oft we hear the joyful sound,,,,,Trinity 10,,,,,"the table gives the page, on which two pieces begin; both are given"
+116,Tenth,,,225,245,See in the vineyard of the Lord,,,,,Trinity 10,,,,,"the table gives the page, on which two pieces begin; both are given"
+117,Eleventh,,,72,92,"How shall we come before Thee, Lord",,,,,Trinity 11,,,,,
+118,Eleventh,,,168,188,Great God! how perfect are thy ways,,,,,Trinity 11,,,,,
+119,Twelfth,,,27,47,"Jesus shall reign, where'er the sun",,,,certain,Trinity 12,,LSB 832,Jesus Shall Reign,,"the table gives the page, on which two pieces begin; both are given"
+120,Twelfth,,,27,47,How pleasant is thy dwelling-place,,,,,Trinity 12,,,,,"the table gives the page, on which two pieces begin; both are given"
+121,Twelfth,,,71,91,O for a thousand tongues to sing,,,,certain,Trinity 12,,LSB 528,"Oh, for a Thousand Tongues to Sing",,
+122,Twelfth,,,138,158,What various hindrances we meet,,,,certain,Trinity 12,,CHL 638,What Various Hindrances We Meet,,
+123,Thirteenth,,,125,145,How beauteous are their feet,,,,certain,Trinity 13,,TLH 487,How Beauteous Are Their Feet,,"the table gives the page, on which two pieces begin; this one suits the day"
+124,Fourteenth,,,237,257,"Lord! whose grace, in power excelling",,,,,Trinity 14,,,,"Lord! whose love, in power excelling","the table gives the page, on which two pieces begin; this one suits the day"
+125,Fourteenth,,,220,240,What adverse natures dwell within,,,,,Trinity 14,,,,,
+126,Fourteenth,,,221,241,What different powers of grace and sin,,,,,Trinity 14,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+127,Fourteenth,,,5,25,"On Thee, O God of purity",,,,,Trinity 14,,,,,
+128,Fifteenth,,,207,227,When we survey the wondrous cross,,,,probable,Trinity 15,,LSB 425,When I Survey the Wondrous Cross,,"the table gives the page, on which two pieces begin; this one suits the day"
+129,Fifteenth,,,228,248,Oh! from the world's vile slavery,,,,certain,Trinity 15,,CHL 636,O from the World's Vile Slavery,,
+130,Sixteenth,,,219,239,"Lord, dost Thou say, ask what Thou wilt",,,,,Trinity 16,,,,"And dost thou say, Ask what thou wilt",
+131,Seventeenth,,,8,28,Who shall to thy chosen seat,,,,,Trinity 17,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+132,Eighteenth,,,77,97,"Come, Thou Desire of all thy saints",,,,,Trinity 18,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+133,Eighteenth,,,160,180,Hark! my soul! it is the Lord,,,,,Trinity 18,,,,,
+134,Nineteenth,,,39,59,"How are thy servants blessed, O Lord",,,,certain,Trinity 19,,CBUELC 87,"How Are Thy Servants Blest, O Lord",,
+135,Nineteenth,,,45,65,From Zion's hills our help descends,,,,,Trinity 19,,,,,
+136,Twentieth,,,69,89,"Come ye who love the Lord, And feel his quickening power",,,,,Trinity 20,,,,,
+137,Twentieth,,,141,161,"To-morrow, Lord! is thine",,,,certain,Trinity 20,,CHL 480,"Tomorrow, Lord, Is Thine",,
+138,Twentieth,,,249,269,As when the weary traveller gains,,,,probable,Trinity 20,,CHL 685,As When the Weary Traveler Gains,,"the table gives the page, on which two pieces begin; both are given"
+139,Twentieth,,,249,269,The Lord shall come! the earth shall quake,,,,certain,Trinity 20,,CHL 558,The Lord Shall Come! the Earth Shall Quake,,"the table gives the page, on which two pieces begin; both are given"
+140,Twenty-first,,,131,151,Ensnared too long our hearts have been,,,,,Trinity 21,,,,,
+141,Twenty-first,,,143,163,"Behold, ye saints! the purchased gift",,,,,Trinity 21,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+142,Twenty-second,,,85,105,Let us adore the grace that seeks,,,,,Trinity 22,,,,,
+143,Twenty-second,,,117,137,Father of all! to Thee we bow,,,,,Trinity 22,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
+144,Twenty-third,,,16,36,O Lord our Rock! to Thee we fly,,,,,Trinity 23,,,,,
+145,Twenty-third,,,19,39,Though wicked men grow rich and great,,,,,Trinity 23,,,,Though wicked men grow rich or great,"the table gives the page, on which two pieces begin; this one suits the day"
+146,Twenty-fourth,,,88,108,"Heal us, Emmanuel! here we are",,,,,Trinity 24,,,,,
+147,Twenty-fifth,,,76,96,Brethren! let us join to bless,,,,,Trinity 25,,,,,
+148,Twenty-fifth,,,168,188,Great God! how perfect are thy ways,,,,,Trinity 25,,,,,
+149,Twenty-fifth,,,204,224,Jesus! thy perfect Righteousness,,,,,Trinity 25,,,,,"the table gives the page, on which two pieces begin; this one suits the day"
