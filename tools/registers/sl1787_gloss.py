@@ -27,4 +27,10 @@ GLOSS = {
     'Süssester Jesu, wohin bist du kommen': 'Sweetest Jesus, where have you gone',
     'Vater, der du deinen Namen': 'Father, you who [...] your name',
     'Wir seufzen mit Verlangen': 'We sigh with longing',
+    'Wohl dem Menschen, der nicht': 'Blessed is the man who does not walk',
+    'Gelobet sey der Herr mein': 'Praised be the Lord, my (God)',
+    'Mein Gott und Vater, gieb': 'My God and Father, grant thou me',
+    'Mein Gott und Vater gib': 'My God and Father, grant thou me',
+    'Mein Gott und Vater, gib du': 'My God and Father, grant thou me',
+    'O meine Seele auf, was willt': 'Up, O my soul! why wilt thou wholly succumb',
 }

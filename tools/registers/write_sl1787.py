@@ -87,14 +87,17 @@ LEX_FORCE = {'So wahr ich lebe, spricht dein': 'So wahr ich leb, spricht Gott de
              'Ich ruf zu dir, Herr Jesu Christ': 'Ich ruf zu dir, Herr Jesu Christ', 'Ach Gott vom Himmel sieh': 'Ach Gott, vom Himmel sieh darein',
              'Nun hilf uns': 'Herr Gott, dich loben wir', 'Herr Gott dich loben wir': 'Herr Gott, dich loben wir'}
 IDX = {'Der Herr hat alles wohl': 5013, 'Gott Lob, mein Jesus macht': 4840, 'Das walt Gott Vater, und': 3619, 'Gott, du hast in deinem Sohn': 1276,
-       'O Jesu Christ, mein schönstes': 2589}
+       'O Jesu Christ, mein schönstes': 2589, 'Wohl dem Menschen, der nicht': 'ELH 457', 'Gelobet sey der Herr mein': 'TLH 38'}
 # where the register's line differs from the form the lists know (decided by the second)
 ALIAS = {'Ach Gott wie manches Herzeleid': 'Ach Gott, wie manches Herzeleid', 'O Ewigkeit! du Donner-Wort': 'O Ewigkeit, du Donnerwort',
          'Zion klagt mit Angst und': 'Zion klagt mit Angst und Schmerzen', 'Wann ich in Angst und Noth': 'Wenn ich in Angst und Noth',
          'Was bist du, Seele, in mir so gar': 'Wie bist du, Seele, in mir so gar betrübt', 'Nach dir, o Gott, verlanget': 'Nach dir, o Herr, verlanget mich',
          'O großer Gott von Macht': 'O großer Gott von Macht', 'O tiefe Demuth, wer kan': 'O tiefe Demuth', 'O meine Seel erhebe dich': 'O meine Seel erhebe dich'}
 ORIG = {'O Jesu Christ, meins Lebens': 'O Jesu Christ, meins Lebens Licht', 'O Jesu Christ, meins Lebens Licht': 'O Jesu Christ, meins Lebens Licht',
-        'Es ist genug, so nimm, Herr': 'Es ist genug, so nimm, Herr, meinen Geist'}
+        'Es ist genug, so nimm, Herr': 'Es ist genug, so nimm, Herr, meinen Geist',
+        'Mein Gott und Vater, gieb': 'Mein Gott und Vater, gib du mir', 'Mein Gott und Vater gib': 'Mein Gott und Vater, gib du mir',
+        'Mein Gott und Vater, gib du': 'Mein Gott und Vater, gib du mir',
+        'O meine Seele auf, was willt': 'O meine Seele, auf! was willt du ganz erliegen'}
 SAME_FORCE = {'Herr Jesu Christ, ich weiß gar': ('Herr Jesu Christ! ich weiß gar wohl', 'Hermannstadt hymnal (1770) names it so')}
 LEX_NO = set()
 # one printed line, two songs (by page): no. 756 on p. 447 (Gerhardt's) and no. 757 on p. 448

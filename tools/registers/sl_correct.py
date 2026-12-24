@@ -57,7 +57,8 @@ def alpha_line(t, page):
     return c if r >= 0.55 else None
 
 # read by eye: lines the OCR broke apart, words to leave as printed, and words the nearest known word gets wrong
-LINE = {'2008 fan ich doch für Dand': 'Was kan ich doch für Danck', 'Ach Gott wie manches Herz Beleid': 'Ach Gott wie manches Herzeleid',
+LINE = {'2008 fan ich doch für Dand': 'Was kan ich doch für Danck', 'Ich weiß mein Gott, das al': 'Ich weiß mein Gott, daß all',
+        'Ach Gott wie manches Herz Beleid': 'Ach Gott wie manches Herzeleid',
         'Ach Gott, wie manches Her srkeld': 'Ach Gott, wie manches Herzeleid', 'Ach Gott, wie manches Herhel': 'Ach Gott, wie manches Herzel.',
         'Ach Gott, wie manches hers heleid': 'Ach Gott, wie manches Herzeleid', 'Dein Seel bes benck': 'Dein Seel bedenck',
         'Der Herr rist ist mein getreuer Hirt': 'Der Herr ist mein getreuer Hirt', 'Es t genug, so nimim, Herr': 'Es ist genug, so nimm, Herr',
@@ -81,7 +82,7 @@ LINE = {'2008 fan ich doch für Dand': 'Was kan ich doch für Danck', 'Ach Gott 
         'Wer hofst in': 'Wer hofft in', 'Wir seufzen mit Vers langen': 'Wir seufzen mit Verlangen',
         'Jesus meine Zuvers sicht, und': 'Jesus meine Zuversicht, und', 'Wenn mein Ständlein vors handen ist': 'Wenn mein Stündlein vorhanden ist', 'Wohl auf! hr': 'Wohl auf! ihr', 'Dheil. und guter Geist, du': 'O heiliger und guter Geist'}
 NOFIX = {'sonst', 'sorgest', 'laufen', 'Kirche', 'christliche', 'christl', 'Nebst', 'Zeichne', 'Gedanck', 'größrer', 'gnung', 'leibh'}
-WFIX = {'Dance': 'Danck', 'Born': 'Zorn', 'Chriff': 'Christ', 'Chriken': 'Christen', 'ben': 'bey', 'bleid': 'bleib', 'feud': 'seyd', 'send': 'seyd',
+WFIX = {'Josu': 'Jesu', 'tm': 'im', 'Dance': 'Danck', 'Born': 'Zorn', 'Chriff': 'Christ', 'Chriken': 'Christen', 'ben': 'bey', 'bleid': 'bleib', 'feud': 'seyd', 'send': 'seyd',
         'Al': 'All', 'fierben': 'sterben', 'Hihe': 'Höhe', 'ik': 'ist', 'Gortes': 'Gottes', 'dep': 'bey', 'bat': 'hast', 'Tas': 'Tag',
         'weth': 'weiß', 'schönttes': 'schönstes', 'big': 'bist', 'Sund': 'Sünd', 'Geses': 'Gesetz', 'thudie': 'thu dir', 'nein': 'mein',
         'baß': 'daß', 'Schuß': 'Schutz', 'Hery': 'Herz', 'Angk': 'Angst', 'Geodude': 'Gebäude'}

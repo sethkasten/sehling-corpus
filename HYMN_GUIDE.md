@@ -2300,8 +2300,8 @@ hymn of 1791 (KELG 233, TLH 245), Neumeister's (WELS12 95) and an older one from
 keep their own first lines. The resolver's matches were checked one by one: "O Heiliger Geist, du höchstes Gut" is the
 index's *O heil'ger Geist, du höchstes Gut*, not *Herr Jesu Christ, du höchstes Gut*; "Gepreiset seyst du, JEsu
 Christ!" (p. 9, no. 11) is a Sunday hymn ("Daß nun der tag erschienen, Der unser werther ruhtag ist"), not Luther's
-*Gelobet seist du*; and "O HErr! wer wird sein Wohnung han" is the lexicon's Psalm 15 hymn, whose patterns name that
-opening. Michael Franck's hymn, which Ulm prints as "Ach wie nichtig! Ach wie flüchtig", groups with the Hermannstadt
+*Gelobet seist du*; and "O HErr! wer wird sein Wohnung han" is Dachstein's Psalm 15, which the lexicon has beside the
+other hymn on that psalm, *Herr, wer wird wohnen in deiner Hütte*. Michael Franck's hymn, which Ulm prints as "Ach wie nichtig! Ach wie flüchtig", groups with the Hermannstadt
 hymnal's and Fiedler's, which open alike; Bach's usage, Olearius and Heczko give it as *Ach, wie flüchtig, ach wie
 nichtig*, and the workbook keeps the two openings apart.
 
@@ -3123,9 +3123,9 @@ note of the day's rows.
 `Lüneburg hymnal (1694)`, with sources such as `Lüneburg hymnal (1694) (via its first register, of hymns for the Sundays
 and feasts; item 1, p. 81, PDF p. 1276)`.
 
-**Names.** Its short incipits are named where their words and page allow: 195 rows by the lexicon, 68 by the
+**Names.** Its short incipits are named where their words and page allow: 195 rows by the lexicon, 70 by the
 Lutheran Hymn Index's row, 27 by another list's spelling and 20 by the fuller form of the first line that the register
-gives for the same page on another day (`original`, noted). 230 keep their own first lines. Some are named by hand:
+gives for the same page on another day (`original`, noted). 228 keep their own first lines. Some are named by hand:
 "Es sind die heilgen" at p. 1098, where the register gives "Es sind die zeichen" on its other days, is that song
 (probable); "Wenn Gott in" at p. 616 is "Wem GOtt in seinem"; "Auß tieffer noht" at pp. 438-439 is the song the
 register also gives there as "Auß tieffer noht last", not Luther's psalm (p. 437).
@@ -3350,7 +3350,7 @@ hymn *Nun freut euch, Gottes Kinder all* (p. 131), and "Solt ich meinen GOtt 475
 hymnal (1726)`, with sources such as `Dresden hymnal (1726) (via its second register, of the songs that may be sung on
 each Sunday and feast; item 1, p. 3, PDF p. 657)`.
 
-**Names.** 67 rows are named by the lexicon, 85 by the Lutheran Hymn Index's row (four of them probably), 42 by another
+**Names.** 66 rows are named by the lexicon, 86 by the Lutheran Hymn Index's row (four of them probably), 42 by another
 list's spelling, 9 by a fuller form of the first line (*Herr, aller Weisheit Quell und Grund*, Gerhardt's *Was Gott
 gefällt, mein frommes Kind*), and 43 keep their own first line, with a literal English gloss.
 
@@ -3534,8 +3534,8 @@ the page of "Vater unser im Himmelreich", for 358).
 (1725)`, with sources such as `Gera hymnal (1725) (via its register of the songs that suit the Gospels and Epistles of
 the Sundays and feasts; item 1, p. 649, PDF p. 748)`.
 
-**Names.** 93 rows are named by the lexicon, 32 by the Lutheran Hymn Index's row, 15 by another list's spelling (among
-them Wagner's spellings of the songs the two books share), and 16 keep their own first line, with a literal English
+**Names.** 93 rows are named by the lexicon, 33 by the Lutheran Hymn Index's row, 15 by another list's spelling (among
+them Wagner's spellings of the songs the two books share), and 15 keep their own first line, with a literal English
 gloss.
 
 **What it shows.** Its 156 rows give 96 hymns, 88 of them another witness's. On 126 of its 156 hymn-and-day pairs
@@ -3614,7 +3614,7 @@ its other entries (noted): on Easter Day, for instance, it gives "JEsus ist das 
 agree with the Gospels and Epistles of the Sundays and feasts, and of the feasts and apostles' days; item 1, Gospel, no.
 619, PDF p. 18)`.
 
-**Names.** 553 rows are named by the lexicon, 530 by the Lutheran Hymn Index's row, 144 by another list's spelling, 42
+**Names.** 546 rows are named by the lexicon, 539 by the Lutheran Hymn Index's row, 142 by another list's spelling, 42
 by a fuller form of the first line, and 395 keep their own first words, with a literal English gloss.
 
 **What it shows.** Its 1,664 rows give 433 hymns, 292 of them another witness's. On 785 of its 1,599 hymn-and-day pairs
@@ -3835,8 +3835,8 @@ misprints, corrected (noted): it gives *O Herre Gott, dein göttlich Wort* p. 33
 `Freylinghausen hymnal (1705)`, with sources such as `Freylinghausen hymnal (1705) (via its second register, of the
 songs that agree with the Gospels and Epistles of the Sundays and feasts; item 1, Gospel, p. 798, PDF p. 1220)`.
 
-**Names.** 379 rows are named by the lexicon, 312 by the Lutheran Hymn Index's row, 122 by another list's spelling, 25
-by a fuller form of the first line, and 260 keep their own first line, with a literal English gloss.
+**Names.** 365 rows are named by the lexicon, 319 by the Lutheran Hymn Index's row, 124 by another list's spelling, 25
+by a fuller form of the first line, and 265 keep their own first line, with a literal English gloss.
 
 **What it shows.** Its 1,098 rows give 346 hymns, 269 of them another witness's. On 793 of its 1,043 hymn-and-day pairs
 another witness gives the same hymn on the same day: the Hildburghausen hymnal most often (545), then the Cithara
@@ -3908,7 +3908,7 @@ the song in the column is meant (noted).
 hymnal (1760)`, with sources such as `Altenburg hymnal (1760) (via its register of the songs on the Epistles and Gospels
 of the Sundays and feasts; item 1, col. 4, PDF p. 28)`.
 
-**Names.** 377 rows are named by the lexicon, 300 by the Lutheran Hymn Index's row, 134 by another list's spelling, 225
+**Names.** 377 rows are named by the lexicon, 301 by the Lutheran Hymn Index's row, 134 by another list's spelling, 224
 by a fuller form of the first line, which the register cuts short, and 122 keep their own first line, with a literal
 English gloss.
 
@@ -3945,7 +3945,7 @@ Advent 3 and the Sunday after New Year it gives "Sey getreu bis an das ende" p. 
 `Braunschweig hymnal (1754)`, with sources such as `Braunschweig hymnal (1754) (via its second register, of the songs on
 the Gospels of the Sundays and feasts; item 1, Gospel, p. 41, PDF p. 35)`.
 
-**Names.** 159 rows are named by the lexicon, 85 by the Lutheran Hymn Index's row, 60 by another list's spelling, 31 by
+**Names.** 159 rows are named by the lexicon, 86 by the Lutheran Hymn Index's row, 59 by another list's spelling, 31 by
 a fuller form of the first line, and 58 keep their own first line, with a literal English gloss.
 
 **What it shows.** Its 393 rows give 250 hymns, 188 of them another witness's. On 241 of its 393 hymn-and-day pairs
@@ -3977,7 +3977,7 @@ zum" p. 259, where "Aus tieffer noth schrey ich zu dir" begins, for 249.
 (1763)`, with sources such as `Brieg hymnal (1763) (via its second register, on the Sundays and feasts; item 1, p. 51,
 PDF p. 728)`.
 
-**Names.** 407 rows are named by the lexicon, 291 by the Lutheran Hymn Index's row, 153 by another list's spelling, 5 by
+**Names.** 404 rows are named by the lexicon, 292 by the Lutheran Hymn Index's row, 153 by another list's spelling, 7 by
 a fuller form of the first line, and 80 keep their own first line, with a literal English gloss.
 
 **What it shows.** Its 936 rows give 338 hymns, 286 of them another witness's. On 764 of its 931 hymn-and-day pairs
@@ -4012,7 +4012,7 @@ their own first line.
 (1787)`, with sources such as `Silesian hymnal (1787) (via its register of the songs on the Gospels and Epistles of the
 Sundays and feasts; item 1, Gospel, p. 721, PDF p. 1200)`.
 
-**Names.** 422 rows are named by the lexicon, 256 by the Lutheran Hymn Index's row, 152 by another list's spelling, 6 by
+**Names.** 417 rows are named by the lexicon, 261 by the Lutheran Hymn Index's row, 144 by another list's spelling, 14 by
 a fuller form of the first line, and 43 keep their own first line, with a literal English gloss.
 
 **What it shows.** Its 879 rows give 265 hymns, 234 of them another witness's. On 671 of its 869 hymn-and-day pairs

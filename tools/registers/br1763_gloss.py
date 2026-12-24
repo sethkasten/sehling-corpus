@@ -18,4 +18,7 @@ GLOSS = {'Ach HErr, schone': 'Ah Lord, spare [me]', 'Auf! du arme seele': 'Up, t
          'Ich bin bey GOtt in': 'I am in [favour] with God', 'Freu dich, ängstliches': 'Rejoice, anxious [conscience]',
          'O wunder groß': 'O great wonder', 'HErr unser GOtt, laß nicht zu schanden werden': 'Lord our God, let [them] not be put to shame',
          'GOtt des scepter, stuhl': "God, whose sceptre, throne [and crown]", 'JEsu, du mein': 'Jesus, my bridegroom',
-         'Auf, auf, mein herz, mit freuden': 'Up, up, my heart, with gladness'}
+         'Auf, auf, mein herz, mit freuden': 'Up, up, my heart, with gladness',
+         'Wohl dem menschen': 'Blessed is the man who does not walk', 'JEsu, meine liebe': 'Jesus, my love',
+         'Mein GOtt und Vater': 'My God and Father, grant thou me',
+         'Mein GOtt und Vater, gieb du mir': 'My God and Father, grant thou me'}

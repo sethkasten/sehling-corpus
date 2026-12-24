@@ -231,7 +231,7 @@ seq,day_printed,day,number,folio,page,pdf_page,first_line,literal_english,origin
 230,Sonntag Voc. Jucund.,Easter 5 (Rogate),,,887,1279,Wenn wir in höchsten,When we are in the greatest distress,,German,certain,Wenn wir in höchsten Nöten sein,,,,
 231,Sonntag Voc. Jucund.,Easter 5 (Rogate),,,405,1279,Ach Vater/unser,"Ah Father, our",,German,,,,,,
 232,Sonntag Voc. Jucund.,Easter 5 (Rogate),,,411,1279,O Vater/der du,"O Father, you who",,German,,,,,,
-233,Sonntag Voc. Jucund.,Easter 5 (Rogate),,,502,1279,O Vater der barmh.,O Father of mercy,,German,,,,,,
+233,Sonntag Voc. Jucund.,Easter 5 (Rogate),,,502,1279,O Vater der barmh.,O Father of mercy,,German,certain,,WELS12 363,"O Father Merciful, Most High",,
 234,Sonntag Voc. Jucund.,Easter 5 (Rogate),,,465,1279,Hilff mir/mein Gott/,"Help me, my God",,German,certain,,KELG 272,"Oh, Help Me, God, That E'er for Thee",,
 235,Sonntag Voc. Jucund.,Easter 5 (Rogate),,,658,1279,Gott du geber aller,"God, you giver of all",,German,,,,,,
 236,Himmelfahrt.,Ascension,,,338,1279,Christ fuhr gen himmel,Christ went up to heaven,,German,certain,Christ fuhr gen Himmel,,,,"The register adds a part of the book: ""Und übrige Himmelfahrts-Lieder""."
@@ -262,7 +262,7 @@ seq,day_printed,day,number,folio,page,pdf_page,first_line,literal_english,origin
 261,Sonntag Trinitatis.,Trinity Sunday,,,723,1279,O Vater allmächtiger,O Father almighty,,German,,,,,,
 262,Sonntag Trinitatis.,Trinity Sunday,,,760,1279,Wir liegen täglich,We lie daily,,German,,,,,,
 263,Sonntag Trinitatis.,Trinity Sunday,,,9,1279,Der du bist drey in,Thou who art three in unity,,German,certain,Der du bist drei in Einigkeit,,,,
-264,Sonntag Trinitatis.,Trinity Sunday,,,502,1279,O Vater der barmh.,O Father of mercy,,German,,,,,,
+264,Sonntag Trinitatis.,Trinity Sunday,,,502,1279,O Vater der barmh.,O Father of mercy,,German,certain,,WELS12 363,"O Father Merciful, Most High",,
 265,1. Sontag nach Trinit.,Trinity 1,,,771,1279,Zwey ding/o HErr/,"Two things, O Lord",,German,,,,,,
 266,1. Sontag nach Trinit.,Trinity 1,,,771,1279,Zweyerley bitt ich,Two things I ask of thee,,German,certain,Zweierlei bitt ich von dir,,,,
 267,1. Sontag nach Trinit.,Trinity 1,,,631,1279,Ich ruff/o treuer,"I call, O faithful",,German,,,,,,

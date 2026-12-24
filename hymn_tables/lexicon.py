@@ -165,8 +165,12 @@ L = [
   'Help, God, that I may succeed', None, None),
  ('O Lamm Gottes, unschuldig', [r'o? ?lamb? go[dt]+e?s,? unsch'],
   'O Lamb of God, innocent', 'Lamb of God, Pure and Holy', None),
- ('Wir danken dir, Herr Jesu Christ', [r'wir danken dir,? l?i?eb?e?r?e? herr'],
+ # the hymn of the Ascension ("dass du gen Himmel gfahren bist"), and after it the Passion song of the 14th century
+ # (Wackernagel 2, no. 625), which Hohenlohe sings at Passiontide
+ ('Wir danken dir, Herr Jesu Christ', [r'wir dan[ck]+en dir,? herre?,? jesu christ,? da[sß]+ du gen'],
   'We thank thee, Lord Jesus Christ', 'We Thank Thee, Jesus, Dearest Friend', None),
+ ('Wir danken dir, lieber Herre', [r'wir dan[ck]+en dir,? l?ieber?e? herr'],
+  'We thank thee, dear Lord', None, None),
  ('Gott dem Vater sei Lob', [r'godt dem vader si loff'],
   'To God the Father be praise', None, None),
 
