@@ -34,7 +34,7 @@ SEASON = ['Advent','Christmas Eve','Christmas','Sunday after Christmas',"New Yea
           'Sexagesima','Quinquagesima','Ash Wednesday','Lent','Passiontide','Palm Sunday',
           'Holy Week','Holy Monday','Holy Tuesday','Holy Wednesday','Maundy Thursday','Good Friday',
           'Holy Saturday','Easter Vigil','Easter',
-          'Ascension','Sunday after Ascension','Pentecost','Trinity Sunday','Trinity']
+          'Ascension','Sunday after Ascension','Pentecost Vigil','Pentecost','Trinity Sunday','Trinity']
 # days placed after another: the last things (the Hermannstadt hymnal's) after Trinity 25-27, and the weekday Passion
 # sermons of Lent (the same book's) after their Sunday
 AFTER = {'The Last Sundays': ('Trinity 25-27', 1)}
@@ -86,7 +86,8 @@ def load():
         # the index's title for it (the common_english of TL's, LBW's and the SBH's rows), and is
         # not then taken for a lexicon hymn of a like title. The transcriptions of the Finnish
         # handbooks and the Slovak lists name their hymns in the same way: a hymn they leave
-        # unnamed keeps its Finnish or Czech title. The Elberfeld hymnal's rows are named by the
+        # unnamed keeps its Finnish or Czech title, and one of the Finnish that the lexicon lacks takes
+        # the title that the Swedish hymnal's list has for it. The Elberfeld hymnal's rows are named by the
         # lexicon, else by the index's title for the hymn's row, else by the German first line; the
         # Ingrian calendar's the same way, else by the original's title, else by the Russian first line;
         # the Latvian Proprium's the same way, else by the Latvian first line; Závorka's Rubryka's by the
@@ -96,6 +97,7 @@ def load():
         by_number, name = False, None
         if not ident and wit in merge_finnish.WITNESSES:
             ident, by_number = merge_finnish.canonical(src), True
+            if not ident: name = merge_finnish.name(src)
         elif not ident and wit in merge_slovak.WITNESSES:
             ident, by_number = merge_slovak.canonical(src), True
         elif not ident and wit == merge_elberfeld.WITNESS:
@@ -210,6 +212,32 @@ _ALIAS_SRC = {
  # Santeüil's hymn for the Purification, its Latin title cut short in Stretton's list, which the
  # Sarum Hymnal's index of translated hymns gives as "Templi sacratas pande"
  'Templi sacratas':                          'Templi sacratas pande',
+ # the title that three modern lists give "O Gott, du frommer Gott" (LSB 696), near in English to "In God, My
+ # Faithful God", which is "Auf meinen lieben Gott" (LSB 745)
+ 'O God, Thou Faithful God':                 'O Gott, du frommer Gott',
+ # lines cut short in the registers of Lüneburg, Nördlingen, Meiningen, Freylinghausen and Frankfurt am Main, which
+ # other lists give in full; each was read in its hymnal's text
+ 'Allein auf Gott setz':                     'Allein auf Gott setz dein Vertraun',
+ 'Wie lieblich sind':                        'Wie lieblich sind dort oben',
+ 'Wie lieblich sind dort oben':              'Wie lieblich sind dort oben',
+ 'Wach auff, wach auff du':                  'Wach auf, wach auf, du sichre Welt',
+ "Wach auff! wach auff! du sich're Welt":    'Wach auf, wach auf, du sichre Welt',
+ 'Thu Rechnung, Rechnung':                   'Thu Rechnung, Rechnung will Gott ernstlich',
+ 'Thu Rechnung/ Rechnung will GOtt ernstlich': 'Thu Rechnung, Rechnung will Gott ernstlich',
+ 'Hertzl. thut mich erfreuen':               'Hertzlich thut mich erfreuen',
+ "Der HErr sprach in sein'm":                'Der HErr sprach in seim höchsten thron',
+ 'Gudh är wår starckhet och':                'Gudh är wår starckhet och tilflycht',
+ # a hymn on the Lord's Prayer whose stanzas open "Ach Vater unser Gott" (Lüneburg 1694, p. 405), not Pollio's, below
+ 'Ach Vater/unser':                          'Ach Vater, unser Gott',
+ 'Ach Vater, unser GOtt':                    'Ach Vater, unser Gott',
+ # one hymn in the spellings of two lists, or twice in one
+ 'Ach Vater vnser der du bist im Himelreich': 'Ach Vater unser, der du bist im Himmelreich',
+ 'Ascendit Christus hodiè Alleluia':         'Ascendit Christus hodie',
+ 'Ascendit Christus hodie':                  'Ascendit Christus hodie',
+ 'Resonet in laudibus':                      'Resonet in laudibus',
+ 'O! menneske, vilt du betænke':             'O Mensch wollest bedencken',
+ 'Wohl auff/ ô Volck das GOtt erkohrn':      'Wohlauf, o Volk, das Gott erkohren',
+ 'Wohlauff/ ô Volck/ das GOtt erkohren':     'Wohlauf, o Volk, das Gott erkohren',
 }
 # keyed through the same normaliser the lookup uses, or nothing would ever match
 ALIAS = {bridge.keyify(k): v for k, v in _ALIAS_SRC.items()}
@@ -282,8 +310,8 @@ def main():
          'loaded, so they are not counted twice.', BODY),
         ('Finnish handbooks (1614, 1629, 1669, 1694): the gradual hymns of four Finnish church handbooks, sung between '
          'the Epistle and the Gospel, four witnesses. Their rows give the Finnish titles as printed, with a literal English '
-         'gloss; a hymn is named by the German or Latin hymn it translates where the transcription judges the identity '
-         'certain or probable, and otherwise by its Finnish title. The Transfiguration takes the 7th Sunday after '
+         'gloss; a hymn is named by the German, Latin, Swedish or Danish hymn it translates where the transcription judges '
+         'the identity certain or probable, and otherwise by its Finnish title. The Transfiguration takes the 7th Sunday after '
          'Trinity. They are old witnesses, but Appendix 8.A of the book, a table of the German orders and hymnals, '
          'does not count them.', BODY),
         ('Slovak lists (1674, c. 1674-1720): the hymns for the Sundays after Trinity of the register of the Cithara '
@@ -667,6 +695,21 @@ def main():
          'gloss; a song is named by the German or Latin song it translates, as the hymnal\'s register of its German '
          'songs gives it, else as the Levoča Cithara of 1674 names the same first line, else by its own first line. '
          'An old witness in Czech, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Swedish hymnal (1695): "Then Swenska Psalm-Boken" of 1695, in the edition with the tunes printed at '
+         'Stockholm in 1697, the psalms that its book of Epistles and Gospels sets between the two readings of each '
+         'Sunday, feast and prayer day: two to four a day, commonly three, Advent to the 27th Sunday after Trinity, '
+         'with the second to fourth days of the great feasts, the apostles\' and Marian days and the two prayer '
+         'days; 256 rows on 87 days, one witness; by first line (in Swedish), psalm number and page, with a literal '
+         'English gloss; a psalm is named by the German, Latin or Danish song it translates, as Högmarck\'s '
+         '"Psalmopoeographia" (1736) and the texts tell it, else by its own first line. An old witness in Swedish, '
+         'loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Riga church handbook (1708): "Hand-Buch, Worinnen verfasset ist, welcher gestalt Der Gottes-Dienst ... in '
+         'unseren Schwedischen Versammlungen gehalten und verrichtet werden soll" (Riga: Nöller, 1708), the Swedish '
+         'church\'s handbook in German for Livonia, its "Psalmen und Lobgesänge" to be sung after the Epistle, "or '
+         'others": three to a Sunday or holy day, seven to ten to Christmas, Easter and Pentecost, sixteen for the '
+         'general days of thanksgiving, fasting and prayer, Advent to the 27th Sunday after Trinity; 266 rows on 80 '
+         'days, one witness; by first line and page, with a literal English gloss; named as the Dresden hymnal\'s songs are. '
+         'An old German witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

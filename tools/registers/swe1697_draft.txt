@@ -1,0 +1,92 @@
+# Then Swenska Psalm-Boken (1695), printing of 1697 (archive.org koralpsalmboken-1697-swedish-gupea-2077-62592): the
+# psalms that stand between the Epistle and the Gospel of each Sunday and feast, read by eye. One line a heading:
+# leaf of the scan (n) on which its psalms stand | heading as printed | each psalm as printed = its page, "/" between
+872 | Första Söndagen i Adwentet | Ach wij syndare arme =433 / Af Adams fall är platt förderft =430 / Frögda tigh tu Christi Brudh =230
+874 | 2 Söndagen i Adwentet | O Gudh förlän migh tina nådh =566 / Medan man lefwer i werlden säll =751 / Waker vpp j Christne alle =417
+876 | 3 Söndagen i Adwentet | Wälsignat ware JEsu Namn =274 / Allena til tigh HErre JEsu Christ =482 / HErren vthi sin högsta Thron =184
+877 | 4 Söndagen i Adwentet | Wår HErre Christ kom til Jordan =26 / Christus then rätte HErren =235 / HErre JEsu Christ, min =277
+880 | Jule Dagh | Alle Christne frögda sigh =245 / Een Jungfru födde ett barn i dagh =247 / Hwar Christtrogen frögde sigh =249
+885 | H. Stephani Dagh, II Dagh Juul | Alle Christne frögda sigh =245 / Lofwad ware tu JEsu Christ =243 / All then ganska Christenhet =251
+887 | H. Johannis Evangelistæ Dagh, III Dagh Juul | Alle Christne frögda sigh =245 / O JEsu Christ som mandom tog =236 / Hwar man må nu wäl glädia sigh =434
+888 | The Meenlösa Barns Dagh, IV Dagh Juul | Alle Christne frögda sigh =245 / Werldenes Frälsare kom här =238 / Wij lofwom Christ en Konung båld =239
+890 | Näste Söndagen efter Juul | O JEsu Christ som mandom tog =236 / Lofwad ware tu JEsu Christ =243 / Af Himmels högd jagh kommen är =258
+892 | Nyåhrs Dagh | Alle Christne frögda sigh =245 / Frögder eder alle J thenna =262 / Wälsignat ware JEsu Namn =274
+893 | Näste Söndagen efter Nyåhrs Dagen | Wår HErre Christ kom til Jordan =26 / O JEsu Christ som Mandom tog =236 / Christus then rätte HErren =235
+895 | Trettonde-Dagen | Alle Christne frögda sigh =245 / Ett barn är födt i Bethlehem =282 / Så skiön lyser then Morgonstiern =255
+897 | Första Söndagen efter 13 Dagh | Christus then rätte HErren =235 / HErren vthi sin högsta Thron =184 / Lofwad ware tu JEsu Christ =243
+899 | 2 Söndagen efter 13 Dagen | Säll är then man som fruchtar Gudh, och =198 / Sorgen för glädien går =580 / På tigh hoppas jagh o HErre kär =91
+901 | 3 Söndagen efter 13 Dagen | Kommer hijt til migh säger Gudz =421 / Wälsignat ware JEsu Namn =274 / Allena til tigh HErre JEsu Christ =482
+903 | 4 Söndagen efter 13 Dagen | Vtan HErren faller oß til =194 / O Gudh förlän migh tina nådh =566 / O HErre Gudh tin Helga Budh =453
+905 | 5 Söndagen efter 13 Dagen | O HErre Gudh tin helga Ord =442 / Gudh är wår starckhet och =114 / Bewara oß Gudh i tin Ord =599
+906 | Söndagen Septuagesima | Een liknelse liuflig och klar =385 / Låt thet icke förtryta tigh =95 / Til tigh af hiertans grunde =201
+909 | Söndagen Sexagesima | Gudh af sine barmhertighet =437 / O HErre Gudh af Himmelrijk, wij =60 / HErre JEsu Christ, min =277
+912 | Fastelags-Söndag | Ach! wij syndare arme, wår =433 / Af diupsens nödh ropar jagh =199 / Af Adams fall är plat =430
+914 | Första Söndagen i Faston | Wår Gudh är oß en wäldig borg =113 / Then som vnder hans beskärm =168 / På tigh hoppas jagh, o HErre kär =91
+916 | Andre Söndagen i Faston | Jagh ropar til tigh, O HErre Christ =568 / Hwad min Gudh wil, altijd =527 / Beklaga af alt mitt sinne må =497
+918 | Tredie Söndagen i Faston | Then som vnder hans beskärm boor =168 / På tigh hoppas jagh o HErre kär =91 / Wår Gudh är oß en wäldig borg =113
+921 | Midfasto Söndagh | O menniskia wilt tu betänckia =409 / Mitt hierta hwij grämmer tu tigh =570 / Hwad kan migh stå til trång och =80
+923 | Femte Söndagen i Faston | O HErre Gudh af Himmelrijk, wij =60 / O HErre hwad en mächtig hoop =47 / Från Gudh wil jagh eij skiljas =573
+925 | Palm-Söndag | Wälsignat ware JEsu Namn =274 / JEsus Christus är wår hälsa =31 / Min högsta Skatt o JEsu kär =504
+926 | Lång-Fredagh | O Gudh wår Fader i ewighet =284 / JEsus vppå korßet stod =294 / Hielp Gudh at jagh nu kunde =291
+928 | Påska-Dagh | JEsus Christus han är worden =323 / Christ låg i dödzens bandom =321 / Vpstånden är wår HErre Christ =326
+930 | Annan dagh Påska | JEsus Christus han är worden =323 / Gladelig wele wij Halleluja =324 / Ach! blif hos oß o JEsu Christ =462
+933 | Tredie Dagh Påska | JEsus Christus han är worden =323 / JEsus Christus wår Frälserman =332 / Hwar man må nu wäl glädia =434
+935 | Fierde Dagh Påska | JEsus Christus han är worden =323 / Christ låg i dödzens bandom =321 / Nu är kommen wår Påska-frögd =319
+938 | 1 Söndagen efter Påska | JEsus Christus han är worden =323 / Christus then rätte HErren =235 / Gladelig wele wij Halleluja siunga =324
+940 | 2 Söndagen efter Påska | Gudh Fader wilie wij prisa =475 / Hwar man må nu wäl glädia sigh =434 / Från Gudh wil jagh eij skiljas =573
+942 | 3 Söndagen efter Påska | Jagh ropar til tigh o HErre Christ =568 / O Gudh förlän migh tina nådh =566 / Hwad min Gudh wil altijd =527
+943 | 4 Söndagen efter Påska | Gudh af sine barmhertighet =437 / Allena til tigh HErre JEsu Christ =482 / Wår Gudh är oß en wäldig borg =113
+945 | Böne-Söndagh | Fader wår som i Himlom äst =22 / O Fader wår högt öfwer oß =24 / Jagh ropar til tigh o HErre Christ =568 / Litanien =
+948 | Christi Himmelsfärds-Dagh | Hwar man må nu wäl glädia sigh =434 / Vpfaren är wår HErre Christ =341 / JEsu, tu äst wår Salighet =340
+949 | 6 Söndagen efter Påska | Wår Gudh är oß en wäldig borg =113 / På tigh hoppas jagh o HErre kär =91 / Beklaga af alt mitt sinne =497
+952 | Pinges-Dagh | Then Helge Andes nådh =345 / Kom Helge Ande HErre godh =348 / Wij begå nu then hugnelig tijd =343
+953 | Annan Dagh Pingesd. | Hwar man må nu wäl glädia sigh =434 / Så högt haar Gudh oß til stoor frögd =388 / Esaie Prophetenom hände thet så =233
+955 | Tredie Dagh Pingesd. | Gudh af sine barmhertighet =437 / Kom Helge Ande HErre Gudh =349 / Frögder eder i thenna tijd =445
+956 | Fierde Dagh Pingesd. | Hwar man må nu wäl glädia sigh =434 / Kom Helge Ande HErre godh =348 / Nu bedie wij then Helge And =351
+958 | Helga Trefallighets Dagh | O Fader wår barmhertig och godh =361 / HErre Gudh Fader [Helga Trefallighet] stat oß bij =363 / O HErre Gudh af Himmelrijk, gif =364
+960 | 1 Söndagen efter Trinitatis | Om en rijk man här siungom wij =390 / Medan man lefwer i werlden säll =751 / O JEsu Christ sann Gudh och Man =759
+963 | 2 Söndagen efter Trinitatis | En riker man wäldiger han =393 / Hwad kan migh stå til =80 / Min högste skatt o JEsu kär =504
+964 | 3 Söndagen efter Trinitatis | Gudh warder liknad widh en man =397 / Min siäl skal lofwa HErran =179 / O HErre Gudh giör nådh medh migh =119
+966 | 4 Söndagen efter Trinitatis | Then som wil en Christen heta =3 / Hwij berömmer tu fast tigh =123 / HErre hoo skal ewinnerlig =66
+968 | 5 Söndagen efter Trinitatis | Hwad kan migh stå til trång =80 / Mitt hierta, hwij grämmer tu tigh =570 / Gudh ware oß barmhertig och mild =134
+970 | 6 Söndagen efter Trinitatis | Gudh af sine barmhertighet =437 / Hwar man må nu wäl glädia sigh =434 / O Gudh! hwem skal jagh klaga, min =500
+971 | 7 Söndagen efter Trinitatis | 
+973 | Om Christi Förklaring | Christus then rätte HErren =235 / HErren vthi sin högsta Thron =184 / J Himmelen, J Himmelen, ther =824 / Min siäl skal lofwa HErran =179
+975 | 8 Söndagen efter Trinitatis | O HErre Gudh af Himmelrijk, wij =60 / Gudh Fader wele wij prisa =475 / O HErre Gudh tin Helga Ord =442
+977 | 9 Söndagen efter Trinitatis | HErre ho skal ewinnerlig =66 / Then som efter Gudz Rijke står =403 / Allena til tigh HErre JEsu Christ =482
+979 | 10 Söndagen efter Trinitatis | Jerusalem tu helga Stadh =219 / Widh the älfwer i Babylon =203 / O HErre Gudh tin helga Ord =442
+981 | 11 Söndagen efter Trinitatis | Gudh af sine barmhertighet =437 / Then som wil en Christen heta =3 / Beklaga af alt mitt sinne =497
+983 | 12 Söndagen efter Trinitatis | O Gudh förlän migh tina nådh =566 / Wälsignat ware JEsu Namn =274 / Lofwa Gudh min siäl i alla stund =181
+985 | 13 Söndagen efter Trinitatis | Högfärd är en odygd så stoor =406 / Ach! wij syndare arme =433 / Then ogudachtige säger så =65
+987 | 14 Söndagen efter Trinitatis | Af Adams fall är platt förderft =430 / Från Gudh wil jagh eij skiljas =573 / Til tigh af hiertans grunde =201
+989 | 15 Söndagen efter Trinitatis | O menniskia wiltu betänckia =409 / Mitt hierta hwij grämmer tu tigh =570 / Låt thet icke förtryta tigh =95
+992 | 16 Söndagen efter Trinitatis | Ach wij syndare arme =433 / Medan man lefwer i werlden =751 / Hwad min Gudh wil, altijd =527
+993 | 17 Söndagen efter Trinitatis | Theße äro the tijo Budh =1 / Tå migh går sorg och nödh vppå =192 / Vtan HErren faller oß til =194
+995 | 18 Söndagen efter Trinitatis | HErren vthi sin högsta thron =184 / Then som wil en Christen heta =3 / Säll är then man som icke går =44
+997 | 19 Söndagen efter Trinitatis | Min siäl skal lofwa HErran =179 / Allena til tigh HErre JEsu Christ =482 / O Gudh! hwem skal jagh klaga then =499
+999 | 20 Söndagen efter Trinitatis | En riker man wäldiger han =393 / O HErre Gudh af Himmelrijk, wij =60 / Min högste skatt o JEsu kär =504
+1001 | 21 Söndagen efter Trinitatis | Lofwa Gudh min siäl i alla stund =181 / Wälsignat ware JEsu Namn =274 / När wij i högsta nöden stå =621
+1003 | 22 Söndagen efter Trinitatis | Enom Konung täcktes thet så =414 / O HErre Gudh giör nådh medh migh =119 / Af diupsens nödh ropar jagh =199
+1005 | 23 Söndagen efter Trinitatis | Gudh står i Guds församling =156 / Förläna oß Gudh så nådelig =628 / Hielp Gudh vthaf tin nådes =130
+1007 | 24 Söndagen efter Trinitatis | Jagh ropar til tigh o HErre Christ =568 / Vthi tin stora wrede =50 / Ach HErre straffa icke migh =53
+1009 | 25 Söndagen efter Trinitatis | Gudh Fader wele wij prisa =475 / O Gudh förlän migh tina nådh =566 / Säll är then man som hafwer kär =103
+1011 | 26 Söndagen efter Trinitatis | Waker vp i Christne alle =417 / Wak vp af synden tu Christendom =805 / Medan man lefwer i werlden säll =751
+1014 | 27 Söndagen efter Trinitatis | Himmelriket liknas widh tijo =420 / Waker vp i Christne alle =417 / O JEsu Christ sann Gudh och man =759
+1017 | Then Hel. Andree Dagh | Kommer hijt til migh säger Gudz =421 / Fader wår som i Himlom äst =22
+1018 | Then Hel. Thome Dagh | Jagh ropar til tigh o HErre Christ =568 / Allena til tigh HErre JEsu Christ =482
+1021 | Then Hel. Pauli omwändelse Dagh | Vtan HErren faller oß til =194 / En syndig man som låg =502
+1022 | Jungfru Marie Kyrckiogång eller Kyndermässo Dagh | Alle Christne frögda sigh i =245 / O JEsu Christ som Mandom tog =236 / Så skiön lyser then morgonstiern =255
+1024 | Then H. Matthie dagh | Kommer hijt til migh så säger =421 / Christus then rätte HErren =235
+1026 | Jungfru Marie Bebodelse Dagh | O JEsu Christ som mandom tog =236 / Hwar man må nu wäl glädia sigh =434 / Werldenes Frälsare kom här =238
+1028 | Hel. Philippi och Jacobi Dagh | Af Adams fall är platt förderft =430 / Allena til Gudh sätt titt hopp =521
+1030 | Then Hel. Johannis Döparens Dagh | Hwar man må nu wäl glädia sigh =434 / Lofwa Gudh min siäl i alla stund =181 / Migh giör stoor lust och glädie =830
+1033 | Then Hel. Petri och Pauli Dagh | Frögder eder i thenna tijd =445 / Christus then rätte HErren =235
+1034 | Jungf. Marie Besökelses Dagh | O JEsu Christ som Mandom tog =236 / Min siäl prisar storliga HErran =225 / Gudh ware oß barmhertig =134
+1037 | Then H. Jacobs Dagh | O HErre Gudh af Himmelrijk, wij =60 / O HErre Gudh giör nådh medh migh =119
+1038 | Then Hel. Bartholomei Dagh | HErre JEsu Christ, min =277 / Högferd är een odygd så stoor =406
+1040 | Then Hel. Matthei Dagh | O HErre Gudh giör nådh medh migh =119 / Kommer hijt til migh säger =421
+1042 | Then H. Michaelis Dagh | Min siäl skal lofwa HErran =179 / Lofwa Gudh min siäl i alla stund =181 / Then som vnder hans beskärm boor =168
+1043 | Then Hel. Simonis och Jude Dagh | O Gudh förlän migh tina nådh =566 / Gudh är wår starckhet och tilflycht =114
+1045 | All Helgona Dagh | Låt thet icke förtryta tigh =95 / HErre ho skal ewinnerlig =66 / Min siäl prisar storliga HErran =225
+1047 | Then Förste Bönedagh | Fader wår som i Himlom äst =22 / O Fader wår barmhertig och godh =361 / På tigh o HErre käre =630
+1049 | Then andre Bönedagh | O Fader wår högt öfwer oß =24 / Gudh står i Gudz Församling =156 / Himmelske Fader frome =26

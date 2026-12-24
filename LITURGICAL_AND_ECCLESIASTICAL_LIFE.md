@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 33,130 prescriptions from 149 witnesses, in two layers that must be kept apart.
+The database holds 33,657 prescriptions from 151 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 32,303 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 32,830 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1847,8 +1847,16 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   - the Hymn of the Week of the *Service Book and Hymnal* (1958), one hymn to each Sunday and
     festival, as the American Lutheran Church set it out in 1965;
   - the gradual hymns of four Finnish church handbooks, of 1614, 1629, 1669 and 1694, sung
-    between the epistle and the gospel, each named by the German or Latin hymn it translates
-    where that can be told;
+    between the epistle and the gospel, each named by the German, Latin, Swedish or Danish hymn it
+    translates where that can be told;
+  - the psalms that the Swedish hymnal of 1695, *Then Swenska Psalm-Boken*, prints between the
+    epistle and the gospel of each Sunday and feast, commonly three, each named by the German, Latin
+    or Danish hymn it translates where Lars Högmarck's account of the hymnal (1736) names one; the
+    Finnish handbook of 1694 has nearly the same list;
+  - the psalms and songs to be sung after the epistle on the Sundays, feasts and days of prayer, commonly
+    three a day, in the German handbook for Livonia (Riga, 1708), the Swedish church handbook of 1693
+    in German: the Swedish hymnal's list again, with German songs in place of the psalms that have no
+    German original;
   - two Slovak lists of hymns for the Sundays after Trinity, in Czech, from Peter Ruščin's table
     of 2023: the register of the *Cithara Sanctorum* printed at Levoča in 1674, and a manuscript
     hymnal of c. 1674–1720;
@@ -29757,6 +29765,29 @@ the epistle in the Mass and after the hymn in the vespers.
 
 After the epistle one shall sing a sequence or alleluia of the season, or a German psalm that
 agreeth with the text or content of the gospel.
+
+**Beyond Sehling's edition** the same practice can be followed into the next century in the Baltic
+lands and in Sweden. **Reval, *Rituale*, 1674**, a "short report to the pastors in Estonia" on the
+service in all the churches of the diocese (Reval: Adolph Simon; National Library of Estonia, DIGAR,
+`nlib-digar:102266`, pp. 7–8 of the scan):
+
+> So verlieset der Pastor die Epistel. Danegst wird ein Psalm gesungen/der sich auf die Zeit/oder
+> auf das Evangelium schicket. Der Pastor lieset vorm Altar das Evangelium. Singet hierauf mit der
+> Gemeine den Christl. Glauben: Wir gläuben all an einen GOtt. Auch wo es gebräuchlich/ den Psalm
+> Nun bitten wir den H. Geist.
+
+Then the pastor readeth the epistle. Next a psalm is sung that fitteth the season or the gospel. The
+pastor readeth the gospel before the altar. Hereupon he singeth with the congregation the Christian
+creed, "We All Believe in One True God"; also, where it is the custom, the psalm "To God the Holy
+Spirit Let Us Pray."
+
+Elsewhere the book now chose for the pastor. The Finnish church handbook of 1614 names a gradual hymn
+for each Sunday. The Swedish hymnal of 1695 prints three psalms for most Sundays between the epistle
+and the gospel of the day, and on 55 of the 63 days that the two share the hymn of 1614 is the first
+of them. The Riga handbook of 1708, the Swedish church handbook in German, lists three songs for most
+Sundays after its rule for the epistle. It follows the Swedish hymnal's list, and puts another German
+song where the Swedish psalm has no German original, or a less known one. Their lists are in
+`hymns.db` ([The hymn database](#repo-hymns)).
 
 #### <a id="s8-8-7"></a>8.8.7 Sunday and season tables for this slot
 

@@ -67,7 +67,7 @@ def hotd_occ(s):
      'Beheading of John the Baptist (29 Aug)':'Beheading of St John the Baptist (29 Aug)',
      'Nativity of the Blessed Virgin Mary (8 Sept)':'Nativity of Mary (8 Sept)',
      'Holy Cross (14 Sept)':'Holy Cross (14 Sept)','St. Matthew (21 Sept)':'St Matthew (21 Sept)',
-     'St. Michael (29 Sept)':'St Michael (29 Sept)','SS. Simon and Jude (28 Oct)':'Ss Simon and Jude (28 Oct)',
+     'St. Michael (29 Sept)':'St Michael (29 Sept)','SS. Simon and Jude (28 Oct)':'SS Simon and Jude (28 Oct)',
      'Reformation Day (31 Oct)':'Reformation (31 Oct)','All Saints’ Day (1 Nov)':'All Saints (1 Nov)',
      "All Saints' Day (1 Nov)":'All Saints (1 Nov)','Festival of Thanksgiving':'Thanksgiving',
     }

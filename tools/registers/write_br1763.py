@@ -39,7 +39,7 @@ LEX_FORCE = {'GOtt du frommer': 'O Gott, du frommer Gott', "HErr J. C. wahr'r": 
 LEX_NO = {'Durch Adams fall und', 'Meinen JEsum laß ich nicht @186'}
 IDX = {'Der HErr hat alles wohl': 5013, 'Freu dich, ängstliches': 4653, 'GOtt lob! mein JEsus': 4840, 'HErr JEsu Christ, dich': 'LSB 902',
        'HErr JEsu, licht der': 'TLH 138', 'Ich bin bey GOtt in': 5369, 'Ich halte GOtt in allem': 'LSB 719', 'Ich sterbe täglich': 2048,
-       'JEsu, meine liebe': 'LSB 420', 'JEsus nimmt die sünder': 'LSB 609', 'Lobe den HErren': 4341, 'Nun kommt das neue': 5055,
+       'JEsus nimmt die sünder': 'LSB 609', 'Wohl dem menschen': 'ELH 457', 'Lobe den HErren': 4341, 'Nun kommt das neue': 5055,
        'O wunder groß': 4073, 'Seele, geb auf Golgatha': 1382, 'Seelen-bräutigam': 600, 'Solt ich meinem GOtt': 2185,
        'Wohl dem, der JEsum': 1899, 'Zeuch uns nach dir': 1022, "O JEsu Christ, mein's": 2855, 'O JEsu Christ, mein': 2589,
        'Auf, auf, mein herz, mit freuden': 'LSB 467', 'Heilger Geist, kehr bey': 'LSB 913', 'GOtt Vater, Sohn und': 'KELG 188',
@@ -49,6 +49,7 @@ IDX = {k: v for k, v in IDX.items() if v is not None}
 PROBABLE = {'Lobe den HErren'}
 ORIG = {'Durch Adams fall und': 'Durch Adams fall und missethat', 'Zu dir, HErr JEsu': 'Zu dir, HErr JEsu, komme ich',
         'Auf! auf! mein herz und du': 'Auf! auf! mein herz und du mein ganzer sinn', 'JEsu, du mein': 'JEsu, du mein bräutigam',
+        'Mein GOtt und Vater': 'Mein Gott und Vater, gib du mir', 'Mein GOtt und Vater, gieb du mir': 'Mein Gott und Vater, gib du mir',
         'Auf! du arme seele': 'Auf! du arme seele', 'Lobet den HErren, und dankt ihm seiner gaben': 'Lobet den HErren, und dankt ihm seiner gaben'}
 # where an earlier list's own title is taken (regkit.suggest's verdict is overruled)
 SAME_FORCE = {'Zu dir, HErr JEsu, komme ich': None}
@@ -110,10 +111,11 @@ for t in keys:
     put(t, decide(t))
 from br1763_gloss import GLOSS as MYGLOSS
 AUTO['HErr JEsu C. ich weiß'] = ('same', ('Herr Jesu Christ! ich weiß gar wohl', 'Hermannstadt hymnal (1770) names it so'), 'Lord Jesus Christ, I know full well')
+AUTO['JEsu, meine liebe'] = ('same', ('JEsu, meine Liebe, die ich', 'Dresden hymnal (1726) names it so'), 'Jesus, my love')
 AUTO['Zu dir, HErr JEsu'] = decide('Zu dir, Herr Jesu, komme ich')
 AUTO['Auf! auf! mein herz und du'] = decide('Auf, auf, mein Herz, und du mein ganzer Sinn')
 AUTO['GOtt des scepter, stuhl'] = AUTO.get('GOtt, des scepter') or decide('GOtt, des scepter')
-for k in ('HErr JEsu C. ich weiß', 'Zu dir, HErr JEsu', 'Auf! auf! mein herz und du', 'GOtt des scepter, stuhl'):
+for k in ('HErr JEsu C. ich weiß', 'JEsu, meine liebe', 'Zu dir, HErr JEsu', 'Auf! auf! mein herz und du', 'GOtt des scepter, stuhl'):
     for tb in TABLES.values(): tb.pop(k, None)
     ORIG.pop(k, None); put(k, AUTO[k])
 for k, g in MYGLOSS.items(): GLOSS[k] = g

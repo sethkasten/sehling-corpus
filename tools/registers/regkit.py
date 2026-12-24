@@ -27,7 +27,7 @@ LABELS = {'Nuernberg 1778 Register': 'Nürnberg hymnal (1778)', 'Frankfurt 1748 
           'Striegau 1749 Register': 'Striegau hymnal (1749)', 'Freylinghausen 1705 Register': 'Freylinghausen hymnal (1705)',
           'Coburg 1763 Register': 'Coburg hymnal (1763)', 'Altenburg 1760 Register': 'Altenburg hymnal (1760)',
           'Braunschweig 1754 Register': 'Braunschweig hymnal (1754)', 'Brieg 1763 Register': 'Brieg hymnal (1763)',
-          'Silesia 1787 Register': 'Silesian hymnal (1787)'}
+          'Silesia 1787 Register': 'Silesian hymnal (1787)', 'Elberfeld 1898 Liedertafel': 'Elberfeld hymnal (1898)'}
 ORD = {1: 'first', 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth',
        10: 'tenth', 11: 'eleventh', 12: 'twelfth', 13: 'thirteenth', 14: 'fourteenth', 15: 'fifteenth', 16: 'sixteenth',
        17: 'seventeenth', 18: 'eighteenth', 19: 'nineteenth', 20: 'twentieth'}
@@ -97,7 +97,8 @@ _KB = None
 EXCLUDE = set()      # the list being written: never its own evidence
 # the registers made with this kit, in the order written: each is named from the lists committed before it, so that
 # rerunning an earlier writer gives its committed CSV unchanged
-ORDER = ['Brieg_1763_Register', 'Silesia_1787_Register', 'Cithara_1737_Register']
+ORDER = ['Brieg_1763_Register', 'Silesia_1787_Register', 'Cithara_1737_Register', 'Swedish_1695_Psalms_of_the_Day',
+         'Riga_1708_Handbook_Songs']
 def exclude_from(name):
     """leave out of the evidence the list being written and every register written after it"""
     EXCLUDE.update(ORDER[ORDER.index(name):])
@@ -221,14 +222,14 @@ def write(csv_name, ROWS, DAYMAP, *, LEX_FORCE={}, LEX_NO=set(), IDX={}, SAME={}
     print('headings with no row:', [h for h in dict.fromkeys(x[1] for x in ROWS) if h not in heads])
     return out
 
-def check(csv_name):
-    """merge_hymnals.check() on a CSV that is not yet in its LISTS"""
+def check(csv_name, new_days=()):
+    """merge_hymnals.check() on a CSV that is not yet in its LISTS; new_days are the days it brings into hymns.db"""
     sys.path.insert(0, os.path.join(REPO, 'hymn_tables'))
     import merge_hymnals as M
     con = sqlite3.connect(os.path.join(REPO, 'hymns.db'))
     known = {o for (o,) in con.execute('SELECT DISTINCT occasion FROM hymn_prescriptions')}
     es = M.entries(os.path.join(REPO, 'hymn_tables', csv_name))
-    M.check(csv_name, es, known, set())
+    M.check(csv_name, es, known, set(new_days))
     print('check passed:', len(es), 'entries')
 
 # ---- deciding a first line's name from the committed lists (the logic write_br1763.py first used) -------------------

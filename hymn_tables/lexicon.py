@@ -84,7 +84,11 @@ L = [
   'We all believe in one God', 'We All Believe in One True God', None),
  ('Ich glaub an Gott', [r'ich glaub (an|in) gott'],
   'I believe in God', 'I Believe in God (Credo)', None),
- ('Vater unser im Himmelreich', [r'va[dt]e?r unse?r? im h[ei]m+e?l?reich', r'vater unser im himel'],
+ # Freder's Litany in verse: before the hymn on the Lord's Prayer, for which its opening was taken
+ ('Gott Vater in dem Himmelreich', [r'^gott?t? vat[th]?er i(n dem|m) him+elreich'],
+  'God the Father in the kingdom of heaven', None, None),
+ ('Vater unser im Himmelreich', [r'va[dt]e?r unse?r? im h[ei]m+e?l?reich', r'vater unser im himel',
+   r'^unser vat+er im him+elreich'],
   'Our Father in the kingdom of heaven', 'Our Father, Thou in Heaven Above', None),
  ('Christ, unser Herr, zum Jordan kam', [r'christ,? unse?e?r? herre?e? (zum|tom) [ij]ordan'],
   'Christ our Lord came to the Jordan', 'To Jordan Came the Christ, Our Lord', None),
@@ -144,7 +148,10 @@ L = [
   'In thee alone, Lord Jesus Christ', 'In Thee Alone, O Christ, My Lord', None),
  ('Ich ruf zu dir, Herr Jesu Christ', [r'ic?k?h? r[ou][fp]e? [zt][uo] d[ir]+,? herre?e?,? jesu'],
   'I call to thee, Lord Jesus Christ', 'I Call to Thee, Lord Jesus Christ', None),
- ('Herr, wer wird wohnen in deiner Hütte', [r'herre?,? wo?e?[lr]+ we?[ir]+t? wa?o[hn]+e?n', r'o herr,? wer wird'],
+ # Dachstein's Psalm 15 (Strassburg, 1525) must be tried before the hymn after it, on the same psalm
+ ('O Herr, wer wird sein Wohnung han', [r'^o herre?,? wer wird (sein )?wohnung'],
+  'O Lord, who shall have his dwelling', None, None),
+ ('Herr, wer wird wohnen in deiner Hütte', [r'herre?,? wo?e?[lr]+ we?[ir]+t? wa?o[hn]+e?n'],
   'Lord, who shall dwell in thy tent', None, None),
  ('O Herre Gott, dein göttlich Wort', [r'o herre? go[dt]+,? d[ie]n? g[oö][dt]+l'],
   'O Lord God, thy divine word', 'O Lord God, Thy Divine Word', None),
@@ -162,8 +169,12 @@ L = [
   'Help, God, that I may succeed', None, None),
  ('O Lamm Gottes, unschuldig', [r'o? ?lamb? go[dt]+e?s,? unsch'],
   'O Lamb of God, innocent', 'Lamb of God, Pure and Holy', None),
- ('Wir danken dir, Herr Jesu Christ', [r'wir danken dir,? l?i?eb?e?r?e? herr'],
+ # the hymn of the Ascension ("dass du gen Himmel gfahren bist"), and after it the Passion song of the 14th century
+ # (Wackernagel 2, no. 625), which Hohenlohe sings at Passiontide
+ ('Wir danken dir, Herr Jesu Christ', [r'wir dan[ck]+en dir,? herre?,? jesu christ,? da[sß]+ du gen'],
   'We thank thee, Lord Jesus Christ', 'We Thank Thee, Jesus, Dearest Friend', None),
+ ('Wir danken dir, lieber Herre', [r'wir dan[ck]+en dir,? l?ieber?e? herr'],
+  'We thank thee, dear Lord', None, None),
  ('Gott dem Vater sei Lob', [r'godt dem vader si loff'],
   'To God the Father be praise', None, None),
 

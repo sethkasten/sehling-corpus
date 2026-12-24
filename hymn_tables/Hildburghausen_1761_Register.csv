@@ -354,9 +354,9 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 353,Am 5. Sonnt. nach Epiph.,Epiphany 5,Epistle,646,,,22,"Friede, ach Friede, ach","Peace, ah peace, ah [...]",,German,certain,,WELS12 392,Peace! Holy Peace! Filled with Heavenly Merit,,
 354,Am 5. Sonnt. nach Epiph.,Epiphany 5,Epistle,475,,,22,Heiligster Jesu,"Most holy Jesus, fount of holiness",,German,certain,,TLHy 279,Holy Jesus! Fountain Streaming,,
 355,Am 5. Sonnt. nach Epiph.,Epiphany 5,Epistle,522,,,22,"Kommt, und lasst euch",Come and let [Jesus] teach you,,German,certain,,,,"Kommt, und laßt euch JEsum lehren",Named as Leipzig hymnal (1767) names it so.
-356,Am 5. Sonnt. nach Epiph.,Epiphany 5,Epistle,379,,,22,O Vater der Barmherzigkeit,O Father of mercy,,German,certain,,,,O Vater der barmh.,Named as Lüneburg hymnal (1694) spells it.
+356,Am 5. Sonnt. nach Epiph.,Epiphany 5,Epistle,379,,,22,O Vater der Barmherzigkeit,O Father of mercy,,German,certain,,WELS12 363,"O Father Merciful, Most High",,
 357,Am 5. Sonnt. nach Epiph.,Epiphany 5,Epistle,630,,,22,"Ringe recht, wenn",Strive rightly when,,German,certain,,TLHy 255,Strive Aright When God Doth Call Thee,,
-358,Am 5. Sonnt. nach Epiph.,Epiphany 5,Epistle,256,,,22,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+358,Am 5. Sonnt. nach Epiph.,Epiphany 5,Epistle,256,,,22,"Wohl dem Menschen, der",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
 359,Am 6. Sonnt. nach Epiph.,Epiphany 6,Gospel,836,,,22,Ach süsser Blick in jenes,"Ah, sweet glimpse into that",,German,,,,,,
 360,Am 6. Sonnt. nach Epiph.,Epiphany 6,Gospel,775,,,22,Alle Menschen müssen,All men must die,,German,certain,,TLH 601,All Men Living Are but Mortal,,
 361,Am 6. Sonnt. nach Epiph.,Epiphany 6,Gospel,837,,,22,Auf du mein Geist,"Up, my spirit",,German,,,,,,
@@ -413,7 +413,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 412,Am Sonnt. Sexagesimä,Sexagesima,Gospel,521,,,23,"Kommt her zu mir, spricht","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
 413,Am Sonnt. Sexagesimä,Sexagesima,Gospel,247,,,23,"Liebster JEsu, wir sind hier","Dearest Jesus! we are here, and thou art present with us.",,German,certain,,,,"Liebster Jesu! wir sind hier, Und du bist bey uns zugegen.","The register prints ""Liebster JEsu, wir sind""; the words after are those of hymn no. 247 in the book's alphabetical register. Named as Mitau hymnal (1771) spells it."
 414,Am Sonnt. Sexagesimä,Sexagesima,Gospel,496,,,23,Vater unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
-415,Am Sonnt. Sexagesimä,Sexagesima,Gospel,256,,,23,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+415,Am Sonnt. Sexagesimä,Sexagesima,Gospel,256,,,23,"Wohl dem Menschen, der",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
 416,Am Sonnt. Sexagesimä,Sexagesima,Epistle,641,,,23,"Ach alles, was Himmel","Ah, all that heaven",,German,,,,,,
 417,Am Sonnt. Sexagesimä,Sexagesima,Epistle,471,,,23,"Ach Gott, wie manches","Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
 418,Am Sonnt. Sexagesimä,Sexagesima,Epistle,563,,,23,Alle die gottselig hie,All who [live] godly here,,German,,,,,,
@@ -439,7 +439,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 438,Am Sonnt. Esto Mihi,Quinquagesima (Estomihi),Epistle,450,,,23,Ich will dich lieben,"I will love thee, my [strength]",,German,certain,,LSB 694,"Thee Will I Love, My Strength, My Tower",,
 439,Am Sonnt. Esto Mihi,Quinquagesima (Estomihi),Epistle,522,,,23,"Kommt, und lasst euch",Come and let [Jesus] teach you,,German,certain,,,,"Kommt, und laßt euch JEsum lehren",Named as Leipzig hymnal (1767) names it so.
 440,Am Sonnt. Esto Mihi,Quinquagesima (Estomihi),Epistle,461,,,23,"Meine Seele, wilt du ruhn","My soul, wilt thou rest",,German,,,,,,
-441,Am Sonnt. Esto Mihi,Quinquagesima (Estomihi),Epistle,379,,,23,O Vater der Barmherzigkeit,O Father of mercy,,German,certain,,,,O Vater der barmh.,"The register prints no. 397 (the number of ""Es ist das Heil uns kommen her""); the hymn is no. 379, as the book's alphabetical register gives it and as the register gives it on its other days. Named as Lüneburg hymnal (1694) spells it."
+441,Am Sonnt. Esto Mihi,Quinquagesima (Estomihi),Epistle,379,,,23,O Vater der Barmherzigkeit,O Father of mercy,,German,certain,,WELS12 363,"O Father Merciful, Most High",,"The register prints no. 397 (the number of ""Es ist das Heil uns kommen her""); the hymn is no. 379, as the book's alphabetical register gives it and as the register gives it on its other days."
 442,Am Sonnt. Invocavit,Lent 1 (Invocavit),Gospel,615,,,23,"Auf ihr Christen, Christi","Arise, ye Christians, Christ's [members]",,German,certain,,TLH 472,"Rise, Ye Children of Salvation",,
 443,Am Sonnt. Invocavit,Lent 1 (Invocavit),Gospel,618,,,23,"Du bist ja, Jesu, meine","You are indeed, Jesus, my",,German,,,,,,
 444,Am Sonnt. Invocavit,Lent 1 (Invocavit),Gospel,238,,,23,Ein' veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
@@ -451,7 +451,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 450,Am Sonnt. Invocavit,Lent 1 (Invocavit),Gospel,627,,,23,"Mache dich, mein Geist","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
 451,Am Sonnt. Invocavit,Lent 1 (Invocavit),Gospel,602,,,23,Schwing dich auf zu deinem GOtt,Soar up to your God,,German,certain,,KELG 370,Look Up to Thy God Again,,"The register prints ""Schwing dich auf zu deinem""; the words after are those of hymn no. 602 in the book's alphabetical register."
 452,Am Sonnt. Invocavit,Lent 1 (Invocavit),Gospel,632,,,23,"Treuer Gott, ich muß dir","Faithful God, I must [lament] to you",,German,certain,,KELG 373,"Faithful God, My Heart's Affliction",,
-453,Am Sonnt. Invocavit,Lent 1 (Invocavit),Gospel,256,,,23,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+453,Am Sonnt. Invocavit,Lent 1 (Invocavit),Gospel,256,,,23,"Wohl dem Menschen, der",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
 454,Am Sonnt. Invocavit,Lent 1 (Invocavit),Epistle,471,,,24,"Ach Gott, wie manches","Ah God, how many a [heartache]",,German,certain,,ELHB 503,"O God, My Days Are Dark Indeed",,
 455,Am Sonnt. Invocavit,Lent 1 (Invocavit),Epistle,621,,,24,"Ermuntert euch, ihr","Rouse yourselves, you godly",,German,certain,,LSB 515,"Rejoice, Rejoice, Believers",,
 456,Am Sonnt. Invocavit,Lent 1 (Invocavit),Epistle,644,,,24,Es glänzet der Christen,The Christians' inward life shines,,German,certain,,KELG 475,The Christian Life Inward Displays Its Bright Splendor,,
@@ -907,7 +907,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 906,Am 5. Sonnt. nach Trinit.,Trinity 5,Gospel,310,,,28,Warum betrübst du dich,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
 907,Am 5. Sonnt. nach Trinit.,Trinity 5,Gospel,312,,,28,Wer nur den lieben Gott,Whoever [lets] only the dear God [rule],,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
 908,Am 5. Sonnt. nach Trinit.,Trinity 5,Gospel,314,,,28,Wo Gott zum Haus,If God does not give his favour to the house,,German,certain,Wo Gott zum Haus nicht gibt sein Gunst,,,,
-909,Am 5. Sonnt. nach Trinit.,Trinity 5,Gospel,256,,,28,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+909,Am 5. Sonnt. nach Trinit.,Trinity 5,Gospel,256,,,28,"Wohl dem Menschen, der",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
 910,Am 5. Sonnt. nach Trinit.,Trinity 5,Gospel,671,,,28,"Verfließ, mein Geist, in JEsu","Melt away, my spirit, in Jesus",,German,,,,,,
 911,Am 5. Sonnt. nach Trinit.,Trinity 5,Epistle,238,,,28,Ein' veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
 912,Am 5. Sonnt. nach Trinit.,Trinity 5,Epistle,474,,,28,"Folget mir, ruft uns","Follow me, calls to us the [Life]","Folget mir, ruft uns das Leben",German,certain,,,,,
@@ -976,7 +976,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 975,Am 8. Sonnt. nach Trinit.,Trinity 8,Gospel,250,,,29,"O Herre GOtt, dein","O Lord God, thy divine word",,German,certain,"O Herre Gott, dein göttlich Wort",,,,
 976,Am 8. Sonnt. nach Trinit.,Trinity 8,Gospel,531,,,29,"Unser Herrscher, unser","Our ruler, our k[ing]","Unser Herrscher, unser König",German,certain,,,,,
 977,Am 8. Sonnt. nach Trinit.,Trinity 8,Gospel,879,,,29,Wär GOtt nicht mit uns,Were God not with us at this time,,German,certain,Wär Gott nicht mit uns diese Zeit,,,,
-978,Am 8. Sonnt. nach Trinit.,Trinity 8,Gospel,256,,,29,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+978,Am 8. Sonnt. nach Trinit.,Trinity 8,Gospel,256,,,29,"Wohl dem Menschen, der",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
 979,Am 8. Sonnt. nach Trinit.,Trinity 8,Epistle,316,,,29,"Ach mein Jesu, welch","Ah, my Jesus, what [corruption]",,German,certain,,WELS12 87,"Ah! My Jesus, What Transgressions",,
 980,Am 8. Sonnt. nach Trinit.,Trinity 8,Epistle,569,,,29,Der schmale Weg führt,The narrow way leads,,German,,,,,,
 981,Am 8. Sonnt. nach Trinit.,Trinity 8,Epistle,489,,,29,"Dir, dir, Jehovah, will ich singen","To thee, to thee, Jehovah, will I sing",,German,certain,,TLH 21,"Jehovah, Let Me Now Adore Thee",,"The register prints ""Dir, dir, Jehovah, will""; the words after are those of hymn no. 489 in the book's alphabetical register, which tell it from another hymn that begins alike."
@@ -1314,7 +1314,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1313,Am 22. Sonnt. nach Trinit.,Trinity 22,Epistle,435,,,33,"O JEsu, komm zu mir","O Jesus, come to me",,German,,,,,,
 1314,Am 22. Sonnt. nach Trinit.,Trinity 22,Epistle,496,,,33,Vater unser im Himmelr,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
 1315,Am 22. Sonnt. nach Trinit.,Trinity 22,Epistle,531,,,33,"Unser Herrscher, unser","Our ruler, our k[ing]","Unser Herrscher, unser König",German,certain,,,,,
-1316,Am 22. Sonnt. nach Trinit.,Trinity 22,Epistle,256,,,33,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+1316,Am 22. Sonnt. nach Trinit.,Trinity 22,Epistle,256,,,33,"Wohl dem Menschen, der",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
 1317,Am 22. Sonnt. nach Trinit.,Trinity 22,Epistle,540,,,33,Woran fehlts immermehr,What is still lacking,,German,,,,,,
 1318,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,232,,,33,Ach Gott vom Himmel,"O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
 1319,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,238,,,33,Ein' veste Burg ist unser,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
@@ -1329,7 +1329,7 @@ seq,day_printed,day,reading,number,folio,page,pdf_page,first_line,literal_englis
 1328,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,464,,,33,"O JEsu, du bist mein","O Jesus, you are mine",,German,,,,,,
 1329,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,879,,,33,Wär GOtt nicht mit uns,Were God not with us at this time,,German,certain,Wär Gott nicht mit uns diese Zeit,,,,
 1330,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,468,,,33,Was giebst du denn,"What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Nürnberg hymnal (1778) spells it.
-1331,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,256,,,33,"Wohl dem Menschen, der",Blessed is the man who walks not,,German,certain,"Wohl dem Menschen, der wandelt nicht",,,,
+1331,Am 23. Sonnt. nach Trinit.,Trinity 23,Gospel,256,,,33,"Wohl dem Menschen, der",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
 1332,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,770,,,33,Ach daß doch mein JEsus,"Ah, if only my Jesus would come",,German,certain,,,,"Ach, daß doch mein Jesus käme",Named as Hermannstadt hymnal (1770) spells it.
 1333,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,562,,,33,Ach wie betrübt sind,"Ah, how troubled are pious souls",,German,certain,,,,Ach wie betrübt sind fromme Seelen,Named as Nürnberg hymnal (1778) names it so.
 1334,Am 23. Sonnt. nach Trinit.,Trinity 23,Epistle,423,,,33,"Auf, auf mein Herz, und du","Up, up, my heart, with [joy]","Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",German,certain,,,,,
