@@ -8,7 +8,9 @@ same day and reading. Naming, by first line: LEX_FORCE (a lexicon title) > IDX (
 such as 'LSB 354') > SAME ((the title of the same hymn in another list, why)) > ORIG (the full first line) > the lexicon
 by resolve.resolve() (a fuzzy match only at 0.9 or more; never for a line in LEX_NO) > the line itself. GLOSS gives the
 literal English of a line that the lexicon does not gloss. FIX[(heading, line)] = (right page, note) for a misprint;
-ROWNOTE[(heading, line)] = note.
+ROWNOTE[(heading, line)] = note. NUMKEY[(line, number as printed)] = the key a row's naming and gloss go by, where one
+printed line names two songs (by their numbers); LANG[key] = the language of the song's original, where it is not lang
+(German by default).
 
 kb(): every named row of the committed hymn tables, for suggest(): what earlier lists call a first line."""
 import os as _os, sys as _sys
@@ -24,7 +26,8 @@ LABELS = {'Nuernberg 1778 Register': 'Nürnberg hymnal (1778)', 'Frankfurt 1748 
           'Hildburghausen 1761 Register': 'Hildburghausen hymnal (1761)', 'Schleusingen 1768 Register': 'Schleusingen hymnal (1768)',
           'Striegau 1749 Register': 'Striegau hymnal (1749)', 'Freylinghausen 1705 Register': 'Freylinghausen hymnal (1705)',
           'Coburg 1763 Register': 'Coburg hymnal (1763)', 'Altenburg 1760 Register': 'Altenburg hymnal (1760)',
-          'Braunschweig 1754 Register': 'Braunschweig hymnal (1754)', 'Brieg 1763 Register': 'Brieg hymnal (1763)'}
+          'Braunschweig 1754 Register': 'Braunschweig hymnal (1754)', 'Brieg 1763 Register': 'Brieg hymnal (1763)',
+          'Silesia 1787 Register': 'Silesian hymnal (1787)'}
 ORD = {1: 'first', 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth',
        10: 'tenth', 11: 'eleventh', 12: 'twelfth', 13: 'thirteenth', 14: 'fourteenth', 15: 'fifteenth', 16: 'sixteenth',
        17: 'seventeenth', 18: 'eighteenth', 19: 'nineteenth', 20: 'twentieth'}
@@ -94,7 +97,7 @@ _KB = None
 EXCLUDE = set()      # the list being written: never its own evidence
 # the registers made with this kit, in the order written: each is named from the lists committed before it, so that
 # rerunning an earlier writer gives its committed CSV unchanged
-ORDER = ['Brieg_1763_Register', 'Silesia_1787_Register']
+ORDER = ['Brieg_1763_Register', 'Silesia_1787_Register', 'Cithara_1737_Register']
 def exclude_from(name):
     """leave out of the evidence the list being written and every register written after it"""
     EXCLUDE.update(ORDER[ORDER.index(name):])
@@ -174,7 +177,8 @@ def name(fl, row, LF, LEX_NO, IX, SM, OR, GL, PROBABLE):
     gloss(); return None
 
 def write(csv_name, ROWS, DAYMAP, *, LEX_FORCE={}, LEX_NO=set(), IDX={}, SAME={}, ORIG={}, GLOSS={}, PROBABLE=set(), FIX={},
-          NUMFIX={}, DAYNOTE={}, ROWNOTE={}, PAGEKEY={}, numcol='page', add_label='The register adds: ', repo=REPO):
+          NUMFIX={}, DAYNOTE={}, ROWNOTE={}, PAGEKEY={}, NUMKEY={}, LANG={}, lang='German', numcol='page',
+          add_label='The register adds: ', repo=REPO):
     """PAGEKEY[(line, printed page)] = the key its naming and gloss go by, where one printed line names two songs"""
     cols = ['seq', 'day_printed', 'day', 'reading', 'number', 'folio', numcol, 'pdf_page', 'first_line', 'literal_english',
             'original', 'original_language', 'confidence', 'lexicon', 'index_ref', 'index_title', 'same_as', 'note']
@@ -186,13 +190,15 @@ def write(csv_name, ROWS, DAYMAP, *, LEX_FORCE={}, LEX_NO=set(), IDX={}, SAME={}
     for c, head, fl, num, rd, *rest in ROWS:
         if fl.startswith('SECTION:'): continue
         if fl.startswith('NOTE:'): notes_now[(head, rd)] = fl[5:]; continue
+        key = PAGEKEY.get((fl, num), fl)
+        if rest and rest[0] != '' and (fl, int(rest[0])) in NUMKEY: key = NUMKEY[(fl, int(rest[0]))]
         row = dict.fromkeys(cols, '')
         row.update(seq=len(out) + 1, day_printed=head, day=DAYMAP[head], reading=rd, pdf_page=c, first_line=fl,
-                   original_language='German')
+                   original_language=LANG.get(key, lang))
         if num != '': row[numcol] = int(num)
         if rest and rest[0] != '': row['number'] = int(rest[0])
         notes = []
-        n2 = name(PAGEKEY.get((fl, num), fl), row, LEX_FORCE, LEX_NO, IDX, SAME, ORIG, GLOSS, PROBABLE)
+        n2 = name(key, row, LEX_FORCE, LEX_NO, IDX, SAME, ORIG, GLOSS, PROBABLE)
         if (head, fl) in FIX and num != '' and int(num) != FIX[(head, fl)][0]:
             row[numcol], fixnote = FIX[(head, fl)]; notes.append(fixnote)
         if (head, fl) in NUMFIX and rest and int(rest[0]) != NUMFIX[(head, fl)][0]:

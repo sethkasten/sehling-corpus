@@ -118,7 +118,8 @@ G Luk. 2, 21.
 2 M. Noworočnj 103. 105; k P. Gežjši 110. 1120; chwály Božj 904. 1719. sqq.
 S Chwála Bohu krok k wěčnosti | 1509
 S Gežjši twá sladká paměť | 107
-S Jehowah twé panowánj | 90?
+# last digit blotted: no. 900 is "Jehovah dein regiren" in the register of German originals
+S Jehowah twé panowánj | 900
 E Gal. 3, 23-29.
 1 Ž. 68. 87
 2 M. O zákon Božj 544. sqq. 556; o wjru a ospráwedlněnj 627. 643.; djk činěnj za Křest swatý 475
