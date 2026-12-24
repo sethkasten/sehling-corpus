@@ -1,0 +1,321 @@
+# The Sunday list of Mancelius's Latvian hymnal (Riga, 1643): "Verzeichniß der Gesänge/ so auff die Fest vnnd Sontägliche Evangelien durchs
+# gantze Jahr sich schicken zu singen", from the transcription of the University of Latvia's corpus of early written Latvian
+# (senie.korpuss.lv, Manc1643_LGL), pp. 405B-411B; its slips of the pen are put right.
+# [n] the page of the corpus; @ a day as headed; > a direction, or a part of the book sung there; else a song | its page in the hymnal
+[405B]
+@ Am I. Sontag des Advents.
+> Singet man die Gesänge/ so nach der Ordnung vnter dem Titul von der Menschwerdung JEsu Christi stehen/ alß Num. 1. 2. 3. 4. Darzu kan auch gesungen werden:
+HErr Christ der einig Gottes Sohn | 84
+Nu frewt euch lieben Christen | 101
+HErr GOtt dich loben wir | 93
+[406B]
+@ Am 2. Sontag des Advents.
+Es ist gewißlich an der zeit | 153
+Wacht auff jhr Christen alle | 152
+@ Am 3. Sontag des Advents.
+> Singet man die Gesänge so am ersten Sontag des Advents gesungen werden/ wie auch diesen.
+Wie schön leuchtet der Morgenstern | 109
+@ Am 4. Sontag des Advents.
+> Auch die Gesänge des ersten Sontags/ Vnd dieses:
+Christ vnser HErr zum Jordan kam | 68
+@ Auff Weynachten.
+> Die Gesänge von der Gebuhrt JEsu Christi Num. 8. 9. etc. nach einander folgend.
+@ Am Sontag nach dem heiligen Christag.
+> Die WeynachtGesänge num. 8. 9.
+@ Am newen Jahrs-tag.
+Helfft mir Gotts Güte preisen | 20
+@ Am Sontag nach dem Newen Jahr
+Das New Jahr Lied | 20
+@ Am H. Drey König tag.
+Puer natus in Bethlehem | 17
+> vnnd folgende Gesänge vnter selbigem Titul.
+@ Am I. Sontag nach Epiphaniae oder drey König.
+> Kan man die WeynachtenGesänge biß auff Marien Lichtmeß singen/ Jedoch ist es gut daß man auch in der Wochen vnd auff den Sontagen/ Gesänge singe/ so mit dem Evangelio überein stimmen/ alß:
+Diß sind die heiligen Zehen Geb | 61
+Mensch wiltu leben Seliglich | 63
+HErr Christ der einig Gottes | 84
+@ Am 2. Sontag nach drey König.
+Wol dem der in Gottes furcht | 109
+Ich ruff zu dir HErr JEsu Christ | 108
+Siehe wie gantz lieblich vnd | 112
+Von GOtt wil ich nicht lassen | 112
+[407B]
+@ Am 3. Sontag nach drey König.
+Ach Vater vnser der du bist | 67
+Es wolt vns Gott genedig | 136
+Da es wol gieng/ mein Hertz | 118
+Preiß mein Seel Gott deinen | 104
+@ Am 4. Sontag nach drey König.
+Ach GOtt von Himmel sich | 133
+Wer GOtt nicht mit vns | 137
+Wo GOtt der HErr nicht | 138
+O HErre GOtt dein Göttlich | 139
+Wenn wir in höchsten nöhten | 124
+Zu dir allein in dieser Noht | 121
+@ Am 5. Sontag nach drey König.
+Ein feste Burg ist vnser Gott | 136
+GOtt der Vater wohn vns bey | 52
+Es spricht der Vnweisen | 134
+@ An Marien Liechtmeß.
+Mit Fried vnd Frewd ich fahr | 149
+HErr nu lessestu deinen Diener | 142
+Auff meinen lieben GOtt | 147
+Es wolt vns GOtt genedig seyn | 136
+Wenn mein Stündlein verhanden ist | 146
+> Vnnd andere vom Todt vnd Sterben/ auch Weyhenacht-Gesänge.
+@ Am Sontag Septuagesima.
+Es ist das Heyl vns kommen | 82
+Durch Adams Fall ist gantz | 81
+@ Am Sontag Sexagesima.
+Ach GOtt von Himmel sich darein | 133
+Ich ruff zu dir HErr JEsu Christ | 108
+O HErre GOtt dein Göttlich Wort | 139
+@ Am Sontag Esto mihi oder Quinquagesima.
+Erbarm dich mein O HErre GOtt | 72
+Aus tieffer Noht schrey ich zu dir | 70
+Allein zu dir HErr JEsu Christ | 76
+Kompt her zu mir/ spricht Gottes | 106
+Wend ab deinen Zorn lieber | 123
+Mag ich Vnglück nicht wiederstahn | 120
+@ Am Sontag Invocavit.
+GOtt der Vater wohn vns bey | 52
+Ein feste Burg ist vnser GOtt | 136
+[408B]
+Von GOtt wil ich nicht lassen | 112
+Vater vnser im Himmelreich | 65
+Wer in den Schutz des Höchsten | 141
+@ Am Sontag Reminiscere.
+Ich ruff zu dir HErr JEsu Christ | 108
+Von allen Menschen abgewand | 75
+Ein feste Burg ist vnser Gott | 136
+GOtt der Vater wohn vns bey | 52
+@ Am Sontag Oculi.
+Ach Vater vnser der du bist | 67
+O HErre GOtt dein Göttlich | 139
+Ein feste Burg ist vnser GOtt | 136
+Christ der du bist der helle Tag | 166
+@ Am Tage Mariae Verkündigung.
+Lob sey dem Allmächtigen GOtt | 3
+HErr Christ der einig Gottes Sohn | 84
+Nun frewt euch lieben Christen | 101
+Nu lob mein Seel den HErren | 102
+Haec est dies quam fecit | 5
+@ Am Palm-Sontage.
+> Gesänge vom Leiden vnd Sterben JEsu Christi 24 Vnd diese:
+Alß Christus zu Jerusalem | 36
+Durch Adams Fall ist gantz verd | 81
+@ Am Grünendonnerstag.
+> Die Gesänge vom Leiden JEsu Chr. 24. 25
+@ Am Charfreytag.
+> Die Gesänge vom Leiden Christi.
+@ Am Ostertage.
+> Die Ostergesänge/ vnter dem Titul vnd der Ordnung 37
+@ Am montag vnd dienstag gleichfals
+> 37
+@ Am I. Sontag nach Ostern.
+> Die Ostergesänge 37 Item:
+Kompt her zu mir spricht | 106
+Allein zu dir HErr JEsu | 76
+@ Am 2. Sontag nach Ostern.
+> Die Ostergesänge 37. Item:
+Was kan vns kommen an für | 117
+@ Am 3. Sontag nach Ostern.
+> Die Ostergesänge 37. Item:
+Mag ich Vnglück nicht wiederst | 121
+[409B]
+@ Am 4. Sontag Cantate.
+> Die Ostergesänge 37 Item:
+Nun frewt euch lieben Christen | 101
+Durch Adams Fall ist gantz | 81
+Preiß meine Seele GOtt | 104
+Nu lob mein Seel den HErren | 102
+@ Am 5. Sontag Voc. Jucundit.
+> Die Ostergesänge Num. 37. Item:
+Vater vnser im Himmelreich | 65
+Ach Vater vnser all/ der du | 68
+GOtt Vater in dem Himmelreich | 128
+Litaney | 125
+Zu dir allein in dieser Noht | 120
+@ Am Himmelfahrtstage.
+> Die Gesänge so da folgen vnter dem Titul 44. 45. Item:
+HErr GOtt dich loben wir | 98
+Nun frewt euch lieben Christen | 101
+@ Am Sontag Exaudi.
+Wo GOtt der Herr nicht bey | 138
+Wer GOtt nicht mit vns | 137
+@ Am Pfingstag.
+> Die Gesänge vom heiligen Geist 48
+@ Am Pfingstmontag.
+> Die Pfingstgesänge 48. 49. Item:
+Nun frewt euch lieben Christen | 101
+@ Am Pfingstdienstag.
+> Die Pfingstgesänge 48. 49.
+@ Am Sontag Trinitatis.
+> Die Gesänge von der heiligen Dreyfaltigkeit 52. 53. Item:
+HErr GOtt dich loben wir | 98
+@ Am I. Sontag nach Trinitat.
+Lieb GOtt für allen dingen | 116
+Warumb betrübstu dich mein | 110
+Zwey ding O HErr bitt ich | 163
+Da es wol gieng/ mein Hertz | 118
+@ Am 2. Sontag nach Trinit.
+Was kan vns kommen an für | 117
+Wie schön leuchtet der Morgenst | 109
+Von GOtt wil ich nicht lassen | 112
+[410B]
+Ach GOtt von Himmel sich darein | 133
+O HErre Gott dein Göttlich Wort | 139
+Es wolt vns Gott genädig seyn | 136
+@ Am 3. Sontag nach Trinit.
+Aus tieffer Noht schrey ich zu dir | 70
+Allein zu dir HErr JEsu Christ | 76
+Erbarm dich meiner O HErr | 72
+O HErre GOtt begnade mich | 73
+Nun lob mein Seel den HErren | 102
+> Item die Gesänge von der Busse 70
+@ Am 4. Sontag nach Trinit.
+Mensch wiltu leben Seliglich | 63
+Diß sind die heiligen Zehen Gebot | 61
+Es ist das Heyl vns kommen her | 82
+Durch Adams Fall ist gantz verderbt | 81
+@ Am Tage Johannis.
+Gelobet sey der HErr der | 57
+@ Am 5. Sontag nach Trinitat.
+O HErre GOtt dein Göttlich Wort | 139
+Von allen Menschen abgewand | 75
+Von GOtt wil ich nicht lassen | 112
+Warumb betrübstu dich mein Hertz | 110
+@ Am 6. Sontag nach Trinitat.
+> Von den Zehen Gebohten 61. 62. Vnnd von der Rechtfertigung 81. 84. Item:
+Lieb GOtt für allen dingen | 116
+@ Am Tage der Heimsuchung Mariae
+Meine Seele erhebet den HErren | 4
+Mein Seel O GOtt mus loben | 58
+Nun lob mein Seel den HErren | 102
+@ Am 7. Sontag nach Trinitat.
+Ach Vater vnser der du bist | 67
+Warumb betrübstu dich mein Hertz | 110
+Von GOtt wil ich nicht lassen | 112
+Wenn wir in höchsten Nöhten seyn | 124
+@ Am 8. Sontag nach Trinitat.
+Erhalt vns HErr bey deinem Wort | 130
+O HErre Gott dein Göttlich Wort | 139
+Da es wol gieng/ mein Hertz | 118
+Ach GOtt von Himmel sich darein | 133
+@ Am 9. Sontag nach Trinitat.
+Erbarm dich mein O HErre GOtt | 72
+O Christe Morgensterne | 77
+Wie schön leuchtet der Morgenstern | 109
+Allein zu dir HErr JEsu Christ | 76
+Ich ruff zu dir Herr JEsu Christ | 108
+Wend ab deinen Zorn lieber | 123
+Es wolt vns GOtt genädig seyn | 136
+@ Am 10. Sontag nach Trinitat.
+An Wasserflüssen Babylon | 120
+Erbarm dich mein O HErre GOtt | 72
+Von allen Menschen abgewand | 75
+Ach GOtt von Himmel sich darein | 133
+[411A]
+Zu dir allein in dieser Noht | 120
+Wend ab deinen Zorn lieber | 123
+@ Am 11. Sontag nach Trinitat.
+Allein zu dir HErr JEsu Christ | 76
+O HErre GOtt begnade mich | 73
+Aus tieffer Noht schrey ich zu | 70
+Wenn wir in höchsten Nöhten | 124
+Es wolt vns GOtt genedig seyn | 136
+Es ist das Heyl vns kommen | 82
+@ Am 12. Sontag nach Trinitat.
+Nun lobe mein Seel den HErren | 102
+Wann wir in höchsten Nöhten seyn | 
+Durch Adams Fall ist gantz | 81
+@ Am 13. Sontag nach Trinitat.
+Es ist das Heyl vns kommen her | 82
+Mensch wiltu leben seliglich | 63
+Da es wol gieng mein Hertz | 118
+Durch Adams Fall ist gantz | 81
+Es wolt vns GOtt genädig seyn | 136
+Wie schön leuchtet der Morgenstern | 109
+@ Am 14. Sontag nach Trinitat.
+Wend ab deinen Zorn lieber | 123
+O HErre GOtt begnade mich | 73
+Erbarm dich mein O HErre | 72
+Allein zu dir HErr JEsu Christ | 76
+Nun lob mein Seel den HErren | 102
+Wenn wir in höchsten Nöhten seyn | 124
+@ Am 15. Sontag nach Trinitat.
+Warumb betrübstu dich mein | 110
+In dich hab ich gehoffet HErr | 118
+Von GOtt wil ich nicht lassen | 112
+O Mensch wollest bedencken | 114
+@ Am 16. Sontag nach Trinitat.
+Mitten wir im Leben seyn | 149
+Auff meinen lieben GOtt | 147
+Ach wie elend ist vnser Zeit | 148
+HErr JEsu Christ ich weiß gar wol | 144
+HErr JEsu Christ wahr Mensch | 143
+Ach lieben Christen seyd getrost | 145
+@ Am 17. Sontag nach Trinitat.
+Wo GOtt der HErr nicht bey vns helt | 138
+Wer GOtt nicht mit vns diese Zeit | 137
+Lieb GOtt für allen dingen | 116
+Diß sind die heiligen Zehen Gebot | 61
+Mensch wiltu leben Seliglich | 63
+@ Am 18. Sontag nach Trinitat.
+> Von den Zehen Geboten 61. Item:
+Es ist das Heyl vns kommen her | 82
+Durch Adams Fall ist gantz verderbt | 81
+HErr Christ der einig GOttes Sohn | 84
+Nun frewt euch lieben Christen | 101
+[411B]
+@ Am 19. Sontag nach Trinit.
+Allein zu dir HErr JEsu Christ | 76
+Aus tieffer Noht schrey ich zu dir | 70
+Mag ich Vnglück nicht wiederstahn | 121
+Erbarm dich mein O HErre GOtt | 72
+@ Am 20. Sontag nach Trinitat.
+Sie ist mir lieb die wehrte Magd | 140
+Was kan vns kommen an für | 117
+Nun frewt euch lieben Christen | 101
+Von GOtt wil ich nicht lassen | 112
+Wie schön leuchtet der Morgenstern | 109
+Wacht auff jhr Christen alle | 152
+Ach GOtt vom Himmel sich darein | 133
+@ Auff Michaelis.
+> Von den Engeln 59.60. Item:
+Ein feste Burg ist vnser GOtt | 136
+Wer in den Schutz des höchsten | 141
+HErr GOtt dich loben wir | 98
+@ Am 21. Sontag nach Trinitat.
+Allein zu dir HErr JEsu Christ | 76
+Ich ruff zu dir HErr JEsu Christ | 108
+Wenn wir in höchsten Nöhten seyn | 124
+Wend ab deinen Zorn lieber | 123
+Ach lieben Christen seyd getrost | 145
+HErr Christ der einig GOttes | 84
+@ Am 22. Sontag nach Trinit.
+O HErre GOtt begnade mich | 73
+Aus tieffer Noht schrey ich zu dir | 70
+Erbarm dich mein O HErre GOtt | 72
+O Christe Morgensterne | 77
+Von allen Menschen abgewand | 75
+> vnd sonst von der Busse. 70
+@ Am 23. Sontag nach Trinitat.
+Wo GOtt der HErr nicht bey vns helt | 138
+Wer GOtt nicht mit vns diese | 137
+@ Am 24. Sontag nach Trinitat.
+Mitten wir im Leben seyn | 149
+Ach wie elend ist vnser Zeit | 148
+Ach lieben Christen seyd getrost | 145
+Wenn mein Stündlein verhanden ist | 146
+HErr JEsu Christ wahr Mensch | 143
+Aus tieffer Noht schrey ich zu dir | 70
+Wend ab deinen Zorn lieber | 123
+Kompt her zu mir spricht | 106
+@ Am 25. Sontag nach Trinitat.
+> Die Gesänge vom Jüngsten Tage 152
+@ Am 26. Sontag nach Trinitat.
+> Noch die Gesänge vom Jungsten Tage/ Num. 152
+@ Am 27. Sontag nach Trinitat.
+> Die Gesänge vom ewigen Leben 153
+Lieb GOtt für allen dingen | 116
