@@ -1,0 +1,1303 @@
+# Lüneburgisches Gesangbuch, 12th ed. (Lüneburg: Stern, 1800): "Verzeichniß einiger Lieder zu den Sonn- und Festtags-
+# Evangelien und Episteln, nach den Numern der Lieder", read from the page images of archive.org 10590273bsb.
+# @ PDF page; ## day as printed|day; G / E / L / V lesson as printed (Gospel, Epistle, "Lect.", "Vorm.");
+# number opening = a hymn named with its opening; "+" after a number = "u. f(olg)." (and the following); [bis n] = up to n;
+# = numbers given without an opening, after the named ones; ~ a part of the hymnal the register refers to
+@683
+## Am I. Sonntage des Advents|Advent 1
+G Matth. 21, 1-9
+54 Nun kömmt das neue
+55 Großer schöpfer heute treten
+58 GOtt sey dank in aller welt
+~ und andere Advents-Gesänge
+236 Der HErr hat nie
+282 Nun freut euch christen
+294 HErr Christ du einger
+296 Mein heiland deine
+309 König dem kein könig
+674 Mein GOtt du hast mir
+= 228 229 234 295 308 580 673
+E Röm. 13, 11-14
+317 O süßes gnaden-wort
+345 Eins ist noth
+473 Du heiligstes und höchstes
+487 Lebt nicht so sicher
+488 Laß mich doch o mein
+595 HErr meiner seele großen
+596 Des leibes warten und
+732 Der wollust reiz zu
+= 294 486 490 491 733
+## Am II. Sonntage des Advents|Advent 2
+G Luc. 21, 25-36
+212 Freut euch ihr christen alle
+226 HErr GOtt du bist die
+233 Gerechter GOtt vor dein
+236 Der HErr hat nie sein
+345 Eins ist noth
+379 Erkenne mein gemüthe
+577 Schaffet doch ihr
+596 Des leibes warten und
+691 Mache dich mein geist
+701 Du gabst mir Ewger
+732 Der wollust reiz zu
+931 Er kommt er kommt zum
+~ und andere vom jüngsten Gericht
+= 235 260 583 595 733
+E Röm. 15, 1-13
+371 Frommer vater GOtt
+379 Erkenne mein gemüthe
+~ und andere von dem Worte GOttes
+634+ Ewge wahrheit
+648 O du majestätisch wesen
+706 Meinen nächsten laß ich
+719 Von dir o treuer GOtt
+= 1 19 25 57 237 480 678
+## Am III. Sonntage des Advents|Advent 3
+G Matth. 11, 2-10
+60+ Wie soll ich dich
+253 Heiland deine menschen
+281+ Durch Adams fall
+307 Prophete JEsu du bist
+370 Mein treuer GOtt
+@684
+500 Erquicke mich du heil
+= 294 566 703 704 740
+E 1 Cor. 4, 1-7
+228+ HErr GOtt der du
+233 Gerechter GOtt vor dein
+483+ Der HErr ist mein
+650 Was mag sich doch der arme
+696 Auf dich hab ich gehoffet
+704 Du rufst mir zu
+715 Gerechter heilger GOtt
+931+ Er kommt er kommt
+= 225 471+ 648 735 737
+## Am IV. Sonnt. des Advents|Advent 4
+G Joh. 1, 19-34
+49 Laß mich dein seyn und
+57+ Adam hat im paradies
+296 Mein heiland deine größe
+373 Wie groß ist unsre seligkeit
+420+ Christ unser HErr
+649 HErr lehre mich wenn
+689 Wer bin ich welche wichtge
+= 235 236 332 576 949
+E Philip. 4, 4-9
+212 Freut euch ihr christen
+228 HErr GOtt der du erforsch
+270+ GOtt sorgt für mich
+282 Nun freut euch christen
+336+ Ich bin getrost
+352+ Habe deine lust am
+375 Wer will was GOtt
+400 Wenn dich unglück hat
+536 GOtt deine gnad
+583 Allmächtig großer GOtt
+## Am I. Weihnachtstage|Christmas
+G Luc. 2, 1-20
+~ Auf Weihnachten: 56-84 Advents- und Weihnachts-Gesänge
+11 Ehr sey GOtt in der höh
+236 Der HErr hat nie sein
+253 Heiland deine menschen
+299 Christus der uns selig macht
+= 235 241 285+
+E Tit. 2, 11-14
+282 Nun freut euch christen
+285 O GOttes sohn
+294 HErr Christ du einger
+295 Wie schön leucht't uns
+= 320+ 339 574+ 636
+## Am II. Weihnachtstage|Christmas (Second Day, 26 Dec)
+G Joh. 1, 1-18
+84 Du wesentliches wort
+288 Dich JEsu bet ich an
+297 Dir sey o JEsu dank bereit
+339+ Bist du wahrhaftig
+585 HErr JEsu gnaden
+= 253 282-285 296 298 310 320 343 358
+E Ebr. 1, 1-14
+~ die hie vorhergehenden
+294 HErr Christ du einger
+307 Prophete JEsu du bist
+= 244 409
+## Am Sonnt. nach Weihnacht|Sunday after Christmas
+G Matth. 23, 34-39
+237 Getreuer GOtt wie viel
+253 Heiland deine menschen
+570 Zu dir HErr
+= 233 235+ 247 307 463+ 475+ 494
+E Apost. Gesch. 6, 8-15 und 7, 54-59
+294 HErr Christ du einger
+358 So hoff ich denn mit
+384 O seele welche seligkeit
+697 Mein GOtt und vater
+902 Mein heiland
+~ und andere vom Tode
+= 464 834
+## Am neuen Jahrs-Tage|New Year (Circumcision)
+G Luc. 2, 21
+~ Gesänge aufs neue Jahr 85 u. f.
+17 Nun laßt uns GOttes güte
+44 Helft GOttes güte preisen
+267 Ach erkennet
+~ 289 bis 293 vom Namen JEsu
+944 Du GOtt du bist der
+996 Ein jahr ist wieder
+= 33 35 594 607
+E Gal. 3, 23-29 und 4, 1-7
+~ 339 u. folg. von GOttes Kindschaft
+373 Wie groß ist unsre seligkeit
+~ 425 u. and. von der Taufe
+595 HErr meiner seele großen
+689 Wer bin ich welche wichtge
+701 Du gabst mir Ewger
+@685
+882 Mein herz ermuntre
+= 327+ 395+ 607 690
+## Am Sonntage nach dem neuen Jahre|Sunday after New Year
+E Tit. 3, 3-8
+246+ Ach was hat für
+281 Durch Adams fall ist ganz
+322+ In GOttes reich
+328 O HErr mein GOtt ich
+424 O JEsu Christ ich preise
+~ und andere von der Taufe
+746+ GOtt der nichts
+= 574 616 738+
+## Am Feste der Erscheinung Christi|Epiphany
+G Matth. 2, 1-11
+71 Erheb o werthe christenheit
+95 JEsu großer wunderstern
+~ und folgende auf dieses Fest
+273+ Befiehl du deine wege
+295+ Wie schön leucht't
+310 Lobt GOtt ihr seine
+465 GOtt dir sey ewig preis
+850 Der du mir licht und heil
+= 66 309 573 633 660
+## Am I. Sonntage nach dem Feste der Erscheinung Christi|Epiphany 1
+G Luc. 2, 41-52
+39+ GOtt ist gegenwärtig
+339 Bist du wahrhaftig GOttes
+349 Meinen JEsum laß ich
+378 Mein GOtt du zeigst
+593 Gieb mir ein frommes herz
+1009+ Sorge doch für unsre
+= 48 353 355 357 370 613 616 673 823
+E Röm. 12, 1-6
+259+ GOtt dessen allmacht
+367 Erneure mich o ewig
+593 Gieb mir ein frommes herz
+671+ Ich ergebe mich dem
+680 Hier ist mein herz
+618 Erhabner GOtt was
+648+ O du majestätisch
+712 Allen christen und auch mir
+= 45 232 342 364 496 575 582 633 678 698+
+## Am II. Sonnt. nach dem Feste der Erscheinung Christi|Epiphany 2
+G Joh. 2, 1-11
+20+ Ich singe dir mit herz
+269 Auf auf mein [bis 279]
+280 In GOttes namen fang
+638+ Wohl dem der GOtt
+656+ Mein GOtt ich
+= 671
+674 Mein GOtt du hast
+879+ Seele lobe deinen
+1000+ HErr nichts gutes
+1007 O GOtt des gnaden
+E Röm. 12, 6-16
+361 Gieb mir ein fröhlich herz
+416 Ich komme vor dein anges.
+579 Ich ruf zu dir HErr JEsu
+583 Allmächtig großer
+601 Kommt laßt euch den
+654 Mein GOtt du bist von
+~ 705 bis 713 von der Liebe, Barmherzigkeit und Dienstfertigkeit
+998+ Zur arbeit nicht zum
+= 272 279 493 605 634 716
+## Am III. Sonnt. nach dem Feste der Erscheinung Christi|Epiphany 3
+G Matth. 8, 1-13
+253 Heiland deine menschen
+260 Was ist der mensch
+500 Erquicke mich du heil
+521 Erzeig an mir GOtt
+563+ O GOttes sohn
+646 Was mein GOtt will
+670+ O HErr mein
+880+ HErr unser GOtt
+= 281 308 403 524 544 604
+E Röm. 12, 17-21
+237 Getreuer GOtt wie viel
+579 Ich ruf zu dir HErr JEsu
+676+ Ein mensch der seinen
+707+ Gieb mir o GOtt ein
+~ 719 bis 723 von der Versöhnlichkeit und Friedfertigkeit
+= 593 612 709
+@686
+## Am IV. Sonnt. nach dem Feste der Erscheinung Christi|Epiphany 4
+G Matth. 8, 23-27
+271 Hab acht auf mich in aller
+475 Treuer hirte deiner heerde
+479 O JEsu schütze die nach
+579 Ich ruf zu dir HErr
+787 GOtt durch dessen
+814 Eile HErr mein herz zu
+819 Was ist mein leben auf
+840 Laß es JEsu dich erbarmen
+846 Ach HErr stärke meinen
+= 230 234 272 478 643 660 805 821 844 880+
+E Röm. 13, 1-10
+393+ Oft denkt mein
+592 Herzallerliebster GOtt
+623 Ich ruf dich an HErr
+677+ Dein wille
+705+ Wenn einer alle ding
+~ von der Nächsten Liebe
+1003+ All obrigkeit GOtt
+## Am V. Sonnt. nach dem Feste der Erscheinung Christi|Epiphany 5
+G Matth. 13, 24-30. 36-43
+237 Getreuer GOtt wie viel
+268 Hilf GOtt wie hat
+463 Mein GOtt obgleich
+470 GOtt du weißt in was
+~ und andere Lieder von der christlichen Kirche
+691+ Mache dich mein geist
+E Col. 3, 12 - 4, 1
+14 Das ist fürwahr ein
+~ und andere Lob-Gesänge
+381 Theures wort aus
+~ 705 bis 723 von der Nächsten-Liebe und Barmherzigkeit
+1007+ O GOtt deß
+= 238 247 280 652 998+
+## Am VI. Sonnt. nach dem Feste der Erscheinung Christi|Epiphany 6
+G Matth. 17, 1-9
+295 Wie schön leucht't uns
+296 Mein heiland deine größe
+950 Wie lieblich ist dort
+~ und folgende vom Himmel
+E 2 Petri 1, 16-21
+320+ GOtt mein licht
+379 Erkenne mein gemüthe
+~ und folg. vom Worte GOttes
+= 281 295 464
+## Am Sonntage Septuagesimä|Septuagesima
+G Matth. 19, 27-30 und 20, 1-16
+278+ Ich weiß mein GOtt
+315+ Es hat zwar GOttes
+374 Ew'ge liebe mein gemüthe
+669 Ich hab in GOttes herz
+681 Wie wichtig ist doch der
+725+ Ich komm o guter
+895 HErr ich hab aus deiner
+1000+ HErr nichts gutes
+= 233 327 345 384 465 482 592 624 738 741 909 1000b
+E 1 Cor. 9, 24-27
+573 Des glaubens ziel einst
+577 Schaffet doch ihr
+595 HErr meiner seele großen
+607 Nach meiner seelen seligkeit
+690 Nicht daß ichs schon
+692+ Schau lieber GOtt
+701 Du gabst mir Ewger
+= 675 703+ 949+
+## Am Sonntage Sexagesimä|Sexagesima
+G Luc. 8, 4-15
+371 Frommer vater
+377 Wir menschen sind zu
+~ u. folg. vom Worte GOttes
+480 Es wolle GOtt uns gnädig
+482 Laß doch o JEsu laß
+490 Mein herz ach denk an
+E 2 Cor. 12, 1-10
+357 Mein geist und sinn ist
+648 O du majestätisch wesen
+671 Ich ergebe mich dem willen
+687+ O GOttes lamm o laß
+805+ Ach GOtt wie
+839+ Mein JEsu
+843+ Dir sey es heilger geist
+878 Mein GOtt hast du
+@687
+950+ Wie lieblich ist dort
+= 250 272 358 360 464 587 669 697 717 852
+## Am Sonntage Esto mihi|Quinquagesima (Estomihi)
+G Luc. 18, 31-43
+104 Meine seel ermuntre dich
+~ und folgende Lieder von dem Leiden und Sterben JEsu
+253 Heiland deine menschen
+282+ Nun freut euch christen
+302 Mensch-geborner
+= 30 228 281
+## Am Sonntage Invocavit|Lent 1 (Invocavit)
+G Matth. 4, 1-11
+475 Treuer hirte deiner
+476 Ein' feste burg ist unser
+640 Du bist getreu mein
+691 Mache dich mein geist
+~ 692 bis 702 vom geistlichen Kampfe
+837+ Du klagst o christ
+851 Schwing dich auf zu
+= 269 579 659
+## Am Sonnt. Reminiscere|Lent 2 (Reminiscere)
+G Matth. 15, 21-28
+346+ GOtt lob ich habe
+405 Ach vater der barmherzigk
+566 HErr allerhöchster
+656 Mein GOtt ich wart
+810 GOtt werd ich stets von
+824+ GOtt der du uns berufen
+844 Treuer GOtt ich muß
+= 273 307 315 403 561 567 579+ 812 814 816 818
+## Am Sonntage Oculi|Lent 3 (Oculi)
+G Luc. 11, 14-28
+355 JEsu meine freude
+370 Mein treuer GOtt dein
+380 O seele welche seligkeit
+494 Großer GOtt je mehr
+692+ Schau lieber GOtt
+= 362 492 502 530 575 594 716 820
+## Am Sonntage Lätare, vorhin am Sonntage Judica|Lent 5 (Judica)
+G Joh. 8, 46-59
+136 Falsche zeugen falsche
+357 Mein geist und sinn ist
+472 Der spötter strom
+481 O treuer heiland JEsu
+715+ Gerechter heilger
+854 Ist GOtt für uns was
+890 Nichts ist gemeiner
+900+ HErr JEsu Christ
+930 Mein heiland lebt
+= 284 310 471 476+ 556 856
+## Am Sonntage Palmarum|Palm Sunday
+V Jes. 52, 13-15 und 53, 1-12
+110+ Erforsch mich HErr
+123 Ein lämmlein geht
+142 Herzliebster JEsu
+144 Lamm du muster wahrer
+149+ Seele geh auf
+175 O lamm GOttes
+302+ Mensch-geborner
+= 105 300
+E Phil. 2, 5-13
+298 Daß GOttes sohn
+299 Christus der uns
+577 Schaffet doch ihr menschen
+648+ O du majestätisch
+673+ Gieb mir das wollen
+## Am grünen Donnerstage|Maundy Thursday
+E 1 Cor. 11, 23-32
+430 Mein JEsu der du vor
+~ und andre vom Abendmahle
+= 564 690 990
+## Am I. Oster-Tage|Easter
+G Marc. 16, 1-8
+~ Auf Ostern: 176 und folgende von der Auferstehung Christi; 927 und folgende von der Auferstehung der Todten
+283 Mein fester fels
+287 Halt im gedächtniß
+358 So hoff ich denn mit festem
+E 1 Cor. 5, 6-8
+191 Ihr christen seht daß
+192 Vom tod erstandnes
+302 Mensch-geborner
+544 Schaff in mir GOtt
+689 Wer bin ich welche
+= 126 301 513 744
+@688
+## Am II. Oster-Tage|Easter Monday
+G Luc. 24, 13-35
+287 Halt im gedächtniß
+347+ Ich lasse JEsum nicht
+= 382+
+L Apost. Gesch. 10, 34-41
+253+ Heiland deine menschen
+307+ Prophete JEsu
+312 Anfang mittler und voll
+317 O süßes gnaden-wort
+336+ Ich bin getrost
+= 375 560 628 633
+## Am Sonnt. Quasimodogeniti|Easter 1 (Quasimodogeniti)
+G Joh. 20, 19-31
+182+ HErr unser heil du
+193 Wie lieblich sind doch
+306 Großer mittler der zur
+~ 336 bis 338 vom Frieden des Gewissens
+484 Getreuer GOtt dein
+560 HErr ohne glauben
+565 Ich weiß an wen mein
+~ und andere vom Glauben
+= 464 492 630 634
+E 1 Joh. 5, 1-13
+207 O heilger geist kehr bey
+216 O GOtt du höchster geist
+218 Was alle weisheit
+322+ In GOttes reich geht
+393 Oft denkt mein herz
+421 O welch ein unvergleichlich
+561+ Der glaub ist GOttes
+575 Unverfälschtes christenthum
+692+ Schau lieber GOtt
+701 Du gabst mir Ewger
+= 225 296 297 358 682 817
+## Am Sonnt. Miseric. Dom.|Easter 2 (Misericordias Domini)
+G Joh. 10, 12-18
+229 Allwissender vollkommner
+253 Heiland deine menschen
+284 HErr ich bekenn von
+373 Wie groß ist unsre seligkeit
+483 Der HErr ist mein getreuer
+535 JEsu der du meine seele
+685 Mein GOtt mir hat
+686 Folget mir ruft uns
+828+ Der HErr ist mein
+= 282 355 576
+E 1 Petr. 2, 19-25
+~ S. die gleich vorhergehenden
+119 Wenn meine sünd'n mich
+155+ JEsu Christ durch
+233 Gerechter GOtt vor
+286 Gedanke der uns leben
+292 Es ist in keinem andern
+301 O wahrer GOtt und
+318 Mein hirte wie
+552 Mein heiland ach
+~ 653 bis 656 von der Geduld
+684+ Kommt ruft mein
+716 JEsu wahrheit licht
+721 Ach freundlichster HErr
+## Am Sonntage Jubilate|Easter 3 (Jubilate)
+G Joh. 16, 16-23
+273 Befiehl du deine wege
+354 Mein JEsu süße
+358 So hoff ich denn mit festem
+642 Auf GOtt und nicht auf
+647 Von GOtt will ich nicht
+688 Mach doch den engen
+752 Die herrlichkeit der
+812+ GOtt mein vater zähl
+816 Betrübtes herz ach
+819+ Was ist mein leben
+941 Ihr menschen wie seyd
+= 253 630 633 715 726 897 949
+E 1 Petr. 2, 11-18
+262 GOtt schuf dazu des
+345 Eins ist noth
+593 Gieb mir ein frommes
+595+ HErr meiner seele
+607 Nach meiner seelen seligkeit
+620 Mein GOtt weil ich in
+655 Lieber vater GOtt der
+689 Wer bin ich welche
+741 Was ist mein zeitlich
+742 Frommer GOtt ein
+1002+ HErr höre
+= 574 587 701 706 729-732 813 854
+## Am Sonntage Cantate|Easter 4 (Cantate)
+G Joh. 16, 5-15
+206 Komm GOttes geist
+@689
+213 Du geist des HErrn
+~ und andere von dem heil. Geiste
+253+ Heiland deine menschen
+282 Nun freut euch christen
+341 Stell liebe seele dich
+584 Ach höchster GOtt verleihe
+688 Mach doch den engen
+824 GOtt der du uns berufen
+885 Was sorgst du ängstlich
+= 345 347 379
+E Jac. 1, 12-21
+32 Alles was mir GOtt
+135 Verstummtes lamm
+223 Der HErr ist GOtt und
+227 Großer GOtt HErr
+247 Sollt ich meinem GOtt
+256+ Die himmel rühmen
+~ 322 bis 325 von der Wiedergeburt
+373 Wie groß ist unsre seligkeit
+384 O seele welche seligkeit
+692+ Schau lieber GOtt
+721 Ach freundlichster HErr
+737 HErr zung und mund
+944 Du GOtt du bist
+= 246 249 413 416 583 804+
+## Am Sonntage Rogate|Easter 5 (Rogate)
+G Joh. 16, 23-33
+399 Dein heil mein geist
+~ und folgende vom Gebete
+618 Erhabner GOtt was
+628+ Herzlich lieb hab ich
+E Jac. 1, 22-27
+377 Wir menschen sind zu
+~ 380 bis 384 vom Worte GOttes
+467 O HErr dein seligmachend
+484 Getreuer GOtt dein
+574 Bewahre mich HErr
+689 Wer bin ich welche wichtge
+737 HErr zung und mund
+## Am Feste der Himmelfahrt Christi|Ascension
+G Marc. 16, 14-20
+~ Die Gesänge von der Himmelfahrt Christi, 194 u. folg.
+287 Halt im gedächtniß
+299 Christus der uns selig
+309 König dem kein könig
+315 Es hat zwar GOttes
+317+ O süßes gnaden-wort
+380 GOtt ist mein hort
+464 HErr JEsu aller menschen
+484 Getreuer GOtt dein
+L Apost. Gesch. 1, 1-11
+296 Mein heiland deine
+957+ Mein ganzer geist
+## Am Sonntage Exaudi|Sunday after Ascension (Exaudi)
+G Joh. 15, 26 - 16, 4
+204+ O heiliger und reiner
+364 Schaff in mir GOtt
+379 Erkenne mein gemüthe
+464 HErr JEsu aller menschen
+475+ Treuer hirte deiner
+557 GOtt der du wahrhaftig
+703 Sey getreu bis an das
+817 Ist GOtt für mich so
+E 1 Petr. 4, 8-11
+26 O meine seel du sollst
+33 Mein GOtt ich preise dich
+402+ Mit seufzen klag ich
+587 O GOtt du frommer
+706+ Meinen nächsten laß
+713 Wie selig lebt ein mensch
+733 GOtt du bist alleine
+1000 HErr nichts gutes
+= 652 691 998+
+## Am I. Pfingst-Tage|Pentecost
+G Joh. 14, 15-31
+~ Auf Pfingsten: Die Gesänge von dem heiligen Geiste, 201 u. folg.
+249 GOtt ist die liebe selbst
+336+ Ich bin getrost
+339 Bist du wahrhaftig GOttes
+342 Getreuer hirt [bis 352]
+373 Wie groß ist unsre seligkeit
+630 O JEsu JEsu GOttes
+L Apost. Gesch. 2, 1-18
+464+ HErr JEsu aller
+719+ Von dir o treuer
+= 98 379+
+@690
+## Am II. Pfingst-Tage|Pentecost Monday
+G Joh. 3, 16-21
+251 Ach wer giebt mir worte
+~ u. folg. von der Liebe GOttes
+282 Nun freut euch christen
+286 Gedanke der uns
+334 Also hat GOtt die welt
+338 Wie groß ist doch
+564+ Versuchet euch doch
+607 Nach meiner seelen seligkeit
+633 O JEsu Christ mein
+738+ Ach GOtt wir
+= 235 333 335
+L Apost. Gesch. 10, 42-48
+283 Mein fester fels und
+288 Dich JEsu bet ich an
+292 Es ist in keinem andern
+380 GOtt ist mein hort
+423+ GOtt vater sohn
+931 Er kommt er kommt
+937 Der unsre menschheit
+= 281 302 312 335 397
+## Am Fest der Dreyeinigkeit|Trinity Sunday
+G Joh. 3, 1-15
+150+ Beladner geist
+~ 216 bis 225 von dem dreyeinigen GOtt
+292 Es ist in keinem andern
+~ 322 bis 325 von der Wiedergeburt
+345 Eins ist noth ach HErr
+423 GOtt vater sohn
+427 Ach vater zürne nicht
+615 O GOtt mein vater
+618 Erhabner GOtt
+750 Ach was sind wir außer
+= 255 262 302 339 366 607 609 748 787
+E Röm. 11, 33-36
+21+ GOtt ist mein lied
+26 O meine seel du sollst
+231 Du weiser schöpfer aller
+252 Wie groß ist des allmächtgen
+255+ Wenn ich o schöpfer
+274 Mein GOtt wie bist du
+618 Erhabner GOtt
+= 233 264 277 615
+## Am 1. Sonnt. nach Trinitatis|Trinity 1
+G Luc. 16, 19-31
+33 Mein GOtt ich preise
+262+ GOtt schuf dazu des
+275 Mein liebes herz was
+577 Schaffet doch ihr menschen
+595+ HErr meiner seele
+607 Nach meiner seelen seligkeit
+650+ Was mag sich doch
+733 GOtt du bist alleine gütig
+887 Ich weiß es wird mein
+895 HErr ich hab aus deiner
+899 Meine lebens-zeit
+902+ Mein heiland wenn
+941 Ihr menschen wie
+~ 945 bis 948 von der Hölle; 949 und die übrigen Gesänge von dem Himmel
+= 245 292 345 399 489 491 502 574 681 724 925
+E 1 Joh. 4, 16-21
+246 Ach was hat für wunder
+~ und folg. von der Liebe GOttes
+343 Beschränkt ihr weisen
+346 GOtt lob ich habe
+622 Mein GOtt du selber [bis 633, von der Liebe zu GOtt und JEsu]
+707+ Gieb mir o GOtt ein
+931 Er kommt er kommt
+## Am 2. Sonnt. nach Trinitatis|Trinity 2
+G Luc. 14, 16-24 oder Matth. 22, 1-14
+237 Getreuer GOtt wie viel
+252+ Wie groß ist des allm
+~ 315 bis 318 von dem Gnaden-Berufe GOttes
+345 Eins ist noth ach HErr
+441 Ich bitt entschuld'ge mich
+473 Du heiligstes und höchstes
+595+ HErr meiner seele
+607 Nach meiner seelen seligkeit
+689 Wer bin ich welche wichtge
+749 Hilf GOtt wie hat die
+849 Weg mein herz mit
+= 27 221 228 233 248-253 296 334 552 574 583 584 676 681 684 690
+@691
+E 1 Joh. 3, 13-24
+622+ Mein GOtt du selber
+696 Auf dich hab ich gehoffet
+~ 705 bis 714 von der Liebe gegen den Nächsten
+817 Ist GOtt für mich so
+855 Der HErr ist meines
+## Am 3. Sonnt. nach Trinitatis|Trinity 3
+G Luc. 15, 1-10
+304 GOtt lob aus unsrer
+331 JEsus nimmt die sünder
+490 Mein herz ach denk an
+495 Mein heiland nimmt die
+515 Erbarm dich HErr du
+521+ Erzeig an mir GOtt
+528 Wie theuer GOtt ist
+535 JEsu der du meine seele
+537 Mein JEsu liebster
+849 Weg mein herz mit
+= 330 397 536 611 623
+E 1 Petr. 5, 5-11
+~ 269 bis 271 von der Vorsorge GOttes
+370+ Mein treuer GOtt
+648+ O du majestätisch wesen
+666 Was ists daß ich mich
+670+ O HErr mein GOtt
+691 Mache dich mein geist
+~ u. folg. vom geistlichen Streite bis 704
+= 315 317 329 726
+## Am 4. Sonnt. nach Trinitatis|Trinity 4
+G Luc. 6, 31-42
+233 Gerechter GOtt vor
+237 Getreuer GOtt wie viel
+576 Mein GOtt du prüfest
+593 Gieb mir ein frommes herz
+601 Kommt laßt euch den
+605+ HErr wer wird in der
+~ 705 und die folgenden von der Liebe des Nächsten
+715 Gerechter heilger GOtt
+= 228 261 606
+E Röm. 8, 18-27
+653 Es ist gewiß ein köstlich
+~ und die folg. von der Geduld
+803 Was ist das leben hier
+805 Ach GOtt wie manches
+819 Was ist mein leben
+824 GOtt der du uns
+956 Ermuntre dich beklemmter
+~ und andere vom Himmel
+= 684 726 727 807
+## Am 5. Sonnt. nach Trinitatis|Trinity 5
+G Luc. 5, 1-11
+269+ Auf auf mein ganz
+273+ Befiehl du deine wege
+280 In GOttes namen
+509 Ich armer mensch ich
+643+ Wer nur den lieben
+662 In allen meinen thaten
+726+ Entehre nicht mein
+777 GOtt giebt die nahrung
+857 O HErr und schöpfer
+861 Du klagst und fühlest
+1000+ HErr nichts gutes
+= 19 526 553 580 651 666
+E 1 Petr. 3, 8-15
+257 O GOtt des himmels
+271 Hab acht auf mich in aller
+602 Gesegnet ist der mann
+605+ HErr wer wird in
+622+ Mein GOtt du selber
+~ 705 und die folgenden von der Liebe gegen den Nächsten
+737 HErr zung und mund
+854 Ist GOtt für uns was
+= 126 232 277 592 601 777 817
+## Am 6. Sonnt. nach Trinitatis|Trinity 6
+G Matth. 5, 17-26
+329 Wenn dein herzliebster
+~ u. and. von der Rechtfertigung
+365 Laß mich HErr die gerecht
+394+ HErr dein gesetz das
+711+ So jemand spricht
+714 Du liebst o GOtt
+719+ Von dir o treuer
+= 292 314 339 543 553 593 595
+E Röm. 6, 3-14
+153 O welt sieh hier dein
+173 Sey hoch gepriesen
+174 O GOttes-lamm
+189 Wach auf mein herz die
+421 O welch ein unvergleichlich
+~ und folg. von der Taufe
+581 Du GOtt der weisheit
+@692
+675 Will jemand Christi
+= 157 574 585 678
+## Am 7. Sonnt. nach Trinitatis|Trinity 7
+G Marc. 8, 1-9 oder Joh. 17, 1-15
+231 Du weiser schöpfer aller
+252 Wie groß ist des allmächtgen
+255 Wenn ich o schöpfer
+257 O GOtt des himmels
+266 O GOtt des starke hand
+268 Hilf GOtt wie hat der
+270 GOtt sorgt für mich
+273+ Befiehl du deine wege
+278+ Ich weiß mein GOtt
+635 Mein GOtt der du mich
+643 Wer nur den lieben GOtt
+644+ Was soll ich ängstlich
+669 Ich hab in GOttes herz
+724+ Wohl dem der beßre
+727+ HErr laß mich doch
+788+ Lob sey GOtt
+= 21 22 247 256 269 307 357 588 704 726 808
+E Röm. 6, 15-23
+259 GOtt dessen allmacht
+367 Erneure mich o ewig
+372+ JEsu wenn ich mein
+489 Wie daß du doch o
+513 Euch ihr schnöden eitelkeiten
+528 Wie theuer GOtt ist
+551+ Was kann ich doch
+624 O GOtt du bist die liebe
+946+ Uns menschen stehn
+= 281 322 364 491 527 544 585 604 729 737
+## Am 8. Sonnt. nach Trinitatis|Trinity 8
+G Matth. 7, 13-29
+369 Mein GOtt du weißt
+471+ Ach GOtt vom himmel
+482 Laß doch o JEsu laß
+559 GOtt läßt durch sein wort
+574+ Bewahre mich HErr
+689 Wer bin ich welche wichtge
+736 Umsonst umsonst verhüllst
+= 467 544 625 688 690
+E Röm. 8, 12-17
+214 Geist der kraft der zucht
+~ u. andere vom heiligen Geiste
+312 Anfang mittler und
+339 Bist du wahrhaftig
+~ u. folg. von der Kindschaft
+373 Wie groß ist unsre seligkeit
+405 Ach vater der barmherzigkeit
+408 Dir dir Jehova will ich
+698+ Wir liegen täglich in
+952 Wie froh wird meine
+= 375 574 584+ 817
+## Am 9. Sonnt. nach Trinitatis|Trinity 9
+G Luc. 16, 1-12
+233 Gerechter GOtt vor
+257 O GOtt des himmels
+594+ Mein GOtt verlaß
+607 Nach meiner seelen seligkeit
+612 Ob menschen klug und
+651 Was ist mein stand
+715 Gerechter heilger GOtt
+724 Wohl dem der beßre
+727+ HErr laß mich doch
+740 Großer schöpfer HErr
+885+ Was sorgst du ängstlich
+895 HErr ich hab aus deiner
+= 491 543 584 587 605 744 752 892 935 996
+E 1 Cor. 10, 1-13
+235 Weicht ihr berge
+419 Ich bin und werde noch
+539 Wie oft versprach ich
+640 Du bist getreu mein
+670+ O HErr mein GOtt
+695 O wie sind doch meiner
+729+ GOtt sagt daß die nur
+822 Mein herz sey wohl
+833 GOtt ist und bleibt getreu
+= 233 275+ 335 451+ 474 488 536 595 651 703
+## Am 10. Sonnt. nach Trinit.|Trinity 10
+G Luc. 19, 41-48
+253 Heiland deine menschen
+305 Du weinest um Jerusalem
+318 Mein hirte wie so treulich
+486 So wahr ich lebe spricht [bis 495]
+552 Mein heiland ach wie
+577 Schaffet doch ihr
+595+ HErr meiner seele
+689 Wer bin ich welche
+@693
+761 HErr straf uns nicht in
+= 233 237 262 345 399 479 482 535 538 574 583 607 681 691
+E 1 Cor. 12, 1-12
+208+ Edler geist im himmels
+223+ Der HErr ist GOtt
+317 O süßes gnaden-wort
+379+ Erkenne mein gemüthe
+465 GOtt dir sey ewig preis
+551 Was kann ich doch für dank
+712 Allen christen und auch mir
+725 Ich komm o guter
+998 Zur arbeit nicht zum
+= 29 32 219 590 624 632 724 726 977
+## Am 11. Sonnt. nach Trinit.|Trinity 11
+G Luc. 18, 9-14
+228 HErr GOtt der du erforsch
+326 Schöpfer aller menschen
+329 Wenn dein herzliebster
+335 Wie selig GOtt wie
+402 Mit seufzen klag ich dir
+473 Du heiligstes und höchstes
+509+ Ich armer mensch
+520+ O könig dessen majestät
+528 Wie theuer GOtt ist
+533 HErr JEsu Christ du
+576 Mein GOtt du prüfest
+649+ HErr lehre mich
+= 284 304 333 339 375 486 515 518 536 689
+E 1 Cor. 15, 1-10
+104 Meine seel ermuntre dich
+282+ Nun freut euch christen
+292 Es ist in keinem andern
+304 GOtt lob aus unsrer
+384 O seele welche seligkeit
+397 Wort aus GOttes
+494 Großer GOtt je mehr
+613 Prange welt mit deinem
+648+ O du majestätisch
+= 169 174 303 317 329 464 467
+## Am 12. Sonnt. nach Trinit.|Trinity 12
+G Marc. 7, 31-37
+23 Du bists dem ruhm und ehre
+30 Sey lob und ehr' dem
+246 Ach was hat für wunder
+253 Heiland deine menschen
+278 Ich weiß mein GOtt
+551 Was kann ich doch für
+610 Ich lobe dich und preise
+660 Befiehl dem HErren
+661+ Was GOtt thut das
+745+ O unaussprechlicher
+879+ Seele lobe deinen
+= 21 34 262 281 362 592 595 613 672 737
+E 2 Cor. 3, 4-9
+219 O heiliger gerechter
+327 Es ist das heil uns kommen
+382 Du willst GOtt daß
+394 HErr dein gesetz das du
+~ und die folgenden vom Gesetz und Evangelio
+638+ Wohl dem der GOtt
+= 292 329 330 384 465+ 611
+## Am 13. Sonnt. nach Trinit.|Trinity 13
+G Luc. 10, 23-42
+288 Dich JEsu bet ich an
+345 Eins ist noth ach HErr
+372 JEsu wenn ich mein
+389 Wie billig setzest du
+~ und die folgenden vom Gesetze
+466 Du heiligstes von allen
+601 Kommt laßt euch den
+623 Ich ruf dich an HErr
+628+ Herzlich lieb hab ich
+705 Wenn einer alle ding
+~ u. die folgenden von der Liebe gegen den Nächsten
+= 104 296 339 342 482 574+ 595 609
+E Gal. 3, 13-22
+126 Mein JEsus wird ein
+235+ Weicht ihr berge
+281 Durch Adams fall ist
+311 Mein GOtt wie groß
+328+ O HErr mein GOtt
+~ 393 bis 398 vom Gesetz und Evangelio
+565+ Ich weiß an wen
+= 150 296 327 430 633
+## Am 14. Sonnt. nach Trinit.|Trinity 14
+G Luc. 17, 11-19
+1+ Lobt GOtt mit vollem
+247 Sollt ich meinem GOtt
+@694
+267 Ach erkennet liebste seelen
+269 Auf auf mein ganz
+278 Ich weiß mein GOtt
+500 Erquicke mich du heil
+517 Wo soll ich fliehen hin
+526 O vater der barmherzigkeit
+747 Ach GOtt wie sehr bin
+881+ Gelobet seyst du
+= 20 23 246 259 522+ 564 750
+E Gal. 5, 16-24
+339 Bist du wahrhaftig
+513 Euch ihr schnöden eitelk
+582 JEsu du mein licht
+584+ Ach höchster GOtt
+692+ Schau lieber GOtt
+702 Das elend weißt du
+729 GOtt sagt daß die nur
+732 Der wollust reiz zu widerstr
+733 GOtt du bist alleine
+748 Wer bin ich von natur
+= 233 371 574 688 689
+## Am 15. Sonnt. nach Trinit.|Trinity 15
+G Matth. 6, 19-34
+17 Nun laßt uns GOttes
+255+ Wenn ich o schöpfer
+266+ O GOtt des starke
+280 In GOttes namen
+345 Eins ist noth ach HErr
+596 Des leibes warten und
+607 Nach meiner seelen
+609 O GOtt den alle himmel
+641 Du hast mein vater und
+643 Wer nur den lieben
+644 Was soll ich ängstlich
+666 Was ists daß ich mich
+728 Ach treuer GOtt ich ruf
+978 So weit HErr deine
+= 228 234 339 577 595 668 726 727
+E Gal. 6, 1-10
+601 Kommt laßt euch den
+648+ O du majestätisch
+690 Nicht daß ichs schon ergriff
+703 Sey getreu bis an das
+706+ Meinen nächsten laß
+720 GOtt der du die menschen
+741 Was ist mein zeitlich
+748 Wer bin ich von natur
+800+ Die ernte ist zu ende
+= 233 237 574+ 586 592 740 941+
+## Am 16. Sonnt. nach Trinit.|Trinity 16
+G Luc. 7, 11-17
+296 Mein heiland deine
+307 Prophete JEsu du bist
+807 Ein fremdling bin ich in
+819 Was ist mein leben
+~ Die Gesänge vom Tode 885 und von der Auferstehung 926 u. f.
+= 3 23 633 644 646 684 823 826
+E Ephes. 3, 8-21
+224 Verklärte majestät
+231 Du weiser schöpfer aller
+234 HErr deine allmacht
+341+ Stell liebe seele
+354 Mein JEsu süße seelen
+357 Mein geist und sinn ist
+369 Mein GOtt du weißt
+563 O GOttes sohn HErr
+580 Ach wer ist schuld mein
+585 HErr JEsu gnaden-sonne
+= 212 348 408 613 630 633
+## Am 17. Sonnt. nach Trinit.|Trinity 17
+G Luc. 14, 1-11
+38 Wohl auf herz
+~ und folgende Sonntags-Gesänge
+648+ O du majestätisch
+~ von der Demuth
+689 Wer bin ich welche
+723 HErr deine sanftmuth
+= 618 687 734+
+E Ephes. 4, 1-6
+210 Zeuch ein zu deinen thoren
+369 Mein GOtt du weißt
+607 Nach meiner seelen seligkeit
+707+ Gieb mir o GOtt
+719+ Von dir o treuer
+= 207 315 376 466 575 584+ 611 650+
+## Am 18. Sonnt. nach Trinit.|Trinity 18
+G Matth. 22, 34-46
+199 Wir freuen uns
+283 Mein fester fels und
+288 Dich JEsu bet ich an
+294+ HErr Christ du
+@695
+310 Lobt GOtt ihr seine
+394 HErr dein gesetz das du
+466 Du heiligstes von allen
+~ 622 bis 633 von der Liebe
+705+ Wenn einer alle ding
+= 306 531 563
+E 1 Cor. 1, 4-9
+25 Nun lob' mein' seel den
+221 HErr unser GOtt wer
+235 Weicht ihr berge
+316 GOtt dein scepter stuhl
+372+ JEsu wenn ich mein
+376 HErr von unendlichem
+552 Mein heiland ach wie
+833 GOtt ist und bleibt getreu
+= 29 236 278 384 417 464 467 834
+## Am 19. Sonnt. nach Trinit.|Trinity 19
+G Matth. 9, 1-8
+331 JEsus nimmt die sünder
+~ u. die folg. von der Rechtfertigung
+521+ Erzeig an mir
+536+ GOtt deine gnad
+736 Umsonst umsonst verhüllst
+= 228 253 288 290 505 735
+E Ephes. 4, 17-32
+232 GOtt vor dessen angesichte
+261 O höchstes licht vollkomm
+262 GOtt schuf dazu des
+294 HErr Christ du einger
+363 Ach HErr bekehre mich
+~ und die folgenden von der Erneuerung
+584 Ach höchster GOtt verleihe
+585 HErr JEsu gnaden-sonne
+716 JEsu wahrheit licht und
+717 Wohl dem der richtig
+723 HErr deine sanftmuth
+737 HErr zung und mund
+= 236 275 544 586 633
+## Am 20. Sonnt. nach Trinit. als am Reformations-Feste|Reformation (31 Oct)
+V Psal. 119, 29-52
+28 GOtt mein vater
+40 Wie selig ist der ort
+49 Laß mich dein seyn
+98 GOtt dein unsichtbares
+378 Mein GOtt du zeigst
+~ u. folg. vom Worte GOttes
+466 Du heiligstes von allen [bis 482, von der christlichen Kirche]
+557 GOtt der du wahrhaftig
+581 Du GOtt der weisheit
+616 Lehre mich HErr recht
+634 Ewge wahrheit
+704 Du rufst mir zu
+850 Der du mir licht und heil
+## Am 20. Sonnt. nach Trinit. als am Reformations-Feste|Trinity 20
+E Ephes. 5, 8-21 oder Galat. 5, 1-15
+317 O süßes gnaden-wort
+320 GOtt mein licht
+327 Es ist das heil uns
+373 Wie groß ist unsre seligkeit
+376 HErr von unendlichem
+474 HErr deine güt und treu
+559 GOtt läßt durch sein wort
+569 Ich habe nun den grund
+578+ Glaube liebe hoffnung
+688 Mach doch den engen
+= 14 30 563+ 574+ 611-616
+## Am 21. Sonnt. nach Trinit.|Trinity 21
+G Joh. 4, 47-54
+271 Hab acht auf mich in aller
+381 Theures wort aus GOttes
+400 Wenn dich unglück hat
+561+ Der glaub' ist GOttes
+674 Mein GOtt du hast
+804+ Ein herz o GOtt
+= 230 579 661 751 836
+E Ephes. 6, 10-20
+476 Ein' feste burg ist unser
+692+ Schau lieber GOtt
+703 Sey getreu bis an das
+841 O GOtt des satans
+844 Treuer GOtt ich muß
+= 383 479 565 845 853
+## Am 22. Sonnt. nach Trinit.|Trinity 22
+G Matth. 18, 21-35
+233 Gerechter GOtt vor
+238 Unumschränkte liebe
+326+ Schöpfer aller
+494 Großer GOtt je mehr
+543 Mein schöpfer lehre mich
+715 Gerechter heilger GOtt
+@696
+720+ GOtt der du die
+= 304 335 498 544 586
+E Philip. 1, 3-11
+18 O gläubig herze benedey
+370 Mein treuer GOtt
+563 O GOttes sohn HErr
+= 33 247 368 384 417 585 611 616
+## Am 23. Sonnt. nach Trinit.|Trinity 23
+G Matth. 22, 15-33
+228 HErr GOtt der du erforsch
+475+ Treuer hirte deiner
+576 Mein GOtt du prüfest
+604 Durch dich o großer
+618 Erhabner GOtt
+854 Ist GOtt für uns was
+1003+ All' obrigkeit GOtt
+= 33 233 718 856
+E Philip. 3, 8-21
+262+ GOtt schuf dazu des
+345 Eins ist noth
+596 Des leibes warten und
+607 Nach meiner seelen seligkeit
+729+ GOtt sagt daß die nur
+927+ Ich weiß daß mein
+949+ Nach einer prüfung
+= 574 595 604 682-688 888 948
+## Am 24. Sonnt. nach Trinit.|Trinity 24
+G Matth. 9, 18-26
+271 Hab acht auf mich in
+560 HErr ohne glauben
+886+ Wie sicher lebt der
+926+ GOtt ich weiß es
+= 230 259 263 591 660 752 880
+E Col. 1, 9-14
+~ 159 u. folg. vom Blute JEsu
+252 Wie groß ist des allmächtgen
+285+ O GOttes sohn
+317 O süßes gnaden-wort
+332 Großer GOtt wirf aus
+588+ HErr lehre du mich
+= 281 320 321 417 466 574 577 608-616
+## Am 25. Sonnt. nach Trinit.|Trinity 25
+G Matth. 24, 15-28
+468+ GOtt der du
+538 Wir liegen hie zu deinen
+559 GOtt läßt durch sein wort
+935 Schon ist der tag von
+= 231 233 345
+E 1 Thess. 4, 13-18
+187 Mein JEsus lebt was
+887 Ich weiß es wird mein
+925 Selig GOtt
+= 898+ 926-937
+## Am 26. Sonnt. nach Trinit.|Trinity 26
+G Matth. 25, 31-46
+233 Gerechter GOtt vor
+577 Schaffet doch ihr
+606 Wohl dem der sich
+707+ Gieb mir o GOtt
+~ 931 und folgende vom jüngsten Gerichte
+946+ Uns menschen
+952+ Wie froh
+E 2 Thess. 1, 3-10
+18 O gläubig herze benedey
+233 Gerechter GOtt vor
+949 Nach einer prüfung
+~ und andre Gesänge vom Gericht, Himmel und Hölle
+= 3 29 367
+## Am 27. Sonnt. nach Trinit.|Trinity 27
+G Matth. 25, 1-13
+345 Eins ist noth
+574+ Bewahre mich
+689 Wer bin ich welche
+691 Mache dich mein geist
+947 O sichrer mensch bekehre
+948 Gerechter richter aller
+~ Die Gesänge von dem Himmel
+= 472 575 577
+E 2 Petr. 3, 3-14
+233 Gerechter GOtt vor
+472 Der spötter strom reißt
+= 486-491
+@697
+888 HErr GOtt du kennest
+~ Die Gesänge von dem jüngsten Gericht, 931
+## Am Feste der Reinigung Mariä|Purification of Mary (2 Feb)
+G Luc. 2, 22-40
+~ Die Gesänge aufs Fest, 99 und folgende
+544 Schaff in mir GOtt
+633 O JEsu Christ mein
+919 Mit fried und freud fahr
+~ und andere vom Tode
+= 39 282 288 294 327 613 672
+L Malach. 3, 1-5
+60 Wie soll ich dich empfangen
+325 O großer GOtt du
+630+ O JEsu JEsu
+= 231 293 368 543 633
+## Am Feste der Verkündigung Mariä|Annunciation (25 March)
+G Luc. 1, 26-38
+~ Gesänge von der Menschwerdung und Geburt Christi, 65 und folgende; die Gesänge aufs Fest, 101 bis 103
+234 HErr deine allmacht
+282+ Nun freut euch christen
+294+ HErr Christ du einger
+302 Mensch-geborner GOttes
+309 König dem kein könig
+= 235 236 341 562 674
+L Jes. 7, 10-15
+285 O GOttes sohn HErr
+288 Dich JEsu bet ich an
+289 Ich kann mein JEsu
+## Am Feste Johannis des Täufers|St John the Baptist (24 June)
+G Luc. 1, 57-80
+9 Gelobet sey GOtt unser
+28 GOtt mein vater sey
+221 HErr unser GOtt wer
+235+ Weicht ihr berge
+239 GOtt dem kein ding
+259 GOtt dessen allmacht
+285 O GOttes sohn HErr
+637 GOttes mund hat uns
+= 224 247 250 262 423
+L Jes. 40, 1-8
+60+ Wie soll ich dich
+312 Anfang mittler und
+397+ Wort aus GOttes
+648 O du majestätisch wesen
+701 Du gabst mir Ewger
+752 Die herrlichkeit der erden
+= 382 384 487+
+## Am Feste der Heimsuchung Mariä|Visitation of Mary (2 July)
+G Luc. 1, 39-56
+8 Mein herz und seel den
+225 O meine seel erhebe
+234 HErr deine allmacht
+240 Mein mund und geist
+358 So hoff ich denn mit
+361 Gieb mir ein fröhlich herz
+= 7 26 340 648
+L Jes. 11, 1-5
+62 Hosianna Davids sohn
+84 Du wesentliches wort
+289 Ich kann mein JEsu
+295 Wie schön leucht't uns
+296 Mein heiland deine größe
+= 65+ 313 329 355 633
+## Auf Michaelis|St Michael (29 Sept)
+G Matth. 18, 1-11
+~ Die Gesänge aufs Fest, 241 bis 245
+246 Ach was hat für
+247 Sollt ich meinem GOtt
+650+ Was mag sich doch
+= 285 797
+L Psalm 34 oder Offenb. Joh. 12, 7-12
+355 JEsu meine freude
+@698
+~ 475 bis 479 um Schutz und Erhaltung der Kirche
+633 O JEsu Christ mein
+693 Dein erbe HErr das du
+~ und folgende von dem geistlichen Kampf und Streite
+827 HErr unter deinem
+## An der Hagel-Feyer|Hail Day (Hagelfeier)
+N 
+512 Mein GOtt ich schäme
+538 Wir liegen hier
+~ und andere Buß-Gesänge
+777+ GOtt giebt die
+798+ O GOtt es steht
+999+ GOtt der du uns
+1015 Mein GOtt du selber
+## An dem Ernte-Feste|Harvest Festival
+N 
+20 Ich singe dir
+~ und andere Lob-Gesänge
+609+ O GOtt den alle
+787+ GOtt durch dessen
+800+ Die ernte ist
+857+ O HErr und schöpfer
+977+ O GOtt von dem
