@@ -3,7 +3,7 @@ Tartu 1783). These lists name the songs by their Estonian or Latvian first lines
 first lines with the same pages, and that names the original.
 
 A list's draft: "[n]" the image; "@ day" as headed; "> words" a direction, or a part of the book sung there; else "song | page".
-A German register: "first line | page". A gloss file: "first words of the song | literal English[ | the German first line]"; the
+A German register: "first line | page" ("391.533": two pages). A gloss file: "first words of the song | literal English[ | the German first line]"; the
 German is given where a page has two songs, or where the register lacks the song; "=title" is a song of the book's own language."""
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -23,7 +23,8 @@ def german(name):
     """{page: [German first lines]}"""
     g = collections.defaultdict(list)
     for l in lines(name):
-        a, b = l.rsplit('|', 1); g[int(b)].append(a.strip())
+        a, b = l.rsplit('|', 1)
+        for n in b.split('.'): g[int(n)].append(a.strip())     # "391.533": the song stands twice
     return g
 def draft(name):
     """[(image, heading, 'SECTION:words' or song, page)]"""
@@ -75,3 +76,15 @@ class Namer:
     def unused(self): return [x[0] for x in self.g if x[0] not in self.used]
     def show(self, pages):
         for line, (kind, v, ger) in sorted(self.kind.items(), key=lambda x: (pages.get(x[0]) or 0, x[0])): print(pages.get(line), '|', line, '|', self.t['GLOSS'][line], '|', ger, '|', kind, v)
+def once(rows, notes, N, says='The list also names another version of the hymn, "{}" (p. {})'):
+    """a hymn that a list names in two versions on one day is one row: the first, with the second in its note"""
+    out, first = [], {}
+    for r in rows:
+        image, head, line, page = r[:4]
+        if not line.startswith('SECTION:'):
+            kind = N.kind.get(f'{line} | {page}') or N.kind[line]; key = (head, str(kind[1][0] if isinstance(kind[1], tuple) else kind[1]))
+            if key in first:
+                notes[first[key]] = '. '.join(x for x in (says.format(line, page), notes.get(first[key])) if x); continue
+            first[key] = (head, line)
+        out.append(r)
+    return out
