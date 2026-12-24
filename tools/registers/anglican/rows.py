@@ -107,7 +107,7 @@ def choices(day,pr,service,x,L,pdf,page='',start=0,notes={}):
         a=p.split('/')
         for n in a:
             no=n.replace('.',', part ')
-            nt=[f'one of {len(a)} given for the place'.replace('of 2','of two')] if len(a)>1 else []
+            nt=['one of '+{2:'two',3:'three'}[len(a)]+' given for the place'] if len(a)>1 else []
             if notes.get((day,n)): nt.append(notes[day,n])
             out.append(row(day,pr,f'{service}, {NTH[i+start]} hymn',no,L[n][0],pdf,page,'; '.join(nt)))
     return out

@@ -18,7 +18,7 @@ seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_lan
 17,Christmas Day,,129,,295,While Shepherds watch'd their flocks by night,,,,certain,Christmas,,TLH 109,While Shepherds Watched Their Flocks by Night,
 18,Christmas Day,,130,,296,"Hark, the herald angels sing",,,,certain,Christmas,,LSB 380,Hark! the Herald Angels Sing,
 19,St. Stephen's Day,,9,,66,To all the Saints of God on earth,Wordsworth,,,,St Stephen (26 Dec),,,,
-20,St. Stephen's Day,,131,,297,"First of Martyrs, he whose name",,,,,St Stephen (26 Dec),,,,
+20,St. Stephen's Day,,131,,297,"First of Martyrs, he whose name",,"O qui tuo, dux martyrum",Latin,certain,St Stephen (26 Dec),,,,
 21,St. John the Evangelist's Day,,10,,67,"The night is dark, the winds are high",Wordsworth,,,,St John the Evangelist (27 Dec),,,,
 22,St. John the Evangelist's Day,,132,,299,The life which God's Incarnate Word,,,,,St John the Evangelist (27 Dec),,,,
 23,St. John the Evangelist's Day,,133,,300,An exile for the Faith,,,,,St John the Evangelist (27 Dec),,,,
@@ -132,7 +132,7 @@ seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_lan
 131,St. Philip and St. James,,94,,222,"Blest be, O Lord, the grace of Love",Wordsworth,,,,SS Philip and James (1 May),,,,
 132,St. Barnabas,,95,,223,Busied in heathen darkness lay,Wordsworth,,,,St Barnabas (11 June),,,,
 133,St. John Baptist's Day,,96,,226,In the wilderness prepare ye for the Lord a Way to go,Wordsworth,,,,St John the Baptist (24 June),,,,
-134,St. John Baptist's Day,,164,,336,Lo! from the desert home,,,,,St John the Baptist (24 June),,,,
+134,St. John Baptist's Day,,164,,336,Lo! from the desert home,,Nunc suis tandem novus e latebris,Latin,certain,St John the Baptist (24 June),,,,
 135,St. Peter's Day,,97,,228,Cephas and Peter—heaven-taught name,Wordsworth,,,,St Peter and St Paul (29 June),,,,the book's St. Peter's Day
 136,St. Peter's Day,,98,,231,How blessed is the force of Prayer!,Wordsworth,,,,St Peter and St Paul (29 June),,,,the book's St. Peter's Day
 137,St. James the Apostle,,99,,233,"To-day, O Lord, the holy James",Wordsworth,,,,St James (25 July),,,,

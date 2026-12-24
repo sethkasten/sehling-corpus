@@ -77,14 +77,58 @@ LISTS = [
      'its arrangement of psalms and hymns, by their places in the service', set()),
     ('Rorison, Hymns Adapted to the Church Services (1860)', 'Rorison_1860_Church_Services.csv',
      'its table of use throughout the year, by the places in the service', {"Saints' days (common)"}),
+    ('Cotterill, A Selection of Psalms and Hymns (1829)', 'Cotterill_1829_Psalms_and_Hymns.csv',
+     'its index of psalms and hymns by the Sundays',
+     set()),
+    ('Alford, Psalms and Hymns (1844)', 'Alford_1844_Psalms_and_Hymns.csv',
+     'its table of contents, by the Sundays and holy days',
+     {'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
+    ('Woodford, Hymns, arranged for the Sundays and Holy-days (1855)', 'Woodford_1855_Hymns.csv',
+     'its table of hymns for the Sundays and holy days, morning and evening',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)', 'Ember weeks'}),
+    ('A Church Hymn Book, by three clergymen (1855)', 'Church_Hymn_Book_1855.csv',
+     'its hymns proper for Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'Ember weeks'}),
+    ('Darling, Hymns for the Church of England (1860)', 'Darling_1860_Hymns.csv',
+     'its table of hymns for the Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)', 'Ember weeks'}),
+    ('Carlyle, A Manual of Psalmody (1861)', 'Manual_of_Psalmody_1861.csv',
+     'its calendar index, by the services of the day',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)', 'Ember weeks'}),
+    ('A Church Hymn Book, Toronto (1863)', 'Toronto_1863_Church_Hymn_Book.csv',
+     'its table of hymns for the Sundays and holy days, morning and evening',
+     set()),
+    ('Mercer, The Church Psalter and Hymn Book (1864)', 'Mercer_1864_Church_Psalter.csv',
+     'its hymns proper for Sundays and holy days, morning and evening',
+     set()),
+    ('Green, A Book of Church Hymns (1865)', 'Green_1865_Church_Hymns.csv',
+     'its hymns under their Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'Ascension Eve', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)', 'Ember weeks'}),
+    ('Alford, The Year of Praise (1867)', 'Alford_1867_Year_of_Praise.csv',
+     'its hymns under their Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
+    ('The Hymnal Companion to the Book of Common Prayer (1877)', 'Hymnal_Companion_1877.csv',
+     'its tables of hymns for the Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)', 'Ember weeks'}),
+    ('Westminster Abbey Hymn-Book (1883)', 'Westminster_Abbey_Hymn_Book_1883.csv',
+     'its hymns under their Sundays and holy days',
+     {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)', "Saints' days (common)", 'Ember weeks'}),
 ]
 # of the lists that name several places in the service, the uses that the workbooks take (export_xlsx.load);
 # hymns.db has them all
 SERMON = 'Morning, before the sermon'
+MORNING = ('Morning, first hymn', 'Morning, second hymn', 'Morning, third hymn')
 WORKBOOK_USES = {
     'Horne, A Manual of Parochial Psalmody (1829)': (SERMON,),
     'Rorison, Hymns Adapted to the Church Services (1860)': (SERMON,),
     'Romaine, An Essay on Psalmody (1775)': ('Morning, first psalm', 'Morning, second psalm'),
+    'Woodford, Hymns, arranged for the Sundays and Holy-days (1855)': MORNING + ('',),        # '': its hymn for Ember Week
+    'Darling, Hymns for the Church of England (1860)': ('First hymn',),
+    'Carlyle, A Manual of Psalmody (1861)': MORNING + ('',),                                  # '': its holy days' hymns
+    'A Church Hymn Book, Toronto (1863)': MORNING,
+    'Mercer, The Church Psalter and Hymn Book (1864)': MORNING,
+    'Green, A Book of Church Hymns (1865)': ('Morning', ''),            # Advent's three are marked morning, any time, evening
+    'Alford, The Year of Praise (1867)': ('First hymn, the Introit', ''),               # '': the days with one hymn
 }
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
@@ -99,7 +143,7 @@ def source(witness, via, e):
         return f'{witness} (via {via}; item {e["seq"]}, {use}{no}{e["issue"]}, PDF p. {e["pdf_page"]})'
     if e.get('image'):          # a table read from page images (Google Books), not a PDF: the book's page and the image
         return f'{witness} (via {via}; item {e["seq"]}, {use}no. {e["number"]}, p. {e["page"]}, {e["image"]})'
-    if not re.match(r'[A-Z]', e['number']):
+    if re.fullmatch(r'[IVXLC]*|[^A-Z].*', e['number']):          # Alford numbers his hymns of 1844 in Roman figures
         where = f'no. {e["number"]}' if e['number'] else f'p. {e["page"]}'
     else:                       # a psalm and its verses ("Ps. 51, v. 1"), not a hymn's number
         where = e['number'] + (f', p. {e["page"]}' if e['page'] else '')

@@ -1,0 +1,442 @@
+seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_language,confidence,day,lexicon,index_ref,index_title,named_as,note
+1,Sundays of Advent: 1,"Morning, first hymn",58,,16,Hosanna to the living Lord,,,,certain,Advent 1,,TLH 70,Hosanna to the Living Lord,,
+2,Sundays of Advent: 1,"Morning, second hymn",302,,16,Lord of mercy and of might,,,,certain,Advent 1,,TBW07 327,Lord of Mercy and of Might,,
+3,Sundays of Advent: 1,"Morning, third hymn",92,,16,Great God! what do I see and hear,,,,certain,Advent 1,,TLH 604,Great God What Do I See and Hear?,,
+4,Sundays of Advent: 1,"Evening, first hymn",59,,16,"Hark! the glad sound, the Saviour comes",,,,certain,Advent 1,,LSB 349,Hark the Glad Sound,,
+5,Sundays of Advent: 1,"Evening, second hymn",65,,16,Oh! how shall I receive thee,,,,certain,Advent 1,Wie soll ich dich empfangen,LSB 334,"O Lord, How Shall I Meet You",,one of two given for the place
+6,Sundays of Advent: 1,"Evening, second hymn",75,,16,"To hail thine Advent, Lord, we lift",,Instantis adventum Dei,Latin,certain,Advent 1,,LSB 331,The Advent of Our King,,one of two given for the place
+7,Sundays of Advent: 1,"Evening, third hymn",217,,16,"Come, Redeemer, blessed Jesus",,,,,Advent 1,,,,,
+8,2,"Morning, first hymn",250,,16,"Father of mercies, in thy word",,,,certain,Advent 2,,TLH 284,"Father of Mercies, in Thy Word",,
+9,2,"Morning, second hymn",68,,16,"In the sun, and moon, and stars",,,,,Advent 2,,,,,one of two given for the place
+10,2,"Morning, second hymn",90,,16,The chariot! the chariot! its wheels roll on fire,,,,,Advent 2,,,,,one of two given for the place
+11,2,"Morning, third hymn",121,,16,How bright appears the morning star,,,,probable,Advent 2,Wie schön leuchtet der Morgenstern,LSB 395,"O Morning Star, How Fair and Bright",,
+12,2,"Evening, first hymn",83,,16,"Awake, again the Gospel-trump is blown",,,,,Advent 2,,,,,one of two given for the place
+13,2,"Evening, first hymn",56,,16,Gracious Jesu! in thy name,,,,,Advent 2,,,,,one of two given for the place
+14,2,"Evening, second hymn",288,,16,Jesu! my God and King,,,,,Advent 2,,,,,
+15,2,"Evening, third hymn",80,,16,Light of those whose dreary dwelling,,,,certain,Advent 2,,CBUELC 125,Light of Those Whose Dreary Dwelling,,
+16,3,"Morning, first hymn",438,,16,Pour out thy Spirit from on high,,,,certain,Advent 3,,TLH 490,Pour Out Thy Spirit from on High,,
+17,3,"Morning, second hymn",292,,16,O praise ye the Lord! Prepare your glad voice,,,,,Advent 3,,,,,
+18,3,"Morning, third hymn",76,,16,"The Lord will come, the earth shall quake",,,,certain,Advent 3,,CHL 558,The Lord Shall Come! the Earth Shall Quake,,one of two given for the place
+19,3,"Morning, third hymn",72,,16,All glory to God in the sky,,,,,Advent 3,,,,,one of two given for the place
+20,3,"Evening, first hymn",84,,16,Thou Judge of quick and dead,,,,certain,Advent 3,,CBUELC 572,Thou Judge of Quick and Dead,,
+21,3,"Evening, second hymn",71,,16,The mighty gates of earth unbar,,"Macht hoch die Tür, die Tor macht weit",German,certain,Advent 3,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,one of two given for the place
+22,3,"Evening, second hymn",89,,16,Day of wrath! that awful day,,"Dies irae, dies illa",Latin,certain,Advent 3,,,,,one of two given for the place
+23,3,"Evening, third hymn",303,,16,"Saviour, Source of every blessing",,,,certain,Advent 3,,LSB 686,"Come, Thou Fount of Every Blessing",,
+24,4,"Morning, first hymn",93,,16,Lo! He comes with clouds descending,,,,certain,Advent 4,,LSB 336,Lo! He Comes with Clouds Descending,,
+25,4,"Morning, second hymn",421,,16,When Christ the Lord would come on earth,,,,,Advent 4,,,,,one of three given for the place
+26,4,"Morning, second hymn",74,,16,On Jordan's bank the Baptist's cry,,Jordanis ora praevia,Latin,certain,Advent 4,,LSB 344,On Jordan's Bank the Baptist's Cry,,one of three given for the place
+27,4,"Morning, second hymn",103,,16,"O for a thousand tongues, to sing",,,,certain,Advent 4,,LSB 528,"Oh, for a Thousand Tongues to Sing",,one of three given for the place
+28,4,"Morning, third hymn",245,,16,Father of me and all mankind,,,,,Advent 4,,,,,
+29,4,"Evening, first hymn",117,,16,"O Saviour, is thy promise fled",,,,,Advent 4,,,,"Oh Saviour, is thy promise fled?",
+30,4,"Evening, second hymn",480,,16,Hail to the Lord's anointed,,,,certain,Advent 4,,LSB 398,Hail to the Lord's Anointed,,one of two given for the place
+31,4,"Evening, second hymn",88,,16,"Ye waiting souls, arise",,,,,Advent 4,,,,,one of two given for the place
+32,4,"Evening, third hymn",98,,16,Christ! Redeemer of our race,,"Christe, Redemptor omnium, ex Patre",Latin,certain,Advent 4,,TL 170,"O Christ, the Father's Only Son",,
+33,Christmas Day,"Morning, first hymn",95,,16,"Christians, awake! salute the happy morn",,,,certain,Christmas,,TLH 84,"Christians, Awake, Salute the Happy Morn",,
+34,Christmas Day,"Morning, second hymn",96,,16,"O come, all ye faithful",,Adeste fideles,Latin,certain,Christmas,,LSB 379,"O Come, All Ye Faithful",,
+35,Christmas Day,"Morning, third hymn",94,,16,"Angels, from the realms of glory",,,,certain,Christmas,,LSB 367,Angels from the Realms of Glory,,one of two given for the place
+36,Christmas Day,"Morning, third hymn",97,,16,Hark! the herald angels sing,,,,certain,Christmas,,LSB 380,Hark! the Herald Angels Sing,,one of two given for the place
+37,Christmas Day,"Evening, first hymn",62,,16,"O Saviour, whom that holy morn",,,,certain,Christmas,,CBUELC 153,"O Saviour, Whom That Holy Morn",,
+38,Christmas Day,"Evening, second hymn",97,,16,Hark! the herald angels sing,,,,certain,Christmas,,LSB 380,Hark! the Herald Angels Sing,,
+39,Christmas Day,"Evening, third hymn",90,,16,The chariot! the chariot! its wheels roll on fire,,,,,Christmas,,,,,
+40,Sundays after Christmas: 1,"Morning, first hymn",347,,16,"Come, Saviour, Jesus, from above",,"Venez, Jésus, mon salutaire",French,certain,Sunday after Christmas,,,,,
+41,Sundays after Christmas: 1,"Morning, second hymn",104,,16,How sweet the name of Jesus sounds,,,,certain,Sunday after Christmas,,LSB 524,How Sweet the Name of Jesus Sounds,,
+42,Sundays after Christmas: 1,"Morning, third hymn",288,,16,Jesu! my God and King,,,,,Sunday after Christmas,,,,,
+43,Sundays after Christmas: 1,"Evening, first hymn",287,,16,Salvation! O the joyful sound,,,,certain,Sunday after Christmas,,CHL 117,"Salvation, O the Joyful Sound",,
+44,Sundays after Christmas: 1,"Evening, second hymn",326,,16,O Fountain eternal of life and of light,,,,,Sunday after Christmas,,,,,one of two given for the place
+45,Sundays after Christmas: 1,"Evening, second hymn",51,,16,"Holy Ghost, dispel our sadness",,,,certain,Sunday after Christmas,,ELH 20,"Holy Ghost, Dispel Our Sadness",,one of two given for the place
+46,Sundays after Christmas: 1,"Evening, third hymn",369,,16,"Come, ye that love the Lord",,,,certain,Sunday after Christmas,,LSB 669,"Come, We That Love the Lord",,
+47,2,"Morning, first hymn",210,,16,O Jesu! Lord of heavenly grace,,Splendor paternae gloriae,Latin,certain,Christmas 2,,ELH 487,"O Jesus, Lord of Heavenly Grace",,
+48,2,"Morning, second hymn",98,,16,Christ! Redeemer of our race,,"Christe, Redemptor omnium, ex Patre",Latin,certain,Christmas 2,,TL 170,"O Christ, the Father's Only Son",,
+49,2,"Morning, third hymn",123,,16,Conquering kings their titles take,,,,certain,Christmas 2,,SBH 509,Conquering Kings Their Titles Take,,one of two given for the place
+50,2,"Morning, third hymn",424,,16,With hearts in love abounding,,,,,Christmas 2,,,,,one of two given for the place
+51,2,"Evening, first hymn",311,,16,We saw thee not when thou didst come,,,,certain,Christmas 2,,TCH 162,We Saw Thee Not When Thou Didst Come,,
+52,2,"Evening, second hymn",371,,16,Children of the heavenly King,,,,certain,Christmas 2,,TLHy 458,Children of the Heavenly King,,one of two given for the place
+53,2,"Evening, second hymn",23,,16,"Father, by thy love and power",,,,,Christmas 2,,,,,one of two given for the place
+54,2,"Evening, third hymn",18,,16,Peace be to this habitation,,,,certain,Christmas 2,,ALH 263,Peace Be to This Habitation,,
+55,Epiphany,"Morning, first hymn",125,,16,Our festal morn is come,,,,,Epiphany,,,,,
+56,Epiphany,"Morning, second hymn",116,,16,What star is this with beams so bright,,Quae stella sole pulchrior,Latin,certain,Epiphany,,AH 337,"What Star Is This, with Beams So Bright",,
+57,Epiphany,"Morning, third hymn",115,,16,Brightest and best of the sons of the morning,,,,certain,Epiphany,,LSB 400,Brightest and Best of the Stars of the Morning,,
+58,Epiphany,"Evening, first hymn",130,,16,"Ye nations rejoice, for Salvation is nigh",,,,,Epiphany,,,,,
+59,Epiphany,"Evening, second hymn",119,,16,As with gladness men of old,,,,certain,Epiphany,,LSB 397,As with Gladness Men of Old,,one of two given for the place
+60,Epiphany,"Evening, second hymn",120,,16,"Christ, whose glory fills the skies",,,,certain,Epiphany,,LSB 873,"Christ, Whose Glory Fills the Skies",,one of two given for the place
+61,Epiphany,"Evening, third hymn",122,,16,"Sons of men, behold from far",,,,certain,Epiphany,,CBUELC 141,"Sons of Men, Behold from Far",,
+62,Sundays after Epiphany: 1,"Morning, first hymn",34,,16,"O Lord, how joyful 'tis to see",,,,certain,Epiphany 1,,TLHy 412,"O Lord, How Joyful 'Tis to See",,
+63,Sundays after Epiphany: 1,"Morning, second hymn",305,,16,In duty and in suffering too,,,,probable,Epiphany 1,,CBUELC 152,In Duties and in Sufferings Too,,one of two given for the place
+64,Sundays after Epiphany: 1,"Morning, second hymn",78,,16,Creator of the stars of night,,,,certain,Epiphany 1,Conditor alme siderum,LSB 351,Creator of the Stars of Night,,one of two given for the place
+65,Sundays after Epiphany: 1,"Morning, third hymn",115,,16,Brightest and best of the sons of the morning,,,,certain,Epiphany 1,,LSB 400,Brightest and Best of the Stars of the Morning,,
+66,Sundays after Epiphany: 1,"Evening, first hymn",102,,16,Jesu! the very thought of thee,,"Jesu, dulcis memoria",Latin,certain,Epiphany 1,,TLH 350,"Jesus, the Very Thought of Thee",,
+67,Sundays after Epiphany: 1,"Evening, second hymn",130,,16,"Ye nations rejoice, for Salvation is nigh",,,,,Epiphany 1,,,,,
+68,Sundays after Epiphany: 1,"Evening, third hymn",8,,16,Through the day thy love hath spared us,,,,certain,Epiphany 1,,TLH 553,Through the Day Thy Love Hath Spared Us,,
+69,2,"Morning, first hymn",12,,16,How do thy mercies close me round,,,,,Epiphany 2,,,,,
+70,2,"Morning, second hymn",198,,16,"My body, soul, and all I have",,,,,Epiphany 2,,,,,one of two given for the place
+71,2,"Morning, second hymn",104,,16,How sweet the name of Jesus sounds,,,,certain,Epiphany 2,,LSB 524,How Sweet the Name of Jesus Sounds,,one of two given for the place
+72,2,"Morning, third hymn",478,,16,"Arm of the Lord! awake, awake",,,,certain,Epiphany 2,,TBW07 269,"Arm of the Lord, Awake, Awake",,
+73,2,"Evening, first hymn",330,,16,"Blow ye the trumpet, blow",,,,certain,Epiphany 2,,HCSS 93,"Blow Ye the Trumpet, Blow",,
+74,2,"Evening, second hymn",159,,16,When struggling passions rage within,,,,,Epiphany 2,,,,,one of two given for the place
+75,2,"Evening, second hymn",258,,16,"Guide us, O thou great Jehovah",,,,probable,Epiphany 2,,LSB 918,"Guide Me, O Thou Great Redeemer",,one of two given for the place
+76,2,"Evening, third hymn",21,,16,Omnipresent God; whose aid,,,,certain,Epiphany 2,,TBW67 197,"Omnipresent God, Whose Aid",,
+77,3,"Morning, first hymn",125,,16,Our festal morn is come,,,,,Epiphany 3,,,,,
+78,3,"Morning, second hymn",120,,16,"Christ, whose glory fills the skies",,,,certain,Epiphany 3,,LSB 873,"Christ, Whose Glory Fills the Skies",,
+79,3,"Morning, third hymn",315,,16,"Jesus, my Saviour, let me be",,,,,Epiphany 3,,,,,
+80,3,"Evening, first hymn","434, part 2",,16,"O Holy Ghost, into our minds",,"Veni, Creator Spiritus",Latin,certain,Epiphany 3,Veni creator Spiritus,,,,
+81,3,"Evening, second hymn",481,,16,"Send out thy light and truth, O God",,,,,Epiphany 3,,,,,one of two given for the place
+82,3,"Evening, second hymn",229,,16,O Spirit of the living God,,,,certain,Epiphany 3,,TLH 504,O Spirit of the Living God,,one of two given for the place
+83,3,"Evening, third hymn",19,,16,"God, that madest earth and heaven, Darkness and light",,,,certain,Epiphany 3,,LSB 877,"God, Who Made the Earth and Heaven",,
+84,4,"Morning, first hymn",415,,16,Thrice blessed are the pure in heart,,,,probable,Epiphany 4,,SBH 394,Blest Are the Pure in Heart,,
+85,4,"Morning, second hymn",474,,16,"Lord of heaven, earth, and ocean",,,,,Epiphany 4,,,,,
+86,4,"Morning, third hymn",81,,16,Hark! the song of jubilee,,,,certain,Epiphany 4,,CBUELC 304,Hark! the Song of Jubilee,,one of two given for the place
+87,4,"Morning, third hymn",221,,16,"Our blest Redeemer, ere he breathed",,,,certain,Epiphany 4,,TBW07 232,"Our Blest Redeemer, Ere He Breathed",,one of two given for the place
+88,4,"Evening, first hymn",365,,16,"Thou knowest, Lord, that they",,,,,Epiphany 4,,,,,
+89,4,"Evening, second hymn",277,,16,"O Thou, to whose all searching sight",,,,certain,Epiphany 4,,TLHy 246,"O Thou, to Whose All-Searching Sight",,
+90,4,"Evening, third hymn",283,,16,In the hour of trial,,,,certain,Epiphany 4,,TLH 516,In the Hour of Trial,,one of two given for the place
+91,4,"Evening, third hymn",42,,16,Ere another sabbath's close,,,,,Epiphany 4,,,,,one of two given for the place
+92,5,"Morning, first hymn",396,,16,Happy the souls to Jesus joined,,,,certain,Epiphany 5,,CBUELC 281,Happy the Souls to Jesus Joined,,one of two given for the place
+93,5,"Morning, first hymn",292,,16,O praise ye the Lord! Prepare your glad voice,,,,,Epiphany 5,,,,,one of two given for the place
+94,5,"Morning, second hymn",479,,16,From Greenland's icy mountains,,,,certain,Epiphany 5,,TLH 495,From Greenland's Icy Mountains,,
+95,5,"Morning, third hymn",426,,16,God reveals his presence,,,,probable,Epiphany 5,,LSB 907,God Himself Is Present,,
+96,5,"Evening, first hymn",35,,16,"Lord of the Sabbath, thee we praise",,,,,Epiphany 5,,,,,
+97,5,"Evening, second hymn",218,,16,Praise the Lord through every nation,,,,certain,Epiphany 5,,TLHy 364,Praise the Lord Through Every Nation,,
+98,5,"Evening, third hymn",80,,16,Light of those whose dreary dwelling,,,,certain,Epiphany 5,,CBUELC 125,Light of Those Whose Dreary Dwelling,,one of two given for the place
+99,5,"Evening, third hymn",52,,16,Meet and right it is to sing,,,,,Epiphany 5,,,,,one of two given for the place
+100,6,"Morning, first hymn",312,,16,"Behold the Lamb of God, who bears",,,,,Epiphany 6,,,,,
+101,6,"Morning, second hymn",335,,16,"Come, let us to the Lord our God",,,,,Epiphany 6,,,,,one of two given for the place
+102,6,"Morning, second hymn",352,,16,Except the Lord conduct the plan,,,,,Epiphany 6,,,,,one of two given for the place
+103,6,"Morning, third hymn",121,,16,How bright appears the morning star,,,,probable,Epiphany 6,Wie schön leuchtet der Morgenstern,LSB 395,"O Morning Star, How Fair and Bright",,
+104,6,"Evening, first hymn",209,,16,Oft as I look upon the road,,,,,Epiphany 6,,,,,
+105,6,"Evening, second hymn",395,,16,"Jerusalem, my happy home",,,,certain,Epiphany 6,,LSB 673,"Jerusalem, My Happy Home",,one of two given for the place
+106,6,"Evening, second hymn",300,,16,"Jesu! behold, the wise from far",,,,,Epiphany 6,,,,,one of two given for the place
+107,6,"Evening, third hymn",26,,16,Abide with me: fast falls the eventide,,,,certain,Epiphany 6,,LSB 878,Abide with Me,,
+108,Septuagesima,"Morning, first hymn",254,,16,Ye boundless realms of joy,,,,,Septuagesima,,,,,
+109,Septuagesima,"Morning, second hymn",279,,16,"Teach me, my God and King",,,,certain,Septuagesima,,SBH 451a,"Teach Me, My God and King",,one of two given for the place
+110,Septuagesima,"Morning, second hymn",339,,16,"Jesus, my chief pleasure",,"Jesu, meine Freude",German,certain,Septuagesima,"Jesu, meine Freude",LSB 743,"Jesus, Priceless Treasure",,one of two given for the place
+111,Septuagesima,"Morning, third hymn",200,,16,Steep and thorny is the way,,Steil und dornicht ist der Pfad,German,certain,Septuagesima,,,,,
+112,Septuagesima,"Evening, first hymn",273,,16,Praise ye the Lord; 'tis good to raise,,,,certain,Septuagesima,,CBUELC 4,"Praise Ye the Lord, 'Tis Good to Raise",,
+113,Septuagesima,"Evening, second hymn",284,,16,"Leader of faithful souls, and Guide",,,,,Septuagesima,,,,,one of two given for the place
+114,Septuagesima,"Evening, second hymn",255,,16,The spacious firmament on high,,,,certain,Septuagesima,,SBH 442,The Spacious Firmament on High,,one of two given for the place
+115,Septuagesima,"Evening, third hymn",245,,16,Father of me and all mankind,,,,,Septuagesima,,,,,
+116,Sexagesima,"Morning, first hymn",40,,16,Long have we heard the joyful sound,,,,,Sexagesima,,,,,
+117,Sexagesima,"Morning, second hymn",148,,16,"Come, Holy Spirit, come",,,,certain,Sexagesima,,TLH 225,"Come, Holy Spirit, Come",,
+118,Sexagesima,"Morning, third hymn",84,,16,Thou Judge of quick and dead,,,,certain,Sexagesima,,CBUELC 572,Thou Judge of Quick and Dead,,one of two given for the place
+119,Sexagesima,"Morning, third hymn",130,,16,"Ye nations rejoice, for Salvation is nigh",,,,,Sexagesima,,,,,one of two given for the place
+120,Sexagesima,"Evening, first hymn",10,,16,As every day thy mercy spares,,,,certain,Sexagesima,,CHL 663,As Ev'ry Day Thy Mercy Spares,,one of two given for the place
+121,Sexagesima,"Evening, first hymn",36,,16,"On thee, O God of purity",,,,,Sexagesima,,,,,one of two given for the place
+122,Sexagesima,"Evening, second hymn",444,,16,"Father, Son, and Holy Ghost",,,,,Sexagesima,,,,"Father, Son, and Holy Ghost, One in Three, and Three in One",
+123,Sexagesima,"Evening, third hymn",13,,16,"All praise to thee, my God, this night",,,,certain,Sexagesima,,LSB 883,"All Praise to Thee, My God, This Night",,
+124,Quinquagesima,"Morning, first hymn",173,,16,"Wherewith, O God, shall I draw near",,,,,Quinquagesima (Estomihi),,,,,one of two given for the place
+125,Quinquagesima,"Morning, first hymn",353,,16,"O happy they, God's chosen race",,,,,Quinquagesima (Estomihi),,,,,one of two given for the place
+126,Quinquagesima,"Morning, second hymn",246,,16,"O Sun of Righteousness, arise",,,,,Quinquagesima (Estomihi),,,,,
+127,Quinquagesima,"Morning, third hymn",139,,16,"Gracious Spirit, Holy Ghost",,,,certain,Quinquagesima (Estomihi),,SBH 119,"Gracious Spirit, Holy Ghost",,
+128,Quinquagesima,"Evening, first hymn",86,,16,Thou God of glorious majesty,,,,,Quinquagesima (Estomihi),,,,,one of two given for the place
+129,Quinquagesima,"Evening, first hymn",138,,16,"Brethren, called by one vocation",,,,certain,Quinquagesima (Estomihi),,TLHy 407,Brethren Called by One Vocation,,one of two given for the place
+130,Quinquagesima,"Evening, second hymn",194,,16,Partners of a glorious hope,,,,,Quinquagesima (Estomihi),,,,,
+131,Quinquagesima,"Evening, third hymn",15,,16,"Forth in thy name, O Lord, I go",,,,certain,Quinquagesima (Estomihi),,LSB 854,"Forth in Thy Name, O Lord, I Go",,
+132,Ash Wednesday,"Morning, first hymn",140,,16,Once more the solemn season calls,,Solemne nos jejunii,Latin,certain,Ash Wednesday,,,,,
+133,Ash Wednesday,"Morning, second hymn",162,,16,"My Saviour, thou thy love to me",,,,,Ash Wednesday,,,,,
+134,Ash Wednesday,"Morning, third hymn",157,,16,"O God of my salvation, hear",,,,,Ash Wednesday,,,,"God of my salvation, hear",
+135,Ash Wednesday,"Evening, first hymn",145,,16,"Have mercy, Lord, on me",,,,,Ash Wednesday,,,,,
+136,Ash Wednesday,"Evening, second hymn",163,,16,"Father of lights, from whom proceeds",,,,,Ash Wednesday,,,,,
+137,Ash Wednesday,"Evening, third hymn",374,,16,When our heads are bowed with woe,,,,certain,Ash Wednesday,,ELH 274,When Our Heads Are Bowed with Woe,,
+138,Sundays in Lent: 1,"Morning, first hymn",145,,16,"Have mercy, Lord, on me",,,,,Lent 1 (Invocavit),,,,,one of two given for the place
+139,Sundays in Lent: 1,"Morning, first hymn",357,,16,"Speak to us, Lord, thyself reveal",,,,,Lent 1 (Invocavit),,,,,one of two given for the place
+140,Sundays in Lent: 1,"Morning, second hymn",157,,16,"O God of my salvation, hear",,,,,Lent 1 (Invocavit),,,,"God of my salvation, hear",
+141,Sundays in Lent: 1,"Morning, third hymn",149,,16,"O Lord, when condemnation",,,,certain,Lent 1 (Invocavit),,TLH 152,When O'er My Sins I Sorrow,,
+142,Sundays in Lent: 1,"Evening, first hymn",142,,16,"O Thou, from whom all goodness flows",,,,certain,Lent 1 (Invocavit),,TLH 515,O Thou from Whom All Goodness Flows,,
+143,Sundays in Lent: 1,"Evening, second hymn",164,,16,When gathering clouds around I view,,,,certain,Lent 1 (Invocavit),,CBUELC 212,When Gathering Clouds Around I View,,
+144,Sundays in Lent: 1,"Evening, third hymn",348,,16,O Thou who camest from above,,,,,Lent 1 (Invocavit),,,,,one of two given for the place
+145,Sundays in Lent: 1,"Evening, third hymn",19,,16,"God, that madest earth and heaven, Darkness and light",,,,certain,Lent 1 (Invocavit),,LSB 877,"God, Who Made the Earth and Heaven",,one of two given for the place
+146,2,"Morning, first hymn",373,,16,"Holy Lamb, who thee receive",,Du heiliges Kind,German,certain,Lent 2 (Reminiscere),,,,,
+147,2,"Morning, second hymn",174,,16,Jesu! seek thy wandering sheep,,,,,Lent 2 (Reminiscere),,,,,one of two given for the place
+148,2,"Morning, second hymn",342,,16,"Just as I am, without one plea",,,,certain,Lent 2 (Reminiscere),,LSB 570,"Just as I Am, Without One Plea",,one of two given for the place
+149,2,"Morning, third hymn",150,,16,From depths of woe I raise to thee,,Aus tiefer Not schrei ich zu dir,German,certain,Lent 2 (Reminiscere),Aus tiefer Not schrei ich zu dir,LSB 607,From Depths of Woe I Cry to Thee,,
+150,2,"Evening, first hymn",48,,16,"Lord, when we bend before thy throne",,,,certain,Lent 2 (Reminiscere),,TLH 22,"Lord, When We Bend Before Thy Throne",,
+151,2,"Evening, second hymn",166,,16,"Thou hidden love of God, whose height",,,,certain,Lent 2 (Reminiscere),,SBH 391a,Thou Hidden Love of God,,one of two given for the place
+152,2,"Evening, second hymn",453,,16,"Thou Lamb of God, thou Prince of Peace",,Stilles Lamm und Friedefürst,German,certain,Lent 2 (Reminiscere),,,,,one of two given for the place
+153,2,"Evening, third hymn",302,,16,Lord of mercy and of might,,,,certain,Lent 2 (Reminiscere),,TBW07 327,Lord of Mercy and of Might,,
+154,3,"Morning, first hymn",251,,16,O that the Lord would guide my ways,,,,certain,Lent 3 (Oculi),,LSB 707,"Oh, That the Lord Would Guide My Ways",,one of two given for the place
+155,3,"Morning, first hymn",252,,16,"Come, Holy Ghost, our hearts inspire",,,,,Lent 3 (Oculi),,,,,one of two given for the place
+156,3,"Morning, second hymn",152,,16,How long the time since Christ began,,,,,Lent 3 (Oculi),,,,,
+157,3,"Morning, third hymn",214,,16,Where high the heavenly temple stands,,,,certain,Lent 3 (Oculi),,CHL 171,Where High the Heavenly Temple Stands,,
+158,3,"Evening, first hymn",162,,16,"My Saviour, thou thy love to me",,,,,Lent 3 (Oculi),,,,,
+159,3,"Evening, second hymn",323,,16,Jesu! lover of my soul,,,,certain,Lent 3 (Oculi),,TLH 345,"Jesus, Lover of My Soul",,
+160,3,"Evening, third hymn",345,,16,Beset with snares on every hand,,,,certain,Lent 3 (Oculi),,CBUELC 450,Beset with Snares on Every Hand,,
+161,4,"Morning, first hymn",154,,16,"There is a fountain, filled with blood",,,,certain,Lent 4 (Laetare),,TLH 157,There Is a Fountain Filled with Blood,,
+162,4,"Morning, second hymn",210,,16,O Jesu! Lord of heavenly grace,,Splendor paternae gloriae,Latin,certain,Lent 4 (Laetare),,ELH 487,"O Jesus, Lord of Heavenly Grace",,one of two given for the place
+163,4,"Morning, second hymn",351,,16,"My spirit, Lord, awake",,,,,Lent 4 (Laetare),,,,,one of two given for the place
+164,4,"Morning, third hymn",393,,16,The Church has waited long,,,,,Lent 4 (Laetare),,,,,
+165,4,"Evening, first hymn",425,,16,From every earthly pleasure,,,,,Lent 4 (Laetare),,,,,
+166,4,"Evening, second hymn",179,,16,Bound upon the accursed tree,,,,,Lent 4 (Laetare),,,,Bound upon th' accursed tree,
+167,4,"Evening, third hymn",24,,16,"O Lord, of life the Guard and Giver",,,,,Lent 4 (Laetare),,,,,one of two given for the place
+168,4,"Evening, third hymn",84,,16,Thou Judge of quick and dead,,,,certain,Lent 4 (Laetare),,CBUELC 572,Thou Judge of Quick and Dead,,one of two given for the place
+169,4,"Evening, fourth hymn",17,,16,"Saviour, breathe an evening blessing",,,,certain,Lent 4 (Laetare),,TLH 565,"Savior, Breathe an Evening Blessing",,
+170,5,"Morning, first hymn",144,,16,"O help us, Lord! each hour of need",,,,certain,Lent 5 (Judica),,CBUELC 419,"O Help Us, Lord! Each Hour of Need",,
+171,5,"Morning, second hymn",410,,16,The God of Abraham praise,,,,certain,Lent 5 (Judica),,LSB 798,The God of Abraham Praise,,one of two given for the place
+172,5,"Morning, second hymn",189,,16,Thou art the Way; to thee alone,,,,certain,Lent 5 (Judica),,LSB 526,You Are the Way; Through You Alone,,one of two given for the place
+173,5,"Morning, third hymn",326,,16,O Fountain eternal of life and of light,,,,,Lent 5 (Judica),,,,,
+174,5,"Evening, first hymn",409,,16,From Egypt lately come,,,,,Lent 5 (Judica),,,,From Egypt's bondage come,one of two given for the place
+175,5,"Evening, first hymn",304,,16,"O Christ! our hope, our heart's desire",,,,certain,Lent 5 (Judica),Iesu nostra redemptio,LSB 553,"O Christ, Our Hope, Our Heart's Desire",,one of two given for the place
+176,5,"Evening, second hymn","407, part 1",,16,Brief life is here our portion,,,,certain,Lent 5 (Judica),,TLH 448,Brief Life Is Here Our Portion,,
+177,5,"Evening, third hymn",374,,16,When our heads are bowed with woe,,,,certain,Lent 5 (Judica),,ELH 274,When Our Heads Are Bowed with Woe,,
+178,6,"Morning, first hymn",163,,16,"Father of lights, from whom proceeds",,,,,Palm Sunday,,,,,
+179,6,"Morning, second hymn",136,,16,Now morning lifts her dewy veil,,,,,Palm Sunday,,,,,
+180,6,"Morning, third hymn",169,,16,Ride on! ride on in majesty,,,,certain,Palm Sunday,,LSB 441,"Ride on, Ride on in Majesty",,
+181,6,"Evening, first hymn",176,,16,Go to dark Gethsemane,,,,certain,Palm Sunday,,LSB 436,Go to Dark Gethsemane,,
+182,6,"Evening, second hymn",171,,16,When I survey the wondrous cross,,,,certain,Palm Sunday,,LSB 425,When I Survey the Wondrous Cross,,
+183,6,"Evening, third hymn",23,,16,"Father, by thy love and power",,,,,Palm Sunday,,,,,
+184,Good Friday,"Morning, first hymn",155,,16,With joy we meditate the grace,,,,,Good Friday,,,,,
+185,Good Friday,"Morning, second hymn",181,,16,Hark! the voice of love and mercy,,,,certain,Good Friday,,CHL 141,Hark! the Voice of Love and Mercy,,
+186,Good Friday,"Morning, third hymn",182,,16,Ah Head! so pierced and wounded,,O Haupt voll Blut und Wunden,German,certain,Good Friday,,LSB 449,"O Sacred Head, Now Wounded",,
+187,Good Friday,"Evening, first hymn",450,,16,According to thy gracious word,,,,certain,Good Friday,,SBH 266,According to Thy Gracious Word,,
+188,Good Friday,"Evening, second hymn",178,,16,Saviour! when in dust to thee,,,,certain,Good Friday,,LSB 419,"Savior, When in Dust to Thee",,one of two given for the place
+189,Good Friday,"Evening, second hymn",60,,16,Hosanna! raise the pealing hymn,,,,certain,Good Friday,,TBW07 493,Hosanna! Raise the Pealing Hymn,,one of two given for the place
+190,Good Friday,"Evening, third hymn",177,,16,"Rock of ages, cleft for me",,,,certain,Good Friday,,LSB 761,"Rock of Ages, Cleft for Me",,
+191,Easter Day,"Morning, first hymn",190,,16,The Sun of righteousness appears,,,,,Easter,,,,,
+192,Easter Day,"Morning, second hymn",186,,16,Jesus Christ is risen to-day,,Surrexit Christus hodie,Latin,certain,Easter,,LSB 457,Jesus Christ Is Risen Today,,
+193,Easter Day,"Morning, third hymn",197,,16,Christ lay awhile in Death's strong bands,,Christ lag in Todesbanden,German,certain,Easter,Christ lag in Todesbanden,LSB 458,Christ Jesus Lay in Death's Strong Bands,,one of two given for the place
+194,Easter Day,"Morning, third hymn",196,,16,"Jesus comes, his conflict over",,,,,Easter,,,,,one of two given for the place
+195,Easter Day,"Evening, first hymn",191,,16,"Christ, the Lord, is risen to-day",,,,certain,Easter,,LSB 469,Christ the Lord Is Risen Today,,
+196,Easter Day,"Evening, second hymn",218,,16,Praise the Lord through every nation,,,,certain,Easter,,TLHy 364,Praise the Lord Through Every Nation,,
+197,Easter Day,"Evening, third hymn","197, part 2",,16,It was a strange and dreadful strife,,Christ lag in Todesbanden,German,certain,Easter,Christ lag in Todesbanden,LSB 458,Christ Jesus Lay in Death's Strong Bands,,
+198,Easter Day,"Evening, fourth hymn",199,,16,"Christ, the Rock on which I build",,"Jesus, meine Zuversicht",German,certain,Easter,,LSB 741,"Jesus Christ, My Sure Defense",,
+199,Sundays after Easter: 1,"Morning, first hymn",369,,16,"Come, ye that love the Lord",,,,certain,Easter 1 (Quasimodogeniti),,LSB 669,"Come, We That Love the Lord",,
+200,Sundays after Easter: 1,"Morning, second hymn",199,,16,"Christ, the Rock on which I build",,"Jesus, meine Zuversicht",German,certain,Easter 1 (Quasimodogeniti),,LSB 741,"Jesus Christ, My Sure Defense",,
+201,Sundays after Easter: 1,"Morning, third hymn",193,,16,Christ is risen! the Lord is come,,,,,Easter 1 (Quasimodogeniti),,,,,
+202,Sundays after Easter: 1,"Evening, first hymn",215,,16,Ye faithful souls who Jesus know,,,,certain,Easter 1 (Quasimodogeniti),,CHL 557,"Ye Faithful Souls, Who Jesus Know",,
+203,Sundays after Easter: 1,"Evening, second hymn",131,,16,"When at thy footstool, Lord, I bend",,,,,Easter 1 (Quasimodogeniti),,,,,one of two given for the place
+204,Sundays after Easter: 1,"Evening, second hymn",31,,16,From all that dwell below the skies,,,,certain,Easter 1 (Quasimodogeniti),,LSB 816,From All That Dwell Below the Skies,,one of two given for the place
+205,Sundays after Easter: 1,"Evening, third hymn",296,,16,Not all the blood of beasts,,,,certain,Easter 1 (Quasimodogeniti),,LSB 431,Not All the Blood of Beasts,,
+206,2,"Morning, first hymn",333,,16,When I can read my title clear,,,,certain,Easter 2 (Misericordias Domini),,ELHB 368,When I Can Read My Title Clear,,
+207,2,"Morning, second hymn",338,,16,The Lord my pasture shall prepare,,,,certain,Easter 2 (Misericordias Domini),,TLH 368,The Lord My Pasture Shall Prepare,,one of two given for the place
+208,2,"Morning, second hymn",185,,16,"Of my life the Life, O Jesus",,,,certain,Easter 2 (Misericordias Domini),,LSB 420,"Christ, the Life of All the Living",,one of two given for the place
+209,2,"Morning, third hymn",175,,16,"Earth to earth, and dust to dust",,,,,Easter 2 (Misericordias Domini),,,,,
+210,2,"Evening, first hymn",82,,16,Songs of praise the angels sang,,,,certain,Easter 2 (Misericordias Domini),,TLH 35,Songs of Praise the Angels Sang,,
+211,2,"Evening, second hymn",316,,16,"Jesus, thou joy of loving hearts",,,,certain,Easter 2 (Misericordias Domini),,ELH 318,"Jesus, Thou Joy of Loving Hearts",,
+212,2,"Evening, third hymn",297,,16,To praise our Shepherd's care,,,,,Easter 2 (Misericordias Domini),,,,,
+213,3,"Morning, first hymn",52,,16,Meet and right it is to sing,,,,,Easter 3 (Jubilate),,,,,
+214,3,"Morning, second hymn",160,,16,Watched by the world with jealous eye,,,,,Easter 3 (Jubilate),,,,,
+215,3,"Morning, third hymn",216,,16,"Hail, thou once despised Jesus",,,,certain,Easter 3 (Jubilate),,LSB 531,"Hail, Thou Once Despised Jesus",,
+216,3,"Evening, first hymn",391,,16,"O Christ, the leader of that war-worn host",,"Christe, du Beistand deiner Kreuzgemeine",German,certain,Easter 3 (Jubilate),,LSB 659,Lord of Our Life,,
+217,3,"Evening, second hymn",218,,16,Praise the Lord through every nation,,,,certain,Easter 3 (Jubilate),,TLHy 364,Praise the Lord Through Every Nation,,
+218,3,"Evening, third hymn",187,,16,"Sons of God, triumphant rise",,,,,Easter 3 (Jubilate),,,,,
+219,4,"Morning, first hymn",265,,16,Thou boundless source of every good,,,,,Easter 4 (Cantate),,,,,
+220,4,"Morning, second hymn",285,,16,"Captain of Israel's host, and Guide",,,,,Easter 4 (Cantate),,,,,
+221,4,"Morning, third hymn",221,,16,"Our blest Redeemer, ere he breathed",,,,certain,Easter 4 (Cantate),,TBW07 232,"Our Blest Redeemer, Ere He Breathed",,
+222,4,"Evening, first hymn",509,,16,"Lord, in thy name thy servants plead",,,,certain,Easter 4 (Cantate),,SBH 362a,"Lord, in Thy Name Thy Servants Plead",,
+223,4,"Evening, second hymn",426,,16,God reveals his presence,,,,probable,Easter 4 (Cantate),,LSB 907,God Himself Is Present,,
+224,4,"Evening, third hymn",202,,16,The Supper of the Lamb to share,,Ad coenam Agni providi,Latin,certain,Easter 4 (Cantate),Ad coenam agni providi,LSB 633,At the Lamb's High Feast We Sing,,one of two given for the place
+225,4,"Evening, third hymn",57,,16,Of thy love some gracious token,,,,,Easter 4 (Cantate),,,,,one of two given for the place
+226,5,"Morning, first hymn",49,,16,Lo! God is here! let us adore,,,,certain,Easter 5 (Rogate),,LSB 907,God Himself Is Present,,
+227,5,"Morning, second hymn",357,,16,"Speak to us, Lord, thyself reveal",,,,,Easter 5 (Rogate),,,,,
+228,5,"Morning, third hymn",207,,16,"Master, Lord, to thee we cry",,,,,Easter 5 (Rogate),,,,,
+229,5,"Evening, first hymn",427,,16,"O Jesu, source of calm repose",,,,certain,Easter 5 (Rogate),,TLHy 30,"O Jesus, Source of Calm Repose",,
+230,5,"Evening, second hymn",192,,16,"Come, and let us sweetly join",,,,,Easter 5 (Rogate),,,,,one of two given for the place
+231,5,"Evening, second hymn",363,,16,"Come, Father, Son, and Holy Ghost",,,,,Easter 5 (Rogate),,,,"Come, Father, Son, and Holy Ghost, One God in Persons Three",one of two given for the place
+232,5,"Evening, third hymn",258,,16,"Guide us, O thou great Jehovah",,,,probable,Easter 5 (Rogate),,LSB 918,"Guide Me, O Thou Great Redeemer",,
+233,Ascension Day,"Morning, first hymn",293,,16,"Ye servants of God, Your Master proclaim",,,,certain,Ascension,,LBW 252,"You Servants of God, Your Master Proclaim",,
+234,Ascension Day,"Morning, second hymn",204,,16,Our Lord is risen from the dead,,,,certain,Ascension,,SBH 101,Our Lord Is Risen from the Dead,,one of two given for the place
+235,Ascension Day,"Morning, second hymn",211,,16,Redeemer! now thy work is done,,Opus peregisti tuum,Latin,certain,Ascension,,,,,one of two given for the place
+236,Ascension Day,"Morning, third hymn",206,,16,Hail the day that sees Him rise,,,,certain,Ascension,,TLH 213,Hail the Day That Sees Him Rise,,
+237,Ascension Day,"Evening, first hymn",329,,16,Rejoice! the Lord is King,,,,certain,Ascension,,ELH 376,"Rejoice, the Lord Is King",,one of two given for the place
+238,Ascension Day,"Evening, first hymn",210,,16,O Jesu! Lord of heavenly grace,,Splendor paternae gloriae,Latin,certain,Ascension,,ELH 487,"O Jesus, Lord of Heavenly Grace",,one of two given for the place
+239,Ascension Day,"Evening, second hymn",213,,16,O Christ! who hast prepared a place,,Nobis Olympo redditus,Latin,certain,Ascension,,,,,
+240,Ascension Day,"Evening, third hymn",303,,16,"Saviour, Source of every blessing",,,,certain,Ascension,,LSB 686,"Come, Thou Fount of Every Blessing",,
+241,Sunday after Ascension,"Morning, first hymn",208,,16,The Lord ascendeth up on high,,,,certain,Sunday after Ascension (Exaudi),,TLHy 362,The Lord Ascendeth Up on High,,
+242,Sunday after Ascension,"Morning, second hymn",308,,16,"Come, let us join our cheerful songs",,,,certain,Sunday after Ascension (Exaudi),,LSB 812,"Come, Let Us Join Our Cheerful Songs",,one of two given for the place
+243,Sunday after Ascension,"Morning, second hymn",311,,16,We saw thee not when thou didst come,,,,certain,Sunday after Ascension (Exaudi),,TCH 162,We Saw Thee Not When Thou Didst Come,,one of two given for the place
+244,Sunday after Ascension,"Morning, third hymn",218,,16,Praise the Lord through every nation,,,,certain,Sunday after Ascension (Exaudi),,TLHy 364,Praise the Lord Through Every Nation,,
+245,Sunday after Ascension,"Evening, first hymn",329,,16,Rejoice! the Lord is King,,,,certain,Sunday after Ascension (Exaudi),,ELH 376,"Rejoice, the Lord Is King",,one of two given for the place
+246,Sunday after Ascension,"Evening, first hymn",195,,16,Who is this that comes from Edom,,,,certain,Sunday after Ascension (Exaudi),,TLH 209,Who Is This That Comes from Edom,,one of two given for the place
+247,Sunday after Ascension,"Evening, second hymn",204,,16,Our Lord is risen from the dead,,,,certain,Sunday after Ascension (Exaudi),,SBH 101,Our Lord Is Risen from the Dead,,
+248,Sunday after Ascension,"Evening, third hymn",186,,16,Jesus Christ is risen to-day,,Surrexit Christus hodie,Latin,certain,Sunday after Ascension (Exaudi),,LSB 457,Jesus Christ Is Risen Today,,
+249,Whit-Sunday,"Morning, first hymn",234,,16,"Holy Spirit, gently come",,,,,Pentecost,,,,,one of two given for the place
+250,Whit-Sunday,"Morning, first hymn",220,,16,"Lord God, the Holy Ghost",,,,certain,Pentecost,,LBW 162,"Lord God, the Holy Ghost",,one of two given for the place
+251,Whit-Sunday,"Morning, second hymn",435,,16,"Come, Holy Ghost, Lord God, fulfil",,"Komm, Heiliger Geist, Herre Gott",German,certain,Pentecost,"Komm, Heiliger Geist, Herre Gott",LSB 497,"Come, Holy Ghost, God and Lord",,one of two given for the place
+252,Whit-Sunday,"Morning, second hymn",226,,16,"Spirit of mercy, truth, and love",,,,certain,Pentecost,,SBH 118,"Spirit of Mercy, Truth and Love",,one of two given for the place
+253,Whit-Sunday,"Morning, third hymn",219,,16,Let songs of praises fill the sky,,,,certain,Pentecost,,TLH 232,Let Songs of Praises Fill the Sky,,
+254,Whit-Sunday,"Evening, first hymn",223,,16,Spirit of truth! on this thy day,,,,certain,Pentecost,,CHL 566,"Spirit of Truth, on This Thy Day",,
+255,Whit-Sunday,"Evening, second hymn",222,,16,"Holy Spirit, come, we pray",,"Veni, Sancte Spiritus",Latin,certain,Pentecost,Veni sancte Spiritus,,,,one of two given for the place
+256,Whit-Sunday,"Evening, second hymn",433,,16,"Come, Holy Ghost, our souls inspire",,"Veni, Creator Spiritus",Latin,certain,Pentecost,Veni creator Spiritus,LSB 498,"Come, Holy Ghost, Creator Blest",,one of two given for the place
+257,Whit-Sunday,"Evening, third hymn",221,,16,"Our blest Redeemer, ere he breathed",,,,certain,Pentecost,,TBW07 232,"Our Blest Redeemer, Ere He Breathed",,
+258,Trinity Sunday,"Morning, first hymn",236,,16,"Father of heaven, whose love profound",,,,certain,Trinity Sunday,,TLH 242,"Father of Heaven, Whose Love Profound",,one of two given for the place
+259,Trinity Sunday,"Morning, first hymn",240,,16,"Father, throned on high",,,,,Trinity Sunday,,,,,one of two given for the place
+260,Trinity Sunday,"Morning, second hymn",244,,16,"Hail! holy, holy, holy Lord",,,,certain,Trinity Sunday,,CBUELC 259,"Hail! Holy, Holy, Holy Lord, Whom One in Three We Know",,
+261,Trinity Sunday,"Morning, third hymn",235,,16,"Holy, holy, holy! Lord God Almighty",,,,certain,Trinity Sunday,,LSB 507,"Holy, Holy, Holy, Lord God Almighty",,
+262,Trinity Sunday,"Evening, first hymn",238,,16,Glory be to God on high,,,,,Trinity Sunday,,,,"Glory be to God on high, Praise Him, all below the sky",
+263,Trinity Sunday,"Evening, second hymn",511,,16,Glory to God on high,,,,,Trinity Sunday,,,,"Glory to God on high, Father of earth and sky",one of two given for the place
+264,Trinity Sunday,"Evening, second hymn",247,,16,Most high and holy Trinity,,Hochheilige Dreifaltigkeit,German,certain,Trinity Sunday,,,,,one of two given for the place
+265,Trinity Sunday,"Evening, third hymn",237,,16,"God eternal, Lord of all",,Te Deum laudamus,Latin,probable,Trinity Sunday,Te Deum laudamus,LW 8,"We Praise Thee, O God",,
+266,Sundays after Trinity: 1,"Morning, first hymn",331,,16,"Father, to thee my soul I lift",,,,certain,Trinity 1,,CBUELC 415,"Father, to Thee My Soul I Lift",,
+267,Sundays after Trinity: 1,"Morning, second hymn",85,,16,A charge to keep I have,,,,certain,Trinity 1,,CBUELC 457,A Charge to Keep I Have,,
+268,Sundays after Trinity: 1,"Morning, third hymn",225,,16,"Come, Father, Son, and Holy Ghost",,,,,Trinity 1,,,,"Come, Father, Son, and Holy Ghost, One God in Persons Three",one of two given for the place
+269,Sundays after Trinity: 1,"Morning, third hymn",256,,16,"Father of all, whose powerful voice",,,,,Trinity 1,,,,,one of two given for the place
+270,Sundays after Trinity: 1,"Evening, first hymn",301,,16,Happy the man whose hopes rely,,,,,Trinity 1,,,,,
+271,Sundays after Trinity: 1,"Evening, second hymn",266,,16,God moves in a mysterious way,,,,certain,Trinity 1,,LSB 765,God Moves in a Mysterious Way,,one of two given for the place
+272,Sundays after Trinity: 1,"Evening, second hymn",55,,16,"Praise, my soul, the King of heaven",,,,certain,Trinity 1,,LSB 793,"Praise, My Soul, the King of Heaven",,one of two given for the place
+273,Sundays after Trinity: 1,"Evening, third hymn",22,,16,The day is gone,,,,,Trinity 1,,,,,
+274,2,"Morning, first hymn",257,,16,"Lead us! Heavenly Father, lead us",,,,certain,Trinity 2,,TLHy 215,"Lead Us Heavenly Father, Lead Us",,
+275,2,"Morning, second hymn",381,,16,Oh! for a heart to praise my God,,,,certain,Trinity 2,,SBH 389,O for a Heart to Praise My God,,one of two given for the place
+276,2,"Morning, second hymn",138,,16,"Brethren, called by one vocation",,,,certain,Trinity 2,,TLHy 407,Brethren Called by One Vocation,,one of two given for the place
+277,2,"Morning, third hymn",276,,16,"My God and Father, while I stray",,,,certain,Trinity 2,,TLH 418,"My God, My Father, While I Stray",,
+278,2,"Evening, first hymn",1,,16,"Come, thou bright and morning Star",,,,certain,Trinity 2,,LSB 872,"Come, Thou Bright and Morning Star",,
+279,2,"Evening, second hymn",106,,16,"Thee, Jesus, full of truth and grace",,,,,Trinity 2,,,,,one of two given for the place
+280,2,"Evening, second hymn",366,,16,"Jesus, my strength, my hope",,,,certain,Trinity 2,,TLHy 487,"Jesus, My Strength, My Hope",,one of two given for the place
+281,2,"Evening, third hymn",290,,16,O worship the King,,,,certain,Trinity 2,,LSB 804,O Worship the King,,
+282,3,"Morning, first hymn",280,,16,Commit thou all thy griefs,,Befiehl du deine Wege,German,certain,Trinity 3,,LSB 754,Entrust Your Days and Burdens,,
+283,3,"Morning, second hymn",30,,16,"Sweet is the work, my God, my King",,,,certain,Trinity 3,,ELH 469,"Sweet Is the Work, My God, My King",,one of two given for the place
+284,3,"Morning, second hymn",335,,16,"Come, let us to the Lord our God",,,,,Trinity 3,,,,,one of two given for the place
+285,3,"Morning, third hymn",375,,16,"Jesus, cast a look on me",,,,,Trinity 3,,,,,
+286,3,"Evening, first hymn",32,,16,"Lord of the sabbath, hear us pray",,,,probable,Trinity 3,,CHL 373,Lord of the Sabbath! Hear Our Vows,,
+287,3,"Evening, second hymn",243,,16,"Thou, whose almighty word",,,,certain,Trinity 3,,LSB 979,Thou Whose Almighty Word,,
+288,3,"Evening, third hymn",26,,16,Abide with me: fast falls the eventide,,,,certain,Trinity 3,,LSB 878,Abide with Me,,
+289,4,"Morning, first hymn",4,,16,The star of morn now wakes from sleep,,Jam lucis orto sidere,Latin,certain,Trinity 4,,LSB 870,Now That the Daylight Fills the Sky,,one of two given for the place
+290,4,"Morning, first hymn",99,,16,The Son of God goes forth to war,,,,certain,Trinity 4,,LSB 661,The Son of God Goes Forth to War,,one of two given for the place
+291,4,"Morning, second hymn",343,,16,"Jesu! my Saviour, Brother, Friend",,,,certain,Trinity 4,,CHPPPW 121,"Jesus, My Savior, Brother, Friend",,
+292,4,"Morning, third hymn","407, part 2",,16,"For thee, O better country",,,,probable,Trinity 4,,TLH 614,"For Thee, O Dear, Dear Country",,
+293,4,"Evening, first hymn",392,,16,Head of the Church triumphant,,,,,Trinity 4,,,,,one of two given for the place
+294,4,"Evening, first hymn",58,,16,Hosanna to the living Lord,,,,certain,Trinity 4,,TLH 70,Hosanna to the Living Lord,,one of two given for the place
+295,4,"Evening, second hymn",402,,16,The roseate hues of early dawn,,,,certain,Trinity 4,,CBUELC 456,The Roseate Hues of Early Dawn,,
+296,4,"Evening, third hymn",8,,16,Through the day thy love hath spared us,,,,certain,Trinity 4,,TLH 553,Through the Day Thy Love Hath Spared Us,,
+297,5,"Morning, first hymn",205,,16,The Lord is king! lift up your voice,,,,probable,Trinity 5,,ALH 144,The Lord Is King! Lift Up Thy Voice,,one of two given for the place
+298,5,"Morning, first hymn",291,,16,O heavenly King! Look down from above,,,,,Trinity 5,,,,,one of two given for the place
+299,5,"Morning, second hymn",128,,16,"Come, great Conqueror of the nations",,,,,Trinity 5,,,,,
+300,5,"Morning, third hymn",481,,16,"Send out thy light and truth, O God",,,,,Trinity 5,,,,,
+301,5,"Evening, first hymn",291,,16,O heavenly King! Look down from above,,,,,Trinity 5,,,,,
+302,5,"Evening, second hymn",457,,16,"Arm of the Lord, awake! awake! Thine own immortal strength put on",,,,,Trinity 5,,,,,
+303,5,"Evening, third hymn",361,,16,"Nearer, my God, to Thee",,,,certain,Trinity 5,,TLH 533,"Nearer, My God to Thee",,
+304,6,"Morning, first hymn",464,,16,Beneath our feet and o'er our head,,,,,Trinity 6,,,,,one of two given for the place
+305,6,"Morning, first hymn",412,,16,How bright these glorious spirits shine,,,,,Trinity 6,,,,,one of two given for the place
+306,6,"Morning, second hymn",194,,16,Partners of a glorious hope,,,,,Trinity 6,,,,,one of two given for the place
+307,6,"Morning, second hymn",362,,16,"O God, what offering shall I give",,,,,Trinity 6,,,,,one of two given for the place
+308,6,"Evening, first hymn",53,,16,Great is our redeeming Lord,,,,,Trinity 6,,,,,
+309,6,"Evening, second hymn",216,,16,"Hail, thou once despised Jesus",,,,certain,Trinity 6,,LSB 531,"Hail, Thou Once Despised Jesus",,
+310,6,"Evening, third hymn",19,,16,"God, that madest earth and heaven, Darkness and light",,,,certain,Trinity 6,,LSB 877,"God, Who Made the Earth and Heaven",,
+311,7,"Morning, first hymn",253,,16,"Father of all, in whom alone",,,,,Trinity 7,,,,,
+312,7,"Morning, second hymn",406,,16,If God himself be for me,,,,certain,Trinity 7,,LSB 724,If God Himself Be for Me,,one of two given for the place
+313,7,"Morning, second hymn",438,,16,Pour out thy Spirit from on high,,,,certain,Trinity 7,,TLH 490,Pour Out Thy Spirit from on High,,one of two given for the place
+314,7,"Morning, third hymn",161,,16,Weary of wandering from my God,,,,certain,Trinity 7,,CBUELC 360,Weary of Wandering from My God,,
+315,7,"Evening, first hymn",156,,16,"Approach, my soul, the mercy-seat",,,,certain,Trinity 7,,TLH 456,"Approach, My Soul, the Mercy-Seat",,
+316,7,"Evening, second hymn",86,,16,Thou God of glorious majesty,,,,,Trinity 7,,,,,one of two given for the place
+317,7,"Evening, second hymn",377,,16,"Sweet the moments, rich in blessing",,,,certain,Trinity 7,,TLH 155,"Sweet the Moments, Rich in Blessing",,one of two given for the place
+318,7,"Evening, third hymn",267,,16,"Lord, it belongs not to my care",,,,certain,Trinity 7,,LSB 757,"Lord, It Belongs Not to My Care",,
+319,8,"Morning, first hymn",271,,16,"Lord, what thy providence denies",,,,,Trinity 8,,,,,
+320,8,"Morning, second hymn",149,,16,"O Lord, when condemnation",,,,certain,Trinity 8,,TLH 152,When O'er My Sins I Sorrow,,
+321,8,"Morning, third hymn",222,,16,"Holy Spirit, come, we pray",,"Veni, Sancte Spiritus",Latin,certain,Trinity 8,Veni sancte Spiritus,,,,
+322,8,"Evening, first hymn",291,,16,O heavenly King! Look down from above,,,,,Trinity 8,,,,,
+323,8,"Evening, second hymn",259,,16,"When all thy mercies, O my God",,,,certain,Trinity 8,,TLH 31,"When All Thy Mercies, O My God",,
+324,8,"Evening, third hymn",270,,16,"Father, whate'er of earthly bliss",,,,certain,Trinity 8,,TLHy 473,Father Whate'er of Earthly Bliss,,
+325,9,"Morning, first hymn",44,,16,"Jesus, thou Soul of all our joys",,,,,Trinity 9,,,,,
+326,9,"Morning, second hymn",283,,16,In the hour of trial,,,,certain,Trinity 9,,TLH 516,In the Hour of Trial,,
+327,9,"Morning, third hymn",494,,16,O bring to Jehovah your tribute of praise,,,,,Trinity 9,,,,,
+328,9,"Evening, first hymn",394,,16,O where shall rest be found,,,,certain,Trinity 9,,CBUELC 96,O Where Shall Rest Be Found,,
+329,9,"Evening, second hymn",66,,16,Ere God had built the mountains,,,,,Trinity 9,,,,,one of two given for the place
+330,9,"Evening, second hymn",399,,16,What are these arrayed in white,,,,,Trinity 9,,,,,one of two given for the place
+331,9,"Evening, third hymn",9,,16,"O Saviour, bless us ere we go",,,,certain,Trinity 9,,SBH 199,"Sweet Savior, Bless Us Ere We Go",,
+332,10,"Morning, first hymn",306,,16,Oh! that I could my Lord receive,,,,,Trinity 10,,,,,
+333,10,"Morning, second hymn",482,,16,Oh! that the Lord's salvation,,,,certain,Trinity 10,,CBUELC 302,O That the Lord's Salvation,,one of three given for the place
+334,10,"Morning, second hymn",165,,16,Father of faithful Abraham! hear,,,,,Trinity 10,,,,,one of three given for the place
+335,10,"Morning, second hymn",340,,16,"Thee will I love, my strength, my tower",,Ich will Dich lieben,German,certain,Trinity 10,,LSB 694,"Thee Will I Love, My Strength, My Tower",,one of three given for the place
+336,10,"Evening, first hymn",294,,16,"Awake, and sing the song",,,,certain,Trinity 10,,ELH 17,Awake and Sing the Song,,
+337,10,"Evening, second hymn",168,,16,Jerusalem! Jerusalem! Enthroned once on high,,,,,Trinity 10,,,,,
+338,10,"Evening, third hymn",228,,16,"Come, gracious Spirit, heavenly Dove",,,,certain,Trinity 10,,LW 161,"Come, Gracious Spirit, Heavenly Dove",,
+339,11,"Morning, first hymn",384,,16,"Father, O hear me",,,,,Trinity 11,,,,,
+340,11,"Morning, second hymn",77,,16,Jesu! thy blood and righteousness,,,,certain,Trinity 11,,LSB 563,"Jesus, Thy Blood and Righteousness",,one of two given for the place
+341,11,"Morning, second hymn",325,,16,Wisdom's unexhausted treasure,,,,,Trinity 11,,,,,one of two given for the place
+342,11,"Morning, third hymn",79,,16,"Love divine, all love excelling",,,,certain,Trinity 11,,LSB 700,"Love Divine, All Loves Excelling",,
+343,11,"Evening, first hymn",21,,16,Omnipresent God; whose aid,,,,certain,Trinity 11,,TBW67 197,"Omnipresent God, Whose Aid",,
+344,11,"Evening, second hymn",426,,16,God reveals his presence,,,,probable,Trinity 11,,LSB 907,God Himself Is Present,,
+345,11,"Evening, third hymn",57,,16,Of thy love some gracious token,,,,,Trinity 11,,,,,
+346,12,"Morning, first hymn",2,,16,"Awake, my soul, and with the sun",,,,certain,Trinity 12,,LSB 868,"Awake, My Soul, and with the Sun",,one of two given for the place
+347,12,"Morning, first hymn",3,,16,"O Jesu, Lord of heavenly grace",,Splendor paternae gloriae,Latin,certain,Trinity 12,,ELH 487,"O Jesus, Lord of Heavenly Grace",,one of two given for the place
+348,12,"Morning, second hymn",182,,16,Ah Head! so pierced and wounded,,O Haupt voll Blut und Wunden,German,certain,Trinity 12,,LSB 449,"O Sacred Head, Now Wounded",,one of two given for the place
+349,12,"Morning, second hymn",133,,16,Jesu! thy far-extended fame,,,,,Trinity 12,,,,,one of two given for the place
+350,12,"Morning, third hymn",91,,16,The Lord of might from Sinai's brow,,,,certain,Trinity 12,,TLHy 313,The Lord of Might from Sinai's Brow,,
+351,12,"Evening, first hymn",1,,16,"Come, thou bright and morning Star",,,,certain,Trinity 12,,LSB 872,"Come, Thou Bright and Morning Star",,one of two given for the place
+352,12,"Evening, first hymn",6,,16,"O Christ, who art both Light and Day",,"Christe, qui lux es et dies",Latin,probable,Trinity 12,Christe qui lux es et dies,LSB 882,"O Christ, Who Art the Light and Day",,one of two given for the place
+353,12,"Evening, second hymn","407, part 3",,16,Jerusalem the golden,,,,certain,Trinity 12,,LSB 672,Jerusalem the Golden,,
+354,12,"Evening, third hymn",16,,16,Blest angels! while we silent lie,,,,,Trinity 12,,,,,
+355,13,"Morning, first hymn",290,,16,O worship the King,,,,certain,Trinity 13,,LSB 804,O Worship the King,,
+356,13,"Morning, second hymn",130,,16,"Ye nations rejoice, for Salvation is nigh",,,,,Trinity 13,,,,,
+357,13,"Morning, third hymn",412,,16,How bright these glorious spirits shine,,,,,Trinity 13,,,,,
+358,13,"Evening, first hymn",126,,16,How beauteous are their feet,,,,certain,Trinity 13,,TLH 487,How Beauteous Are Their Feet,,
+359,13,"Evening, second hymn",400,,16,Glorious things of thee are spoken,,,,certain,Trinity 13,,LSB 648,Glorious Things of You Are Spoken,,
+360,13,"Evening, third hymn",31,,16,From all that dwell below the skies,,,,certain,Trinity 13,,LSB 816,From All That Dwell Below the Skies,,
+361,14,"Morning, first hymn",47,,16,"Lord, teach us how to pray aright",,,,certain,Trinity 14,,ELH 382,"Lord, Teach Us How to Pray Aright",,
+362,14,"Morning, second hymn",224,,16,"Come, Holy Spirit, heavenly Dove",,,,certain,Trinity 14,,ELHB 255,"Come, Holy Spirit, Heavenly Dove",,
+363,14,"Morning, third hymn",354,,16,"Help, Lord, to whom for help I fly",,,,,Trinity 14,,,,,
+364,14,"Evening, first hymn",39,,16,"Pour down thy Spirit, gracious Lord",,,,,Trinity 14,,,,,
+365,14,"Evening, second hymn",3,,16,"O Jesu, Lord of heavenly grace",,Splendor paternae gloriae,Latin,certain,Trinity 14,,ELH 487,"O Jesus, Lord of Heavenly Grace",,one of two given for the place
+366,14,"Evening, second hymn",384,,16,"Father, O hear me",,,,,Trinity 14,,,,,one of two given for the place
+367,14,"Evening, third hymn",54,,16,"Lord, dismiss us with thy blessing",,,,certain,Trinity 14,,LSB 924,"Lord, Dismiss Us with Your Blessing",,
+368,15,"Morning, first hymn",263,,16,Sweet is the memory of thy grace,,,,certain,Trinity 15,,CBUELC 75,Sweet Is the Mem'ry of Thy Grace,,
+369,15,"Morning, second hymn",324,,16,Object of my first desire,,,,,Trinity 15,,,,,
+370,15,"Morning, third hymn",393,,16,The Church has waited long,,,,,Trinity 15,,,,,
+371,15,"Evening, first hymn",409,,16,From Egypt lately come,,,,,Trinity 15,,,,From Egypt's bondage come,one of two given for the place
+372,15,"Evening, first hymn",56,,16,Gracious Jesu! in thy name,,,,,Trinity 15,,,,,one of two given for the place
+373,15,"Evening, second hymn",424,,16,With hearts in love abounding,,,,,Trinity 15,,,,,
+374,16,"Morning, first hymn",41,,16,To thy temple I repair,,,,certain,Trinity 16,,LSB 981,To Thy Temple I Repair,,
+375,16,"Morning, second hymn",419,,16,"Servants of Christ, his truth who know",,,,,Trinity 16,,,,,
+376,16,"Morning, third hymn",392,,16,Head of the Church triumphant,,,,,Trinity 16,,,,,one of two given for the place
+377,16,"Morning, third hymn",64,,16,"My blessed Saviour, is thy love",,,,,Trinity 16,,,,"O blessed Saviour, is Thy love",one of two given for the place
+378,16,"Evening, first hymn",410,,16,The God of Abraham praise,,,,certain,Trinity 16,,LSB 798,The God of Abraham Praise,,
+379,16,"Evening, second hymn",103,,16,"O for a thousand tongues, to sing",,,,certain,Trinity 16,,LSB 528,"Oh, for a Thousand Tongues to Sing",,
+380,16,"Evening, third hymn",429,,16,"Lo! round the throne, at God's right hand",,,,,Trinity 16,,,,,
+381,17,"Morning, first hymn",63,,16,Jesus! exalted far on high,,,,certain,Trinity 17,,CBUELC 154,Jesus! Exalted Far on High,,
+382,17,"Morning, second hymn",430,,16,O ye who followed Christ in love,,Vos ante Christi tempora,Latin,certain,Trinity 17,,,,,
+383,17,"Morning, third hymn",55,,16,"Praise, my soul, the King of heaven",,,,certain,Trinity 17,,LSB 793,"Praise, My Soul, the King of Heaven",,
+384,17,"Evening, first hymn",46,,16,A thousand oracles divine,,,,,Trinity 17,,,,,one of two given for the place
+385,17,"Evening, first hymn",269,,16,O God of Bethel! by whose hand,,,,certain,Trinity 17,,SBH 519a,"O God of Bethel, by Whose Hand",,one of two given for the place
+386,17,"Evening, second hymn",356,,16,"Lord, as to thy dear cross we flee",,,,certain,Trinity 17,,SBH 455,"Lord, as to Thy Dear Cross We Flee",,
+387,17,"Evening, third hymn",231,,16,Gracious Spirit! love divine,,,,certain,Trinity 17,,TLHy 376,"Gracious Spirit, Dove Divine",,
+388,18,"Morning, first hymn",283,,16,In the hour of trial,,,,certain,Trinity 18,,TLH 516,In the Hour of Trial,,
+389,18,"Morning, second hymn",346,,16,O Thou! who hast at thy command,,,,certain,Trinity 18,,CHL 624,"O Thou, Who Hast at Thy Command",,
+390,18,"Morning, third hymn",511,,16,Glory to God on high,,,,,Trinity 18,,,,"Glory to God on high, Father of earth and sky",
+391,18,"Evening, first hymn",470,,16,"Sinner, hear thy Saviour's call",,,,,Trinity 18,,,,,
+392,18,"Evening, second hymn",198,,16,"My body, soul, and all I have",,,,,Trinity 18,,,,,
+393,18,"Evening, third hymn",310,,16,"My God, the Spring of all my joys",,,,certain,Trinity 18,,TBW67 239,"My God, the Spring of All My Joys",,one of two given for the place
+394,18,"Evening, third hymn",347,,16,"Come, Saviour, Jesus, from above",,"Venez, Jésus, mon salutaire",French,certain,Trinity 18,,,,,one of two given for the place
+395,19,"Morning, first hymn",7,,16,"God, who madest earth and heaven, Father, Son, and Holy Ghost",,Gott des Himmels und der Erden,German,certain,Trinity 19,,TLH 549,"God, Who Madest Earth and Heaven",,
+396,19,"Morning, second hymn",303,,16,"Saviour, Source of every blessing",,,,certain,Trinity 19,,LSB 686,"Come, Thou Fount of Every Blessing",,
+397,19,"Morning, third hymn",314,,16,"O Thou eternal Victim, slain",,,,,Trinity 19,,,,,
+398,19,"Evening, first hymn",29,,16,Before Jehovah's awful throne,,,,certain,Trinity 19,,TLH 13,Before Jehovah's Awefull Throne,,
+399,19,"Evening, second hymn",121,,16,How bright appears the morning star,,,,probable,Trinity 19,Wie schön leuchtet der Morgenstern,LSB 395,"O Morning Star, How Fair and Bright",,
+400,19,"Evening, third hymn",14,,16,Sun of my soul! thou Saviour dear,,,,certain,Trinity 19,,TLH 551,"Sun of My Soul, Thou Savior Dear",,
+401,20,"Morning, first hymn",268,,16,Incarnate God! the soul that knows,,,,,Trinity 20,,,,,
+402,20,"Morning, second hymn",189,,16,Thou art the Way; to thee alone,,,,certain,Trinity 20,,LSB 526,You Are the Way; Through You Alone,,one of two given for the place
+403,20,"Morning, second hymn",43,,16,"Come, my soul, thy suit prepare",,,,certain,Trinity 20,,LSB 779,"Come, My Soul, with Every Care",,one of two given for the place
+404,20,"Morning, third hymn",218,,16,Praise the Lord through every nation,,,,certain,Trinity 20,,TLHy 364,Praise the Lord Through Every Nation,,
+405,20,"Evening, first hymn",42,,16,Ere another sabbath's close,,,,,Trinity 20,,,,,
+406,20,"Evening, second hymn",344,,16,Happy the man that finds the grace,,,,,Trinity 20,,,,,one of two given for the place
+407,20,"Evening, second hymn",465,,16,"To-morrow, Lord, is thine",,,,certain,Trinity 20,,CHL 480,"Tomorrow, Lord, Is Thine",,one of two given for the place
+408,20,"Evening, third hymn",22,,16,The day is gone,,,,,Trinity 20,,,,,
+409,21,"Morning, first hymn",27,,16,Again the day returns of holy rest,,,,,Trinity 21,,,,,
+410,21,"Morning, second hymn",365,,16,"Thou knowest, Lord, that they",,,,,Trinity 21,,,,,one of two given for the place
+411,21,"Morning, second hymn",370,,16,"Much in sorrow, oft in woe",,,,probable,Trinity 21,,ELHB 500,"Oft in Sorrow, Oft in Woe",,one of two given for the place
+412,21,"Morning, third hymn",286,,16,I will sing my Maker's praises,,,,certain,Trinity 21,,LSB 977,I Will Sing My Maker's Praises,,
+413,21,"Evening, first hymn",93,,16,Lo! He comes with clouds descending,,,,certain,Trinity 21,,LSB 336,Lo! He Comes with Clouds Descending,,
+414,21,"Evening, second hymn",235,,16,"Holy, holy, holy! Lord God Almighty",,,,certain,Trinity 21,,LSB 507,"Holy, Holy, Holy, Lord God Almighty",,
+415,21,"Evening, third hymn",367,,16,"Soldiers of Christ, arise",,,,certain,Trinity 21,,TLH 450,"Soldiers of Christ, Arise",,
+416,22,"Morning, first hymn",20,,16,"Source of good, whose power controls",,Brunnquell aller Güter,German,certain,Trinity 22,,,,,one of two given for the place
+417,22,"Morning, first hymn",67,,16,"Come, thou high and lofty Lord",,,,,Trinity 22,,,,,one of two given for the place
+418,22,"Morning, second hymn",420,,16,"O who shall dare, in this frail scene",,,,,Trinity 22,,,,,
+419,22,"Morning, third hymn",426,,16,God reveals his presence,,,,probable,Trinity 22,,LSB 907,God Himself Is Present,,
+420,22,"Evening, first hymn",491,,16,Christ is our corner-stone,,,,certain,Trinity 22,,LSB 912,Christ Is Our Cornerstone,,
+421,22,"Evening, second hymn",428,,16,How good and pleasant 'tis to see,,,,,Trinity 22,,,,,
+422,22,"Evening, third hymn",19,,16,"God, that madest earth and heaven, Darkness and light",,,,certain,Trinity 22,,LSB 877,"God, Who Made the Earth and Heaven",,
+423,23,"Morning, first hymn",11,,16,New every morning is the love,,,,certain,Trinity 23,,SBH 201,New Every Morning Is the Love,,
+424,23,"Morning, second hymn",137,,16,"Father, how wide thy glory shines",,,,certain,Trinity 23,,CBUELC 101,"Father, How Wide Thy Glory Shines",,one of two given for the place
+425,23,"Morning, second hymn",299,,16,"Ye servants of the Lord, Each in his office wait",,,,certain,Trinity 23,,TLHy 429,Ye Servants of the Lord,,one of two given for the place
+426,23,"Morning, third hymn",171,,16,When I survey the wondrous cross,,,,certain,Trinity 23,,LSB 425,When I Survey the Wondrous Cross,,
+427,23,"Evening, first hymn",477,,16,Jesus shall reign where'er the sun,,,,certain,Trinity 23,,LSB 832,Jesus Shall Reign,,
+428,23,"Evening, second hymn",177,,16,"Rock of ages, cleft for me",,,,certain,Trinity 23,,LSB 761,"Rock of Ages, Cleft for Me",,
+429,23,"Evening, third hymn",359,,16,"Being of beings, God of Love",,,,certain,Trinity 23,,CBUELC 384,"Being of Beings, God of Love",,
+430,24,"Morning, first hymn",394,,16,O where shall rest be found,,,,certain,Trinity 24,,CBUELC 96,O Where Shall Rest Be Found,,
+431,24,"Morning, second hymn",372,,16,"Jesus, Lord, we look to thee",,,,,Trinity 24,,,,,
+432,24,"Morning, third hymn",298,,16,God of almighty love,,,,certain,Trinity 24,,CBUELC 402,God of Almighty Love,,
+433,24,"Evening, first hymn",287,,16,Salvation! O the joyful sound,,,,certain,Trinity 24,,CHL 117,"Salvation, O the Joyful Sound",,one of two given for the place
+434,24,"Evening, first hymn",153,,16,And doth the blessed Jesus wait,,,,,Trinity 24,,,,,one of two given for the place
+435,24,"Evening, second hymn",481,,16,"Send out thy light and truth, O God",,,,,Trinity 24,,,,,
+436,25,"Morning, first hymn",264,,16,"Thy ceaseless, unexhausted love",,,,certain,Trinity 25,,CBUELC 77,"Thy Ceaseless, Unexhausted Love",,
+437,25,"Morning, second hymn",212,,16,The saints who die of Christ possest,,,,,Trinity 25,,,,,
+438,25,"Morning, third hymn",401,,16,There is a land of pure delight,,,,certain,Trinity 25,,SBH 583,There Is a Land of Pure Delight,,
+439,25,"Evening, first hymn",200,,16,Steep and thorny is the way,,Steil und dornicht ist der Pfad,German,certain,Trinity 25,,,,,
+440,25,"Evening, second hymn",471,,16,Time's sun is fast setting,,,,,Trinity 25,,,,,
+441,25,"Evening, third hymn",411,,16,"For all thy saints, O Lord",,,,certain,Trinity 25,,TLH 468,"For All Thy Saints, O Lord",,

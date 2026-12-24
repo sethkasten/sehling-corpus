@@ -21,7 +21,7 @@
 20|High, let us swell our tuneful notes
 21|Ye who the name of Jesus bear
 22|How sweet the name of Jesus sounds
-23|While, with ceaceless course, the sun
+23|While, with ceaseless course, the sun
 24|Time by moments steals away
 25|O happy day, when first was poured
 26|Great God! we sing that mighty hand
@@ -93,7 +93,7 @@
 92|Lord, who's the happy man that may
 93|O Thou, to whom all creatures bow
 94|The heavens declare Thy glory, Lord
-95|The heavens declare Thy glory. Lord
+95|The heavens declare Thy glory, Lord
 96|With glory clad, with strength arrayed
 97|O come, loud anthems let us sing
 98|Before Jehovah's awful throne
@@ -206,7 +206,7 @@
 215|Grateful notes and numbers bring
 216|Songs of praise the angels sang
 217|Sovereign Ruler of the skies
-218|Sovereign Ruler of the skies
+218|Glory be to God on high
 219|O loud are the strains
 220|O praise ye the Lord, prepare your glad voice
 221|May we Thy precepts, Lord, fulfil
