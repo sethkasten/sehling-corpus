@@ -30,6 +30,13 @@ NOT_LUTHERAN = {
     'Songs of Praise (1931)': 'Anglican',
     'Wither, The Hymnes and Songs of the Church (1623)': 'Anglican',
     'Sarum Hymnal (1868)': 'Anglican',
+    "The Parish-Clerk's Guide (1709)": 'Anglican',
+    'Smart, Hymns for the Fasts and Festivals (1765)': 'Anglican',
+    'Romaine, An Essay on Psalmody (1775)': 'Anglican',
+    'Drummond and Miller, Select Portions of the New Version (1798)': 'Anglican',
+    'Woodd, An Arrangement of Select Psalms and Hymns (1800)': 'Anglican',
+    'Horne, A Manual of Parochial Psalmody (1829)': 'Anglican',
+    'Rorison, Hymns Adapted to the Church Services (1860)': 'Anglican',
 }
 
 def tradition(witness):
