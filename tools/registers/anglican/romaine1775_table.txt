@@ -1,0 +1,185 @@
+# William Romaine, An Essay on Psalmody (London, 1775): "a Collection out of the Book of Psalms, suited to every Sunday in the Year".
+# day label | day as printed | singing: 1, 2 = first and second psalm of the morning, A = afternoon | psalm | printed page | first line of the portion
+# (Old Version psalms altered by Romaine; from the page images of the ECCO scan on archive.org, checked against the Google scan)
+Advent 1|The first Sunday in Advent|1|95|157|O come let us lift up our voice
+Advent 1|The first Sunday in Advent|2|96|158|Sing ye with praise unto the Lord
+Advent 1|The first Sunday in Advent|A|96|160|Ascribe unto the Lord our God
+Advent 2|The second Sunday in Advent|1|96|161|It is the Lord himself alone
+Advent 2|The second Sunday in Advent|2|98|162|O sing ye now unto the Lord
+Advent 2|The second Sunday in Advent|A|98|163|Let all the earth unto the Lord
+Advent 3|The third Sunday in Advent|1|72|164|O Lord, thy judgments give the king
+Advent 3|The third Sunday in Advent|2|72|166|All kings shall seek with one accord
+Advent 3|The third Sunday in Advent|A|72|167|For ever they shall praise his name
+Advent 4|Fourth Sunday in Advent|1|67|168|Have mercy on us, Lord
+Advent 4|Fourth Sunday in Advent|2|99|170|The Lord doth reign, altho' at it
+Advent 4|Fourth Sunday in Advent|A|85|171|Thou hast been favorable, Lord
+Christmas|Christmas Day|1|85|174|I'll hear what God the Lord doth say
+Christmas|Christmas Day|2|45|175|My heart doth take in hand
+Christmas|Christmas Day|A|19|176|The heav'ns and firmament on high
+St Stephen (26 Dec)|St. Stephen|1|72|178|God taketh pity on the poor
+St John Evangelist (27 Dec)|St. John|1|89|179|Greatly blest the people are
+Holy Innocents (28 Dec)|Innocents Day|1|68|180|Sing praise, sing praise unto the Lord
+Sunday after Christmas|The Sunday after Christmas|1|19|181|God's law is perfect and converts
+Sunday after Christmas|The Sunday after Christmas|2|110|182|Jehovah said unto my Lord
+Sunday after Christmas|The Sunday after Christmas|A|110|184|The Lord hath sworn and never will
+New Year (Circumcision)|The Circumcision of Christ|1|39|185|Mine end and measure of my days
+New Year (Circumcision)|The Circumcision of Christ|2|40|186|No sacrifice nor offering
+Epiphany 1|The first Sunday after the Epiphany|1|66|187|O all ye earth, in God rejoice
+Epiphany 1|The first Sunday after the Epiphany|2|66|189|Ye people, give unto our God
+Epiphany 1|The first Sunday after the Epiphany|A|66|190|Come forth and hearken unto me
+Epiphany 2|The second Sunday after the Epiphany|1|1|191|That man hath perfect blessedness
+Epiphany 2|The second Sunday after the Epiphany|2|3|192|O Lord, how are my foes increas'd
+Epiphany 2|The second Sunday after the Epiphany|A|3|193|If thousands up against me rise
+Epiphany 3|Third Sunday after the Epiphany|1|4|194|Offer to God the sacrifice
+Epiphany 3|Third Sunday after the Epiphany|2|5|195|Give ear unto my words, O Lord
+Epiphany 3|Third Sunday after the Epiphany|A|5|196|Conduct me in thy righteousness
+Epiphany 4|Fourth Sunday after Epiphany|1|8|197|How excellent in all the earth
+Epiphany 4|Fourth Sunday after Epiphany|2|8|198|Lord, for a little while thou hast
+Epiphany 4|Fourth Sunday after Epiphany|A|9|199|With my whole heart to thee, O Lord
+Epiphany 5|Fifth Sunday after Epiphany|1|9|200|God is protector of the poor
+Epiphany 5|Fifth Sunday after Epiphany|2|14|200|There is no God, the foolish men
+Epiphany 5|Fifth Sunday after Epiphany|A|14|202|When thus they rage, then suddenly
+Epiphany 6|Sixth Sunday after Epiphany|1|17|203|Lord, in thy paths which be most pure
+Epiphany 6|Sixth Sunday after Epiphany|2|20|204|The Lord will hear thee in the day
+Epiphany 6|Sixth Sunday after Epiphany|A|20|205|In thy salvation we will joy
+Septuagesima|Septuagesima|1|23|206|Jehovah my good shepherd is
+Septuagesima|Septuagesima|2|23|207|Yea, tho' I walk in vale of death
+Septuagesima|Septuagesima|A|25|208|I lift my heart to thee
+Sexagesima|Sexagesima|1|25|209|The humble God will teach
+Sexagesima|Sexagesima|2|27|210|Whom should I fear, since God to me
+Sexagesima|Sexagesima|A|27|211|O Lord, instruct me in thy way
+Quinquagesima (Estomihi)|Quinquagesima|1|28|212|O render thanks unto the Lord
+Quinquagesima (Estomihi)|Quinquagesima|2|30|213|Lord, I will thee extol, for thou
+Quinquagesima (Estomihi)|Quinquagesima|A|31|214|How great's thy goodness which thou hast
+Ash Wednesday|Ash-Wednesday|1|32|216|The man is blest whose wickedness
+Lent 1 (Invocavit)|The first Sunday in Lent|1|33|217|Ye righteous in the Lord rejoice
+Lent 1 (Invocavit)|The first Sunday in Lent|2|33|218|Blessed are they to whom the Lord
+Lent 1 (Invocavit)|The first Sunday in Lent|A|34|219|I will give thanks unto the Lord
+Lent 2 (Reminiscere)|The second Sunday in Lent|1|34|221|The angel of the Lord doth pitch
+Lent 2 (Reminiscere)|The second Sunday in Lent|2|36|222|Thy mercy is above all things
+Lent 2 (Reminiscere)|The second Sunday in Lent|A|37|223|In God set all thy heart's delight
+Lent 3 (Oculi)|The third Sunday in Lent|1|37|225|The Lord the just man's steps doth guide
+Lent 3 (Oculi)|The third Sunday in Lent|2|39|225|Mine end and measure of my days
+Lent 3 (Oculi)|The third Sunday in Lent|A|43|226|O Lord, send out thy light and truth
+Lent 4 (Laetare)|The fourth Sunday in Lent|1|46|228|God is our refuge and our strength
+Lent 4 (Laetare)|The fourth Sunday in Lent|2|49|229|Hear this, all people, and give ear
+Lent 4 (Laetare)|The fourth Sunday in Lent|A|56|230|Have mercy, Lord, on me I pray
+Lent 5 (Judica)|Fifth Sunday in Lent|1|56|232|When I do call upon thy name
+Lent 5 (Judica)|Fifth Sunday in Lent|2|56|232|I will perform with heart most free
+Lent 5 (Judica)|Fifth Sunday in Lent|A|57|233|Be merciful to me, O God
+Palm Sunday|Sunday next before Easter|1|57|235|My heart is set to bless the Lord
+Palm Sunday|Sunday next before Easter|2|59|235|The strength that does our foes withstand
+Palm Sunday|Sunday next before Easter|A|60|236|To such, O Lord, as fear thy name
+Good Friday|Good Friday|1|22|238|My God, my God, wherefore dost thou
+Good Friday|Good Friday|2|22|239|My garments they divided have
+Good Friday|Good Friday|A|22|240|Within the congregation great
+Easter|Easter Sunday|1|118|241|The stone which formerly among
+Easter|Easter Sunday|2|16|242|I set the Lord still in my sight
+Easter|Easter Sunday|A|18|243|The pangs of death did compass me
+Easter Monday|Easter Monday|1|2|244|Why did the Gentiles tumults raise
+Easter Tuesday|Easter Tuesday|1|2|246|God in his anger shall reprove
+Easter Wednesday|Wednesday in Easter Week|1|2|247|See that ye serve th' anointed Lord
+Easter 1 (Quasimodogeniti)|First Sunday after Easter|1|62|248|Truly my soul with waiting hope
+Easter 1 (Quasimodogeniti)|First Sunday after Easter|2|62|249|God only my salvation is
+Easter 1 (Quasimodogeniti)|First Sunday after Easter|A|62|250|Surely mean men are vanity
+Easter 2 (Misericordias Domini)|The second Sunday after Easter|1|63|251|O God, my God, I watch betime
+Easter 2 (Misericordias Domini)|The second Sunday after Easter|2|63|252|Lord, while I live I will not fail
+Easter 2 (Misericordias Domini)|The second Sunday after Easter|A|65|252|Praise waits for thee in Sion, Lord
+Easter 3 (Jubilate)|The third Sunday after Easter|1|65|254|O God our mighty Saviour
+Easter 3 (Jubilate)|The third Sunday after Easter|2|71|254|O Lord, my God, in all distress
+Easter 3 (Jubilate)|The third Sunday after Easter|A|71|256|Lord, I with patient hope will wait
+Easter 4 (Cantate)|The fourth Sunday after Easter|1|73|257|What thing is there, that I can wish
+Easter 4 (Cantate)|The fourth Sunday after Easter|2|77|258|I with my voice to God did cry
+Easter 4 (Cantate)|The fourth Sunday after Easter|A|79|259|How long, Lord, shall thine anger last
+Easter 5 (Rogate)|The fifth Sunday after Easter|1|84|261|How pleasant is thy dwelling place
+Easter 5 (Rogate)|The fifth Sunday after Easter|2|84|262|As they go through the thirsty vale
+Easter 5 (Rogate)|The fifth Sunday after Easter|A|84|263|O Lord, within thy courts one day
+Ascension|Ascension Day|1|24|264|Ye gates and everlasting doors
+Ascension|Ascension Day|2|47|265|Our God ascended up on high
+Sunday after Ascension (Exaudi)|Sunday after Ascension Day|1|47|267|Ye people all with one accord
+Sunday after Ascension (Exaudi)|Sunday after Ascension Day|2|93|267|The Lord doth reign and cloath'd is he
+Sunday after Ascension (Exaudi)|Sunday after Ascension Day|A|93|269|The floods, O Lord, have lifted up
+Pentecost|Whitsunday|1|68|270|Let righteous men in God be glad
+Pentecost|Whitsunday|2|68|271|Thou didst, O Lord, ascend on high
+Pentecost|Whitsunday|A|68|272|All ye kingdoms of the earth
+Pentecost Monday|Whitsun Monday|1|48|273|O Lord, we wait and do depend
+Pentecost Tuesday|Whitsun Tuesday|1|143|274|Teach me the way that I should walk
+Pentecost Wednesday|Wednesday in Whitsun Week|1|46|275|A river is, whose streams do glad
+Trinity Sunday|Trinity Sunday|1|45|276|For ever and for ever is
+Trinity Sunday|Trinity Sunday|2|110|277|Jehovah said unto my Lord
+Trinity Sunday|Trinity Sunday|A|104|278|All things on thee wait
+Trinity 1|The first Sunday after Trinity|1|86|280|O Lord, to thee when I do pray
+Trinity 1|The first Sunday after Trinity|2|89|281|To sing the mercies of the Lord
+Trinity 1|The first Sunday after Trinity|A|89|282|The heav'ns do shew with joy and mirth
+Trinity 2|The second Sunday after Trinity|1|89|284|If that his sons forsake my law
+Trinity 2|The second Sunday after Trinity|2|90|285|O Lord, a thousand years appear
+Trinity 2|The second Sunday after Trinity|A|90|286|Lord, teach us then to number well
+Trinity 3|The third Sunday after Trinity|1|91|287|He that within the secret place
+Trinity 3|The third Sunday after Trinity|2|91|288|Thou shalt not need to be afraid
+Trinity 3|The third Sunday after Trinity|A|91|289|Because he set his love on me
+Trinity 4|The fourth Sunday after Trinity|1|92|290|It is a thing both good and meet
+Trinity 4|The fourth Sunday after Trinity|2|92|291|Just like the palm tree flourishing
+Trinity 4|The fourth Sunday after Trinity|A|94|292|Blest is the man whom thou, O Lord
+Trinity 5|The fifth Sunday after Trinity|1|97|294|Jehovah reigns, for which the earth
+Trinity 5|The fifth Sunday after Trinity|2|102|295|The firm foundation of the earth
+Trinity 5|The fifth Sunday after Trinity|A|100|296|All people that on earth do dwell
+Trinity 6|The sixth Sunday after Trinity|1|103|298|O thou my soul, Jehovah bless
+Trinity 6|The sixth Sunday after Trinity|2|103|299|The Lord is full of tender love
+Trinity 6|The sixth Sunday after Trinity|A|103|300|Such pity as a father hath
+Trinity 7|The seventh Sunday after Trinity|1|104|301|My soul praise the Lord
+Trinity 7|The seventh Sunday after Trinity|2|105|302|Give thanks to God, call on his name
+Trinity 7|The seventh Sunday after Trinity|A|106|303|Praise ye the Lord, and give him thanks
+Trinity 8|Eighth Sunday after Trinity|1|106|305|Save us, O Lord, who art our God
+Trinity 8|Eighth Sunday after Trinity|2|107|305|To God your thankful voices raise
+Trinity 8|Eighth Sunday after Trinity|A|107|307|He by the way which was most right
+Trinity 9|Ninth Sunday after Trinity|1|107|308|Fools, for their sin and their offence
+Trinity 9|Ninth Sunday after Trinity|2|108|309|O God, my heart prepared is
+Trinity 9|Ninth Sunday after Trinity|A|111|310|With heart I do accord
+Trinity 10|Tenth Sunday after Trinity|1|112|312|Praise ye the Lord. That man is blest
+Trinity 10|Tenth Sunday after Trinity|2|112|313|Surely there is not any thing
+Trinity 10|Tenth Sunday after Trinity|A|113|314|Ye children, who do serve the Lord
+Trinity 11|Eleventh Sunday after Trinity|1|114|316|When Isr'el out of Egypt came
+Trinity 11|Eleventh Sunday after Trinity|2|115|317|Not unto us, Lord, not to us
+Trinity 11|Eleventh Sunday after Trinity|A|115|319|The Lord of us hath mindful been
+Trinity 12|Twelfth Sunday after Trinity|1|116|320|I love the Lord, because my voice
+Trinity 12|Twelfth Sunday after Trinity|2|116|321|The wholesome cup of saving health
+Trinity 12|Twelfth Sunday after Trinity|A|117|321|O all ye nations of the world
+Trinity 13|Thirteenth Sunday after Trinity|1|118|323|O give ye thanks to God the Lord
+Trinity 13|Thirteenth Sunday after Trinity|2|118|324|The Lord is my mighty defence
+Trinity 13|Thirteenth Sunday after Trinity|A|119|325|O that thy statutes to observe
+Trinity 14|Fourteenth Sunday after Trinity|1|119|327|Instruct me, Lord, in the right way
+Trinity 14|Fourteenth Sunday after Trinity|2|119|328|Before that I afflicted was
+Trinity 14|Fourteenth Sunday after Trinity|A|119|329|In heav'n, O Lord, where thou dost dwell
+Trinity 15|Fifteenth Sunday after Trinity|1|121|330|I to the hills will lift mine eyes
+Trinity 15|Fifteenth Sunday after Trinity|2|122|331|I joy'd when to the house of God
+Trinity 15|Fifteenth Sunday after Trinity|A|122|333|O pray Jerusalem may have
+Trinity 16|Sixteenth Sunday after Trinity|1|123|334|O thou that in the heav'ns dost dwell
+Trinity 16|Sixteenth Sunday after Trinity|2|124|335|Had not the Lord been on our side
+Trinity 16|Sixteenth Sunday after Trinity|A|125|336|Those that do place their confidence
+Trinity 17|Seventeenth Sunday after Trinity|1|125|338|Right wise and good is our Lord God
+Trinity 17|Seventeenth Sunday after Trinity|2|126|339|When Sion's sad captivity
+Trinity 17|Seventeenth Sunday after Trinity|A|130|341|Lord, from the depths to thee I cry'd
+Trinity 18|Eighteenth Sunday after Trinity|1|130|342|In God the Lord I put my trust
+Trinity 18|Eighteenth Sunday after Trinity|2|131|342|My heart not haughty is, O Lord
+Trinity 18|Eighteenth Sunday after Trinity|A|133|343|Behold how good a thing it is
+Trinity 19|Nineteenth Sunday after Trinity|1|134|345|Behold and have regard
+Trinity 19|Nineteenth Sunday after Trinity|2|135|346|O praise the Lord, praise ye his name
+Trinity 19|Nineteenth Sunday after Trinity|A|135|347|This have I known assuredly
+Trinity 20|Twentieth Sunday after Trinity|1|135|348|O all ye house of Israel
+Trinity 20|Twentieth Sunday after Trinity|2|136|348|Praise God for he is kind
+Trinity 20|Twentieth Sunday after Trinity|A|138|350|Thee will I praise with my whole heart
+Trinity 21|Twenty-first Sunday after Trinity|1|138|351|The Lord is high, but yet he doth
+Trinity 21|Twenty-first Sunday after Trinity|2|141|352|O Lord, upon thee do I call
+Trinity 21|Twenty-first Sunday after Trinity|A|143|353|Let me thy loving kindness in
+Trinity 22|Twenty-second Sunday after Trinity|1|145|355|O Lord, thou art my God and king
+Trinity 22|Twenty-second Sunday after Trinity|2|145|356|Thy kingdom, Lord, shall never end
+Trinity 22|Twenty-second Sunday after Trinity|A|145|357|God will accomplish the desire
+Trinity 23|Twenty-third Sunday after Trinity|1|146|358|O praise the Lord: Praise him, O my soul
+Trinity 23|Twenty-third Sunday after Trinity|2|146|359|O happy is that man and blest
+Trinity 23|Twenty-third Sunday after Trinity|A|147|360|Praise ye the Lord, for it is good
+Trinity 24|Twenty-fourth Sunday after Trinity|1|147|361|O praise the Lord, Jerusalem
+Trinity 24|Twenty-fourth Sunday after Trinity|2|148|362|Give laud unto the Lord
+Trinity 24|Twenty-fourth Sunday after Trinity|A|148|363|The hills and mountains all
+Trinity 25|Twenty-fifth Sunday after Trinity|1|149|365|Praise ye the Lord: unto him sing
+Trinity 25|Twenty-fifth Sunday after Trinity|2|149|366|And in his glory excellent
+Trinity 25|Twenty-fifth Sunday after Trinity|A|150|367|Praise ye the Lord: Gods praise within
