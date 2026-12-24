@@ -95,7 +95,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **37,270 prescriptions** from **158 witnesses**, 141 of them Lutheran and seventeen the
+The database holds **38,571 prescriptions** from **165 witnesses**, 141 of them Lutheran and twenty-four the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -103,7 +103,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 36,443 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 37,744 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -201,7 +201,7 @@ The hymnals and compilations below are Lutheran too.
 ### The hymnal and compilation sources
 
 The table counts the rows whose source names the list. A row that two compilations attest counts for both, so the
-column adds up to 53 more than the 36,443 rows. The sections after the table describe the sources one by one. What a
+column adds up to 53 more than the 37,744 rows. The sections after the table describe the sources one by one. What a
 section says under "What it shows." about the other witnesses counts those that were loaded when it was written: a list
 loaded later is not in the figures. When names of hymns are corrected the figures are counted anew among the same
 witnesses, last in December 2026.
@@ -308,6 +308,13 @@ witnesses, last in December 2026.
 | Douglas, "Notes on the New Hymnal", second series, in *The Living Church* (Milwaukee, 1921-22) | 106 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, sung between the Epistle and the Gospel, with his alternatives, by number in the Hymnal of 1916 and first line |
 | *The Hymnal 1940* (Protestant Episcopal Church in the U.S.A.), its Liturgical Index | 87 | 1 | **Anglican.** The Sequence hymn of each Sunday and holy day, "for the place of the ancient Gradual and Sequence in the Holy Communion", by number, with Hymnary.org's first line |
 | *The Book of Common Praise* (Church of England in Canada, revised 1938), its table of hymns for the Sundays and holy days | 90 | 1 | **Anglican.** The morning service's "Praise (Sequence)" hymn of each Sunday and holy day, by number, with Hymnary.org's first line; a second number in a cell too |
+| *The Parish-Clerk's Guide: or, the Singing Psalms used in the Parish-Churches suited to the Feasts and Fasts* (London, 1709), its psalms for the feasts and fasts | 71 | 1 | **Anglican.** One to nine portions of the Old Version for each of fourteen feasts, fasts and state days, by psalm and verse, with the first line of each portion from editions of 1705 and 1713; its portions for any Sunday are left out |
+| Smart, "Hymns and Spiritual Songs for the Fasts and Festivals of the Church of England", in *A Translation of the Psalms of David* (London, 1765) | 35 | 1 | **Anglican.** His own hymn for each feast, saint's day and state day, by number and first line; poems, like Ken's |
+| Romaine, *An Essay on Psalmody* (London, 1775), "a Collection out of the Book of Psalms, suited to every Sunday in the Year" | 182 | 1 | **Anglican.** Two psalms for the morning and one for the afternoon of each Sunday and chief holy day, by first line, the Old Version altered, with his notes; the workbooks take the 126 of the morning |
+| Drummond and Miller, *Select Portions of the New Version of Psalms, for every Sunday throughout the Year* (10th edition, London, 1798; first edition, 1790) | 117 | 1 | **Anglican.** The two morning psalms of each Sunday, and the one psalm of each of five holy days and state days, by first line; the evening psalms are left out |
+| Woodd, *The Psalms of David, and other Portions of the Sacred Scriptures* (3rd edition, London, 1800; first edition, 1794), "An Arrangement of Select Psalms and Hymns, according to the Sundays, &c. throughout the Year" | 124 | 1 | **Anglican.** The psalms and hymns it gives each Sunday and holy day, one to four, by page and first line; another choice than the edition of 1821 makes |
+| Horne, *A Manual of Parochial Psalmody* (London, 1829), its arrangement of psalms and hymns | 317 | 1 | **Anglican.** The psalms and hymns of each Sunday and chief holy day at five places in the service, by number and first line, with the passage of the day that many refer to; the workbooks take the 66 before the morning sermon |
+| Rorison, *Hymns adapted to the Church Services throughout the Christian Year* (2nd edition, London, 1860; first edition, 1850-51), its table of use throughout the year | 455 | 1 | **Anglican** (Scottish Episcopal). The hymns and psalms of each Sunday and chief holy day at seven places in the service, by number and first line; the workbooks take the 65 before the morning sermon |
 | *Songs of Praise*, enlarged edition (London, 1931), its hymns arranged for Sundays and other days | 51 | 1 | **Anglican.** The hymn of each day marked (G), the Gospel's, under the Communion, by number, with Hymnary.org's first line; the great days mark none |
 
 #### Krusemark, and why only part of it is here
@@ -5438,20 +5445,107 @@ it apart (*Hymn identity across languages*, below). And `resolve.py` had read th
 gaudia* as a stray OCR siglum, which it strips from the front of a title; it now takes for one only a
 lower-case b before a space or a capital. Neither fix changes a row that was in `hymns.db` before.
 
+**Seven older lists, 1709–1860.** Added in December 2026: books that give the Sundays and holy days their metrical
+psalms, as the parish churches sang before hymns were common, and the first that order psalms and hymns by the places
+of the service. Their transcriptions (the days and what each names, and the first lines) are in
+`tools/registers/anglican/`, whose `write_lists.py` writes the seven CSVs. A psalm is named by the first line sung, with
+the psalm and its verses as its number: two portions of one psalm, or the Old Version (Sternhold and Hopkins) and the
+New (Tate and Brady) of the same verses, are different texts, and stand as two hymns.
+
+- ***The Parish-Clerk's Guide: or, the Singing Psalms used in the Parish-Churches suited to the Feasts and Fasts of the
+  Church of England***, by B[enjamin] P[ayne] (London, 1709), "Psalms suited for the Feasts and Fasts of the Church, &c."
+  (pp. 44–45): 71 rows on 14 days (`Parish_Clerks_Guide_1709_Feasts_and_Fasts.csv`), Christmas, Ash Wednesday, Palm
+  Sunday, Good Friday, Easter, the Ascension, Whitsun, Trinity Sunday, All Saints and Michaelmas, and four state days.
+  The Guide names a psalm and its verses and prints no words; the first lines are those of the first verse named, in *The
+  Whole Book of Psalms* of 1705 and Playford's of 1713. Four of the portions are the songs that the Old Version prints
+  beside the psalms (Zachariah's, Simeon's, the Apostles' Creed, Athanasius's Creed). Easter's "178" is an error for 118,
+  as the verses show. Ash Wednesday's note, "that the Penitential Psalms are proper throughout all the Time of Lent", is
+  in its row. The 43 "Short Portions of the Psalms for Sundays, &c. which may be Sung between the First and Second
+  Service" (pp. 46–47) are for any Sunday, and are not loaded.
+- **Smart**, "Hymns and Spiritual Songs for the Fasts and Festivals of the Church of England", in *A Translation of the
+  Psalms of David* (London, 1765), pp. 159–183: Christopher Smart's 35 hymns, one to each day, on 34 days of the database
+  (`Smart_1765_Fasts_and_Festivals.csv`): New Year and the Circumcision have one each, and both are the first of January.
+  They run from New Year to the Holy Innocents, with the saints' days, the three state days and the accession of George III
+  (25 October). Songs of Praise (1931) sings one of them, "Awake, arise, lift up thy voice", which Smart gives Easter; the
+  others are no other list's.
+- **Romaine**, *An Essay on Psalmody* (London, 1775): William Romaine's "Collection out of the Book of Psalms, suited to
+  every Sunday in the Year" gives each Sunday, the great feasts and the days after them two psalms for the morning and one
+  for the afternoon: 182 rows on 68 days (`Romaine_1775_Psalms.csv`), read on the page images. The words are the Old
+  Version altered, with some portions of the Scottish Psalter of 1650 (Psalms 19, 46, 121 and 133) and of the New Version
+  (Psalm 107). Under 111 of the psalms he prints a note on what the psalm says and how it fits the day; they are in the
+  CSV's column `comment` in full, in hymns.db's table `comments`, and, for the morning psalms (83 of them), in the
+  Anglican workbook. The column `use` tells the first and second psalm
+  of the morning from the afternoon's; he names no place in the service. Wednesday in Easter week and in Whitsun week have psalms too.
+- **Drummond and Miller**, *Select Portions of the New Version of Psalms, for every Sunday throughout the Year; with the
+  principal Festivals and Fasts* (10th edition, London, 1798; first edition, 1790): George Hay Drummond chose the words and
+  Edward Miller, the organist of Doncaster, the tunes. Each Sunday has two psalms for the morning and one for the evening; the
+  morning's are loaded, with the one psalm of Ash Wednesday, the Ascension, 29 May, 5 November and 30 January: 117 rows on
+  61 days (`Drummond_Miller_1798_Morning_Psalms.csv`), 70 portions. It adds that when there are two Sundays between
+  Christmas and the Epiphany the psalms of the sixth Sunday after the Epiphany are to be used. Lent I's heading prints v. 8
+  of Psalm 34 for v. 1, as the words show; the row is corrected, with a note.
+- **Woodd**, *The Psalms of David, and other Portions of the Sacred Scriptures, selected from various Authors, and adapted
+  to the Service of the Church of England* (3rd edition, London: Watts and Bridgewater, 1800; first edition, 1794): its
+  "Arrangement of Select Psalms and Hymns, According to the Sundays, &c. throughout the Year" gives each Sunday and chief
+  holy day one to four psalms or hymns by page: 124 rows on 60 days (`Woodd_1800_Sunday_Hymns.csv`), 105 hymns, 17 of the
+  rows psalms of his metrical psalter. It was compared with the edition of 1821, loaded before: they are two lists. Only eight
+  entries are the same hymn on the same day (Advent I and III, Lent V, Christmas, Easter, Easter V, Whitsun and Trinity XIII, two
+  of them with an altered opening), and 26 of its 105 hymns are anywhere in the list of 1821. So both are witnesses.
+  Where several hymns begin on the page named, the one that fits the day's Epistle or Gospel is taken, and the note names the
+  others.
+- **Horne**, *A Manual of Parochial Psalmody; comprising select portions from the Old and New Versions of the Psalms,
+  together with Hymns, for the principal Festivals, etc. of the Church of England* (London: T. Cadell, 1829), by Thomas
+  Hartwell Horne: its "Arrangement of Psalms and Hymns" (pp. xxi–xxviii) gives each Sunday and chief holy day a psalm or
+  hymn for each of five places: 317 rows on 64 days (`Horne_1829_Psalms_and_Hymns.csv`), 189 texts, with the passage of the
+  day (the Epistle, the Gospel, a lesson or the Collect) that 143 of them refer to, in the column `refers_to`. The preface
+  (pp. xvii–xviii) names the places: in the morning "after the third collect"; at the end of Morning Prayer and before the
+  Communion Service (the Introit, from the first Prayer Book of Edward VI); after the Communion Service and before the
+  sermon; in the evening after the third collect and before the sermon. The hymn **before the morning sermon** follows the
+  Epistle, the Gospel and the Creed, and is the nearest of the five to the chief hymn: the workbooks take it alone, 66 rows on
+  60 days (the Mondays and Tuesdays of Easter and Whitsun weeks have an Introit only). Three Introits that the table misprints are
+  corrected by the edition of 1852, with notes.
+- **Rorison**, *Hymns adapted to the Church Services throughout the Christian Year, with a selection of metrical psalms* (2nd
+  edition, London: Simpkin, Marshall, 1860; first edition, 1850–51), by George Rorison of the Scottish Episcopal Church: its "Table of
+  Approximate Use throughout the Year" gives each Sunday, the chief holy days and the "Other Days" (the saints' days in
+  common, `Saints' days (common)`) four numbers for the morning and three for the evening: 455 rows on 65 days
+  (`Rorison_1860_Church_Services.csv`), 268 texts. The preface plans seven singings each Sunday, "after the Third Collect,
+  before the Communion Service, and before and after Sermon"; that gives the morning its four places, and the evening's
+  three (after the third collect, before and after the sermon) are inferred from it. The workbooks take the hymn before the
+  morning sermon, 65 rows. The book names an author or a source for most of its hymns, and its Breviary hymns are named by
+  their Latin where that is plain (*Conditor alme siderum*, *Supreme motor cordium*, *Tristes erant apostoli*, *Aeterne rex
+  altissime*, *Jam sol recedit igneus*).
+
+New to the database with them are the state days, whose services the Prayer Book carried until 1859: `King Charles the
+Martyr (30 Jan)`, `Restoration of Charles II (29 May)` and `Gunpowder Plot (5 Nov)`, with the `Accession of George III (25
+Oct)` and the `Fire of London (2 Sept)`.
+
+Of their 1,301 rows, 323 are named by the index's row, eight by the lexicon and four by their Latin original. An index row whose title opens as one of these
+psalms does, but is another text, is not taken: the New Version's "The heavens declare thy glory, Lord" is not Watts's (*The
+Lutheran Hymnary* 8), nor its "Lord, hear the voice of my complaint" ELH 255. Such a psalm takes a second line into its name. Where
+the lists print one text in several ways ("Erect your heads, eternal gates", which Horne prints "Lift up your heads"), the
+column `named_as` gives the spelling that all of them take. "Father of mercies, hear!", which the New Mitre Hymnal gives
+without a source, is Rorison's from St Gregory in the Roman Breviary, and all three lists' rows are now *Audi benigne
+conditor*, 'probable'.
+
+**What they show.** The psalm books stand almost alone. In the workbook only 9 of the Guide's 65 texts, 8 of Romaine's 124 and
+12 of Drummond and Miller's 70 are any other list's. The later books come near the hymnals: 54 of Woodd's 105 hymns, 30 of
+the 57 that Horne sets before the morning sermon and 40 of Rorison's 61 are other lists' too, and on 26 days Rorison's is
+another list's hymn for the same day, most often Heber's (11) or the Church Book's (10).
+
 No Moravian list is loaded. The Moravian hymnal for Greenland, *Tuksiautit attuagækset illageennut innuit
 nunænnetunnut* (Gnadau, 1818), is arranged by subject, like the German *Brüdergesangbuch*, and has no
 table of hymns for the days; `traditions.py` has the tradition `Moravian` for one that has.
 
 **A workbook of the Anglican lists alone.** `hymn_tables/export_anglican_xlsx.py` writes
-`Anglican_Hymn_Lists.xlsx`, the seventeen lists without the Lutheran ones, for readers of those lists; it
+`Anglican_Hymn_Lists.xlsx`, the twenty-four lists without the Lutheran ones, for readers of those lists; it
 reads `hymns.db` and the lists' CSVs and leaves `hymns.xlsx` alone. Its days are named as the Book of
 Common Prayer (1662) names them, where it has them, and run in its order (the three holy days after
 Christmas Day after it, the saints' days from St Andrew, then the days that are not of the calendar);
 `Trinity 27` is "The Sunday next before Advent", the lists' last Sunday after Trinity. Its sheets are By
 day (each hymn of a day, the lists that give it, and its first lines as they print them), a Matrix with
 the printed first lines, All entries (with each book's own heading for the day, the place in the service,
-the number and page, the author, the original and the CSV's note) and Lists (each book and what is taken
-from it). Hymns are named as in `hymns.xlsx`, but the Te Deum keeps its Latin title, which the whole
+the number and page, the author, the original, what the book itself says of the choice (Romaine's notes, and the
+passage that Horne names) and the CSV's note) and Lists (each book and what is taken from it). Of Horne's, Rorison's
+and Romaine's books it takes what `hymns.xlsx` takes (`WORKBOOK_USES` in `merge_anglican.py`). Hymns are named as in `hymns.xlsx`, but the Te Deum keeps its Latin title, which the whole
 workbook folds into Luther's German Te Deum. The counts are formulas, recalculated before the file is
 committed, so that a viewer that does not compute formulas shows them.
 
@@ -5512,6 +5606,11 @@ Quasimodogeniti had one too, *O filii et filiae*, the usual choice of the
 modern lists, until Vopelius gave the day the hymns of Easter and *Christ lag
 in Todesbanden* three old witnesses of eight (Weissenfels 1578, Annaberg
 1579, Vopelius); it was then withdrawn.
+
+### `comments` — what a book says of its choice
+
+One row per prescription whose book comments on it: `source`, as in `hymn_prescriptions`, and `comment`. 111 rows, William
+Romaine's notes on his psalms (*An Essay on Psalmody*, 1775; *Lists of other churches*, above).
 
 ### `translation_candidates` — where each English title comes from
 
@@ -5770,10 +5869,10 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,482 of the workbook's 7,346 hymns, and 25,858 of its 36,876
+So 2,859 of the workbook's 7,723 hymns, and 26,462 of its 37,480
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
-the table (57 from the index, 65 from *Hymnoglypt*), 2,124 whose own title
-is English, and 45 by rules 4 and 5. Before, 334 had one.
+the table (57 from the index, 65 from *Hymnoglypt*), 2,497 whose own title
+is English, and 49 by rules 4 and 5. Before, 334 had one.
 
 The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of
 its rows that no English hymnal has (244 hymns of the Wisconsin Synod's

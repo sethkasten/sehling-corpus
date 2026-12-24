@@ -1709,15 +1709,15 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 37,270 prescriptions from 158 witnesses, in two layers that must be kept apart.
-Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
+The database holds 38,571 prescriptions from 165 witnesses, in two layers that must be kept apart.
+Twenty-four of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
   1555–1569, Pfalz-Zweibrücken 1565, Pomerania 1569, Weissenfels 1578, Nördlingen 1579,
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 36,443 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 37,744 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1944,17 +1944,24 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     Book, for the Use of Evangelical Lutheran Congregations* (Philadelphia, 1868; printing of 1900),
     from five to fifty-three hymns to each, with no chief hymn among them, each named by its row of
     the Lutheran Hymn Index;
-  - for comparison, seventeen Anglican lists, flagged as such: George Wither's songs for the feasts,
-    the saints' days, Rogation and the Ember weeks (*The Hymnes and Songs of the Church*, 1623), Thomas Ken's poems for the Sundays and
-    holy days (*Hymns for all the Festivals of the Year*, 1721), the hymns for each Sunday and holy day
-    of Basil Woodd's *Select Psalms and Hymns*, the second part of his *New Metrical Version of the
-    Psalms of David* (1821; first printed 1794), without the metrical psalms it names for the day,
+  - for comparison, twenty-four Anglican lists, flagged as such: George Wither's songs for the feasts,
+    the saints' days, Rogation and the Ember weeks (*The Hymnes and Songs of the Church*, 1623), the psalms
+    of the Old Version that *The Parish-Clerk's Guide* (1709) finds suited to the feasts and fasts, Thomas Ken's poems for the Sundays and
+    holy days (*Hymns for all the Festivals of the Year*, 1721), Christopher Smart's hymns for the fasts and
+    festivals (1765), William Romaine's psalms for every Sunday (*An Essay on Psalmody*, 1775), the
+    morning psalms of George Hay Drummond and Edward Miller's *Select Portions of the New Version of Psalms*
+    (1798; first printed 1790), the arrangement of psalms and hymns in Basil Woodd's *Psalms of David, and other
+    Portions of the Sacred Scriptures* (third edition, 1800) and the hymns for each Sunday and holy day
+    of his *Select Psalms and Hymns*, the second part of his *New Metrical Version of the
+    Psalms of David* (1821; first printed 1794), a different choice, without the metrical psalms it names for the day,
     Reginald Heber's *Hymns, written and adapted to the weekly church service of the year* (New York,
     1827), the morning hymn of each
     Sunday and holy day of *A Selection of Psalms and Hymns, adapted in portions, for every Sunday and
-    festival of the Church of England*, by a Layman (London, 1829), the hymns of the Sundays and
+    festival of the Church of England*, by a Layman (London, 1829), the psalms and hymns of Thomas Hartwell
+    Horne's *Manual of Parochial Psalmody* (London, 1829) at five places in the service, morning and evening, the hymns of the Sundays and
     festivals of the Diocese of Quebec's *Selection of Psalms and Hymns* (Toronto, 1834), the hymns
-    for the Sundays and holy days of Henry Stretton's *Church Hymns* (London, 1850), the calendar
+    for the Sundays and holy days of Henry Stretton's *Church Hymns* (London, 1850), those of George Rorison's
+    *Hymns adapted to the Church Services* (1860) at seven places in the service, the calendar
     of hymns of Christopher Wordsworth's *The Holy Year* (1864), the hymns that the Kalendar of *The
     Sarum Hymnal* (1868) sets after the third collect of Morning Prayer, those it finds suited to the
     Epistle and Gospel, the arrangement of hymns for every Sunday of *The New Mitre Hymnal* (1875), the seven hymns that *Common Praise* (1893) finds
