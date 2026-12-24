@@ -720,6 +720,31 @@ def main():
          'day; 216 rows on 58 days, one witness; by the German title that stands over the Latvian song, and page, with a '
          'literal English gloss. An old witness for songs in Latvian, loaded after Appendix 8.A was frozen, which it does '
          'not count.', BODY),
+        ('Reval hymnal (1706): the "Vollständiges Revalisches Gesang-Buch", the German hymnal of Reval (Tallinn), its second '
+         'register, of songs on the Epistle and the Gospel: one to nineteen to a day, mostly eight or fewer, beside the parts '
+         'of the book that the day calls for, Advent to the last Sundays after Trinity; 401 rows on 68 days, one witness; by '
+         'first line, and page or number, with a literal English gloss; named as the Dresden hymnal\'s songs are. An old German '
+         'witness, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Tallinn hymnal (1721): "Eesti-Ma Kele Koddo- ning Kirko-Ramat" (Tallinn, 1721), the Estonian hymnal, its second '
+         'register, of the songs for every Sunday and feast: one to seven to a day, commonly four or five, Advent to the 27th '
+         'Sunday after Trinity; 318 rows on 71 days, one witness; by the Estonian first line and page, with a literal English '
+         'gloss; a song is named by its German original, as the hymnal prints it over the song. An old witness for songs in '
+         'Estonian, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Riga hymnal (1764): "Latwiska Dseesmu Grahmata" (Riga: Frölich, 1764), the Latvian hymnal of Livonia, its register of '
+         'the songs on the Gospels of the Sundays and feasts, in German and in Latvian: five to fifteen to a day, commonly eight '
+         'to twelve, Advent to the 27th Sunday after Trinity; 742 rows on 74 days, one witness; by the German first line and '
+         'page, with a literal English gloss. An old witness for songs in Latvian, loaded after Appendix 8.A was frozen, which '
+         'it does not count.', BODY),
+        ('Tartu hymnal (1783): "Tarto-Ma Kele Laulu-Ramat" (1783), the hymnal in the Estonian of Tartu (Dorpat), its register of '
+         'the songs on the Gospel and on the Epistle of each holy day: one to seventeen to a day, commonly nine to thirteen, '
+         'Advent to the 27th Sunday after Trinity; 808 rows on 74 days, one witness; by the Estonian first line and page, with a '
+         'literal English gloss; a song is named by its German original. An old witness for songs in Estonian, loaded after '
+         'Appendix 8.A was frozen, which it does not count.', BODY),
+        ('Courland hymnal (1796): "Kursemmes jauna un pilniga Dseesmu-Grahmata" (Mitau: Steffenhagen, 1796), the Latvian hymnal '
+         'of Courland, its register of the songs for the feasts and Sundays, at home and in church: three to fifteen to a day, '
+         'Advent to the 27th Sunday after Trinity; 695 rows on 74 days, one witness; by the Latvian '
+         'first line and page, with a literal English gloss; a song is named by its German original. An old witness for songs in '
+         'Latvian, loaded after Appendix 8.A was frozen, which it does not count.', BODY),
         ('Guðbrandur, Vísnabók (1612): the psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after '
          'Trinity, that the first part of Guðbrandur Þorláksson\'s book of spiritual verse (Hólar, 1612) gives, "Sunnudaga '
          'Guðspjöll í psálma snúin árið um kring", one to each day, one witness. Its rows give the first lines, with a '

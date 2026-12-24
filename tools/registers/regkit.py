@@ -27,7 +27,8 @@ LABELS = {'Nuernberg 1778 Register': 'Nürnberg hymnal (1778)', 'Frankfurt 1748 
           'Striegau 1749 Register': 'Striegau hymnal (1749)', 'Freylinghausen 1705 Register': 'Freylinghausen hymnal (1705)',
           'Coburg 1763 Register': 'Coburg hymnal (1763)', 'Altenburg 1760 Register': 'Altenburg hymnal (1760)',
           'Braunschweig 1754 Register': 'Braunschweig hymnal (1754)', 'Brieg 1763 Register': 'Brieg hymnal (1763)',
-          'Silesia 1787 Register': 'Silesian hymnal (1787)', 'Elberfeld 1898 Liedertafel': 'Elberfeld hymnal (1898)'}
+          'Silesia 1787 Register': 'Silesian hymnal (1787)', 'Tallinn 1721 Register': 'Tallinn hymnal (1721)', 'Courland 1796 Register': 'Courland hymnal (1796)',
+          'Riga 1764 Register': 'Riga hymnal (1764)', 'Tartu 1783 Register': 'Tartu hymnal (1783)', 'Reval 1706 Register': 'Reval hymnal (1706)', 'Elberfeld 1898 Liedertafel': 'Elberfeld hymnal (1898)'}
 ORD = {1: 'first', 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth',
        10: 'tenth', 11: 'eleventh', 12: 'twelfth', 13: 'thirteenth', 14: 'fourteenth', 15: 'fifteenth', 16: 'sixteenth',
        17: 'seventeenth', 18: 'eighteenth', 19: 'nineteenth', 20: 'twentieth'}
@@ -98,7 +99,7 @@ EXCLUDE = set()      # the list being written: never its own evidence
 # the registers made with this kit, in the order written: each is named from the lists committed before it, so that
 # rerunning an earlier writer gives its committed CSV unchanged
 ORDER = ['Brieg_1763_Register', 'Silesia_1787_Register', 'Cithara_1737_Register', 'Swedish_1695_Psalms_of_the_Day',
-         'Riga_1708_Handbook_Songs', 'Riga_1643_Register', 'Mancelius_1643_Register']
+         'Riga_1708_Handbook_Songs', 'Riga_1643_Register', 'Mancelius_1643_Register', 'Tallinn_1721_Register', 'Courland_1796_Register', 'Riga_1764_Register', 'Tartu_1783_Register', 'Reval_1706_Register']
 def exclude_from(name):
     """leave out of the evidence the list being written and every register written after it"""
     EXCLUDE.update(ORDER[ORDER.index(name):])

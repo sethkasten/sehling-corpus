@@ -1,0 +1,250 @@
+# "Deutsches Register" of the Tartu Estonian hymnal of 1783: the German first lines and the pages of their Estonian versions
+# (DIGAR nlib-digar:102325, pp. 333-336 = scan 337-340). The leaf after p. 336, from "Was" to the end of the alphabet, is missing in the scan:
+# those songs are named from the German lines printed over them (tart1783_gloss.txt).
+Ach alles was Himmel u. | 206
+Ach bleib bey uns Herr J. | 100
+Ach Christe unsre Seeligkeit | 23
+Ach Gott und Herr, wie g. | 135
+Ach Gott mich drückt ein sch. | 59
+Ach Gott vom Himmel si. | 230
+Ach Gott wie manches Herz. | 189
+Ach lieben Christen seyd get. | 251
+Ach mein Jesu sieh ich trette | 277
+Ach! was hab ich ausger. | 139
+Ach was sind wir ohne Jesu | 125
+Ach wie elend ist unser Zeit | 250
+Ach wir armen Sünder | 40
+Allein Gott in der Höh sey E. | 73
+Allein zu dir Herr Jesu Chr. | 138
+Alle Menschen müssen st. | 241
+Als Christus gebohren war | 9
+Amen Gott Vater und S. | 299
+Auf, auf mein Herz mit Fr. | 56
+Auf auf mein Herz zu Gott | 273
+Auf, hinauf zu deiner Fr. | 210
+Auf Leiden folgt die Herrl. | 232
+Auf meinen lieben Gott | 246
+Auf! Seele, Jesu, Gottes L. | 224
+Aus meines Herzens Gr. | 266
+Aus tiefer Noth schrey ich z. | 134
+Befiehl du deine Wege | 93
+Christ der du bist der helle T. | 281
+Christ fuhr gen Himmel | 60
+Christ ist erstanden von d | 55
+Christ ist erstanden von des T. | 53
+Christ lag in Todes Banden | 52
+Christe der du bist Tag und L. | 281
+Christe mein Leben mein h. | 175
+Christum wir sollen loben s. | 12
+Christus der ist mein Leben | 243
+Christus der uns seelig macht | 34
+Collecten | 303
+Da Jesus an dem Creutze st. | 35
+Danket dem Herrn, denn er | 290
+Das alte Jahr vergangen ist | 22
+Das Jesulein soll doch m. | 209
+Das sind die heilgen z. | 102
+Daß du mich diese finstre N. | 260
+Den Vater dort oben, w. | 291
+Der Gnadenbrunn fleust n. | 126
+Der lieben Sonnen Licht u. | 286
+Der Tag hat sich geneiget | 285
+Der Tag ist hin, mein G. | 284
+Der Tag ist hin, mein Jes | 283
+Der Tag vertreibt die finst. | 274
+Des Morgens wenn ich f. | 262
+Die Engel die im Himm. | 79
+Die Nacht ist vor der Thür | 282
+Die Seele Christi heilige m. | 44
+Die Zeit ist nunmehr nah | 257
+Dir, dir Jehovah will ich si | 152
+Du bist ja ganz mein eigen | 178
+Du Friede-Fürst Herr Jes. | 296
+Du hast mir das Herz gen | 226
+Du heilige Dreyfaltigkeit | 262
+Du sagst: ich bin ein Christ | 117
+Durch Adams-Fall ist g. | 124
+Ein feste Burg ist unser Gott | 207
+Ein Kindelein so löbelich | 19
+Ein Kind gebohrn zu Betleh. | 19
+Ein Lämmlein geht und trägt | 47
+Eins ist Noth, ach Herr d. | 169
+Entfernet euch ihr matten K. | 168
+Erbarm dich mein, o H. | 136
+Erhebe dich, o meine Seel | 273
+Erleucht mich Herr mein L. | 112
+Erstanden ist der heilige C. | 57
+Es ist das Heyl uns komm. | 142
+Es ist gewißlich an der Zeit | 7
+Es kostet viel ein Christ zu s. | 159
+Es spricht der unweisen M. | 119
+Es woll uns Gott genädig | 100
+Fahre fort mit Liebes-Schl. | 187
+Fahre fort :,: Zion fahre f. | 195
+Freu dich du Christi Braut | 4
+Freu dich du wehrte Christ. | 31
+Für deinen Trohn trett ich | 275
+Gar lustig jubiliren | 14
+Gelobet seyst du Jesus Christ | 14
+Geh aus mein Herz und s. | 90
+Gott den ich als Liebe kenne | 237
+Gott der Vater wohn uns b. | 72
+Gott des Himmels und d. | 261
+Gott gieb einen milden Reg. | 63
+Gott hat das Evangelium | 8
+Gottlob ein Schritt zur S | 171
+Gott sey gelobet und geben. | 111
+Gott wils machen daß d. | 186
+Guter Hirt wilt du nicht | 173
+Heiligster Jesu, Heilig. | 184
+Helft mir Gottes Güte preis. | 20
+Herr Christ der einige Gott | 89
+Herr, du Himmels-König | 78
+Herr Gott dich loben alle wir | 80
+Herr Gott dich loben wir | 219
+Herr Gott nun sey gepreiset | 293
+Herr ich habe mißgehandelt | 128
+Herr Jesu Christ dich zu u. | 67
+Herr Jesu Christ du höchst | 137
+Herr Jesu Christ ich weis g. | 248
+Herr Jesu Christ wahr M. | 249
+Herr Jesu Christ ich schrey z. | 161
+Herr Jesu Christ der du s. | 298
+Herr Jesu Gnaden-Sonne | 149
+Herr nun lässest du dein | 239
+Heut ist ein angenehmer Tag | 32
+Heut triumphiret Gottes-S. | 50
+Herzliebster Jesu was hast d. | 37
+Herzlich lieb hab ich dich, | 177
+Herzlich thut mich verlang. | 244
+Hilf Gott daß mirs gelinge | 38
+Hilf mir mein Gott, hilf d. | 148
+Hinunter ist der Sonnen s | 287
+Höchster Priester der du dich | 197
+Ich armer Mensch ich arm. | 133
+Ich dank dir lieber Herre | 263
+Ich dank dir schon durch d. | 265
+Ich danke dir Herr Gott i | 264
+Ich hab ihn dennoch lieb | 179
+Ich hab mein Sach Gott h | 246
+Ich komm jetzt als ein arm. | 107
+Ich ruf zu dir Herr Jesu C. | 161
+Ich singe dir mit Herz u. | 214
+Ich steh an deiner Krippen h | 17
+Ich will dich lieben mein. | 176
+Jehovah ist mein Hirt und H. | 97
+Jesu komm doch selbst zu m | 173
+Jesu Kraft der blöden Herz | 123
+Jesu meine Freude | 165
+Jesu meine Liebe | 21
+Jesu meiner Seelen Ruh | 24
+Jesu rufe mich | 29
+Jesu Christus unser Heyland | 49
+Jesus Christus unser Heyl. | 106
+Jesus Christus wahr Gott. | 58
+Jesus meine Zuversicht | 238
+Jetzt leuchtet schon vom H. | 267
+Ihr Kinder des Höchsten w. | 181
+In allen meinen Thaten | 95
+In dich hab ich gehoffet H. | 160
+In dulci jubilo | 15
+Ist Gott für mich so trete | 204
+Kein grösser Trost kan seyn | 141
+Komm Gott Schöpfer heil. | 67
+Komm heil. Geist erfülle d. | 72
+Komm heil. Geist Herre Gott | 69
+Komm, o komm du Geist d. | 71
+Komm Sterblicher betracht | 252
+Kommt her ihr Mensch. | 259
+Kommt her zu mir spricht G | 192
+Kommt last euch den Herr. | 119
+Kyrie, ach Vater aller | 73
+Kyrie eleison | 300
+Lasset uns den Herren preis | 211
+Laßt uns doch nicht begehr. | 167
+Lebt Christus, was bin ich b | 50
+Liebe, die du mich zum Bilde | 81
+Liebster Jesu wir sind hier | 96
+Litaney | 300
+Lobe den Herrn o meine S. | 213
+Lobe den Herrn, den M. | 220
+Lobt Gott ihr Christen allzug. | 13
+Mache dich mein Geist b. | 155
+Meine Hofnung stehet veste | 94
+Meinen Jesum laß ich nicht | 194
+Meine Seel ermuntre dich | 45
+Meine Seel will ihr Leben | 77
+Meine Seel komm in die W. | 202
+Meine Seele erhebet den H | 77
+Meines Lebens beste Freude | 28
+Mein Gott das Herz ich b. | 198
+Mein Heyland nimm m. | 277
+Mein Herzens Jesu m | 26
+Mein Herz sey zufrieden | 191
+Mein Jesu schönstes Leben | 53
+Mir nach spricht Christus n | 183
+Mit Fried und Freud ich f. | 244
+Mitten wir im Leben sind | 240
+Nimm von uns Herr du get. | 296
+Nun bitten wir den h. Geist | 66
+Nun danket alle Gott | 218
+Nun danket all und bring | 217
+Nun freut euch Gottes-K. | 61
+Nun freut euch lieben Chr. | 85
+Nun Gottlob! es ist vollbr | 96
+Nun kommt der Heyden Heyl. | 5
+Nun last uns den Leib beg. | 253
+Nun last uns gehn und tret. | 21
+Nun last uns Gott den H. | 292
+Nun lobet, lobet Gott | 218
+Nun lob mein Seel den H. | 217
+Nun ruhen alle Wälder | 280
+Nun sich der Tag geendet h. | 288
+Nun tretten wir ins neue J. | 23
+O du allersüste Freude | 69
+O Durchbrecher aller Band | 146
+O Gott du frommer Gott | 150
+O Gott wir danken dein | 294
+O Haupt voll Blut und W. | 40
+O heilig, heilig, heilig W. | 271
+O heiliger Geist keht bey u. | 68
+O Herre Gott dein göttlich | 101
+O Jesu Christ mein schönst. | 87
+O Jesu du mein Bräutigam | 110
+O Jesu mein Bräutigam w. | 201
+O Jesu süsses Licht | 270
+O Lamm Gottes unschuldig | 42
+O Mensch wie ist dein Herz b. | 99
+O Traurigkeit, o Herzeleyd | 44
+O Ursprung des Lebens | 174
+O was für ein herrliches W. | 222
+O Welt sieh hier dein Leben | 42
+O wie seelig seyd ihr doch i. | 254
+Ringe recht wenn Gottes G. | 163
+Schmücke dich, o liebe Seele | 108
+Seelen Bräutigam | 84
+Seyd zufrieden lieben Brüd. | 16
+Sey Lob, Preist, Ehr | 74
+Sey mir tausendmal gegr. | 47
+Sie hie bin ich, Ehren-Kön. | 153
+Singen wir aus Herzens G. | 292
+Solt ich meinen Gott nicht si. | 82
+So wahr ich lebe spricht d. | 134
+Straf mich nicht in dein. | 127
+Tröstet, tröstet meine lieben | 76
+Unser Herrscher unser König | 228
+Valet will ich dir geben | 243
+Vater unser im Himmelr. | 105
+Vom Himmel hoch da komm | 10
+Vom Himmel kam der Eng. | 12
+Von Gott will ich nicht lass. | 203
+Vor Gericht Herr Jesu st. | 146
+Wach auf mein Herz und si. | 267
+Wacht auf ihr Christen alle | 6
+Wär Gott nicht mit uns d. | 228
+Walts Gott! mein Werk i. | 278
+Wann endlich eh es Zion m. | 233
+Warum sollt ich mich d. | 208
+# from the missing leaf, as printed over the songs (two songs with one opening: Nicolai's, "Oh nüüd paistap meile kauniste", and the morning hymn, "Nüüd paistap meile illusast")
+Wie schön leuchtet der Morgenstern | 221
+Wie schön leuchtet der Morgenstern vom Firmament | 269

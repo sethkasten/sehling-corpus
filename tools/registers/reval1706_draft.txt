@@ -1,0 +1,552 @@
+# "Das II. Register" of the Vollständiges Revalisches Gesang-Buch (1706; Göttingen, PPN660949512), images 1227-1236: "So einem frommen Kinde
+# GOttes insonderheit vor- oder nach Erklärung der Episteln und Evangelien, zu weiterm nachsinnen derselben zu schönen Meditationibus und
+# erwündschten Seelen-Vergnügungen gute Anleitung giebet". Read by eye.
+# [n] the image; @ a day as headed; E / G the songs on the Epistle / the Gospel ("-": neither is named); "song | page"; "# numbers" the songs
+# the list names by the numbers they bear in the book; "> words" a run of such numbers (a part of the book) or a direction
+[1227]
+@ Domin. 1. Adv.
+E
+# 115
+Ach höchster GOtt verleihe | 114
+# 464
+GOtt gieb mir zu | 759
+G
+Ach Gott dessen treu | 265
+> 265. biß No. 282
+Du schenckest dich mir | 285
+@ 2. Adv.
+E
+HErr Christ man dancket | 325
+Nun liebe seel nun ist es zeit | 325
+# 546 548 960
+G
+Ach GOtt thu dich erbarmen |
+> Ach GOtt thu dich erbarmen biß 1109
+Wacht auff rufft uns |
+@ 3. Adv.
+E
+Gelobet seyst du GOtt | 540
+Gelobet sey GOtt mit freuden | 542
+Auff dancke mein gemüth | 970
+G
+HErr Christ man dancket dir | 325
+Nun liebe seel nun ist es zeit | 325
+Gelobet seyst du GOtt | 540
+# 548 960
+@ 4. Adv.
+E
+Gedult ist euch von | 757
+Solt es gleich bißweilen scheinen | 813
+Schweige mein gemüth | 915
+# 906 913
+G
+> Sieh den 3. Advent
+[1228]
+@ 5. Weinacht-Fest.
+> Uber die Weinacht-Lieder führen einen frommen Christen zur heil. Andacht
+E
+# 115 751 464 321 322 546
+G
+> 240. biß 257
+# 299
+@ Weinacht-Fest II.
+E
+# 311 807 855 940 941
+G
+# 780 781 783 867 899
+@ Weinacht-Fest III.
+E
+# 801 813 814
+G
+# 750 799 905 906 713 240 257
+@ Sont. nach dem Christag.
+E
+Bleib doch hier ach bleib doch | 723
+JEsum hab ich mir erwehlet | 737
+# 727
+> 728. biß 734
+G
+O liebes kind o süsses kind | 247
+> 247. biß No. 257
+@ Neu Jahr.
+E
+Bleib hier ach bleib doch hier | 723
+Wo ich nur geh und wo ich | 832
+G
+> No. 258. biß 282
+@ Sonnt. nach dem Neuen Jahr.
+E
+Das ist mir hertzlich lieb | 725
+G
+Ach bleib bey uns Herr Jesu | 635
+Mein GOtt ich dancke dir | 649
+> No. 635. biß 699
+> 591. biß 595
+@ Heil. 3. König Tag.
+E
+Glück zu der frommen heyden | 324
+> 320. biß No. 324
+G
+Ach JEsu dessen treu | 265
+> 265. biß 282
+@ 1. Sont. nach Epiphan.
+E
+Christo hat mein leben | 724
+JEsu allerliebstes Leben | 834
+# 822 889 943
+G
+Diß sind die heil. 10. Gebot | 565
+> 565. biß No. 576
+# 718 722
+@ 2. Sont. Epiphan.
+E
+Ach höchster GOtt verleihe mir | 114
+# 464
+GOtt gib mir zuerk. | 759
+[1229]
+G
+Wie schön ists doch Herr Jesu | 825
+# 812 815 816 817
+@ 3. Sont. Epiphan.
+E
+Sey nicht stoltz o Christen-seel | 810
+Gedult ist euch von nöthen | 757
+# 799 905 906 913
+G
+Ach sieh wie ich in diesem Nu | 597
+> 597. biß No. 600
+> No. 108. biß 192
+@ 4. Sont. Epiphan.
+E
+Diß sind die heil. 10. Gebot | 565
+> 565. biß No. 576
+G
+Ach bleib bey uns Herr Jesu | 635
+> No. 635. biß 699
+@ 5. Sont. Epiphan.
+E
+JEsu JEsu du mein leben | 291
+JEsu meine lust und wonne | 294
+# 296 302 310 312 732
+G
+> No. 635. biß 699
+@ 6. Sonnt. Epiphan.
+E
+Verzage nicht du häufflein | 679
+> 679. biß 688
+# 690 696
+G
+Liebster JEsu hertzliche wonne | 306
+O JEsu süß wer dein gedenckt | 313
+# 314 725
+@ Sont. Septuages.
+E
+Sey getreu halt seinen bund | 837
+# 446
+Wilt du von deinen plagen | 940
+G
+Ach der seelen tieffe noth | 695
+> 695. biß No. 715
+# 721
+@ Sont. Sexages.
+E
+Ach was soll ich sünder machen | 287
+Wohl mir JEsus meine freude | 323
+G
+> No. 635. biß 699
+@ Sont. Esto mihi.
+E
+Wenn einer alle kunst | 823
+Ich ruff zu dir HErr JEsu Christ | 148
+G
+Ach der seelen tieffe noth | 695
+> 695. biß No. 715
+# 721
+@ Sont. Invocavit.
+E
+JEsu JEsu du mein leben | 291
+[1230]
+JEsu meine lust und wonne | 294
+JEsu meiner seelen wonne | 297
+# 302 312 732 332 334 339 358
+G
+Meinen JEsum der sich hat | 310
+So komm o liebster komm o held | 317
+Seelig ist die seele | 319
+# 828 835 344 952 993 956
+@ Reminiscere.
+E
+Diß sind die heil. 10. Gebot. | 565
+> 565. biß No. 576
+G
+Meinen JEsum der sich hat | 310
+# 315 316 828
+> NB. Sieh anfechtung des satans III. Regist.
+@ Oculi.
+E
+Wenn einer alle kunst | 823
+G
+Ach GOtt der satan giebt | 841
+Ach JEsu ach ich klage dir | 846
+# 309 315 316
+@ Lætare.
+E
+HErr Christ man dancket dir | 325
+Nun liebe seel nun ist es zeit | 325
+# 546 548 960
+G
+Wohl dem der in Gottes furcht | 829
+Zweyerley bitt ich von dir | 833
+Sorge Vater sorge du | 920
+@ Judica.
+E
+Ach fürwahr er der Herr Christ | 331
+Ach HErr wie schrecklich ist dein | 332
+> 332. biß 358
+# 430
+G
+Liebster JEsu hertzliche wonne | 306
+O JEsu süß wer dein gedenckt | 313
+# 311 725 807 827 855
+@ Palm Sonntag
+E
+# 797
+G
+> Paßions-Lieder
+@ Grün-Donnerstag.
+-
+Der am creutz ist meine liebe | 289
+Jesu komm doch selbst zu mir | 291
+# 291 297 307 614
+G
+Ach fürwahr er der Herr Christ | 331
+Ach Herr wie schrecklich | 322
+[1231]
+@ Char-Freytag.
+-
+Ach stirbt denn so mein allerliebstes | 334
+Ach wer hengt hier so todten | 335
+Fliesset ihr thränen fliesset | 357
+Nun giebt mein JEsus gute nacht | 394
+Nun o HErr JEsu ist vollbracht | 395
+O traurigkeit o hertzeleyd ist das ec. |
+@ Heil. Oster-Fest.
+E
+Ach höchster GOtt verleihe mir | 114
+GOtt gieb mir zu erkennen | 759
+Merck auff mein hertz hör | 469
+# 288 293 296
+G
+> No. 438. biß 477
+# 1121
+@ 1. Sontag nach Ostern.
+E
+Auff meinen lieben GOtt | 942
+Was offt die menschen dencken | 968
+Trau deinem lieben GOtt | 657
+G
+> No. 438. biß 477
+@ 2. Sont. nach Ostern.
+E
+HErr Christ man danckt | 325
+Nun liebe seel nun ist es zeit | 325
+# 546 548 960
+G
+Der HErr ist mein getreuer ec. | 644
+@ 3. Sont. nach Ostern.
+E
+Sey fromm/gerecht/getreu | 814
+# 814
+Wol dem/ der ohne wandel | 828
+G
+Ich steck in einer tieffen | 149
+Laß nicht so starck o HErr | 162
+JEsu meiner seelen ruh | 296
+# 298 580 190 804 932 957 946
+@ 4. Sont. nach Ostern.
+E
+Das ist mir hertzlich lieb | 725
+Nun dancket alle GOtt | 1008
+# 1012 785
+G
+> No. 701. biß 709
+@ 5. Sont. nach Ostern.
+E
+Ach lehre mich o treuer GOtt | 562
+Ach bleib bey uns HErr JEsu Christ | 635
+> 635. biß No. 641
+# 647
+[1232]
+G
+Ach Vater unser GOtt | 576
+> No. 580. biß 590
+@ Himmelfahrt Christi
+G+E
+> von No. 478. biß 497
+@ 6. Sont. nach Ostern
+E
+Ach höchster GOtt verleihe | 114
+Bedenck doch alle tage | 746
+Merck auff mein hertz hör | 469
+G
+Meinen JEsum laß ich nicht | 312
+# 807 827 855 940 941 1010
+@ Heil. Pfingst-Fest.
+E
+> 498. biß 524
+G
+Bleib hier ach bleib doch hier | 723
+Wo ich nur geh und wo ich | 832
+> No. 498. biß 524
+@ II. Festtage
+E
+> 498. biß 524
+G
+das ist mir hertzlich lieb | 725
+O welch ein unvergleichlich | 595
+# 1012 785
+@ III. Fest.
+E
+> Fest-Lieder
+G
+Christo hat mein leben | 724
+JEsu aller liebstes leben | 834
+# 822 809 943
+@ Heyl. Dreyeinigkeit.
+E
+HErr Christ der einge GOttes | 711
+G
+> No. 525. biß 543
+> 701. biß 709
+@ 1. Trinitat.
+E
+Ach last uns doch | 742
+Was GOtt thut das ist wohl | 838
+G
+Verzage nicht o frommer Christ | 957
+Warum betrübst du dich | 961
+# 945 745 798
+@ 2. Trinit.
+E
+wen einer alle kunst | 823
+G
+Ach bleib bey uns HErr JEsu | 635
+> No. 635. biß 679
+@ 3. Trinitat.
+E
+Meinen JEsum der | 310
+So komm o liebster komm o held | 317
+# 316 828 835
+G
+Ach sey mir gnädig HErr | 120
+Hilff mir mein GOtt hilff | 144
+> No. 597. biß 600
+[1233]
+@ 4. Trinitat.
+E
+Ich steck in einer | 149
+Laß nicht so starck o HErr | 162
+# 932 956 946
+G
+Diß sind die heil. 10. gebot | 565
+> 565. biß 576
+@ 5. Trinitat.
+E
+Ich ruff zu dir | 148
+Last uns alle frölich | 264
+G
+GOtt du hast mich gesetzet | 760
+Hab danck o frommer GOtt | 762
+HErr du wollest lehren | 767
+# 754 791 802 966
+@ 6. Trinitat.
+E
+JEsu JEsu du | 291
+JEsu meine lust und wonne | 294
+# 296 302 310 312 732
+G
+Aus der seelen tiefe noth | 695
+> 695. biß No. 715
+# 731
+> auch 571 biß 576
+@ 7. Trinitat.
+E
+Ach höchster Gott | 114
+# 751
+Merck auff mein hertz | 469
+G
+O GOtt mein schöpffer edeler | 804
+Vergebens ist all müh | 815
+GOtt du stiffter aller wonne | 979
+@ 8. Trinitat.
+E
+JEsu JEsu du mein | 291
+# 293 296 302 910 312
+G
+Ach bleib bey uns HErr JEsu | 635
+> No. 635. biß 699
+@ 9. Trinitat.
+E
+Sey fromm gerecht | 814
+# 813
+Wohl dem Menschen der | 829
+G
+> Von 635. biß 699
+@ 10. Trinitat.
+E
+Ich wil des HErrn | 883
+Ich dancke dir mit freud | 887
+G
+Ich steck in einer tieffen | 149
+Laß nicht so starck o HErr | 162
+JEsu meiner seelen ruh | 296
+# 298 580 590 804 829 831 833 840 856
+@ 11. Trinit.
+E
+Das ist mir hertzlich lieb | 725
+G
+> No. 597. biß 600
+# 121 141 187
+> 108. biß 192
+@ 12. Trinit.
+E
+> No. 571. biß 576
+[1234]
+G
+> No. 701. biß 709
+# 710
+Nun freut euch lieben Christen | 714
+Wer will was GOtt aus | 722
+@ 13. Trin.
+E
+Ihr hohen berge lehret | 790
+# 781
+Kommt last euch den Herren lehren | 797
+G
+> No. 701. biß 709
+# 715
+Nun freut euch lieben Christen | 714
+Wer will was GOtt auserwehlet | 722
+@ 14. Trin.
+E
+Meinen JEsum der sich | 310
+So komm o liebster komm o held | 317
+# 316 828 835
+G
+> No. 108. biß 192
+@ 15. Trinit.
+E
+Wenn einer alle kunst | 823
+G
+> No. 580. biß 590
+> 701. biß 709
+@ 16. Trinit.
+E
+Ich steck in einer | 149
+Ach Vater unser GOtt | 576
+# 155 295 590 804
+G
+Ach GOtt wenn ich bey mir | 1089
+Wer nur den lieben GOtt | 965
+# 941
+> 1075. biß 1104
+@ 17. Trinit.
+E
+# 809
+G
+> No. 635. biß 699
+Meinen JEsum laß ich nicht | 312
+Was trotzest du tyrann doch | 820
+@ 18. Trinit.
+E
+Ich ruff zu dir HErr | 148
+Sey getreu halt seinen bund | 837
+Wilt du von deinen plagen | 940
+G
+> No. 571. biß 576
+@ 19. Trinit.
+E
+Ach höchster GOtt | 114
+GOtt gib mir zuerkennen | 759
+Merck auff mein hertz hör | 469
+G
+> No. 108 biß 192
+Ach was sol ich sünder machen | 287
+Bleib JEsu liebster JEsu | 288
+@ 20. Trinit.
+E
+Sey fromm gerecht | 814
+# 813
+Und wohl dem Menschen der | 829
+[1235]
+G
+> 635 biß 699
+# 321 322
+Gelobet seyst du GOtt | 540
+Gelobet sey GOtt mit freud | 542
+Auff dancke mein gemüth | 970
+@ 21. Trinit.
+E
+Meinen JEsum der sich hat | 310
+So komm o liebster komm o held | 317
+# 316 828 835
+G
+> N. 108 biß 192
+> 780. biß 783
+Kommt last euch den HErrn lehren | 794
+@ 22. Trinit.
+E
+Wie ein hirsch | 193
+JEsus ist mein freuden | 302
+# 318 746 441 927
+G
+Ich ruff zu dir HErr JEsu | 148
+Mein GOtt ich habe mir gar | 798
+> No. 108. biß 192
+@ 23. Trinit.
+E
+# 184 300 316 746 441 927
+G
+Meinen JEsum laß ich nicht | 312
+Was trotzest du tyrann | 820
+Ach GOtt/ach GOtt/ach hast du | 840
+# 855
+> 635. biß 699
+@ 24. Trinit.
+E
+Das ist mir hertzlich | 725
+# 785
+Nun dancket alle GOtt | 1008
+Alles was mir GOtt gegeben | 1022
+G
+> No. 701 biß 715
+# 1075 1104
+@ 25=26=27. Trinit.
+E
+> No. 1105 biß 1109
+G
+# 184 300 318 746 841 927 733
+@ Maria Reinigung.
+E
+> No. 327. biß 331
+G
+Mit fried und freud ich | 329
+Wil es mein GOtt | 939
+> No. 1075. biß 1104
+@ Johannis des Täuffers
+E
+> No. 591. biß 595
+G
+> No. 958. biß 1014
+# 1122
+[1236]
+@ Maria Heimsuchung.
+-
+> No. 549. biß 553
+# 713
+@ Michaeli.
+E
+> No. 554. biß 561
+# 566
+G
+# 288 293 296 302 310 312 732

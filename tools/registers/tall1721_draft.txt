@@ -1,0 +1,417 @@
+# The Sunday list of the Tallinn Estonian hymnal of 1721: "II. Register öppetab, Missuggused Laulud igga Pühhapäwal ning Pühhide Aial
+# tullewad laulda" (DIGAR, nlib-digar:111522, images 179-186), read by eye.
+# The leaf that this scan lacks after image 181 left (Invocavit to Easter Day) is from the library's second copy, nlib-digar:100522, images 328-329.
+# [n] the image ("of copy 2", of that copy); @ a day as headed; > a direction, or a part of the book sung there; else a song | its page in the hymnal
+[179]
+@ Essimessel Kristusse Tullemisse Pühhal.
+Kuis pean wastowotma sind | 3
+Nüüd tulgo önnisteggia | 7
+Nüüd risti koggodus, sul olgo | 6
+Nüüd paistab meile kauniste | 202
+Tulle nüüd taewast, armas Jesus jälle | 9
+@ II. Tullemisse Pühhal.
+Jubba kä on wiimsed aiad | 10
+Nüüd touskem patto waewast | 11
+Se kallis armo-öppetus | 12
+Se aeg on töëst ukse ees | 235
+@ III. Tullemisse Pühhal.
+Oh Kristus lunnastaja | 53
+Oh Adam sinno eksitus | 145
+So sanna, se on seggane | 100
+Kui Jummal siin ei kanna hoolt | 198
+@ IV. Tullemisse Pühhal.
+So süddant innimenne nüüd | 8
+Need wallatummad kiitlewad | 201
+Meil tulleb abbi Jummalast | 199
+Kui Jesus sure armoga | 112
+@ Joulo Aial. I. Pühhal.
+> Joulo Laulud, wata 14
+@ II. Pühhal.
+So sanna, se on seggane | 100
+Oh Jummal, wata heldeste | 206
+Kui Jummal siin ei kanna hoolt | 198
+Se Joulo pääw on römust suur | 24
+Ma tullen taewast üllewelt | 18
+@ III. Pühhal.
+Nüüd olle Jesus kidetud | 22
+Nüüd Jummalale auustust | 20
+Oh Kristus lunnastaja | 53
+Ma tännan keigest süddamest | 16
+@ Pühhapäwal pärrast Joulo.
+> Joulo Laulud 14
+Mo armas Jesus minno rööm | 43
+Oh Jesus armo walgus | 175
+Jesus minno römustus, maggus | 38
+Ei ma muud siin ilmas tahha | 32
+@ Uel Aastal ehk Neäri Pühhal.
+> Ue Aasta Laulud 27
+Oh Jummal mitto önnetust | 192
+Oh Jesus sinno mällestus | 46
+Oh minno armas Jesuken | 48
+Jesus keige üllem hä | 37
+[180]
+@ Pühhapäwal pärrast Neäri Pühha.
+Kui Jesus sure armoga | 112
+Keik kallis hinge önnistus | 141
+Oh Adam sinno eksitus | 145
+Ni sündko minno assi | 167
+@ Kolme Kunninga Pühhal.
+Jesus hüa mind Ilmast | 51
+Nüüd olle Jesus kidetud | 22
+Nüüd paistab meile kauniste | 202
+So sanna meile kinnita | 208
+Need wallatummad kiitlewad | 201
+Jummal wäggew wallitseja | 197
+Herodes, miks sa ehmatad | 289
+@ I. Pühhapäwal pärrast kolme Kunninga Pühha.
+Need kümme käsko moistkem | 102
+Kui Jummalaga püad sa | 101
+Oh Kristus lunnastaja | 53
+Oh minno armas Jesuken | 48
+Sion kaebab sures häddas | 207
+Üks on tarwis, armas Jummal | 187
+@ II. Pühhapäwal pärrast kolme Kunninga Pühha.
+Mis waewab sinno süddant | 156
+Ön sul, kui kartad Jummalat | 171
+Kes Jummalat ni lasseb tehha | 152
+Ma hüan Jesus appi sind | 155
+Nüüd paistab meile kauniste | 202
+@ III. Pühhapäwal pärrast kolme Kunninga Pühha.
+Mo päle heita armo nüüd | 126
+Mo Jummal hallasta mo pääl | 124
+Oh Jummal tulle armoga | 206
+Oh Adam sinno eksitus | 145
+Oh helde armo Issa sind | 296
+@ IV. Pühhapäwal pärrast kolme Kunninga Pühha.
+Oh Jummal wata heldeste | 206
+Kui Jummal siin ei kanna hoolt | 198
+Kui meil on püsti hädda kääs | 278
+So päle Issand lotan ma | 193
+Sion kaebab sures häddas | 207
+@ V. Pühhapäwal pärrast kolme Kunninga Pühha.
+Mis hädda woib meil sündida | 200
+Need wallatummad kiitlewad | 201
+Jummal Issa meile jä | 94
+Jesus oh aita! et woimust woin | 149
+@ VI. Pühhapäwal pärrast kolme Kunninga Pühha.
+Sa aeg on töëst ukse ees | 235
+Keik tulge minno jure nüüd | 189
+Nüüd paistab meile kauniste | 202
+Hinge peioke, Helde Jesuke | 35
+@ Maria Puhhastamisse Pühhal ehk Küünla Päwal.
+Jummala mele pärrast siit ma | 52
+[181]
+Oh Kristus lunnastaja | 53
+Kui surma tund on ukse ees | 221
+Oh risti rahwas kannata | 231
+Ma-ilm ei holi sest | 290
+@ Septuagesima. Ühheksamal Pühhapäwal enne Kristusse üllestousmisse Pühha.
+Keik kallis hinge önnistus | 141
+Oh Adam sinno eksitus | 145
+Oh Jummal wata heldeste | 206
+Ma hüan Jesus appi sind | 155
+@ Sexagesima. Kahheksamal Pühhapäwal enne Kristusse üllestousmisse Pühha.
+So sanna se on seggane | 100
+Oh Jummal tulle armoga | 206
+So sanna meile kinnita | 208
+Oh Issand, suur on sinno arm | 204
+@ Quinquagesima. Paasto Pühhapäwal.
+> Laulud Jesusse Kannatamissest 54
+So pole Issand süddamest | 136
+Meilt armas Jummal pöra | 279
+Keik tulge minno jure nüüd | 189
+Oh kui waesed waewalissed | 131
+Jesus surma ärrawoitja | 291
+@ Invocavit. Essimessel pühhapäwal Paastus.
+Meil tulleb abbi Jummalast | 199
+[328 of copy 2]
+So päle Issand lotan ma | 193
+Jummal Issa meile jä | 94
+Jesus oh aita! et woimust woin | 149
+Jesus römustaja | 405
+Walmista mo waim end nüüd | 301
+@ Reminiscere. Teisel Pühhapäwal Paastus.
+Kes Jummalat ni lasseb tehha | 152
+Oh Issa taewa rigi sees | 111
+Mis waewab sinno süddant | 156
+Sion kaebab sures häddas | 207
+@ Oculi. Kolmandal Pühhapäwal Paastus.
+So päle Issand lotan ma | 193
+Meil tulleb abbi Jummalast | 199
+Jummal Issa meile jä | 94
+Ma hüan Jesus! appi sind | 155
+So sanna se on seggane | 100
+@ Lætare. Neljandal Pühhapäwal Paastus.
+Oh mötle, mis ma teinud | 63
+Mo südda, miks sa murretsed | 163
+Kes Jummalat ni lasseb tehha | 152
+Mis hädda woib meil sündida | 200
+@ Maria Kulutamisse Pühhal.
+Oh Kristus lunnastaja | 53
+Nüüd kitus olgo Jummalal | 5
+Nüüd kiitgem Kristust ussinast | 21
+Nüüd tulleb önnisteggia | 7
+[329 of copy 2]
+Nüüd risti rahwas laulage | 143
+Nüüd paistab meile kauniste | 202
+@ Judica. Wiendal Pühhapäwal Paastus.
+Ei lahku minna sinnust | 148
+Oh Jummal wata heldeste | 206
+Kui Jummal siin ei kanna | 198
+Oh Issand suur on sinno arm | 204
+So sanna se on seggane | 100
+Mo Jesus Jummal lihha sees | 226
+Kui Jummal meil ei olleks nüüd | 303
+@ Palmarum. Kuendal Pühhapäwal Paastus.
+> Wata laulud Kristusse tullemissest 3
+@ Surel Neljal Päwal.
+Oh Jummal tulle sinna | 61
+Mo päle heita armo nüüd | 126
+Kristus, ke meid önsaks | 55
+> Pühha öhto söömaia laulud 113
+@ Surel Redil.
+Oh leinagem ning kaebagem | 69
+Oh wata innimenne | 65
+Üks tallekenne leppitas | 67
+Oh süta Tal, oh Jesus | 64
+So hing, oh Jesus! tehko mind | 67
+@ Kristusse üllestousmisse Essimessel Pühhal.
+> Laulud Jesusse Üllestousmissest 70
+[181]
+@ Teisel Pühhal.
+Oh Jesus sinno mällestus | 46
+Oh minno armas Jesuken | 48
+Mo omma sinna olled | 300
+@ Kolmandal Pühhal.
+> Laulud Jesusse üllestousmissest 70
+Hinge peioke, Helde Jesuke | 35
+Wotta Issandat nüüd kita | 77
+Nüüd risti rahwas laulage | 143
+@ Essimessel Pühhapäwal pärrast Kristusse Üllestousmist.
+> Laulud Jesusse üllestousmissest 70
+So päle üksnes Jesuke | 135
+Keik tulge minno jure nüüd | 189
+Se Jummala Poeg Jesus töëst | 76
+@ II. Pühhapäwal pärrast Kristusse Üllestousmist.
+Ei lahku minna sinnust | 148
+Mis hädda woib meil sündida | 200
+Mo armas Jesus minno rööm | 43
+Mis olled sinna armas Jesus teinud | 56
+@ III. Pühhapäwal pärrast Kristusse Üllestousmist.
+Keik tulge minno jure nüüd | 189
+Sion kaebab sures häddas | 207
+Ei lahku minna sinnust | 148
+Keik sündko ninda ikka mul | 152
+Ma hüan Jesus appi sind | 155
+[182]
+@ IV. Pühhapäwal pärrast Kristusse Üllestousmist.
+Nüüd risti rahwas laulage | 143
+Keik kallis hinge önnistus | 141
+So waimo Issa läkkita | 91
+Oh pühha Waim meil tulle ka | 85
+Oh Jummal loja pühha Waim | 84
+@ V. Pühhapäwal pärrast Kristusse Üllestousmist.
+Oh Issa taewa rigi sees | 111
+So päle Issand lotan ma | 193
+Nüüd risti rahwas laulage | 143
+Ma hüan Jesus appi sind | 155
+@ Kristusse Taewaminnemisse Pühhal.
+> Laulud Kristusse taewaminnemissest 79
+Mo hing oh röömsast kita | 212
+Nüüd risti rahwas laulage | 143
+Oh Jesuke! so järrele | 293
+@ VI. Pühhapäwal pärrast Kristusse Üllestousmist.
+Oh sa ello Waim meil tulle | 87
+Meil tulleb abbi Jummalast | 199
+Kui Jummal siin ei kanna hoolt | 198
+So sanna meile kinnita | 208
+So sanna se on seggane | 100
+@ Nellipühhi Essimessel Pühhal.
+> Laulud pühhast Waimust 84
+Sa olled wiimsekski | 50
+Oh minno armas Jesuken | 48
+> Laulud Jesussest 32
+@ Teisel Pühhal.
+Pühha Waim sa ainus abbi | 89
+Nüüd kitus olgo Jummalal | 5
+Oh Adam sinno eksitus | 145
+Oh kui waesed waewalissed | 131
+Jummal wäggew wallitseja | 197
+@ Kolmandal Pühhal.
+Mis hädda woib meil sündida | 200
+Mo armas Jesus minno rööm | 43
+Need wallatummad kiitlewad | 201
+Üks on tarwis armas Jummal | 187
+Oh Jummal tulle armoga | 206
+@ Kolmaino Jummala Pühhal.
+Mo päle heita armo nüüd | 126
+Tulge risti innimessed | 185
+Teie kurjad innimessed | 137
+Jummal Issa meile jä | 94
+Nüüd te mind pühhaks armoga | 306
+@ Essimessel Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Mo südda miks sa murretsed | 163
+Keik tulge minno jure nüüd | 189
+Mo armastan oh Jummal sind | 222
+Keigis paigus, kus ma seisan | 221
+Oh tulge innimessed | 237
+[183]
+@ II. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh Jummal wata heldeste | 206
+Need wallatummad kiitlewad | 201
+Keik tulge minno jure nüüd | 189
+Mis hädda woib meil sündida | 200
+Üks on tarwis armas Jummal | 187
+@ III. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+So pole Issand süddamest | 136
+Ni kui ma ellan töeste | 127
+Oh armas Jummal awwita | 172
+So päle üksnes Jesuke | 135
+Mo päle heita armo nüüd | 126
+Issand kurja ollen teinud | 293
+Issand omma wihha sees | 295
+@ Ristia Johannese ehk Jani Päwal.
+Kidetud olgo Issand Israeli Jummal | 95
+Mo hing, oh röömsast kita | 212
+Nüüd paistab meile kauniste | 202
+Oh Jesus armo walgus | 175
+@ IV. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Need kümme käsko moistkem | 102
+Kui Jummalaga püad sa | 101
+Tulge risti innimessed | 185
+Ma hüan Jesus appi sind | 155
+Oh wagga Jummal, ke | 182
+@ Maria Katsmaminnemisse ehk Heina-Maria Päwal.
+Minno hing auustab wägga Issandat | 96
+Nüüd kiitkem Kristust ussinast | 21
+Mo hing hääd kaunid laulud | 210
+@ V. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh Jummal tulle armoga | 206
+Mo Südda, miks sa murretsed | 163
+Ei lahku minna sinnust | 148
+Kes Jummalat ni lasseb tehha | 152
+@ VI. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Need kümme käsko moistkem | 102
+Tulge risti innimessed | 185
+Oh Issa taewa rigi sees | 111
+Oh armas Jummal awwita | 172
+Keik kallis hinge önnistus | 141
+@ VII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Nüüd paistab meile kauniste | 202
+Oh Kristus lunnastaja | 53
+Mo hing oh röömsast kita | 212
+Mo südda, miks sa murretsed | 163
+@ VIII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+So sanna se on seggane | 100
+Need wallatummad kiitlewad | 201
+[184]
+Kui Jummal siin ei kanna hoolt | 198
+Oh Jesus armo walgus | 175
+Jummal wäggew wallitseja | 197
+Se kallis armo-öppetus | 12
+@ IX. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Se aeg on töëst ukse ees | 235
+Tulge risti-innimessed | 185
+Oh wagga Jummal, ke | 182
+Se kallis armo-öppetus | 12
+@ X. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh Jummal wata heldeste | 206
+Oh armas Jummal awwita | 280
+Oh Jesus rahho andia | 281
+Oh Issand suur on sinno arm | 204
+Meilt armas Jummal pöra | 279
+@ XI. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Mo päle heita armo nüüd | 126
+So pole Issand süddamest | 136
+Mo Jummal, hallasta mo pääl | 124
+Need wallatummad kiitlewad | 201
+Keik kallis hinge önnistus | 141
+@ XII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh Adam sinno eksitus | 145
+Oh kui waesed waewalissed | 131
+Kui meil on püsti hädda kääs | 278
+Mo hing oh röömsast kita | 212
+Keik teeb hästi Jummal | 297
+@ XIII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Tulge risti innimessed | 185
+Nutta innimenne rasked | 58
+Mo päle heita armo nüüd | 126
+Oh Kristus lunnastaja | 53
+Ei ma muud siin Ilmas tahha | 32
+Helde Jesuke, Sinno suggune | 33
+@ XIV. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh Adam sinno eksitus | 145
+Mo Jummal hallasta mo pääl | 124
+Meilt armas Jummal pöra | 279
+So pole Issand süddamest | 136
+Oh wotkem Jummalat | 216
+@ XV. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh mötle, mis ma teinud | 63
+Mo südda, miks sa murretsed | 163
+Mis waewab sinno süddant | 156
+Kes Jummalat ni lasseb tehha | 152
+Miks mo südda ennast waewab | 298
+@ XVI. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+> Laulud surmast ning üllestousmissest 219
+[185]
+Oh Adam sinno eksitus | 145
+@ XVII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Need kümme käsko moistkem | 102
+Kui Jummal siin ei kanna hoolt | 198
+Need wallatummad kiitlewad | 201
+@ Mihkli Päwal.
+Need Inglid taewa walgusses | 97
+Kui Jummal siin ei kanna hoolt | 198
+Keik tulge minno jure nüüd | 189
+@ XVIII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh Kristus lunnastaja | 53
+Need kümme käsko moistkem nüüd | 201
+Keik kallis hinge önnistus | 141
+So päle üksnes Jesuke | 135
+@ XIX. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Keik tulge minno jure nüüd | 189
+Oh Adam sinno eksitus | 145
+Oh kui waesed waewalissed | 131
+Oh Jesus armo walgus | 175
+@ XX. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Nüüd paistab meile kauniste | 202
+Oh Jummal wata heldeste | 206
+So sanna se on seggane | 100
+Se kallis armo-öppetus | 12
+Need wallatummad kiitlewad | 201
+@ XXI. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh Jummal! sinno pääl | 230
+Keik sündko ninda ikka mul | 152
+Mo hing hääd kaunid laulud | 210
+Ma hüan Jesus appi sind | 155
+@ XXII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Mo päle heita armo nüüd | 126
+So pole Issand süddamest | 136
+Oh armas Jummal awwita | 172
+Mo Jummal, hallasta mo pääl | 124
+@ XXIII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Oh Jummal, wata heldeste | 206
+Kui Jummal siin ei kanna hoolt | 198
+Mo süddant annan keigest wääst | 161
+Ma hüan Jesus appi sind | 155
+@ XXIV. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Kui surma tund on ukse ees | 221
+Kui meil on püsti hädda kääs | 278
+So päle üksnes Jesuke | 135
+Oh mitto waewa Ilma sees | 230
+[186]
+Oh risti rahwas kannata | 231
+Ehk kurjad kül mind kiusawad | 303
+@ XXV. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Jubba kä on wiimsed aiad | 10
+Se kallis armo-öppetus | 12
+Oh Jummal wata heldeste | 206
+Oh Jesus rahho andia | 281
+Se aeg on jubba kä | 304
+@ XXVI. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+Se aeg on töëst ukse ees | 235
+Nüüd touskem patto waewast | 11
+Tulle nüüd taewast, armas Jesus | 9
+Keik tulge minno jure nüüd | 189
+@ XXVII. Pühhapäwal pärrast Kolmaino Jummala Pühha.
+> Wata Laulud kuendal Pühhapäwal pärrast kolme kunninga pühha.

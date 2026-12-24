@@ -202,7 +202,7 @@ seq,day_printed,day,reading,number,folio,column,page,pdf_page,first_line,literal
 201,Epiphan. I.,Epiphany 1,Epistle,,,426,,31,Von GOtt will ich nicht lassen,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
 202,Epiphan. I.,Epiphany 1,Epistle,,,316,,31,O GOtt du frommer Gott,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
 203,Epiphan. I.,Epiphany 1,Epistle,,,1042,,31,"Du sagst, ich bin ein Christ","You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
-204,Epiphan. I.,Epiphany 1,Epistle,,,1055,,31,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Hildburghausen hymnal (1761) names it so.
+204,Epiphan. I.,Epiphany 1,Epistle,,,1055,,31,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,TLH 404,"Soul, What Return Has God, Thy Savior",,
 205,Epiphan. I.,Epiphany 1,Epistle,,,521,,31,"Hier ist mein Herz, HErr","Here is my heart, Lord, take it",,German,certain,,,,"Hier ist mein Herz, HErr, nimm es hin",Named as Coburg hymnal (1763) spells it.
 206,Epiphan. I.,Epiphany 1,Gospel,,,697,,31,Wo GOtt zum Hauß nicht,If God does not give his favour to the house,,German,certain,Wo Gott zum Haus nicht gibt sein Gunst,,,,
 207,Epiphan. I.,Epiphany 1,Gospel,,,541,,31,Zion klagt mit Angst und,Zion laments with anguish and [pain],,German,certain,,TLH 268,Zion Mourns in Fear and Anguish,,
@@ -357,7 +357,7 @@ seq,day_printed,day,reading,number,folio,column,page,pdf_page,first_line,literal
 356,Invocavit.,Lent 1 (Invocavit),Gospel,,,1195,,32,"Hilff, Helffer, hilff, ich muß","Help, Helper, help, I must",,German,,,,,,
 357,Invocavit.,Lent 1 (Invocavit),Gospel,,,1152,,32,Ich will durch mein ganzes,I will through all my life,,German,certain,,,,Ich will durch mein ganzes Leben,Named as Coburg hymnal (1763) spells it.
 358,Invocavit.,Lent 1 (Invocavit),,,,373,,32,"Führ uns, HErr, in",Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,"The register gives these at the end of the day as single stanzas (""vers.""). The seventh stanza of ""Vater unser im Himmelreich"" (col. 372)."
-359,Reminiscere.,Lent 2 (Reminiscere),Epistle,,,1055,,32,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Hildburghausen hymnal (1761) names it so.
+359,Reminiscere.,Lent 2 (Reminiscere),Epistle,,,1055,,32,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,TLH 404,"Soul, What Return Has God, Thy Savior",,
 360,Reminiscere.,Lent 2 (Reminiscere),Epistle,,,1048,,33,Mensch du hast von GOtt,"Man, thou hast thy life from God","Mensch, du hast von GOtt dein Leben",German,certain,,,,,
 361,Reminiscere.,Lent 2 (Reminiscere),Epistle,,,1031,,33,"Wohl dem, der den Herren",Blessed is he who fears the Lord,,German,certain,,,,"Wohl dem, der den HErren scheuet",Named as Coburg hymnal (1763) spells it.
 362,Reminiscere.,Lent 2 (Reminiscere),Epistle,,,1030,,33,Wachet auf ihr faulen,"Awake, ye slothful Christians",,German,certain,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,
@@ -745,7 +745,7 @@ seq,day_printed,day,reading,number,folio,column,page,pdf_page,first_line,literal
 744,Trin. V.,Trinity 5,Gospel,,,383,,37,Solt ich meinem GOtt,Should I not sing to my God,,German,certain,,LSB 977,I Will Sing My Maker's Praises,,
 745,Trin. V.,Trinity 5,Gospel,,,429,,37,Warum betrübst du dich mein,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
 746,Trin. V.,Trinity 5,Gospel,,,1269,,37,Gewagt in JEsu Namen,Ventured in Jesus' name,,German,certain,,WELS12 558,Gewagt in Jesu Namen,,"The register prints col. 269 (where ""Ach was hab ich ausgerichtet"" stands); the song is in col. 1269."
-747,Trin. V.,Trinity 5,Gospel,,,1055,,37,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Hildburghausen hymnal (1761) names it so.
+747,Trin. V.,Trinity 5,Gospel,,,1055,,37,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,TLH 404,"Soul, What Return Has God, Thy Savior",,
 748,Trin. V.,Trinity 5,,,,373,,37,O Vater aller Frommen,O Father of all the godly,,German,,,,,,"The register gives these at the end of the day as single stanzas (""vers."")."
 749,Trin. VI.,Trinity 6,Epistle,,,650,,37,Christ unser HErr zum,Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,
 750,Trin. VI.,Trinity 6,Epistle,,,344,,37,HErr Christ der einig,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
@@ -765,7 +765,7 @@ seq,day_printed,day,reading,number,folio,column,page,pdf_page,first_line,literal
 764,Trin. VII.,Trinity 7,Epistle,,,331,,37,Kommt laßt euch den HErren,"Come, let the Lord [teach] you",,German,certain,,KELG 277,Come and Hear Our Blessed Savior,,
 765,Trin. VII.,Trinity 7,Epistle,,,332,,37,Ach höchster GOtt verleihe,"Ah highest God, grant",,German,certain,,,,"Ach höchster Gott, verleihe mir",Named as Weißenfels hymnal (1750) names it so.
 766,Trin. VII.,Trinity 7,Epistle,,,299,,37,Durch Adams Fall ist,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
-767,Trin. VII.,Trinity 7,Epistle,,,1055,,37,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Hildburghausen hymnal (1761) names it so.
+767,Trin. VII.,Trinity 7,Epistle,,,1055,,37,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,TLH 404,"Soul, What Return Has God, Thy Savior",,
 768,Trin. VII.,Trinity 7,Epistle,,,521,,37,Hier ist mein Herz HErr,"Here is my heart, Lord, take it",,German,certain,,,,"Hier ist mein Herz, HErr, nimm es hin",Named as Coburg hymnal (1763) spells it.
 769,Trin. VII.,Trinity 7,Epistle,,,1174,,37,Ergötzt euch nur ihr eiteln,"Delight yourselves, ye vain ones",,German,certain,,,,"Ergötzt euch nur, ihr eitlen seelen",Named as Mitau hymnal (1771) spells it.
 770,Trin. VII.,Trinity 7,Gospel,,,429,,37,Warum betrübst du dich,"Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
@@ -986,7 +986,7 @@ seq,day_printed,day,reading,number,folio,column,page,pdf_page,first_line,literal
 985,Trinit. XX.,Trinity 20,Epistle,,,328,,40,"Sey GOtt getreu, halt seinen","Be true to God, keep [his covenant]",,German,certain,,KELG 284,"Be True to God, O Man, and Keep",,
 986,Trinit. XX.,Trinity 20,Epistle,,,316,,40,O GOtt du frommer Gott,"O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
 987,Trinit. XX.,Trinity 20,Epistle,,,1035,,40,HErr aller Weisheit Quell,"Lord, of all wisdom [the source]","Herr, aller Weisheit Quell und Grund",German,certain,,,,,
-988,Trinit. XX.,Trinity 20,Epistle,,,1055,,40,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Hildburghausen hymnal (1761) names it so.
+988,Trinit. XX.,Trinity 20,Epistle,,,1055,,40,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,TLH 404,"Soul, What Return Has God, Thy Savior",,
 989,Trinit. XX.,Trinity 20,Epistle,,,1101,,40,Ich will zu aller Stunde,I will at every hour,,German,,,,,,
 990,Trinit. XX.,Trinity 20,Gospel,,,297,,40,Es ist das Heyl uns kommen,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
 991,Trinit. XX.,Trinity 20,Gospel,,,311,,40,"Kommt her zu mir, spricht","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
@@ -1010,7 +1010,7 @@ seq,day_printed,day,reading,number,folio,column,page,pdf_page,first_line,literal
 1009,Trinit. XXI.,Trinity 21,Gospel,,,268,,40,"HErr, ich habe mißgehandelt","Lord, I have done wrong",,German,certain,,LSB 608,"Lord, to You I Make Confession",,
 1010,Trinit. XXI.,Trinity 21,Gospel,,,1079,,40,"Herz, sey getreu in deinem","Heart, be faithful in thy life","Herz, sey getreu in deinem Leben",German,certain,,,,,
 1011,Trinit. XXI.,Trinity 21,Gospel,,,1077,,40,"Glaubet doch, ihr Menschen","Believe, then, all ye people","Glaubet doch, ihr Menschen alle",German,certain,,,,,
-1012,Trinit. XXI.,Trinity 21,Gospel,,,1055,,40,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,,,"Was giebst du denn, o meine Seele",Named as Hildburghausen hymnal (1761) names it so.
+1012,Trinit. XXI.,Trinity 21,Gospel,,,1055,,40,"Was giebst du denn, o meine","What then do you give, O my soul",,German,certain,,TLH 404,"Soul, What Return Has God, Thy Savior",,
 1013,Trinit. XXI.,Trinity 21,,,,344,,40,Ertödt uns durch deine,"Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,"The register gives these at the end of the day as single stanzas (""vers.""). The fifth stanza of ""HErr Christ, der einig GOttes Sohn"" (col. 344)."
 1014,Trin. XXII.,Trinity 22,Epistle,,,636,,40,Es woll uns GOtt genädig seyn,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
 1015,Trin. XXII.,Trinity 22,Epistle,,,532,,40,"Ich ruff zu dir, HErr J. Chr.","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,
