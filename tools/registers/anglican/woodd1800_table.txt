@@ -1,0 +1,63 @@
+# Basil Woodd, The Psalms of David and other Portions of the Sacred Scriptures, arranged according to the Order of the Church of England for every Sunday in the Year (London, c. 1800): "An Arrangement of Select Psalms and Hymns, According to the Sundays, &c. throughout the Year".
+# "Where the subject of the day is determinate, the selection is made accordingly; in other cases it is generally adapted to the Epistle and Gospel for the day." No place in the service is named.
+# day label | day as printed | the pages and psalms named, in order (Psa. N = psalm, a bare number = a page)
+Advent 1|Advent Sundays 1|99, Psa. 40
+Advent 2|2|394, Psa. 97
+Advent 3|3|212, 104
+Advent 4|4|Psa. 91, 93, 216
+Christmas|Christmas day|96, 168, 219
+Sunday after Christmas|Sunday after Christmas|176, 184, 191
+New Year (Circumcision)|Circumcision|106, Psa. 32
+Epiphany|Epiphany|108
+Epiphany 1|1 Sunday after Epiphany|Psa. 110, 260
+Epiphany 2|2|258, Psa. 72
+Epiphany 3|3|261, 400
+Epiphany 4|4|278, Psa. 2
+Epiphany 5|5|256, 87
+Epiphany 6|6|312, 368
+Septuagesima|Septuagesima|301, 300
+Sexagesima|Sexagesima|248, 403
+Quinquagesima (Estomihi)|Quinquagesima|249, 137
+Ash Wednesday|Ash Wednesday|Psa. 51
+Lent 1 (Invocavit)|1 Sunday in Lent|182, 227
+Lent 2 (Reminiscere)|2|265, 269
+Lent 3 (Oculi)|3|271, 232
+Lent 4 (Laetare)|4|275, 233
+Lent 5 (Judica)|5|286, 234, 178, 235
+Palm Sunday|Sunday before Easter|215, 189, 170
+Good Friday|Good Friday|110, 206
+Easter|Easter-Sunday|122
+Easter 1 (Quasimodogeniti)|1 Sunday after Easter|127, 203
+Easter 2 (Misericordias Domini)|2|Psa. 23, 220
+Easter 3 (Jubilate)|3|215, 221
+Easter 4 (Cantate)|4|205, 161
+Easter 5 (Rogate)|5|179, 202
+Ascension|Ascension-day|129, 225
+Sunday after Ascension (Exaudi)|Sunday after ditto|207, 210
+Pentecost|Whit-Sunday|137
+Trinity Sunday|Trinity Sunday|142
+Trinity 1|1 Sunday after|167, 367
+Trinity 2|2|Psa. 112, 382
+Trinity 3|3|344, 385
+Trinity 4|4|374, 247
+Trinity 5|5|274, 269
+Trinity 6|6|127, 257
+Trinity 7|7|143, 160
+Trinity 8|8|311, 258
+Trinity 9|9|138, 248
+Trinity 10|10|140, Psa. 101
+Trinity 11|Trinity Sundays 11|127, 235, Psa. 51
+Trinity 12|12|Psa. 87, 192
+Trinity 13|13|165, 258
+Trinity 14|14|248, 237
+Trinity 15|15|239, 160
+Trinity 16|16|242, Psa. 144
+Trinity 17|17|260, Psa. 131
+Trinity 18|18|250, Psa. 110
+Trinity 19|19|174, 175
+Trinity 20|20|179, 387
+Trinity 21|21|322, 236
+Trinity 22|22|261, 257
+Trinity 23|23|Psa. 17, 256
+Trinity 24|24|139, 126
+Trinity 25|25|214, 245, 218, 279
