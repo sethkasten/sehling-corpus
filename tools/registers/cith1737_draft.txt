@@ -1,0 +1,1289 @@
+# Cithara Sanctorum (Leipzig, 1737; Francke Foundations, VD18 10750436-001), "I. Regstřjk ... podle Ewangelium, Epištoly ..."
+# Spelling: as printed (Brethren orthography: w = v, g = j, j = í, au = ou), except that long-s pairs (ſſ) are written š.
+# transcribed from the page images. D day; G Gospel; E Epistle; 1 the psalms; 2 the prayers and praises by topic (numbers
+# N label | number: a song the register names only by its number, under a label (e.g. swátečnj, the feast song); its first line is to be found from the hymnal itself.
+# only); S a song: first line | number (the numbers are the songs' numbers, not pages: preface, note 4); X anything else.
+# @NNN: the register's page image (p-NNN.jpg; the PDF's page NNN + 2).
+@000
+D Neď. 1. Adwentnj.
+G Matth. 21, 1-9.
+1 Žalm 8. 19. 118.
+2 Chwály a modlitby Adwentnj 9. 17. 19; o gménu P. Gežjše 107. sqq.
+S Duše Křestianská Boha chwal | 13
+S O pozdwihnětež bran waš | 18
+S Radůg se dcerko Syonská | 24
+S Witeg Gežu Kryste | 31
+E Řjm. 13, 11-14.
+1 Žalm 1. 15. 24. 95
+2 Modl. O Křestianský žiwot 651. 653; o následowánj P. Krysta 863. 868; o zdrželiwost a čistotu 760. 763
+S Swatý Gežu prawdě swatosti | 871
+S Přihotow se duchu můg | 723
+S Ach gak mnohau starost | 719
+D Neď. 2. Adwentnj.
+G Luk. 21, 25-36.
+1 Žalm 63. 93. 102. 107. 117. 119
+2 Modl. O přjštj Krysta P. k saudu 1384; o duchownj bdění 720; o wraucnost w modlitbách 697. 706; o udatnost w duchownjm bogi 727. 733.
+S Gežu žiwote přemilý | 721
+S Duše Křestianská Boha chwal | 13
+S Giž nastáwá ten čas prawě | 36
+E Řjm. 15, 4-13.
+1 Žalm 18. 19. 41. 133
+2 Modl. O slowo Božj 434. 466; o lásku a swornost 935
+T O naděgi cyrkwe 1230 sq.; Chwály Božj 896
+D Neď. 3. Adwentnj.
+G Matth. 11, 2-10.
+1 Žalm 22. 44. 132. 135. 146.
+2 Modl. w Křjži djtek Božjch 954-956; Adwentnj 1-4. 9.; o stálost a daufanliwost wjry 627. 634; o poznánj marnosti swětské 1248; o zapřenj sebe samého 775. 776
+S W tebeť sem o můg Bože | 758
+S Pane Bože, ach slowo twé | 423
+S Když Bůh semnau nech wstane | 1034
+E 1 Kor. 4, 1-5.
+1 Žalm 10. 27. 31. 94. 139.
+2 Modl. O celé odewzdánj srdce 877. 881; Proti strachu dně saudného 1300. 1307
+S Hrad přepewný gest P. Bůh náš | 1032
+S Giž nastáwá ten čas | 36
+D Neď. 4. Adwentnj.
+G Jan. 1, 19-28.
+1 Žalm 21. 29. 134. 137.
+2 M. O skušowánj swého Křestianstwj 534; djk činěnj za slowo Božj 424. 451; za obnowenj křtu swatého 470
+@001
+S Taktoť wolá sám Syn | 467
+S Má duše se nespauštěg | 1038
+S Procyťte hlas k nám | 37
+S Ty djš, gá Křestian gsem | 539
+E Filip. 4, 4-7.
+1 Žalm 33. 55. 98. 145.
+2 Modl. O radost w duchu s. 1115. 1127. sq.; o pokog Božj 1120. 1124.; o obecnj lásku a gednotu 935
+S Gak pěkně swjtj dennice | 1081
+S Gežu má radosti | 777
+S Poruč Bohu twé cesty | 335
+D Den narozenj Krysta P.
+G Luk. 2, 1-14.
+1 Žal. 22. 29. 45. 89. 103. 122. 144. 148.
+2 M. Wánočnj 56. 72. 94; chwály P. Gežjše 47. sq. 56. 70.; za milost Božj a lásku P. Gežjše 412. sq.
+S Giž slunce z hwězdy wyšlo | 58
+S Nastal nám čas welmi | 66
+E Tyt. 2, 11-14. aneb Izai 9, 2-7.
+1 Žal. 2. 8. 33. 71. 72. 78. 132.
+2 M. K Panu Gežjši 197. sqq.; o zapřenj samého sebe 775. 776.; o Křestianský žiwot 653. 660; o přihotowánj se k nebeskému Geruzalemu 1379.
+S Kryste Synu přemilý | 404
+S Gednoho potřebj Páne | 629
+S Oswiť mne Gežu sám | 534
+S Kdož můž zbranit :,: | 110
+D Den S. Štěpána.
+G Luk. 2, 15-20. neb Matth. 23, 34-39
+1 Ž. 9. 36. 42. 59. 68. 74. 91. 121.
+2 M. Wánočnj 61. 72. 94.; o slowo Božj 422. sqq. 428.; W pronásledowánj cyrkwe 1168. sqq.
+S Pamatugmež na swatých | 359
+S Ach nastogtež cožse děge | 529
+S Pane Bože ach slowo twé | 423
+S Geruzalem, ach rozpamatugž se | 399
+E Skutk. Ap. 6, 8. sqq.
+1 Ž. 31. 57. 110. 112.
+2 M. Žalostiwé naříkánj Syona 1168. sqq.; w sauženj cyrkwe 1180 sqq.
+S Zawjteg Křjži zawjteg | 976
+S Poďte Gežjš nás chce včit | 536
+S Klenote nad klenoty | 830
+D Den S. Jána.
+G Jan. 1, 1-14.
+1 Ž. 2. 34. 45. 78. 91. 95. 99. 102-104. 110
+2 M. Wánočn: 56. 61.; k Panu Gežjši 111. 1107; o wraucý lásku k P. Gežjši 815. 825
+T O naděgi neomylnau k Krystu 859-861
+S Taktoť wolá sám Syn Božj | 467
+S Wěčný Syn gednorozený | 89
+E Žid. 1, 1-12.
+1 Ž. 16. 31. 130.
+2 M. K Panu Gežjši 109. 1106; djků činěnj za stwořenj swěta 374. 376
+S Gežu wěčné swětlo | 664
+S O má dennice přemilá | 882
+D Na Mláďatka.
+G Matth. 2. Ep. Zgew. 14.
+1 Žalm 30. 44. 72. 74. 94. 96. 98. 116.
+X M. a P. Gako na den s. Štěpána.
+D Neď. po Narozenj.
+G Luk. 2, 33-40.
+1 Ž. 17. 18. 52. 118.
+2 M. Wánočnj 61. 72. 94; w Křjži djtek Božjch 978. 995; o Křestianský žiwot 662. 668.; djk činěnj za wraucý lásku P. Gežjše 816
+S Chraň nás Páne při slowu swém | 1173
+S Můg Gežjši, má radosti | 833
+S Gežjš swětlo přeslične | 800
+E Tyt. 3, 4-7. Gal. 4, 1-7.
+1 Ž. 16. 19. 40. 87
+2 M. O Ducha swatého 293. sq. 302. sq.; o žiwau wjru 627. 634. sqq. 1050; o žiwot wěčný 1384.
+S Přišelť k nám padlým Spas. | 637
+S Radugte o Křestiané, radugte | 79
+D Na Nowé Léto.
+G Luk. 2, 21.
+1 Ž. 22. 40. 56. 65. 130. 148
+2 M. Noworočnj 103. 105; k P. Gežjši 110. 1120; chwály Božj 904. 1719. sqq.
+S Chwála Bohu krok k wěčnosti | 1509
+S Gežjši twá sladká paměť | 107
+# last digit blotted: no. 900 is "Jehovah dein regiren" in the register of German originals
+S Jehowah twé panowánj | 900
+E Gal. 3, 23-29.
+1 Ž. 68. 87
+2 M. O zákon Božj 544. sqq. 556; o wjru a ospráwedlněnj 627. 643.; djk činěnj za Křest swatý 475
+S Přišelť k nám padlým spas. | 637
+D Neď. po nowém létě.
+G Matth. 3, 13-17.
+1 Ž. 56. 62. 80. 107.
+2 M. w Křjži 782. 952.; w pronásledowánj cyrkwe 1186; o milostiwé opatrowánj Božj 682; o smělost wjry 643. 1050
+S Prorokowaliť proroci | 117
+S Sláwa buď Bohu na nebi | 42
+S Trůggedno to, prawě | 338
+E Tyt. 3, 4-7. neb Ew. Mat. 2, 13-23
+1 Ž. 29. 103. 110.
+2 M. Wánočnj 72. 94.; o wjru w Krysta P. 635.; o obnowenj křtu s. 470; o žiwot wěčný 1378. sqq.
+S Gak we wšem mém činěnj | 1135
+S Nemámli gá Boha mého | 384
+S Tak řjdjš Páne blaženě | 395
+S Byť Boha s námi nebylo. | 1172
+@002
+D Zgewenj Krysta P. Maudrcům,
+G Matth. 2, 1-12.
+1 Žalm 5. 25. 64. 105. 121
+2 Modl. A djk činěnj za zgewenj Krysta P. 902. sqq. 916; k P. Gežjši 1092. 1124; w pronásledowánj 1000. 1011; o poslušné srdce 1006. 1679
+S Znamenegme Křestiané | 121
+S Gežu můg ženichu, gak | 779
+E Izai. 40, 1-6.
+1 Ž. 45. 67. 72. 117. 123
+2 M. K Panu Gežjši 1101. 1130; o maudrost swatau 1110; za cyrkwi swatau 1144
+S Buďiž nám Bůh milostiwý | 1136
+S Králi náš a Pánownice | 1212
+S Chcy tě milowat o má Sýlo | 815
+D Neď. 1. po zgew. Kryst.
+G Luk. 2, 41-52.
+1 Ž. 27. 34. 84. 122
+2 M. O slowo Božj 428. 433; o mládenecké cnosti 759. 884; djtek za rodiče 1628. sqq.; rodičů za djtky 1665
+S Gednoho potřebj Páne | 629
+S Mládenec blahoslawený | 130
+S Zpjwegmež na čest našeho | 232
+S O Gežu mé swětlo sličné | 407
+E Řjm. 12, 1-6.
+1 Ž. 50. 51. 131. 133. 141
+2 M. O nowé přirozenj 662. 668; o zapřenj samého sebe 785. 789
+S O Biskupě genž sy se | 879
+S O Gežu ty gsy můg | 881
+S Oswiť mne Gežu sám | 534
+D Neď. po Zgew. Kryst.
+G Jan. 2, 1-11.
+1 Ž. 13. 35. 45. 80. 104. 113. 128
+2 M. o staw manželský 1663. 1684; w chudobě a nauzy 1673; o opatrowánj Božj 682; o daufanliwau wjru w Boha 627. 634
+S Kdo gen na Boha se zpoléhá | 380
+S Pastýř gest Bůh můg gediný | 409
+S Gežu deg mi z twé plnosti | 801
+S Posledně se dobře má | 998
+S Procyťte hlas k nám | 37
+E Řjm. 12, 6-16.
+1 Ž. 15. 112. 131.
+2 M. O Křestianský žiwot 651. 660; o obecnau lásku a milosrdenstwj 935; o trpěliwost 995; odewzdánj celého srdce Bohu 883. 886
+S Bože wěrný Bože | 654
+S Poďte Gežjš nás chce včit | 536
+S Můg Bože srdce ti nesu | 877
+S Wy djtky negwyššjho | 939
+D Neď. 3. po Zgew. Kr.
+G Matth. 8, 1-13.
+1 Ž. 18. 41. 51. 107
+2 M. O následowánj P. Gežjše 863. 868; o trpěliwost pod Křjžem 995; o naděgi w Boha sylnau 861. 859; o žiwot wěčný 1371; o wrchnost zemskau 1674
+S W tobě samém zde na zemi | 612
+S Wolám k tobě Gežu Kryste | 755
+S Gežu sýlo wšech zemdlených | 516
+S Wšakť sem w srdce Boha mého | 1011
+S Má duše gest ticha | 991
+E Řjm. 12, 16-21.
+1 Ž. 35. 131
+2 M. O zapřenj samého sebe 785. 789; o Křestianský žiwot 653. 663; O lásku a milosrdenstwj 935
+S Swatý Gežu, prawdě swatosti | 871
+S Bože wěrný Bože | 654
+S Byl bys wšecky wěcy wěděl | 938
+D Den Očišťowánj P. Maryge.
+G Luk. 2, 22-32.
+1 Ž. 14. 27. 36. 40. 73. 99. 118. 119. 147
+2 M. O Křestianský žiwot 654. 668; připrawowánj se k smrti 1248
+S O přebjdná swětská marnost | 1254
+S Wzegdi, wzegdi, má dennice | 812
+S Gdu pryč wesele w pokogi | 1327
+E Mal. 3, 1-4.
+1 Ž. 12. 50. 51. 66. 132
+2 M. K P. Gežjši 1060; djk činěnj za wtělenj P. Krysta 8. 31
+S Slušjť Pána slawně ctjti | 82
+S Kryste Synu přemilý | 404
+S O pozdwihněte bran wašich | 18
+S Můg milý se z lásky w swé krwi | 955
+D Neď. 4. po Zgew. Kryst.
+G Matth. 8, 23-28.
+1 Ž. 41. 85. 93. 107. 114. 124
+2 M. Za cyrkew swatau 1140; w pronásledowánj 942; w křjži o trpěliwost 995; o naděgi k Bohu a Krystu 635. 861; djk činěnj za wyswobozenj z tjže 988. 980
+S Když sme w negwětššjm | 1588
+S Nemámli gá Boha mého | 384
+S Syon, rozkošný hrad Božj | 1700
+E Řjm. 13, 8-10.
+1 Žal. 34. 35
+2 M. O Slowo Páně 433. 466; o lásku obecnau 935; Křestianský žiwot 676. 682
+S Přišelť k nám padlým | 637
+S W tobě samém zde | 612
+D Neď. 5. po Zgew. Kr.
+G Matth. 13, 23-30.
+1 Ž. 1. 17. 37. 126. 129
+2 M. O slowo Božj 433; želenj pádu člowěka 518. 523; o zapřenj sebe y swěta 785. 789; proti chlipnosti 760. 767; o Božj milost a lásku P. Gežjše 405. 406
+@003
+S Otce nebeského Syn gednor. | 96
+S Blázniwj ústy řjkágj | 1207
+S Přihotow se Duchu můg | 723
+S Bůh Otec buďiž s námi | 323
+S Pomoz wjtězy | 743
+E Kol. 3, 12-17.
+1 Žalm. 34. 91. 112. 147.
+2 Modl. O Křestianský žiwot 684. 694; o srdce láskawé a milosrdné 935; o pokog Božj 1123
+S Hle gaká gest wěc radostná | 936
+S Poďte Gežjš nás chce | 536
+S Blaze tomu kdož | 652
+S Tobě Jehowa chcy | 715
+D Neď. 6. po Zgew. Kr.
+G Matth. 17, 1-9.
+1 Žalm. 70. 103. 117. 147.
+2 Modl. K Panu Gežjši 1099; djk činěnj za smlauwu nowau 465; o žiwot wěčný 1379
+S Gežu můg ženichu | 778
+S Když s milými včedlnjky | 1375
+S Gak pěkně swjtj dennice | 1081
+S Gežjš swětlo přeslične | 800
+S Rozplyň se Duchu | 1131
+E 2 Pet. 1, 19-21. neb Kol. 3, 18. sqq.
+1 Ž. 8. 15. 23. 33. 48. 67.
+2 M. O slowo Božj 433; o dar Ducha swatého 303. 313; zkušowánj sebe samého 539. 634
+S Skrz Adamů pád přetěžký | 595
+S Duchu Páně genž | 1619
+D Neď. dewjtnjk, Septuag.
+G Matth. 20, 1-16.
+1 Ž. 78. 105. 106
+2 M. O Božj milost 407; w duchownjm bogi o wjtězstwj 743. 727; o prawé Křestianstwj 534. 537
+S Wolám k tobě Gežu Kr. | 755
+S Z hlubokosti wolám | 625
+S Taktoť wolá sám Syn | 467
+S Wšemohaucý stwořiteli | 143
+E 1 Kor. 9, 24-27. k. 10, 1-5.
+1 Ž. 80.
+2 M. o zapřenj samého sebe a marnosti swěta 776. 787. sqq.; o naděgi neomylnau 634. 859; o žiwot wěčný 1302
+S Powstaň o Křestiané k bogi | 744
+S Kdo gen swjtězy, má z žiwota | 738
+S Ach gak mnohau starost | 719
+S Oswjť mne Gežu sám | 534
+D Neď. po dewjtnjku, Sexages.
+G Luk. 8, 14-15.
+1 Ž. 1. 12. 25. 30. 49. 95. 147.
+2 M. O slowo Božj 428. 433; o opatrowánj Božj 682; zdrželiwost a čistotu 759. 767; následowánj P. Gežjše 863. 868.; proti chlipnosti těla 760
+S Otce nebeského | 112
+S Ach Bože pohleď | 1165
+S Bláze tomu kdož nechodj | 652
+S Páne Bože ach slowo twé | 423
+E 2 Kor. 11, 19-33. neb k. 12, 1-9.
+1 Ž. 44. 73. 129
+2 M. W Křjži o trpěliwost 995; o obecnj a bratrskau lásku 935; žiwot wěčný 1272; o daufanliwau a smělau wjru 635. 643
+S Taktoť wolá sám | 467
+S Ach Bože gak mnohá žalost | 940
+S Wěrný Bože w swé ljtosti | 968
+S Člowěče mašli těžký křjž | 948
+D Neď. Mašopustnj Quinquages.
+G Luk. 18, 31-43.
+1 Ž. 16. 31. 40. 96. 106. 117. 145
+2 M. O následowánj P. Krysta 863. 873; djk činěnj za smrt P. Gežjše 168. 189.; w sauženj 682. 952; o naděgi neomylnau 861. 634
+S Smilug se nademnau P. | 623
+S Wolám k tobě milý P. | 607
+S Ach cože sme bez Gežjše | 512
+S Dobrá noc marné radosti | 771
+E 1 Kor. 13, 1-13.
+1 Ž. 7. 37. 112.
+2 M. O lásku obecnj 935; o Křestianský žiwot 653. 685
+S Byl bys wšecky wěcy wěděl | 932
+S Poďte Gežjš nás chce | 536
+S Milostný beránku | 902
+D Neď. 1. Postnj Invocavit.
+G Matth. 4, 1-11.
+1 Ž. 3. 6. 35. 50. 91. 103
+2 M. Proti pokušenj ďábla 323; za opatrowánj Božj 689; o zapřenj se swěta 776. 785
+S Powstaň o Křestiané | 744
+S Tobě Bože mé zkaženj | 751
+S Hrad přepewný | 1032
+S Gežu má radosti | 777
+S Krystus přjklad pokory | 139
+E 2 Kor. 6, 1-10.
+1 Ž. 27. 44. 77. 95
+2 M. O milost Božj 114. 414; o srdce wěrné 802. 815.; w křjži o trpěliwost 995. 952
+# the last digit of the next number is under a blot; 940 at Sexagesima's Epistle
+S Ach Bože gak mnohá žalost | 940
+S Když Bůh semnau nech | 1034
+S Stkwj se ten Křestianů | 1104
+D Neď. 2. Postnj Reminiscere.
+G Matth. 15, 21-28.
+1 Ž. 13. 25. 27. 31. 37. 58. 83
+2 M. W křjži o wraucnost 801. sq. 967. sq.; djk činěnj za opatrowánj Božj 384. 395.; o naděgi neomylnau 634. 861
+S Když w bjdách w úzkostech | 953
+S Kryste pro naše spasenj | 176
+S Poruč Bohu twé cesty | 392
+S Srdečně milugi tě Gežu | 849
+E 1 Thess. 4, 1-7.
+1 Ž. 10. 15. 24.
+@004
+2 M. O Křestianský žiwot 651. 681; Zdrželiwost a čistotu 760. 767; Celé odewzdánj srdce 876. 877; lásku a milosrdenstwj 935
+S Swatý Gežu, prawdě | 871
+S Beránku neposkwrněný | 759
+S Žel se mne bjdného | 694
+S Tatoť gsau nám přikázánj | 462
+D Neď. 3. Postnj Oculi.
+G Luk. 11, 14-28.
+1 Žalm. 1. 25. 68. 116.
+2 Modl. A djky za opatrowánj Božj 384; o lásku a swornost 935; o duchownj bděnj 720; o prawdomluwnost 863. sq.
+S Když sme w negwětššjm | 1588
+S Krystus přjklad pokory | 139
+S Wšechněch paut prolomitel | 757
+S Páne Bože ach slowo | 423
+E Efez. 5, 1-9.
+1 Ž. 15. 16. 40
+2 M. O lásku a milosrd. 915. 931; djky za vmučenj P. Kr. 189. 190; o trpěliwost proti vtrhačům 961
+S Co gsy včinil Gežjši | 152
+S Když mne hřjchy zsaužugj | 1757
+S Nezměnitedlná bytnosti | 1761
+S Gežu wěčné swětlo | 664
+D Neď. 4. Postnj, neb družebná Laetare.
+G Jan. 6, 1-15.
+1 Ž. 37. 65. 96. 145
+2 M. Naděgi k Bohu 859; o následowánj P. Kr. 871; Celé odewzdánj srdce Bohu 878. 881; proti lakomstwj 937; o střjdmost 871; djky za opatrowánj Božj 384. 385
+S Proč se tak rmautjš | 1047
+S W tebeť gest darů | 1398
+S Nikda Bůh sprawedliwého | 385
+S Dobřeť to Bůh zprawj | 1682
+S Zdaž newjš, žes člowěk | 1402
+E Gal. 4, 21-31.
+1 Ž. 68. 147
+2 M. O odpuštěnj hřjchů sq. 545. 597; w pronásledowánj 954. sq.; o dobré swědomj 971. 646; djky za smlauwu Božj nowau 867. 653
+S Přišelť k nám padlým | 637
+S Byť Boha s námi nebylo | 1209
+S Když, Páne, ach když zbuduges | 1225
+S Stkwj se ten Křestianů | 1104
+D Neď. Smrtná Judica.
+G Jan. 8, 46-59.
+1 Ž. 7. 10. 17. 35. 43. 57. 73. 119
+2 M. O Křestianský žiwot 690. sq.; o následowánj P. Gež. 868; zapřenj samého sebe 776. 785; za slowo Božj 428. 433
+S W tebeť sem o můg | 758
+S Hrad přepewný | 1032
+S Vmučenj našeho Pána | 188
+S Páne Bože ach slowo twé | 423
+E Žid. 9, 11-15.
+1 Ž. 16. 110.
+2 M. Djků činěnj za vmučenj Páně 168. 189
+S Kam se vtecy mám | 572
+S Beránek gde nesa dluhy | 147
+S Radugte se o Křestiané, a plesegmež | 638
+# last digit blotted; 629 at Christmas (Epistle)
+S Gednoho potřebj Páne | 629
+D Den Zwěstow. P. Mar.
+G Luk. 1, 26-38.
+1 Ž. 2. 33. 89. 95-100. 115. 125. 147
+2 M. Djků činěnj za wtělenj P. 8. 49; sláwa P. Gežjše 842. sq.; o čistotu srdce 759.
+T swátečnj 355. sq.
+S Slušjť Pána slawně | 82
+S Přiď pohanů spasenj | 23
+S Gakž pěkně swjtj | 1081
+E Izai 7, 10-15.
+1 Ž. 27. 46. 91. 118
+X M. a P. O wtělenj 1726. sq.; O P. Gežjši 107
+D Neď. Kwětná Palmarum.
+G Matth. 21, 1-9.
+1 Ž. 2. 110. 95
+2 M. A djky za vmučenj 159. 173.; k Pánu Gežjši 107. sqq.; o pokorné srdce 143.
+S Nebeský Pán aby | 192
+S Beránek gde nesa | 147
+E Filip. 2, 5-11.
+1 Ž. 24. 40. 118.
+2 M. A djky za vmučenj Páně 159. 173.; o následowánj P. Gežjše 863. 868
+S Swatý Gežu prawdě | 871
+S Čest, djky, sláwa y pánstwj | 892
+D Zelený Čtwrtek.
+G Jan. 13, 1-15.
+1 Ž. 48. 84. 102. 111. 122
+2 M. A djky o wečeři Páně 487. 503. 504
+N swátečnj | 194
+N o vmučenj | 147
+N lamentacy | 211
+E 1 Kor. 11, 23-29.
+1 Ž. 8. 15. 22. 27
+2 M. O zkušowánj sebe samého 635. 639
+N O wečeři Páně | 478
+D Weliký Pátek.
+G Matth. 26. 27.
+1 Ž. 22. 40. 41. 69. 109. 110
+2 M. A djky za wykaupenj P. 160. 767; o odpuštěnj hřjchů 543. 699; o smrt blahoslawenau 739. 1272. sq.
+N Swátečnj | 195
+N O Vmučenj | 147
+N Lamentacy | 213
+D Tichá Sobota
+N | 208
+@005
+D Den Wzkřjšenj P. Krysta.
+G Mark. 16, 1-8.
+1 Žalm. 111. 114. 115
+2 Modl. a chwály welikonočnj 225. 238
+N Swátečnj | 219
+E 1 Kor. 5, 6. 7. 8
+1 Ž. 2. 16. 17. 41. 68.
+2 M. o nowé a čisté srdce 668. 670
+S Poďte k hodu beránkowu | 1769
+S Krystus Pán gat byl od smrti | 232
+D Pondělj Welikonočnj.
+G Luk. 24, 13-35.
+1 Ž. 34. 84
+2 M. K P. Gežjši 111. 798; o slowo Božj 428. 466
+S Tryumf, tryumf, giž přicházý | 1775
+S Gežjši twá sladká paměť | 107
+T P. swátečnj 144. sq.
+E Skutk. 10, 34-41.
+1 Ž. 2. 16. 22. 48
+2 Chwály a modl. O pokog Božj 1128-; o wjtězstwj skrz Gežjše 727. 740
+T P. Swátečnj 219. sqq.
+D Auterý welikonočnj.
+G Luk. 24, 36-47.
+1 Ž. 32. 36. 89. 105. 130
+2 M. o pokánj 582. 578; žiwau wjru 643. 861; odpuštěnj hřjchů 581; o pokog Božj 1124
+# first letter checked against the hymnal (p. 208): a decorated L
+S Leto chwjle této | 235
+S Mé duše choti | 406
+S Welebmež Pána | 923
+S Pokog, ach pokog od Otce wěčného | 1121
+E Skutk. 13, 26-33.
+1 Ž. 6. 19. 51
+2 M. a Djky za smlauwu nowau 1128. sq.; za vmučenj Páně 1760. sq.; za wzkřjšenj 1770
+T P. Swátečnj 214. sq.
+D Neď. prowodnj Quasimodog.
+G Jan. 20, 19-31.
+1 Ž. 19. 67. 68. 103. 110. 133
+2 M. O pokog Božj 1116; o wjru a ospráwedlněnj 636. 641; o radost w Duchu s. 1128
+N O P. Gežjši | 107
+N welikonočnj | 218
+E 1 Jan. 5, 4-10.
+1 Ž. 27. 31. 73
+2 M. O wjru 859. 1030; zapřenj se swěta 629; o slowo Božj 424. sq.
+S Synu Božj G. Kryste bychom | 643
+S Powstaň o Křestiané | 744
+S W tebeť sem o můg Bože | 758
+S Trůg-gedno to, prawé zrcadlo Božstwj | 338
+D Neď. 2. po welik. Misericord.
+G Jan. 10, 12-16.
+1 Žalm. 23. 77. 78. 126
+2 Modlit. K Pánu Gežjši 1124; o následowánj P. w vtrpěnj Krysta žiwotu 140; o lásku P. Gežjše 405. sq.; za cyrkew swatau 1142. 1232
+S Pastýř gest můg Bůh | 409
+S Wolám k tobě G. Kryste | 755
+S Můg Otče zplodiž mne | 668
+S Což gsy včinil Gežjši | 152
+E 1 Petr. 2, 21-25.
+1 Ž. 16. 70. 75. 110. 126
+2 M. o následowánj P. Gežjše 863; trpěliwost 952. 995; pokánj 584
+S Swatý Gežu prawdě | 871
+S Zamnau Křestiané se spěšte | 872
+S Gežjši kterýž mau duši | 562
+D Neď. 3. po welik. Jubilate.
+G Jan. 16, 16-23.
+1 Ž. 10. 12. 13. 30. 46. 66. 77. 116. 126
+2 M. O pádu člowěka žalostným 512. sq.; w křjži o stálost 952. 995; o opatrowánj Božj 1039. sq.; o žiwot wěčný 1376
+S Což můg Bůh chce | 873
+S Taktoť wolá sám Syn Božj | 467
+S Krystus Gežjš Nazaretský | 231
+S Synu Božj Gežu Kryste | 643. 653
+S Má duše se nespauštěg | 1038
+S Zdaž newjš žes člowěk marný | 1402
+E 1 Petr. 2, 11-20.
+1 Ž. 15. 27. 39. 61
+2 M. O zdrželiwost 759; Křestianský žiwot 660; za wrchnost 1674; o trpěliwost 995
+S Žel se mne bjdného | 694
+S Kryste Synu přemilý | 404
+S Mne pak žiwot Gežjše | 1297
+D Neď. 4. po welik. Cantate.
+G Jan. 16, 5-15.
+1 Ž. 8. 25. 94. 141. 143. 149
+2 M. O zkáze lidské 513; o dar Ducha s. 1787. sq.; k P. Gežjši 1657
+S Přišelť k nám padlým | 637
+S Nuž chwál má Duše P. | 906
+S Gežu Kryste wykupiteli | 225
+S Duchu Páně genž | 1619
+S Stwořiteli Duchu s. | 239
+E Jak. 1, 17-21.
+1 Ž. 65. 104. 147
+2 M. O lásku Božj 406; o nowé a čisté srdce 668. 670; o Slowo Božj 1153
+S Bože wěrný Bože | 654
+S Přešťastná bytnost | 1123
+@006
+S Gežu Jehowah, gen po tobě | 876
+S Bože genž gsy mne stwořiti | 890
+S Buďiž nám Bůh milostiwý | 1136
+D Neď. 5. po welik. Rogate.
+G Mark. 16, 14-20.
+1 Ž. 4. 20. 34. 50. 91
+2 M. o wraucnost w modlitbách 696; o lásku Božj 900; k P. Gežjši 883. sq.
+S Modlme se Otcy swému | 701
+S Wesel se této chwjle | 252
+S Lásko genž mne k podobenstwj | 405
+E Jak. 1, 22-27.
+1 Ž. 1. 16. 34. 39
+2 M. O slowo Božj 1136; o prawé Křestianstwj 871
+S Ty djš gá Křestian gsem | 539
+S Dobrá noc marnosti | 770
+D Na den Wstaupenj Krysta P.
+G Mark. 16, 14-20.
+1 Ž. 16. 47. 68. 110
+2 M. O smysl nebeský 1184; o žiwot wěčný 384
+N Swátečnj | 267
+E Skutk. 1, 1-11.
+1 Ž. 22. 40. 68. 104
+2 M. O zapřenj se swěta 776. 789
+S Tě Boha chwálme | 920
+S Radůgtež se o Křestiané, a plesegme | 638
+D Neď. po wstaupenj Kr. P. Exaudi.
+G Jan. 15, 26. seqq.
+1 Ž. 44. 79. 83
+2 M. K Duchu s. 292. 303. 1786; w pronásledowánj 968; o trpěliwost a stálost 952. 995
+S Křestiané prawdy Božj | 990
+S Hrad přepewný | 1032
+S Páne Bože, ach slowo | 423
+S Ach nastogtež což | 429
+E 1 Petr. 4, 8-11.
+1 Ž. 37. 41. 112. 148
+2 M. o wraucnost w modlitbách 696; o lásku a milosrdenstwj 935; chwály Božské 900. 901. 902
+S Přihotow se Duchu můg | 723
+S Hle gaký gest wěc radostná | 936
+S W tobě samém zde na zemi | 612
+S Bohu buď sláwa na nebi | 319
+D Na den Seslánj Ducha s.
+G Jan. 14, 23-31.
+1 Ž. 9. 34. 45. 51. 83. 139
+2 M. K Duchu s. 302. 1787; djky za lásku Božj 397; za lásku P. Gežjše 402. 405. sqq.; o pokog Božj 1120. 1123; o radost w Duchu s. 1128. 1130
+S Přigdiž, Gežu, přigď ke | 809
+S Wšak sy ty Gežjši má | 156
+S O Gežu mé swětlo | 407
+S Otcowské srdce, ljtosti | 845
+E Skutk. 2, 1-13.
+1 Ž. 19. 68
+2 M. O slowo Božj 431. sqq.; chwály Božské 904. 909
+T P. swátečnj 248. sqq.
+D W Pondělj Swatodušnj.
+G Jan. 3, 16-21.
+1 Ž. 2. 8. 16. 27. 32. 103
+2 M. O lásku Božj 407. sqq.; o wjru 627. 641; o nowé a čisté srdce 653. 660
+S Gak čerstwých wod | 293
+S Tak Bůh tento swět | 466
+S Nemámli gá Boha mého | 384
+S Radůgte se o Křestiané, a pl. | 638
+S Čest, djky, sláwa y pánstwj | 892
+E Skutk. 10, 42-48.
+1 Ž. 9. 29. 32. 98
+2 M. Proti strachu dne saudného 1302. sqq.; za odpuštěnj hřjchů 597. 694; o dar Ducha s. 299. 303. 305; o obnowenj smlauwy Křtu s. 457
+T P. swátečnj 248. sqq.
+D W Auterý Swatodušnj.
+G Jan. 10, 1-11.
+1 Ž. 35. 51. 77. 95. 143. 147
+2 M. K P. Gežjši 107; o následowánj P. Gežjše. 863. 871; o wjru w P. Gežjše 465
+S Pastýř gest Bůh můg | 409
+S Můg Gežjši, má radosti | 833
+S Můg Otče zplodiž mne | 668
+S Gednoho potřebj Páne | 629
+# last digit blotted; 923 at Easter Tuesday
+S Welebmež Pána srdečně | 923
+E Skut. 8, 14-17.
+1 Ž. 10. 16. 19. 23
+2 M. O slowo Božj 418. sqq.; o Ducha s. 305; o wraucnost w modlitbách 703. 711
+T P. swátečnj 284. sqq.
+D Na den S. Trogice.
+G Jan. 3, 11-15.
+1 Ž. 29. 33. 83. 86. 115.
+2 M. O K Pánu Gežjši 823. sqq.; o nowé srdce 653. 670. 676; wyznánj wjry 317; k s. Trogicy 321; proti přirozené zkáze 543; djky za Křest S. 470
+S Tě Bože chwálme | 921
+S Kdožkoli chce spasen býti | 317
+S Úzká cesta dosti široká | 1687
+S Oswěť mne Gežu sám | 534
+S Můg Otče zplodiž mne | 668
+E Řjm. 11, 33-36.
+1 Ž. 51. 131. 139
+2 M. k S. Trogicy 321; o maudrost 711. 1110; chwály Božské 902. 904. 909
+# last digit unclear (3 or 8); 1108 at Trinity 18 (Epistle)
+S Jehowah swětlo mé a lásky | 1108
+S Jehowah můg Pastýř y strážce | 1063
+@007
+D Neď. 1. po S. Trogicy.
+G Luk. 16, 19-31.
+1 Ž. 23. 37. 49. 63. 144
+2 M. Proti falešnému Křestianstwj 537. 539; o lásku k bližnjmu 935; w křjži o stálost 995. 1006; o střjdmost 762. 767; proti pýše 524; o žiwot wěčný 1381; o zapřenj se marnosti swěta 776. 789
+S O Bože můg milostiwý | 386
+S Slowo hromu gsy wěčnosti | 1364
+S Pamatůg člowěče, proč tě Pán | 677
+S Swětská sláwa y zbožj | 788
+S Proč že tak marný prach země | 591
+S Oswjť mne Gežu sám | 534
+S Taktoť wolá sám Syn Božj | 467
+E 1 Jan. 4, 16-21.
+1 Ž. 31. 41. 36. 103. 112.
+2 M. O lásku Božj 676. 796; o daufanliwau wjru 641. 643; wraucý lásku k P. Gežjši 802. 804; obecnj y bratrskau lásku 935
+S Nemámli gá Boha mého | 384
+S Radugte se o Křestiané a plesegme | 638
+S Lásko genž mne k podobenstwj | 405
+S Duše chcešli pokog mjt | 817
+S Ozdobo lesů, hor, údolj | 846
+D Neď. 2. po S. Trogicy.
+G Luk. 14, 16-24.
+1 Ž. 18. 19. 22. 23. 36. 48. 59. 105. 106. 144
+2 M. O slowo Božj 435. sqq.; proti lakomstwj 653; za opatrowánj Božj 690. 887.; o zapřenj se swěta 789. 790.; proti chlipnosti těla 737.; proti marnosti swěta 776
+S Nuž chwál má Duše Pána | 906
+S Gakž pěkně swjtj | 1081
+S Gežu žiwote přemilý | 721
+S Wšemohaucý, před nimž se y | 610
+S Gednoho potřebj Páne | 629
+E 1 Jan. 3, 13-18.
+1 Ž. 16. 33. 40. 116. 133
+2 M. O zapřenj se swěta 790; o lásku k P. Gežjši a vtrpěnj geho 140; o milosrdenstwj k chudým 935
+S O Gežu mé swětlo sličné | 407
+S W tobě samém zde na zemi | 612
+S Poďte, Gežjš nás chce včit | 536
+D Neď. 3. po S. Trogicy.
+G Luk. 15, 1-10.
+1 Ž. 6. 23. 32. 38. 51. 95. 102. 130. 143
+2 M. O pokánj 595. 619; o wjru w P. Gežjše 641. 643; lásku Božj 466. 407
+S Syn marnotratný nazwán | 599
+S Gežjši wěčný Bože | 565
+S Páne Bože buďiž chwála | 912
+S Gežjši kterýž mau duši | 562
+S Kdež má owečka, giž milugi | 403
+S Gežjš hřjšnjky přigjmá | 401
+E 1 Petr. 5, 6-11.
+1 Ž. 25. 30. 51. 113. 131
+2 M. O pokoru 685; daufanliwau wjru 390. 750; wjtězstwj proti hřjchu 742. sqq. 747; chwály a djků činěnj 904. 915. 925
+S Poruč Bohu twé cesty | 392
+S Proč že chceš o den zegtřegšj | 394
+S Zdaž newjš, žes člowěk | 1402
+S Ach gak mnohau starost | 719
+S Bůh Otec buďiž s námi | 332
+D Den S. Jana Křtitele.
+G Luk. 1, 57-80.
+1 Ž. 58. 89. 109. 113. 131
+2 M. Chwály za stwořenj 374. 846; smlauwu Božj 466; wykaupenj Krystowo 405. 412.; o odpuštěnj hřjchů 597. 694; o Křestianský žiwot 663. 668. 871
+S Chwaliž Pána giž nynj | 894
+S Gakž pěkně swjtj dennice | 1081
+S Nuž chwál má Duše Pána | 906
+S Gežu wěčné swětlo | 664
+S Sláwjme tě w tichosti | 916
+E Izai. 40, 1-5.
+1 Ž. 8. 19. 24. 45. 68. 147
+2 M. Proti hřjchu z smlauwy nowé 1684; o slowa Božjho spasytedlné vžjw. 435. sqq.; o naděgi cyrkwe 1222. sqq. 1230
+S Radugte se o Křestiané, a pl. | 638
+S Zpjwegte, čest wzdegte | 927
+S Též lidské pokolenj | 26
+D Neď. 4. po S. Trogicy.
+G Luk. 6, 36-42.
+1 Ž. 5. 12. 39. 41. 103. 112
+2 M. O milosrdenstwj k bližnjmu 935; děkowánj za milost Božj 1719. sqq.; želenj zkázy přirozené 432; proti pokrytstwj 534; proti nenáwisti 10?6
+S Ljtostiwý gest milý Syn Božj | 937
+S Slyšmež z úst Pána | 1046
+S Člowěče chcešli dogjti | 456
+S Ach Bože pohleď z wysosti | 1165
+S Bože wěrný Bože | 656
+S Nuž chwál má Duše Pána | 906
+E Řjm. 8, 18-23.
+1 Ž. 14. 16. 27. 126. 130. 132
+2 M. O žiwot wěčný 1378. sqq.; o potupenj toho swěta 867. 1026; o žádost po nowém Geruzal. 1384
+S Giž, giž se den nižj | 1372
+S Taktoť wolá sám Syn Božj | 467
+S Člowěče mašli těžký křjž | 948
+S Má Duše se nespauštěg | 1038
+S Chwála Bohu krok k wěčnosti | 1509
+D Den Nawštjwenj P. Marye.
+G Luk. 1, 39-59.
+1 Ž. 13. 26. 31. 34. 37. 59. 68. 72. 75. 91. 103. 105. 107. 113. 119. 136. 138. 145
+2 M. Chwály za narozenj Páně 1735; chwály Božj 904. 915. 925
+@008
+2 o radost w P. Gežjši 1128. sqq.; proti pýše 422. 1243; djky za milost y sprawedlnost Božj 1097. 1103; za nowau smlauwu 466
+S Radůgte se o Křestiané a pl. | 638
+S Slušjť Pána slawně ctjti | 82
+S Hle gaká gest wěc radostná | 936
+S Geden gest Král můg, ten | 1029
+E Izai. 11, 1-5.
+1 Ž. 1. 45. 98. 110
+2 M. K Panu Gežjši 87. 1124; djky za geho wěrnost a lásku 1082; djky za slowo Božj 892. 1232
+S Gakž pěkně swjtj dennice | 1081
+S Duše Křestianská Boha chwál | 13
+S Přigdiž Duchu s. | 304
+D Neď. 5. po S. Trogicy.
+G Luk. 5, 1-11.
+1 Ž. 37. 127. 128. 150
+2 M. O milost k slowu Božjmu 425; o požehnánj Božské při pracy 915. 1677; wyznánj hřjchů 549. 564; zapřenj se swěta 776; o poslušné srdce 876; následowánj P. Krysta 868. 871
+S O blahoslawený člowěk | 672
+S Má Duše se nespauštěg | 1038
+S Buďiž nám Bůh milostiwý | 1136
+S Blaze tomu kdož se může | 853
+S Nemámli gá Boha mého | 384
+S Zdaž newjš žes člowěk | 1402
+E 1 Petr. 3, 8-15.
+1 Ž. 24. 35. 37.
+2 M. O pobožnost 534. 654. 668; o trpěliwost pod křjžem 956. 995
+S Hle gaká gest wěc radostná | 936
+S Wolám k tobě o Kryste | 755
+S Swatý Gežu prawdě swatosti | 871
+S Když Bůh semnau | 1034
+S Často sem sy rozwažowal | 1059
+D Neď. 6. po S. Trogicy.
+G Matth. 5, 20-26.
+1 Ž. 4. 32. 37. 50. 130.
+2 M. O wjru ospráwedlňugjcý 635. 641; o zákon Páně w srdce 653. 1719. 1721; o swornost a ljtostiwé srdce 935; o srdce přátelské a přjwětiwé 871. 864
+S Tatoť gsau nám přikázánj | 462
+S Wolám k tobě Gežu Kryste | 755
+S Přišelť k nám padlým spasenj | 637
+S Otče náš genž w nebi | 709
+S Poďte Gežjš nás chce včit | 536
+E Řjm. 6, 3-11.
+1 Ž. 16. 22. 29
+2 M. O moc křtu swatého 465. 476; o trpěliwost 995; o moc zásluhy a zmrtwých wstánj Krysta P. 158. 1757. 1766; za nepřátely 944. 949
+S Kryste Synu přemilý | 404
+S Žel se mne bjdného | 694
+S Wšechněch paut prolomiteli | 757
+S O biskupě genž sy se | 879
+D Neď. 7. po S. Trogicy.
+G Mark. 8, 1-9.
+1 Ž. 37. 65. 107. 127. 132. 148
+2 M. O opatrowánj Božj 682. 904; za ljtost božskau k nám 405. 406. 407; o požehnánj Božj 716. 1006; o wděčné srdce 686. 848; proti nevěře a zaufalosti 643. 1031; djky za dobrodinj Božj 384. 915
+S W tebeť gest darů dosti | 1398
+S Proč se tak rmautjš | 1047
+S Čest a chwálu wzdegme Bohu | 891
+S Pastýř gest můg Bůh | 409
+S Chwáltež giž Pána | 1485
+S Nuž chwál má Duše Pána | 906
+E Řjm. 6, 19-24.
+1 Ž. 36. 39. 49. 90. 103
+2 M. O Křestianský žiwot 534. 670. 676; proti hřjchu 725. 736. 789; o blahoslawenstwj djtek Bož. 1060. 1079; o žiwot wěčný 1392
+S Můg Bože srdce ti nesu | 877
+S Negwyššj zprawce welikého swěta | 904
+D Den Marj Magdal.
+G Luk. 7, 36-50.
+1 Ž. kagicý. 6. 32. 38. 51. 102. 130. 143.
+2 M. O pokánj 549. 556. 561; proti pokrytstwj 534. 1240; o odpuštěnj hřjchů 597. 694; o wjru w Krysta G. 635. 643; o náklonnost k Panu G. 792. 802
+S Otče nebeský rač pomoc | 581
+S Člowěk sem welmi | 552
+S Wzhleď na mne upadlého | 614
+S Gežu Kryste genž studnice | 566
+S Tak řjdjš Páne blaženě | 395
+E Přjp. Šalom. 31, 10-31.
+1 Ž. 126. 127
+2 M. O stawu manželském 1664; djtek za rodičů 1628
+S Šťastný gest muž bohabogný | 1669
+N o přežalostným pádu | 211
+D Neď. 8. po S. Trogicy.
+G Matth. 7, 15-23.
+1 Ž. 16. 22. 26. 36. 50. 52. 81. 94
+2 M. Proti zwedenj k bezbožnosti 789. 108?; proti pokrytstwj 534; za včitele 1653. 1232; o prawdiwé Křestianstwj 848. 871
+S Cyrkew prawau poznáwati | 1137
+S Pán Gežjš působce | 680
+S Chraň nás Páne při slowu swém | 1173
+S Blaze tomu kdož nechodj | 652
+S Slyštež z včenj Božjho | 39
+E Řjm. 8, 12-17.
+1 Ž. 27. 51. 103. 110
+2 M. O obnowenj srdce 651. 664. 668; o dar Ducha s. 295. 303. 312.; o práwa synowstwj 634. 1031. 1055.; o žiwot wěčný 1368. 1384.
+@009
+S Přiď ach přiď Duchu žiwota | 392
+S Duchu Páně genž z Boha poch. | 1619
+S Když Bůh semnau nech wstane | 1034
+S Tobě Jehowah chcy zpjwati | 715
+D Neď. 9. po S. Trogicy.
+G Luk. 16, 1-9.
+1 Ž. 7. 9. 12. 22. 41. 50. 99. 100. 130. 143
+2 M. Proti strachu dne saudného 1302. 1307; proti lsti bezbožných 931. 1191.; o maudrost a bedliwost Křestianskau 711. 1106. sqq.; o ljtostiwé srdce k chudým 935; o dobré swědomj 736. 789
+S Probuďmež se Křestiané | 590
+S Wšickni lidé kteřjž spjte | 611
+S Rozhněwal se můg milý Pán | 964
+S Proč se pneš | 524
+S Giž nastáwá ten čas prawě | 30
+S Swětská sláwa y zbožj | 788
+E 1 Kor. 10, 6-13.
+1 Ž. 32. 68. 78. 105. 106.
+2 M. O požitek z slowa Božjho 423. 433; o stálost w wjře 635; o odwrácenj saudů hrozných 967. 1199
+S Ach gak mnohau starost | 719
+S Beránku neposkwrněný | 759
+S Přihotow se Duchu můg | 723
+D Neď. 10. po S. Trogicy.
+G Luk. 19, 41-48.
+1 Ž. 21. 55. 59. 75. 82. 95. 137.
+2 M. O ljtost P. Gežjše 87. 401.; proti twrdosti srdce 935; o slitowánj Božj 407; o očišťowánj z hřjchů 597. 694; o ochranu Božj 393; proti škůdcům cyrkwe 1211. 1166. sqq.
+S Odwrať o Bože hněw | 1558
+S Chraň nás Páne při | 1173
+S Při wodách twých | 1194
+S Páne w prchliwosti swé | 620
+S O Kryste Knjže pokoge | 1603
+S Ach Bože pohleď z wysosti | 1165
+E 1 Kor. 12, 1-11.
+1 Ž. 68. 115. 137.
+2 M. o želenj nad pádem a zkázy 432; sláwa P. Gežjše 800. 1099; o darů Ducha s. 292. 1785
+S Stwořiteli Duchu s. | 309
+S Nemámli gá Boha mého | 384
+S Otče náš genž w nebi | 709
+D Neď. 11. po S. Trogicy.
+G Luk. 18, 9-14.
+1 Ž. 5. 12. 18. 25. 32. 42. 51. 113. 122. 143
+2 M. Proti pýše a zpurnosti 847. 970.; proti pokrytstwj 690. 534; proti bezbožnosti 720. 1210; o žalost nad hřjchy 584. sqq.; o odpuštěnj hřjchů 597. 694.
+S Pamatůg člowěče, proč tě | 677
+S Modlmež se Otcy swému | 701
+S Přišelť k nám padlým spasenj | 637
+S Ty djš gá Křestian gsem | 539
+S Můg Gežu gegž Seraffinowé | 635
+E 1 Kor. 15, 1-10.
+1 Ž. 32. 40.
+2 M. O smlauwě Božj 894. sq.; o vžitek smrti P. Krysta 767. 1750. sqq.; za wzkřjšenj P. Krysta 238. 1765. sqq.; o pokoru 661. 685. 1243
+S Gak pěkně swjtj | 1081
+S Radůgte se o Křest. | 638
+S Gežjš beránek Božj | 400
+S Gežjš mé vtočiště | 1278
+D Neď. 12. po S. Trogicy.
+G Matth. 7, 31-37.
+1 Ž. 8. 30. 50. 51. 91. 94. 107. 111. 115. 117. 145
+2 M. Žaloba nad zkázy swau 543. 619; o wyswobozenj z hřjchů 747.; o pokoru 673. 690. 1240.; djk činěnj za dobrodinj Božj 900. sqq.
+S Tatoť gsau nám přikázánj | 462
+S Skrz pád Adamů a zlé | 595
+S Wjmť gá geden stromeček | 468
+S Ač mne P. Bůh račj | 946
+S Ach což sme bez Gežjše | 512
+S O kdybych tisýckrátná ústa | 909
+E 2 Kor. 3, 4-9.
+1 Ž. 18. 68. 144.
+2 M. O daufánj w Boha 699. sqq.; žel nad swau zkázu 526. 534.; o nowý rod a polepšenj 694. 728.; o dar ducha s. 1785
+S Přišelť k nám padlým | 637
+S Páne Bože ach slowo | 423
+D Neď. 13. po S. Trogicy.
+G Luk. 10, 23-37.
+1 Ž. 6. 36. 38. 50. 103. 143. 147.
+2 M. O blahoslawenstwj wěřjcých 1063. sq.; tauženj po žiwotu wěčném 1368. 1371.; o zákon Božj w srdcy 751. 757.; o prawé Křestianstwj 686. sqq. 1684.; o ljtostiwé srdce 674.
+S Gežu Kryste tys zagisté | 108
+S Nynj o drahý Gežjši | 577
+S Z hlubokosti wolám | 625
+S Buď pochwálen Bůh | 9
+S Gežu žiwote přemilý | 721
+E Gal. 3, 15-22.
+1 Ž. 32. 105. 130
+2 M. o slowo Božj 892
+S Slyšiž Otče negmil | 1195
+N O odpuštěnj hřjchů | 635
+S Wzhůru mé srdce nezaufeg | 1031
+S Dobroty, lásky plný | 656
+D Neď. 14. po S. Trogicy.
+G Luk. 17, 11-19.
+1 Ž. 17. 34. 50. 51. 103. 107. 136
+2 M. vtjkánj se k Krystu 401; žel nad zkázy swau 513. sqq. 619.; W Křjži 729. 942; o očištěnj z hřjchů skrz Krysta 646; o sylnau moc wjry 1031. 988; djky za slitowánj P. Krysta 833. 842
+@010
+S Probuď se w mysli | 376
+S Duch můg welebj Pána | 816
+S Chwáliž Pána giž | 894
+S Když w bjdách w úzkostech | 953
+S Skrz Adamů pád přetěžký | 525
+S W tobě samém zde | 612
+E Gal. 5, 16-24.
+1 Ž. 39. 73. 149
+2 M. W bogi proti hřjchu 740; proti zlosti bezbožných 727. 759; o Křestianský žiwot 690. sqq.; o zapřenj sebe samého 736. 750
+S Žel se mne bjdného | 649
+S Tatoť gsau nám přikázánj | 462
+S Otče náš genž w nebi | 708
+S Co gsy včinil Gežjši | 153
+D Neď. 15. po S. Trogicy.
+G Matth. 6, 24-34.
+1 Ž. 27. 37. 49. 55. 65. 104. 122. 145. 147
+2 M. O náklonnost k Bohu 700. 833; proti pečowánj nedůwěrnému 904. 982; chwály za stwořenj a řjzenj swěta 374; za opatrowánj Božj 997. 1047; o otcowské slitowánj Božj 915. 919; o prawau a negwětšj péči 629
+S W tebeť gest darů dosti | 1398
+S Má Duše se nespauštěg | 1038
+S Kdo gen na Boha | 380
+S Láska nesnášj společnjků | 782
+S Proč že chceš o den zegtřegšj | 394
+S Zdaž newjš žes člowěk | 1402
+E Gal. 5, 25 - 6, 10.
+1 Žal. 51. 62
+2 M. O pokoru 673. 685. 1243; o slitowánj k bližnjmu 666. 937; chwály za sprawedlnost Božj 893. 925
+S Proč že tak marný prach | 591
+S Poďte, Gežjš nás chce včit | 536
+S Byl bys wšecky wěcy wěděl | 932
+S Ach gak mnohau starost | 719
+D Neď. 16. po S. Trogicy.
+G Luk. 7, 11-17.
+1 Ž. 30. 39. 68. 90. 116. 126
+2 M. Za wdowy a syrotky 1144. sqq.; hotowánj se k smrti 1272. sqq.; k Gežjši ljtostiwému 401. 832; o slawné z mrtwých wstánj 1360; chwály Božj 890. 903. sqq.
+S Člowěk hřjšný w swětě | 1246
+S Rozpomeň se lide na to | 592
+S Gestližé mnohé dobré | 1177
+S Skrz Adamů pád přetěžký | 525
+E Efez. 3, 13-21.
+1 Ž. 26. 23. 122. 135
+2 M. W Křjži wěřjcých 968. sqq.; přjmlauwa za giné 1422; chwály Božj 1073. sqq.
+S Zawjteg Křjži, zawjteg | 976
+S Otče náš genž w nebi | 708
+S Synu Božj Gežu Kryste, bychom | 643
+S Beránek gde nesa dluhy | 147
+S Bože genž sy mne stwořiti | 890
+S Přigdiž Gežu přigď ke mně | 809
+D Den S. Michala.
+G Matth. 18, 1-11.
+1 Žal. 8. 27. 35. 46. 68. 89. 91. 103. 129
+2 Modl. O pokoru 661. 1243; proti bezbožnosti 759. 1210. 1240; o zapřenj sebe samého 867. 881; o Angelskau stráž 339; o pokog srdce 747
+S Cyrkew gest panna mně milá | 1174
+S Bohu milému Otcy | 1121
+S Kdo žádá Krysta Pána | 781
+S Tě Bože chwálme | 921
+E Zgew. 12, 7-12.
+1 Ž. 34. 46. 68. 89. 91. 103. 148
+2 M. O wjtězstwj wěřjcých nad ďáblem 323. 1048; chwály Božj 898. 1073
+S Tryumf, wjtězstwj | 1236
+S Powstaň o Křestiané k bogi | 744
+S Hrad přepewný | 1032
+D Neď. 17. po S. Trogicy.
+G Luk. 14, 1-11.
+1 Ž. 10. 50. 55. 75. 113
+2 M. O swěcenj dne swátečnjho 702. sqq.; proti lsti bezbožných 944. 949; proti pýše a nádhernosti 1240. 743
+N O pokoru | 685
+N O pokoru | 1000
+N o spokogné srdce | 747
+S Pamatůg člowěče | 677
+S Páne Kryste Bože | 1192
+S W tebeť sem o můg Bože | 758
+S Swatý Gežu prawdě | 871
+S Proč že tak marný prach | 591
+E Efez. 4, 1-6.
+1 Ž. 15. 35. 133.
+2 M. O Křestianský žiwot 686. 694; o pokog a swornost 933. 1750; o spokogenost wěřjcých w Duchu s. 938. sqq.
+S Sladká Duše mé rozkoši | 1792
+S Poprosmež Ducha s. | 299
+S Byl bys wšecky wěcy wěděl | 932
+D Neď. 18. po S. Trogicy.
+G Matth. 22, 34-46.
+1 Ž. 34. 89. 110. 119. 132
+2 M. W protiwenstwj cyrkwe 1218. sqq.; o zákon Božj w srdce 757; o náklonnost k Bohu 689. 767; o ljtost k bližnjmu 937. 995; sláwa P. Krysta 798. sqq. 867
+S Tatoť gsau nám přikázánj | 462
+S Pána Gežjše w prawosti | 113
+S Chraň nás Páne při | 1173
+S Přišelť k nám padlým | 637
+S W tobě samém zde na zemi | 612
+E 1 Kor. 1, 4-9.
+1 Ž. 25. 67. 106
+2 M. O blahoslawenstwj wěřjcých 1075; O požitek z slowa Božjho 428. 1136. sqq.; odewzdánj srdce w řjzenj Božj 689. 802
+S Nuž chwál má Duše Pána | 906
+S Gak pěkně swjtj | 1081
+S Jehowah swětlo mé a lásky | 1108
+S Negsladšj srdce ljbosti | 837
+@011
+D Neď. 19. po S. Trogicy.
+G Matth. 9, 1-8.
+1 Žalm. 30. 31. 41. 102. 107. 130
+2 M. K P. Gežjši wšewědaucýmu 834. sqq.; o želenj hřjchů 513. sqq. 522; o odpuštěnj hřjchů 543. 581; proti zkáze přirozené 727. 759
+S Páne w prchliwosti twé | 620
+S Ač mne račj P. Bůh | 946
+S Ach můg Bože wiz | 548
+S Nuž chwál má Duše | 906
+S Gežu sýlo wšech zemdlených | 516
+S Půwode žiwota | 810
+E Efez. 4, 22-28.
+1 Ž. 12. 15. 34. 37. 112. 128.
+2 M. O obnowenj srdce 465. 694; o prawdomluwnost 871; o ljtostiwé a sworné srdce 935. 1750; o sprawedliwý aumysl 676. 682
+S Kryste Synu přemilý | 404
+S Bože wěrný Bože | 654
+D Neď. 20. po S. Trogicy.
+G Matth. 22, 1-14.
+1 Ž. 18. 22. 36. 45. 95. 99. 106
+2 M. o Božj milost 915. 919; proti potupowánj lásky Božj 1610; proti bezbožnosti 720. 1210. 1240; proti pokrytstwj 690. 534; o wjru w P. Gežjše 627. 687. sqq.
+S Má duše gest Pána | 1088
+# first word checked against the hymnal (p. 358): Znegmež
+S Znegmež o Křestiané | 414
+S Buďiž nám Bůh milost | 1136
+S Gežu žiwote přemilý | 721
+S Slyšte z včenj Božjho | 39
+S Ty djš: gá Křestian gsem | 539
+E Efez. 5, 15-21.
+1 Ž. 32. 95. 107. 145. 146. 147. 149. 150
+2 M. O bedliwé obcowánj 879. sqq.; o wzrůst w známosti wůle Božj 752. 871. sq.; chwály Božj 853. sqq.
+S Gežu půwodě maudrosti | 1106
+S Ach gak mnohau starost | 719
+S Negwyššj zprawce welik. | 904
+S Zwelebug má milá | 929
+D Neď. 21. po S. Trogicy.
+G Jan. 4, 47-54.
+1 Ž. 2. 31. 34. 44. 50. 86. 120. 121
+2 M. W Křjži 750. 947; Bůh vtočiště w bjdě 729. 968. sqq.; w mdlé wjře 521. 613. 641; o zmocněnj wjry 757. 1020; Bůh pomáhá diwně 1103. 1680. sqq.
+S Gakž Bůh račj, tak | 984
+S Takliž gá předce | 966
+S Když sme w negwětšjm | 1588
+S W tebeť sem o můg Bože | 758
+S Synu Božj G. Kryste, bychom | 643
+S Zpjweg duše má zpjweg | 925
+S Y proč gá se mám kormautit | 1053
+E Efez. 6, 10-17.
+1 Ž. 3. 31. 149.
+2 M. W bogi proti ďáblu 735. 753
+2 o sýlu Krystowu 743; o zbrog duchownj 988; o wjru 699. sqq.
+S Nuže powstaňte Křestiané | 741
+S Wšak sy ty Gežjši má | 756
+S Otče náš genž w nebj | 708
+D Neď. 22. po S. Trogicy.
+G Matth. 18, 23-35.
+1 Ž. 19. 32. 38. 59. 100. 112. 130. 133.
+2 M. o wydáwánj počtu před Boh. 543. sq.; strašný počet hřjchů 547. 946. 1232.; w úzkosti srdce pro hřjchy 516. 522; o slitowánj Božj 576. 600. sqq. 956; proti newděčnosti k Bohu 846; o ljtostiwé srdce 158. 864. 937
+S Probuďmež se Křestiané | 590
+S Ay blahoslawený | 621
+S Kam se vtecy mám | 572
+S Swatý Gežu prawdě swat. | 871
+E Filip. 1, 3-11.
+1 Ž. 20. 119. 134
+2 M. A djky za nawrácenj srdce 1060. 1719. sqq.; o stálost wjry 968 sqq.; o wzrůst a owoce wjry 871. 876. sq.
+S Přigď Gežu přigď | 808
+S Buďiž nám Bůh milost | 1136
+S Králi náš a panownice | 1212
+D Neď. 23. po S. Trogicy.
+G Matth. 22, 15-22.
+1 Ž. 26. 12. 35. 41. 55. 145
+2 M. Proti pokrytstwj 690. 776. 871; k Panu Gežjši 867. 1067.; za wrchnost 1199; za poddané 1006; o sprawedlnost 682
+S Wšemohaucý wěků Králi | 1199
+S Hrad přepewný | 1032
+S Ach Bože pohleď z wysosti | 1665
+S Můg Bože srdce ti nesu | 877
+E Filip. 3, 17-21.
+1 Ž. 17. 27. 39. 42. 49.
+2 M. O Křestianský žiwot 686. sqq.; o přjštj P. Krysta 1384. sqq.; o zmrtwých wstánj slawné 1360
+S Taktoť wolá sám Syn Božj | 467
+S Láska nesnášj společnjků | 782
+S Nu wzhůru k té twé radosti | 1041
+S Welebmež Pána srdečně | 923
+D Neď. 24. po S. Trogicy.
+G Matth. 9, 18-26.
+1 Ž. 28. 39. 41. 68. 90. 107. 116. 144
+2 M. K Pánu Gežjši, pomocnjku 742. sq.; o důwěrné w Krysta P. daufánj 700. 753; o wjru 729. 988; o blahoslawenau smrt 1272. 1378.
+S O Bože mau modlitbu slyš | 624
+S Páne přispěg k mé pomocy | 1306
+S Welmj milugi tě Páne | 851
+S W prostřed wěku swého | 1346
+S Gežjše se nespustjm | 820
+S Gežu sýlo wšech zemdlených | 516
+@012
+E Kolos. 1, 9-14.
+1 Ž. 116. 144
+2 M. A přjmlauwy za giné 1422; o skutečné Křestianstwj 867. 871; djků činěnj za odpuštěnj hřj. 621. 640. sq.
+S Můg Otče zplodiž mne | 668
+S Y proč gá se mám kormautit | 1053
+S Gežu wěčné swětlo | 664
+D Neď. 25. po S. Trogicy.
+G Matth. 24, 15-28.
+1 Ž. 74. 79. 89
+2 M. O pilnost w slowu Božjm 435. sqq.; o cyrkew P. Gežjše 1171. sqq. 1232; o odwrácenj hrozných saudů 967. 1199; o bedliwau péči 776. 848; o přjštj P. Krysta k saudu 1392
+S Blížjť se giž wěčné léto | 1353
+S Giž nastáwá ten čas | 36
+S Ach Bože pohleď z wys. | 1165
+S Procyť ospalý člowěče | 1361
+E 1 Thes. 4, 13-18.
+1 Ž. 4. 16. 17. 110. 116
+2 M. O šťastné skonánj 1272; Potěšenj z wzkřjšenj Krystowa 1766. sqq.; Moc diwná wzkřjšenj Krysta 1770
+S Wšickni lidé zemřjt musý | 1391
+S Když přigde má hodina | 1291
+S Procyťte hlas k nám | 37
+S Chwála Bohu krok k wěčnosti | 1509
+D Neď. 26. po S. Trogicy.
+G Matth. 25, 31-46.
+1 Ž. 11. 16. 27. 32. 41. 49. 98. 112
+2 M. O Krystowo přjštj k saudu 1382; o žiwot wěčný 1371; o ljtostiwé srdce k bližnjm 935; o sylnau důwěrnost w chudobě 946. sqq.; proti hrůzy pekla 776. 1353. sqq.
+S Slyštež z včenj Božjho | 39
+S Blížjť se giž wěčné | 1353
+S Slowo hromu gsy wěčnosti | 1364
+E 2 Thes. 1, 3-10.
+1 Ž. 10. 14. 73. 102
+2 M. Proti wšetečnosti 723. 1240; o připrawenj se k saudu Božjmu a koncy swěta 1384
+S Smutný čas poslednj | 1196
+S Wesele zpjwegme, Boha | 30
+S Zpjwegte, čest wzdegte | 927
+S Giž, giž se den nižj | 1372
+D Neď. 27. po S. Trogicy.
+G Matth. 25, 1-13. neb k. 17, 1-9.
+1 Ž. 45
+2 M. K Panu Gežjši 800. 1099; o cyrkew choť Krystowu 118?. sqq.; proti pokrytstwj 690. 776; o bedliwé Křestianstwj 1016
+S Procyťte hlas k nám | 37
+S Wzhůru srdce Křestiané | 1393
+S Powstaňtež Božj wěrnj | 1383
+S Chwála Bohu krok k w. | 1509
+# last digit blotted; 406 at Easter Tuesday
+S Mé Duše choti | 406
+E 2 Petr. 3, 3-15.
+X Žal. Modl. a Písně. O křjži 956. sqq. 119?; o mukách pekelných 1362. sqq.; o nebeském Geruzalemu 1366. sqq.
+# the feasts that follow are headed "Na některé Swátky" (for some feasts)
+D Na den S. Ondřege.
+G Matth. 4, 18-22.
+1 Ž. 19. 68
+2 M. O srdce nowé 668; o následowánj P. Krysta 863; o zapřenj samého sebe 881; o požehnánj w zpráwách powol. 901. 915
+S W mocy, w maudrosti dobrého | 361
+# last digit blotted (3 or 8): the hymnal's song 1153 (p. 1027) begins so
+S Negwyššj Knjže Pastýřů | 1153
+S Páne Bože ach slowo | 423
+S Za mnau Křestiané se spěšte | 872
+S Gežu můg ženichu gak | 778
+E Řjm. 10, 10-18.
+1 Ž. 2. 19. 25. 34. 81. 116
+2 M. O wjru 627. sq.; proti nedůwěrnosti a neposlušenstwj 847. 970
+T P. O smělé a daufanliwé wjře 1019. sqq.
+D Na den S. Tomáše.
+G Jan. 20, 24-29.
+1 Ž. 25. 27. 32. 61. 86
+2 M. O wjry posylněnj 735. 753; o ljtostiwé srdce 935. 1762
+2 o wjru skutečnau 687; k P. Gežjši 842. 867
+S Wolám k tobě Gežu Kr. | 755
+S Synu Božj G. Kryste bychom | 643
+S Tobě Bože mé zkaženj | 751
+S Mé Duše choti | 406
+S Pokog ach pokog od Otce | 1121
+E Efez 1, 3-6.
+1 Ž. 20. 36. 67. 103. 110
+2 M. A djky za zřjzenj k žiwotu w. 894. sqq.; chwály za duchownj dobrodinj B. 915. sqq.; o synowstwj 778. 1022. sqq.
+T P. O lásce Božj w Krystu 397. sqq.
+D Na den obrácenj S. Pawla.
+G Matth. 19, 27-30.
+1 Ž. 46. 84. 126
+2 M. O následowánj P. Gežjše 868; o zapřenj se celého swěta 734. 743; o spasenj z pauhé lásky 889
+S Mámli předce křjž swůg | 992
+S Gestli Bůh s námi | 1176
+S Taktoť wolá sám | 467
+S Kdo gen zwjtězý má | 738
+E Skutk. 9, 1-22.
+1 Ž. 68. 80
+2 M. O slitowánj Bož. 894; o lásku Božj w Krystu 853. 1031
+N O pronásledowánj cyrkwe | 1163
+D Na den S. Matěge.
+G Matth. 11, 25-30.
+1 Ž. 2. 3. 8. 14. 23. 25. 31. 33. 110. 131
+2 M. O známost P. Gežjše 833. 842; o následowánj K. Pána 864. 867; chwály za slitowánj Božj 909
+@013
+S Nuž chwál má Duše P. | 906
+S Stwořiteli Duchu s. | 280
+S Úzká cesta dost široká | 1687
+S Swatý Gežu prawdě swatosti | 871
+E Skutk. 1, 15-26.
+1 Ž. 41. 69. 109
+2 M. o slowo Božj 435. 1075; o poslušenstwj wjry 792. sqq. 871
+T P. O modlitbách 703. sq.
+D Na den S. Filipa Jakuba.
+G Jan. 14, 1-14.
+1 Ž. 3. 11. 18. 25. 27. 33. 39. 42. 62. 73. 77. 84
+2 M. W Křjži 729. 942; K Panu Gežjši 1067; o známost Božj w Krystu 428. 888.; o wraucnost a daufanliwost k modlenj 727. 925.
+S Wzhůru srdce Křestiané | 1393
+S Wesel se této chwjle | 252
+S Když Bůh semnau nech | 1034
+S Můg Otče zplodiž mne | 668
+S Skrz Adamů pád | 525
+S Y proč gá se mám kormautit | 1053
+E Efez. 2, 19-22. neb. Maudr. 5, 1-11.
+1 Ž. 4. 39. 49. 144.
+2 M. O synowstwj 917. 1026; o blahoslawenstwj wěřjcých 1115
+T P. O Křestianském žiwotu 648. sqq.; o nebeském Geruzalemu 1366. sqq.
+D Na den S. Petra a Pawla.
+G Matth. 16, 13-20.
+1 Ž. 2. 61. 89. 116. 118
+2 M. chwály P. Gežjše 798. 800; želenj zkázy a pádu našeho 522. sq.; o protiwenstwj wěřjcých 1143. sq.; za cyrkwj swatau 1164. 1232; o pokoru 685. 1243
+S Hrad přepewný | 1032
+S Gežu wěčné swětlo | 664
+E Skutk. 12, 1-11.
+1 Ž. 34. 91. 107. 116. 124. 129
+2 M. W pronásledowánj wěřjcých 1166; o retunk Božj 750. 947
+T P. O Angelých swatých 339. sqq.
+D Na den S. Jakuba.
+G Matth. 20, 20-23.
+1 Ž. 62. 75. 105. 126
+2 M. Proti pýše a zpurnosti 847. 970; w Křjži wěřjcých 968; o blahoslawenstwj wěřjcých 1118. 1123; o žiwot wěčný 1384
+S Což můg Bůh chce | 873
+S Taktoť wolá sám Syn Božj | 467
+S Kdožby chtěl erbowán býti | 356
+S Wšakť on mne wwedl | 969
+E Řjm. 8, 28-39.
+1 Ž. 23. 27. 46
+2 M. O lásku Božj skrz Krysta 894. sqq.; o opatrowánj Božj 900. 997; za nepřátely 931. 1191
+T P. O stálé a smělé wjře 1019. sqq.
+D Na den S. Wawřince.
+G Jan. 12, 24-26.
+1 Ž. 22. 31. 40. 69. 88. 118
+2 M. O slowo Božj 436. sq.; o následowánj P. Gežjše 1868. sq.; o zapřenj sebe samého 1048
+S Gáť w Boha milého | 1048
+S Radůgte se o Křestiané | 838
+E 2 Kor. 9, 6-11.
+1 Ž. 41. 55.
+2 M. O slitowánj k bližnjmu 935; w chudobě 882. sqq. 1673
+T P. O daufanliwé wjře 853. sq.
+D Na den S. Bartoloměge.
+G Luk. 22, 24-30.
+1 Ž. 47. 82. 94. 101. 134. 135. 149
+2 M. O pokoru 661; o stálau w Krysta wjru 755; o žiwot wěčný 1392
+S Kdo se ljbj Bohu | 355
+S Kdo gen na Boha | 380
+S Gežu swětlo mil. | 663
+S Žel se mne bjdného | 694
+S Powstaň o Křestiané k Bogi | 744
+E 2 Kor. 4, 7-10.
+1 Ž. 39. 84. 118.
+2 M. Želenj zkázy a pádu 593. sqq.; o potěšenj w Křjži 1058; o blahoslawenstwj w Krystu P. 1064
+T P. O následowánj P. Krysta 863. sqq.; O bogi s hřjchem a swětem 725. sqq.
+D Na den S. Matauše.
+G Matth. 9, 9-13.
+1 Ž. 34. 67. 73. 107. 147.
+2 M. O ljtostiwé srdce 685. 935; o následowánj P. Gežjše 863; proti pokrytstwj 690. 1240; o pokánj 522. sqq.
+S Radůgte se o Křestiané | 638
+S Ach co smutný mám činiti | 546
+S Gežjš hřjšnjky přigjmá | 401
+S Gežu sýlo wšech zemdl. | 516
+S Gežu Kryste, genž studnice | 566
+E 1 Kor. 12, 4-11. neb Efez. 4, 7-14.
+1 Ž. 68.
+2 M. O dar Ducha S. 1785
+T P. A chwály za dobrodinj Božj 896. sqq.
+D Na den S. Lukáše.
+1 Ž. 19
+2 M. O trpěliwost 729
+# a first line: the hymnal's song 360 (p. 306) begins so
+S Swaté Apoštoly | 360
+X A giné pjsně swátečnj
+D Na den Šimona a Judy.
+G Jan. 15, 17-21.
+1 Ž. 27. 34. 37. 44. 129. 133.
+2 M. O lásku k bližnjm 674. 931; w pronásledowánj wěřjcých 947; o zapřenj se swěta 887. sqq.
+@014
+S Křestiané prawdě Božj | 990
+S Wolám k tobě Gežu Kr. | 755
+S Byl bys wšecky wěcy wěděl | 932
+S Člowěče mašlj těžký křjž | 948
+E 1 Petr. 1, 3-9.
+1 Žalm. 19. 51.
+2 M. O nowé a čisté srdce 668; o žiwot wěčný 1384; o wjru 6?7
+N O náklonnosti k P. Gežjši | 689
+N O náklonnosti k P. Gežjši | 767
+D Na den wšech swatých.
+G Matth. 5, 1-12.
+1 Žalm. 1. 98. 147
+2 Modl. O blahoslawenstwj a pokog wěřjcých 1060. sq.; o smlauwě nowé 466; W křjži djtek Božjch 729. sqq.
+S Slyšmež z úst Pána našeho | 1076
+S Kdo se ljbj Bohu | 355
+S Snažugme se w tomto | 870
+E Zgew. 7, 2. 3.
+1 Ž. 122
+2 M. W mnohých těžkostech 942. sqq.
+N O diwných saudjch Božjch | 395
+N O diwných saudjch Božjch | 1003
+N o blahoslawenstwj pobožných | 1056
+N o skončenj swěta | 1353
+# here part I ends; part II (by the Catechism) follows
+#
+# B number | first line | page: the first lines of the songs the register names only by number (N rows), read from the
+# hymnal's own text (spelling as printed; the page is the hymnal's). Songs 107, 147, 395, 635 and 1353 are not listed:
+# the register itself gives their first lines in S rows elsewhere.
+B 194 | Gežjš Krystus pokorný Pán | 173
+B 195 | Pán Gežjš Kryst milý spasytel | 174
+B 208 | Ay wšickni Křestané milj | 182
+B 211 | O přežalostném pádu Adama a Ewy | 184
+B 213 | Poslauchegte žaloby nebeského Otce | 192
+B 218 | Wěřjme w wšemohaucýho Otce | 196
+B 219 | Bůh náš wšemohaucý, wstal z mrtwých | 197
+B 267 | Ay Pán kraluge, Božskau čest mage | 230
+B 478 | Ay diwná maudrost, dobrota | 405
+B 685 | Saudce wšeho swěta, Bože | 607
+B 689 | Ty, to můg Bože! neglep widjš | 611
+B 747 | Rozwaž mne, Bože můg | 670
+B 767 | Utěšná rozkoš čistých Dušj | 691
+B 1000 | Ubjdný stanku ducha mého | 899
+B 1003 | Swatá newinnosti | 901
+B 1056 | Ay což gsme my w Gežjšowi | 944
+B 1163 | Ach! ach milj Křestané, co gsme dočekali | 1039
