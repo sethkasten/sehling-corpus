@@ -145,7 +145,7 @@ for image, head, line, page in draft():
     right = PAGES.get((line, page))
     if line in ALIAS or line in HEADED:
         printed = line; line, gloss, kv = HEADED[ALIAS.get(line, line)]
-        n.append(f'The German page heads it "{printed}"' + (f'; {CF}' if 'C. F.' in ALIAS.get(printed, printed) else '') + '. The first line is from the Latvian page' + ('; the hymnal prints no German first line over the song' if kv[0] == 'own' else ''))
+        n.append(f'The German page heads it "{printed}"' + (f'; {CF}' if 'C. F.' in printed else '') + '. The first line is from the Latvian page' + ('; the hymnal prints no German first line over the song' if kv[0] == 'own' else ''))
         if line not in kinds: name(line, kv, gloss)
     elif line not in kinds: name(line)
     p = (right or page).split('.'); pages_of[line].add(right or page)
@@ -153,12 +153,13 @@ for image, head, line, page in draft():
     elif len(p) > 1: n.append(f'Two versions, pp. {p[0]} and {p[1]}' if len(p) == 2 else f'Three versions, pp. {p[0]}, {p[1]} and {p[2]}')
     key = (head, str(kinds[line][1]))
     if key in first:
-        dup += 1; k0 = (head, first[key]); notes[k0] = '. '.join(x for x in (notes.get(k0), f'The list also names "{line}" (p. {page.replace(".", " and ")}), another version of the hymn') if x); continue
-    first[key] = line
+        same = first[key][1] == page; dup += 1; k0 = (head, first[key][0])
+        notes[k0] = '. '.join(x for x in (notes.get(k0), 'The list prints the hymn twice on this day' if same else f'The list also names "{line}" (p. {page.replace(".", " and ")}), another version of the hymn') if x); continue
+    first[key] = (line, page)
     if n: notes[(head, line)] = '. '.join(n)
 
     rows.append((image, head, line, int(p[0]), ''))
-print('on one day in two versions:', dup, '; OWN not used:', [q for q in OWN if q not in used])
+print('twice on one day:', dup, '; OWN not used:', [q for q in OWN if q not in used])
 if len(sys.argv) > 1 and sys.argv[1] == 'names':
     for l, (kd, v) in sorted(kinds.items()): print(l, '|', ' / '.join(sorted(pages_of[l])), '|', T['GLOSS'].get(l), '|', kd, v)
 else:

@@ -1,0 +1,1060 @@
+# The Sunday list of the Tartu Estonian hymnal of 1783 (Tarto-Ma Kele Laulu-Ramat; National Library of Estonia, DIGAR nlib-digar:102325),
+# pp. 311-324 (scan 315-328): "Register ehk Juhhataja. temma näütap neid Laulu, kumma eggaütte Pühha päiwä ni Ewangeliummi kui Epistli päle
+# sündiwa" (Register or guide: it shows the songs that suit each holy day, on the Gospel as well as on the Epistle). Read by eye.
+# [n] the image; @ a day as headed; G / E the songs on the Gospel / the Epistle; > a direction, or a part of the book sung there; else song | page
+[315]
+@ 1. Kr. Tul. P.
+G
+Kuis ma so wasta wõtta | 3
+Nüüd Risti-Koggodus | 4
+Nüüd tullep Ilma Önnistus | 5
+Tulle jo Taiwast, armas J. | 6
+Auw Jummalalle üllewän | 171
+Nüüd paistap meile | 221
+O Krist, kä ainus ollet | 89
+Nüüd, Risti-Rahwas röm. | 85
+[316]
+E
+O kige pühhämb, puhtamb | 184
+Mo Walgus, walgusta | 112
+Kuis ni julge, waine r. | 129
+@ 2. Kr. Tul P.
+G
+Se Aig om liggi tööst | 257
+Minno Waim, hend walm. | 156
+Se Aig om tööst meil pea | 7
+So Heng, o Jesu, tekko mo | 44
+Se kallis Armo-Oppetus | 8
+Ni kui ma ella tötteste | 134
+Kui illus Jesu Mörsja | 255
+E
+Oh Jummal olle armolik | 100
+Jesu, heikä mo | 29
+Ma loda, Issand, sinno p. | 160
+Ma tahha sull' Jehowa | 152
+Oh Wagga Jummal | 150
+@ 3. Kr. Tul. P.
+G
+Oh, mes meije hennest | 125
+O, Krist, ke ainus ollet | 89
+Kes woip mo wasta olla | 204
+Nüüd tullep Ilma Onn. | 5
+O Adam, sinno Essitus | 124
+Jesus, nörka Henge Wäg. | 123
+Kitta nüüd Issandat | 213
+Kik kallis Henge Önn. | 142
+Mull' johhus möndaÖnn. | 189
+E
+Me Jummal om üts kinni | 207
+Se Aig om tööst meil pea | 7
+Ma loda, Issand, sinno p. | 160
+So Sönna Hääl, o Jumm. | 101
+@ 4. Kr. Tul. P.
+G
+Sa kittät usklikkus | 117
+Nüüd Risti-Rahwas | 61
+Mo helde Jes. minno rööm | 26
+Ep minna tahha jätta | 203
+Jesus jääp mul iggawes | 194
+Jesus, kige üllemb hä | 24
+E
+Ülles omma römu pole | 210
+Mes murret südda kannap | 93
+Jummal essi teep, et kässi | 186
+Jesus, minno Ello | 165
+Minno armas Jesus | 216
+@ 1. Talw. Püh
+G
+> Kristusse Sündimisse Laulo.
+Kes so saarnane | 25
+Nüüd Risti-Rahwas röm. | 85
+Ei olle ma pääl suremb. | 141
+Kik kallis Henge Önnistus | 142
+Nüüd kitko kigest Süddam. | 217
+Kitkem Issandat kik häste | 211
+E
+Üts om waja, sedda ütte | 169
+Mo Walgus, walgusta | 112
+O Krist, ke ainus ollet | 89
+Ma tulle taiwast üllewäst | 10
+@ 2. Talw. Püh.
+G
+Oh Jummal, kui meid si. | 229
+O määrne Waiw käüp Ilm. | 250
+Oh tulge teije waiwatu | 192
+So päle ütsind. Jesus Kr. | 138
+Ep minna tahha jätta | 203
+Issand, ärrä nuhtlego | 127
+So söime man ma saisa | 17
+E
+Karrista mo, Jesus, häste | 187
+Kes woip mo wasta olla | 204
+Kes teed, kui kawwa minna | 239
+Ülles omma Römu pole | 210
+Ma terwita Römuga | 206
+Mes mul waja murret | 208
+Jesus, ke mo lotus om | 238
+Kristus se om mo ello | 243
+Ma rahhoga lä ärra | 244
+Oh kui önsa omma | 254
+@ 3. Talw. P.
+G
+Nüüd risti-rahwas römust | 85
+[317]
+O helde Issand Jesus Kr. | 87
+Mo walgus walgusta | 112
+Ma sinno, Issand, arm. | 177
+Mo Jeses kallimb ello | 53
+O Jesus, armo-walgus | 149
+O Lätte, täüs ello! | 174
+E
+> Nesamma Laulu.
+@ Pühhap perrast Talwisse Pühha
+G
+Mo helde Jesus minno | 26
+Minno Ello üllemb warra | 28
+Kik kallis henge Önnist. | 142
+O Krist, ke ainus ollet | 89
+O Adam sinno essitus | 124
+So päle ütsind Jesus | 138
+So sönna hääl, o Jum. | 101
+E
+Kik kallis henge Önn. | 142
+Nüüd risti-rahwas | 61
+Ei olle ma pääl üllemb | 141
+Tulle Jesu hawu sisse | 222
+O mes kaunis henge | 222
+@ Wastsel Ajastajal.
+G
+> Wastse Ajastaja Laulo
+Auw Jummalalle üllew. | 171
+Mo helde Jesus, minno | 26
+O Krist, ke ainus ollet | 89
+Ma laula suust nink südd. | 214
+Nüüd kitke kigest söämest | 217
+E
+Sa kittat usklikkus | 117
+Kik kallis henge Önnist. | 142
+O helde Issand, Jesus Kr. | 87
+Kui Jummal sinno arms. | 144
+@ P. perrast Wastsest ajast.
+G
+Jummal essi teep, et | 186
+Jesus heika mo | 29
+Kes woip mo wasta | 204
+Mes murret südda kan. | 93
+Se peap ma pääl sünd. | 194
+E
+Tulle ello Waim, | 71
+O lätte täüs ello! | 174
+Kes so saarnane | 25
+So, Issand, Jesus, tenn. | 62
+@ Kolme Kunninga Päiwal
+G
+So söime man ma | 17
+Üts Lats om neitsist sündinn | 19
+Nüüd tullep ilma önnist. | 5
+Mo walgus, walgusta | 112
+Nüüd paistap meile | 269
+O Jesus, armo walgus | 149
+E
+Oh Jummal olle armolik | 100
+Nätse Jummal, siin ma | 153
+Taple, häste, kui so | 163
+Ma armasta so, minno | 176
+Issand, meije wallitseja | 228
+Immetaolinne | 211
+@ I. P. perrast Kolm. Kun. P.
+G
+Üts om waja, sedda | 169
+O helde Issand, Jes. K. | 87
+Nätse Jummal, siin | 153
+Zion kaibap murren | 231
+Ülles omma römu pole | 210
+Mul, johhus mönda Önn. | 189
+Neid kümme Käsku | 102
+O Krist, ke ainus ollet | 89
+So päle ütsind Jes. K. | 138
+Mes mul waja murret | 208
+E
+Mo walgus walgusta | 112
+O Jesus, armo walgus | 149
+Körge Preester, Jesus Kr. | 197
+Mes sinna Jummalalle | 197
+[318]
+Mo söänd anna kigest | 198
+Minno ello üllemb war. | 28
+@ II. P. perrast Kolm. Kun P.
+G
+Kes Jummalat ni lassep. | 92
+Üts öige önnis mees om se | 151
+Ma so pole Jesu tännita | 161
+Ep minna tahha jätta | 203
+E
+So päle ütsind, Jes. K. | 138
+Mo söänd anna kigest | 198
+Oh Wagga Jummal, ke | 150
+@ III. P. per. Kolm. Kun. P.
+G
+Oh mes meije hennest | 125
+Oh heida armo minno p. | 136
+Jesus, nörka Henge | 123
+O Jummal olle armul. | 100
+Sa kässet Issa pallelda | 105
+So päle ütsind Jesus K. | 138
+Karrista mo Jesus | 187
+Se peap ma pääl sünd. | 194
+O Adam, sinno essitus | 124
+E
+O kige pühhämb puhtamb | 184
+Ma so pole Jesus tännita | 161
+Oh wagga Jummal | 150
+Sa kässet Issa pallelda | 105
+@ IV. P. per Kolm. Kun. P.
+G
+Mo südda armastap | 179
+Oh Jummal taiwast kae | 230
+Es olles Jummal meijega | 228
+Oh Jummal, kui meid | 229
+Ma so pole, Jesus, tännita | 161
+So päle ütsind, Jesus Kr. | 138
+Mo perra, ütlep meije Pä | 183
+Mo häddast Issand sinn. | 134
+E
+Neid kümme Käsku | 102
+Kik kallis henge | 142
+O Jummala Latse, kuis | 181
+Tulle Jesu hawu sisse | 202
+Kui keäke kik moistas | 180
+@ V. P. p. Kolm. Kun. P.
+G
+Minno waim hend walm. | 155
+Mo armas, kae ussinast | 99
+Me Jummal om üts kinni | 207
+Kes woip mo wasta olla | 204
+Se rummal rahwas | 119
+Oh Jummal taiwast kae | 230
+E
+Tulge risti innimisse | 121
+O kige pühhämb | 184
+Nüüd Issandat sa kitta | 217
+Ma laula suust nink südd. | 214
+Wötta nüüd Issandat k. | 220
+Ma tahha sul Jehowa | 152
+@ VI. P. per. Kolme Kunn. P.
+G
+O Krist, ke ainus ollet | 89
+Mes rahho om mo Jesus | 200
+Mo walgus walgusta | 112
+Se aig om liggi tööst | 257
+Se aig om tööst meil | 7
+Minno Waim hend | 155
+Nüüd wirgoge ülles waiwast | 6
+Sa kittat usklikkus | 117
+E
+Tulge risti innimesse | 119
+O pühha Waim nüüd | 68
+Oh wagga Jummal, ke | 150
+Oh töstkem omma häle | 56
+Oh tagganege minno him. | 168
+@ VII. P. enne Kristusse Üllestössemisse Pühha
+[319]
+G
+Kik kallis henge önnistus | 142
+Kül massap waiwa ussu tö | 159
+Kaswa weel, Zion | 195
+Oh tulge teije waiwatu | 192
+O! Adam, sinno essitus | 124
+Se rummal rahwas | 119
+Mul johhus mönda | 189
+O helde Issand Jes Kr. | 87
+E
+Mo Walgus walgusta | 112
+Taple häste, kui so | 163
+Se erräwärap, se | 157
+Kül massap waiwa | 159
+@ VIII. P. enne Krist. Üllestös. P.
+G
+O pühha Waim nüüd | 68
+Oh! Jummal taiwast kae | 230
+Ma so pole Jesus tännita | 161
+So sönna hääl o Jum. | 101
+Kik kallis henge önnist. | 142
+Oh! Jummal olle armolik | 100
+Sa kässet Issa pallelda | 105
+Mo armas kae ussinast | 99
+E
+Oh! Jummal taiwast kae | 230
+Ma so pole Jesus tännita | 161
+Arm, ke sa mo ollet | 81
+Jesus, nörka henge wäggi | 123
+@ Paasto Pühha päiwal
+G
+> Kristusse Kannatamisse Laulu
+Oh mes meije hennest | 125
+O! Adam sinno essitus | 124
+Wötta nüüd Issandat | 220
+Mo walgus walgusta | 112
+Oh! heida armo minno p. | 136
+So päle ütsind Jesus Kr. | 138
+Oh tulge teije waiwatu | 192
+Meist käna Jummal | 295
+E
+So päle ütsind Jesus Kr. | 138
+Oh wagga Jummal, ke | 150
+Kui keäke kik moistas | 180
+Kaswa weel, | 195
+O Jummala Latse, kuis | 181
+@ I. Pühhap. Paastun.
+G
+Me Jummal om üts | 207
+Kaswa weel, | 195
+Jesus minno ello | 165
+Ma loda Issand | 160
+Taple häste | 163
+Kes woip mo wasta | 204
+Jummal Issa meile | 72
+Ep minna tahha jätta | 203
+Sa kässet Issa pallelda | 105
+E
+Oh Jummal taiwast | 230
+Ni sündko minno | 95
+Ni kui ma ella totteste | 134
+Mes mul waja murret | 208
+Mul johhus mönda Önn. | 189
+@ II. Pühhap. Paastun.
+G
+So päle ütsind Jesus Kr. | 138
+Mo häddast, Issand, sinn. | 134
+Mes murret südda | 93
+Oh heida armo minno | 136
+Kik kallis henge önnist. | 142
+Ma so pole Jesus tännita | 161
+Jummal Issa meile ja | 72
+Me Jummal om üts | 207
+Ma loda Issand sinno | 160
+Zion kaibap murren | 231
+E
+O kige pühhämb | 184
+[320]
+O Jesus, armo Walgus | 149
+Südda wirgu üllestööst. | 45
+Pühha waim, sa ainus | 69
+O Pühha Waim, nüüd | 68
+Oh wagga Jummal, ke | 150
+@ III. Pühhap. Paastun.
+G
+Oh Jummal taiwast kae | 230
+Me Jummal om üts | 207
+Jummal Issa meile | 72
+Ma so pool, Jesus tän. | 161
+Kige kaplu katski kisk. | 146
+Mes mul waja, murret | 208
+So sönna hääl o Jum. | 101
+E
+Mo armas Jummal | 148
+Mo perra ütlep meije | 183
+Arm, ke sa mo ollet | 81
+O Jummala Latse, kuis | 181
+Kui pat teep waiwa | 36
+Üts Wonakenne kandma | 47
+Mo walgus walgusta | 112
+O Jesus, armo walgus | 149
+@ IV. Pühhap. Paastun.
+G
+Mes murret südda | 93
+Kes Jummalat ni | 92
+O kige pühhämb | 184
+Mo helde Jesus | 26
+Jesus kige üllemb hä | 24
+E
+Sa kittät usklikkus | 117
+Kik kallis henge Önnist. | 142
+Nüüd paistap meile illus. | 269
+Oh tulge teije waiwatu | 192
+@ V. Pühhap. Paastun.
+G
+Oh Jummal taiwast kae | 230
+O kige pühhämb | 184
+Kes woip mo wasta | 204
+Me Jummal om üts | 207
+Se kurri ilm om wih. | 182
+Jesus, ke mo Lotus om | 238
+Se rummal rahwas | 119
+Kik mes terwe ma pääl | 241
+Ma jätta sinno mahha | 243
+Oh kui önsa omma pühha | 254
+E
+So heng, o Jesu tekko mo | 44
+Üts Wonakenne kandma lät | 47
+Üts om waja sedda ütte N. | 169
+Mo perra, ütlep meije Pä | 183
+O kige pühhämb puhtamb | 184
+Nüüd risti-rahwas römusta | 85
+Körge Preester, Jesus Kr. | 197
+@ Urbe Päiwal.
+G
+> Kristusse Tullemisse Laulu
+Üts Wonakenne kandma lät | 47
+Issand, meije Wallitseja | 228
+Jesus, minno ello | 165
+Mes Ilman minno kurb. | 166
+Ei olle ma pääl suremb r. | 141
+E
+Sa kittät usklikkus | 117
+Mo perra ütlep meije Pä | 183
+O kige pühhämb puhtamb | 184
+O Jesus, armo walgus | 149
+Jummal tassast wihma anna | 63
+@ Surel Neljapäiwal
+G
+Oh heida armo minno p. | 136
+O kige pühhämb puhtamb | 184
+O helde Issand Jesus Kr. | 87
+Kes so saarnane, Jesus | 25
+Kus om mul minna kül | 130
+E
+> Laulu P. öddango Söömaaast.
+[321]
+Mo Walgus walgusta | 112
+O Lätte-täüs ello! | 174
+Jehowa om mo henge karj. | 97
+Mo Jesus, kallimb w. 10. | 53
+Üts wonakenne w. 5. | 47
+O Jesu, mo Pöigmes | 201
+Tulle Jesu hawu sisse | 202
+@ Surel Nedel
+-
+> Kristusse Kannatamisse nink Koolmisse ja Surma nink Üllestössemisse Laulu.
+Oh! kui önsa omma pühha | 254
+@ I. Kristusse Üllestössemisse Pühh.
+G
+> Kristusse Üllestös Laulu
+Kige kaplu katski kiskja | 146
+Oh tulge teije waiwatu | 192
+Jesus, ke mo Lotus om | 238
+Kristus se om mo ello, | 243
+E
+Krist olli meije Pattu eest | 52
+Üts rasse kiwwi litsup mo, | 59
+Mo Jesus, kallimb Ello | 53
+Körge Preester, Jesus Kr. | 197
+Mo söänd anna kigest w. | 198
+@ II. Pühh.
+G
+Oh Issand Jesus meile ja | 100
+Mes rahho om, mo Jesus | 200
+Ep minna tahha jätta | 203
+Jesus kige üllemb hä | 24
+Minno ello üllemb warra | 28
+E
+Henge Pöijoken Essa W. | 84
+Kes so saarnane, Jesus | 25
+O Krist, ke ainus ollet | 89
+Tulge risti-innimisse | 119
+@ III. Pühh.
+G
+Kes woip mo wasta olla | 204
+Tulle Jesu hawu sisse | 202
+Henge Pöijoken, Essa | 84
+So päle ütsind Jesus Kr. | 138
+O Jesus, armo walgus | 149
+Jesus, nörka henge wäggi | 123
+Weel armo Lätte keep | 126
+O helde Issand J K. | 87
+E
+O Jesus, armo walgus | 149
+Kis kallis henge önnist. | 142
+Kui Jummal, sinno arms. | 144
+Jesus tulle minnule | 173
+@ I. P. P. perrast Krist. Ullest. P.
+G
+Nüüd risti-rahwas röm. | 85
+Tulle Jesu hawu sisse | 202
+Jesus, kige üllemb hä, | 24
+Kes woip mo wasta olla | 204
+Mes rahho om mo J. | 200
+Jesus, nörka henge wäggi | 123
+Jesus, heika mo Ilmast | 29
+E
+So heng, o Jesus! tekko mo | 44
+Ma loda, Issand, sinno p. | 160
+Kes woip mo wasta olla | 204
+Ke ärrawärap, se saap | 157
+Taple häste kui s. | 163
+@ II. P.P perrast Kristusse Ülles-täss.
+G
+Helde Karjus, essa weel | 173
+Jehowa om mo henge karj. | 97
+Mo helde Jesus, minno | 26
+Kus om mo armas Lamb. | 131
+Ep minna tahha jätta | 203
+Mes mul waja murret | 208
+Jesus kige üllemb hä | 24
+E
+O kige pühhämb, puhtamb | 184
+Üts wonakenne kandma lät | 47
+[322]
+Terre tuhhat körd, ke sinna | 47
+Mo perra ütlep meije Pä | 183
+Oh! heida armo minno p. | 136
+Mes ollet sinna armas J. | 37
+Kui keäke kik moistas ka | 180
+@ III. P. perrast Krist Ullest. Pühha
+G
+Oh! tulge teije waiwatu | 192
+Ep minna tahha jätta | 203
+Mul johhus mönda önnet. | 189
+Kui meil om suremb hädda | 294
+Karrista mo Jesus | 187
+Mes mul waja murret p. | 208
+E
+Oh wagga Jummal, ke | 150
+Taple häste kui s. | 163
+Mo armas Jummal aww. | 148
+O Jesus, armo walgus | 149
+Mo söänd anna kigest w. | 198
+@ IV P perrast Krist. Ullest. Pühha
+G
+Üts om waja, sedda | 169
+Tulle ello waim, | 71
+O Pühha Waim nüüd | 68
+Mo walgus walgusta | 112
+Nüüd risti-rahwas | 61
+E
+Jummal tassast wihma | 63
+Ma so pole Jesus tännita | 161
+O Jummala Latse! kuis | 181
+Se kurri ilm om wihha | 182
+@ V. P. perrast Krist Ullestös. Pühha
+G
+Ma tahha sul, Jehowa | 152
+Sa kasset Issa pallel. | 105
+Minno waim hend | 155
+Ma armasta so, minno | 176
+Mo omma ollet sinna | 178
+E
+Sa kittat usklikkus | 117
+So sönna hääl, Jumml | 101
+Mo Walgus walgusta | 112
+Oh! tulle Römu-teggija | 69
+Tulle ello Waim, o tulle | 71
+@ Kristusse Taiwa minnem. Päiwal
+G
+> Kr. taiwa minna Laulu
+Ülles omma römu | 210
+Ma terwita römuga | 206
+Jesus jääp mul iggawes | 194
+Mes mul waja murret | 208
+Mo perra ütlep meije | 183
+Mes ilman minno kurb. | 166
+Minno ello üllemb warra | 28
+@ VI. P. per. Krist. Ullestös.
+G
+Karrista mo Jesus, | 187
+Kes woip mo wasta | 204
+Tulle ello Waim, | 71
+Pühha Waim, sa ainus | 69
+Nüüd pühha Waimo pallem. | 66
+E
+Minno waim hend walm. | 155
+Se aig om liggi tööst | 257
+Oh wagga Jummal ke | 150
+Mo armas Jummal | 148
+Kui keäke kik moistas | 180
+O Jummala Latse! kuis | 181
+@ I. Suwwisse Pühhal
+G+E
+> Laulu Pühhast Waimust
+Ma armasta so, minno | 176
+Mo omma ollet sinna | 178
+Kes woip mo wasta olla | 204
+Ma sinno Issand, arm. | 177
+@ II. Suwwisse Pühhal
+-
+> Laulu Pühhast Waimust
+Nüüd risti rahwas röm. | 85
+O! Adam sinno essitus | 124
+Arm, ke sa mo ollet | 81
+[323]
+O helda Issand J. K. | 87
+So päle ütsind J. K. | 138
+Ei olle ma pääl suremb | 141
+Kui, Jummal, sinno arms. | 144
+Kus ma so wasta wötta | 3
+Mo Walgus walgusta | 112
+@ III. Suwwisse Päiwal
+-
+> Laulu Pühhast waimust
+Kuis om mo armas lamb | 131
+Jehowa om mo henge Karj. | 97
+Helde karjus essa weel | 173
+O Lätte täüs ello! | 174
+Mo perra ütlep meije | 183
+So sönna hääl, o Jummal | 101
+Üts om waja, sedda ütte | 169
+Mo helde Jesus, minno | 26
+@ Kolmainousse Pühhal.
+G
+Mo Walgus walgusta | 112
+O Jesus, armo walgus | 149
+Tulge Risti-Innimesse | 119
+Mo Häddast, Issand, sin. | 134
+Üts Wonakenne kandma | 47
+Terre tuhhatkörd, ke | 47
+E
+Nüüd olgo Kittus Jumm. | 74
+Oh Issa, Poig n. P. Waim | 74
+O Lätte, täüs Ello! | 174
+Mo Walgus, walgusta, | 112
+Immetaolinne Kunningas | 211
+Kitta nüüd Issandat | 213
+Nüüd Issandat sa kitta | 217
+@ I. P. P. perrast Kolmain.
+G
+Mo Walgus walgusta | 112
+Oh tulge teije waiwatu | 192
+Mul johhus mönda Önn. | 189
+Kuis ni julge waine Rum. | 129
+Oh kui önsa omma Pühha | 254
+Kui illus Jesu mörsja om | 255
+Oh tulge Innimisse | 259
+E
+Jesus, minno ello | 165
+Arm, ke sa mo ollet lonu | 81
+Ma armasta so, minno | 176
+Es ma peas Jummalalle | 82
+O Jummala Latse! kuis | 181
+@ II. P. P. Kolm.
+G
+Mes Hädda woip meil | 98
+Oh tulge teije waiwatu | 192
+Jehowa om mo henge karj. | 97
+Jesu, heika mo Ilmast | 29
+Oh Jummal olle armolik | 100
+O Jesus, armo-walgus | 149
+Ni kui ma ella tötteste | 134
+E
+Arm, ke sa mo ollet | 81
+Kes woip mo wasta olla | 204
+Me Jummal om üts kinni | 207
+O Jummala Latse, kuis | 181
+Se kurri ilm om wihha | 182
+Ma so pole Jesus tännita | 161
+@ III. P. p. Kolm.
+G
+Helde Karjus, essa weel | 173
+Jesus, nörka henge wäggi | 123
+Nätse Jummal, siin | 153
+Kus om mul minna kül | 130
+Ma armasta sa, minno w. | 176
+Kus om mo armas Lamb. | 131
+Ni kui ma ella tötteste | 134
+O lätte täüs ello | 174
+E
+Mes murret südda kan. | 93
+Kes Jummalat ni lassep | 92
+Kes woip mo wasta olla | 204
+Minno waim hend walm. | 155
+So pole, Jesus, tännitap | 161
+Mo perra, ütlep meije Pä | 183
+[324]
+@ IV. P. p. Kolm.
+G
+Neid kümme Käsku | 102
+O kige pühhämb puhtamb | 184
+Mo Walgus walgusta | 112
+O Jesus, armo walgus | 149
+Oh wagga Jummal | 150
+Sa kässet Essä pallelda | 105
+E
+Se aig om liggi tööst | 257
+Se aig om tööst meil pea | 7
+Auw Jummalalle üllew. | 171
+Kui illus Jesu Mörsja om | 255
+Ma waidle kigest hengest | 244
+@ V. P. p. Kolm.
+G
+Oh mes meije hennest | 125
+Oh helde Issand, Jes. K. | 87
+Es ma peas Jummalalle | 82
+Mes murret südda kan. | 93
+Kes Jummalat ni lassep | 92
+Ülles omma Römu pole | 210
+Jesus minno Ello | 165
+E
+Me Jummal üts om kinni | 207
+O kige pühhämb puhtamb | 184
+Kes woip mo wasta | 204
+Oh wagga Jummal, ke | 150
+O Jummala Latse, kuis | 181
+Mo armas Jummal aww. | 148
+@ VI. P. p. Kolm.
+G
+Neid kümme Käsku | 102
+Mo walgus walgusta | 112
+Sa kittat usklikkus | 117
+Se rummal rahwas | 119
+Oh mes meije hennest | 125
+Kui Jummal, sinno arms. | 144
+E
+O Krist, ke ainus ollet | 89
+Kige kaplu katski kiskja | 146
+Körge Preester Jesus Kr. | 197
+O heida armo minno p. | 136
+@ VII. P p. Kolm.
+G
+Ma laula suust nink südd. | 214
+Es ma peas Jummalalle | 82
+Ep minna tahha jätta | 203
+Wötta nüüd Issandat | 220
+Nüüd andkem Issandalle | 292
+Issä, körgen taiwan | 291
+E
+Mo söänd anna kigest | 198
+Pühha Waim, sa ainus | 99
+Oh mes meije hennest essi | 125
+Mo walgus walgusta | 112
+@ VIII. P. p. Kolm.
+G
+Oh Jummal taiwast kae | 230
+Sa kittat usklikkus | 117
+Se rummal Rahwas | 119
+Sa kässet Issa pallelda | 105
+Ke jo mötlep henda saisw. | 154
+Issand meije wallitseja | 228
+E
+Ma tahha sul Jehowa | 152
+Kes woip ma wasta olla | 204
+Tulle ello waim, | 71
+O Jummal Loja pühha W. | 67
+@ IX. P p Kolm.
+G
+Oh Jummal taiwast kae | 230
+Woi! mes olle minna | 139
+Issand, kurja olle tennu | 128
+Se Aig om tööst meil | 7
+Oh wagga Jummal, ke | 150
+Üts om waja, sedda | 169
+E
+Minno waim hend walm | 155
+Kuis ni julge waine rumm. | 129
+Kül massap waiwa | 159
+O Krist, ke ainus ollet | 89
+Oh tagganege minno him. | 168
+@ X. P. p. Kolm.
+G
+Oh! Jummal taiwast | 230
+[325]
+Oh määrne waiw käüp | 150
+Taple häste, kui so | 163
+Issand, meije Wallitseja | 228
+Meist käna Jummal | 295
+Woi! mes olle minna | 139
+Minno waim hend walm. | 155
+E
+O Jummal Loja, P. Waim | 67
+O Pühha Waim nüüd | 68
+Oh tulle römu teggija | 69
+Sa kässet Issa pallelda | 105
+Mo henge sisse tulle | 64
+@ XI. P p Kolm.
+G
+Sa kittat usklikkus | 117
+Oh heida armo minno | 136
+Mo Walgus walgusta | 112
+Mo häddast Issand sinn. | 134
+Issand, kurja olle | 128
+Nätse Jummal, siin ma | 153
+E
+Jesus, ke mo lotus om | 238
+Oh mes meije hennest essi | 125
+Jesus, nörka henge wäggi | 123
+Mo Jesus kallimb ello | 53
+@ XII. P. p Kolm.
+G
+O Adam, sinno essitus | 124
+Oh mes meije hennest | 125
+Mo häddast, Issand | 134
+So päle ütsind Jesus | 138
+Mes Jummal teep | 188
+Jesus, kige üllemb hä, | 24
+E
+Kik kallis henge önnist. | 142
+Oh Jummal olle armolik | 100
+Oh mes meije hennest | 125
+O Jesus, armo walgus | 149
+Nüüd paistap meile | 269
+@ XIII. P. p. Kolm.
+G
+Neid kümme Käsku | 102
+Minno ello üllemb war. | 28
+Kes so saarnane | 25
+O Jesus, armo walgus | 149
+Üts om waja, sedda | 169
+Ma armasta so, minno | 176
+E
+So päle ütsind, Jes. K. | 138
+Ma so pole Issand | 161
+Oh tulge teije waiwatu | 192
+Kui Jummal sinno arms. | 144
+@ XIV. P p. Kolm.
+G
+So päle ütsind Jes K. | 138
+Oh heida armo minno p. | 136
+Nüüd Issandat sa kitta | 217
+O Adam, sinno essitus | 124
+Kus om mul minna | 130
+Jesus nörka henge | 123
+E
+O Krist, ke ainus ollet | 89
+O Jesus, armo walgus | 149
+Taple häste, kui so | 163
+Oh wagga Jummal | 150
+Pühha Waim, sa | 69
+@ XV. P. p Kolm.
+G
+Mes murret südda kan | 93
+Minno lotus helj matta | 94
+Üts om waja sedda ütte N. | 169
+Tulge risti-innimisse | 119
+Kes Jummalat ni lassep | 92
+E
+O kige pühhämb | 184
+Oh wagga Jummal | 150
+O Jesus, armo-walgus | 149
+Pühha Waim, sa ainus | 69
+O Jummala Latse, kuis | 181
+@ XVI. P p. Kolm.
+G
+Mul johhus mönda Onn. | 189
+Kesset Ello meije pääl | 240
+Oh surmlik minno mälleta | 252
+[326]
+Mo armasa Jummala p. | 246
+Jesus ke mo Lotus om | 238
+E
+O Krist, ke ainus | 89
+Ma armasta so, minno | 176
+Arm, ke sa mo ollet | 81
+O Jummal loja p. W. | 67
+Nüüd pühha Waimo | 66
+@ XVII. P. perrast Kolm.
+G
+Tulge risti-Innimisse | 119
+Oh Wagga Jummal, ke | 150
+Mo perra ütlep meije Pä | 183
+O kige pühhämb | 184
+O Adam, sinno | 124
+Jesus, tulle minnole | 173
+So pole, Jesus, tännitap | 161
+E
+O Jummala Latse, kuis | 181
+Oh wagga Jummal, ke | 150
+Mo henge sisse tulle | 64
+Kui keäke kik moistas | 180
+Mo söänd anna kigest | 198
+@ XVIII. P. perrast Kolm.
+G
+Tulge risti-innimisse | 119
+Ma armasta so, minno | 176
+Ma sinno, Issand arm | 177
+Nüüd risti-rahwas | 61
+Immetaolinne Kunningas | 211
+Kes so saarnane Jesus | 25
+E
+Ma so pole Jesus tännita | 161
+Kaswa weel | 195
+Mes rahho om mo J. | 200
+O Jesu, mo pöigmees | 201
+O mes kaunis henge | 222
+O önnis risti innimenn | 225
+@ XIX. P. perrast Kolm.
+G
+Oh armo Juur. | 135
+Woi! mes olle minna | 139
+Kus om mul minna | 130
+Mo häddast, Issand | 234
+Ma waine Lats, ke | 133
+Se Jesuken jääp ommete | 209
+E
+Tulge risti innimisse | 119
+O Krist, ke ainus ollet | 89
+Arm, ke sa mo ollet | 81
+Oh wagga Jummal, ke | 150
+Mo armas Jummal aw. | 148
+O Jesus, armo walgus | 149
+@ XX. P. perrast Kolm.
+G
+Sa kittat usklikkus | 117
+Mo walgus walgusta | 112
+Se kallis armo-oppetus | 8
+Nätse Jummal, siin | 153
+Jesus, heika mo | 29
+Issand ärrä nuhtlego | 127
+Jehowa om mo henge karj. | 97
+Oh tulge Innimisse | 259
+E
+Oh Issand Jesus meile jä | 100
+Ma laula suust nink süd. | 214
+Nüüd kitko kigest söam | 217
+Wötta nüüd Issandat | 220
+@ XXI. P perrast Kolm.
+G
+Mo armsa Jummala pääl. | 246
+Mes mul waja murret p. | 208
+Mes Jummal teep, om | 188
+Ep minna tahha jätta | 203
+Oh tulge teije waiwatu | 192
+Se peap ma pääl sünd. | 194
+Mes hädda woip meil | 98
+[327]
+E
+Me Jummal om üts | 207
+Kes woip mo wasta olla | 204
+Jesus nörka henge wäg. | 123
+Ma so pole Jesus tännita | 161
+Minno waim hend walm. | 155
+@ XXII. P. perrast Kolm.
+G
+Woi! mes olle minna t | 139
+O armo Juur, mo pat | 135
+Knis ni julge, waine | 129
+Issand, kurja olle | 128
+Mo häddast, Issand | 134
+Oh heida armo minno p. | 136
+E
+Kaswa weel | 195
+Taple, häste, kui so | 163
+Wötta nüüd Issandat | 220
+O mes kaunis henge | 222
+Nüüd Issandat sa kitta | 217
+@ XXIII. P. perrast Kolm.
+G
+Oh Jummal taiwast kae | 230
+Oh wagga Jummal | 150
+Üts om waja, sedda | 169
+Mo söänd anna kiggest | 198
+Mes sinna Jummalalle | 197
+Kes so saarnane | 25
+E
+Oh tagganege minno h. | 168
+Mo perra ütlep meije | 183
+Ma jätta sinno mahha | 243
+Ülles omma römo pole | 210
+Jesus jääp mul iggawes | 194
+Minno Ello üllemb warra | 28
+@ XXIV. P. perrast Kolm.
+G
+Oh Jummal taiwast kae | 230
+Oh tulge teije waiwatu | 192
+Karrista mo Jesus | 187
+Oh! heida armo minno p. | 130
+Mes ilman minno kurb. | 166
+Jesus tulle minnole | 173
+Mo ihho om nuüd több. | 235
+Jummal, ke sa armo lätte | 237
+E
+O Krist, ke ainus ollet | 89
+O Jesus, armo walgus | 149
+Südda wirgu ülles tööst | 45
+Es ma peas Jummalalle | 82
+O Jummal Loja P. Waim | 67
+@ XXV. P. perrast Kolm.
+G
+Oh Issand, Jesus meile | 100
+Se aig om tööst meil | 7
+Kus om mul minna | 130
+Karrista mo Jesus | 187
+Issand ärra nuhtlego | 127
+Ma so pole Jesus | 161
+E
+Kik mes terwe ma pääl | 241
+Auw Jummalalle üllew. | 171
+Mo asja omma Jummala | 246
+Ma rahhoga lä ärra | 244
+Oh kui önsa omma | 254
+@ XXVI. P perrast Kolm.
+G
+O mes kaunis henge lug | 222
+Se aig om liggi tööst | 257
+Oh kui önsa omma | 254
+Kui illus Jesu Mörsja | 255
+Oh tulge innimesse | 259
+Tulge risti innimisse | 119
+E
+Oh Jummal taiwast | 230
+Oh tulge innimesse | 259
+Nüüd wirgoge ülles | 6
+Se kallis armo-oppet | 8
+[328]
+@ XXVII. P perrast Kolm.
+G
+O Krist, ke ainus ollet | 89
+Mo walgus, walgusta | 112
+Se aig om liggi tööst | 257
+Minno Waim hend w. | 155
+Nüüd wirgoge ülles | 6
+Minno ello üllemb warra | 28
+Jesus jääp mul iggaw. | 194
+Sa kittat usklikkus | 117
+E
+> Nesamma Laulo
+@ Küünle Päiwal.
+G
+> Sesamma Päiwa Laulo.
+O Adam sinno essitus | 124
+Kik kallis henge Önnis. | 142
+Oh heida armo minno | 136
+Körge Preester Jesus | 197
+Oh wagga Jummal, ke | 150
+Ma waidle kigest heng. | 244
+Ma jätta sinno mahha. | 143
+Mo asja omma Jummala | 246
+Ma terwita römoga | 206
+E
+Oh heida armo minno | 136
+Jesus tulle minnole | 173
+Kuis ma so wasta wötta | 3
+Nüüd tullep ilma önnist. | 5
+@ Maria Kulutam. Päiwal.
+G+E
+> Sesamma Päiwa Laulo.
+O Adam sinno essitus | 124
+Oh mes meije hennest | 125
+Nüüd Risti-Koggodus | 4
+O Krist, ke ainus ollet | 89
+Nüüd risti-rahwas | 61
+Nüüd Issandat sa | 217
+@ Jani Päiwal.
+G+E
+> Sesamma Päiwa Laulo.
+> Kittusse Laulo, nink weel.
+Nüüd paistap meile | 269
+Nüüd risti-rahwas | 61
+Henge Pöijoken | 84
+Kuis ma so wasta | 3
+@ Maria Koddo otsm Päiwal.
+G
+> Sesamma Päiwa nink mu Kittusse Laulo.
+Nüüd risti-rahwas rom | 85
+Kik kallis henge önnist. | 142
+O Adam sinno essitus | 124
+E
+O Krist, ke ainus ollet | 89
+Ma armasta so, minno | 176
+O Jummala Latse, kuis | 181
+O Jummal Loja P Waim. | 67
+Henge Pöijoken | 84
+@ Mihkli Päiwal.
+G
+> Mihkli Päiwa Laulo.
+Kuis ma so wasta | 3
+Oh Jummal taiwast | 230
+Tulge risti-innimisse | 119
+E
+Me Jummal om üts | 207
+Kes woip mo wasta | 204
+Ke jo mötlep hende | 154
+Minno waim hend | 155
+Jesus minno ello | 165

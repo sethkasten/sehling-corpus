@@ -2,7 +2,8 @@
 Tartu 1783). These lists name the songs by their Estonian or Latvian first lines; each book also has a register of the German
 first lines with the same pages, and that names the original.
 
-A list's draft: "[n]" the image; "@ day" as headed; "> words" a direction, or a part of the book sung there; else "song | page".
+A list's draft: "[n]" the image; "@ day" as headed; "> words" a direction, or a part of the book sung there; else "song | page". In a list
+that names songs on the Gospel and on the Epistle, "G", "E", "G+E" or "-" (neither is named) stands before the songs of that reading.
 A German register: "first line | page" ("391.533": two pages). A gloss file: "first words of the song | literal English[ | the German first line]"; the
 German is given where a page has two songs, or where the register lacks the song; "=title" is a song of the book's own language."""
 import os as _os, sys as _sys
@@ -26,15 +27,18 @@ def german(name):
         a, b = l.rsplit('|', 1)
         for n in b.split('.'): g[int(n)].append(a.strip())     # "391.533": the song stands twice
     return g
-def draft(name):
-    """[(image, heading, 'SECTION:words' or song, page)]"""
-    out, image, head = [], '', None
+READING = {'G': 'Gospel', 'E': 'Epistle', 'G+E': 'Gospel and Epistle', '-': ''}
+def draft(name, readings=False):
+    """[(image, heading, 'SECTION:words' or song, page)], with the reading as a fifth part if readings"""
+    out, image, head, reading = [], '', None, ''
     for l in lines(name):
         if l[0] == '[': image = l[1:-1]; image = int(image) if image.isdigit() else image
-        elif l[0] == '@': head = l[2:]
+        elif l[0] == '@': head, reading = l[2:], ''
+        elif readings and l in READING: reading = READING[l]
         elif l[0] == '>': out.append((image, head, 'SECTION:' + l[2:], ''))
         else:
             a, b = l.rsplit('|', 1); out.append((image, head, a.strip(), int(b) if b.strip() else ''))
+        if readings and l[0] not in '[@' and l not in READING: out[-1] += (reading,)
     return out
 class Namer:
     """names each song by its German original: own (what this list calls a German line, before what the earlier lists call it),
@@ -43,7 +47,7 @@ class Namer:
         self.g, self.reg, self.own, self.note, self.lang = [], german(register) if register else {}, own, note, lang
         for l in lines(glosses):
             p = [x.strip() for x in l.split('|')]; self.g.append((k(p[0]), p[1], p[2] if len(p) > 2 else ''))
-        self.used, self.kind = set(), {}
+        self.used, self.kind, self.known = set(), {}, {}     # known: a German line looked up once
         self.t = dict(LEX_FORCE={}, IDX={}, SAME={}, ORIG={}, LEX_NO=set(), GLOSS={}, LANG={}, PAGEKEY={})
     def song(self, line, page):
         """(gloss, German first line, or '=' and the title of a song of the book's own language)"""
@@ -64,7 +68,7 @@ class Namer:
         t['GLOSS'][line] = gloss
         if ger[0] == '=':
             t['ORIG'][line] = ger[1:]; t['LANG'][line] = self.lang; self.kind[line] = ('own', ger[1:], ger); return ''
-        kv = self.own.get(ger) or K.decide(ger)
+        kv = self.own.get(ger) or self.known.get(ger) or self.known.setdefault(ger, K.decide(ger))
         kind, v = kv[0], kv[1]
         if kind == 'own': kind, v = 'orig', ger
         self.kind[line] = (kind, v, ger)
@@ -77,12 +81,12 @@ class Namer:
     def show(self, pages):
         for line, (kind, v, ger) in sorted(self.kind.items(), key=lambda x: (pages.get(x[0]) or 0, x[0])): print(pages.get(line), '|', line, '|', self.t['GLOSS'][line], '|', ger, '|', kind, v)
 def once(rows, notes, N, says='The list also names another version of the hymn, "{}" (p. {})'):
-    """a hymn that a list names in two versions on one day is one row: the first, with the second in its note"""
+    """a hymn that a list names in two versions on one day is one row (of each reading): the first, with the second in its note"""
     out, first = [], {}
     for r in rows:
         image, head, line, page = r[:4]
         if not line.startswith('SECTION:'):
-            kind = N.kind.get(f'{line} | {page}') or N.kind[line]; key = (head, str(kind[1][0] if isinstance(kind[1], tuple) else kind[1]))
+            kind = N.kind.get(f'{line} | {page}') or N.kind[line]; key = (head, str(kind[1][0] if isinstance(kind[1], tuple) else kind[1]), r[4])
             if key in first:
                 notes[first[key]] = '. '.join(x for x in (says.format(line, page), notes.get(first[key])) if x); continue
             first[key] = (head, line)
