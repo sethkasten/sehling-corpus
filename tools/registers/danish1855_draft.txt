@@ -1,0 +1,68 @@
+# Psalmebog til Kirke- og Huus-Andagt (81st printing, 1893), "Fortegnelse over Høimesse-Psalmer", pp. X-XII: no., page, day
+247 245 X 1ste Søndag i Advent|Advent 1
+255 252 X 2den Søndag i Advent|Advent 2
+173 174 X 3die Søndag i Advent|Advent 3
+139 139 X 4de Søndag i Advent|Advent 4
+143 143 X 1ste Juledag|Christmas
+164 167 X 2den Juledag|Christmas (Second Day)
+166 168 X Søndag imellem Juul og Nytaar|Sunday after Christmas
+126 126 X Nytaarsdag|New Year
+167 169 X Søndag efter Nytaar|Sunday after New Year
+168 170 X 1ste Søndag efter Hell. tre Konger|Epiphany 1
+177 178 X 2den Søndag efter Hell. tre Konger|Epiphany 2
+41 44 X 3die Søndag efter Hell. tre Konger|Epiphany 3
+176 177 X 4de Søndag efter Hell. tre Konger|Epiphany 4
+185 186 X 5te Søndag efter Hell. tre Konger|Epiphany 5
+187 188 X 6te Søndag efter Hell. tre Konger|Epiphany 6
+183 183 X Søndag Septuagesima|Septuagesima
+184 185 X Søndag Sexagesima|Sexagesima
+322 317 X Fastelavns Søndag|Quinquagesima
+321 316 X 1ste Søndag i Fasten|Lent 1
+336 328 X 2den Søndag i Fasten V. 5, 6, 7|Lent 2
+251 249 X 3die Søndag i Fasten|Lent 3
+289 288 XI Midfaste Søndag|Lent 4
+138 138 XI Mariæ Bebudelses Søndag|Annunciation
+189 191 XI Palmesøndag|Palm Sunday
+346 338 XI Skærtorsdag|Maundy Thursday
+205 209 XI Langfredag|Good Friday
+225 224 XI 1ste Paaskedag|Easter
+493 479 XI 2den Paaskedag|Easter Monday
+299 296 XI 1ste Søndag efter Paaske|Easter 1
+292 291 XI 2den Søndag efter Paaske|Easter 2
+496 482 XI 3die Søndag efter Paaske|Easter 3
+418 395 XI Store Bededag|Store Bededag
+490 476 XI 4de Søndag efter Paaske|Easter 4
+472 455 XI 5te Søndag efter Paaske|Easter 5
+237 236 XI Christi Himmelfartsdag|Ascension
+275 273 XI 6te Søndag efter Paaske|Easter 6
+274 272 XI 1ste Pintsedag|Pentecost
+442 424 XI 2den Pintsedag|Pentecost Monday
+282 280 XI Trinitatis Søndag|Trinity Sunday
+482 465 XI 1ste Søndag efter Trinitatis|Trinity 1
+489 474 XI 2den Søndag efter Trinitatis|Trinity 2
+182 183 XI 3die Søndag efter Trinitatis|Trinity 3
+528 513 XI 4de Søndag efter Trinitatis|Trinity 4
+174 175 XI 5te Søndag efter Trinitatis|Trinity 5
+404 382 XI 6te Søndag efter Trinitatis|Trinity 6
+39 41 XI 7de Søndag efter Trinitatis|Trinity 7
+447 430 XI 8de Søndag efter Trinitatis|Trinity 8
+536 520 XI 9de Søndag efter Trinitatis|Trinity 9
+180 181 XI 10de Søndag efter Trinitatis|Trinity 10
+330 322 XI 11te Søndag efter Trinitatis|Trinity 11
+470 453 XI 12te Søndag efter Trinitatis|Trinity 12
+517 503 XI 13de Søndag efter Trinitatis|Trinity 13
+459 440 XII 14de Søndag efter Trinitatis|Trinity 14
+26 29 XII 15de Søndag efter Trinitatis|Trinity 15
+566 547 XII 16de Søndag efter Trinitatis|Trinity 16
+357 346 XII 17de Søndag efter Trinitatis|Trinity 17
+440 422 XII 18de Søndag efter Trinitatis|Trinity 18
+423 402 XII 19de Søndag efter Trinitatis|Trinity 19
+414 391 XII 20de Søndag efter Trinitatis|Trinity 20
+477 460 XII 21de Søndag efter Trinitatis|Trinity 21
+305 301 XII Alle Helgens Dag|All Saints
+527 511 XII 22de Søndag efter Trinitatis|Trinity 22
+480 463 XII 23de Søndag efter Trinitatis|Trinity 23
+435 415 XII 24de Søndag efter Trinitatis|Trinity 24
+417 394 XII 25de Søndag efter Trinitatis|Trinity 25
+500 486 XII 26de Søndag efter Trinitatis|Trinity 26
+187 188 XII 27de Søndag efter Trinitatis|Trinity 27

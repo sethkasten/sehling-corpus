@@ -1,0 +1,97 @@
+seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,Am ersten Advent-Sonntag,Advent 1,Gospel,,8,5,31,Du kommst großes Licht der Heiden,"Thou comest, great Light of the Gentiles",,German,,,,,,
+2,Am ersten Advent-Sonntag,Advent 1,Gospel,,9,6,32,Wie soll ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,
+3,Am zweyten Advent-Sonntag,Advent 2,Gospel,,10,7,33,Hebet eure Häupter auf,Lift up your heads,,German,certain,,,,Hebet eure häupter auf,Named as the Gotha hymnal (1767) spells it.
+4,Am dritten Advent-Sonntag,Advent 3,Gospel,,11,8,34,"Er ist gekommen, er, auf den die Väter harrten","He is come, he for whom the fathers waited",,German,,,,,,
+5,Am vierten Advent-Sonntag,Advent 4,Gospel,,12,10,36,Es war die Frag der Abgesandten,It was the question of the messengers,,German,,,,,,
+6,Am ersten Christtag,Christmas,Gospel,,13,11,37,"Ach wie viel, wie manche Jahr","Ah, how many, how many a year",,German,,,,,,
+7,Am ersten Christtag,Christmas,Gospel,,14,13,39,Dies ist die Nacht da mir erschienen,This is the night in which [the grace of God] shone forth,,German,certain,,TLH 88,This Night a Wondrous Revelation,,
+8,Am ersten Christtag,Christmas,Gospel,,15,14,40,Gottes und Marien Sohn,You are the Son of God and of the Virgin,,German,certain,,WELS12 143,Welcome God's and Mary's Son,,
+9,Am ersten Christtag,Christmas,Gospel,,16,16,42,O Fürsten-Kind aus Davids Stamm,O princely child of David's line,,German,certain,,KELG 38,O Prince of David's Lineage Born,,
+10,Am ersten Christtag,Christmas,Gospel,,17,17,43,Wir singen dir Immanuel,"We sing to thee, Immanuel",,German,certain,,TLH 108,"We Sing, Immanuel, Thy Praise",,
+11,Am zweyten Christtag,"Christmas (Second Day, 26 Dec)",Gospel,,18,18,44,Vom Himmel hoch da komm ich her,From heaven high I come here,,German,certain,Vom Himmel hoch da komm ich her,,,,
+12,Am zweyten Christtag,"Christmas (Second Day, 26 Dec)",Gospel,,19,19,45,Du wesentliches Wort,Thou Word of the very essence,,German,certain,,,,Du wesentliches Wort,Named as Hildburghausen hymnal (1761) names it so.
+13,Am Sonntag nach Christtag,Sunday after Christmas,Gospel,,20,21,47,O Anfang ohne Ende,O beginning without end,,German,certain,,WELS12 578,Beginning Without Ending,,
+14,Am Neuenjahrs-Tag,New Year (Circumcision),Gospel,,21,22,48,"Hilf Herr Jesu, laß gelingen","Help, Lord Jesus, let [it prosper]",,German,certain,,TLH 120,"Help Us, O Lord! Behold, We Enter",,
+15,Am Neuenjahrs-Tag,New Year (Circumcision),Gospel,,22,24,50,"Du Gott, du bist der Herr der Zeit","Thou, God, thou art the Lord of time",,German,,,,,,
+16,Am Neuenjahrs-Tag,New Year (Circumcision),Gospel,,23,25,51,Nun laßt uns geh'n und treten,Now let us go and step [before him],,German,certain,,TLH 122,Now Let Us Come Before Him,,
+17,Am Neuenjahrs-Tag,New Year (Circumcision),Gospel,,24,27,53,"Frohlockt, lobsinget Gott","Rejoice, sing praise to God",,German,,,,,,
+18,Am Neuenjahrs-Tag,New Year (Circumcision),Gospel,,25,28,54,Das alte Jahr vergangen ist,The old year has passed,,German,certain,Das alte Jahr vergangen ist,,,,
+19,Am Sonntag nach dem Neuenjahr,Sunday after New Year,Gospel,,26,29,55,Christ unser Herr zum Jordan kam,Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,
+20,"Am Fest Epiphaniä oder der Erscheinung Christi, den Weisen aus Morgenlande",Epiphany,Gospel,,27,31,57,O König aller Frommen,O King of all the godly,,German,,,,,,
+21,Am ersten Sonntag nach Epiphaniä,Epiphany 1,Gospel,,28,33,59,Ach mein Jesus ist verloren,"Ah, my Jesus is lost",,German,certain,,,,Ach mein Jesus ist verlohren,Named as Mitau hymnal (1771) names it so.
+22,Am zweyten Sonntag nach Epiphaniä,Epiphany 2,Gospel,,29,34,60,Willst du mit Segen Hochzeit halten,If thou wouldst hold a wedding with blessing,,German,,,,,,
+23,Am dritten Sonntag nach Epiphaniä,Epiphany 3,Gospel,,30,35,61,Du geh'st Berg ab mit deinen Füßen,Thou goest down the mountain with thy feet,,German,certain,,,,Du gehst berg ab mit deinen,Named as Gotha hymnal (1767) names it so.
+24,Am vierten Sonntag nach Epiphaniä,Epiphany 4,Gospel,,31,37,63,Der über große Wundermann,The more than mighty wonder-worker,,German,,,,,,
+25,Am fünften Sonntag nach Epiphaniä,Epiphany 5,Gospel,,32,39,65,Ach guter Säemann guten Saamen,"Ah, good sower of good seed",,German,,,,,,
+26,Am sechsten Sonntag nach Epiphaniä,Epiphany 6,Gospel,,33,40,66,Entweiche Weltgetümmel,"Depart, tumult of the world",,German,certain,,,,"Entweiche, weltgetümmel",Named as Gotha hymnal (1767) names it so.
+27,Am Sonntag Septuagesimä,Septuagesima,Gospel,,34,42,68,Womit gleicht sich das Himmelreich,With what does the kingdom of heaven compare,,German,,,,,,
+28,Am Sonntag Sexagesimä,Sexagesima,Gospel,,35,43,69,O Mensch! wie ist dein Herz bestellt,"O man, how is your heart [disposed]",,German,certain,,WELS12 281,"O Man, How Is Thy Heart Arrayed?",,
+29,"Am Fastnacht Sonntag, Quinquagesimä oder Esto-Mihi",Quinquagesima (Estomihi),Gospel,,36,46,72,Jesus geht zu seinem Leiden,Jesus goes to his suffering,,German,certain,,,,JEsus geht zu seinem Leiden,Named as Altenburg hymnal (1760) names it so.
+30,"Am ersten Sonntag in der Fasten, Invocavit",Lent 1 (Invocavit),Gospel,,37,47,73,Als Jesus in die Wüste gieng,When Jesus went into the wilderness,,German,,,,,,
+31,"Am zweyten Sonntag in der Fasten, Reminiscerä",Lent 2 (Reminiscere),Gospel,,38,49,75,Noch dennoch mußt du drum nicht ganz,Yet even so you must not [therefore wholly sink in sadness],,German,certain,,,,Noch dennoch must du drum nicht ganz in Traurigkeit versincken,Named as Braunschweig hymnal (1754) names it so.
+32,"Am dritten Sonntag in der Fasten, Oculi",Lent 3 (Oculi),Gospel,,39,52,78,Nun freut euch Christen allgemein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+33,"Am vierten Sonntag in der Fasten, Lätare",Lent 4 (Laetare),Gospel,,40,53,79,Gieb uns heut unser täglich Brod,Give us today our daily bread,,German,certain,,,,Gib uns heut unser täglich brod,Named as Gotha hymnal (1767) names it so.
+34,"Am fünften Sonntag in der Fasten, Judica",Lent 5 (Judica),Gospel,,41,55,81,"Ist Gott für mich, so trete","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+35,Am sechsten Sonntag in der Fasten oder Palm-Sonntag,Palm Sunday,Gospel,,42,57,83,Wie werd ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,
+36,Am Charfreytage,Good Friday,Gospel,,43,59,85,Ach Menschenkinder kommt heran,"Ah, children of men, come near",,German,,,,,,
+37,Am Charfreytage,Good Friday,Gospel,,44,61,87,Jesu meines lebens Leben,"Jesus, my life's life",,German,certain,,CBUELC 178,"Christ, the Life of All the Living",,
+38,Am Charfreytage,Good Friday,Gospel,,45,63,89,Seele geh auf Golgatha,"Soul, go to Golgotha",,German,certain,,WELS12 167,"Go, My Soul, to Calv'ry's Brow",,
+39,Am Charfreytage,Good Friday,Gospel,,46,65,91,Jesu! deine tiefe Wunden,"Jesus, thy deep wounds",,German,certain,,LSB 421,"Jesus, Grant That Balm and Healing",,
+40,Am Charfreytage,Good Friday,Gospel,,47,66,92,"O Haupt, voll Blut und Wunden","O head, full of blood and wounds",,German,certain,,CBUELC 176,"O Sacred Head, Now Wounded",,
+41,Am Charfreytage,Good Friday,Gospel,,48,68,94,O Liebe über alle Liebe,O love above all love,,German,certain,,WELS12 166,"O Love, All Other Love Excelling",,
+42,Am Charfreytage,Good Friday,Gospel,,49,70,96,O Welt! sieh hier dein Leben,"O world, see here thy life",,German,certain,,LSB 453,Upon the Cross Extended,,
+43,Am Charfreytage,Good Friday,Gospel,,50,71,97,"Seht, welch ein Mensch ist das","Behold, what a man is this",,German,probable,,,,Seht welch ein Mensch,Named as Weißenfels hymnal (1750) names it so.
+44,Von der Begräbniß Jesu Christi,Good Friday,Gospel,,51,73,99,Nun gibt mein Jesus gute Nacht,Now my Jesus says good night,,German,certain,,,,Nun giebt mein Jesus gute Nacht,"Under the heading ""Von der Begräbniß Jesu Christi"" (of the burial of Jesus Christ), the page headed ""Am Charfreytage"". Named as Gera hymnal (1725) names it so."
+45,Am Oster-Sonntag,Easter,Gospel,,52,75,101,Wir singen heut mit vieler Freuden,Today we sing with many joys,,German,,,,,,
+46,Am Oster-Sonntag,Easter,Gospel,,53,76,102,"Nun ist auferstanden, aus des Todes-Banden",Now is risen,,German,certain,,,,Nun ist auferstanden,Named as Lauban hymnal (1795) names it so.
+47,Am Oster-Sonntag,Easter,Gospel,,54,78,104,O Tod wo ist dein Stachel nun,"O death, where is thy sting",,German,certain,,ELHal 80,"O Death, Where Is Thy Cruel Sting?",,
+48,Am Oster-Sonntag,Easter,Gospel,,55,80,106,Der Hölle Pforten sind zerstört,Hell's gates are destroyed,,German,certain,,,,Der Höllen Pforten sind zerstört,Named as Weißenfels hymnal (1750) names it so.
+49,Am Oster-Sonntag,Easter,Epistle,,56,81,107,"Ihr Christen seht, daß ihr ausfegt","You Christians, see that you",,German,certain,,WELS12 199,"Ye Christians, Seek to Purge Away",,The hymn is on the Epistle (1 Cor. 5:6-8); the book does not say so.
+50,Am Oster-Montag,Easter Monday,Gospel,,57,83,109,"Der Tod ist todt, das Leben lebet",Death is dead,,German,certain,,,,Der tod ist todt,Named as Brieg hymnal (1763) names it so.
+51,Am Oster-Montag,Easter Monday,Gospel,,58,84,110,Bringt Preis und Ruhm dem Heiland dar,Bring praise and glory to the Saviour,,German,,,,,,
+52,Am Oster-Montag,Easter Monday,Gospel,,59,85,111,Mein Jesus lebt! was soll ich sterben,My Jesus lives; why should I die,,German,certain,,,,"Mein Jesus lebt, was soll ich",Named as Hermannstadt hymnal (1770) names it so.
+53,"Am ersten Sonntag nach Ostern, Quasimodogeniti",Easter 1 (Quasimodogeniti),Gospel,,60,86,112,O Heil'ger Geist kehr bey uns ein,"O Holy Spirit, come in to us",,German,certain,,LSB 913,"O Holy Spirit, Enter In",,
+54,"Am zweyten Sonntag nach Ostern, Misericordias",Easter 2 (Misericordias Domini),Gospel,,61,88,114,"Jesu, frommer Menschen Heerden","Jesus, of godly human flocks [the shepherd]",,German,certain,,LPC 49,"Jesus, Shepherd Good and Gracious",,
+55,"Am dritten Sonntag nach Ostern, Jubilate",Easter 3 (Jubilate),Gospel,,62,90,116,Als die Zeit nun kam heran,When now the time drew near,,German,,,,,,
+56,"Am vierten Sonntag nach Ostern, Cantate",Easter 4 (Cantate),Gospel,,63,92,118,O tröstlich Wort daß Jesus spricht,O word of comfort that Jesus speaks,,German,,,,,,
+57,"Am fünften Sonntag nach Ostern, Rogate",Easter 5 (Rogate),Gospel,,64,93,119,Kommt lasset uns in Jesu Namen,"Come, let us in Jesus' name",,German,,,,,,
+58,Am Himmelfahrts-Tag,Ascension,Gospel,,65,95,121,Auf Christi Himmelfahrt darf sich,At Christ's ascension may,,German,,,,,,
+59,Am Himmelfahrts-Tag,Ascension,Gospel,,66,95,121,Ach! wunder großer Sieges-Held,"Ah, wondrous great victorious hero",,German,certain,,TLHy 366,O Wondrous Conqueror and Great,,
+60,Am Himmelfahrts-Tag,Ascension,Gospel,,67,97,123,Mit lautem Schall frohlocken wir,With loud sound we rejoice,,German,,,,,,
+61,"Am sechsten Sonntag nach Ostern, Exaudi",Sunday after Ascension (Exaudi),Gospel,,68,98,124,Du Geber aller Güter,Thou giver of all good things,,German,,,,,,
+62,Am Pfingst-Sonntag,Pentecost,Gospel,,69,100,126,"Komm, o komm, du Geist des Lebens","Come, O come, thou Spirit of life",,German,certain,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit",,
+63,Am Pfingst-Sonntag,Pentecost,Gospel,,70,102,128,Ursprung wahrer Freuden,Source of true joys,,German,certain,,,,Ursprung wahrer Freuden,Named as Altenburg hymnal (1760) names it so.
+64,Am Pfingst-Sonntag,Pentecost,Gospel,,71,103,129,Der du uns als Vater liebest,Thou who lovest us as a Father,,German,,,,,,
+65,Am Pfingst Montag,Pentecost Monday,Gospel,,72,105,131,"Also hat Gott die Welt geliebt, daß er uns seinen Sohn hergiebt",God so loved the world that he gave us his Son,,German,certain,,TLH 245,God Loved the World So That He Gave,,
+66,Am Pfingst Montag,Pentecost Monday,Gospel,,73,106,132,"Also hat Gott die Welt geliebet, daß er sein eingebornes Kind",God so loved the world that [he gave] his only-begotten Child,,German,certain,,WELS12 95,God Loved the World So That He Gave It,,
+67,Am Sonntag Trinitatis oder Fest der Heiligen Dreyeinigkeit,Trinity Sunday,Gospel,,74,108,134,Wohl dem der so zu Jesu kömmt,Blessed is he who thus comes to Jesus,,German,,,,,,
+68,Am Sonntag Trinitatis oder Fest der Heiligen Dreyeinigkeit,Trinity Sunday,Gospel,,75,110,136,Herr Gott in dein Reich kommt niemand,"Lord God, into thy kingdom no one comes",,German,,,,,,
+69,Am Sonntag Trinitatis oder Fest der Heiligen Dreyeinigkeit,Trinity Sunday,Gospel,,76,111,137,Allein Gott in der Höh' sey Ehr,To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,
+70,Am ersten Sonntag nach Trinitatis,Trinity 1,Gospel,,77,112,138,"Bedenke, Mensch das Ende","Consider, man, the end",,German,certain,,KELG 398,"The End, O Mortal, Ponder",,
+71,Am zweyten Sonntag nach Trinitatis,Trinity 2,Gospel,,78,113,139,Ach kommt ihr Menschen-Kinder all,"Ah, come, all ye children of men",,German,,,,,,
+72,Am dritten Sonntag nach Trinitatis,Trinity 3,Gospel,,79,115,141,Jesus nimmt die Sünder an,Jesus receives sinners,,German,certain,,LSB 609,Jesus Sinners Doth Receive,,
+73,Am vierten Sonntag nach Trinitatis,Trinity 4,Gospel,,80,117,143,"Kommt, laßt euch den Herren lehren","Come, let yourselves [be taught by] the",,German,certain,,KELG 277,Come and Hear Our Blessed Savior,,
+74,Am fünften Sonntag nach Trinitatis,Trinity 5,Gospel,,81,119,145,"Komm, Jesu! in mein Schiff getreten","Come, Jesus, step into my boat",,German,certain,,,,"Komm, Jesu, in mein schiff",Named as Gotha hymnal (1767) names it so.
+75,Am sechsten Sonntag nach Trinitatis,Trinity 6,Gospel,,82,121,147,"Für uns, o Gott! gehört","For us, O God, is fitting",,German,,,,,,
+76,Am siebenten Sonntag nach Trinitatis,Trinity 7,Gospel,,83,122,148,"O Gott, von dem wir alles haben","O God, from whom we have all things",,German,certain,,,,"O GOtt, von dem wir alles haben",Named as Striegau hymnal (1749) names it so.
+77,Am achten Sonntag nach Trinitatis,Trinity 8,Gospel,,84,124,150,Merkt was dort Jesus saget,Mark what Jesus says there,,German,,,,,,
+78,Am neunten Sonntag nach Trinitatis,Trinity 9,Gospel,,85,125,151,"Thu' Rechnung, Rechnung will","Give account, account",,German,certain,,,,"Thu Rechnung, Rechnung",Named as Frankfurt am Main hymnal (1748) names it so.
+79,Am zehnten Sonntag nach Trinitatis,Trinity 10,Gospel,,86,126,152,Er weinet für Jerusalem,He weeps for Jerusalem,,German,,,,,,
+80,Am elften Sonntag nach Trinitatis,Trinity 11,Gospel,,87,128,154,Du sagst ich bin ein Christ,"You say, I am a Christian",,German,certain,,,,Du sagst: Ich bin ein Christ,Named as Altdorf hymnal (1752) names it so.
+81,Am zwölften Sonntag nach Trinitatis,Trinity 12,Gospel,,88,130,156,Der Herr hat alles wohl gemacht,The Lord has made all things well,,German,probable,,WELS12 72,The Lord Our God Does All Things Well,,
+82,Am dreyzehenten Sonntag nach Trinitatis,Trinity 13,Gospel,,89,132,158,Von Gott ist unser Leben,From God is our life,,German,,,,,,
+83,Am vierzehenten Sonntag nach Trinitatis,Trinity 14,Gospel,,90,134,160,Ach frommer Gott! dir sey's geklagt,"Ah, good God, to thee be it lamented",,German,,,,,,
+84,Am fünfzehenten Sonntag nach Trinitatis,Trinity 15,Gospel,,91,136,162,Der wunderbare Gott,The wondrous God,,German,,,,,,
+85,Am sechzehenten Sonntag nach Trinitatis,Trinity 16,Gospel,,92,137,163,"O süßes Wort, das Jesus spricht",O sweet word that Jesus speaks,,German,certain,,,,"O süsses Wort, das JEsus spricht",Named as Nürnberg hymnal (1778) names it so.
+86,Am siebenzehenten Sonntag nach Trinitatis,Trinity 17,Gospel,,93,139,165,Als Christus war auf Erden,When Christ was on earth,,German,,,,,,
+87,Am achtzehenten Sonntag nach Trinitatis,Trinity 18,Gospel,,94,140,166,Was heißt das größeste Gebot,What is the greatest commandment,,German,,,,,,
+88,Am neunzehenten Sonntag nach Trinitatis,Trinity 19,Gospel,,95,142,168,Als man einen Kranken dort,When a sick man there,,German,,,,,,
+89,Am zwanzigsten Sonntag nach Trinitatis,Trinity 20,Gospel,,96,143,169,Was Christus uns im Gleichniß lehrt,What Christ teaches us in the parable,,German,,,,,,
+90,Am ein und zwanzigsten Sonntag nach Trinitatis,Trinity 21,Gospel,,97,146,172,Was wir von Jesu hören,What we hear of Jesus,,German,,,,,,
+91,Am zwey und zwanzigsten Sonntag nach Trinitatis,Trinity 22,Gospel,,98,147,173,Ein Gleichniß stellt uns dar,A parable sets before us,,German,,,,,,
+92,Am 23sten Sonntag nach Trinitatis,Trinity 23,Gospel,,99,149,175,Unsre Seelen-Feinde,The enemies of our souls,,German,,,,,,
+93,Am vier und zwanzigsten Sonntag nach Trinitatis,Trinity 24,Gospel,,100,150,176,Herr es steht in deinen Händen,"Lord, it stands in thy hands",,German,certain,,,,"Herr, es steht in deinen händen",Named as Gotha hymnal (1767) names it so.
+94,Am fünf und zwanzigsten Sonntag nach Trinitatis,Trinity 25,Gospel,,101,151,177,Die letzte Nacht ist vor der Thür,The last night is at the door,,German,certain,,,,Die letzte nacht ist vor der thür,Named as the Gotha hymnal (1767) spells it.
+95,Am sechs und zwanzigsten Sonntag nach Trinitatis,Trinity 26,Gospel,,102,153,179,Es ist gewißlich an der Zeit,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+96,Am sieben und zwanzigsten Sonntag nach Trinitatis,Trinity 27,Gospel,,103,154,180,"Wachet, wachet, ihr Jungfrauen","Watch, watch, ye virgins",,German,certain,,,,"Wachet, wachet, ihr Jungfrauen",Named as Frankfurt am Main hymnal (1748) names it so.

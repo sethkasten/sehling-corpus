@@ -1,0 +1,457 @@
+seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,1. Advent,Advent 1,Epistle,,16,607,635,"Mit Ernst, o Menschenkinder","With earnestness, O children of men",,German,certain,,LSB 354,"Arise, O Christian People",,
+2,1. Advent,Advent 1,Epistle,,415,607,635,"Ach wachet auf, ihr faulen Christen","Ah, wake up, you idle Christians",,German,certain,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,
+3,1. Advent,Advent 1,Epistle,,416,607,635,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+4,1. Advent,Advent 1,Gospel,,18,607,635,"Hosianna, Davids Sohn","Hosanna, David's Son",,German,certain,,ELHal 17,Glad Hosanna! David's Son,,
+5,1. Advent,Advent 1,Gospel,,19,607,635,"Macht hoch die Thür, die Thor macht weit",Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,
+6,1. Advent,Advent 1,Gospel,,20,607,635,Wie soll ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,
+7,2. Advent,Advent 2,Epistle,,23,607,635,Gott sei Dank durch alle Welt,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+8,2. Advent,Advent 2,Epistle,,57,607,635,Es wollt uns Gott genädig sein,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+9,2. Advent,Advent 2,Epistle,,176,607,635,"Freut euch, ihr Gotteskinder","Rejoice, ye children of God",,German,certain,,LPC 74,"Sons of God, with Jubilation",,
+10,2. Advent,Advent 2,Gospel,,21,607,635,Du Gesegneter des Herrn,Thou blessed one of the Lord,,German,certain,,,,Du Gesegneter des Herrn,Named as the Elberfeld hymnal (1898) spells it.
+11,2. Advent,Advent 2,Gospel,,22,607,635,"Ich danke dir, mein Gott, daß du aus lauter Gnaden","I thank thee, my God, that out of pure grace thou",,German,,,,,,
+12,2. Advent,Advent 2,Gospel,,525,607,635,Endlich muß dies Rund der Erden,At last must this round of earth,,German,,,,,,
+13,3. Advent,Advent 3,Epistle,,349,607,635,Der Herr ist mein getreuer Hirt,The Lord is my faithful shepherd,,German,certain,Der Herr ist mein getreuer Hirt,,,,
+14,3. Advent,Advent 3,Epistle,,351,607,635,"Ach Gott, wie herzlich liebst du mich","Ah God, how heartily thou lovest me",,German,probable,,KELG 464,"O God, What Love Thou Showest Us",,
+15,3. Advent,Advent 3,Epistle,,521,607,635,"Du Mensch, wer du auch immer bist","Thou man, whoever thou mayest be",,German,,,,,,
+16,3. Advent,Advent 3,Gospel,,25,607,635,Ich preise deine Gnad,I praise thy grace,,German,,,,,,
+17,3. Advent,Advent 3,Gospel,,177,607,635,"O Jesu Christe, wahres Licht","O Jesus Christ, true",,German,certain,,LSB 839,"O Christ, Our True and Only Light",,
+18,3. Advent,Advent 3,Gospel,,199,607,635,Süßes Evangelium,Sweet Gospel,,German,certain,,WELS12 270,Süßes Evangelium,,
+19,4. Advent,Advent 4,Epistle,,24,607,635,"Ach schönster Jesu, mein Verlangen","Ah, fairest Jesus, my desire",,German,,,,,,
+20,4. Advent,Advent 4,Epistle,,29,607,635,"Freuet euch, ihr Christen alle, freue sich","Rejoice, all ye Christians, let [everyone] rejoice",,German,certain,,LSB 897,"O Rejoice, Ye Christians, Loudly",,
+21,4. Advent,Advent 4,Epistle,,304,607,635,"Jesu, komm doch selbst zu mir","Jesus, come thyself to me",,German,certain,,TLH 356,"Jesus, Savior, Come to Me",,
+22,4. Advent,Advent 4,Gospel,,27,607,635,"Ich lobe dich, mein Gott, aus meines Herzens Grunde","I praise thee, my God, from [the depth of] my heart",,German,certain,,,,"Ich lobe dich, mein Gott, aus meines herzens",Named as Mitau hymnal (1771) names it so.
+23,4. Advent,Advent 4,Gospel,,28,607,635,Es war die ganze Welt,The whole world was [...],,German,certain,,LSB 346,When All the World Was Cursed,,
+24,4. Advent,Advent 4,Gospel,,436,607,635,"Wie ist es möglich, höchstes Licht","How is it possible, highest light",,German,certain,,TL 198,"How Can I Seek, O Highest Light",,
+25,Weihnachtsfest,Christmas,Epistle,,39,607,635,Christum wir sollen loben schon,Christ we should indeed praise,,German,certain,Christum wir sollen loben schon,,,,
+26,Weihnachtsfest,Christmas,Epistle,,281,607,635,Aus Gnaden soll ich selig werden,By grace shall I,,German,certain,,LSB 566,By Grace I'm Saved,,
+27,Weihnachtsfest,Christmas,Epistle,,394,607,635,Ich armer Sünder bin auch heilig,"I, poor sinner, am also holy",,German,,,,,,
+28,Weihnachtsfest,Christmas,Gospel,,32,607,635,Fröhlich soll mein Herze springen,Joyfully shall my heart leap,,German,certain,Fröhlich soll mein Herze springen,,,,
+29,Weihnachtsfest,Christmas,Gospel,,33,607,635,Ihr Christen auserkoren,Ye chosen Christians,,German,,,,,,
+30,Weihnachtsfest,Christmas,Gospel,,36,607,635,Vom Himmel kam der Engel Schaar,From heaven came the host of angels,,German,certain,Vom Himmel kam der Engel Schar,,,,
+31,2. Weihnachtstag,"Christmas (Second Day, 26 Dec)",Epistle,,37,607,635,Wunderbarer Gnadenthron,Wondrous throne of grace,,German,certain,,WELS12 126,Wunderbarer Gnadenthron,,
+32,2. Weihnachtstag,"Christmas (Second Day, 26 Dec)",Epistle,,277,607,635,Es ist das Heil uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+33,2. Weihnachtstag,"Christmas (Second Day, 26 Dec)",Epistle,,247,607,635,"Du Volk, das du getaufet bist",Ye people who are baptised,,German,certain,,LSB 596,All Christians Who Have Been Baptized,,
+34,2. Weihnachtstag,"Christmas (Second Day, 26 Dec)",Gospel,,38,607,635,"Gelobet seist du, Jesu Christ","Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+35,2. Weihnachtstag,"Christmas (Second Day, 26 Dec)",Gospel,,39,607,635,Christum wir sollen loben schon,Christ we should indeed praise,,German,certain,Christum wir sollen loben schon,,,,
+36,2. Weihnachtstag,"Christmas (Second Day, 26 Dec)",Gospel,,40,607,635,"Lobt Gott, ihr Christen, allzugleich","Praise God, ye Christians, all together",,German,certain,"Lobt Gott, ihr Christen, allzugleich",,,,
+37,Auf Stephani,St Stephen (26 Dec),Epistle,,43,607,635,"Seid voll Glaubens, theure","Be full of faith, dear [souls]",,German,,,,,,
+38,Auf Stephani,St Stephen (26 Dec),Epistle,,194,607,635,"Hilf, mein Gott, wie muß sich leiden","Help, my God, how must",,German,certain,,,,"Hilff, mein GOtt, wie muß sich",Named as Altenburg hymnal (1760) names it so.
+39,Auf Stephani,St Stephen (26 Dec),Epistle,,435,607,635,"Sei Gott getreu, halt deinen Bund","Be true to God, keep [his covenant]",,German,certain,,KELG 284,"Be True to God, O Man, and Keep",,
+40,Auf Stephani,St Stephen (26 Dec),Gospel,,172,607,635,"Herr Jesu, aller Menschen Hort","Lord Jesus, refuge of all men",,German,certain,,KELG 164,"Lord Jesus, Refuge of Mankind",,
+41,Auf Stephani,St Stephen (26 Dec),Gospel,,173,607,635,"Wach auf, du Geist der ersten Zeugen","Awake, Spirit of [the first witnesses]",,German,certain,,TLH 494,"Awake, Thou Spirit, Who Didst Fire",,
+42,Auf Stephani,St Stephen (26 Dec),Gospel,,450,607,635,"Ist Gott für mich, so trete","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+43,Sonntag nach Weihnachten,Sunday after Christmas,Epistle,,230,607,635,"Dir, dir, Jehovah, will ich singen","To you, to you, Jehovah, will I sing",,German,certain,,TLH 21,"Jehovah, Let Me Now Adore Thee",,
+44,Sonntag nach Weihnachten,Sunday after Christmas,Epistle,,233,607,635,"Mein Abba, kommt vor deinen Thron","My ""Abba"" comes before thy throne",,German,certain,,,,Mein Abba kömmt vor deinen,Named as the Gotha hymnal (1767) spells it.
+45,Sonntag nach Weihnachten,Sunday after Christmas,Epistle,,285,607,635,"Wenn dein herzliebster Sohn, o Gott","If thy dearly beloved Son, O God",,German,certain,,LSB 568,"If Your Beloved Son, O God",,
+46,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,,23,607,635,Gott sei Dank durch alle Welt,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+47,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,,44,607,635,"O Anfang, sonder Ende",O beginning without end,,German,certain,,WELS12 578,Beginning Without Ending,,
+48,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,,278,607,635,"Nun freut euch, lieben Christen g'mein","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+49,Jahresschluß (Sylvester-Abend),New Year's Eve (31 Dec),Epistle,,518,607,635,Es ist gewißlich an der Zeit,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+50,Jahresschluß (Sylvester-Abend),New Year's Eve (31 Dec),Epistle,,525,607,635,Endlich muß dies Rund der Erden,At last must this round of earth,,German,,,,,,
+51,Jahresschluß (Sylvester-Abend),New Year's Eve (31 Dec),Epistle,,531,607,635,"Herr, ich zähle Tag und Stunden","Lord, I count the days and hours",,German,certain,,,,Herr! ich zähle Tag und Stunden,Named as Hermannstadt hymnal (1770) names it so.
+52,Jahresschluß (Sylvester-Abend),New Year's Eve (31 Dec),Gospel,,45,607,635,Helft mir Gott's Güte preisen,Help me praise God's goodness,,German,certain,Helft mir Gotts Güte preisen,,,,
+53,Jahresschluß (Sylvester-Abend),New Year's Eve (31 Dec),Gospel,,373,607,635,Ich singe dir mit Herz und Mund,I sing with heart and mouth,,German,certain,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",,
+54,Jahresschluß (Sylvester-Abend),New Year's Eve (31 Dec),Gospel,,420,607,635,"Großer Schöpfer, Herr der Zeit","Great Creator, Lord of time",,German,,,,,,
+55,Neujahr,New Year (Circumcision),Epistle,,225,607,635,"O Mensch, der Himmel ist zu fern","O man, heaven is too far",,German,certain,,WELS12 374,"Too High, O Man, Is Heaven's Gate",,
+56,Neujahr,New Year (Circumcision),Epistle,,247,607,635,"Du Volk, das du getaufet bist",Ye people who are baptised,,German,certain,,LSB 596,All Christians Who Have Been Baptized,,
+57,Neujahr,New Year (Circumcision),Epistle,,372,607,635,"Mein Gott, ich danke herzlich dir","My God, I thank [you]",,German,certain,,KELG 345,"My God, I Thank Thee Heartily",,
+58,Neujahr,New Year (Circumcision),Gospel,,49,607,635,Jesus soll die Losung sein,Jesus shall be the watchword,,German,certain,,ELHal 43,Jesus! Shall Our Watchword Be,,
+59,Neujahr,New Year (Circumcision),Gospel,,50,607,635,Warum machet solche Schmerzen,Why do [they cause thee] such [pain],,German,certain,,TL 176,Why Should They Such Torment Give Thee,,
+60,Neujahr,New Year (Circumcision),Gospel,,307,607,635,"Jesus, Jesus, nichts als Jesus","Jesus, Jesus, nothing but Jesus",,German,certain,,TLH 348,"Jesus, Jesus, Only Jesus",,
+61,Sonntag nach Neujahr. Zu Tit. 3 und Matth. 3,Sunday after New Year,Epistle,,248,607,635,In Gottes Reich geht Niemand ein,Into God's kingdom no one enters,,German,certain,,WELS12 370,None Comes Within God's Kingdom High,,
+62,Sonntag nach Neujahr. Zu Tit. 3 und Matth. 3,Sunday after New Year,Epistle,,277,607,635,Es ist das Heil uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+63,Sonntag nach Neujahr. Zu Tit. 3 und Matth. 3,Sunday after New Year,Epistle,,283,607,635,Ueber große Wundergüte,Exceeding great wondrous goodness,,German,certain,,,,Uebergrosse wundergüte,Named as Gotha hymnal (1767) names it so.
+64,Sonntag nach Neujahr. Zu Tit. 3 und Matth. 3,Sunday after New Year,Gospel,,238,607,635,Christ unser Herr zum Jordan kam,Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,
+65,Sonntag nach Neujahr. Zu Tit. 3 und Matth. 3,Sunday after New Year,Gospel,,242,607,635,Hochgelobter Gottes-Geist,Highly praised Spirit of God,,German,,,,,,
+66,Sonntag nach Neujahr. Zu Tit. 3 und Matth. 3,Sunday after New Year,Gospel,,201,607,635,Gott hat ein Wort geredt,God has spoken a word,,German,certain,,,,GOtt hat ein Wort geredt,Named as Lauban hymnal (1795) names it so.
+67,Sonntag nach Neujahr. Zu 1. Pet. 4 und Matth. 2,Sunday after New Year,Epistle,,431,607,635,Was mich auf dieser Welt betrübt,What [troubles] me in this world,,German,certain,,,,Was mich auf dieser Welt,Named as Hildburghausen hymnal (1761) spells it.
+68,Sonntag nach Neujahr. Zu 1. Pet. 4 und Matth. 2,Sunday after New Year,Epistle,,454,607,635,Wer nur den lieben Gott läßt walten,Whoever lets only the dear God rule,,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+69,Sonntag nach Neujahr. Zu 1. Pet. 4 und Matth. 2,Sunday after New Year,Epistle,,444,607,635,"Herr, wie du willst, so schick's mit mir","Lord, as you will, so deal with me",,German,certain,,TLH 406,"Lord, as Thou Wilt, Deal Thou with Me",,
+70,Sonntag nach Neujahr. Zu 1. Pet. 4 und Matth. 2,Sunday after New Year,Gospel,,447,607,635,Sollt es gleich bisweilen scheinen,Though it should sometimes seem,,German,certain,,ELHB 516,Seems It in My Anguish Lone,,
+71,Sonntag nach Neujahr. Zu 1. Pet. 4 und Matth. 2,Sunday after New Year,Gospel,,208,607,635,"Verzage nicht, o Häuflein klein","O do not despair, little flock",,German,certain,,LSB 666,"O Little Flock, Fear Not the Foe",,
+72,Sonntag nach Neujahr. Zu 1. Pet. 4 und Matth. 2,Sunday after New Year,Gospel,,204,607,635,"Rett, o Herr Jesu, rett dein Ehr","Save, O Lord Jesus, thy honor",,German,certain,,TLH 265,"Thine Honor Save, O Christ, Our Lord",,
+73,Fest Epiphanias,Epiphany,Epistle,,55,607,635,Brich auf und werde lichte,Break forth and become light,,German,certain,,LSB 396,Arise and Shine in Splendor,,
+74,Fest Epiphanias,Epiphany,Epistle,,177,607,635,"O Jesu Christe, wahres Licht","O Jesus Christ, true",,German,certain,,LSB 839,"O Christ, Our True and Only Light",,
+75,Fest Epiphanias,Epiphany,Epistle,,174,607,635,"O komm, du Geist der Wahrheit","O come, thou Spirit of truth",,German,,,,,,
+76,Fest Epiphanias,Epiphany,Gospel,,56,607,635,"Jesu, großer Wunderstern","Jesus, great star of wonder",,German,certain,,ELHal 52a,Jesus! Great and Wondrous Star,,
+77,Fest Epiphanias,Epiphany,Gospel,,59,607,635,"Ach, wie erschrickt die böse Welt","Ah, how the wicked world takes fright",,German,certain,,,,Ach wie erschrikt die böse Welt,Named as Frankfurt am Main hymnal (1748) names it so.
+78,Fest Epiphanias,Epiphany,Gospel,,175,607,635,"Nun, liebe Seel, nun ist es Zeit","Now, dear soul, now it is time",,German,certain,,KELG 58,"Now Is the Time, Dear Soul, Awake",,
+79,1. Sonntag nach Epiphanias,Epiphany 1,Epistle,,385,607,635,"Erneure mich, o ewig Licht","Renew me, eternal light",,German,certain,,LSB 704,"Renew Me, O Eternal Light",,
+80,1. Sonntag nach Epiphanias,Epiphany 1,Epistle,,406,607,635,"Ach Jesu, gib mir sanften Muth","Ah Jesus, give me a gentle spirit",,German,certain,,,,Ach Jesu! gieb mir sanften muth,Named as Mitau hymnal (1771) names it so.
+81,1. Sonntag nach Epiphanias,Epiphany 1,Epistle,,414,607,635,Will Jemand Christi Jünger sein,If anyone would be Christ's disciple,,German,,,,,,
+82,1. Sonntag nach Epiphanias,Epiphany 1,Gospel,,7,607,635,"Eins, das bitt ich mir vom Herrn",One thing I ask of the Lord,,German,,,,,,
+83,1. Sonntag nach Epiphanias,Epiphany 1,Gospel,,419,607,635,"Eins hab ich, liebster Vater","One thing, dearest Father, I have",,German,,,,,,
+84,1. Sonntag nach Epiphanias,Epiphany 1,Gospel,,364,607,635,"Kommt, ihr Kinder dieser Zeit","Come, ye children of this age",,German,,,,,,
+85,2. Sonntag nach Epiphanias,Epiphany 2,Epistle,,429,607,635,"O Gott, du frommer Gott","O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+86,2. Sonntag nach Epiphanias,Epiphany 2,Epistle,,421,607,635,"Ihr Christen, schickt euch in die Zeit","Ye Christians, prepare for the time",,German,certain,,,,Ihr christen schickt euch in die zeit,Named as the Mitau hymnal (1771) spells it.
+87,2. Sonntag nach Epiphanias,Epiphany 2,Epistle,,348,607,635,"Herr, du hast nach dem Fall","Lord, after the fall thou hast",,German,,,,,,
+88,2. Sonntag nach Epiphanias,Epiphany 2,Gospel,,359,607,635,"Wie schön ist's doch, Herr Jesu Christ",How beautiful it is,,German,certain,,ELHal 339,Oh Jesus Christ! How Bright and Fair,,
+89,2. Sonntag nach Epiphanias,Epiphany 2,Gospel,,345,607,635,Alles ist an Gottes Segen,All depends on God's blessing,,German,certain,,LSB 732,All Depends on Our Possessing,,
+90,2. Sonntag nach Epiphanias,Epiphany 2,Gospel,,58,607,635,"Was fürcht'st du, Feind Herodes, sehr","Why dost thou fear so, foe Herod",,German,certain,"Was fürchtst du, Feind Herodes, sehr",,,,
+91,3. Sonntag nach Epiphanias,Epiphany 3,Epistle,,424,607,635,"Herr, aller Weisheit Quell und Grund","Lord, of all wisdom [the source]",,German,certain,,,,"Herr, aller Weisheit Quell und Grund",Named as Altenburg hymnal (1760) names it so.
+92,3. Sonntag nach Epiphanias,Epiphany 3,Epistle,,390,607,635,"Kommt her zu mir, spricht Gottes Sohn","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+93,3. Sonntag nach Epiphanias,Epiphany 3,Epistle,,405,607,635,"Mein Gott und Vater, gib du mir","My God and Father, grant thou me",,German,certain,,,,"Mein Gott und Vater, gib du mir",Named as Brieg hymnal (1763) names it so.
+94,3. Sonntag nach Epiphanias,Epiphany 3,Gospel,,255,607,635,"Ach Gott, es hat mich ganz verderbt","Ah God, it has wholly corrupted me",,German,certain,,WELS12 88,"Alas, My God, the Leprosy",,
+95,3. Sonntag nach Epiphanias,Epiphany 3,Gospel,,201,607,635,Gott hat ein Wort geredt,God has spoken a word,,German,certain,,,,GOtt hat ein Wort geredt,Named as Lauban hymnal (1795) names it so.
+96,3. Sonntag nach Epiphanias,Epiphany 3,Gospel,,224,607,635,"O Gottes Sohn, Herr Jesu Christ","O Son of God, Lord",,German,certain,,KELG 244,"Lord Jesus Christ, God's Only Son",,
+97,4. Sonntag nach Epiphanias,Epiphany 4,Epistle,,216,607,635,"Herr, deine Recht und dein Gebot","Lord, thy laws and [...]",,German,certain,,,,"HErr, deine recht und",Named as Brieg hymnal (1763) names it so.
+98,4. Sonntag nach Epiphanias,Epiphany 4,Epistle,,401,607,635,Wenn einer alle Kunst,If one [had] all skill,,German,certain,,KELG 289,Though One Possess All Skill,,
+99,4. Sonntag nach Epiphanias,Epiphany 4,Epistle,,403,607,635,Lasset uns den Herren lieben,Let us love the Lord,,German,certain,,WELS12 487,Let Us Love the Lord of Heaven,,
+100,4. Sonntag nach Epiphanias,Epiphany 4,Gospel,,446,607,635,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+101,4. Sonntag nach Epiphanias,Epiphany 4,Gospel,,447,607,635,Sollt es gleich bisweilen scheinen,Though it should sometimes seem,,German,certain,,ELHB 516,Seems It in My Anguish Lone,,
+102,4. Sonntag nach Epiphanias,Epiphany 4,Gospel,,179,607,635,"Erhalt uns deine Lehre, Herr",Preserve for us your teaching,,German,certain,,LSB 658,"Preserve Your Word, O Savior",,
+103,5. Sonntag nach Epiphanias,Epiphany 5,Epistle,,405,607,635,"Mein Gott und Vater, gib du mir","My God and Father, grant thou me",,German,certain,,,,"Mein Gott und Vater, gib du mir",Named as Brieg hymnal (1763) names it so.
+104,5. Sonntag nach Epiphanias,Epiphany 5,Epistle,,408,607,635,"Von dir, o treuer Gott","From thee, O faithful God",,German,,,,,,
+105,5. Sonntag nach Epiphanias,Epiphany 5,Epistle,,346,607,635,In Gottes Namen fang ich an,In God's name I begin,,German,certain,,,,In GOttes Nahmen fang ich an,Named as Striegau hymnal (1749) names it so.
+106,5. Sonntag nach Epiphanias,Epiphany 5,Gospel,,416,607,635,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+107,5. Sonntag nach Epiphanias,Epiphany 5,Gospel,,208,607,635,"Verzage nicht, o Häuflein klein","O do not despair, little flock",,German,certain,,LSB 666,"O Little Flock, Fear Not the Foe",,
+108,5. Sonntag nach Epiphanias,Epiphany 5,Gospel,,461,607,635,Valet will ich dir geben,Farewell will I bid thee,,German,certain,Valet will ich dir geben,,,,
+109,6. Sonntag nach Epiphanias,Epiphany 6,Epistle,,193,607,635,"Herr Zebaoth, dein heiligs Wort","Lord of Hosts, thy holy word",,German,certain,,KELG 173,"O Lord of Hosts, Thy Holy Word",,
+110,6. Sonntag nach Epiphanias,Epiphany 6,Epistle,,201,607,635,Gott hat ein Wort geredt,God has spoken a word,,German,certain,,,,GOtt hat ein Wort geredt,Named as Lauban hymnal (1795) names it so.
+111,6. Sonntag nach Epiphanias,Epiphany 6,Epistle,,276,607,635,Durch Adams Fall ist ganz verderbt,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+112,6. Sonntag nach Epiphanias,Epiphany 6,Gospel,,462,607,635,"Wie wohl ist mir, o Freund der Seelen","How well it is with me, O Friend",,German,certain,,TLH 362,"My Soul's Best Friend, What Joy and Blessing",,
+113,6. Sonntag nach Epiphanias,Epiphany 6,Gospel,,131,607,635,"Halleluja, Lob, Preis und Ehr","Hallelujah, praise, glory and honor",,German,certain,,LSB 822,Alleluia! Let Praises Ring,,
+114,6. Sonntag nach Epiphanias,Epiphany 6,Gospel,,303,607,635,"Wie schön leuchtet der Morgenstern, voll Gnad und Wahrheit",How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+115,Fest der Darstellung (Reinigung),Purification of Mary (2 Feb),Epistle,,6,607,635,Zions Burg ist meine Freude,Zion's stronghold is my joy,,German,certain,,WELS12 330,Zion's Mountain Is My Pleasure,,
+116,Fest der Darstellung (Reinigung),Purification of Mary (2 Feb),Epistle,,187,607,635,"O großer Gott, o Ursprung","O great God, O source",,German,,,,,,
+117,Fest der Darstellung (Reinigung),Purification of Mary (2 Feb),Epistle,,413,607,635,"Heil'ger Gott, der du begehrest","Holy God, who desirest",,German,,,,,,
+118,Fest der Darstellung (Reinigung),Purification of Mary (2 Feb),Gospel,,60,607,635,"Herr Jesu, Licht der Heiden","Lord Jesus, light of the heathen",,German,certain,,TLH 138,Thou Light of Gentile Nations,,
+119,Fest der Darstellung (Reinigung),Purification of Mary (2 Feb),Gospel,,61,607,635,Opfer für die ganze Welt,Sacrifice for the whole world,,German,certain,,,,Opfer für die ganze welt,Named as the Gotha hymnal (1767) spells it.
+120,Fest der Darstellung (Reinigung),Purification of Mary (2 Feb),Gospel,,62,607,635,"Gott Lob, mein Jesus macht mich rein","Praise God, my Jesus makes me clean",,German,certain,,ELHB 189,Thank God! My Jesus Cleanseth Me,,
+121,Septuagesimä,Septuagesima,Epistle,,418,607,635,"Schaffet, schaffet, Menschenkinder","Work, work, ye children of men",,German,certain,,WELS12 368,Work Ye Out Your Own Salvation (Gotter),,
+122,Septuagesimä,Septuagesima,Epistle,,426,607,635,"Mein Gott, ach lehre mich erkennen","My God, ah, teach me to know",,German,certain,,,,"Mein GOtt, ach lehre mich erkennen",Named as Hildburghausen hymnal (1761) names it so.
+123,Septuagesimä,Septuagesima,Epistle,,435,607,635,"Sei Gott getreu, halt deinen Bund","Be true to God, keep [his covenant]",,German,certain,,KELG 284,"Be True to God, O Man, and Keep",,
+124,Septuagesimä,Septuagesima,Gospel,,283,607,635,Ueber große Wundergüte,Exceeding great wondrous goodness,,German,certain,,,,Uebergrosse wundergüte,Named as Gotha hymnal (1767) names it so.
+125,Septuagesimä,Septuagesima,Gospel,,279,607,635,Ich habe nun den Grund gefunden,I have now [found] the ground,,German,certain,,TLH 385,Now I Have Found the Firm Foundation,,
+126,Septuagesimä,Septuagesima,Gospel,,371,607,635,Sei Lob und Ehr dem höchsten Gut,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+127,Sexagesimä,Sexagesima,Epistle,,194,607,635,"Hilf, mein Gott, wie muß sich leiden","Help, my God, how must",,German,certain,,,,"Hilff, mein GOtt, wie muß sich",Named as Altenburg hymnal (1760) names it so.
+128,Sexagesimä,Sexagesima,Epistle,,172,607,635,"Herr Jesu, aller Menschen Hort","Lord Jesus, refuge of all men",,German,certain,,KELG 164,"Lord Jesus, Refuge of Mankind",,
+129,Sexagesimä,Sexagesima,Epistle,,436,607,635,"Wie ist es möglich, höchstes Licht","How is it possible, highest light",,German,certain,,TL 198,"How Can I Seek, O Highest Light",,
+130,Sexagesimä,Sexagesima,Gospel,,196,607,635,"Wir Menschen sind zu dem, o Gott","We men are [unfit] for that, O God",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,
+131,Sexagesimä,Sexagesima,Gospel,,197,607,635,Theures Wort aus Gottes Munde,Dear word from the mouth of God,,German,certain,,ELHal 189,Precious Word from God in Heaven,,
+132,Sexagesimä,Sexagesima,Gospel,,200,607,635,"Wohl dem Menschen, der nicht wandelt",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
+133,Quinquagesimä oder Estomihi,Quinquagesima (Estomihi),Epistle,,401,607,635,Wenn einer alle Kunst,If one [had] all skill,,German,certain,,KELG 289,Though One Possess All Skill,,
+134,Quinquagesimä oder Estomihi,Quinquagesima (Estomihi),Epistle,,197,607,635,Theures Wort aus Gottes Munde,Dear word from the mouth of God,,German,certain,,ELHal 189,Precious Word from God in Heaven,,
+135,Quinquagesimä oder Estomihi,Quinquagesima (Estomihi),Epistle,,180,607,635,"O meine Seel, erhebe dich","O my soul, lift yourself up",,German,certain,,,,"O meine Seel, erhebe dich",Named as the Lauban hymnal of 1795 spells it.
+136,Quinquagesimä oder Estomihi,Quinquagesima (Estomihi),Gospel,,68,607,635,Ein Lämmlein geht und trägt die Schuld,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,
+137,Quinquagesimä oder Estomihi,Quinquagesima (Estomihi),Gospel,,71,607,635,"Jesu, deine Passion","Jesus, thy Passion will [I now consider]",,German,certain,,LSB 440,"Jesus, I Will Ponder Now",,
+138,Quinquagesimä oder Estomihi,Quinquagesima (Estomihi),Gospel,,199,607,635,Süßes Evangelium,Sweet Gospel,,German,certain,,WELS12 270,Süßes Evangelium,,
+139,Fest der Verkündigung,Annunciation (25 March),Epistle,,64,607,635,Dies ist der Tag der Fröhlichkeit,This is the day of gladness,,German,,,,,,
+140,Fest der Verkündigung,Annunciation (25 March),Epistle,,67,607,635,"Freu dich, du werthe Christenheit","Rejoice, you worthy Christendom",,German,certain,,KELG 66,"Rejoice This Day, Dear Christendom",,
+141,Fest der Verkündigung,Annunciation (25 March),Epistle,,188,607,635,"Amen, Amen, lauter Amen","Amen, amen, nothing but Amen",,German,,,,,,
+142,Fest der Verkündigung,Annunciation (25 March),Gospel,,66,607,635,"O Wunder groß, Marien Schooß","O great wonder, Mary's womb",,German,certain,,KELG 68,O Wonder High,,
+143,Fest der Verkündigung,Annunciation (25 March),Gospel,,65,607,635,Der Engel zu Maria kömmt,The angel comes to Mary,,German,,,,,,
+144,Fest der Verkündigung,Annunciation (25 March),Gospel,,182,607,635,"Mein Schöpfer, deine Creatur","My Creator, thy creature",,German,,,,,,
+145,Invocavit,Lent 1 (Invocavit),Epistle,,391,607,635,"Wohl dem, der sich mit Ernst bemühet",Blessed is he who strives diligently,,German,certain,,,,"Wohl dem, der sich mit Fleiß bemühet",Named as Lauban hymnal (1795) names it so.
+146,Invocavit,Lent 1 (Invocavit),Epistle,,420,607,635,"Großer Schöpfer, Herr der Zeit","Great Creator, Lord of time",,German,,,,,,
+147,Invocavit,Lent 1 (Invocavit),Epistle,,282,607,635,Ich bin bei Gott in Gnaden,I am in [favour] with God,,German,certain,,LSB 746,Through Jesus' Blood and Merit,,
+148,Invocavit,Lent 1 (Invocavit),Gospel,,194,607,635,"Hilf, mein Gott, wie muß sich leiden","Help, my God, how must",,German,certain,,,,"Hilff, mein GOtt, wie muß sich",Named as Altenburg hymnal (1760) names it so.
+149,Invocavit,Lent 1 (Invocavit),Gospel,,150,607,635,Ein feste Burg ist unser Gott,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+150,Invocavit,Lent 1 (Invocavit),Gospel,,138,607,635,"Herr Gott, dich loben alle wir","Lord God, we all praise thee",,German,certain,"Herr Gott, dich loben alle wir",,,,
+151,Reminiscere,Lent 2 (Reminiscere),Epistle,,413,607,635,"Heil'ger Gott, der du begehrest","Holy God, who desirest",,German,,,,,,
+152,Reminiscere,Lent 2 (Reminiscere),Epistle,,410,607,635,"Du liebst, o Gott, Gerechtigkeit","Thou lovest, O God, righteousness",,German,,,,,,
+153,Reminiscere,Lent 2 (Reminiscere),Epistle,,253,607,635,Die Seele Christi heil'ge mich,May the soul of Christ hallow me,,German,certain,,ELH 290,"Thy Soul, O Jesus, Hallow Me",,
+154,Reminiscere,Lent 2 (Reminiscere),Gospel,,127,607,635,Gott der Vater wohn uns bei,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+155,Reminiscere,Lent 2 (Reminiscere),Gospel,,222,607,635,"Herr, allerhöchster Gott","Lord, most high God",,German,certain,,,,"Herr, allerhöchster Gott","Named as Fiedler, Kancyonał (1880) names it so."
+156,Reminiscere,Lent 2 (Reminiscere),Gospel,,267,607,635,Wo soll ich fliehen hin,Where shall I flee,,German,certain,,CL21 9,"Oh, Whither Shall I Flee",,
+157,Oculi,Lent 3 (Oculi),Epistle,,389,607,635,"Folget mir, ruft uns das Leben","Follow me, calls to us the [Life]",,German,certain,,,,"Folget mir, ruft uns das Leben",Named as Braunschweig hymnal (1754) names it so.
+158,Oculi,Lent 3 (Oculi),Epistle,,390,607,635,"Kommt her zu mir, spricht Gottes Sohn","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+159,Oculi,Lent 3 (Oculi),Epistle,,200,607,635,"Wohl dem Menschen, der nicht wandelt",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
+160,Oculi,Lent 3 (Oculi),Gospel,,223,607,635,"Jesu, stärke meinen Glauben","Jesus, strengthen my faith",,German,certain,,,,"Jesu, stärke meinen Glauben",Named as Weißenfels hymnal (1750) names it so.
+161,Oculi,Lent 3 (Oculi),Gospel,,305,607,635,"Jesu, meine Freude","Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+162,Oculi,Lent 3 (Oculi),Gospel,,388,607,635,Lasset uns mit Jesu ziehen,Let us go with Jesus,,German,certain,Lasset uns mit Jesu ziehen,,,,
+163,"Lätare, zu Gal. 4 und Joh. 6",Lent 4 (Laetare),Epistle,,225,607,635,"O Mensch, der Himmel ist zu fern","O man, heaven is too far",,German,certain,,WELS12 374,"Too High, O Man, Is Heaven's Gate",,
+164,"Lätare, zu Gal. 4 und Joh. 6",Lent 4 (Laetare),Epistle,,217,607,635,"Herr, dein Gesetz, das du der Welt","Lord, thy law, which thou",,German,certain,,,,"HErr, dein Gesetz, das du",Named as Lauban hymnal (1795) names it so.
+165,"Lätare, zu Gal. 4 und Joh. 6",Lent 4 (Laetare),Epistle,,115,607,635,"Komm, o komm, du Geist des Lebens","Come, O come, thou Spirit of life",,German,certain,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit",,
+166,"Lätare, zu Gal. 4 und Joh. 6",Lent 4 (Laetare),Gospel,,433,607,635,"Warum betrübst du dich, mein Herz","Why art thou troubled, my heart",,German,certain,"Warum betrübst du dich, mein Herz",,,,
+167,"Lätare, zu Gal. 4 und Joh. 6",Lent 4 (Laetare),Gospel,,373,607,635,Ich singe dir mit Herz und Mund,I sing with heart and mouth,,German,certain,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",,
+168,"Lätare, zu Gal. 4 und Joh. 6",Lent 4 (Laetare),Gospel,,306,607,635,Wer ist wohl wie du,Who is like you,,German,certain,,,,"Wer ist wol, wie du",Named as Hildburghausen hymnal (1761) names it so.
+169,"Lätare, zu Röm. 8 und Matth. 11",Lent 4 (Laetare),Epistle,,282,607,635,Ich bin bei Gott in Gnaden,I am in [favour] with God,,German,certain,,LSB 746,Through Jesus' Blood and Merit,,
+170,"Lätare, zu Röm. 8 und Matth. 11",Lent 4 (Laetare),Epistle,,443,607,635,"Wie Gott mich führt, so will ich gehn","As God leads me, so will I go",,German,certain,,TLHy 216,As God Shall Lead I'll Take My Way,,
+171,"Lätare, zu Röm. 8 und Matth. 11",Lent 4 (Laetare),Epistle,,450,607,635,"Ist Gott für mich, so trete","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+172,"Lätare, zu Röm. 8 und Matth. 11",Lent 4 (Laetare),Gospel,,423,607,635,"Prange, Welt, mit deinem Wissen","Boast, world, of thy knowledge",,German,certain,,KELG 90,"Boast, O World, of All Thy Learning",,
+173,"Lätare, zu Röm. 8 und Matth. 11",Lent 4 (Laetare),Gospel,,390,607,635,"Kommt her zu mir, spricht Gottes Sohn","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+174,"Lätare, zu Röm. 8 und Matth. 11",Lent 4 (Laetare),Gospel,,462,607,635,"Wie wohl ist mir, o Freund der Seelen","How well it is with me, O Friend",,German,certain,,TLH 362,"My Soul's Best Friend, What Joy and Blessing",,
+175,Judica,Lent 5 (Judica),Epistle,,81,607,635,Der am Kreuz ist meine Liebe,He on the cross is my love,,German,certain,,WELS12 440,Jesus Crucified Possesses,,
+176,Judica,Lent 5 (Judica),Epistle,,302,607,635,"Eins ist noth, ach Herr, dies Eine","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+177,Judica,Lent 5 (Judica),Epistle,,396,607,635,"Ich liebe dich, mein Herr und Gott","I love thee, my Lord and God",,German,,,,,,
+178,Judica,Lent 5 (Judica),Gospel,,194,607,635,"Hilf, mein Gott, wie muß sich leiden","Help, my God, how must",,German,certain,,,,"Hilff, mein GOtt, wie muß sich",Named as Altenburg hymnal (1760) names it so.
+179,Judica,Lent 5 (Judica),Gospel,,155,607,635,"Wo Gott, der Herr, nicht bei uns hält",If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+180,Judica,Lent 5 (Judica),Gospel,,484,607,635,"Herr Jesu Christ, wahr'r Mensch und Gott","Lord Jesus Christ, true man and God",,German,certain,"Herr Jesu Christ, wahr Mensch und Gott",,,,
+181,Palmarum,Palm Sunday,Epistle,,306,607,635,Wer ist wohl wie du,Who is like you,,German,certain,,,,"Wer ist wol, wie du",Named as Hildburghausen hymnal (1761) names it so.
+182,Palmarum,Palm Sunday,Epistle,,419,607,635,"Eins hab ich, liebster Vater","One thing, dearest Father, I have",,German,,,,,,
+183,Palmarum,Palm Sunday,Epistle,,367,607,635,All Ehr und Lob soll Gottes sein,All honour and praise shall be God’s,,German,certain,All Ehr und Lob soll Gottes sein,,,,
+184,Palmarum,Palm Sunday,Gospel,,303,607,635,"Wie schön leuchtet der Morgenstern, voll Gnad und Wahrheit",How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+185,Palmarum,Palm Sunday,Gospel,,306,607,635,Wer ist wohl wie du,Who is like you,,German,certain,,,,"Wer ist wol, wie du",Named as Hildburghausen hymnal (1761) names it so.
+186,Palmarum,Palm Sunday,Gospel,,304,607,635,"Jesu, komm doch selbst zu mir","Jesus, come thyself to me",,German,certain,,TLH 356,"Jesus, Savior, Come to Me",,
+187,Gründonnerstag,Maundy Thursday,Epistle,,286,607,635,Als Jesus Christus in der Nacht,When Jesus Christ in the [night],,German,certain,,WELS12 298,The Night When Christ Would Be Betrayed,,
+188,Gründonnerstag,Maundy Thursday,Epistle,,288,607,635,O welch ein heilig Abendmahl,O what a holy supper,,German,,,,,,
+189,Gründonnerstag,Maundy Thursday,Epistle,,290,607,635,"Herr Jesu, dir sei Preis und Dank","Lord Jesus, to thee be praise and thanks",,German,certain,,KELG 199,"Lord Jesus, Thanks and Praise Be Thine",,
+190,Gründonnerstag,Maundy Thursday,Gospel,,78,607,635,"Meine Seel, ermuntre dich","My soul, rouse thyself",,German,certain,,KELG 81,"O My Soul, Awake Thee Now",,
+191,Gründonnerstag,Maundy Thursday,Gospel,,244,607,635,"Gott Vater, Sohn und heil'ger Geist","God the Father, Son and",,German,certain,,KELG 188,"O Father, Son, and Holy Ghost",,
+192,Gründonnerstag,Maundy Thursday,Gospel,,390,607,635,"Kommt her zu mir, spricht Gottes Sohn","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+193,Charfreitag,Good Friday,Epistle,,84,607,635,"Es ist vollbracht, muß noch erschallen","""It is finished"" must still resound",,German,,,,,,
+194,Charfreitag,Good Friday,Epistle,,89,607,635,"Herr Jesu Christ, dein theures Blut","Lord Jesus Christ, thy precious blood",,German,certain,,ELHal 77a,Lord Jesus Christ! Thy Precious Blood,,
+195,Charfreitag,Good Friday,Epistle,,70,607,635,"Kommt her und schaut, kommt, laßt uns doch","Come and behold, come, let us",,German,certain,,KELG 80,"Come and Behold, Come with Your Hearts",,
+196,Charfreitag,Good Friday,Gospel,,82,607,635,Da Jesus an des Kreuzes Stamm,When Jesus on the cross stood,,German,certain,Da Jesus an dem Kreuze stund,,,,
+197,Charfreitag,Good Friday,Gospel,,88,607,635,"Christus, der uns selig macht","Christ, who makes us blessed",,German,certain,"Christus, der uns selig macht",,,,
+198,Charfreitag,Good Friday,Gospel,,79,607,635,"O Welt, sieh hier dein Leben","O world, see here thy life",,German,certain,,LSB 453,Upon the Cross Extended,,
+199,Osterfest,Easter,Epistle,,105,607,635,Wir haben auch ein Osterlamm,We too have an Easter Lamb,,German,certain,,,,Wir haben auch ein Osterlamm,Named as Lauban hymnal (1795) names it so.
+200,Osterfest,Easter,Epistle,,98,607,635,Christ lag in Todesbanden,Christ lay in death's bonds,,German,certain,Christ lag in Todesbanden,,,,
+201,Osterfest,Easter,Epistle,,97,607,635,Erschienen ist der herrlich Tag,The glorious day has appeared,,German,certain,Erschienen ist der herrlich Tag,,,,
+202,Osterfest,Easter,Gospel,,94,607,635,"Halleluja, Jesus lebt, Tod","Hallelujah, Jesus lives; death [is conquered]",,German,certain,,WELS12 190,"Hallelujah! Lo, He Wakes",,
+203,Osterfest,Easter,Gospel,,95,607,635,Erstanden ist der heilig Christ,The holy Christ is risen,,German,certain,Erstanden ist der heilige Christ,,,,
+204,Osterfest,Easter,Gospel,,514,607,635,Ich geh zu deinem Grabe,I go to thy grave,,German,certain,,WELS12 682,"Now to Thy Tomb, Dear Savior",,
+205,Ostermontag,Easter Monday,Epistle,,96,607,635,"Früh morgens, da die Sonn aufgeht",Early in the morning when the sun rises,,German,certain,,TLHy 335,"Lo, with This Morning's Dawning Ray",,
+206,Ostermontag,Easter Monday,Epistle,,512,607,635,"Ich weiß, daß mein Erlöser lebt",I know that my Redeemer lives,,German,certain,"Ich weiß, dass mein Erlöser lebt",,,,
+207,Ostermontag,Easter Monday,Epistle,,374,607,635,Bringt her dem Höchsten Lob und Ehr,Bring to the Most High praise and honour,,German,,,,,,
+208,Ostermontag,Easter Monday,Gospel,,97,607,635,Erschienen ist der herrlich Tag,The glorious day has appeared,,German,certain,Erschienen ist der herrlich Tag,,,,
+209,Ostermontag,Easter Monday,Gospel,,308,607,635,Jesus schwebt mir in Gedanken,Jesus hovers in my thoughts,,German,certain,,WELS12 466,Jesus Is the One I Ponder,,
+210,Ostermontag,Easter Monday,Gospel,,305,607,635,"Jesu, meine Freude","Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+211,1. Sonntag nach Ostern (Quasim.),Easter 1 (Quasimodogeniti),Epistle,,243,607,635,O welch ein unvergleichlich Gut,O what an incomparable good,,German,certain,,LPC 39,O What a Prize Beyond Compare,,
+212,1. Sonntag nach Ostern (Quasim.),Easter 1 (Quasimodogeniti),Epistle,,221,607,635,"Ach Gott, bewahre meinen Sinn","Ah God, guard my mind",,German,certain,,WELS12 238,"O God, Preserve My Mind and Sense",,
+213,1. Sonntag nach Ostern (Quasim.),Easter 1 (Quasimodogeniti),Epistle,,224,607,635,"O Gottes Sohn, Herr Jesu Christ","O Son of God, Lord",,German,certain,,KELG 244,"Lord Jesus Christ, God's Only Son",,
+214,1. Sonntag nach Ostern (Quasim.),Easter 1 (Quasimodogeniti),Gospel,,76,607,635,"Jesu, deine heil'gen Wunden","Jesus, thy holy wounds",,German,certain,,KELG 77,"Jesus, Grant That Balm and Healing",,
+215,1. Sonntag nach Ostern (Quasim.),Easter 1 (Quasimodogeniti),Gospel,,464,607,635,"Jesu, Ruhe meiner Seelen","Jesus, rest of my soul",,German,certain,,,,"Jesu, ruhe, meiner seelen",Named as Gotha hymnal (1767) names it so.
+216,1. Sonntag nach Ostern (Quasim.),Easter 1 (Quasimodogeniti),Gospel,,272,607,635,"So wahr ich leb, spricht Gott der Herr","As truly as I live, saith God the Lord",,German,certain,"So wahr ich leb, spricht Gott der Herr",,,,
+217,2. Sonntag n. Ostern (Mis. Dom.),Easter 2 (Misericordias Domini),Epistle,,390,607,635,"Kommt her zu mir, spricht Gottes Sohn","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+218,2. Sonntag n. Ostern (Mis. Dom.),Easter 2 (Misericordias Domini),Epistle,,302,607,635,"Eins ist noth, ach Herr, dies Eine","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+219,2. Sonntag n. Ostern (Mis. Dom.),Easter 2 (Misericordias Domini),Epistle,,270,607,635,"Ihr armen Sünder, kommt zu Hauf","Ye poor sinners, come together",,German,certain,,KELG 224,"Oh, Come, Ye Sinners, Straying Long",,
+220,2. Sonntag n. Ostern (Mis. Dom.),Easter 2 (Misericordias Domini),Gospel,,392,607,635,Du bist ein guter Hirt,Thou art a good shepherd,,German,certain,,,,Du bist ein guter Hirt,"Named as Laurenti, Evangelia melodica (1700) names it so."
+221,2. Sonntag n. Ostern (Mis. Dom.),Easter 2 (Misericordias Domini),Gospel,,349,607,635,Der Herr ist mein getreuer Hirt,The Lord is my faithful shepherd,,German,certain,Der Herr ist mein getreuer Hirt,,,,
+222,2. Sonntag n. Ostern (Mis. Dom.),Easter 2 (Misericordias Domini),Gospel,,310,607,635,"Meinen Jesum laß ich nicht, denn er ist allein mein Leben","I will not let my Jesus go, for he alone is my life",,German,certain,,,,"Meinen Jesum laß ich nicht, denn er ist allein mein leben",Named as Reval hymnal (1706) names it so.
+223,3. Sonntag nach Ostern (Jubilate),Easter 3 (Jubilate),Epistle,,402,608,636,Ist Gott die Liebe wesentlich,If God is love in his very being,,German,,,,,,
+224,3. Sonntag nach Ostern (Jubilate),Easter 3 (Jubilate),Epistle,,353,608,636,All Obrigkeit Gott setzet,All authority God sets up,,German,certain,,,,All Obrigkeit GOtt setzet,Named as Ulm hymnal (1739) spells it.
+225,3. Sonntag nach Ostern (Jubilate),Easter 3 (Jubilate),Epistle,,391,608,636,"Wohl dem, der sich mit Ernst bemühet",Blessed is he who strives diligently,,German,certain,,,,"Wohl dem, der sich mit Fleiß bemühet",Named as Lauban hymnal (1795) names it so.
+226,3. Sonntag nach Ostern (Jubilate),Easter 3 (Jubilate),Gospel,,484,608,636,"Herr Jesu Christ, wahr'r Mensch und Gott","Lord Jesus Christ, true man and God",,German,certain,"Herr Jesu Christ, wahr Mensch und Gott",,,,
+227,3. Sonntag nach Ostern (Jubilate),Easter 3 (Jubilate),Gospel,,205,608,636,Zion klagt mit Angst und Schmerzen,Zion laments with anguish and [pain],,German,certain,,TLH 268,Zion Mourns in Fear and Anguish,,
+228,3. Sonntag nach Ostern (Jubilate),Easter 3 (Jubilate),Gospel,,530,608,636,O Freude über Freude,O joy upon joy,,German,certain,,,,O Freude über Freude,Named as Striegau hymnal (1749) names it so.
+229,4. Sonntag nach Ostern (Cantate),Easter 4 (Cantate),Epistle,,187,608,636,"O großer Gott, o Ursprung","O great God, O source",,German,,,,,,
+230,4. Sonntag nach Ostern (Cantate),Easter 4 (Cantate),Epistle,,406,608,636,"Ach Jesu, gib mir sanften Muth","Ah Jesus, give me a gentle spirit",,German,certain,,,,Ach Jesu! gieb mir sanften muth,Named as Mitau hymnal (1771) names it so.
+231,4. Sonntag nach Ostern (Cantate),Easter 4 (Cantate),Epistle,,196,608,636,"Wir Menschen sind zu dem, o Gott","We men are [unfit] for that, O God",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,
+232,4. Sonntag nach Ostern (Cantate),Easter 4 (Cantate),Gospel,,121,608,636,"Komm, Tröster, komm hernieder","Come, Comforter, come down",,German,certain,,,,"Komm, Tröster, komm hernieder",Named as the Elberfeld hymnal (1898) spells it.
+233,4. Sonntag nach Ostern (Cantate),Easter 4 (Cantate),Gospel,,174,608,636,"O komm, du Geist der Wahrheit","O come, thou Spirit of truth",,German,,,,,,
+234,4. Sonntag nach Ostern (Cantate),Easter 4 (Cantate),Gospel,,278,608,636,"Nun freut euch, lieben Christen g'mein","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+235,5. Sonntag nach Ostern (Rogate),Easter 5 (Rogate),Epistle,,196,608,636,"Wir Menschen sind zu dem, o Gott","We men are [unfit] for that, O God",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,
+236,5. Sonntag nach Ostern (Rogate),Easter 5 (Rogate),Epistle,,200,608,636,"Wohl dem Menschen, der nicht wandelt",Blessed is the man who does not walk,,German,certain,,ELH 457,Blessed Is the Man,,
+237,5. Sonntag nach Ostern (Rogate),Easter 5 (Rogate),Epistle,,216,608,636,"Herr, deine Recht und dein Gebot","Lord, thy laws and [...]",,German,certain,,,,"HErr, deine recht und",Named as Brieg hymnal (1763) names it so.
+238,5. Sonntag nach Ostern (Rogate),Easter 5 (Rogate),Gospel,,233,608,636,"Mein Abba, kommt vor deinen Thron","My ""Abba"" comes before thy throne",,German,certain,,,,Mein Abba kömmt vor deinen,Named as the Gotha hymnal (1767) spells it.
+239,5. Sonntag nach Ostern (Rogate),Easter 5 (Rogate),Gospel,,230,608,636,"Dir, dir, Jehovah, will ich singen","To you, to you, Jehovah, will I sing",,German,certain,,TLH 21,"Jehovah, Let Me Now Adore Thee",,
+240,5. Sonntag nach Ostern (Rogate),Easter 5 (Rogate),Gospel,,231,608,636,"Getreuer Heiland, hilf mir","Faithful Saviour, help me pray",,German,certain,,,,"Getreuer Heyland, hilf mir bethen",Named as Lauban hymnal (1795) names it so.
+241,Himmelfahrt,Ascension,Epistle,,111,608,636,Ach wunderbarer Siegesheld,"Ah, wonderful victorious hero",,German,probable,,TLHy 366,O Wondrous Conqueror and Great,,
+242,Himmelfahrt,Ascension,Epistle,,120,608,636,"Freut euch, ihr Christen alle, Gott schenkt","Rejoice, all ye Christians, God gives",,German,certain,,KELG 128,"Rejoice, All Christians, Proudly",,
+243,Himmelfahrt,Ascension,Epistle,,317,608,636,Halt im Gedächtniß Jesum Christ,Hold in remembrance Jesus Christ,,German,certain,,WELS12 212,Hold in Remembrance Christ the Lord,,
+244,Himmelfahrt,Ascension,Gospel,,112,608,636,"Wir danken dir, Herr Jesu Christ, daß du gen Himmel","We thank thee, Lord Jesus Christ",,German,certain,"Wir danken dir, Herr Jesu Christ",,,,
+245,Himmelfahrt,Ascension,Gospel,,107,608,636,Auf diesen Tag bedenken wir,Upon this day we call to mind,,German,certain,Auf diesen Tag so denken wir,,,,
+246,Himmelfahrt,Ascension,Gospel,,239,608,636,"Christus, der wahre Gottes Sohn","Christ, the true Son of God",,German,certain,,,,"Christus, der wahre GOttes Sohn",Named as Coburg hymnal (1763) names it so.
+247,6. Sonntag nach Ostern (Exaudi),Sunday after Ascension (Exaudi),Epistle,,416,608,636,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+248,6. Sonntag nach Ostern (Exaudi),Sunday after Ascension (Exaudi),Epistle,,401,608,636,Wenn einer alle Kunst,If one [had] all skill,,German,certain,,KELG 289,Though One Possess All Skill,,
+249,6. Sonntag nach Ostern (Exaudi),Sunday after Ascension (Exaudi),Epistle,,346,608,636,In Gottes Namen fang ich an,In God's name I begin,,German,certain,,,,In GOttes Nahmen fang ich an,Named as Striegau hymnal (1749) names it so.
+250,6. Sonntag nach Ostern (Exaudi),Sunday after Ascension (Exaudi),Gospel,,119,608,636,"Komm, Gott Schöpfer, heil'ger Geist","Come, God Creator, Holy Spirit",,German,certain,"Komm, Gott Schöpfer, Heiliger Geist",,,,
+251,6. Sonntag nach Ostern (Exaudi),Sunday after Ascension (Exaudi),Gospel,,115,608,636,"Komm, o komm, du Geist des Lebens","Come, O come, thou Spirit of life",,German,certain,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit",,
+252,6. Sonntag nach Ostern (Exaudi),Sunday after Ascension (Exaudi),Gospel,,113,608,636,"O heil'ger Geist, du höchstes Gut","O Holy Spirit, you highest good",,German,certain,,ELH 26,"O Holy Ghost, Thou Gift Divine",,
+253,Pfingstfest,Pentecost,Epistle,,114,608,636,"Komm, heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+254,Pfingstfest,Pentecost,Epistle,,122,608,636,Zeuch ein zu deinen Thoren,Enter in at your gates,,German,certain,,TLH 228,"Oh, Enter, Lord, Thy Temple",,
+255,Pfingstfest,Pentecost,Epistle,,352,608,636,Wer Gottes Wort andächtig hört,Whoever devoutly hears God's Word,,German,,,,,,
+256,Pfingstfest,Pentecost,Gospel,,116,608,636,"O heiliger Geist, o heiliger Gott","O Holy Spirit, O holy God",,German,certain,,CSB 145,"O Spirit of Life, O Spirit of God",,
+257,Pfingstfest,Pentecost,Gospel,,118,608,636,"O heil'ger Geist, kehr bei uns ein","O Holy Spirit, come in to us",,German,certain,,LSB 913,"O Holy Spirit, Enter In",,
+258,Pfingstfest,Pentecost,Gospel,,117,608,636,Nun bitten wir den heiligen Geist,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+259,Pfingstmontag,Pentecost Monday,Epistle,,57,608,636,Es wollt uns Gott genädig sein,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+260,Pfingstmontag,Pentecost Monday,Epistle,,221,608,636,"Ach Gott, bewahre meinen Sinn","Ah God, guard my mind",,German,certain,,WELS12 238,"O God, Preserve My Mind and Sense",,
+261,Pfingstmontag,Pentecost Monday,Epistle,,242,608,636,Hochgelobter Gottes-Geist,Highly praised Spirit of God,,German,,,,,,
+262,Pfingstmontag,Pentecost Monday,Gospel,,283,608,636,Ueber große Wundergüte,Exceeding great wondrous goodness,,German,certain,,,,Uebergrosse wundergüte,Named as Gotha hymnal (1767) names it so.
+263,Pfingstmontag,Pentecost Monday,Gospel,,190,608,636,Sollt ich meinem Gott nicht singen,Should I not sing to my God,,German,certain,,LSB 977,I Will Sing My Maker's Praises,,
+264,Pfingstmontag,Pentecost Monday,Gospel,,227,608,636,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+265,Trinitatis,Trinity Sunday,Epistle,,185,608,636,O welch ein tiefes Meer,O what a deep sea,,German,certain,,,,O welch ein tiefes Meer,"Named as Fiedler, Kancyonał (1880) names it so."
+266,Trinitatis,Trinity Sunday,Epistle,,125,608,636,"Dreieinigkeit, der Gottheit wahrer Spiegel","Trinity, true mirror of the Godhead",,German,certain,,,,"Dreyeinigkeit, der Gottheit",Named as Hildburghausen hymnal (1761) spells it.
+267,Trinitatis,Trinity Sunday,Epistle,,371,608,636,Sei Lob und Ehr dem höchsten Gut,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+268,Trinitatis,Trinity Sunday,Gospel,,124,608,636,"O heiligste Dreifaltigkeit, voll Majestät",O most holy Trinity,,German,certain,,KELG 149,"O Thou, Most Holy Trinity",,
+269,Trinitatis,Trinity Sunday,Gospel,,248,608,636,In Gottes Reich geht Niemand ein,Into God's kingdom no one enters,,German,certain,,WELS12 370,None Comes Within God's Kingdom High,,
+270,Trinitatis,Trinity Sunday,Gospel,,283,608,636,Ueber große Wundergüte,Exceeding great wondrous goodness,,German,certain,,,,Uebergrosse wundergüte,Named as Gotha hymnal (1767) names it so.
+271,1. Sonntag nach Trinitatis,Trinity 1,Epistle,,397,608,636,"O Jesu, Jesu, Gottes Sohn","O Jesus, Jesus, Son of God",,German,certain,,KELG 257,"O Jesus, Jesus, God's Own Son",,
+272,1. Sonntag nach Trinitatis,Trinity 1,Epistle,,402,608,636,Ist Gott die Liebe wesentlich,If God is love in his very being,,German,,,,,,
+273,1. Sonntag nach Trinitatis,Trinity 1,Epistle,,403,608,636,Lasset uns den Herren lieben,Let us love the Lord,,German,certain,,WELS12 487,Let Us Love the Lord of Heaven,,
+274,1. Sonntag nach Trinitatis,Trinity 1,Gospel,,527,608,636,"Zwei Ort, o Mensch, hast du vor dir","Two places, O man, you have",,German,certain,,,,"Zwey Ort, o Mensch hast du",Named as Weißenfels hymnal (1750) spells it.
+275,1. Sonntag nach Trinitatis,Trinity 1,Gospel,,400,608,636,"Herzlich lieb hab ich dich, o Herr","Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
+276,1. Sonntag nach Trinitatis,Trinity 1,Gospel,,193,608,636,"Herr Zebaoth, dein heiligs Wort","Lord of Hosts, thy holy word",,German,certain,,KELG 173,"O Lord of Hosts, Thy Holy Word",,
+277,"2. Sonntag nach Trin., zu Luc. 14",Trinity 2,Epistle,,403,608,636,Lasset uns den Herren lieben,Let us love the Lord,,German,certain,,WELS12 487,Let Us Love the Lord of Heaven,,
+278,"2. Sonntag nach Trin., zu Luc. 14",Trinity 2,Epistle,,404,608,636,O ewige Barmherzigkeit,O eternal mercy,,German,certain,,,,O ewige barmherzigkeit,Named as Brieg hymnal (1763) names it so.
+279,"2. Sonntag nach Trin., zu Luc. 14",Trinity 2,Epistle,,426,608,636,"Mein Gott, ach lehre mich erkennen","My God, ah, teach me to know",,German,certain,,,,"Mein GOtt, ach lehre mich erkennen",Named as Hildburghausen hymnal (1761) names it so.
+280,"2. Sonntag nach Trin., zu Luc. 14",Trinity 2,Gospel,,195,608,636,Gott macht ein großes Abendmahl,God makes a great supper,,German,certain,,,,Gott macht ein grosses abendmal,Named as Mitau hymnal (1771) names it so.
+281,"2. Sonntag nach Trin., zu Luc. 14",Trinity 2,Gospel,,302,608,636,"Eins ist noth, ach Herr, dies Eine","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+282,"2. Sonntag nach Trin., zu Luc. 14",Trinity 2,Gospel,,197,608,636,Theures Wort aus Gottes Munde,Dear word from the mouth of God,,German,certain,,ELHal 189,Precious Word from God in Heaven,,
+283,"2. Sonntag nach Trin., zu Matth 5.",Trinity 2,Gospel,,425,608,636,"Kommt, laßt euch den Herren lehren","Come, let yourselves [be taught by] the",,German,certain,,KELG 277,Come and Hear Our Blessed Savior,,
+284,"2. Sonntag nach Trin., zu Matth 5.",Trinity 2,Gospel,,384,608,636,"Erwecke, Jesu, stets mein Herze","Awaken, Jesus, my heart always",,German,,,,,,
+285,"2. Sonntag nach Trin., zu Matth 5.",Trinity 2,Gospel,,390,608,636,"Kommt her zu mir, spricht Gottes Sohn","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+286,3. Sonntag nach Trinitatis,Trinity 3,Epistle,,436,608,636,"Wie ist es möglich, höchstes Licht","How is it possible, highest light",,German,certain,,TL 198,"How Can I Seek, O Highest Light",,
+287,3. Sonntag nach Trinitatis,Trinity 3,Epistle,,446,608,636,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+288,3. Sonntag nach Trinitatis,Trinity 3,Epistle,,457,608,636,Schwing dich auf zu deinem Gott,Soar up to your God,,German,certain,,KELG 370,Look Up to Thy God Again,,
+289,3. Sonntag nach Trinitatis,Trinity 3,Gospel,,270,608,636,"Ihr armen Sünder, kommt zu Hauf","Ye poor sinners, come together",,German,certain,,KELG 224,"Oh, Come, Ye Sinners, Straying Long",,
+290,3. Sonntag nach Trinitatis,Trinity 3,Gospel,,268,608,636,"Jesus nimmt die Sünder an, saget doch dies Trostwort allen",Jesus receives sinners; tell this word of comfort to all,,German,certain,,LSB 609,Jesus Sinners Doth Receive,,
+291,3. Sonntag nach Trinitatis,Trinity 3,Gospel,,269,608,636,"Jesus nimmt die Sünder an, wenn sie sich zu ihm bekehren",Jesus receives sinners when they turn to him,,German,,,,,,
+292,4. Sonntag nach Trinitatis,Trinity 4,Epistle,,315,608,636,Meines Lebens beste Freude,The best joy of my life,,German,certain,,WELS12 478,My Surpassing Joy Is Heaven,,
+293,4. Sonntag nach Trinitatis,Trinity 4,Epistle,,476,608,636,"Ich weiß, es wird mein Ende kommen",I know that my end will come,,German,certain,,ELHal 431,I Know Full Well Death Must Befall Me,,
+294,4. Sonntag nach Trinitatis,Trinity 4,Epistle,,526,608,636,"Jesu, wirst du bald erscheinen","Jesus, wilt thou soon appear",,German,certain,,WELS12 686,"Jesus, Wilt Thou Soon Be Coming?",,
+295,4. Sonntag nach Trinitatis,Trinity 4,Gospel,,404,608,636,O ewige Barmherzigkeit,O eternal mercy,,German,certain,,,,O ewige barmherzigkeit,Named as Brieg hymnal (1763) names it so.
+296,4. Sonntag nach Trinitatis,Trinity 4,Gospel,,405,608,636,"Mein Gott und Vater, gib du mir","My God and Father, grant thou me",,German,certain,,,,"Mein Gott und Vater, gib du mir",Named as Brieg hymnal (1763) names it so.
+297,4. Sonntag nach Trinitatis,Trinity 4,Gospel,,437,608,636,"Gott, der du pflegst zu hassen","God, who art wont to hate",,German,,,,,,
+298,5. Sonntag nach Trinitatis,Trinity 5,Epistle,,429,608,636,"O Gott, du frommer Gott","O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+299,5. Sonntag nach Trinitatis,Trinity 5,Epistle,,409,608,636,Gott ist ein Gott der Liebe,God is a God of love,,German,certain,,,,GOtt ist ein GOtt der Liebe,Named as Frankfurt am Main hymnal (1748) names it so.
+300,5. Sonntag nach Trinitatis,Trinity 5,Epistle,,390,608,636,"Kommt her zu mir, spricht Gottes Sohn","Come here to me, says God's Son",,German,certain,"Kommt her zu mir, spricht Gottes Sohn",,,,
+301,5. Sonntag nach Trinitatis,Trinity 5,Gospel,,197,608,636,Theures Wort aus Gottes Munde,Dear word from the mouth of God,,German,certain,,ELHal 189,Precious Word from God in Heaven,,
+302,5. Sonntag nach Trinitatis,Trinity 5,Gospel,,346,608,636,In Gottes Namen fang ich an,In God's name I begin,,German,certain,,,,In GOttes Nahmen fang ich an,Named as Striegau hymnal (1749) names it so.
+303,5. Sonntag nach Trinitatis,Trinity 5,Gospel,,345,608,636,Alles ist an Gottes Segen,All depends on God's blessing,,German,certain,,LSB 732,All Depends on Our Possessing,,
+304,Am Johannifest,St John the Baptist (24 June),Epistle,,134,608,636,"Tröstet, tröstet meine Lieben","Comfort, comfort my beloved",,German,certain,"Tröstet, tröstet meine Lieben",,,,
+305,Am Johannifest,St John the Baptist (24 June),Epistle,,133,608,636,"O Lämmlein Gottes, Jesu Christ","O little Lamb of God, Jesus Christ",,German,certain,,,,O Lämlein Gottes Jesu Christ,Named as Meiningen hymnal (1683) names it so.
+306,Am Johannifest,St John the Baptist (24 June),Epistle,,21,608,636,Du Gesegneter des Herrn,Thou blessed one of the Lord,,German,certain,,,,Du Gesegneter des Herrn,Named as the Elberfeld hymnal (1898) spells it.
+307,Am Johannifest,St John the Baptist (24 June),Gospel,,132,608,636,Gelobet sei Israels Gott,Praised be the God of Israel,,German,certain,,CW93 275,Blest Be the God of Israel,,
+308,Am Johannifest,St John the Baptist (24 June),Gospel,,279,608,636,Ich habe nun den Grund gefunden,I have now [found] the ground,,German,certain,,TLH 385,Now I Have Found the Firm Foundation,,
+309,Am Johannifest,St John the Baptist (24 June),Gospel,,28,608,636,Es war die ganze Welt,The whole world was [...],,German,certain,,LSB 346,When All the World Was Cursed,,
+310,Mariä Heimsuchung,Visitation of Mary (2 July),Epistle,,303,608,636,"Wie schön leuchtet der Morgenstern, voll Gnad und Wahrheit",How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+311,Mariä Heimsuchung,Visitation of Mary (2 July),Epistle,,313,608,636,Seelen-Bräutigam,Bridegroom of souls,,German,certain,,ELHal 283,"Bridegroom, Thou Art Mine",,
+312,Mariä Heimsuchung,Visitation of Mary (2 July),Epistle,,227,608,636,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+313,Mariä Heimsuchung,Visitation of Mary (2 July),Gospel,,135,608,636,Maria ging hinauf geschwind,Mary went up in haste,,German,certain,,,,Maria gieng hinauf geschwind,Named as Coburg hymnal (1763) names it so.
+314,Mariä Heimsuchung,Visitation of Mary (2 July),Gospel,,136,608,636,Mein Gott sei hoch gepreiset,My God be highly praised,,German,certain,,,,Mein Gott sey hoch gepr.,Named as Leipzig hymnal (1767) spells it.
+315,Mariä Heimsuchung,Visitation of Mary (2 July),Gospel,,467,608,636,"O Vaterherz, o Licht und Leben","O Father's heart, O light and life",,German,certain,,WELS12 294,"Thou Father's Heart, Thou Light of Heaven",,
+316,6. Sonntag nach Trinitatis,Trinity 6,Epistle,,247,608,636,"Du Volk, das du getaufet bist",Ye people who are baptised,,German,certain,,LSB 596,All Christians Who Have Been Baptized,,
+317,6. Sonntag nach Trinitatis,Trinity 6,Epistle,,245,608,636,"Selig, wer mit Recht kann sprechen",Blessed is he who can truly say,,German,,,,,,
+318,6. Sonntag nach Trinitatis,Trinity 6,Epistle,,243,608,636,O welch ein unvergleichlich Gut,O what an incomparable good,,German,certain,,LPC 39,O What a Prize Beyond Compare,,
+319,6. Sonntag nach Trinitatis,Trinity 6,Gospel,,217,608,636,"Herr, dein Gesetz, das du der Welt","Lord, thy law, which thou",,German,certain,,,,"HErr, dein Gesetz, das du",Named as Lauban hymnal (1795) names it so.
+320,6. Sonntag nach Trinitatis,Trinity 6,Gospel,,406,608,636,"Ach Jesu, gib mir sanften Muth","Ah Jesus, give me a gentle spirit",,German,certain,,,,Ach Jesu! gieb mir sanften muth,Named as Mitau hymnal (1771) names it so.
+321,6. Sonntag nach Trinitatis,Trinity 6,Gospel,,407,608,636,Wie ist die Welt so feindschaftsvoll,How full of enmity is the world,,German,certain,,,,Wie ist die Welt so Feindtschafft voll,"Named as Laurenti, Evangelia melodica (1700) names it so."
+322,7. Sonntag nach Trinitatis,Trinity 7,Epistle,,187,608,636,"O großer Gott, o Ursprung","O great God, O source",,German,,,,,,
+323,7. Sonntag nach Trinitatis,Trinity 7,Epistle,,394,608,636,Ich armer Sünder bin auch heilig,"I, poor sinner, am also holy",,German,,,,,,
+324,7. Sonntag nach Trinitatis,Trinity 7,Epistle,,227,608,636,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+325,7. Sonntag nach Trinitatis,Trinity 7,Gospel,,189,608,636,Nun lasset Gottes Güte,Now let God's goodness,,German,certain,,,,Nun lasset GOttes Güte,Named as Coburg hymnal (1763) names it so.
+326,7. Sonntag nach Trinitatis,Trinity 7,Gospel,,373,608,636,Ich singe dir mit Herz und Mund,I sing with heart and mouth,,German,certain,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",,
+327,7. Sonntag nach Trinitatis,Trinity 7,Gospel,,449,608,636,Sollt ich meinem Gott nicht trauen,Should I not trust my God,,German,certain,,KELG 391,All My Trust in God Is Grounded,,
+328,8. Sonntag nach Trinitatis,Trinity 8,Epistle,,385,608,636,"Erneure mich, o ewig Licht","Renew me, eternal light",,German,certain,,LSB 704,"Renew Me, O Eternal Light",,
+329,8. Sonntag nach Trinitatis,Trinity 8,Epistle,,230,608,636,"Dir, dir, Jehovah, will ich singen","To you, to you, Jehovah, will I sing",,German,certain,,TLH 21,"Jehovah, Let Me Now Adore Thee",,
+330,8. Sonntag nach Trinitatis,Trinity 8,Epistle,,115,608,636,"Komm, o komm, du Geist des Lebens","Come, O come, thou Spirit of life",,German,certain,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit",,
+331,8. Sonntag nach Trinitatis,Trinity 8,Gospel,,352,608,636,Wer Gottes Wort andächtig hört,Whoever devoutly hears God's Word,,German,,,,,,
+332,8. Sonntag nach Trinitatis,Trinity 8,Gospel,,391,608,636,"Wohl dem, der sich mit Ernst bemühet",Blessed is he who strives diligently,,German,certain,,,,"Wohl dem, der sich mit Fleiß bemühet",Named as Lauban hymnal (1795) names it so.
+333,8. Sonntag nach Trinitatis,Trinity 8,Gospel,,179,608,636,"Erhalt uns deine Lehre, Herr",Preserve for us your teaching,,German,certain,,LSB 658,"Preserve Your Word, O Savior",,
+334,9. Sonntag nach Trinitatis,Trinity 9,Epistle,,413,608,636,"Heil'ger Gott, der du begehrest","Holy God, who desirest",,German,,,,,,
+335,9. Sonntag nach Trinitatis,Trinity 9,Epistle,,418,608,636,"Schaffet, schaffet, Menschenkinder","Work, work, ye children of men",,German,certain,,WELS12 368,Work Ye Out Your Own Salvation (Gotter),,
+336,9. Sonntag nach Trinitatis,Trinity 9,Epistle,,460,608,636,Himmelan geht unsre Bahn,Heavenward goes our way,,German,certain,,CBUELC 454,Heavenward Still Our Pathway Tends,,
+337,9. Sonntag nach Trinitatis,Trinity 9,Gospel,,520,608,636,"Thu Rechnung, Rechnung will","Give account, account",,German,certain,,,,"Thu Rechnung, Rechnung",Named as Frankfurt am Main hymnal (1748) names it so.
+338,9. Sonntag nach Trinitatis,Trinity 9,Gospel,,420,608,636,"Großer Schöpfer, Herr der Zeit","Great Creator, Lord of time",,German,,,,,,
+339,9. Sonntag nach Trinitatis,Trinity 9,Gospel,,468,608,636,"Denket doch, ihr Menschenkinder","Remember, people, remember",,German,certain,,,,"Denket doch, ihr Menschenkinder","Named as Fiedler, Kancyonał (1880) names it so."
+340,10. Sonntag nach Trinitatis,Trinity 10,Epistle,,402,608,636,Ist Gott die Liebe wesentlich,If God is love in his very being,,German,,,,,,
+341,10. Sonntag nach Trinitatis,Trinity 10,Epistle,,122,608,636,Zeuch ein zu deinen Thoren,Enter in at your gates,,German,certain,,TLH 228,"Oh, Enter, Lord, Thy Temple",,
+342,10. Sonntag nach Trinitatis,Trinity 10,Epistle,,119,608,636,"Komm, Gott Schöpfer, heil'ger Geist","Come, God Creator, Holy Spirit",,German,certain,"Komm, Gott Schöpfer, Heiliger Geist",,,,
+343,10. Sonntag nach Trinitatis,Trinity 10,Gospel,,158,608,636,"Nimm von uns, Herr, du treuer Gott","Take from us, Lord, thou faithful God",,German,certain,"Nimm von uns, Herr, du treuer Gott",,,,
+344,10. Sonntag nach Trinitatis,Trinity 10,Gospel,,236,608,636,"Gott Vater, Sohn und Geist","God the Father, Son and",,German,certain,,KELG 188,"O Father, Son, and Holy Ghost",,
+345,10. Sonntag nach Trinitatis,Trinity 10,Gospel,,421,608,636,"Ihr Christen, schickt euch in die Zeit","Ye Christians, prepare for the time",,German,certain,,,,Ihr christen schickt euch in die zeit,Named as the Mitau hymnal (1771) spells it.
+346,11. Sonntag nach Trinitatis,Trinity 11,Epistle,,199,608,636,Süßes Evangelium,Sweet Gospel,,German,certain,,WELS12 270,Süßes Evangelium,,
+347,11. Sonntag nach Trinitatis,Trinity 11,Epistle,,384,608,636,"Erwecke, Jesu, stets mein Herze","Awaken, Jesus, my heart always",,German,,,,,,
+348,11. Sonntag nach Trinitatis,Trinity 11,Epistle,,317,608,636,Halt im Gedächtniß Jesum Christ,Hold in remembrance Jesus Christ,,German,certain,,WELS12 212,Hold in Remembrance Christ the Lord,,
+349,11. Sonntag nach Trinitatis,Trinity 11,Gospel,,265,608,636,"Vater, laß mich Gnade finden","Father, let me [find] grace",,German,certain,,WELS12 365,"Father, Let Me Find Thy Favor",,
+350,11. Sonntag nach Trinitatis,Trinity 11,Gospel,,217,608,636,"Herr, dein Gesetz, das du der Welt","Lord, thy law, which thou",,German,certain,,,,"HErr, dein Gesetz, das du",Named as Lauban hymnal (1795) names it so.
+351,11. Sonntag nach Trinitatis,Trinity 11,Gospel,,437,608,636,"Gott, der du pflegst zu hassen","God, who art wont to hate",,German,,,,,,
+352,"12. Sonntag nach Trin., zu 2. Cor. 3",Trinity 12,Epistle,,187,608,636,"O großer Gott, o Ursprung","O great God, O source",,German,,,,,,
+353,"12. Sonntag nach Trin., zu 2. Cor. 3",Trinity 12,Epistle,,198,608,636,Gesetz und Evangelium,Law and Gospel,,German,certain,,KELG 456,Gesetz Und Evangelium,,
+354,"12. Sonntag nach Trin., zu 2. Cor. 3",Trinity 12,Epistle,,196,608,636,"Wir Menschen sind zu dem, o Gott","We men are [unfit] for that, O God",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,
+355,"12. Sonntag nach Trin., zu 2. Cor. 3",Trinity 12,Gospel,,371,608,636,Sei Lob und Ehr dem höchsten Gut,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+356,"12. Sonntag nach Trin., zu 2. Cor. 3",Trinity 12,Gospel,,455,608,636,Gott weiß es alles wohl zu machen,God knows how to do all things well,,German,,,,,,
+357,"12. Sonntag nach Trin., zu 2. Cor. 3",Trinity 12,Gospel,,484,608,636,"Herr Jesu Christ, wahr'r Mensch und Gott","Lord Jesus Christ, true man and God",,German,certain,"Herr Jesu Christ, wahr Mensch und Gott",,,,
+358,"12. Sonntag nach Trin., zu 1. Pet. 1",Trinity 12,Epistle,,514,608,636,Ich geh zu deinem Grabe,I go to thy grave,,German,certain,,WELS12 682,"Now to Thy Tomb, Dear Savior",,
+359,"12. Sonntag nach Trin., zu 1. Pet. 1",Trinity 12,Epistle,,457,608,636,Schwing dich auf zu deinem Gott,Soar up to your God,,German,certain,,KELG 370,Look Up to Thy God Again,,
+360,"12. Sonntag nach Trin., zu 1. Pet. 1",Trinity 12,Epistle,,530,608,636,O Freude über Freude,O joy upon joy,,German,certain,,,,O Freude über Freude,Named as Striegau hymnal (1749) names it so.
+361,"13. Sonntag nach Trin., zu Gal. 3",Trinity 13,Epistle,,217,608,636,"Herr, dein Gesetz, das du der Welt","Lord, thy law, which thou",,German,certain,,,,"HErr, dein Gesetz, das du",Named as Lauban hymnal (1795) names it so.
+362,"13. Sonntag nach Trin., zu Gal. 3",Trinity 13,Epistle,,225,608,636,"O Mensch, der Himmel ist zu fern","O man, heaven is too far",,German,certain,,WELS12 374,"Too High, O Man, Is Heaven's Gate",,
+363,"13. Sonntag nach Trin., zu Gal. 3",Trinity 13,Epistle,,198,608,636,Gesetz und Evangelium,Law and Gospel,,German,certain,,KELG 456,Gesetz Und Evangelium,,
+364,"13. Sonntag nach Trin., zu Gal. 3",Trinity 13,Gospel,,302,608,636,"Eins ist noth, ach Herr, dies Eine","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+365,"13. Sonntag nach Trin., zu Gal. 3",Trinity 13,Gospel,,278,608,636,"Nun freut euch, lieben Christen g'mein","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+366,"13. Sonntag nach Trin., zu Gal. 3",Trinity 13,Gospel,,404,608,636,O ewige Barmherzigkeit,O eternal mercy,,German,certain,,,,O ewige barmherzigkeit,Named as Brieg hymnal (1763) names it so.
+367,"13. Sonntag nach Trin., zu Eph. 1",Trinity 13,Epistle,,378,608,636,"Nun laßt uns Gott, dem Herren",Now let us [thank] God the Lord,,German,certain,,CL21 23,To God the Lord Be Praises,,
+368,"13. Sonntag nach Trin., zu Eph. 1",Trinity 13,Epistle,,397,608,636,"O Jesu, Jesu, Gottes Sohn","O Jesus, Jesus, Son of God",,German,certain,,KELG 257,"O Jesus, Jesus, God's Own Son",,
+369,"13. Sonntag nach Trin., zu Eph. 1",Trinity 13,Epistle,,190,608,636,Sollt ich meinem Gott nicht singen,Should I not sing to my God,,German,certain,,LSB 977,I Will Sing My Maker's Praises,,
+370,14. Sonntag nach Trinitatis,Trinity 14,Epistle,,227,608,636,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+371,14. Sonntag nach Trinitatis,Trinity 14,Epistle,,383,608,636,"Schaff in mir, Gott, ein reines Herz, Mein Herz","Create in me, God, a clean heart; my heart",,German,,,,,,
+372,14. Sonntag nach Trinitatis,Trinity 14,Epistle,,413,608,636,"Heil'ger Gott, der du begehrest","Holy God, who desirest",,German,,,,,,
+373,14. Sonntag nach Trinitatis,Trinity 14,Gospel,,255,608,636,"Ach Gott, es hat mich ganz verderbt","Ah God, it has wholly corrupted me",,German,certain,,WELS12 88,"Alas, My God, the Leprosy",,
+374,14. Sonntag nach Trinitatis,Trinity 14,Gospel,,378,608,636,"Nun laßt uns Gott, dem Herren",Now let us [thank] God the Lord,,German,certain,,CL21 23,To God the Lord Be Praises,,
+375,14. Sonntag nach Trinitatis,Trinity 14,Gospel,,371,608,636,Sei Lob und Ehr dem höchsten Gut,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+376,15. Sonntag nach Trinitatis,Trinity 15,Epistle,,402,608,636,Ist Gott die Liebe wesentlich,If God is love in his very being,,German,,,,,,
+377,15. Sonntag nach Trinitatis,Trinity 15,Epistle,,425,608,636,"Kommt, laßt euch den Herren lehren","Come, let yourselves [be taught by] the",,German,certain,,KELG 277,Come and Hear Our Blessed Savior,,
+378,15. Sonntag nach Trinitatis,Trinity 15,Epistle,,401,608,636,Wenn einer alle Kunst,If one [had] all skill,,German,certain,,KELG 289,Though One Possess All Skill,,
+379,15. Sonntag nach Trinitatis,Trinity 15,Gospel,,430,608,636,Was frag ich nach der Welt,What do I care for the world,,German,certain,Was frag ich nach der Welt,,,,
+380,15. Sonntag nach Trinitatis,Trinity 15,Gospel,,189,608,636,Nun lasset Gottes Güte,Now let God's goodness,,German,certain,,,,Nun lasset GOttes Güte,Named as Coburg hymnal (1763) names it so.
+381,15. Sonntag nach Trinitatis,Trinity 15,Gospel,,449,608,636,Sollt ich meinem Gott nicht trauen,Should I not trust my God,,German,certain,,KELG 391,All My Trust in God Is Grounded,,
+382,16. Sonntag nach Trinitatis,Trinity 16,Epistle,,224,608,636,"O Gottes Sohn, Herr Jesu Christ","O Son of God, Lord",,German,certain,,KELG 244,"Lord Jesus Christ, God's Only Son",,
+383,16. Sonntag nach Trinitatis,Trinity 16,Epistle,,302,608,636,"Eins ist noth, ach Herr, dies Eine","One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+384,16. Sonntag nach Trinitatis,Trinity 16,Epistle,,423,608,636,"Prange, Welt, mit deinem Wissen","Boast, world, of thy knowledge",,German,certain,,KELG 90,"Boast, O World, of All Thy Learning",,
+385,16. Sonntag nach Trinitatis,Trinity 16,Gospel,,486,608,636,Mitten wir im Leben sind,In the midst of life we are,,German,certain,Mitten wir im Leben sind,,,,
+386,16. Sonntag nach Trinitatis,Trinity 16,Gospel,,442,608,636,"Was Gott thut, das ist wohlgethan","What God does, that is [well done]",,German,certain,,LSB 760,What God Ordains Is Always Good,,
+387,16. Sonntag nach Trinitatis,Trinity 16,Gospel,,513,608,636,"Jesus, meine Zuversicht","Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+388,17. Sonntag nach Trinitatis,Trinity 17,Epistle,,409,608,636,Gott ist ein Gott der Liebe,God is a God of love,,German,certain,,,,GOtt ist ein GOtt der Liebe,Named as Frankfurt am Main hymnal (1748) names it so.
+389,17. Sonntag nach Trinitatis,Trinity 17,Epistle,,406,608,636,"Ach Jesu, gib mir sanften Muth","Ah Jesus, give me a gentle spirit",,German,certain,,,,Ach Jesu! gieb mir sanften muth,Named as Mitau hymnal (1771) names it so.
+390,17. Sonntag nach Trinitatis,Trinity 17,Epistle,,408,608,636,"Von dir, o treuer Gott","From thee, O faithful God",,German,,,,,,
+391,17. Sonntag nach Trinitatis,Trinity 17,Gospel,,462,608,636,"Wie wohl ist mir, o Freund der Seelen","How well it is with me, O Friend",,German,certain,,TLH 362,"My Soul's Best Friend, What Joy and Blessing",,
+392,17. Sonntag nach Trinitatis,Trinity 17,Gospel,,280,608,636,Ich weiß von keinem andern Grunde,I know of no other foundation,,German,certain,,WELS12 377,I Know No Other True Foundation,,
+393,17. Sonntag nach Trinitatis,Trinity 17,Gospel,,437,608,636,"Gott, der du pflegst zu hassen","God, who art wont to hate",,German,,,,,,
+394,18. Sonntag nach Trinitatis,Trinity 18,Epistle,,197,608,636,Theures Wort aus Gottes Munde,Dear word from the mouth of God,,German,certain,,ELHal 189,Precious Word from God in Heaven,,
+395,18. Sonntag nach Trinitatis,Trinity 18,Epistle,,131,608,636,"Halleluja, Lob, Preis und Ehr","Hallelujah, praise, glory and honor",,German,certain,,LSB 822,Alleluia! Let Praises Ring,,
+396,18. Sonntag nach Trinitatis,Trinity 18,Epistle,,378,608,636,"Nun laßt uns Gott, dem Herren",Now let us [thank] God the Lord,,German,certain,,CL21 23,To God the Lord Be Praises,,
+397,18. Sonntag nach Trinitatis,Trinity 18,Gospel,,217,608,636,"Herr, dein Gesetz, das du der Welt","Lord, thy law, which thou",,German,certain,,,,"HErr, dein Gesetz, das du",Named as Lauban hymnal (1795) names it so.
+398,18. Sonntag nach Trinitatis,Trinity 18,Gospel,,225,608,636,"O Mensch, der Himmel ist zu fern","O man, heaven is too far",,German,certain,,WELS12 374,"Too High, O Man, Is Heaven's Gate",,
+399,18. Sonntag nach Trinitatis,Trinity 18,Gospel,,303,608,636,"Wie schön leuchtet der Morgenstern, voll Gnad und Wahrheit",How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+400,19. Sonntag nach Trinitatis,Trinity 19,Epistle,,429,608,636,"O Gott, du frommer Gott","O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+401,19. Sonntag nach Trinitatis,Trinity 19,Epistle,,411,608,636,"Gott, der du wahrhaftig bist","God, thou who art truthful",,German,certain,,KELG 267,O Thou True and Faithful Lord,,
+402,19. Sonntag nach Trinitatis,Trinity 19,Epistle,,409,608,636,Gott ist ein Gott der Liebe,God is a God of love,,German,certain,,,,GOtt ist ein GOtt der Liebe,Named as Frankfurt am Main hymnal (1748) names it so.
+403,19. Sonntag nach Trinitatis,Trinity 19,Gospel,,274,608,636,"Wir danken dir, o treuer Gott","We thank thee, O faithful God",,German,certain,,TLH 321,"O Faithful God, Thanks Be to Thee",,
+404,19. Sonntag nach Trinitatis,Trinity 19,Gospel,,224,608,636,"O Gottes Sohn, Herr Jesu Christ","O Son of God, Lord",,German,certain,,KELG 244,"Lord Jesus Christ, God's Only Son",,
+405,19. Sonntag nach Trinitatis,Trinity 19,Gospel,,275,608,636,Wie fröhlich ist doch mein Gebein,How joyful are my bones,,German,,,,,,
+406,20. Sonntag nach Trinitatis,Trinity 20,Epistle,,424,608,636,"Herr, aller Weisheit Quell und Grund","Lord, of all wisdom [the source]",,German,certain,,,,"Herr, aller Weisheit Quell und Grund",Named as Altenburg hymnal (1760) names it so.
+407,20. Sonntag nach Trinitatis,Trinity 20,Epistle,,421,608,636,"Ihr Christen, schickt euch in die Zeit","Ye Christians, prepare for the time",,German,certain,,,,Ihr christen schickt euch in die zeit,Named as the Mitau hymnal (1771) spells it.
+408,20. Sonntag nach Trinitatis,Trinity 20,Epistle,,422,608,636,"Mein Gott, weil ich in meinem Leben","My God, since I in my life",,German,certain,,WELS12 495,"My God, Since I in Life Should Hold Thee",,
+409,20. Sonntag nach Trinitatis,Trinity 20,Gospel,,131,608,636,"Halleluja, Lob, Preis und Ehr","Hallelujah, praise, glory and honor",,German,certain,,LSB 822,Alleluia! Let Praises Ring,,
+410,20. Sonntag nach Trinitatis,Trinity 20,Gospel,,303,608,636,"Wie schön leuchtet der Morgenstern, voll Gnad und Wahrheit",How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+411,20. Sonntag nach Trinitatis,Trinity 20,Gospel,,89,608,636,"Herr Jesu Christ, dein theures Blut","Lord Jesus Christ, thy precious blood",,German,certain,,ELHal 77a,Lord Jesus Christ! Thy Precious Blood,,
+412,21. Sonntag nach Trinitatis,Trinity 21,Epistle,,417,608,636,"Rüstet euch, ihr Christenleute","Arm yourselves, ye Christian people",,German,certain,,LSB 668,Rise! to Arms! with Prayer Employ You,,
+413,21. Sonntag nach Trinitatis,Trinity 21,Epistle,,150,608,636,Ein feste Burg ist unser Gott,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+414,21. Sonntag nach Trinitatis,Trinity 21,Epistle,,235,608,636,"Vater unser im Himmelreich, der du",Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+415,21. Sonntag nach Trinitatis,Trinity 21,Gospel,,224,608,636,"O Gottes Sohn, Herr Jesu Christ","O Son of God, Lord",,German,certain,,KELG 244,"Lord Jesus Christ, God's Only Son",,
+416,21. Sonntag nach Trinitatis,Trinity 21,Gospel,,197,608,636,Theures Wort aus Gottes Munde,Dear word from the mouth of God,,German,certain,,ELHal 189,Precious Word from God in Heaven,,
+417,21. Sonntag nach Trinitatis,Trinity 21,Gospel,,228,608,636,Versuchet euch doch selbst,Examine yourselves,,German,certain,,,,Versuchet euch doch selbst,Named as Greiz hymnal (1766) names it so.
+418,22. Sonntag nach Trinitatis,Trinity 22,Epistle,,199,608,636,Süßes Evangelium,Sweet Gospel,,German,certain,,WELS12 270,Süßes Evangelium,,
+419,22. Sonntag nach Trinitatis,Trinity 22,Epistle,,408,608,636,"Von dir, o treuer Gott","From thee, O faithful God",,German,,,,,,
+420,22. Sonntag nach Trinitatis,Trinity 22,Epistle,,174,608,636,"O komm, du Geist der Wahrheit","O come, thou Spirit of truth",,German,,,,,,
+421,22. Sonntag nach Trinitatis,Trinity 22,Gospel,,218,608,636,Wenn ich die heil'gen zehn Gebot,When I the holy ten commandments,,German,certain,,,,Wenn ich die heilgen zehn Gebot,Named as Altenburg hymnal (1760) names it so.
+422,22. Sonntag nach Trinitatis,Trinity 22,Gospel,,256,608,636,"Ach Gott und Herr, wie groß und schwer",Ah God and Lord,,German,certain,Ach Gott und Herr,,,,
+423,22. Sonntag nach Trinitatis,Trinity 22,Gospel,,407,608,636,Wie ist die Welt so feindschaftsvoll,How full of enmity is the world,,German,certain,,,,Wie ist die Welt so Feindtschafft voll,"Named as Laurenti, Evangelia melodica (1700) names it so."
+424,23. Sonntag nach Trinitatis,Trinity 23,Epistle,,430,608,636,Was frag ich nach der Welt,What do I care for the world,,German,certain,Was frag ich nach der Welt,,,,
+425,23. Sonntag nach Trinitatis,Trinity 23,Epistle,,460,608,636,Himmelan geht unsre Bahn,Heavenward goes our way,,German,certain,,CBUELC 454,Heavenward Still Our Pathway Tends,,
+426,23. Sonntag nach Trinitatis,Trinity 23,Epistle,,513,608,636,"Jesus, meine Zuversicht","Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+427,23. Sonntag nach Trinitatis,Trinity 23,Gospel,,155,608,636,"Wo Gott, der Herr, nicht bei uns hält",If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,
+428,23. Sonntag nach Trinitatis,Trinity 23,Gospel,,353,608,636,All Obrigkeit Gott setzet,All authority God sets up,,German,certain,,,,All Obrigkeit GOtt setzet,Named as Ulm hymnal (1739) spells it.
+429,23. Sonntag nach Trinitatis,Trinity 23,Gospel,,371,608,636,Sei Lob und Ehr dem höchsten Gut,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,
+430,24. Sonntag nach Trinitatis,Trinity 24,Epistle,,227,608,636,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+431,24. Sonntag nach Trinitatis,Trinity 24,Epistle,,174,608,636,"O komm, du Geist der Wahrheit","O come, thou Spirit of truth",,German,,,,,,
+432,24. Sonntag nach Trinitatis,Trinity 24,Epistle,,278,608,636,"Nun freut euch, lieben Christen g'mein","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+433,24. Sonntag nach Trinitatis,Trinity 24,Gospel,,486,608,636,Mitten wir im Leben sind,In the midst of life we are,,German,certain,Mitten wir im Leben sind,,,,
+434,24. Sonntag nach Trinitatis,Trinity 24,Gospel,,225,608,636,"O Mensch, der Himmel ist zu fern","O man, heaven is too far",,German,certain,,WELS12 374,"Too High, O Man, Is Heaven's Gate",,
+435,24. Sonntag nach Trinitatis,Trinity 24,Gospel,,530,608,636,O Freude über Freude,O joy upon joy,,German,certain,,,,O Freude über Freude,Named as Striegau hymnal (1749) names it so.
+436,25. Sonntag nach Trinitatis,Trinity 25,Epistle,,512,608,636,"Ich weiß, daß mein Erlöser lebt",I know that my Redeemer lives,,German,certain,"Ich weiß, dass mein Erlöser lebt",,,,
+437,25. Sonntag nach Trinitatis,Trinity 25,Epistle,,513,608,636,"Jesus, meine Zuversicht","Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+438,25. Sonntag nach Trinitatis,Trinity 25,Epistle,,518,608,636,Es ist gewißlich an der Zeit,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+439,25. Sonntag nach Trinitatis,Trinity 25,Gospel,,526,608,636,"Jesu, wirst du bald erscheinen","Jesus, wilt thou soon appear",,German,certain,,WELS12 686,"Jesus, Wilt Thou Soon Be Coming?",,
+440,25. Sonntag nach Trinitatis,Trinity 25,Gospel,,153,608,636,"Ach Gott vom Himmel, sieh darein","O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,
+441,25. Sonntag nach Trinitatis,Trinity 25,Gospel,,179,608,636,"Erhalt uns deine Lehre, Herr",Preserve for us your teaching,,German,certain,,LSB 658,"Preserve Your Word, O Savior",,
+442,"26. Sonntag n. Trin., zu 2. Pet. 3",Trinity 26,Epistle,,526,608,636,"Jesu, wirst du bald erscheinen","Jesus, wilt thou soon appear",,German,certain,,WELS12 686,"Jesus, Wilt Thou Soon Be Coming?",,
+443,"26. Sonntag n. Trin., zu 2. Pet. 3",Trinity 26,Epistle,,525,608,636,Endlich muß dies Rund der Erden,At last must this round of earth,,German,,,,,,
+444,"26. Sonntag n. Trin., zu 2. Pet. 3",Trinity 26,Epistle,,518,608,636,Es ist gewißlich an der Zeit,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+445,"26. Sonntag n. Trin., zu 2. Pet. 3",Trinity 26,Gospel,,522,608,636,Wenn dort des Allerhöchsten,When there the Son of the Most High,,German,certain,,,,Wenn dort des Allerhöchsten Sohn,"Named as Laurenti, Evangelia melodica (1700) names it so."
+446,"26. Sonntag n. Trin., zu 2. Pet. 3",Trinity 26,Gospel,,519,608,636,Ich denk an dein Gerichte,I think of thy judgement,,German,certain,,,,Ich denk an dein gerichte,Named as the Gotha hymnal (1767) spells it.
+447,"26. Sonntag n. Trin., zu 2. Pet. 3",Trinity 26,Gospel,,523,608,636,"Jenen Tag, den Tag der Wehen","That day, the day of woes","Dies irae, dies illa",German,certain,,,,,
+448,"26. Sonntag n. Trin., zu 2. Thes. 1",Trinity 26,Epistle,,531,608,636,"Herr, ich zähle Tag und Stunden","Lord, I count the days and hours",,German,certain,,,,Herr! ich zähle Tag und Stunden,Named as Hermannstadt hymnal (1770) names it so.
+449,"26. Sonntag n. Trin., zu 2. Thes. 1",Trinity 26,Epistle,,465,608,636,Es ist noch eine Ruh vorhanden,There remains still a rest,,German,certain,,TLH 615,A Rest Remaineth for the Weary,,
+450,"26. Sonntag n. Trin., zu 2. Thes. 1",Trinity 26,Epistle,,529,608,636,"O Ewigkeit, du Freudenwort","O eternity, thou word of joy",,German,certain,,,,"O Ewigkeit, du Freudenwort",Named as Hermannstadt hymnal (1770) names it so.
+451,27. Sonntag nach Trinitatis,Trinity 27,Epistle,,415,608,636,"Ach wachet auf, ihr faulen Christen","Ah, wake up, you idle Christians",,German,certain,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,
+452,27. Sonntag nach Trinitatis,Trinity 27,Epistle,,416,608,636,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+453,27. Sonntag nach Trinitatis,Trinity 27,Epistle,,532,608,636,"Amen, Gott Vater und Sohn","Amen, God the Father and the Son",,German,certain,,,,"Amen, GOtt Vater und Sohne",Named as Altenburg hymnal (1760) names it so.
+454,27. Sonntag nach Trinitatis,Trinity 27,Gospel,,524,608,636,Zu Mitternacht ward ein Geschrei,At midnight there was a cry,,German,certain,,,,Zu mitternacht ward ein geschrey,Named as the Gotha hymnal (1767) spells it.
+455,27. Sonntag nach Trinitatis,Trinity 27,Gospel,,517,608,636,"Ermuntert euch, ihr Frommen","Rouse yourselves, you godly",,German,certain,,LSB 515,"Rejoice, Rejoice, Believers",,
+456,27. Sonntag nach Trinitatis,Trinity 27,Gospel,,516,608,636,"Wachet auf, ruft uns die Stimme","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,

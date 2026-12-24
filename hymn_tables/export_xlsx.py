@@ -79,6 +79,8 @@ def load():
             continue                        # of the Gradual's whole order, hymns.db's, only these parts
         if wit == merge_hymnals.BORNEMISZA and merge_hymnals._entry(src)['kind'] not in merge_hymnals.BORNEMISZA_KINDS:
             continue                        # of the postil's songs, only the day's
+        if wit in merge_hymnals.WORKBOOK_PARTS and merge_hymnals._entry(src)['part'] not in merge_hymnals.WORKBOOK_PARTS[wit]:
+            continue                        # of the places in the service, only the chief hymn's
         if wit in merge_anglican.WORKBOOK_USES and not merge_anglican.in_workbooks(src):
             continue                        # of the places in the service, only the morning's before the sermon
         ident = canon.get((norm(orig), src))

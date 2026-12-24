@@ -1,0 +1,581 @@
+seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,1. Adventssonntag,Advent 1,Gospel,opening hymn,44,58,62,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,
+2,1. Adventssonntag,Advent 1,Gospel,opening hymn,55,58,62,Nun kommt das neue Kirchenjahr,Now comes the new [church year],,German,certain,,ELH 93,The New Church Year Again Is Come,,Also recommended for this Sunday.
+3,1. Adventssonntag,Advent 1,Gospel,chief and closing hymn,48,58,62,Wie soll ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,
+4,1. Adventssonntag,Advent 1,Epistle,opening hymn,44,58,62,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,
+5,1. Adventssonntag,Advent 1,Epistle,chief hymn,48,58,62,Wie soll ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,
+6,1. Adventssonntag,Advent 1,Epistle,after the sermon,44,58,62,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,Stanza 4.
+7,1. Adventssonntag,Advent 1,Epistle,closing stanzas,44,58,62,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,Stanza 5.
+8,2. Adventssonntag,Advent 2,Gospel,opening hymn,46,58,62,"Herr Jesu Christe, Gottes Sohn","Lord Jesus Christ, Son of God",,German,certain,,WELS12 115,"Lord Jesus Christ, God's Very Son",,
+9,2. Adventssonntag,Advent 2,Gospel,opening hymn,45,58,62,Gott sei Dank durch alle Welt,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+10,2. Adventssonntag,Advent 2,Gospel,chief hymn,559,58,62,"Ermuntert euch, ihr Frommen","Rouse yourselves, you godly",,German,certain,,LSB 515,"Rejoice, Rejoice, Believers",,
+11,2. Adventssonntag,Advent 2,Gospel,chief hymn,551,58,62,"Wachet auf, ruft uns die Stimme","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,
+12,2. Adventssonntag,Advent 2,Gospel,closing stanzas,49,58,62,"Nun jauchzet all, ihr Frommen","Now rejoice, all ye pious",,German,certain,,KELG 448,"Rejoice, All Ye God-Fearing",,"Stanzas 4, 5."
+13,2. Adventssonntag,Advent 2,Epistle,opening hymn,44,58,62,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,
+14,2. Adventssonntag,Advent 2,Epistle,chief hymn,51,58,62,Hosianna Davids Sohne,"Hosanna, David's Son",,German,certain,,ELHal 17,Glad Hosanna! David's Son,,
+15,2. Adventssonntag,Advent 2,Epistle,chief hymn,45,58,62,Gott sei Dank durch alle Welt,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+16,2. Adventssonntag,Advent 2,Epistle,closing stanzas,52,58,62,"Auf, auf, ihr Reichsgenossen","Arise, arise, ye fellow citizens [of the kingdom]",,German,certain,,TLH 69,"Arise, Sons of the Kingdom",,"Stanzas 1, 10."
+17,3. Adventssonntag,Advent 3,Gospel,opening hymn,45,58,62,Gott sei Dank durch alle Welt,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+18,3. Adventssonntag,Advent 3,Gospel,chief hymn,47,58,62,"Kommst du, kommst du, Licht der Heiden","Comest thou, comest thou, Light of the Gentiles",,German,certain,,KELG 447,"Thou Dost Come, Great Light of Nations",,
+19,3. Adventssonntag,Advent 3,Gospel,closing stanzas,52,58,62,"Auf, auf, ihr Reichsgenossen","Arise, arise, ye fellow citizens [of the kingdom]",,German,certain,,TLH 69,"Arise, Sons of the Kingdom",,"Stanzas 2, 7."
+20,3. Adventssonntag,Advent 3,Gospel,chief and closing hymn,52,58,62,"Auf, auf, ihr Reichsgenossen","Arise, arise, ye fellow citizens [of the kingdom]",,German,certain,,TLH 69,"Arise, Sons of the Kingdom",,
+21,3. Adventssonntag,Advent 3,Epistle,opening hymn,46,58,62,"Herr Jesu Christe, Gottes Sohn","Lord Jesus Christ, Son of God",,German,certain,,WELS12 115,"Lord Jesus Christ, God's Very Son",,
+22,3. Adventssonntag,Advent 3,Epistle,opening hymn,45,58,62,Gott sei Dank durch alle Welt,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+23,3. Adventssonntag,Advent 3,Epistle,chief hymn,219,58,62,"Herr Jesu, der du selbst","Lord Jesus, who thyself",,German,certain,,TLH 485,"Lord Jesus, Who Art Come",,
+24,3. Adventssonntag,Advent 3,Epistle,chief hymn,54,58,62,"Sieh, dein König kommt zu dir","Behold, thy King comes to thee",,German,,,,,,
+25,3. Adventssonntag,Advent 3,Epistle,closing stanzas,45,58,62,Gott sei Dank durch alle Welt,Thanks be to God through all [the world],,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,
+26,3. Adventssonntag,Advent 3,Epistle,closing stanzas,53,58,62,"Hosianna, Davids Sohn","Hosanna, David's Son",,German,certain,,ELHal 17,Glad Hosanna! David's Son,,
+27,4. Adventssonntag,Advent 4,Gospel,opening hymn,44,58,62,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,
+28,4. Adventssonntag,Advent 4,Gospel,chief hymn,50,59,63,"Mit Ernst, o Menschenkinder","With earnestness, O children of men",,German,certain,,LSB 354,"Arise, O Christian People",,
+29,4. Adventssonntag,Advent 4,Gospel,closing stanzas,44,59,63,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,"Stanzas 4, 5."
+30,4. Adventssonntag,Advent 4,Gospel,chief and closing hymn,53,59,63,"Hosianna, Davids Sohn","Hosanna, David's Son",,German,certain,,ELHal 17,Glad Hosanna! David's Son,,
+31,4. Adventssonntag,Advent 4,Gospel,chief hymn,54,59,63,"Sieh, dein König kommt zu dir","Behold, thy King comes to thee",,German,,,,,,
+32,4. Adventssonntag,Advent 4,Epistle,opening hymn,44,59,63,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,
+33,4. Adventssonntag,Advent 4,Epistle,chief hymn,49,59,63,"Nun jauchzet all, ihr Frommen","Now rejoice, all ye pious",,German,certain,,KELG 448,"Rejoice, All Ye God-Fearing",,
+34,4. Adventssonntag,Advent 4,Epistle,closing stanzas,44,59,63,Macht hoch die Thür,Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,
+35,4. Adventssonntag,Advent 4,Epistle,chief and closing hymn,53,59,63,"Hosianna, Davids Sohn","Hosanna, David's Son",,German,certain,,ELHal 17,Glad Hosanna! David's Son,,
+36,Weihnachtsfest. 1. Tag,Christmas,Gospel and Epistle,"opening, chief or closing hymn",57,59,63,"Gelobet seist du, Jesu Christ","Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+37,Weihnachtsfest. 1. Tag,Christmas,Gospel and Epistle,"opening, chief or closing hymn",58,59,63,"Vom Himmel hoch, da komm ich her",From heaven high I come here,,German,certain,Vom Himmel hoch da komm ich her,,,,
+38,Weihnachtsfest. 1. Tag,Christmas,Gospel and Epistle,"opening, chief or closing hymn",71,59,63,"Dies ist der Tag, den Gott gemacht",This is the day given by God,,German,certain,,WELS12 131,"Dies Ist Der Tag, Den Gott Gemacht",,
+39,Weihnachtsfest. 1. Tag,Christmas,Gospel and Epistle,"opening, chief or closing hymn",61,59,63,"Lobt Gott, ihr Christen, alle gleich","Praise God, ye Christians, all together",,German,certain,"Lobt Gott, ihr Christen, allzugleich",,,,
+40,Weihnachtsfest. 1. Tag,Christmas,Gospel and Epistle,"opening, chief or closing hymn",70,59,63,"Immanuel, der Herr ist hier","Emmanuel, the Lord, is here",,German,certain,,WELS12 125,Immanuel! the Lord Is Here,,
+41,Weihnachtsfest. 1. Tag,Christmas,Epistle,chief hymn,70,59,63,"Immanuel, der Herr ist hier","Emmanuel, the Lord, is here",,German,certain,,WELS12 125,Immanuel! the Lord Is Here,,Recommended especially as the chief hymn on Isa. 9:2-7.
+42,Weihnachtsfest. 2. Festtag,"Christmas (Second Day, 26 Dec)",Gospel,opening hymn,59,59,63,Vom Himmel kam der Engel Schar,From heaven came the host of angels,,German,certain,Vom Himmel kam der Engel Schar,,,,
+43,Weihnachtsfest. 2. Festtag,"Christmas (Second Day, 26 Dec)",Gospel,chief hymn,68,59,63,"Dies ist die Nacht, da mir erschienen",This is the night in which [the grace of God] shone forth,,German,certain,,TLH 88,This Night a Wondrous Revelation,,
+44,Weihnachtsfest. 2. Festtag,"Christmas (Second Day, 26 Dec)",Gospel,closing stanzas,69,59,63,"Jauchzet, ihr Himmel","Shout for joy, ye heavens",,German,certain,,TLHy 187,Triumph Ye Heavens,,
+45,Weihnachtsfest. 2. Festtag,"Christmas (Second Day, 26 Dec)",Gospel,chief and closing hymn,62,59,63,Fröhlich soll mein Herze springen,Joyfully shall my heart leap,,German,certain,Fröhlich soll mein Herze springen,,,,
+46,Weihnachtsfest. 2. Festtag,"Christmas (Second Day, 26 Dec)",Gospel,chief and closing hymn,65,59,63,"Ermuntre dich, mein schwacher Geist","Rouse yourself, my weak [spirit]",,German,certain,,WELS12 116,"Ermuntre Dich, Mein Schwacher Geist",,
+47,Weihnachtsfest. 2. Festtag,"Christmas (Second Day, 26 Dec)",Epistle,opening hymn,59,59,63,Vom Himmel kam der Engel Schar,From heaven came the host of angels,,German,certain,Vom Himmel kam der Engel Schar,,,,
+48,Weihnachtsfest. 2. Festtag,"Christmas (Second Day, 26 Dec)",Epistle,chief hymn,69,59,63,"Jauchzet, ihr Himmel","Shout for joy, ye heavens",,German,certain,,TLHy 187,Triumph Ye Heavens,,Its stanzas 7 and 8 to close.
+49,Für den Stephanstag,St Stephen (26 Dec),Gospel and Epistle,chief hymn,295,59,63,Jesus ist mein Leben,Jesus is my life,,German,,,,,,
+50,Für den Stephanstag,St Stephen (26 Dec),Gospel and Epistle,chief hymn,320,59,63,Fahre fort,"Go on, go on",,German,certain,,TLH 479,"Zion, Rise, Zion, Rise",,
+51,Für den Stephanstag,St Stephen (26 Dec),Gospel and Epistle,chief hymn,564,59,63,Wer sind die vor Gottes Throne,Who are those before God's throne,,German,certain,,TLHy 493,Who Are These Like Stars Appearing,,
+52,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,opening hymn,70,59,63,"Immanuel, der Herr ist hier","Emmanuel, the Lord, is here",,German,certain,,WELS12 125,Immanuel! the Lord Is Here,,
+53,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,chief and closing hymn,63,59,63,"Wir singen dir, Immanuel","We sing to thee, Immanuel",,German,certain,,TLH 108,"We Sing, Immanuel, Thy Praise",,
+54,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,opening hymn,57,59,63,"Gelobet seist du, Jesu Christ","Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+55,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,chief hymn,280,59,63,"Such, wer da will, ein ander Ziel","Seek, whoever will, another goal",,German,certain,"Such, wer da will, ein ander Ziel",,,,
+56,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,chief hymn,270,59,63,Du wesentliches Wort,Thou Word of the very essence,,German,certain,,,,Du wesentliches Wort,Named as Hildburghausen hymnal (1761) names it so.
+57,Sonntag nach Weihnachten,Sunday after Christmas,Gospel,closing stanzas,63,59,63,"Wir singen dir, Immanuel","We sing to thee, Immanuel",,German,certain,,TLH 108,"We Sing, Immanuel, Thy Praise",,"Stanzas 9, 10, 17, 18."
+58,Sonntag nach Weihnachten,Sunday after Christmas,Epistle,opening hymn,57,59,63,"Gelobet seist du, Jesu Christ","Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+59,Sonntag nach Weihnachten,Sunday after Christmas,Epistle,chief and closing hymn,265,59,63,"Nun freut euch, lieben Christen g'mein","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+60,Sylvesterabend,New Year's Eve (31 Dec),Gospel and Epistle,chief hymn,77,59,63,Durch Trauern und durch Plagen,Through mourning and through troubles,,German,,,,,,Its stanza 7 after the sermon.
+61,Sylvesterabend,New Year's Eve (31 Dec),Gospel and Epistle,closing hymn,3,59,63,Nun danket alle Gott,Now let all thank God,,German,certain,,LSB 895,Now Thank We All Our God,,After the Lord's Prayer.
+62,Sylvesterabend,New Year's Eve (31 Dec),Gospel and Epistle,chief hymn,82,59,63,"Herr, der du deinen Namen","Lord, you who [have revealed] your name",,German,certain,,,,"HErr, der du deinen Namen",Its stanza 5 after the sermon. Named as Nürnberg hymnal (1778) names it so.
+63,Sylvesterabend,New Year's Eve (31 Dec),Gospel and Epistle,closing hymn,21,60,64,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,
+64,Neujahr,New Year (Circumcision),Gospel,opening hymn,72,60,64,Das liebe neue Jahr,The dear new year,,German,,,,,,
+65,Neujahr,New Year (Circumcision),Gospel,chief hymn,78,60,64,Jesus soll die Losung sein,Jesus shall be the watchword,,German,certain,,ELHal 43,Jesus! Shall Our Watchword Be,,
+66,Neujahr,New Year (Circumcision),Gospel,closing stanzas,76,60,64,"Hilf, Herr Jesu, laß gelingen","Help, Lord Jesus, let [it prosper]",,German,certain,,TLH 120,"Help Us, O Lord! Behold, We Enter",,"Stanzas 8, 9."
+67,Neujahr,New Year (Circumcision),Epistle,opening hymn,72,60,64,Das liebe neue Jahr,The dear new year,,German,,,,,,
+68,Neujahr,New Year (Circumcision),Epistle,opening hymn,74,60,64,Das alte Jahr ist nun dahin,The old year now is gone,,German,certain,,KELG 452,Das Alte Jahr Ist Nun Dahin,,
+69,Neujahr,New Year (Circumcision),Epistle,chief and closing hymn,76,60,64,"Hilf, Herr Jesu, laß gelingen","Help, Lord Jesus, let [it prosper]",,German,certain,,TLH 120,"Help Us, O Lord! Behold, We Enter",,
+70,Neujahr,New Year (Circumcision),Gospel and Epistle,closing stanzas,66,60,64,"Freuet euch, ihr Christen alle","Rejoice, all ye Christians",,German,certain,,LSB 897,"O Rejoice, Ye Christians, Loudly",,"Stanzas 3, 4."
+71,Sonntag nach Neujahr,Sunday after New Year,Gospel and Epistle,opening hymn,87,60,64,Wie herrlich strahlt der Morgenstern,How gloriously shines the morning star,,German,,,,,,
+72,Sonntag nach Neujahr,Sunday after New Year,Gospel and Epistle,opening hymn,279,60,64,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+73,Sonntag nach Neujahr,Sunday after New Year,Gospel and Epistle,chief hymn,295,60,64,Jesus ist mein Leben,Jesus is my life,,German,,,,,,
+74,Sonntag nach Neujahr,Sunday after New Year,Gospel and Epistle,chief hymn,318,60,64,"Zion, gieb dich nur zufrieden","Zion, only be content",,German,certain,,WELS12 240,"Zion, Only Be Contented",,
+75,Sonntag nach Neujahr,Sunday after New Year,Gospel and Epistle,chief hymn,389,60,64,Lasset uns mit Jesu ziehen,Let us go with Jesus,,German,certain,Lasset uns mit Jesu ziehen,,,,
+76,Sonntag nach Neujahr,Sunday after New Year,Gospel and Epistle,closing stanzas,87,60,64,Wie herrlich strahlt der Morgenstern,How gloriously shines the morning star,,German,,,,,,"Stanzas 6, 7."
+77,Epiphaniasfest,Epiphany,Gospel and Epistle,opening hymn,86,60,64,"Jesu, großer Wunderstern","Jesus, great star of wonder",,German,certain,,ELHal 52a,Jesus! Great and Wondrous Star,,
+78,Epiphaniasfest,Epiphany,Gospel,chief hymn,83,60,64,König aller Ehren,King of all glory,,German,certain,,,,König aller Ehren,Named as Schleusingen hymnal (1768) names it so.
+79,Epiphaniasfest,Epiphany,Gospel,closing stanzas,279,60,64,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,Stanza 1.
+80,Epiphaniasfest,Epiphany,Epistle,chief and closing hymn,84,60,64,"Werde Licht, du Stadt der Heiden","Arise, shine, thou city of the Gentiles",,German,certain,,TLHy 223,"Rise, O Salem, Rise and Shine",,
+81,1. Sonntag nach Epiph.,Epiphany 1,Gospel,opening hymn,87,60,64,Wie herrlich strahlt der Morgenstern,How gloriously shines the morning star,,German,,,,,,
+82,1. Sonntag nach Epiph.,Epiphany 1,Gospel,opening hymn,279,60,64,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+83,1. Sonntag nach Epiph.,Epiphany 1,Gospel,chief and closing hymn,271,60,64,Du bist in die Welt gekommen,Thou art come into the world,,German,,,,,,
+84,1. Sonntag nach Epiph.,Epiphany 1,Gospel,chief and closing hymn,285,60,64,"Jesu, meiner Seele Leben","Jesus, life of my soul",,German,certain,,,,"JEsu, meiner Seelen Leben",Named as Altenburg hymnal (1760) names it so.
+85,1. Sonntag nach Epiph.,Epiphany 1,Gospel,chief hymn,496,60,64,Sorge doch für meine Kinder,Do care for my children,,German,certain,,WELS12 552,"Loving Father, I Implore Thee",,
+86,1. Sonntag nach Epiph.,Epiphany 1,Gospel,closing stanzas,283,60,64,"Ich will dich lieben, meine Stärke","I will love thee, my [strength]",,German,certain,,LSB 694,"Thee Will I Love, My Strength, My Tower",,"Stanzas 6, 7."
+87,1. Sonntag nach Epiph.,Epiphany 1,Epistle,opening hymn,87,60,64,Wie herrlich strahlt der Morgenstern,How gloriously shines the morning star,,German,,,,,,
+88,1. Sonntag nach Epiph.,Epiphany 1,Epistle,opening hymn,279,60,64,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+89,1. Sonntag nach Epiph.,Epiphany 1,Epistle,chief hymn,25,60,64,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+90,1. Sonntag nach Epiph.,Epiphany 1,Epistle,chief hymn,242,60,64,Gott ist gegenwärtig,God is present,,German,certain,,LSB 907,God Himself Is Present,,
+91,1. Sonntag nach Epiph.,Epiphany 1,Epistle,chief hymn,358,60,64,Ich weiß von keinem andern Grunde,I know of no other foundation,,German,certain,,WELS12 377,I Know No Other True Foundation,,
+92,1. Sonntag nach Epiph.,Epiphany 1,Epistle,closing stanzas,283,60,64,"Ich will dich lieben, meine Stärke","I will love thee, my [strength]",,German,certain,,LSB 694,"Thee Will I Love, My Strength, My Tower",,"Stanzas 6, 7."
+93,2. Sonntag nach Epiph.,Epiphany 2,Gospel,opening hymn,286,61,65,Seelenbräutigam,Bridegroom of souls,,German,certain,,ELHal 283,"Bridegroom, Thou Art Mine",,
+94,2. Sonntag nach Epiph.,Epiphany 2,Gospel,chief hymn,491,61,65,Wie schön ist's doch,How beautiful it is,,German,certain,,ELHal 339,Oh Jesus Christ! How Bright and Fair,,
+95,2. Sonntag nach Epiph.,Epiphany 2,Gospel,chief hymn,495,61,65,Ich und mein Haus,I and my house,,German,certain,,WELS12 550,"Ich Und Mein Haus, Wir Sind Bereit",,
+96,2. Sonntag nach Epiph.,Epiphany 2,Gospel,closing stanzas,290,61,65,O wie selig sind die Seelen,O how blessed are the souls,,German,certain,,,,O wie selig sind die Seelen,"Stanzas 1, 6. Named as Hildburghausen hymnal (1761) names it so."
+97,2. Sonntag nach Epiph.,Epiphany 2,Epistle,opening hymn,283,61,65,"Ich will dich lieben, meine Stärke","I will love thee, my [strength]",,German,certain,,LSB 694,"Thee Will I Love, My Strength, My Tower",,
+98,2. Sonntag nach Epiph.,Epiphany 2,Epistle,chief and closing hymn,385,61,65,Kommt und laßt euch Jesum lehren,Come and let Jesus teach you,,German,certain,,,,"Kommt, und laßt euch JEsum lehren",Named as Altdorf hymnal (1752) names it so.
+99,3. Sonntag nach Epiph.,Epiphany 3,Gospel,opening hymn,294,61,65,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,
+100,3. Sonntag nach Epiph.,Epiphany 3,Gospel,chief and closing hymn,271,61,65,Du bist in die Welt gekommen,Thou art come into the world,,German,,,,,,
+101,3. Sonntag nach Epiph.,Epiphany 3,Gospel,chief and closing hymn,283,61,65,"Ich will dich lieben, meine Stärke","I will love thee, my [strength]",,German,certain,,LSB 694,"Thee Will I Love, My Strength, My Tower",,
+102,3. Sonntag nach Epiph.,Epiphany 3,Gospel,chief hymn,280,61,65,"Such, wer da will, ein ander Ziel","Seek, whoever will, another goal",,German,certain,"Such, wer da will, ein ander Ziel",,,,
+103,3. Sonntag nach Epiph.,Epiphany 3,Gospel,closing stanzas,294,61,65,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,
+104,3. Sonntag nach Epiph.,Epiphany 3,Gospel,chief and closing hymn,357,61,65,Ich habe nun den Grund gefunden,I have now [found] the ground,,German,certain,,TLH 385,Now I Have Found the Firm Foundation,,
+105,3. Sonntag nach Epiph.,Epiphany 3,Epistle,opening hymn,289,61,65,Wer ist wohl wie du,Who is like you,,German,certain,,,,"Wer ist wol, wie du",Named as Hildburghausen hymnal (1761) names it so.
+106,3. Sonntag nach Epiph.,Epiphany 3,Epistle,chief hymn,400,61,65,"Herr, mein Versöhner, der du für mich bittest","Lord, my Reconciler! thou who sufferedst for me",,German,certain,,,,"Herr, mein Versöhner! der du für mich lit-",Named as Mitau hymnal (1771) names it so.
+107,3. Sonntag nach Epiph.,Epiphany 3,Epistle,chief hymn,20,61,65,"O Gott, du frommer Gott","O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+108,3. Sonntag nach Epiph.,Epiphany 3,Epistle,closing stanzas,289,61,65,Wer ist wohl wie du,Who is like you,,German,certain,,,,"Wer ist wol, wie du","Stanzas 7, 8. Named as Hildburghausen hymnal (1761) names it so."
+109,4. Sonntag nach Epiph.,Epiphany 4,Gospel,opening hymn,289,61,65,Wer ist wohl wie du,Who is like you,,German,certain,,,,"Wer ist wol, wie du",Named as Hildburghausen hymnal (1761) names it so.
+110,4. Sonntag nach Epiph.,Epiphany 4,Gospel,chief hymn,318,61,65,"Zion, gieb dich nur zufrieden","Zion, only be content",,German,certain,,WELS12 240,"Zion, Only Be Contented",,
+111,4. Sonntag nach Epiph.,Epiphany 4,Gospel,chief hymn,424,61,65,Gott will's machen,God will make it so that the [things go well],,German,certain,,WELS12 515,God Desireth What Transpireth,,
+112,4. Sonntag nach Epiph.,Epiphany 4,Gospel,closing stanzas,289,61,65,Wer ist wohl wie du,Who is like you,,German,certain,,,,"Wer ist wol, wie du",Stanzas 11-13. Named as Hildburghausen hymnal (1761) names it so.
+113,4. Sonntag nach Epiph.,Epiphany 4,Epistle,opening hymn,442,61,65,Morgenglanz der Ewigkeit,Morning splendour of eternity,,German,certain,,CBUELC 41,"Come, Thou Bright and Morning Star",,
+114,4. Sonntag nach Epiph.,Epiphany 4,Epistle,chief hymn,390,61,65,Versuchet euch doch selbst,Examine yourselves,,German,certain,,,,Versuchet euch doch selbst,Named as Greiz hymnal (1766) names it so.
+115,4. Sonntag nach Epiph.,Epiphany 4,Epistle,chief hymn,398,61,65,Wer Gottes Wort nicht hält,Whoever does not keep God's Word,,German,,,,,,
+116,4. Sonntag nach Epiph.,Epiphany 4,Epistle,closing stanzas,274,61,65,"Heiland, deine Menschenliebe","Saviour, thy love for mankind",,German,,,,,,"Stanzas 1, 8."
+117,5. Sonntag nach Epiph.,Epiphany 5,Gospel,opening hymn,294,61,65,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,
+118,5. Sonntag nach Epiph.,Epiphany 5,Gospel,chief hymn,326,61,65,Die Feinde deines Kreuzes,The enemies of the cross threaten,,German,certain,,,,Die Feinde deines Kreuzes drohn,"Named as Fiedler, Kancyonał (1880) names it so."
+119,5. Sonntag nach Epiph.,Epiphany 5,Gospel,chief hymn,314,61,65,"Ach bleib bei uns, Herr Jesu Christ","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+120,5. Sonntag nach Epiph.,Epiphany 5,Gospel,closing stanzas,294,61,65,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,"Stanzas 13, 16."
+121,5. Sonntag nach Epiph.,Epiphany 5,Epistle,opening hymn,450,61,65,"O Jesu, süßes Licht","O Jesus, sweet light",,German,certain,,WELS12 607,"O Jesus, Sweetest Light",,
+122,5. Sonntag nach Epiph.,Epiphany 5,Epistle,chief and closing hymn,25,61,65,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+123,5. Sonntag nach Epiph.,Epiphany 5,Epistle,chief and closing hymn,290,61,65,O wie selig sind die Seelen,O how blessed are the souls,,German,certain,,,,O wie selig sind die Seelen,Named as Hildburghausen hymnal (1761) names it so.
+124,5. Sonntag nach Epiph.,Epiphany 5,Epistle,chief and closing hymn,390,61,65,Versuchet euch doch selbst,Examine yourselves,,German,certain,,,,Versuchet euch doch selbst,Named as Greiz hymnal (1766) names it so.
+125,5. Sonntag nach Epiph.,Epiphany 5,Epistle,opening hymn,279,61,65,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,"If no. 390 is the chief hymn, whose tune no. 450 has too."
+126,6. Sonntag nach Epiph.,Epiphany 6,Gospel,opening hymn,294,61,65,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,
+127,6. Sonntag nach Epiph.,Epiphany 6,Gospel,chief and closing hymn,279,61,65,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,"Or the other way round, with no. 294."
+128,6. Sonntag nach Epiph.,Epiphany 6,Gospel,chief hymn,273,61,65,"König, dem kein König gleichet","King, whom no king equals",,German,certain,,LPC 51,"King, to Whom No King Compareth",,
+129,6. Sonntag nach Epiph.,Epiphany 6,Gospel,chief hymn,143,61,65,Siegesfürst und Ehrenkönig,Prince of victory and King of honour,,German,certain,,CBUELC 208,Conquering Prince and King of Glory,,
+130,6. Sonntag nach Epiph.,Epiphany 6,Gospel,closing stanzas,279,61,65,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+131,6. Sonntag nach Epiph.,Epiphany 6,Epistle,opening hymn,294,61,65,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,
+132,6. Sonntag nach Epiph.,Epiphany 6,Epistle,chief hymn,495,61,65,Ich und mein Haus,I and my house,,German,certain,,WELS12 550,"Ich Und Mein Haus, Wir Sind Bereit",,
+133,6. Sonntag nach Epiph.,Epiphany 6,Epistle,chief hymn,306,61,65,"Wohl dem, der Jesum liebet",Blessed is he who loves Jesus,,German,certain,,LPC 37,How Blest Are They Who Cherish,,On the Epistle 2 Pet. 1:16-21.
+134,6. Sonntag nach Epiph.,Epiphany 6,Epistle,chief hymn,305,61,65,"Herr Zebaoth, dein göttlich Wort","Lord of Hosts, thy divine Word",,German,probable,,KELG 173,"O Lord of Hosts, Thy Holy Word",,On the Epistle 2 Pet. 1:16-21.
+135,Sonntag Septuagesimä,Septuagesima,Gospel and Epistle,opening hymn,354,62,66,"Herr Jesu Christ, dein teures Blut","Lord Jesus Christ, thy precious blood",,German,certain,,ELHal 77a,Lord Jesus Christ! Thy Precious Blood,,
+136,Sonntag Septuagesimä,Septuagesima,Gospel and Epistle,opening hymn,276,62,66,Christi Blut und Gerechtigkeit,Christ's blood and righteousness,,German,certain,,CBUELC 372,"Jesus, Thy Blood and Righteousness",,
+137,Sonntag Septuagesimä,Septuagesima,Gospel,chief and closing hymn,364,62,66,Aus Gnaden soll ich selig werden,By grace shall I,,German,certain,,LSB 566,By Grace I'm Saved,,
+138,Sonntag Septuagesimä,Septuagesima,Gospel,chief and closing hymn,276,62,66,Christi Blut und Gerechtigkeit,Christ's blood and righteousness,,German,certain,,CBUELC 372,"Jesus, Thy Blood and Righteousness",,
+139,Sonntag Septuagesimä,Septuagesima,Gospel,opening hymn,269,62,66,Gottes und Marien Sohn,You are the Son of God and of the Virgin,,German,certain,,WELS12 143,Welcome God's and Mary's Son,,If no. 276 is the chief hymn.
+140,Sonntag Septuagesimä,Septuagesima,Epistle,chief and closing hymn,377,62,66,"Jesu, hilf siegen","Jesus, help [us] conquer, you Prince",,German,certain,,SSB03 389,"Jesu, Hilf Siegen",,
+141,Sonntag Septuagesimä,Septuagesima,Epistle,chief and closing hymn,378,62,66,"Ringe recht, wenn Gottes Gnade",Strive rightly when,,German,certain,,TLHy 255,Strive Aright When God Doth Call Thee,,
+142,Sonntag Septuagesimä,Septuagesima,Epistle,chief hymn,376,62,66,"Rüstet euch, ihr Christenleute","Arm yourselves, ye Christian people",,German,certain,,LSB 668,Rise! to Arms! with Prayer Employ You,,
+143,Sonntag Septuagesimä,Septuagesima,Epistle,closing stanzas,564,62,66,Wer sind die vor Gottes Throne,Who are those before God's throne,,German,certain,,TLHy 493,Who Are These Like Stars Appearing,,Stanzas 9-11.
+144,Sonntag Sexagesimä,Sexagesima,Gospel and Epistle,opening hymn,18,62,66,"Herzlich lieb hab ich dich, o Herr","Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
+145,Sonntag Sexagesimä,Sexagesima,Gospel and Epistle,opening hymn,21,62,66,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,
+146,Sonntag Sexagesimä,Sexagesima,Gospel,chief hymn,304,62,66,"Wir Menschen sind zu dem, o Gott","We men are [unfit] for that, O God",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,"Its stanzas 1-6, and 7 and 8 after the sermon."
+147,Sonntag Sexagesimä,Sexagesima,Gospel,closing hymn,308,62,66,"Herr, dein Wort","Lord, thy Word",,German,certain,,WELS12 276,"Lord, Thy Word, That Sacred Treasure",,
+148,Sonntag Sexagesimä,Sexagesima,Gospel,closing stanzas,35,62,66,Thut mir auf die schöne Pforte,Open to me the fair gate,,German,certain,,LSB 901,Open Now Thy Gates of Beauty,,"Stanzas 4, 5."
+149,Sonntag Sexagesimä,Sexagesima,Epistle,chief and closing hymn,352,62,66,"Ist Gott für mich, so trete","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+150,Sonntag Sexagesimä,Sexagesima,Epistle,chief and closing hymn,353,62,66,Schwing dich auf zu deinem Gott,Soar up to your God,,German,certain,,KELG 370,Look Up to Thy God Again,,
+151,Sonntag Sexagesimä,Sexagesima,Epistle,chief and closing hymn,357,62,66,Ich habe nun den Grund gefunden,I have now [found] the ground,,German,certain,,TLH 385,Now I Have Found the Firm Foundation,,
+152,Sonntag Esto mihi,Quinquagesima (Estomihi),Gospel and Epistle,opening hymn,269,62,66,Gottes und Marien Sohn,You are the Son of God and of the Virgin,,German,certain,,WELS12 143,Welcome God's and Mary's Son,,
+153,Sonntag Esto mihi,Quinquagesima (Estomihi),Gospel and Epistle,chief hymn,274,62,66,"Heiland, deine Menschenliebe","Saviour, thy love for mankind",,German,,,,,,
+154,Sonntag Esto mihi,Quinquagesima (Estomihi),Gospel and Epistle,chief hymn,389,62,66,Lasset uns mit Jesu ziehen,Let us go with Jesus,,German,certain,Lasset uns mit Jesu ziehen,,,,
+155,Sonntag Esto mihi,Quinquagesima (Estomihi),Gospel and Epistle,closing stanzas,189,62,66,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,"Stanzas 1, 3."
+156,Sonntag Invocavit (in Bayern Buß- und Bettag),Day of Repentance (Bußtag),Gospel and Epistle,opening hymn,189,62,66,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+157,Sonntag Invocavit (in Bayern Buß- und Bettag),Day of Repentance (Bußtag),Gospel and Epistle,opening hymn,338,62,66,Ach Gott und Herr,Ah God and Lord,,German,certain,Ach Gott und Herr,,,,
+158,Sonntag Invocavit (in Bayern Buß- und Bettag),Day of Repentance (Bußtag),Gospel and Epistle,chief hymn,174,62,66,Aus tiefer Not schrei ich zu dir,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+159,Sonntag Invocavit (in Bayern Buß- und Bettag),Day of Repentance (Bußtag),Gospel and Epistle,closing stanzas,177,62,66,Wir liegen hier zu deinen Füßen,We lie here at your feet,,German,certain,,WELS12 545,"Here at Thy Feet We Languish, Grieving",,
+160,Sonntag Invocavit (in Bayern Buß- und Bettag),Day of Repentance (Bußtag),Gospel and Epistle,opening hymn,174,62,66,Aus tiefer Not schrei ich zu dir,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+161,Sonntag Invocavit (in Bayern Buß- und Bettag),Day of Repentance (Bußtag),Gospel and Epistle,chief hymn,177,62,66,Wir liegen hier zu deinen Füßen,We lie here at your feet,,German,certain,,WELS12 545,"Here at Thy Feet We Languish, Grieving",,
+162,Sonntag Invocavit (in Bayern Buß- und Bettag),Day of Repentance (Bußtag),Gospel and Epistle,closing stanzas,213,62,66,"Vor G'richt, Herr Jesu","Before the judgment, Lord Jesus",,German,certain,,,,"Vor G'richt, HErr JEsu",Named as Nördlingen hymnal (1746) names it so.
+163,Sonntag Invocavit,Lent 1 (Invocavit),Gospel,opening hymn,189,62,66,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+164,Sonntag Invocavit,Lent 1 (Invocavit),Gospel,chief hymn,375,62,66,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+165,Sonntag Invocavit,Lent 1 (Invocavit),Epistle,opening hymn,189,62,66,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+166,Sonntag Invocavit,Lent 1 (Invocavit),Epistle,chief hymn,378,62,66,"Ringe recht, wenn Gottes Gnade",Strive rightly when,,German,certain,,TLHy 255,Strive Aright When God Doth Call Thee,,
+167,Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel and Epistle,opening hymn,189,63,67,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+168,Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel and Epistle,opening hymn,92,63,67,"Herr Christe, treuer Heiland wert","Lord Christ, faithful Savior",,German,certain,,,,Herr Christe treuer Heyland werth,Named as the Reval hymnal of 1673 names it.
+169,Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,chief and closing hymn,409,63,67,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,Its stanzas 9 and 10 after the sermon.
+170,Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,chief and closing hymn,419,63,67,Meine Seel ist stille,My soul is still,,German,certain,,KELG 369,Still My Soul Abideth,,
+171,Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,chief and closing hymn,296,63,67,"Dich, Jesum, laß ich ewig nicht","Thee, Jesus, I will never leave",,German,,,,,,
+172,Sonntag Reminiscere,Lent 2 (Reminiscere),Gospel,chief and closing hymn,388,63,67,Sei getreu bis an das Ende,Be faithful unto the end,,German,certain,,KELG 283,Be Thou Faithful to the Ending,,
+173,Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,chief hymn,345,63,67,"Schaff in mir, Gott, ein reines Herz","Create in me, God, a clean heart",,German,certain,,,,Schaff in mir Gott ein reines Herz,Named as Weißenfels hymnal (1750) names it so.
+174,Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,chief hymn,377,63,67,"Jesu, hilf siegen","Jesus, help [us] conquer, you Prince",,German,certain,,SSB03 389,"Jesu, Hilf Siegen",,
+175,Sonntag Reminiscere,Lent 2 (Reminiscere),Epistle,closing stanzas,94,63,67,"Jesu, deine tiefen Wunden","Jesus, thy deep wounds",,German,certain,,LSB 421,"Jesus, Grant That Balm and Healing",,"Stanzas 1, 2."
+176,Sonntag Oculi,Lent 3 (Oculi),Gospel and Epistle,opening hymn,102,63,67,"Herr Jesu, deine Angst und Pein","Lord Jesus, thy anguish and pain",,German,certain,,KELG 74,"Lord Jesus, Let Thy Grief and Pain",,
+177,Sonntag Oculi,Lent 3 (Oculi),Gospel and Epistle,opening hymn,189,63,67,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+178,Sonntag Oculi,Lent 3 (Oculi),Gospel and Epistle,opening hymn,92,63,67,"Herr Christe, treuer Heiland wert","Lord Christ, faithful Savior",,German,certain,,,,Herr Christe treuer Heyland werth,Named as the Reval hymnal of 1673 names it.
+179,Sonntag Oculi,Lent 3 (Oculi),Gospel,chief hymn,376,63,67,"Rüstet euch, ihr Christenleute","Arm yourselves, ye Christian people",,German,certain,,LSB 668,Rise! to Arms! with Prayer Employ You,,
+180,Sonntag Oculi,Lent 3 (Oculi),Gospel,chief hymn,377,63,67,"Jesu, hilf siegen","Jesus, help [us] conquer, you Prince",,German,certain,,SSB03 389,"Jesu, Hilf Siegen",,
+181,Sonntag Oculi,Lent 3 (Oculi),Gospel,closing stanzas,105,63,67,"Jesu, der du wollen büßen","Jesus, who were willing to atone",,German,certain,,KELG 78,"Jesus, Thou Whose Heart Was Willing",,"Stanzas 3, 6."
+182,Sonntag Oculi,Lent 3 (Oculi),Epistle,chief hymn,243,63,67,"Gott, vor dessen Angesichte","God, before whose face",,German,,,,,,
+183,Sonntag Oculi,Lent 3 (Oculi),Epistle,chief hymn,373,63,67,"Schaffet, schaffet, Menschenkinder","Work, work, ye children of men",,German,certain,,WELS12 368,Work Ye Out Your Own Salvation (Gotter),,
+184,Sonntag Oculi,Lent 3 (Oculi),Epistle,closing stanzas,94,63,67,"Jesu, deine tiefen Wunden","Jesus, thy deep wounds",,German,certain,,LSB 421,"Jesus, Grant That Balm and Healing",,"Stanzas 1, 3."
+185,Sonntag Lätare,Lent 4 (Laetare),Gospel and Epistle,opening hymn,98,63,67,Ein Lämmlein geht und trägt die Schuld,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,
+186,Sonntag Lätare,Lent 4 (Laetare),Gospel,chief hymn,288,63,67,Eins ist not,"One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+187,Sonntag Lätare,Lent 4 (Laetare),Gospel,chief hymn,291,63,67,"Seele, was ermüdst du dich","Soul, why do you weary yourself",,German,certain,,WELS12 477,"O My Soul, Why Weary Thee",,
+188,Sonntag Lätare,Lent 4 (Laetare),Gospel,chief hymn,294,63,67,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,
+189,Sonntag Lätare,Lent 4 (Laetare),Gospel,closing stanzas,98,63,67,Ein Lämmlein geht und trägt die Schuld,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,"Stanzas 4, 6."
+190,Sonntag Lätare,Lent 4 (Laetare),Gospel,closing stanzas,194,63,67,"Schmücke dich, o liebe Seele","Adorn yourself, O dear soul",,German,certain,,LSB 636,"Soul, Adorn Yourself with Gladness",,"Stanzas 3, 8."
+191,Sonntag Lätare,Lent 4 (Laetare),Epistle,chief hymn,267,63,67,Es ist das Heil uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+192,Sonntag Lätare,Lent 4 (Laetare),Epistle,closing stanzas,268,63,67,"Wenn dein herzliebster Sohn, o Gott","If thy dearly beloved Son, O God",,German,certain,,LSB 568,"If Your Beloved Son, O God",,"Stanzas 5, 6."
+193,Sonntag Lätare,Lent 4 (Laetare),Epistle,chief and closing hymn,268,63,67,"Wenn dein herzliebster Sohn, o Gott","If thy dearly beloved Son, O God",,German,certain,,LSB 568,"If Your Beloved Son, O God",,
+194,Sonntag Judica,Lent 5 (Judica),Gospel and Epistle,opening hymn,189,63,67,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+195,Sonntag Judica,Lent 5 (Judica),Gospel,chief hymn,270,63,67,Du wesentliches Wort,Thou Word of the very essence,,German,certain,,,,Du wesentliches Wort,Named as Hildburghausen hymnal (1761) names it so.
+196,Sonntag Judica,Lent 5 (Judica),Gospel,chief hymn,234,63,67,"O Gottes Sohn, Herr Jesu Christ, daß man recht könne gläuben","O Son of God, Lord",,German,certain,,KELG 244,"Lord Jesus Christ, God's Only Son",,
+197,Sonntag Judica,Lent 5 (Judica),Gospel,closing stanzas,98,63,67,Ein Lämmlein geht und trägt die Schuld,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,"Stanzas 4, 5."
+198,Sonntag Judica,Lent 5 (Judica),Epistle,chief hymn,272,63,67,"Großer Mittler, der zur Rechten","Great Mediator, who at [the right hand]",,German,certain,,WELS12 211,"Mighty Mediator, Sitting",,
+199,Sonntag Palmarum,Palm Sunday,Gospel and Epistle,opening hymn,92,63,67,"Herr Christe, treuer Heiland wert","Lord Christ, faithful Savior",,German,certain,,,,Herr Christe treuer Heyland werth,Named as the Reval hymnal of 1673 names it.
+200,Sonntag Palmarum,Palm Sunday,Gospel and Epistle,chief hymn,273,63,67,"König, dem kein König gleichet","King, whom no king equals",,German,certain,,LPC 51,"King, to Whom No King Compareth",,
+201,Sonntag Palmarum,Palm Sunday,Gospel and Epistle,chief hymn,98,63,67,Ein Lämmlein geht und trägt die Schuld,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,
+202,Sonntag Palmarum,Palm Sunday,Gospel and Epistle,chief hymn,389,63,67,Lasset uns mit Jesu ziehen,Let us go with Jesus,,German,certain,Lasset uns mit Jesu ziehen,,,,
+203,Sonntag Palmarum,Palm Sunday,Gospel and Epistle,closing stanzas,98,63,67,Ein Lämmlein geht und trägt die Schuld,A little lamb goes and bears the guilt,,German,certain,Ein Lämmlein geht und trägt die Schuld,,,,Stanza 9.
+204,Gründonnerstag,Maundy Thursday,Gospel,opening hymn,189,64,68,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+205,Gründonnerstag,Maundy Thursday,Gospel,chief and closing hymn,96,64,68,Wenn meine Sünd mich kränken,When my sin grieves me,,German,certain,,TLH 152,When O'er My Sins I Sorrow,,
+206,Gründonnerstag,Maundy Thursday,Epistle,opening hymn,189,64,68,O Lamm Gottes unschuldig,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+207,Gründonnerstag,Maundy Thursday,Epistle,chief and closing hymn,198,64,68,"Mein Jesu, der du vor dem Scheiden","My Jesus, who before thy departing",,German,,,,,,
+208,Karfreitag,Good Friday,Gospel and Epistle,opening hymn,111,64,68,Wir danken dir,"We thank thee, [Lord Jesus Christ, that thou hast died for us]",,German,certain,"Wir danken dir, Herr Jesu Christ",ELH 275,"Lord Jesus, We Give Thanks to Thee",,
+209,Karfreitag,Good Friday,Gospel and Epistle,chief and closing hymn,100,64,68,O Haupt voll Blut und Wunden,"O head, full of blood and wounds",,German,certain,,CBUELC 176,"O Sacred Head, Now Wounded",,
+210,Karfreitag,Good Friday,Gospel and Epistle,chief hymn,107,64,68,Es ist vollbracht,It is finished,,German,,,,,,
+211,Karfreitag,Good Friday,Gospel and Epistle,closing stanzas,100,64,68,O Haupt voll Blut und Wunden,"O head, full of blood and wounds",,German,certain,,CBUELC 176,"O Sacred Head, Now Wounded",,"Stanzas 8, 9."
+212,Karfreitag,Good Friday,Gospel and Epistle,chief hymn,110,64,68,Am Kreuz erblaßt,"On the cross, pale in death",,German,,,,,,
+213,Osterfest. 1. Festtag,Easter,Gospel and Epistle,opening hymn,119,71,75,Gelobt sei Gott im höchsten Thron,Praised be God on the highest throne,,German,certain,,,,Gelobet sei Gott im höchsten Thron,Named as Strassburg hymnal (1616) names it so.
+214,Osterfest. 1. Festtag,Easter,Gospel and Epistle,opening hymn,120,71,75,Erschienen ist der herrlich Tag,The glorious day has appeared,,German,certain,Erschienen ist der herrlich Tag,,,,
+215,Osterfest. 1. Festtag,Easter,Gospel,chief and closing hymn,123,71,75,"O Tod, wo ist dein Stachel nun","O death, where is thy sting",,German,certain,,ELHal 80,"O Death, Where Is Thy Cruel Sting?",,
+216,Osterfest. 1. Festtag,Easter,Gospel,chief and closing hymn,127,71,75,"Willkommen, Held im Streite","Welcome, hero in the fight",,German,certain,,,,"Willkommen, Held im Streite",Named as Altenburg hymnal (1760) names it so.
+217,Osterfest. 1. Festtag,Easter,Gospel,closing stanzas,132,71,75,"Halleluja, jauchzt","Hallelujah, shout for joy",,German,,,,,,"Stanzas 1, 2."
+218,Osterfest. 1. Festtag,Easter,Epistle,chief hymn,126,71,75,"Wach auf, mein Herz, die Nacht ist hin","Wake up, my heart, the night [is gone]",,German,certain,,WELS12 194,"Awake, My Heart! the Night Is O'er",,
+219,Osterfest. 2. Festtag,Easter Monday,Gospel and Epistle,opening hymn,119,71,75,Gelobt sei Gott im höchsten Thron,Praised be God on the highest throne,,German,certain,,,,Gelobet sei Gott im höchsten Thron,Named as Strassburg hymnal (1616) names it so.
+220,Osterfest. 2. Festtag,Easter Monday,Gospel and Epistle,opening hymn,120,71,75,Erschienen ist der herrlich Tag,The glorious day has appeared,,German,certain,Erschienen ist der herrlich Tag,,,,
+221,Osterfest. 2. Festtag,Easter Monday,Gospel,chief hymn,134,71,75,Zween der Jünger gehn mit Sehnen,Two disciples go with longing,,German,certain,,,,Zweene jünger gehn mit sehnen,Named as Mitau hymnal (1771) names it so.
+222,Osterfest. 2. Festtag,Easter Monday,Gospel,closing hymn,125,71,75,"Wir danken dir, Herr Jesu Christ","We thank thee, Lord Jesus Christ, [that thou art risen from death]",,German,certain,"Wir danken dir, Herr Jesu Christ",WELS12 198,"We Thank Thee, Christ Our Lord, That Thou",,
+223,Osterfest. 2. Festtag,Easter Monday,Epistle,chief hymn,124,71,75,Der Höllen Pforten sind zerstört,Hell's gates are destroyed,,German,certain,,,,Der Höllen Pforten sind zerstört,Named as Frankfurt am Main hymnal (1748) names it so.
+224,Osterfest. 2. Festtag,Easter Monday,Epistle,chief hymn,129,71,75,"Überwinder, nimm die Palmen","Conqueror, take the palms",,German,,,,,,
+225,Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Gospel and Epistle,opening hymn,119,72,76,Gelobt sei Gott im höchsten Thron,Praised be God on the highest throne,,German,certain,,,,Gelobet sei Gott im höchsten Thron,Named as Strassburg hymnal (1616) names it so.
+226,Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Gospel,chief hymn,128,72,76,Jauchzet Gott in allen Landen,Shout to God in all lands,,German,certain,,WELS12 201,Shout to God with Glad Affection,,
+227,Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Gospel,chief hymn,131,72,76,"Jesus lebt, mit ihm auch ich","Jesus lives, and I with him",,German,certain,,TLHy 331,Jesus Lives! Thy Terrors Now,,
+228,Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Gospel,closing hymn,125,72,76,"Wir danken dir, Herr Jesu Christ","We thank thee, Lord Jesus Christ, [that thou art risen from death]",,German,certain,"Wir danken dir, Herr Jesu Christ",WELS12 198,"We Thank Thee, Christ Our Lord, That Thou",,
+229,Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Epistle,chief hymn,236,72,76,"Ich weiß, an wen ich gläube",I know in whom I believe,,German,certain,,LSB 587,I Know My Faith Is Founded,,
+230,Sonntag Quasimodogeniti,Easter 1 (Quasimodogeniti),Epistle,closing hymn,125,72,76,"Wir danken dir, Herr Jesu Christ","We thank thee, Lord Jesus Christ, [that thou art risen from death]",,German,certain,"Wir danken dir, Herr Jesu Christ",WELS12 198,"We Thank Thee, Christ Our Lord, That Thou",,
+231,Konfirmationstag,Confirmation,Gospel and Epistle,opening hymn,119,72,76,Gelobt sei Gott im höchsten Thron,Praised be God on the highest throne,,German,certain,,,,Gelobet sei Gott im höchsten Thron,Named as Strassburg hymnal (1616) names it so.
+232,Konfirmationstag,Confirmation,Gospel and Epistle,chief hymn,208,72,76,Ich bin getauft,I am baptised,,German,certain,,LSB 590,Baptized into Your Name Most Holy,,
+233,Konfirmationstag,Confirmation,Gospel and Epistle,chief hymn,209,72,76,"Ewig, ewig","Ever, ever, is the word which we",,German,certain,,WELS12 691,Ever! Word Both Dread and Fair,,
+234,Konfirmationstag,Confirmation,Gospel and Epistle,chief hymn,184,72,76,Lasset mich mit Freuden sprechen,Let me say with joy,,German,certain,,,,Lasset mich mit freuden sprechen,Named as Gotha hymnal (1767) names it so.
+235,Konfirmationstag,Confirmation,Gospel and Epistle,before the rite,210,72,76,Von des Himmels Thron,From heaven's throne,,German,certain,,WELS12 293,Von Des Himmels Thron Sende,,
+236,Konfirmationstag,Confirmation,Gospel and Epistle,closing hymn,19,72,76,Laß mich dein sein und bleiben,Let me be thine and remain [so],,German,certain,,LSB 689,Let Me Be Thine Forever,,
+237,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel and Epistle,opening hymn,125,72,76,"Wir danken dir, Herr Jesu Christ","We thank thee, Lord Jesus Christ, [that thou art risen from death]",,German,certain,"Wir danken dir, Herr Jesu Christ",WELS12 198,"We Thank Thee, Christ Our Lord, That Thou",,
+238,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel and Epistle,opening hymn,119,72,76,Gelobt sei Gott im höchsten Thron,Praised be God on the highest throne,,German,certain,,,,Gelobet sei Gott im höchsten Thron,Named as Strassburg hymnal (1616) names it so.
+239,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,chief hymn,284,72,76,"Liebe, die du mich zum Bilde","Love, who [madest] me in the image",,German,certain,,TLH 397,"O Love, Who Madest Me to Wear",,
+240,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,chief hymn,283,72,76,"Ich will dich lieben, meine Stärke","I will love thee, my [strength]",,German,certain,,LSB 694,"Thee Will I Love, My Strength, My Tower",,
+241,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,chief hymn,271,72,76,Du bist in die Welt gekommen,Thou art come into the world,,German,,,,,,
+242,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,chief hymn,294,72,76,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,
+243,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,closing stanzas,269,72,76,Gottes und Marien Sohn,You are the Son of God and of the Virgin,,German,certain,,WELS12 143,Welcome God's and Mary's Son,,"Stanzas 3, 4."
+244,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Gospel,closing stanzas,294,72,76,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,Stanzas 16-18.
+245,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,chief hymn,296,72,76,"Dich, Jesum, laß ich ewig nicht","Thee, Jesus, I will never leave",,German,,,,,,
+246,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,chief hymn,370,72,76,"Mir nach, spricht Christus, unser Held","After me, says Christ, our hero",,German,certain,"Mir nach, spricht Christus, unser Held",,,,
+247,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,chief hymn,389,72,76,Lasset uns mit Jesu ziehen,Let us go with Jesus,,German,certain,Lasset uns mit Jesu ziehen,,,,
+248,Sonntag Misericordias Domini,Easter 2 (Misericordias Domini),Epistle,closing stanzas,269,72,76,Gottes und Marien Sohn,You are the Son of God and of the Virgin,,German,certain,,WELS12 143,Welcome God's and Mary's Son,,"Stanzas 3, 4."
+249,Sonntag Jubilate,Easter 3 (Jubilate),Gospel and Epistle,opening hymn,119,72,76,Gelobt sei Gott im höchsten Thron,Praised be God on the highest throne,,German,certain,,,,Gelobet sei Gott im höchsten Thron,Named as Strassburg hymnal (1616) names it so.
+250,Sonntag Jubilate,Easter 3 (Jubilate),Gospel,chief hymn,282,72,76,Jesu meine Freude,"Jesus, my joy",,German,certain,"Jesu, meine Freude",,,,
+251,Sonntag Jubilate,Easter 3 (Jubilate),Gospel,closing stanzas,133,72,76,"Lobt den Höchsten, Jesus lebet","Praise the Most High, Jesus lives",,German,,,,,,"Stanzas 2, 4."
+252,Sonntag Jubilate,Easter 3 (Jubilate),Epistle,chief hymn,320,72,76,Fahre fort,"Go on, go on",,German,certain,,TLH 479,"Zion, Rise, Zion, Rise",,
+253,Sonntag Jubilate,Easter 3 (Jubilate),Epistle,chief hymn,561,72,76,Himmelan geht unsre Bahn,Heavenward goes our way,,German,certain,,CBUELC 454,Heavenward Still Our Pathway Tends,,
+254,Sonntag Jubilate,Easter 3 (Jubilate),Epistle,closing hymn,125,72,76,"Wir danken dir, Herr Jesu Christ","We thank thee, Lord Jesus Christ, [that thou art risen from death]",,German,certain,"Wir danken dir, Herr Jesu Christ",WELS12 198,"We Thank Thee, Christ Our Lord, That Thou",,
+255,Sonntag Jubilate,Easter 3 (Jubilate),Epistle,closing hymn,294,72,76,"Jesu, deiner zu gedenken","Jesus, to think of thee",,German,probable,,LBW 316,"Jesus, the Very Thought of Thee",,Stanzas 16-18.
+256,Sonntag Cantate,Easter 4 (Cantate),Gospel and Epistle,opening hymn,125,72,76,"Wir danken dir, Herr Jesu Christ","We thank thee, Lord Jesus Christ, [that thou art risen from death]",,German,certain,"Wir danken dir, Herr Jesu Christ",WELS12 198,"We Thank Thee, Christ Our Lord, That Thou",,
+257,Sonntag Cantate,Easter 4 (Cantate),Gospel and Epistle,opening hymn,148,72,76,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+258,Sonntag Cantate,Easter 4 (Cantate),Gospel and Epistle,opening hymn,149,72,76,Nun bitten wir den heiligen Geist,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+259,Sonntag Cantate,Easter 4 (Cantate),Gospel,chief hymn,152,72,76,Zeuch ein zu meinen Thoren,Enter in at your gates,,German,certain,,TLH 228,"Oh, Enter, Lord, Thy Temple",,
+260,Sonntag Cantate,Easter 4 (Cantate),Gospel,chief hymn,156,72,76,"Gott, gieb einen milden Regen","God, give a gentle [rain]",,German,certain,,ELHB 248,"Send, O God, a Gentle Shower",,
+261,Sonntag Cantate,Easter 4 (Cantate),Gospel,chief hymn,159,72,76,"Höchster Tröster, komm hernieder","Highest Comforter, come down",,German,,,,,,
+262,Sonntag Cantate,Easter 4 (Cantate),Epistle,chief hymn,10,72,76,Bringt her dem Herren Lob und Ehr,Bring to the Lord praise and honour,,German,certain,,TLHy 13,With Joyful Hearts Your Praises Bring,,
+263,Sonntag Cantate,Easter 4 (Cantate),Epistle,chief hymn,152,72,76,Zeuch ein zu meinen Thoren,Enter in at your gates,,German,certain,,TLH 228,"Oh, Enter, Lord, Thy Temple",,
+264,Sonntag Rogate,Easter 5 (Rogate),Gospel and Epistle,opening hymn,125,72,76,"Wir danken dir, Herr Jesu Christ","We thank thee, Lord Jesus Christ, [that thou art risen from death]",,German,certain,"Wir danken dir, Herr Jesu Christ",WELS12 198,"We Thank Thee, Christ Our Lord, That Thou",,
+265,Sonntag Rogate,Easter 5 (Rogate),Gospel and Epistle,opening hymn,148,72,76,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+266,Sonntag Rogate,Easter 5 (Rogate),Gospel and Epistle,opening hymn,149,72,76,Nun bitten wir den heiligen Geist,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+267,Sonntag Rogate,Easter 5 (Rogate),Gospel,chief hymn,26,73,77,"Dir, dir, Jehovah, will ich singen","To you, to you, Jehovah, will I sing",,German,certain,,TLH 21,"Jehovah, Let Me Now Adore Thee",,
+268,Sonntag Rogate,Easter 5 (Rogate),Epistle,chief hymn,304,73,77,"Wir Menschen sind zu dem, o Gott","We men are [unfit] for that, O God",,German,certain,,KELG 178,"We Men, O God, Are All Unsound",,
+269,Sonntag Rogate,Easter 5 (Rogate),Epistle,chief hymn,306,73,77,"Wohl dem, der Jesum liebet",Blessed is he who loves Jesus,,German,certain,,LPC 37,How Blest Are They Who Cherish,,
+270,Sonntag Rogate,Easter 5 (Rogate),Epistle,closing hymn,161,73,77,"Komm auf uns, o Geist des Herrn","Come upon us, O Spirit of the Lord",,German,,,,,,
+271,Sonntag Rogate,Easter 5 (Rogate),Epistle,closing hymn,298,73,77,"Erneure mich, o ewges Licht","Renew me, eternal light",,German,certain,,LSB 704,"Renew Me, O Eternal Light",,
+272,Himmelfahrtsfest,Ascension,Gospel and Epistle,opening hymn,137,73,77,"Nun freut euch, Gottes Kinder all","Now rejoice, all ye children of God",,German,certain,"Nun freut euch, Gottes Kinder, all",,,,
+273,Himmelfahrtsfest,Ascension,Gospel and Epistle,opening hymn,138,73,77,Es fähret heute Gottes Sohn,Today God's Son ascends,,German,certain,,WELS12 210,Today the Son of God Ascends,,
+274,Himmelfahrtsfest,Ascension,Gospel and Epistle,chief hymn,140,73,77,Ach wundergroßer Siegesheld,"Ah, wondrous great victorious hero",,German,certain,,TLHy 366,O Wondrous Conqueror and Great,,
+275,Himmelfahrtsfest,Ascension,Gospel and Epistle,chief hymn,141,73,77,Gott fähret auf gen Himmel,God goes up to heaven,,German,certain,,TLH 214,"Lo, God to Heaven Ascendeth",,
+276,Himmelfahrtsfest,Ascension,Gospel and Epistle,chief hymn,143,73,77,Siegesfürst und Ehrenkönig,Prince of victory and King of honour,,German,certain,,CBUELC 208,Conquering Prince and King of Glory,,
+277,Himmelfahrtsfest,Ascension,Gospel and Epistle,closing hymn,142,73,77,Zeuch uns nach dir,Draw us after thee,,German,certain,,LSB 701,Draw Us to Thee,,"Stanzas 1, 2 or 3, 4."
+278,Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel and Epistle,opening hymn,148,73,77,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+279,Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel and Epistle,opening hymn,149,73,77,Nun bitten wir den heiligen Geist,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+280,Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel and Epistle,opening hymn,142,73,77,Zeuch uns nach dir,Draw us after thee,,German,certain,,LSB 701,Draw Us to Thee,,
+281,Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,chief hymn,318,73,77,"Zion, gieb dich nur zufrieden","Zion, only be content",,German,certain,,WELS12 240,"Zion, Only Be Contented",,
+282,Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,chief hymn,320,73,77,Fahre fort,"Go on, go on",,German,certain,,TLH 479,"Zion, Rise, Zion, Rise",,
+283,Sonntag Exaudi,Sunday after Ascension (Exaudi),Gospel,chief hymn,332,73,77,"Wach auf, du Geist der ersten Zeugen","Awake, Spirit of [the first witnesses]",,German,certain,,TLH 494,"Awake, Thou Spirit, Who Didst Fire",,
+284,Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,chief hymn,18,73,77,"Herzlich lieb hab ich dich, o Herr","Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,Stanza 2.
+285,Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,chief hymn,25,73,77,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+286,Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,chief hymn,299,73,77,Geist vom Vater und vom Sohne,Spirit from the Father and the Son,,German,certain,,WELS12 223,"God the Spirit, from the Father",,
+287,Sonntag Exaudi,Sunday after Ascension (Exaudi),Epistle,closing hymn,161,73,77,"Komm auf uns, o Geist des Herrn","Come upon us, O Spirit of the Lord",,German,,,,,,
+288,Pfingstfest. 1. Tag,Pentecost,Gospel and Epistle,opening hymn,148,73,77,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+289,Pfingstfest. 1. Tag,Pentecost,Gospel and Epistle,chief hymn,154,73,77,"O heilger Geist, kehr bei uns ein","O Holy Spirit, come in to us",,German,certain,,LSB 913,"O Holy Spirit, Enter In",,
+290,Pfingstfest. 1. Tag,Pentecost,Gospel and Epistle,chief hymn,152,73,77,Zeuch ein zu meinen Thoren,Enter in at your gates,,German,certain,,TLH 228,"Oh, Enter, Lord, Thy Temple",,
+291,Pfingstfest. 2. Festtag,Pentecost Monday,Gospel and Epistle,opening hymn,149,73,77,Nun bitten wir den heiligen Geist,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+292,Pfingstfest. 2. Festtag,Pentecost Monday,Gospel and Epistle,opening hymn,298,73,77,"Erneure mich, o ewges Licht","Renew me, eternal light",,German,certain,,LSB 704,"Renew Me, O Eternal Light",,
+293,Pfingstfest. 2. Festtag,Pentecost Monday,Gospel,chief hymn,159,73,77,"Höchster Tröster, komm hernieder","Highest Comforter, come down",,German,,,,,,
+294,Pfingstfest. 2. Festtag,Pentecost Monday,Gospel,chief hymn,155,73,77,"Komm, o komm, du Geist des Lebens","Come, O come, thou Spirit of life",,German,certain,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit",,
+295,Pfingstfest. 2. Festtag,Pentecost Monday,Gospel,chief hymn,153,73,77,O du allersüß'ste Freude,O you sweetest joy,,German,certain,,ELH 20,"Holy Ghost, Dispel Our Sadness",,
+296,Pfingstfest. 2. Festtag,Pentecost Monday,Epistle,chief hymn,158,73,77,Schmückt das Fest mit Maien,Adorn the feast with green boughs,,German,,,,,,
+297,Pfingstfest. 2. Festtag,Pentecost Monday,Epistle,chief hymn,159,73,77,"Höchster Tröster, komm hernieder","Highest Comforter, come down",,German,,,,,,
+298,Trinitatisfest,Trinity Sunday,Gospel and Epistle,opening hymn,164,73,77,Allein Gott in der Höh sei Ehr,To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,
+299,Trinitatisfest,Trinity Sunday,Gospel and Epistle,opening hymn,163,73,77,Gott der Vater wohn uns bei,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+300,Trinitatisfest,Trinity Sunday,Gospel and Epistle,chief hymn,169,73,77,"Halleluja, Lob, Preis und Ehr","Hallelujah, praise, glory and honor",,German,certain,,LSB 822,Alleluia! Let Praises Ring,,
+301,Trinitatisfest,Trinity Sunday,Gospel and Epistle,chief hymn,166,73,77,Gelobet sei der Herr,"Blessed be the Lord, the God of Israel",,German,certain,"Gelobet sei der Herr, der Gott Israel",,,,
+302,Trinitatisfest,Trinity Sunday,Gospel and Epistle,chief hymn,164,73,77,Allein Gott in der Höh sei Ehr,To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,
+303,Trinitatisfest,Trinity Sunday,Gospel and Epistle,closing stanzas,165,73,77,Du dreimal großer Gott,Thou thrice great God,,German,,,,,,"Stanzas 9, 10."
+304,1. Sonntag nach Trinitatis,Trinity 1,Gospel,opening hymn,18,74,78,"Herzlich lieb hab ich dich, o Herr","Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,"Stanzas 1, 2."
+305,1. Sonntag nach Trinitatis,Trinity 1,Gospel,chief hymn,555,74,78,"O Ewigkeit, du Donnerwort","O eternity, you word of thunder",,German,certain,,ELHal 461,"Eternity, Thou Thunderous Word",,
+306,1. Sonntag nach Trinitatis,Trinity 1,Gospel,chief hymn,541,74,78,"Wer weiß, wie nahe mir mein Ende",Who knows how near my end is,,German,certain,,TLH 598,Who Knows When Death May Overtake Me,,
+307,1. Sonntag nach Trinitatis,Trinity 1,Gospel,chief hymn,543,74,78,Ich sterbe täglich,"I die daily, and my life",,German,certain,,WELS12 632,"I Daily Die, and Life Is Flying",,
+308,1. Sonntag nach Trinitatis,Trinity 1,Gospel,closing stanzas,18,74,78,"Herzlich lieb hab ich dich, o Herr","Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,Stanza 3.
+309,1. Sonntag nach Trinitatis,Trinity 1,Epistle,opening hymn,35,74,78,Thut mir auf die schöne Pforte,Open to me the fair gate,,German,certain,,LSB 901,Open Now Thy Gates of Beauty,,
+310,1. Sonntag nach Trinitatis,Trinity 1,Epistle,opening hymn,148,74,78,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+311,1. Sonntag nach Trinitatis,Trinity 1,Epistle,chief and closing hymn,244,74,78,"Geht hin, ihr gläubigen Gedanken","Go forth, ye believing thoughts",,German,certain,,WELS12 94,"On Wings of Faith, Ye Thoughts, Forth Flying",,
+312,1. Sonntag nach Trinitatis,Trinity 1,Epistle,chief and closing hymn,245,74,78,Wie groß ist des Allmächtgen Güte,How great the goodness of the Almighty,,German,certain,,,,Wie groß ist des Allmächt'gen Güte,"Named as Fiedler, Kancyonał (1880) names it so."
+313,2. Sonntag nach Trinitatis,Trinity 2,Gospel,opening hymn,4,74,78,Nun preiset alle,Now let all praise God's mercy,,German,certain,,TLH 28,Now Let All Loudly Sing Praise,,
+314,2. Sonntag nach Trinitatis,Trinity 2,Gospel,chief hymn,322,74,78,Ich lobe dich von ganzer Seelen,I praise thee with all my soul,,German,,,,,,
+315,2. Sonntag nach Trinitatis,Trinity 2,Gospel,closing stanzas,291,74,78,"Seele, was ermüdst du dich","Soul, why do you weary yourself",,German,certain,,WELS12 477,"O My Soul, Why Weary Thee",,
+316,2. Sonntag nach Trinitatis,Trinity 2,Gospel,closing stanzas,288,74,78,Eins ist not,"One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+317,2. Sonntag nach Trinitatis,Trinity 2,Epistle,opening hymn,37,74,78,"Herr, öffne mir die Herzensthür","Lord, open to me the door of the heart",,German,certain,,LSB 908,"Lord, Open Now My Heart to Hear",,
+318,2. Sonntag nach Trinitatis,Trinity 2,Epistle,opening hymn,34,74,78,Beschwertes Herz,"Burdened heart, lay down thy cares",,German,certain,,,,"Beschwertes Herz, leg ab die Sorgen",Named as Altenburg hymnal (1760) names it so.
+319,2. Sonntag nach Trinitatis,Trinity 2,Epistle,chief and closing hymn,390,74,78,Versuchet euch doch selbst,Examine yourselves,,German,certain,,,,Versuchet euch doch selbst,Named as Greiz hymnal (1766) names it so.
+320,3. Sonntag nach Trinitatis,Trinity 3,Gospel,opening hymn,34,74,78,Beschwertes Herz,"Burdened heart, lay down thy cares",,German,certain,,,,"Beschwertes Herz, leg ab die Sorgen",Named as Altenburg hymnal (1760) names it so.
+321,3. Sonntag nach Trinitatis,Trinity 3,Gospel,opening hymn,32,74,78,"Auf, auf mein Herz","Up, up, my heart, [and thou, my whole mind]",,German,certain,,,,"Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",Named as Altenburg hymnal (1760) names it so.
+322,3. Sonntag nach Trinitatis,Trinity 3,Gospel,chief and closing hymn,216,74,78,Jesus nimmt die Sünder an,Jesus receives sinners,,German,certain,,LSB 609,Jesus Sinners Doth Receive,,
+323,3. Sonntag nach Trinitatis,Trinity 3,Gospel,chief and closing hymn,283,74,78,"Ich will dich lieben, meine Stärke","I will love thee, my [strength]",,German,certain,,LSB 694,"Thee Will I Love, My Strength, My Tower",,
+324,3. Sonntag nach Trinitatis,Trinity 3,Epistle,opening hymn,21,74,78,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,
+325,3. Sonntag nach Trinitatis,Trinity 3,Epistle,opening hymn,29,74,78,"Betgemeine, heilge dich","Congregation at prayer, hallow thyself",,German,,,,,,
+326,3. Sonntag nach Trinitatis,Trinity 3,Epistle,chief hymn,403,74,78,Was mein Gott will,"What my God wills, may that be done always",,German,certain,"Was mein Gott will, das gscheh allzeit",,,,
+327,3. Sonntag nach Trinitatis,Trinity 3,Epistle,closing hymn,42,74,78,"Bleib ja bei mir, mein Gott","Do stay with me, my God",,German,certain,,KELG 457,"Bleib Ja Bei Mir, Mein Gott",,
+328,3. Sonntag nach Trinitatis,Trinity 3,Epistle,chief and closing hymn,382,74,78,Von Gott will ich nicht lassen,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
+329,3. Sonntag nach Trinitatis,Trinity 3,Epistle,chief and closing hymn,426,74,78,Gott ist und bleibt getreu,God is and remains faithful,,German,certain,,KELG 358,God Ever True Remains,,
+330,3. Sonntag nach Trinitatis,Trinity 3,Epistle,chief and closing hymn,374,74,78,Durchbrecher aller Bande,Breaker of all b[onds],,German,certain,,,,O Durchbrecher aller Bande,Named as Greiz hymnal (1766) names it so.
+331,4. Sonntag nach Trinitatis,Trinity 4,Gospel,opening hymn,36,74,78,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+332,4. Sonntag nach Trinitatis,Trinity 4,Gospel,chief and closing hymn,385,74,78,Kommt und laßt euch Jesum lehren,Come and let Jesus teach you,,German,certain,,,,"Kommt, und laßt euch JEsum lehren",Its stanza 6 after the sermon. Named as Altdorf hymnal (1752) names it so.
+333,4. Sonntag nach Trinitatis,Trinity 4,Epistle,opening hymn,36,74,78,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+334,4. Sonntag nach Trinitatis,Trinity 4,Epistle,opening hymn,442,74,78,Morgenglanz der Ewigkeit,Morning splendour of eternity,,German,certain,,CBUELC 41,"Come, Thou Bright and Morning Star",,
+335,4. Sonntag nach Trinitatis,Trinity 4,Epistle,chief and closing hymn,556,74,78,Alle Menschen müssen sterben,All men must die,,German,certain,,TLH 601,All Men Living Are but Mortal,,
+336,4. Sonntag nach Trinitatis,Trinity 4,Epistle,chief hymn,563,74,78,"O Jerusalem, du schöne","O Jerusalem, thou fair one",,German,,,,,,
+337,4. Sonntag nach Trinitatis,Trinity 4,Epistle,closing stanzas,442,74,78,Morgenglanz der Ewigkeit,Morning splendour of eternity,,German,certain,,CBUELC 41,"Come, Thou Bright and Morning Star",,"Stanzas 5, 6."
+338,5. Sonntag nach Trinitatis,Trinity 5,Gospel and Epistle,opening hymn,32,74,78,"Auf, auf mein Herz","Up, up, my heart, [and thou, my whole mind]",,German,certain,,,,"Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",Named as Altenburg hymnal (1760) names it so.
+339,5. Sonntag nach Trinitatis,Trinity 5,Gospel and Epistle,opening hymn,33,75,79,Großer Gott von alten Zeiten,"God, great from eternity",,German,certain,,WELS12 337,Großer Gott Von Alten Zeiten,,
+340,5. Sonntag nach Trinitatis,Trinity 5,Gospel,chief hymn,494,75,79,Fang dein Werk mit Jesu an,Begin thy work with Jesus,,German,certain,,LSB 869,With the Lord Begin Your Task,,
+341,5. Sonntag nach Trinitatis,Trinity 5,Gospel,chief hymn,257,75,79,In allen meinen Thaten,In all my deeds,,German,certain,,KELG 329,"In All My Plans, Thou Highest",,
+342,5. Sonntag nach Trinitatis,Trinity 5,Gospel,chief hymn,263,75,79,"Du, Herr, bist meine Zuversicht","Thou, Lord, art my confidence",,German,,,,,,
+343,5. Sonntag nach Trinitatis,Trinity 5,Gospel,closing stanzas,332,75,79,"Wach auf, du Geist der ersten Zeugen","Awake, Spirit of [the first witnesses]",,German,certain,,TLH 494,"Awake, Thou Spirit, Who Didst Fire",,"Stanzas 1, 8."
+344,5. Sonntag nach Trinitatis,Trinity 5,Gospel,chief and closing hymn,332,75,79,"Wach auf, du Geist der ersten Zeugen","Awake, Spirit of [the first witnesses]",,German,certain,,TLH 494,"Awake, Thou Spirit, Who Didst Fire",,
+345,5. Sonntag nach Trinitatis,Trinity 5,Epistle,chief hymn,20,75,79,"O Gott, du frommer Gott","O God, thou faithful God",,German,certain,"O Gott, du frommer Gott",,,,
+346,5. Sonntag nach Trinitatis,Trinity 5,Epistle,chief hymn,380,75,79,"Herr, stärke meinen schwachen Mut","Lord, strengthen my weak courage",,German,,,,,,
+347,5. Sonntag nach Trinitatis,Trinity 5,Epistle,chief hymn,388,75,79,Sei getreu bis an das Ende,Be faithful unto the end,,German,certain,,KELG 283,Be Thou Faithful to the Ending,,
+348,5. Sonntag nach Trinitatis,Trinity 5,Epistle,closing stanzas,19,75,79,Laß mich dein sein und bleiben,Let me be thine and remain [so],,German,certain,,LSB 689,Let Me Be Thine Forever,,
+349,6. Sonntag nach Trinitatis,Trinity 6,Gospel and Epistle,opening hymn,39,75,79,"Liebster Jesu, wir sind hier","Dearest Jesus, we are here",,German,certain,,CBUELC 50,"Blessed Jesus, at Your Word",,
+350,6. Sonntag nach Trinitatis,Trinity 6,Gospel,chief and closing hymn,400,75,79,"Herr, mein Versöhner, der du für mich bittest","Lord, my Reconciler! thou who sufferedst for me",,German,certain,,,,"Herr, mein Versöhner! der du für mich lit-",Named as Mitau hymnal (1771) names it so.
+351,6. Sonntag nach Trinitatis,Trinity 6,Gospel,chief and closing hymn,25,75,79,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+352,6. Sonntag nach Trinitatis,Trinity 6,Gospel,chief and closing hymn,390,75,79,Versuchet euch doch selbst,Examine yourselves,,German,certain,,,,Versuchet euch doch selbst,Named as Greiz hymnal (1766) names it so.
+353,6. Sonntag nach Trinitatis,Trinity 6,Epistle,chief hymn,184,75,79,Lasset mich mit Freuden sprechen,Let me say with joy,,German,certain,,,,Lasset mich mit freuden sprechen,Named as Gotha hymnal (1767) names it so.
+354,6. Sonntag nach Trinitatis,Trinity 6,Epistle,closing stanzas,186,75,79,Du unerforschlichs Meer,Thou unsearchable sea,,German,,,,,,"Stanzas 4, 6."
+355,6. Sonntag nach Trinitatis,Trinity 6,Epistle,chief hymn,186,75,79,Du unerforschlichs Meer,Thou unsearchable sea,,German,,,,,,
+356,6. Sonntag nach Trinitatis,Trinity 6,Epistle,closing stanzas,184,75,79,Lasset mich mit Freuden sprechen,Let me say with joy,,German,certain,,,,Lasset mich mit freuden sprechen,Named as Gotha hymnal (1767) names it so.
+357,6. Sonntag nach Trinitatis,Trinity 6,Epistle,chief and closing hymn,208,75,79,Ich bin getauft,I am baptised,,German,certain,,LSB 590,Baptized into Your Name Most Holy,,
+358,7. Sonntag nach Trinitatis,Trinity 7,Gospel and Epistle,opening hymn,37,75,79,"Herr, öffne mir die Herzensthür","Lord, open to me the door of the heart",,German,certain,,LSB 908,"Lord, Open Now My Heart to Hear",,
+359,7. Sonntag nach Trinitatis,Trinity 7,Gospel,chief and closing hymn,6,75,79,Ich singe dir mit Herz und Mund,I sing with heart and mouth,,German,certain,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",,
+360,7. Sonntag nach Trinitatis,Trinity 7,Gospel,chief and closing hymn,7,75,79,Sollt ich meinem Gott nicht singen,Should I not sing to my God,,German,certain,,LSB 977,I Will Sing My Maker's Praises,,
+361,7. Sonntag nach Trinitatis,Trinity 7,Gospel,chief and closing hymn,12,75,79,Womit soll ich dich wohl loben,With what shall I [praise] you,,German,certain,,WELS12 10,Womit Soll Ich Dich Wohl Loben,,
+362,7. Sonntag nach Trinitatis,Trinity 7,Gospel,chief and closing hymn,250,75,79,Wunderbarer König,Wondrous King,,German,certain,,TLH 41,"Wondrous King, All-Glorious",,
+363,7. Sonntag nach Trinitatis,Trinity 7,Gospel,chief and closing hymn,13,75,79,"Lobe den Herren, o meine Seele","Praise the Lord, O my soul",,German,certain,,LSB 797,Praise the Almighty,,
+364,7. Sonntag nach Trinitatis,Trinity 7,Gospel,chief and closing hymn,413,75,79,Wer nur den lieben Gott läßt walten,Whoever lets only the dear God rule,,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+365,7. Sonntag nach Trinitatis,Trinity 7,Gospel,chief and closing hymn,505,75,79,Christen erwarten in allerlei Fällen,Christians expect in all manner of cases,,German,,,,,,
+366,7. Sonntag nach Trinitatis,Trinity 7,Epistle,opening hymn,24,75,79,"Ach Gott, verlaß mich nicht","Ah God, do not forsake me",,German,certain,,LSB 731,"O God, Forsake Me Not",,
+367,7. Sonntag nach Trinitatis,Trinity 7,Epistle,chief and closing hymn,374,75,79,Durchbrecher aller Bande,Breaker of all b[onds],,German,certain,,,,O Durchbrecher aller Bande,Named as Greiz hymnal (1766) names it so.
+368,7. Sonntag nach Trinitatis,Trinity 7,Epistle,chief and closing hymn,377,75,79,"Jesu, hilf siegen","Jesus, help [us] conquer, you Prince",,German,certain,,SSB03 389,"Jesu, Hilf Siegen",,
+369,7. Sonntag nach Trinitatis,Trinity 7,Epistle,chief and closing hymn,378,75,79,"Ringe recht, wenn Gottes Gnade",Strive rightly when,,German,certain,,TLHy 255,Strive Aright When God Doth Call Thee,,
+370,7. Sonntag nach Trinitatis,Trinity 7,Epistle,chief hymn,376,75,79,"Rüstet euch, ihr Christenleute","Arm yourselves, ye Christian people",,German,certain,,LSB 668,Rise! to Arms! with Prayer Employ You,,
+371,7. Sonntag nach Trinitatis,Trinity 7,Epistle,closing stanzas,368,75,79,"Laß, Vater, deinen guten Geist","Let, Father, thy good Spirit",,German,certain,,WELS12 426,"Laß, Vater, Deinen Guten Geist",,"Stanzas 1, 4."
+372,8. Sonntag nach Trinitatis,Trinity 8,Gospel,opening hymn,18,75,79,"Herzlich lieb hab ich dich, o Herr","Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
+373,8. Sonntag nach Trinitatis,Trinity 8,Gospel,opening hymn,39,75,79,"Liebster Jesu, wir sind hier","Dearest Jesus, we are here",,German,certain,,CBUELC 50,"Blessed Jesus, at Your Word",,
+374,8. Sonntag nach Trinitatis,Trinity 8,Gospel,opening hymn,148,75,79,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+375,8. Sonntag nach Trinitatis,Trinity 8,Gospel,chief hymn,314,75,79,"Ach bleib bei uns, Herr Jesu Christ","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+376,8. Sonntag nach Trinitatis,Trinity 8,Gospel,chief hymn,320,75,79,Fahre fort,"Go on, go on",,German,certain,,TLH 479,"Zion, Rise, Zion, Rise",,
+377,8. Sonntag nach Trinitatis,Trinity 8,Gospel,closing stanzas,377,75,79,"Jesu, hilf siegen","Jesus, help [us] conquer, you Prince",,German,certain,,SSB03 389,"Jesu, Hilf Siegen",,Stanza 6.
+378,8. Sonntag nach Trinitatis,Trinity 8,Epistle,opening hymn,2,75,79,"Nun lob, mein Seel, den Herren","Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+379,8. Sonntag nach Trinitatis,Trinity 8,Epistle,opening hymn,5,75,79,Nun danket all und bringet Ehr,"Now thank, all, and bring honor",,German,certain,,TLH 581,All Ye Who on This Earth Do Dwell,,
+380,8. Sonntag nach Trinitatis,Trinity 8,Epistle,chief hymn,26,75,79,"Dir, dir, Jehovah, will ich singen","To you, to you, Jehovah, will I sing",,German,certain,,TLH 21,"Jehovah, Let Me Now Adore Thee",,
+381,8. Sonntag nach Trinitatis,Trinity 8,Epistle,chief hymn,352,75,79,"Ist Gott für mich, so trete","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
+382,8. Sonntag nach Trinitatis,Trinity 8,Epistle,chief hymn,155,75,79,"Komm, o komm, du Geist des Lebens","Come, O come, thou Spirit of life",,German,certain,,TLH 226,"Come, Oh, Come, Thou Quickening Spirit",,
+383,9. Sonntag nach Trinitatis,Trinity 9,Gospel,opening hymn,32,76,80,"Auf, auf mein Herz","Up, up, my heart, [and thou, my whole mind]",,German,certain,,,,"Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",Named as Altenburg hymnal (1760) names it so.
+384,9. Sonntag nach Trinitatis,Trinity 9,Gospel,chief hymn,28,76,80,"Ach, Gott des Himmels","Ah, God of heaven",,German,,,,,,
+385,9. Sonntag nach Trinitatis,Trinity 9,Gospel,chief hymn,18,76,80,"Herzlich lieb hab ich dich, o Herr","Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,Stanza 2.
+386,9. Sonntag nach Trinitatis,Trinity 9,Gospel,closing hymn,42,76,80,"Bleib ja bei mir, mein Gott","Do stay with me, my God",,German,certain,,KELG 457,"Bleib Ja Bei Mir, Mein Gott",,
+387,9. Sonntag nach Trinitatis,Trinity 9,Gospel,chief and closing hymn,568,76,80,"Herr, ich bin dein Eigentum","Lord, I am thine own",,German,,,,,,
+388,9. Sonntag nach Trinitatis,Trinity 9,Epistle,opening hymn,36,76,80,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+389,9. Sonntag nach Trinitatis,Trinity 9,Epistle,opening hymn,298,76,80,"Erneure mich, o ewges Licht","Renew me, eternal light",,German,certain,,LSB 704,"Renew Me, O Eternal Light",,
+390,9. Sonntag nach Trinitatis,Trinity 9,Epistle,chief and closing hymn,373,76,80,"Schaffet, schaffet, Menschenkinder","Work, work, ye children of men",,German,certain,,WELS12 368,Work Ye Out Your Own Salvation (Gotter),,
+391,9. Sonntag nach Trinitatis,Trinity 9,Epistle,chief and closing hymn,371,76,80,"Auf, Christenmensch, auf, auf zum Streit","Up, Christian, up, up to the",,German,certain,,,,"Auff, Christen-mensch, auff, auff zum",Named as Freylinghausen hymnal (1705) names it so.
+392,9. Sonntag nach Trinitatis,Trinity 9,Epistle,chief and closing hymn,375,76,80,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+393,10. Sonntag nach Trinitatis,Trinity 10,Gospel,opening hymn,314,76,80,"Ach bleib bei uns, Herr Jesu Christ","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+394,10. Sonntag nach Trinitatis,Trinity 10,Gospel,opening hymn,175,76,80,Aus tiefer Not laßt uns zum Herrn,Out of deep distress let us [cry] to the Lord,,German,,,,,,
+395,10. Sonntag nach Trinitatis,Trinity 10,Gospel,chief and closing hymn,177,76,80,Wir liegen hier zu deinen Füßen,We lie here at your feet,,German,certain,,WELS12 545,"Here at Thy Feet We Languish, Grieving",,
+396,10. Sonntag nach Trinitatis,Trinity 10,Gospel,chief and closing hymn,375,76,80,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
+397,10. Sonntag nach Trinitatis,Trinity 10,Gospel,chief and closing hymn,378,76,80,"Ringe recht, wenn Gottes Gnade",Strive rightly when,,German,certain,,TLHy 255,Strive Aright When God Doth Call Thee,,Its stanzas 18-20 after the sermon.
+398,10. Sonntag nach Trinitatis,Trinity 10,Gospel,closing stanzas,213,76,80,"Vor G'richt, Herr Jesu","Before the judgment, Lord Jesus",,German,certain,,,,"Vor G'richt, HErr JEsu",Named as Nördlingen hymnal (1746) names it so.
+399,10. Sonntag nach Trinitatis,Trinity 10,Epistle,opening hymn,314,76,80,"Ach bleib bei uns, Herr Jesu Christ","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+400,10. Sonntag nach Trinitatis,Trinity 10,Epistle,chief and closing hymn,160,76,80,Der du uns als Vater liebest,Thou who lovest us as a Father,,German,,,,,,
+401,10. Sonntag nach Trinitatis,Trinity 10,Epistle,chief and closing hymn,299,76,80,Geist vom Vater und vom Sohne,Spirit from the Father and the Son,,German,certain,,WELS12 223,"God the Spirit, from the Father",,
+402,11. Sonntag nach Trinitatis,Trinity 11,Gospel and Epistle,opening hymn,39,76,80,"Liebster Jesu, wir sind hier","Dearest Jesus, we are here",,German,certain,,CBUELC 50,"Blessed Jesus, at Your Word",,
+403,11. Sonntag nach Trinitatis,Trinity 11,Gospel and Epistle,opening hymn,148,76,80,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+404,11. Sonntag nach Trinitatis,Trinity 11,Gospel and Epistle,opening hymn,29,76,80,"Betgemeine, heilge dich","Congregation at prayer, hallow thyself",,German,,,,,,
+405,11. Sonntag nach Trinitatis,Trinity 11,Gospel,chief hymn,360,76,80,Mir ist Erbarmung widerfahren,Mercy has been shown to me,,German,certain,,WELS12 398,What Precious Mercy I Was Given,,
+406,11. Sonntag nach Trinitatis,Trinity 11,Gospel,closing stanzas,22,76,80,"Ach Gott, gieb du uns deine Gnad","Ah God, give us thy grace",,German,certain,,KELG 211,"Grant Us, O God, Thy Grace, That We",,
+407,11. Sonntag nach Trinitatis,Trinity 11,Gospel,chief and closing hymn,347,76,80,"Herr, der du in der Höhe","Lord, who [dwellest] on high",,German,,,,,,
+408,11. Sonntag nach Trinitatis,Trinity 11,Gospel,chief and closing hymn,364,76,80,Aus Gnaden soll ich selig werden,By grace shall I,,German,certain,,LSB 566,By Grace I'm Saved,,
+409,11. Sonntag nach Trinitatis,Trinity 11,Epistle,chief hymn,278,76,80,Ich schäme mich des Heilands nicht,I am not ashamed of the Saviour,,German,,,,,,
+410,11. Sonntag nach Trinitatis,Trinity 11,Epistle,closing stanzas,269,76,80,Gottes und Marien Sohn,You are the Son of God and of the Virgin,,German,certain,,WELS12 143,Welcome God's and Mary's Son,,"Stanzas 1, 4."
+411,11. Sonntag nach Trinitatis,Trinity 11,Epistle,chief and closing hymn,364,76,80,Aus Gnaden soll ich selig werden,By grace shall I,,German,certain,,LSB 566,By Grace I'm Saved,,
+412,12. Sonntag nach Trinitatis,Trinity 12,Gospel and Epistle,opening hymn,35,76,80,Thut mir auf die schöne Pforte,Open to me the fair gate,,German,certain,,LSB 901,Open Now Thy Gates of Beauty,,
+413,12. Sonntag nach Trinitatis,Trinity 12,Gospel and Epistle,opening hymn,148,76,80,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+414,12. Sonntag nach Trinitatis,Trinity 12,Gospel,chief hymn,2,76,80,"Nun lob, mein Seel, den Herren","Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+415,12. Sonntag nach Trinitatis,Trinity 12,Gospel,closing stanzas,9,76,80,Sei Lob und Ehr dem höchsten Gut,Praise and honour be to the highest good,,German,certain,Sei Lob und Ehr dem höchsten Gut,,,,"Stanzas 6, 9."
+416,12. Sonntag nach Trinitatis,Trinity 12,Gospel,chief and closing hymn,13,76,80,"Lobe den Herren, o meine Seele","Praise the Lord, O my soul",,German,certain,,LSB 797,Praise the Almighty,,
+417,12. Sonntag nach Trinitatis,Trinity 12,Epistle,chief and closing hymn,279,76,80,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+418,12. Sonntag nach Trinitatis,Trinity 12,Epistle,chief and closing hymn,322,76,80,Ich lobe dich von ganzer Seelen,I praise thee with all my soul,,German,,,,,,
+419,12. Sonntag nach Trinitatis,Trinity 12,Epistle,closing stanzas,279,76,80,Wie schön leucht't uns der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,"Stanzas 1, 4."
+420,12. Sonntag nach Trinitatis,Trinity 12,Epistle,chief and closing hymn,357,76,80,Ich habe nun den Grund gefunden,I have now [found] the ground,,German,certain,,TLH 385,Now I Have Found the Firm Foundation,,
+421,13. Sonntag nach Trinitatis,Trinity 13,Gospel and Epistle,opening hymn,22,77,81,"Ach Gott, gieb du uns deine Gnad","Ah God, give us thy grace",,German,certain,,KELG 211,"Grant Us, O God, Thy Grace, That We",,
+422,13. Sonntag nach Trinitatis,Trinity 13,Gospel and Epistle,opening hymn,298,77,81,"Erneure mich, o ewges Licht","Renew me, eternal light",,German,certain,,LSB 704,"Renew Me, O Eternal Light",,
+423,13. Sonntag nach Trinitatis,Trinity 13,Gospel,chief and closing hymn,397,77,81,So jemand spricht: Ich liebe Gott,Whoever says that he loves God,,German,certain,,,,So jemand spricht: Ich liebe Gott,"Named as Fiedler, Kancyonał (1880) names it so."
+424,13. Sonntag nach Trinitatis,Trinity 13,Gospel,chief and closing hymn,274,77,81,"Heiland, deine Menschenliebe","Saviour, thy love for mankind",,German,,,,,,
+425,13. Sonntag nach Trinitatis,Trinity 13,Epistle,chief and closing hymn,267,77,81,Es ist das Heil uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+426,13. Sonntag nach Trinitatis,Trinity 13,Epistle,chief and closing hymn,364,77,81,Aus Gnaden soll ich selig werden,By grace shall I,,German,certain,,LSB 566,By Grace I'm Saved,,
+427,14. Sonntag nach Trinitatis,Trinity 14,Gospel and Epistle,opening hymn,36,77,81,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+428,14. Sonntag nach Trinitatis,Trinity 14,Gospel and Epistle,opening hymn,39,77,81,"Liebster Jesu, wir sind hier","Dearest Jesus, we are here",,German,certain,,CBUELC 50,"Blessed Jesus, at Your Word",,
+429,14. Sonntag nach Trinitatis,Trinity 14,Gospel and Epistle,opening hymn,29,77,81,"Betgemeine, heilge dich","Congregation at prayer, hallow thyself",,German,,,,,,
+430,14. Sonntag nach Trinitatis,Trinity 14,Gospel,chief and closing hymn,7,77,81,Sollt ich meinem Gott nicht singen,Should I not sing to my God,,German,certain,,LSB 977,I Will Sing My Maker's Praises,,
+431,14. Sonntag nach Trinitatis,Trinity 14,Gospel,chief and closing hymn,10,77,81,Bringt her dem Herren Lob und Ehr,Bring to the Lord praise and honour,,German,certain,,TLHy 13,With Joyful Hearts Your Praises Bring,,
+432,14. Sonntag nach Trinitatis,Trinity 14,Gospel,chief and closing hymn,11,77,81,O daß ich tausend Zungen hätte,O that I [had] a thousand tongues,,German,certain,,LSB 811,"Oh, That I Had a Thousand Voices",,
+433,14. Sonntag nach Trinitatis,Trinity 14,Gospel,chief and closing hymn,12,77,81,Womit soll ich dich wohl loben,With what shall I [praise] you,,German,certain,,WELS12 10,Womit Soll Ich Dich Wohl Loben,,
+434,14. Sonntag nach Trinitatis,Trinity 14,Epistle,chief and closing hymn,345,77,81,"Schaff in mir, Gott, ein reines Herz","Create in me, God, a clean heart",,German,certain,,,,Schaff in mir Gott ein reines Herz,Named as Weißenfels hymnal (1750) names it so.
+435,14. Sonntag nach Trinitatis,Trinity 14,Epistle,chief and closing hymn,377,77,81,"Jesu, hilf siegen","Jesus, help [us] conquer, you Prince",,German,certain,,SSB03 389,"Jesu, Hilf Siegen",,
+436,15. Sonntag nach Trinitatis,Trinity 15,Gospel and Epistle,opening hymn,2,77,81,"Nun lob, mein Seel, den Herren","Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+437,15. Sonntag nach Trinitatis,Trinity 15,Gospel and Epistle,opening hymn,34,77,81,Beschwertes Herz,"Burdened heart, lay down thy cares",,German,certain,,,,"Beschwertes Herz, leg ab die Sorgen",Named as Altenburg hymnal (1760) names it so.
+438,15. Sonntag nach Trinitatis,Trinity 15,Gospel,chief and closing hymn,257,77,81,In allen meinen Thaten,In all my deeds,,German,certain,,KELG 329,"In All My Plans, Thou Highest",,
+439,15. Sonntag nach Trinitatis,Trinity 15,Gospel,chief and closing hymn,409,77,81,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,
+440,15. Sonntag nach Trinitatis,Trinity 15,Gospel,chief and closing hymn,413,77,81,Wer nur den lieben Gott läßt walten,Whoever lets only the dear God rule,,German,certain,,LSB 750,If Thou but Trust in God to Guide Thee,,
+441,15. Sonntag nach Trinitatis,Trinity 15,Epistle,chief and closing hymn,385,77,81,Kommt und laßt euch Jesum lehren,Come and let Jesus teach you,,German,certain,,,,"Kommt, und laßt euch JEsum lehren",Named as Altdorf hymnal (1752) names it so.
+442,15. Sonntag nach Trinitatis,Trinity 15,Epistle,chief and closing hymn,386,77,81,"Wohl dem, der den Herren scheuet",Blessed is he who fears the Lord,,German,certain,,,,"Wohl dem, der den HErren scheuet",Named as Coburg hymnal (1763) spells it.
+443,16. Sonntag nach Trinitatis,Trinity 16,Gospel,opening hymn,36,77,81,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+444,16. Sonntag nach Trinitatis,Trinity 16,Gospel,opening hymn,18,77,81,"Herzlich lieb hab ich dich, o Herr","Heartily I love thee, O Lord",,German,certain,"Herzlich lieb hab ich dich, o Herr",,,,
+445,16. Sonntag nach Trinitatis,Trinity 16,Gospel,chief and closing hymn,430,77,81,"Gekreuzigter, zu deinen Füßen","Crucified One, at thy feet",,German,,,,,,
+446,16. Sonntag nach Trinitatis,Trinity 16,Gospel,chief and closing hymn,537,77,81,Die Herrlichkeit der Erden,The glory of the earth,,German,certain,,,,Die Herrlichkeit der Erden,Named as Hermannstadt hymnal (1770) names it so.
+447,16. Sonntag nach Trinitatis,Trinity 16,Gospel,chief and closing hymn,556,77,81,Alle Menschen müssen sterben,All men must die,,German,certain,,TLH 601,All Men Living Are but Mortal,,
+448,16. Sonntag nach Trinitatis,Trinity 16,Gospel,chief and closing hymn,558,77,81,"Jesus, meine Zuversicht","Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+449,16. Sonntag nach Trinitatis,Trinity 16,Gospel,closing hymn,521,77,81,"Herr, wie du willst","Lord, as you will, so deal with me",,German,certain,,TLH 406,"Lord, as Thou Wilt, Deal Thou with Me",,
+450,16. Sonntag nach Trinitatis,Trinity 16,Epistle,opening hymn,36,77,81,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+451,16. Sonntag nach Trinitatis,Trinity 16,Epistle,opening hymn,33,77,81,Großer Gott von alten Zeiten,"God, great from eternity",,German,certain,,WELS12 337,Großer Gott Von Alten Zeiten,,
+452,16. Sonntag nach Trinitatis,Trinity 16,Epistle,chief and closing hymn,25,77,81,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+453,16. Sonntag nach Trinitatis,Trinity 16,Epistle,chief and closing hymn,290,77,81,O wie selig sind die Seelen,O how blessed are the souls,,German,certain,,,,O wie selig sind die Seelen,Named as Hildburghausen hymnal (1761) names it so.
+454,17. Sonntag nach Trinitatis,Trinity 17,Gospel,opening hymn,35,77,81,Thut mir auf die schöne Pforte,Open to me the fair gate,,German,certain,,LSB 901,Open Now Thy Gates of Beauty,,
+455,17. Sonntag nach Trinitatis,Trinity 17,Gospel,opening hymn,29,77,81,"Betgemeine, heilge dich","Congregation at prayer, hallow thyself",,German,,,,,,
+456,17. Sonntag nach Trinitatis,Trinity 17,Gospel,opening hymn,36,77,81,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+457,17. Sonntag nach Trinitatis,Trinity 17,Gospel,opening hymn,32,77,81,"Auf, auf mein Herz","Up, up, my heart, [and thou, my whole mind]",,German,certain,,,,"Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",Named as Altenburg hymnal (1760) names it so.
+458,17. Sonntag nach Trinitatis,Trinity 17,Gospel,chief hymn,33,77,81,Großer Gott von alten Zeiten,"God, great from eternity",,German,certain,,WELS12 337,Großer Gott Von Alten Zeiten,,
+459,17. Sonntag nach Trinitatis,Trinity 17,Gospel,closing hymn,42,77,81,"Bleib ja bei mir, mein Gott","Do stay with me, my God",,German,certain,,KELG 457,"Bleib Ja Bei Mir, Mein Gott",,
+460,17. Sonntag nach Trinitatis,Trinity 17,Gospel,chief hymn,32,77,81,"Auf, auf mein Herz","Up, up, my heart, [and thou, my whole mind]",,German,certain,,,,"Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",May also close. Named as Altenburg hymnal (1760) names it so.
+461,17. Sonntag nach Trinitatis,Trinity 17,Gospel,chief hymn,34,77,81,Beschwertes Herz,"Burdened heart, lay down thy cares",,German,certain,,,,"Beschwertes Herz, leg ab die Sorgen",May also close. Named as Altenburg hymnal (1760) names it so.
+462,17. Sonntag nach Trinitatis,Trinity 17,Gospel,chief hymn,242,77,81,Gott ist gegenwärtig,God is present,,German,certain,,LSB 907,God Himself Is Present,,
+463,17. Sonntag nach Trinitatis,Trinity 17,Gospel,chief hymn,288,77,81,Eins ist not,"One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+464,17. Sonntag nach Trinitatis,Trinity 17,Epistle,opening hymn,29,77,81,"Betgemeine, heilge dich","Congregation at prayer, hallow thyself",,German,,,,,,
+465,17. Sonntag nach Trinitatis,Trinity 17,Epistle,opening hymn,148,77,81,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+466,17. Sonntag nach Trinitatis,Trinity 17,Epistle,chief and closing hymn,319,77,81,"O Vater der Barmherzigkeit, der du dir deine Herden","O Father of mercy, who [makest] thy flocks",,German,certain,,WELS12 261,"O Father of All Mercy, Thee",,
+467,17. Sonntag nach Trinitatis,Trinity 17,Epistle,chief hymn,394,77,81,"Sieh, wie lieblich und wie fein",See how lovely and how fine,,German,certain,,TLHy 397,Good and Pleasant 'Tis to See,,
+468,17. Sonntag nach Trinitatis,Trinity 17,Epistle,closing stanzas,322,77,81,Ich lobe dich von ganzer Seelen,I praise thee with all my soul,,German,,,,,,"Stanzas 4, 5."
+469,17. Sonntag nach Trinitatis,Trinity 17,Epistle,chief and closing hymn,324,77,81,"Dein Wort, o Herr, bringt uns zusammen","Thy Word, O Lord, brings us together",,German,,,,,,
+470,18. Sonntag nach Trinitatis,Trinity 18,Gospel and Epistle,opening hymn,21,78,82,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,
+471,18. Sonntag nach Trinitatis,Trinity 18,Gospel and Epistle,opening hymn,24,78,82,"Ach Gott, verlaß mich nicht","Ah God, do not forsake me",,German,certain,,LSB 731,"O God, Forsake Me Not",,
+472,18. Sonntag nach Trinitatis,Trinity 18,Gospel,chief hymn,270,78,82,Du wesentliches Wort,Thou Word of the very essence,,German,certain,,,,Du wesentliches Wort,Named as Hildburghausen hymnal (1761) names it so.
+473,18. Sonntag nach Trinitatis,Trinity 18,Gospel,chief hymn,268,78,82,"Wenn dein herzliebster Sohn, o Gott","If thy dearly beloved Son, O God",,German,certain,,LSB 568,"If Your Beloved Son, O God",,
+474,18. Sonntag nach Trinitatis,Trinity 18,Gospel,closing hymn,350,78,82,Der Glaube macht allein gerecht,Faith alone makes righteous,,German,certain,,WELS12 406,True Faith Alone Doth Justify,,
+475,18. Sonntag nach Trinitatis,Trinity 18,Gospel,chief and closing hymn,267,78,82,Es ist das Heil uns kommen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+476,18. Sonntag nach Trinitatis,Trinity 18,Epistle,chief hymn,306,78,82,"Wohl dem, der Jesum liebet",Blessed is he who loves Jesus,,German,certain,,LPC 37,How Blest Are They Who Cherish,,
+477,18. Sonntag nach Trinitatis,Trinity 18,Epistle,closing stanzas,43,78,82,Gott versiegle nun das Wort,"God, now seal the Word",,German,,,,,,
+478,18. Sonntag nach Trinitatis,Trinity 18,Epistle,chief and closing hymn,288,78,82,Eins ist not,"One thing is needful, ah Lord",,German,certain,,LSB 536,One Thing's Needful,,
+479,18. Sonntag nach Trinitatis,Trinity 18,Epistle,chief and closing hymn,275,78,82,Herr von unendlichem Erbarmen,Lord of infinite mercy,,German,,,,,,
+480,19. Sonntag nach Trinitatis,Trinity 19,Gospel and Epistle,opening hymn,298,78,82,"Erneure mich, o ewges Licht","Renew me, eternal light",,German,certain,,LSB 704,"Renew Me, O Eternal Light",,
+481,19. Sonntag nach Trinitatis,Trinity 19,Gospel and Epistle,opening hymn,36,78,82,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+482,19. Sonntag nach Trinitatis,Trinity 19,Gospel,chief hymn,362,78,82,Die Sünden sind vergeben,Sins are forgiven,,German,,,,,,
+483,19. Sonntag nach Trinitatis,Trinity 19,Gospel,closing hymn,22,78,82,"Ach Gott, gieb du uns deine Gnad","Ah God, give us thy grace",,German,certain,,KELG 211,"Grant Us, O God, Thy Grace, That We",,
+484,19. Sonntag nach Trinitatis,Trinity 19,Gospel,closing stanzas,101,78,82,"Jesu, deine heilgen Wunden","Jesus, thy holy wounds",,German,certain,,KELG 77,"Jesus, Grant That Balm and Healing",,"Stanzas 2, 4."
+485,19. Sonntag nach Trinitatis,Trinity 19,Gospel,chief hymn,341,78,82,"O Vater der Barmherzigkeit, ich falle dir zu Fuße","O Father of mercy, I fall at thy feet",,German,certain,,WELS12 363,"O Father Merciful, Most High",,
+486,19. Sonntag nach Trinitatis,Trinity 19,Gospel,closing stanzas,362,78,82,Die Sünden sind vergeben,Sins are forgiven,,German,,,,,,"Stanzas 1, 6."
+487,19. Sonntag nach Trinitatis,Trinity 19,Epistle,chief and closing hymn,25,78,82,"Herr Jesu, Gnadensonne","Lord Jesus, sun of grace",,German,certain,,KELG 269,"Lord Jesus, Sun of Goodness",,
+488,19. Sonntag nach Trinitatis,Trinity 19,Epistle,chief and closing hymn,243,78,82,"Gott, vor dessen Angesichte","God, before whose face",,German,,,,,,
+489,19. Sonntag nach Trinitatis,Trinity 19,Epistle,chief and closing hymn,345,78,82,"Schaff in mir, Gott, ein reines Herz","Create in me, God, a clean heart",,German,certain,,,,Schaff in mir Gott ein reines Herz,Named as Weißenfels hymnal (1750) names it so.
+490,19. Sonntag nach Trinitatis,Trinity 19,Epistle,closing stanzas,213,78,82,"Vor G'richt, Herr Jesu","Before the judgment, Lord Jesus",,German,certain,,,,"Vor G'richt, HErr JEsu",Named as Nördlingen hymnal (1746) names it so.
+491,20. Sonntag nach Trinitatis,Trinity 20,Gospel and Epistle,opening hymn,4,78,82,Nun preiset alle,Now let all praise God's mercy,,German,certain,,TLH 28,Now Let All Loudly Sing Praise,,
+492,20. Sonntag nach Trinitatis,Trinity 20,Gospel and Epistle,opening hymn,5,78,82,Nun danket all und bringet Ehr,"Now thank, all, and bring honor",,German,certain,,TLH 581,All Ye Who on This Earth Do Dwell,,
+493,20. Sonntag nach Trinitatis,Trinity 20,Gospel,chief hymn,322,78,82,Ich lobe dich von ganzer Seelen,I praise thee with all my soul,,German,,,,,,
+494,20. Sonntag nach Trinitatis,Trinity 20,Gospel,chief and closing hymn,326,78,82,Die Feinde deines Kreuzes,The enemies of the cross threaten,,German,certain,,,,Die Feinde deines Kreuzes drohn,"Named as Fiedler, Kancyonał (1880) names it so."
+495,20. Sonntag nach Trinitatis,Trinity 20,Gospel,chief and closing hymn,330,78,82,Die Macht der Wahrheit,The might of truth,,German,certain,,LPC 73,The Pow'r of Truth Breaks to the Fore,,
+496,20. Sonntag nach Trinitatis,Trinity 20,Gospel,closing hymn,313,78,82,"Erhalt uns, Herr, bei deinem Wort","Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,
+497,20. Sonntag nach Trinitatis,Trinity 20,Epistle,opening hymn,298,78,82,"Erneure mich, o ewges Licht","Renew me, eternal light",,German,certain,,LSB 704,"Renew Me, O Eternal Light",,
+498,20. Sonntag nach Trinitatis,Trinity 20,Epistle,chief and closing hymn,369,78,82,Sei Gott getreu,"Be true to God, keep [his covenant]",,German,certain,,KELG 284,"Be True to God, O Man, and Keep",,
+499,20. Sonntag nach Trinitatis,Trinity 20,Epistle,chief and closing hymn,374,78,82,Durchbrecher aller Bande,Breaker of all b[onds],,German,certain,,,,O Durchbrecher aller Bande,Named as Greiz hymnal (1766) names it so.
+500,20. Sonntag nach Trinitatis,Trinity 20,Epistle,chief and closing hymn,380,78,82,"Herr, stärke meinen schwachen Mut","Lord, strengthen my weak courage",,German,,,,,,
+501,21. Sonntag nach Trinitatis,Trinity 21,Gospel and Epistle,opening hymn,24,78,82,"Ach Gott, verlaß mich nicht","Ah God, do not forsake me",,German,certain,,LSB 731,"O God, Forsake Me Not",,
+502,21. Sonntag nach Trinitatis,Trinity 21,Gospel and Epistle,opening hymn,21,78,82,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,
+503,21. Sonntag nach Trinitatis,Trinity 21,Gospel,chief and closing hymn,382,78,82,Von Gott will ich nicht lassen,From God I will not part,,German,certain,Von Gott will ich nicht lassen,,,,
+504,21. Sonntag nach Trinitatis,Trinity 21,Gospel,chief and closing hymn,416,78,82,"Was Gott thut, das ist wohlgethan","What God does, that is [well done]",,German,certain,,LSB 760,What God Ordains Is Always Good,,
+505,21. Sonntag nach Trinitatis,Trinity 21,Gospel,chief and closing hymn,422,78,82,"Je größer Kreuz, je näher Himmel","The greater the cross, the nearer heaven",,German,certain,,LPC 93,"The More the Cross, the Nearer Heaven",,
+506,21. Sonntag nach Trinitatis,Trinity 21,Gospel,chief and closing hymn,234,78,82,"O Gottes Sohn, Herr Jesu Christ, daß man recht könne gläuben","O Son of God, Lord",,German,certain,,KELG 244,"Lord Jesus Christ, God's Only Son",,
+507,21. Sonntag nach Trinitatis,Trinity 21,Epistle,chief hymn,376,78,82,"Rüstet euch, ihr Christenleute","Arm yourselves, ye Christian people",,German,certain,,LSB 668,Rise! to Arms! with Prayer Employ You,,
+508,21. Sonntag nach Trinitatis,Trinity 21,Epistle,closing hymn,377,78,82,"Jesu, hilf siegen","Jesus, help [us] conquer, you Prince",,German,certain,,SSB03 389,"Jesu, Hilf Siegen",,"Stanzas 1, 10."
+509,22. Sonntag nach Trinitatis,Trinity 22,Gospel and Epistle,opening hymn,36,78,82,"Herr Jesu Christ, dich zu uns wend","Lord Jesus Christ, turn to us",,German,certain,,LSB 902,"Lord Jesus Christ, Be Present Now",,
+510,22. Sonntag nach Trinitatis,Trinity 22,Gospel and Epistle,opening hymn,34,78,82,Beschwertes Herz,"Burdened heart, lay down thy cares",,German,certain,,,,"Beschwertes Herz, leg ab die Sorgen",Named as Altenburg hymnal (1760) names it so.
+511,22. Sonntag nach Trinitatis,Trinity 22,Gospel and Epistle,opening hymn,32,78,82,"Auf, auf mein Herz","Up, up, my heart, [and thou, my whole mind]",,German,certain,,,,"Auf, auf, mein Herz, und du mein ganzer Sinn, wirf alles das, was",Named as Altenburg hymnal (1760) names it so.
+512,22. Sonntag nach Trinitatis,Trinity 22,Gospel and Epistle,opening hymn,29,78,82,"Betgemeine, heilge dich","Congregation at prayer, hallow thyself",,German,,,,,,
+513,22. Sonntag nach Trinitatis,Trinity 22,Gospel,chief and closing hymn,241,79,83,Unumschränkte Liebe,Boundless love,,German,certain,,WELS12 69,"Unumschränkte Liebe, Gönne Blöden Augen",,
+514,22. Sonntag nach Trinitatis,Trinity 22,Gospel,chief and closing hymn,341,79,83,"O Vater der Barmherzigkeit, ich falle dir zu Fuße","O Father of mercy, I fall at thy feet",,German,certain,,WELS12 363,"O Father Merciful, Most High",,
+515,22. Sonntag nach Trinitatis,Trinity 22,Gospel,chief and closing hymn,343,79,83,"Jesu, der du meine Seele","Jesus, you who [have redeemed] my soul",,German,certain,,KELG 221,"Jesus, Who in Sorrow Dying",,
+516,22. Sonntag nach Trinitatis,Trinity 22,Gospel,chief and closing hymn,400,79,83,"Herr, mein Versöhner, der du für mich bittest","Lord, my Reconciler! thou who sufferedst for me",,German,certain,,,,"Herr, mein Versöhner! der du für mich lit-",Named as Mitau hymnal (1771) names it so.
+517,22. Sonntag nach Trinitatis,Trinity 22,Epistle,chief and closing hymn,320,79,83,Fahre fort,"Go on, go on",,German,certain,,TLH 479,"Zion, Rise, Zion, Rise",,
+518,22. Sonntag nach Trinitatis,Trinity 22,Epistle,chief and closing hymn,275,79,83,Herr von unendlichem Erbarmen,Lord of infinite mercy,,German,,,,,,
+519,23. Sonntag nach Trinitatis,Trinity 23,Gospel and Epistle,opening hymn,313,79,83,"Erhalt uns, Herr, bei deinem Wort","Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,
+520,23. Sonntag nach Trinitatis,Trinity 23,Gospel and Epistle,opening hymn,317,79,83,"Christe, du Beistand","O Christ, thou helper",,German,certain,,LSB 659,Lord of Our Life,,
+521,23. Sonntag nach Trinitatis,Trinity 23,Gospel,chief hymn,369,79,83,Sei Gott getreu,"Be true to God, keep [his covenant]",,German,certain,,KELG 284,"Be True to God, O Man, and Keep",,
+522,23. Sonntag nach Trinitatis,Trinity 23,Gospel,chief hymn,384,79,83,"Herr, deine Rechte","Lord, thy statutes",,German,certain,,,,"HErr, deine Rechte und Gebot",Named as Coburg hymnal (1763) names it so.
+523,23. Sonntag nach Trinitatis,Trinity 23,Gospel,closing hymn,28,79,83,"Ach, Gott des Himmels","Ah, God of heaven",,German,,,,,,"Stanzas 6, 7."
+524,23. Sonntag nach Trinitatis,Trinity 23,Gospel,closing hymn,500,79,83,O heilige Dreieinigkeit,O holy Trinity,,German,probable,,TLH 541,"O Blessed, Holy Trinity",,
+525,23. Sonntag nach Trinitatis,Trinity 23,Epistle,chief and closing hymn,561,79,83,Himmelan geht unsre Bahn,Heavenward goes our way,,German,certain,,CBUELC 454,Heavenward Still Our Pathway Tends,,
+526,23. Sonntag nach Trinitatis,Trinity 23,Epistle,chief and closing hymn,552,79,83,"Jerusalem, du hochgebaute Stadt","Jerusalem, thou high-built city",,German,certain,,CBUELC 578a,"Jerusalem, O City Fair and High",,
+527,24. Sonntag nach Trinitatis,Trinity 24,Gospel and Epistle,opening hymn,314,79,83,"Ach bleib bei uns, Herr Jesu Christ","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+528,24. Sonntag nach Trinitatis,Trinity 24,Gospel and Epistle,opening hymn,21,79,83,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,
+529,24. Sonntag nach Trinitatis,Trinity 24,Gospel,chief hymn,517,79,83,"O Mensch, bedenk zu dieser Frist","O man, consider at this time",,German,certain,,,,"O Mensch, bedenk zu dieser Frist","Named as Fiedler, Kancyonał (1880) names it so."
+530,24. Sonntag nach Trinitatis,Trinity 24,Gospel,closing stanzas,541,79,83,"Wer weiß, wie nahe mir mein Ende",Who knows how near my end is,,German,certain,,TLH 598,Who Knows When Death May Overtake Me,,
+531,24. Sonntag nach Trinitatis,Trinity 24,Gospel,closing stanzas,442,79,83,Morgenglanz der Ewigkeit,Morning splendour of eternity,,German,certain,,CBUELC 41,"Come, Thou Bright and Morning Star",,"Stanzas 5, 6."
+532,24. Sonntag nach Trinitatis,Trinity 24,Gospel,chief and closing hymn,543,79,83,Ich sterbe täglich,"I die daily, and my life",,German,certain,,WELS12 632,"I Daily Die, and Life Is Flying",,
+533,24. Sonntag nach Trinitatis,Trinity 24,Gospel,chief and closing hymn,558,79,83,"Jesus, meine Zuversicht","Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+534,24. Sonntag nach Trinitatis,Trinity 24,Epistle,chief and closing hymn,291,79,83,"Seele, was ermüdst du dich","Soul, why do you weary yourself",,German,certain,,WELS12 477,"O My Soul, Why Weary Thee",,
+535,24. Sonntag nach Trinitatis,Trinity 24,Epistle,chief and closing hymn,299,79,83,Geist vom Vater und vom Sohne,Spirit from the Father and the Son,,German,certain,,WELS12 223,"God the Spirit, from the Father",,
+536,24. Sonntag nach Trinitatis,Trinity 24,Epistle,chief and closing hymn,275,79,83,Herr von unendlichem Erbarmen,Lord of infinite mercy,,German,,,,,,
+537,25. Sonntag nach Trinitatis,Trinity 25,Gospel and Epistle,opening hymn,317,79,83,"Christe, du Beistand","O Christ, thou helper",,German,certain,,LSB 659,Lord of Our Life,,
+538,25. Sonntag nach Trinitatis,Trinity 25,Gospel and Epistle,opening hymn,313,79,83,"Erhalt uns, Herr, bei deinem Wort","Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,
+539,25. Sonntag nach Trinitatis,Trinity 25,Gospel,chief hymn,314,79,83,"Ach bleib bei uns, Herr Jesu Christ","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,
+540,25. Sonntag nach Trinitatis,Trinity 25,Gospel,closing stanzas,378,79,83,"Ringe recht, wenn Gottes Gnade",Strive rightly when,,German,certain,,TLHy 255,Strive Aright When God Doth Call Thee,,Stanzas 18-20.
+541,25. Sonntag nach Trinitatis,Trinity 25,Gospel,closing stanzas,550,79,83,Es ist gewißlich an der Zeit,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+542,25. Sonntag nach Trinitatis,Trinity 25,Gospel,chief hymn,550,79,83,Es ist gewißlich an der Zeit,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+543,25. Sonntag nach Trinitatis,Trinity 25,Gospel,opening hymn,314,79,83,"Ach bleib bei uns, Herr Jesu Christ","Abide with us, Lord Jesus Christ",,German,certain,"Ach bleib bei uns, Herr Jesu Christ",,,,If no. 550 is the chief hymn.
+544,25. Sonntag nach Trinitatis,Trinity 25,Epistle,chief and closing hymn,558,79,83,"Jesus, meine Zuversicht","Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,
+545,25. Sonntag nach Trinitatis,Trinity 25,Epistle,chief and closing hymn,562,79,83,Ich geh zu deinem Grabe,I go to thy grave,,German,certain,,WELS12 682,"Now to Thy Tomb, Dear Savior",,
+546,26. Sonntag nach Trinitatis,Trinity 26,Gospel and Epistle,opening hymn,313,79,83,"Erhalt uns, Herr, bei deinem Wort","Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,
+547,26. Sonntag nach Trinitatis,Trinity 26,Gospel,chief and closing hymn,550,80,84,Es ist gewißlich an der Zeit,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,
+548,26. Sonntag nach Trinitatis,Trinity 26,Gospel,chief and closing hymn,567,80,84,Der unsre Menschheit an sich nahm,He who took our humanity upon himself,,German,certain,,,,Der unsre menschheit an sich nahm,Named as Mitau hymnal (1771) names it so.
+549,26. Sonntag nach Trinitatis,Trinity 26,Epistle,chief hymn,551,80,84,"Wachet auf, ruft uns die Stimme","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,
+550,26. Sonntag nach Trinitatis,Trinity 26,Epistle,closing stanzas,552,80,84,"Jerusalem, du hochgebaute Stadt","Jerusalem, thou high-built city",,German,certain,,CBUELC 578a,"Jerusalem, O City Fair and High",,
+551,26. Sonntag nach Trinitatis,Trinity 26,Epistle,chief and closing hymn,564,80,84,Wer sind die vor Gottes Throne,Who are those before God's throne,,German,certain,,TLHy 493,Who Are These Like Stars Appearing,,
+552,26. Sonntag nach Trinitatis,Trinity 26,Epistle,chief and closing hymn,567,80,84,Der unsre Menschheit an sich nahm,He who took our humanity upon himself,,German,certain,,,,Der unsre menschheit an sich nahm,On the Epistle 2 Pet. 3:3-14. Named as Mitau hymnal (1771) names it so.
+553,26. Sonntag nach Trinitatis,Trinity 26,Epistle,chief and closing hymn,550,80,84,Es ist gewißlich an der Zeit,It is surely time,,German,certain,Es ist gewisslich an der Zeit,,,,On the Epistle 2 Pet. 3:3-14.
+554,27. Sonntag nach Trinitatis,Trinity 27,Gospel and Epistle,opening hymn,551,80,84,"Wachet auf, ruft uns die Stimme","Wake up, the voice calls us",,German,certain,"Wachet auf, ruft uns die Stimme",,,,
+555,27. Sonntag nach Trinitatis,Trinity 27,Gospel and Epistle,chief hymn,559,80,84,"Ermuntert euch, ihr Frommen","Rouse yourselves, you godly",,German,certain,,LSB 515,"Rejoice, Rejoice, Believers",,"Printed twice, the second time perhaps for another number."
+556,27. Sonntag nach Trinitatis,Trinity 27,Gospel and Epistle,chief hymn,568,80,84,"Herr, ich bin dein Eigentum","Lord, I am thine own",,German,,,,,,
+557,Kirchweihfest,Church Dedication,Gospel,opening hymn,240,80,84,Man lobt dich in der Stille,You are praised in the [stillness],,German,certain,,TLHy 385,To Thee All Praise Ascendeth,,
+558,Kirchweihfest,Church Dedication,Gospel,chief hymn,173,80,84,Ach wie heilig ist der Ort,"Ah, how holy is the place",,German,certain,,WELS12 266,O How Holy Is This Place,,
+559,Kirchweihfest,Church Dedication,Gospel,closing stanzas,242,80,84,Gott ist gegenwärtig,God is present,,German,certain,,LSB 907,God Himself Is Present,,
+560,Kirchweihfest,Church Dedication,Epistle,opening hymn,35,80,84,Thut mir auf die schöne Pforte,Open to me the fair gate,,German,certain,,LSB 901,Open Now Thy Gates of Beauty,,
+561,Kirchweihfest,Church Dedication,Epistle,chief and closing hymn,172,80,84,"Kommt her, ihr Christen, voller Freud","Come here, you Christians, full of joy",,German,certain,,WELS12 265,"O Come, Ye Christians, with All Joy",,
+562,Kirchweihfest,Church Dedication,Epistle,closing stanzas,14,80,84,"Jehovah, Jehovah, Jehovah, deinem Namen","Jehovah, Jehovah, Jehovah, to thy name",,German,,,,,,
+563,Erntefest,Harvest Festival,Gospel and Epistle,opening hymn,2,80,84,"Nun lob, mein Seel, den Herren","Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,
+564,Erntefest,Harvest Festival,Gospel and Epistle,opening hymn,3,80,84,Nun danket alle Gott,Now let all thank God,,German,certain,,LSB 895,Now Thank We All Our God,,
+565,Erntefest,Harvest Festival,Gospel and Epistle,opening hymn,5,80,84,Nun danket all und bringet Ehr,"Now thank, all, and bring honor",,German,certain,,TLH 581,All Ye Who on This Earth Do Dwell,,
+566,Erntefest,Harvest Festival,Gospel and Epistle,chief hymn,178,80,84,"Gott, von dem wir alles haben","God, from whom we [have] everything",,German,certain,,,,"Gott, von dem wir alles",Named as Silesian hymnal (1787) names it so.
+567,Erntefest,Harvest Festival,Gospel and Epistle,closing stanzas,14,80,84,"Jehovah, Jehovah, Jehovah, deinem Namen","Jehovah, Jehovah, Jehovah, to thy name",,German,,,,,,
+568,Erntefest,Harvest Festival,Gospel and Epistle,closing stanzas,2,80,84,"Nun lob, mein Seel, den Herren","Now praise the Lord, my soul",,German,certain,"Nun lob, mein Seel, den Herren",,,,Stanza 4.
+569,Erntefest,Harvest Festival,Gospel and Epistle,chief and closing hymn,6,80,84,Ich singe dir mit Herz und Mund,I sing with heart and mouth,,German,certain,,LSB 737,"Rejoice, My Heart, Be Glad and Sing",,
+570,Bei Mißernte,Harvest Festival,Gospel and Epistle,opening hymn,21,80,84,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,When the harvest has failed.
+571,Bei Mißernte,Harvest Festival,Gospel and Epistle,chief and closing hymn,179,80,84,"Was Gott thut, das ist wohlgethan, so denken Gottes Kinder","What God does, that is well done, so think God's children",,German,certain,,,,"Was Gott tut, das ist wohlgetan, so denken Gottes Kinder","When the harvest has failed. Named as Heczko, Kancjonał (1914) names it so."
+572,Bei Mißernte,Harvest Festival,Gospel and Epistle,chief and closing hymn,505,80,84,Christen erwarten in allerlei Fällen,Christians expect in all manner of cases,,German,,,,,,When the harvest has failed.
+573,Reformationsfest,Reformation (31 Oct),Gospel and Epistle,opening hymn,148,80,84,"Komm heiliger Geist, Herre Gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+574,Reformationsfest,Reformation (31 Oct),Gospel and Epistle,opening hymn,163,80,84,Gott der Vater wohn uns bei,"God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+575,Reformationsfest,Reformation (31 Oct),Gospel and Epistle,chief hymn,170,80,84,Ein feste Burg ist unser Gott,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+576,Reformationsfest,Reformation (31 Oct),Gospel and Epistle,closing hymn,313,80,84,"Erhalt uns, Herr, bei deinem Wort","Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,
+577,Geburts- und Namenstag des Königs,King's Birthday and Name Day (Bavaria),Gospel and Epistle,opening hymn,8,80,84,"Lobe den Herren, den mächtigen König der Ehren","Praise the Lord, the mighty King of honour",,German,certain,,LSB 790,"Praise to the Lord, the Almighty",,
+578,Geburts- und Namenstag des Königs,King's Birthday and Name Day (Bavaria),Gospel and Epistle,chief hymn,180,80,84,"Dir, höchster Herr und König","To thee, highest Lord and King",,German,,,,,,
+579,Geburts- und Namenstag des Königs,King's Birthday and Name Day (Bavaria),Gospel and Epistle,closing hymn,500,80,84,O heilige Dreieinigkeit,O holy Trinity,,German,probable,,TLH 541,"O Blessed, Holy Trinity",,
+580,Geburts- und Namenstag des Königs,King's Birthday and Name Day (Bavaria),Gospel and Epistle,closing hymn,14,80,84,"Jehovah, Jehovah, Jehovah, deinem Namen","Jehovah, Jehovah, Jehovah, to thy name",,German,,,,,,

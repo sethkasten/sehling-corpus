@@ -1,0 +1,75 @@
+# Th. Plügge, "Liturgische und gottesdienstliche Einrichtungen in einem magdeburgischen Dorfe um die Mitte des vorigen Jahrhunderts", Siona 27 (1902), pp. 9-10 and 98-99 (archive.org siona-27: leaf = page + 6). The Lieder-de-tempore of Altenhausen, from memory; the author was organist there 1870-75.
+# page|day as printed|day|part|first line|note     (ADV = each of the four Advent Sundays, PASS = every chief service of Passiontide)
+9|Adventszeit|ADV|opening hymn|Mit Ernst, o Menschenkinder|
+9|1. Advent|Advent 1|chief hymn|Wie soll ich dich empfangen|
+9|2. Advent|Advent 2|chief hymn|Wachet auf, ruft uns die Stimme|
+9|3. Advent|Advent 3|chief hymn|Warum willst du draußen stehen|
+9|4. Advent|Advent 4|chief hymn|Tröstet, tröstet, meine Lieben|
+9|Christvesper am heiligen Abend|Christmas Eve|vespers, opening hymn|Macht hoch die Thür, die Thore weit|
+9|Christvesper am heiligen Abend|Christmas Eve|vespers, before the address|Dies ist die Nacht, da mir erschienen|After vespers the young people sang it again from the tower, with "Vom Himmel hoch, da komm ich her"
+9|Christvesper am heiligen Abend|Christmas Eve|vespers, closing hymn|In dulci jubilo|Sung in the old mixture of Latin and German, with the whole organ and its cymbal star
+9|1. Weihnachtstag|Christmas|opening hymn|Lobt Gott, ihr Christen|
+9|1. Weihnachtstag|Christmas|chief hymn|Gelobet seist du, Jesu Christ|
+9|2. Weihnachtstag|Christmas (Second Day, 26 Dec)|opening hymn|Vom Himmel hoch|
+9|2. Weihnachtstag|Christmas (Second Day, 26 Dec)|chief hymn|Fröhlich soll mein Herze springen|To Crüger's own melody
+9|Neujahr|New Year (Circumcision)|opening hymn|Das alte Jahr vergangen ist|
+9|Neujahr|New Year (Circumcision)|chief hymn|Hilf, Herr Jesu, laß gelingen|
+9|Epiphaniaszeit|Epiphany season|opening or chief hymn|Heiligster Jesu, Heiligungsquelle|EPI
+9|Epiphaniaszeit|Epiphany season|opening or chief hymn|Lasset uns mit Jesu ziehen|EPI
+9|Epiphaniaszeit|Epiphany season|opening or chief hymn|Mir nach, spricht Christus|EPI
+9|Epiphaniaszeit|Epiphany season|opening or chief hymn|Wer ist wohl wie du|EPI
+9|Epiphaniaszeit|Epiphany season|opening or chief hymn|Großer Prophete, mein Herze|EPI
+9|Epiphaniaszeit|Epiphany season|opening or chief hymn|Jesus ist das schönste Licht|EPI
+9|Epiphaniaszeit|Epiphany season|opening or chief hymn|Wie schön leuchtet der Morgenstern|EPI
+10|Estomihi|Quinquagesima (Estomihi)|chief hymn|Allein zu dir, Herr Jesu Christ|
+10|Passionszeit|PASS|opening hymn|Die Seele Christi heil'ge mich|
+10|Invokavit|Lent 1 (Invocavit)|chief hymn|Jesu, deine Passion|
+10|Reminiscere|Lent 2 (Reminiscere)|chief hymn|Ich ruf zu dir, Herr Jesu Christ|
+10|Okuli|Lent 3 (Oculi)|chief hymn|O Durchbrecher aller Bande|
+10|Lätare|Lent 4 (Laetare)|chief hymn|Der Herr ist mein getreuer Hirt|
+10|Judika|Lent 5 (Judica)|chief hymn|Christus, der uns selig macht|
+10|Karfreitag|Good Friday|chief hymn|O Haupt voll Blut und Wunden|
+10|Karfreitag, Nachmittagsgottesdienst|Good Friday|afternoon service, opening hymn|O Welt, sieh hier dein Leben|
+10|Karfreitag, Nachmittagsgottesdienst|Good Friday|afternoon service, between the parts of the Passion|Brich entzwei, mein armes Herze|
+10|Karfreitag, Nachmittagsgottesdienst|Good Friday|afternoon service, after the Passion|Nun giebt mein Jesus gute Nacht|Rist's hymn, all 20 stanzas, sung standing while the bells rang
+98|Ostersonntag|Easter|opening hymn|Erschienen ist der herrlich Tag|
+98|Ostersonntag|Easter|chief hymn|Auf, auf, mein Herz, mit Freuden|
+98|Ostermontag|Easter Monday|opening hymn|O auferstandener Siegesfürst|
+98|Ostermontag|Easter Monday|chief hymn|Jesus, meine Zuversicht|
+98|Jubilate|Easter 3 (Jubilate)|opening hymn|O Heiliger Geist, o Heiliger Gott|JUB
+98|Jubilate|Easter 3 (Jubilate)|chief hymn|Hast du denn, Jesu, dein Angesicht|
+98|Cantate|Easter 4 (Cantate)|opening hymn|O Heiliger Geist, o Heiliger Gott|JUB
+98|Cantate|Easter 4 (Cantate)|chief hymn|Wir Menschen sind zu dem, o Gott|
+98|Rogate|Easter 5 (Rogate)|opening hymn|O Heiliger Geist, o Heiliger Gott|JUB
+98|Rogate|Easter 5 (Rogate)|chief hymn|Dir, dir, Jehovah, will ich singen|
+98|Rogate|Easter 5 (Rogate)|chief hymn|Vater unser im Himmelreich|Added in brackets after "Dir, dir, Jehovah"
+98|Exaudi|Sunday after Ascension (Exaudi)|opening hymn|O Heiliger Geist, o Heiliger Gott|JUB
+98|Exaudi|Sunday after Ascension (Exaudi)|chief hymn|Ihr Kinder des Höchsten, wie steht's um die Liebe|
+98|Himmelfahrt|Ascension|opening hymn|Auf Christi Himmelfahrt allein|
+98|Himmelfahrt|Ascension|chief hymn|Ach wundergroßer Siegesheld|
+98|Pfingstsonntag|Pentecost|opening hymn|O Heiliger Geist, o Heiliger Gott|
+98|Pfingstsonntag|Pentecost|chief hymn|Komm, Heiliger Geist, Herre Gott|
+98|Pfingstmontag|Pentecost Monday|opening hymn|Nun bitten wir den Heilgen Geist|
+98|Pfingstmontag|Pentecost Monday|chief hymn|O Heilger Geist, kehr bei uns ein|
+98|Trinitatisfest|Trinity Sunday|opening hymn|Allein Gott in der Höh|
+98|Trinitatisfest|Trinity Sunday|chief hymn|O heilige Dreieinigkeit|
+98|Trinitatiszeit|Trinity season|chief hymn|Ich ruf zu dir, Herr Jesu Christ|TRI
+98|Trinitatiszeit|Trinity season|chief hymn|O Ewigkeit, du Donnerwort|TRI
+98|Trinitatiszeit|Trinity season|chief hymn|Herzlich lieb hab ich dich, o Herr|TRI
+98|Trinitatiszeit|Trinity season|chief hymn|Eins ist not, ach Herr, dies eine|TRI
+98|Trinitatiszeit|Trinity season|chief hymn|Jehovah ist mein Hirt und Hüter|TRI
+98|Trinitatiszeit|Trinity season|chief hymn|Sei Lob und Ehr dem höchsten Gut|TRI
+98|Trinitatiszeit|Trinity season|chief hymn|Nun lob, mein Seel, den Herren|TRI
+99|Trinitatiszeit|Trinity season|chief hymn|Mir nach, spricht Christus, unser Held|TRI
+99|Trinitatiszeit|Trinity season|chief hymn|O Gott, du frommer Gott|TRI
+99|Trinitatiszeit|Trinity season|chief hymn|Vater unser im Himmelreich|TRI
+99|Trinitatiszeit|Trinity season|chief hymn|Mitten wir im Leben sind|TRI
+99|10. Sonnt. n. Trin.|Trinity 10|opening hymn|Du weinest vor Jerusalem|
+99|10. Sonnt. n. Trin.|Trinity 10|chief hymn|An Wasserflüssen Babylon|
+99|Erntedankfest|Harvest Festival|opening hymn|Lobe den Herren, den mächtigen König|
+99|Erntedankfest|Harvest Festival|chief hymn|Ich singe dir mit Herz und Mund|
+99|Erntedankfest|Harvest Festival|closing hymn|Nun danket alle Gott|
+99|Reformationsfest|Reformation (31 Oct)|opening hymn|O Herre Gott, dein göttlich Wort|
+99|Reformationsfest|Reformation (31 Oct)|chief hymn|Ein feste Burg|
+99|Totenfest|Commemoration of the dead|opening hymn|O wie selig seid ihr doch, ihr Frommen|
+99|Totenfest|Commemoration of the dead|chief hymn|Jerusalem, du hochgebaute Stadt|
