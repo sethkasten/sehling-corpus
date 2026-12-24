@@ -48,6 +48,7 @@ py hymn_tables/merge_ingemann.py
 py hymn_tables/merge_eperjes.py
 py hymn_tables/merge_hymnals.py
 py hymn_tables/merge_anglican.py
+py hymn_tables/day_labels.py         # one label to each day, after the merges
 py hymn_tables/traditions.py         # flags the lists that are not Lutheran; run it last
 ```
 
@@ -737,7 +738,7 @@ day do for any witness. The days take this database's labels:
 - the 1694 handbook's sixth Sunday after the Epiphany has the three hymns of
   the 27th after Trinity, to which it refers the singer;
 - new to the database are `St Matthias (24 Feb)`, from all four, and from
-  the 1694 handbook `St Andrew (30 Nov)`, `St Thomas (21 Dec)`, `Ss Philip
+  the 1694 handbook `St Andrew (30 Nov)`, `St Thomas (21 Dec)`, `SS Philip
   and James (1 May)`, `St Bartholomew (24 Aug)`, the `Rogation days`
   (*Rucous Päiwinä*, which Rimpiläinen equates with the Swedish handbook's
   *gångdagar*) and the `Days of public thanksgiving, fasting and prayer`.

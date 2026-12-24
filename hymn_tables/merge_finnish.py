@@ -19,13 +19,19 @@ twelve at Pentecost. Each handbook is one witness, and all its hymns for a day c
 the several hymns of one day do for any witness.
 
 Each row of a transcription gives the hymn as printed, a literal English gloss of it, the day,
-and the German or Latin hymn the Finnish one translates, where it can be told (the 1669 list takes
-its glosses and identifications from the 1614 rows of the same hymns): 'certain' (the incipit is
-a translation of the original's), 'probable' (it agrees in sense, or is the same psalm's hymn on
-a day that suits it) or 'possible'. Only certain and probable identifications name the hymn
-(canonical(), for export_xlsx.py); a possible one stays a note, and its row, like an unidentified
-one, is named by its Finnish title. common_english is the received English title of an identified
-hymn, literal_english the gloss of the Finnish.
+and the hymn the Finnish one translates, German, Latin, Swedish or Danish, where it can be told (the
+1669 list takes its glosses and identifications from the 1614 rows of the same hymns): 'certain' (the
+incipit is a translation of the original's), 'probable' (it agrees in sense, or is the same psalm's
+hymn on a day that suits it) or 'possible'. Only certain and probable identifications name the hymn
+(canonical() and name(), for export_xlsx.py); a possible one stays a note, and its row, like an
+unidentified one, is named by its Finnish title. common_english is the received English title of an
+identified hymn of the lexicon, literal_english the gloss of the Finnish.
+
+Many of the hymns were first told by the list of the Swedish hymnal of 1695 (Swedish_1695_Psalms_of_the_
+Day.csv), which sets the same hymns on the same days, and by the text of the old Finnish hymnal of 1701 in
+its printing of 1877 (archive.org, suomalainenwirs00unkngoog); the notes give the numbers in both books.
+same_as holds the title of a hymn that the lexicon lacks, as the Swedish list's row of it is named, or, of a
+hymn whose original is not known, the spelling another handbook has, so that the four name it alike.
 
 The days take this database's labels. The handbooks keep the Transfiguration on the 7th Sunday
 after Trinity, and that Sunday's hymns are the Transfiguration's; the 1614, 1629 and 1669
@@ -52,7 +58,7 @@ VIA = 'its gradual hymns'
 # a possible identification is a note, not an identity
 NAMED = ('certain', 'probable')
 NEW_DAYS = {
- 'St Matthias (24 Feb)', 'St Andrew (30 Nov)', 'St Thomas (21 Dec)', 'Ss Philip and James (1 May)',
+ 'St Matthias (24 Feb)', 'St Andrew (30 Nov)', 'St Thomas (21 Dec)', 'SS Philip and James (1 May)',
  'St Bartholomew (24 Aug)', 'Rogation days', 'Days of public thanksgiving, fasting and prayer',
 }
 
@@ -66,19 +72,29 @@ def named(e):
     """the lexicon's hymn of a transcribed row, or None"""
     return e['lexicon'] if e['confidence'] in NAMED and e['lexicon'] else None
 
-_CANON = {}
-def canonical(src):
-    """the lexicon's hymn of a row whose source is one of these lists' ('...; item 47, PDF p. 34)'),
-    or None for a hymn not identified: export_xlsx.py names these rows by their Finnish titles"""
-    if not _CANON:
+_ENTRY = {}
+def _entry(src):
+    """the transcribed row whose source is one of these lists' ('...; item 47, PDF p. 34)')"""
+    if not _ENTRY:
         for w, fn in LISTS:
             for e in entries(fn):
-                _CANON[source(w, e)] = named(e)
-    return _CANON[src]
+                _ENTRY[source(w, e)] = e
+    return _ENTRY[src]
+
+def canonical(src):
+    """the lexicon's hymn of a row, or None: export_xlsx.py then names it by name(src), else by its
+    Finnish title"""
+    return named(_entry(src))
+
+def name(src):
+    """the title of a hymn the lexicon lacks: the Swedish hymnal's list's, or another handbook's spelling of
+    the Finnish one (same_as), or None"""
+    return _entry(src)['same_as'] or None
 
 def rows(known):
     out, report = [], []
     names = {e[0] for e in lexicon.L} | set(lexicon.LATIN_EN)
+    finnish = {e['title'] for _w, fn in LISTS for e in entries(fn)}
     for w, fn in LISTS:
         for e in entries(fn):
             if e['day'] not in known and e['day'] not in NEW_DAYS:
@@ -86,9 +102,13 @@ def rows(known):
             canon = named(e)
             if e['lexicon'] and e['lexicon'] not in names:
                 raise SystemExit(f'merge_finnish: {fn} item {e["seq"]}: {e["lexicon"]!r} is not in the lexicon')
+            if e['same_as'] and (canon or e['same_as'] in names
+                                 or e['confidence'] not in NAMED and e['same_as'] not in finnish):
+                raise SystemExit(f'merge_finnish: {fn} item {e["seq"]}: same_as {e["same_as"]!r} is for a hymn that '
+                                 f'the lexicon lacks, told as certain or probable, or for a handbook\'s spelling')
             com = resolve(canon)[2] if canon else None
             out.append((e['day'], e['title'], e['literal_english'], com, source(w, e)))
-            report.append((w, e['seq'], e['day'], e['title'], canon, e['confidence']))
+            report.append((w, e['seq'], e['day'], e['title'], canon, e['confidence'], e['same_as']))
     return out, report
 
 def main():
@@ -111,12 +131,13 @@ def main():
     c.executemany('INSERT INTO translation_candidates VALUES (?,?,?,?,?)', provenance(new))
     db.commit()
     if '--list' in sys.argv:
-        for w, seq, day, title, canon, conf in report:
-            print(f'  {w[18:]:<20} {seq:>3} {day:<38} {title:<42} {canon or "-"} ({conf or "unidentified"})')
+        for w, seq, day, title, canon, conf, same in report:
+            print(f'  {w[18:]:<20} {seq:>3} {day:<38} {title:<42} {canon or same or "-"} ({conf or "unidentified"})')
     for w in WITNESSES:
         mine = [r for r in report if r[0] == w]
         print(f'{w:<37}: {len(mine)} on {len({r[2] for r in mine})} occasions, '
-              f'{sum(1 for r in mine if r[4])} named by the lexicon')
+              f'{sum(1 for r in mine if r[4])} named by the lexicon, '
+              f'{sum(1 for r in mine if r[6])} by another list\'s title')
     print(f'  days new to the db    : {sorted({r[2] for r in report} - known)}')
     print(f'  hymns new to the db   : {len(new)}  {new}')
     print(f'  total rows now        : {c.execute("SELECT COUNT(*) FROM hymn_prescriptions").fetchone()[0]}')

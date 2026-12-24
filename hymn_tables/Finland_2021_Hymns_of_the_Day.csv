@@ -54,7 +54,7 @@ seq,day_printed,number,stanzas,pdf_page,first_line,author,literal_english,origin
 53,2. sunnuntai loppiaisesta,367,,142,On autuasta Jeesukseen,Johan Ludvig Runeberg 1857,It is blessed in Jesus,"Säll den, vars hopp till Jesum står",Swedish,certain,Epiphany 2,,,,
 54,2. sunnuntai loppiaisesta,345,,142,Jo mahtaisimme yötä ja päivääkin kiittää,Suomalainen 1863,We might well give thanks night and day,,,,Epiphany 2,,,,
 55,2. sunnuntai loppiaisesta,175,,142,Seurakunta koolla on,Pekka Kivekäs,The congregation is gathered,,,,Epiphany 2,,,,
-56,3. sunnuntai loppiaisesta,295,,151,"Oi Herrani, saan luoksesi",Hans Christensen Sthen mahd. 1589,"O my Lord, I may come to you",Herre Jesu Christ! Min Frelser du est,Danish,certain,Epiphany 3,,,,
+56,3. sunnuntai loppiaisesta,295,,151,"Oi Herrani, saan luoksesi",Hans Christensen Sthen mahd. 1589,"O my Lord, I may come to you",Herre Jesu Christ! Min Frelser du est,Danish,certain,Epiphany 3,,TLHy 278,"Lord Jesus Christ, My Savior Blest",
 57,3. sunnuntai loppiaisesta,296,,151,"Sinuhun, Jeesus, ainoaan",Konrad Hubert 1540,"In you, Jesus, alone","Allein zu dir, Herr Jesu Christ",German,certain,Epiphany 3,"Allein zu dir, Herr Jesu Christ",,,
 58,3. sunnuntai loppiaisesta,389,,151,Jumalan haltuun anna,Andreas Oilenius 1734,Give into God's keeping,,,,Epiphany 3,,,,
 59,3. sunnuntai loppiaisesta,481,3,151,"Jumala, käsissäsi",Leena Suutarla 1984,"God, in your hands",,,,Epiphany 3,,,,"the book: ""Jumala, käsissäsi sairaana (3. vsk)""; stanzas 3"
@@ -150,7 +150,7 @@ seq,day_printed,number,stanzas,pdf_page,first_line,author,literal_english,origin
 149,Helluntaipäivä,114,,425,"Oi Pyhä Henki, Jumala","Martti Luther, osittain (säk. 1–2) keskiaikaisen antifonin pohjalta 1524","O Holy Spirit, God","Komm, Heiliger Geist, Herre Gott",German,certain,Pentecost,"Komm, Heiliger Geist, Herre Gott",,,
 150,Helluntaipäivä,117,,425,"Pyhä Henki, lohduttaja",Paul Gerhardt 1647,"Holy Spirit, comforter",O du allersüsste Freude!,German,certain,Pentecost,,ELH 20,"Holy Ghost, Dispel Our Sadness",
 151,Helluntaipäivä,113,,425,"Oi Pyhä Henki, vahvista","Säk. 1 saksalainen 1200-luvulla, säk. 2–4 Martti Luther 1524","O Holy Spirit, strengthen",Nun bitten wir den Heiligen Geist,German,certain,Pentecost,Nun bitten wir den Heiligen Geist,,,
-152,Helluntaipäivä,119,,425,"Henki, armon tuoja",Johann Franck 1653,"Spirit, bringer of grace",Brunn Qvell aller Güter,German,certain,Pentecost,,,,
+152,Helluntaipäivä,119,,425,"Henki, armon tuoja",Johann Franck 1653,"Spirit, bringer of grace",Brunnquell aller Güter,German,certain,Pentecost,,,,
 153,Pyhän Kolminaisuuden päivä,129,,442,Jumala kolmiyhteinen,Latinalainen,"God, three in one",Gud heligste Treenighet,Swedish,certain,Trinity Sunday,,,,
 154,Pyhän Kolminaisuuden päivä,180,,442,Jeesus sanoi omillensa,"Leonard Typpö 1902, 1912",Jesus said to his own,,,,Trinity Sunday,,,,
 155,Pyhän Kolminaisuuden päivä,130,,442,"Jumala, Isä taivaassa","Ruotsalainen 1540-luvulta, pain. 1572","God, Father in heaven",O Herre Gud af himmelrik',Swedish,certain,Trinity Sunday,,,,

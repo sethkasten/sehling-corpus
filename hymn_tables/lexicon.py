@@ -84,7 +84,11 @@ L = [
   'We all believe in one God', 'We All Believe in One True God', None),
  ('Ich glaub an Gott', [r'ich glaub (an|in) gott'],
   'I believe in God', 'I Believe in God (Credo)', None),
- ('Vater unser im Himmelreich', [r'va[dt]e?r unse?r? im h[ei]m+e?l?reich', r'vater unser im himel'],
+ # Freder's Litany in verse: before the hymn on the Lord's Prayer, for which its opening was taken
+ ('Gott Vater in dem Himmelreich', [r'^gott?t? vat[th]?er i(n dem|m) him+elreich'],
+  'God the Father in the kingdom of heaven', None, None),
+ ('Vater unser im Himmelreich', [r'va[dt]e?r unse?r? im h[ei]m+e?l?reich', r'vater unser im himel',
+   r'^unser vat+er im him+elreich'],
   'Our Father in the kingdom of heaven', 'Our Father, Thou in Heaven Above', None),
  ('Christ, unser Herr, zum Jordan kam', [r'christ,? unse?e?r? herre?e? (zum|tom) [ij]ordan'],
   'Christ our Lord came to the Jordan', 'To Jordan Came the Christ, Our Lord', None),
