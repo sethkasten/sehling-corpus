@@ -42,7 +42,7 @@ S = {
     'als christus zu jerusalem': ('orig', 'Alß Christus zu Jerusalem', 'When Christ to Jerusalem (rode in, sitting on an ass)'),
     'auf dich herr ist': ('orig', 'Auff dich HErr ist mein Trawen steiff', 'In thee, Lord, my trust is firm'),
     'aus tiefer noht last': ('same', 'Aus tieffer not last vns zu Gott', 'Frankfurt_Oder_1590_Register', 'Out of deep distress let us (cry) to God'),
-    'da christ sein juenger': ('orig', 'Da Christ sein Jünger hett gespeist', 'When Christ had fed his disciples'),
+    'da christ sein juenger': ('same', 'DO Christ sein Jünger hat gespeisst', 'Herman_1561_Sontags_Evangelia', 'When Christ had fed his disciples'),
     'da es wol gieng': ('orig', 'Da es wol gieng, mein Hertz vnd Sinn', 'When all went well, my heart and mind'),
     'das new jahr lied': ('lex', 'Helft mir Gotts Güte preisen', 'The New Year song'),
     'dich bitten wir': ('orig', 'Dich bitten wir deine Kinder', 'We thy children pray thee'),
@@ -137,7 +137,6 @@ NOTE = {   # what the Riga hymnal says of a song over its text
     'wo gott nicht selbst': f'Psalm 127; the hymnal gives it to Luther ({R}195)'}
 
 # ---- the days ----
-SUN = {'Advent 1': 'Advent 1', 'Advent 2': 'Advent 2', 'Advent 3': 'Advent 3', 'Advent 4': 'Advent 4'}
 EASTER = ['Easter 1 (Quasimodogeniti)', 'Easter 2 (Misericordias Domini)', 'Easter 3 (Jubilate)', 'Easter 4 (Cantate)', 'Easter 5 (Rogate)']
 NAMED = [   # (words in the heading, the day), the first that fits
     ('Weihnachten', 'Christmas'), ('Weynachten', 'Christmas'), ('Christag', 'Sunday after Christmas'), ('nach dem Newen', 'Sunday after New Year'),
@@ -239,7 +238,7 @@ def rows(name):
         if len(heads) == 2: held.append((line, page)); continue
         if held: held_out(held, add); held = []
         add(head, line, page)
-    out = sorted(out, key=lambda r: 0) if not L['cross'].get(MON) else order(out)
+    if L['cross'].get(MON): out = order(out)
     return out, {a: b for a, b in notes.items() if b}
 def held_out(held, add):
     for h in (MON, TUE):

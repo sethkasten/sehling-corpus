@@ -95,7 +95,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **33,657 prescriptions** from **151 witnesses**, 134 of them Lutheran and seventeen the
+The database holds **34,306 prescriptions** from **153 witnesses**, 136 of them Lutheran and seventeen the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -103,7 +103,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 32,830 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 33,479 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -201,7 +201,7 @@ The hymnals and compilations below are Lutheran too.
 ### The hymnal and compilation sources
 
 The table counts the rows whose source names the list. A row that two compilations attest counts for both, so the
-column adds up to 53 more than the 32,830 rows. The sections after the table describe the sources one by one. What a
+column adds up to 53 more than the 33,479 rows. The sections after the table describe the sources one by one. What a
 section says under "What it shows." about the other witnesses counts those that were loaded when it was written: a list
 loaded later is not in the figures. When names of hymns are corrected the figures are counted anew among the same
 witnesses, last in December 2026.
@@ -275,6 +275,8 @@ witnesses, last in December 2026.
 | The *Cithara Sanctorum* (Leipzig, 1737), Tranovský's Czech hymnal, its first register, of the psalms, prayers and songs for the Sunday and feast Gospels and Epistles | 601 | 1 | About four songs on the Gospel and three on the Epistle of each Sunday and feast of the whole year, by first line (in Czech) and the hymnal's song number, with a literal English gloss; named by the German or Latin song it translates where the hymnal's register of its German songs gives one; an old witness in Czech, loaded after Appendix 8.A was frozen, which it does not count |
 | The Swedish hymnal, *Then Swenska Psalm-Boken* (1695; Stockholm: Burchardi Tryckeri, 1697), its psalms between the Epistle and the Gospel of each Sunday and feast | 256 | 1 | Two to six psalms a day, commonly three, printed between the day's Epistle and Gospel, by first words (in Swedish), the hymnal's number and its page, with a literal English gloss; named by the German, Latin or Danish hymn it translates where Högmarck (1736) names one; an old witness in Swedish, loaded after Appendix 8.A was frozen, which it does not count |
 | The Riga church handbook, *Hand-Buch* (Riga: Nöller, 1708), the Swedish handbook of 1693 in German, its psalms and songs for the Sundays, feasts and prayer days | 266 | 1 | The songs to be sung after the Epistle, commonly three a day, by first line, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
+| The Riga hymnal, *Vollständiges Rigisches Gesangbüchlein* (Riga: Schröder, 1643), its list of the songs that suit the Gospels of the feasts and Sundays | 433 | 1 | One to twelve songs a day, by first line and the page of the book, with a literal English gloss; an old German witness, loaded after Appendix 8.A was frozen, which it does not count |
+| Mancelius's Latvian hymnal, *Lettische Geistliche Lieder vnd Psalmen* (Riga: Schröder, 1643), its list of the same title | 216 | 1 | One to eight songs a day, a shorter form of the Riga hymnal's list, by the German title that stands over the Latvian song and the page of the book, with a literal English gloss; an old witness for songs in Latvian, loaded after Appendix 8.A was frozen, which it does not count |
 | Guðbrandur, *Vísnabók* (Hólar, 1612), its psalms on the Sunday Gospels | 75 | 1 | The psalm on the Gospel of each Sunday and feast, Advent to the 27th Sunday after Trinity, by first line, with a literal English gloss and the tune its heading names; Icelandic psalms, each by its own first line; an old witness in Icelandic, which Appendix 8.A does not count |
 | The church order of Riga (1592), its songs for the seasons and the hymns of its Mass | 19 | 1 | The songs its hymnal prints for Christmas, by first line and leaf, and from its register the Easter and Ascension hymns of the leaves this copy lacks; and, from the order of 1530 that it reprints, as Sehling prints it, the German hymns its Mass names after the Alleluia on the ordinary Sundays, Christmas, Easter and Pentecost; Low German and Latin; an old German witness, which Appendix 8.A counts |
 | Heczko, *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich* (Cieszyn, 1865; sixteenth edition, [1914?]), its choice of hymns for the Gospels and Epistles | 722 | 1 | Five hymns for the Gospel and five for the Epistle of each Sunday and holy day, by number, in Polish; named by the hymn they translate where the note and the text show it |
@@ -4258,6 +4260,82 @@ in Estonian. They are not loaded, so that one list is not counted three times.
 **Appendix 8.A.** It is an old witness, loaded after the appendix was frozen. It is in `LATER` in `appendix_8a.py` and is
 not counted.
 
+#### The Riga hymnal and Mancelius's Latvian hymnal (1643)
+
+In 1643 Gerhard Schröder of Riga printed two hymnals with one list of songs for the Sundays and feasts. Both head it
+"Verzeichniß der Gesänge/ so auff die Fest vnd Sontägliche Evangelien durchs gantze Jahr sich schicken zu singen": the
+songs that suit the Gospels of the feasts and Sundays through the whole year.
+
+- *Vollständiges Rigisches Gesangbüchlein* is the city's German hymnal: Göttingen, SUB, 8 H E RIT I, 12936 [3]
+  (PPN786644508), in the public domain. The list is on images 527-546 of the scan, and the alphabetical register follows it
+  (images 547-559).
+- *Lettische Geistliche Lieder vnd Psalmen/ Collecten vnd Gebete*, "for the second time revised, corrected and
+  enlarged", is the Latvian hymnal of Georg Mancelius, court preacher of Courland. It is read in the transcription of the
+  University of Latvia's corpus of early written Latvian ([senie.korpuss.lv](https://senie.korpuss.lv/), `Manc1643_LGL`),
+  which has no page images. The list is on pp. 405B-411B. It calls the songs by the German titles that stand over them in
+  the book.
+
+Neither list says where in the service its songs belong.
+
+**Days.** Both go from Advent to the 27th Sunday after Trinity, with the Purification, the Annunciation, St John the Baptist,
+the Visitation and St Michael. Riga has one to twelve songs to a day, commonly five to nine, Mancelius one to eight,
+commonly three to six. Before the songs many days name a part of the book ("Die Oster Gesänge. Item:"), which is kept in the
+note of the day's rows and is not counted as a song. A day that names only such a part has no row: in the Riga list
+Christmas, New Year and Good Friday, in Mancelius's Christmas, the Sunday after Christmas, Maundy Thursday to Easter
+Tuesday, Pentecost and its third day, and the 25th and 26th Sundays after Trinity. Mancelius's has no heading for Laetare
+and Judica.
+
+A day that calls for the songs named on another day is written out, with a note: the 3rd and 4th Sundays of Advent have the
+songs of the 1st in both lists (six rows each), and in the Riga list Easter Monday and Tuesday have those of Easter Day (four
+rows).
+
+**Reading.** The Riga list was read by eye from the page images. Its pages were compared with the hymnal's alphabetical
+register, and Mancelius's with his. Four misprinted pages are corrected, each with a note: in the Riga list *Erhalt uns,
+Herr, bei deinem Wort* on Trinity Sunday, 212 for 312, *Von Gott will ich nicht lassen* on the 7th Sunday after Trinity,
+292 for 202, and *Keinen hat Gott verlassen* on the 24th, 371 for 271; in Mancelius's *Herr Gott, dich loben wir* on the
+1st Sunday of Advent, 93 for 98. He gives *Wenn wir in höchsten Nöten sein* no page on the 12th Sunday after Trinity, and
+p. 124 is supplied. His book numbers p. 121 "120" a second time, so his list cites the two songs that begin there now
+under one number, now under the other, as it prints them. `tools/registers/README.md` names the files.
+
+`merge_hymnals.py` loads 433 rows on 68 days (`hymn_tables/Riga_1643_Register.csv`) as the witness `Riga hymnal (1643)`,
+with sources such as `Riga hymnal (1643) (via its list of the songs that suit the Gospels of the feasts and Sundays; item
+1, p. 153, PDF p. 527)`, where the PDF page is the image of the scan; and 216 rows on 58 days
+(`hymn_tables/Mancelius_1643_Register.csv`) as `Mancelius's Latvian hymnal (1643)`, with the book's page alone. The notes of
+Mancelius's rows give the first line of the Latvian song.
+
+**Names.** Of the Riga rows 293 are named by the lexicon, 23 by the Lutheran Hymn Index's row and 54 as another witness names
+the song. 63 rows, with 32 songs, take the song's first line as the hymnal prints it on its page; four of the names are
+`probable`. Of Mancelius's rows 179 are named by the lexicon, 9 by the index and 15 by another witness, and 13 (six songs)
+as in the Riga hymnal. *Da Christ sein Jünger hett gespeist*, on Maundy Thursday, is Herman's song on the washing of the
+feet. *Einen Tröster thet er senden*, at Pentecost, is the last two stanzas of *Hilf Gott, dass mir's gelinge* (noted).
+
+**What it shows.** The Riga hymnal's 433 rows give 137 hymns, 105 of them a witness's other than Mancelius. On 277 of its
+431 hymn-and-day pairs such a witness gives the same hymn on the same day: the Meiningen hymnal most often (137), then the
+Reval hymnal (133), the Gotha hymnal and the Striegau hymnal (107 each), the Hildburghausen hymnal (97) and the Coburg
+hymnal (94). *Allein zu dir, Herr Jesu Christ* (17 days), *Nun freut euch, lieben Christen gmein* (15), and *Herr Gott, dich
+loben wir*, *Es ist das Heil uns kommen her* and *Durch Adams Fall ist ganz verderbt* (12 each) are the commonest. 82 of its
+hymns have an English title.
+
+Mancelius's 216 rows give 69 hymns, 63 of them a witness's other than the Riga hymnal, and on 178 of its 215 pairs such a
+witness has the same hymn on the same day: the Reval hymnal most often (115), then the Meiningen hymnal (100) and the
+Striegau hymnal (85). *Nun freut euch, lieben Christen gmein* (9 days) and *Allein zu dir, Herr Jesu Christ* (8) are the
+commonest. 56 of its hymns have an English title.
+
+- *One list in two languages.* 197 of Mancelius's 215 pairs are in the Riga list on the same day, and on 43 of his 58 days
+  every song he names is there. Only one of his 69 hymns is not in the Riga list at all: *Christe, du bist der helle Tag*,
+  on Oculi.
+- *He leaves out what his book does not have.* Of the 69 songs that only the Riga list names, 56 do not stand in his
+  hymnal under their German titles. The 13 that do include *Nun bitten wir den Heiligen Geist* and *Christum wir sollen
+  loben schon*, which stand in the parts of the book that his list calls for as a whole.
+- *The songs of Riga's reformer.* The Riga hymnal gives Andreas Knöpken three psalms that no other witness has: *Preiß
+  mein Seel GOtt deinen HErren* (Psalm 146), *Sihe wie gantz lieblich vnd fein* (Psalm 133) and *Da es wol gieng, mein
+  Hertz vnd Sinn* (Psalm 125). Both lists name them, Mancelius's in Latvian.
+- *Not the handbook's list.* The German handbook printed at Riga in 1708 follows the Swedish hymnal. It shares 52 pairs with
+  the Riga hymnal and 40 with Mancelius.
+
+**Appendix 8.A.** Both are old witnesses, loaded after the appendix was frozen. They are in `LATER` in `appendix_8a.py` and
+are not counted.
+
 #### Guðbrandur's Vísnabók (1612)
 
 Guðbrandur Þorláksson's *Vísnabók* (*Ein Ny Wiisna Bok*, Hólar, 1612), the bishop of Hólar's book of
@@ -5581,7 +5659,7 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 2,480 of the workbook's 7,190 hymns, and 23,272 of its 33,263
+So 2,480 of the workbook's 7,222 hymns, and 23,784 of its 33,912
 prescriptions, have an English title: 191 hymns from the lexicon, 122 from
 the table (57 from the index, 65 from *Hymnoglypt*), 2,122 whose own title
 is English, and 45 by rules 4 and 5. Before, 334 had one.

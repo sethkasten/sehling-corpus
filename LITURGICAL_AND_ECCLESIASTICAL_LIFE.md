@@ -1706,7 +1706,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 33,657 prescriptions from 151 witnesses, in two layers that must be kept apart.
+The database holds 34,306 prescriptions from 153 witnesses, in two layers that must be kept apart.
 Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
@@ -1714,7 +1714,7 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 32,830 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 33,479 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1857,6 +1857,10 @@ Seventeen of the witnesses are Anglican lists, loaded for comparison and flagged
     three a day, in the German handbook for Livonia (Riga, 1708), the Swedish church handbook of 1693
     in German: the Swedish hymnal's list again, with German songs in place of the psalms that have no
     German original;
+  - the songs that suit the Gospels of the feasts and Sundays, a list that two hymnals printed at Riga in
+    1643 share: the city's German hymnal, commonly with five to nine songs a day, and Georg Mancelius's
+    Latvian hymnal, with a shorter choice of three to six, which names the Latvian songs by their German
+    titles;
   - two Slovak lists of hymns for the Sundays after Trinity, in Czech, from Peter Ruščin's table
     of 2023: the register of the *Cithara Sanctorum* printed at Levoča in 1674, and a manuscript
     hymnal of c. 1674–1720;
@@ -29780,6 +29784,12 @@ Then the pastor readeth the epistle. Next a psalm is sung that fitteth the seaso
 pastor readeth the gospel before the altar. Hereupon he singeth with the congregation the Christian
 creed, "We All Believe in One True God"; also, where it is the custom, the psalm "To God the Holy
 Spirit Let Us Pray."
+
+A hymnal could help the pastor to choose. Two printed at Riga in 1643, the city's German hymnal and Georg
+Mancelius's Latvian one, have a list of the songs "so auff die Fest vnd Sontägliche Evangelien durchs
+gantze Jahr sich schicken zu singen", that is, "which it is fitting to sing upon the Gospels of the feasts
+and Sundays through the whole year". The German list commonly names five to nine for a day, the Latvian three
+to six. Neither says where in the service they are to be sung.
 
 Elsewhere the book now chose for the pastor. The Finnish church handbook of 1614 names a gradual hymn
 for each Sunday. The Swedish hymnal of 1695 prints three psalms for most Sundays between the epistle
