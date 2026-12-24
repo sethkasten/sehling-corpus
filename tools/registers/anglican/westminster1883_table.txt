@@ -1,0 +1,70 @@
+# John Troutbeck, ed., The Westminster Abbey Hymn-Book (London: Novello, Ewer, 1883): the hymns printed under each day (running heads and Index of Subjects).
+# The Sundays after Trinity have no hymns of their own: nos. 292-391 stand together as General Hymns.
+# The scan lacks pp. 180-181, with the beginning of no. 161, whose first line is from the index. day label | day as printed | first hymn | last hymn
+Advent 1|First Sunday in Advent|44|47
+Advent 2|Second Sunday in Advent|48|51
+Advent 3|Third Sunday in Advent|52|55
+Advent 4|Fourth Sunday in Advent|56|59
+Christmas|Christmas Day|60|63
+St Stephen|St Stephen's Day|64|64
+St John Evangelist|St John the Evangelist's Day|65|65
+Holy Innocents|The Innocents' Day|66|66
+Sunday after Christmas|Sunday after Christmas|67|70
+New Year's Eve|End of the Year|71|72
+New Year (Circumcision)|Beginning of the Year|73|74
+New Year (Circumcision)|The Circumcision|75|75
+Epiphany|The Epiphany|76|77
+Epiphany 1|First Sunday after the Epiphany|78|81
+Epiphany 2|Second Sunday after the Epiphany|82|85
+Epiphany 3|Third Sunday after the Epiphany|86|89
+Epiphany 4|Fourth Sunday after the Epiphany|90|93
+Epiphany 5|Fifth Sunday after the Epiphany|94|97
+Epiphany 6|Sixth Sunday after the Epiphany|98|101
+Septuagesima|Septuagesima Sunday|102|105
+Sexagesima|Sexagesima Sunday|106|109
+Quinquagesima|Quinquagesima Sunday|110|113
+Ash Wednesday|Ash Wednesday|114|115
+Lent 1|First Sunday in Lent|116|119
+Lent 2|Second Sunday in Lent|120|123
+Lent 3|Third Sunday in Lent|124|127
+Lent 4|Fourth Sunday in Lent|128|131
+Lent 5|Fifth Sunday in Lent|132|135
+Palm Sunday|Palm Sunday|136|139
+Holy Week Monday|Monday before Easter|140|140
+Holy Week Tuesday|Tuesday before Easter|141|141
+Holy Week Wednesday|Wednesday before Easter|142|142
+Maundy Thursday|Thursday before Easter|143|143
+Good Friday|Good Friday|144|147
+Holy Saturday|Easter Even|148|148
+Easter|Easter|149|156
+Easter 1|First Sunday after Easter|157|160
+Easter 2|Second Sunday after Easter|161|164
+Easter 3|Third Sunday after Easter|165|168
+Easter 4|Fourth Sunday after Easter|169|172
+Easter 5|Fifth Sunday after Easter|173|176
+Rogation Days|Rogation Days|177|179
+Ascension|Ascension Day|180|182
+Ascension 1|Sunday after Ascension Day|183|186
+Pentecost|Whitsuntide|187|194
+Trinity Sunday|Trinity Sunday|195|198
+Saints' Days|Saints' Days|199|207
+St Andrew|St Andrew's Day|208|208
+St Thomas|St Thomas the Apostle|209|209
+Conversion of St Paul|The Conversion of St Paul|210|210
+Purification|The Purification of St Mary|211|211
+St Matthias|St Matthias's Day|212|212
+Annunciation|The Annunciation of the Blessed Virgin Mary|213|213
+St Mark|St Mark's Day|214|214
+SS Philip and James|St Philip and St James's Day|215|215
+St Barnabas|St Barnabas the Apostle|216|216
+St John Baptist|St John the Baptist's Day|217|217
+St Peter|St Peter's Day|218|218
+St James|St James the Apostle|219|219
+Transfiguration|The Transfiguration|220|221
+St Bartholomew|St Bartholomew the Apostle|222|222
+St Matthew|St Matthew the Apostle|223|223
+St Michael|St Michael and All Angels|224|224
+St Luke|St Luke the Evangelist|225|225
+SS Simon and Jude|St Simon and St Jude, Apostles|226|226
+All Saints|All Saints' Day|227|227
+Ember Days|Ember Days|249|251

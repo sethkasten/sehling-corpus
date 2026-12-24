@@ -1,0 +1,98 @@
+# Thomas Darling, Hymns for the Church of England (London: Spottiswoode, 1860), "A Table of Hymns for the Sundays, and other Holydays throughout the Year".
+# "Note, that when only one hymn is required for any day, the first hymn may be considered as the one most appropriate for the day."
+# day label | day as printed | PDF page | numbers as printed (Roman)
+Advent 1|Sundays of Advent: First|11|xiv xv xvi xvii xc
+Advent 2|Second|11|xviii xix xvi cxxii
+Advent 3|Third|11|xx xxi liii cxix
+Advent 4|Fourth|11|xxii xx xxi xli
+Sunday after Christmas|Sundays after Christmas: First|11|xxvii xxiv xxv xxvi
+Christmas 2|Second|11|xxxii xxvi xxviii viii
+Epiphany 1|Sundays after the Epiphany: First|11|xxxviii xxxiii xxxvi xc
+Epiphany 2|Second|11|xxxix xxxiii xxvii xxxiv
+Epiphany 3|Third|11|xl xxxiii viii xxxv
+Epiphany 4|Fourth|11|xli xxxiii xxxviii xxxiv
+Epiphany 5|Fifth|11|xlii cvi xxxv xix
+Epiphany 6|Sixth|11|xliii xiv xliv xvi
+Septuagesima|Septuagesima|11|xlv xlvi xlvii cxx
+Sexagesima|Sexagesima|11|xlviii xlvi lvii xcix
+Quinquagesima|Quinquagesima|11|xlix xlvi xxxix xlii
+Lent 1|Sundays in Lent: First|11|liii xlviii lii xcix
+Lent 2|Second|11|liv xxxix xcviii cix
+Lent 3|Third|11|lv xlix c cxv
+Lent 4|Fourth|11|lvi liv cxii lxvii
+Lent 5|Fifth|11|lvii xxxix lxiii cx
+Palm Sunday|Sunday next before Easter|11|lviii lix lx lxi
+Easter|Easter day|11|lxix lxx lxxi lxxii lxxiii lxxiv cxvi
+Easter 1|Sundays after Easter: First|11|lxxv lxix lxx lxxi
+Easter 2|Second|11|lxxvi lxxi lxxiv cxxi
+Easter 3|Third|11|lxxvii lxxi lxxv lxi
+Easter 4|Fourth|11|lxxviii lxxi lxxv lxxvii
+Easter 5|Fifth|11|lxxix lxxvii lxxviii civ
+Ascension 1|Sunday after Ascension day|12|lxxxiv lxxxi lxxxii lxxxiii
+Pentecost|Whitsunday|12|lxxxv lxxxvi lxxxvii lxxxviii lxxxix xc civ
+Trinity Sunday|Trinity Sunday|12|xci xcii xciii xciv
+Trinity 1|Sundays after Trinity: First|12|xcv xci cxxi cxxii
+Trinity 2|Second|12|xcvi xciii cxxxii cxxxiv
+Trinity 3|Third|12|xcvii xlii xciv
+Trinity 4|Fourth|12|xcviii lxxxix cxxii xiv
+Trinity 5|Fifth|12|xcix xcvii liii xc
+Trinity 6|Sixth|12|c xcviii lxiv lxiii
+Trinity 7|Seventh|12|ci xxxv xcix xcvii
+Trinity 8|Eighth|12|cii cxxi cxxii xl
+Trinity 9|Ninth|12|ciii cxxxii lxvii lxxxix
+Trinity 10|Tenth|12|civ xiv liv xc
+Trinity 11|Eleventh|12|cv xciv cii cxlvii
+Trinity 12|Twelfth|12|cvi xcv lvii cxxii
+Trinity 13|Thirteenth|12|cvii c xcviii civ
+Trinity 14|Fourteenth|12|cviii xcix lxvii xciv
+Trinity 15|Fifteenth|12|cix cxxxii lxxxix xc
+Trinity 16|Sixteenth|12|cx xxxix cxxi xxx
+Trinity 17|Seventeenth|12|cxi xxxv lxii cvii
+Trinity 18|Eighteenth|12|cxii lv cxxiv xxix
+Trinity 19|Nineteenth|12|cxiii ci xxxvi civ
+Trinity 20|Twentieth|12|cxiv cxliii xxxv xcix
+Trinity 21|One and twentieth|12|cxv xlii xxxix xxix
+Trinity 22|Two and twentieth|12|cxvi cxiii cxxii c
+Trinity 23|Three and twentieth|12|cxvii xcvi lxii xxxix
+Trinity 24|Four and twentieth|12|cxviii cxliv cxxii xiv
+Trinity 25|Five and twentieth|12|cxix xli cxlviii lxvii
+Trinity 26|Six and twentieth|12|cxx cxlvi cxlix xcix
+St Andrew|S. Andrew the Apostle|13|xxxvi xxix cxliv cl
+St Thomas|S. Thomas the Apostle|13|cxliv xcvii cx cl
+Christmas|Christmas day|13|xxiii xxiv xxv xxvi xxvii i
+St Stephen|S. Stephen the Martyr|13|xxix xxvi xcvii cxliii
+St John Evangelist|S. John the Evangelist|13|xxx xxvi cxvii cxliv
+Holy Innocents|The Innocents|13|xxxi xxvi cxi cxxi
+New Year (Circumcision)|The Circumcision of Christ|13|xxviii xxxii xxvi viii
+Epiphany|The Epiphany|13|xxxiii xxxiv xxxvi xxxvii xxvi
+Conversion of St Paul|The Conversion of S. Paul|13|xcvii xlii lxiv xc
+Purification|The Purification of the blessed Virgin Mary|13|xliv xiv cxxii
+Ash Wednesday|Ash Wednesday|13|l li lii xcix
+St Matthias|S. Matthias the Apostle|13|xxxvi xxix cxlv liii
+Annunciation|The Annunciation|13|lx lxvii lxxvii
+Holy Week Monday|Monday before Easter|13|lix lviii lvii cxii
+Holy Week Tuesday|Tuesday before Easter|13|lxi xlii cx cxxix
+Holy Week Wednesday|Wednesday before Easter|13|lxii xxxix xcvii cix
+Maundy Thursday|Thursday before Easter|13|lxiii lxvii cxxv cxxxv
+Good Friday|Good Friday|13|lxiv lxv lxvi lxvii lvii lx lxii
+Holy Saturday|Easter even|13|lxviii lxvii xcix cxxxiv
+Easter Monday|Monday in Easter week|13|lxxiii lxix lxx lxxii
+Easter Tuesday|Tuesday in Easter week|13|lxxiv lxix lxx cxxi
+St Mark|S. Mark the Evangelist|13|cxlii xxxv cxliv cxxi
+SS Philip and James|S. Philip and S. James the Apostles|13|xxxvi cxliv xcvii lxxvii
+Ascension|The Ascension day|13|lxxx lxxxi lxxxii lxxxiii cxxxii cxxxiv
+Pentecost Monday|Monday in Whitsun week|13|lxxxix cii civ cxxi
+Pentecost Tuesday|Tuesday in Whitsun week|13|xc cxiii cxxii lxxvi
+St Barnabas|S. Barnabas the Apostle|13|xxxvi xxix lxxxvii cl
+St John Baptist|S. John Baptist|13|cxxxiv xxii xcix cxix
+St Peter|S. Peter the Apostle|13|xxxvi xxxv xxix cl
+St James|S. James the Apostle|13|xcvii xxix cxliv cl cxxxiv
+St Bartholomew|S. Bartholomew the Apostle|13|xxxvi xxix liii cxxii
+St Matthew|S. Matthew the Apostle|13|xxxvi xxix cxliv cxlii
+St Michael|S. Michael and all Angels|13|cxxxv xci xcvi xlvi
+St Luke|S. Luke the Evangelist|13|cxlii xxxv lxvii cxliv
+SS Simon and Jude|S. Simon and S. Jude the Apostles|13|xxxvi xxxv cxliv cl
+All Saints|All Saints|13|cxliii cxliv cxlv cxlvii cxlviii cxlix cxxx
+# from "Hymns for the vigils, fasts, and days of abstinence" (the vigils, the forty days of Lent and the Fridays are not taken)
+Ember Days|The Ember days|14|xxxvi liii cxv
+Rogation Days|The Rogation days|14|lxxvii liv

@@ -1,0 +1,100 @@
+# number | first line
+1|Day of wrath! that awful day
+2|The Lord will come! the earth shall quake
+3|Hark! an awful voice is sounding
+4|On Jordan's bank the Baptist's cry
+5|Creator of the stars of night
+6|Be present, ye faithful
+7|While shepherds watch'd their flocks by night
+8|Hark! the Herald-angels sing
+9|God from on high hath heard
+10|O God, Thy soldiers' crown and guard
+11|The loved disciple of the Lord
+12|Thou! who gav'st Thy servant grace
+13|The Hymn for infant martyrs raise
+14|Hail, ye flowers of martyrdom
+15|The year begins with Thee
+16|Why, cruel Herod, rage and fear
+17|Bethlehem! earth's noblest cities
+18|Alleluia! best and sweetest
+19|O Thou who by a star didst guide
+20|O Jesu! Creator of the world
+21|Maker of earth, to Thee alone
+22|Source of light and life divine
+23|Once more the solemn season calls
+24|Saviour, when in dust to Thee
+25|Brightness of the Father's glory
+26|Gracious Father, bend Thine ear
+27|Glory and praise to Thee, Redeemer blest
+28|Ride on! ride on in majesty
+29|Forth goes the standard of our King
+30|By the Cross, sad vigil keeping
+31|Of that glorious Body broken
+32|In our Lord's atoning grief
+33|King of angels! Lord of grace
+34|All is o'er, the pain, the sorrow
+35|At the Lamb's high feast we sing
+36|Jesus Christ is risen to-day
+37|Come, and with the early morning
+38|Gaze! ye heavenly choirs descending
+39|Jesu! Lord of heavenly grace
+40|Christ is become our Paschal Lamb
+41|O Christ, above all glory seated
+42|Thou, Christ! Thy work hast done
+43|Ruler of the hosts of light
+44|O Thou, gone up our Harbinger
+45|Come, Holy Ghost! our souls inspire
+46|Creator! Spirit! Lord of grace
+47|Holy, Holy, Holy! Lord God Almighty
+48|Father of all, to Thee we raise
+49|Hosanna to the living Lord
+50|Ere the waning light decay
+51|When our heads are bow'd with woe
+52|Lord! in this Thy mercy's day
+53|O Christ, our hope, our heart's desire
+55|Lamb of God! for sinners slain
+56|Thee we adore, O hidden Saviour, Thee
+57|King Eternal! Lord of grace
+58|Jerusalem! blest city
+59|Brief life is here our portion
+60|Creator of mankind
+61|O God, of all the strength and stay
+62|Almighty God, Thy throne above
+63|Creator of the light supreme
+64|Maker of all things, God most High
+65|All praise to Thee, my God, this night
+66|'Tis for conquering kings to gain
+67|The day is past and gone
+68|Sun of my soul! Thou Saviour dear
+69|O Thou Almighty source of love
+70|Before the ending of the day
+71|Rock of ages! cleft for me
+72|Now that the daylight fills the sky
+73|O God, our Help in ages past
+74|Jesu! the very thought is sweet
+75|God, the Lord of place and time
+76|God, that madest earth and heaven
+77|Jesu! the very thought of Thee
+78|Ye servants of the Lord
+79|Praise the Lord! ye heavens, adore Him
+80|Awake, my soul, and with the sun
+81|Around the throne of God a band
+82|Oh! what, if we are Christ's
+83|When storms and tempests o'er us roll
+84|Thou, the Father's Image blest
+85|Jesu! Lover of our souls
+86|How great the wonders of the Cross
+87|Thrice Holy God of wondrous might
+88|Blessed city, heavenly Salem
+89|Word of God above
+90|Christ is gone up: yet ere He passed
+91|Father of Mercies, God of Love
+92|As now the sun's declining rays
+93|The Eternal Spirit's gifts
+94|Ye servants of a martyr'd Lord
+95|Sion! ope thy hallowed gates
+96|Virgin-born! we bow before Thee
+97|Behold! the messengers of Christ
+98|Lo! from the desert homes
+99|Where the angelic hosts adore Thee
+100|Those whom one glory crowns above

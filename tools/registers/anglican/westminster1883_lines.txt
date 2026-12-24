@@ -1,0 +1,188 @@
+# number | first line | PDF page
+44|The Lord is come! On Syrian soil|80
+45|Hark, an awful voice is sounding|82
+46|Lo, He comes, with clouds descending|83
+47|O quickly come, dread Judge of all|84
+48|When Christ from Heaven came down of old|85
+49|A stronghold sure our God remains|86
+50|Ye faithful few of Israel's captive days|88
+51|Jesus shall reign where'er the sun|89
+52|On Jordan's bank the Baptist's cry|90
+53|O Saviour, is Thy promise fled|91
+54|Lord, her watch Thy Church is keeping|92
+55|When Christ the Lord would come on earth|93
+56|Hark! the glad sound, the Saviour comes|94
+57|Come, Thou Saviour long-expected|94
+58|When came in flesh the Incarnate Word|95
+59|Great God, what do I see and hear|96
+60|Hark! the herald-angels sing|97
+61|Christians, awake! salute the happy morn|99
+62|O come, all ye faithful|101
+63|While shepherds watched their flocks by night|102
+64|The Son of God goes forth to war|103
+65|Come, let us join our friends above|105
+66|Glory to Thee, O Lord|106
+67|The race that long in darkness pined|107
+68|It came upon the midnight clear|108
+69|When Thou, O Lord, in flesh wert drest|109
+70|A few more years shall roll|110
+71|For Thy mercy and Thy grace|112
+72|O God, our help in ages past|113
+73|While with ceaseless course the sun|114
+74|Harp, awake, tell out the story|115
+75|The year begins with Thee|117
+76|Brightest and best of the sons of the morning|118
+77|Bright was the guiding star that led|119
+78|Hail to the Lord's Anointed|120
+79|How beauteous are their feet|121
+80|When all Thy mercies, O my God|122
+81|Within the Father's house|123
+82|Sons of men, behold from far|124
+83|Thou, Whose Almighty word|125
+84|Ye servants of the Lord|126
+85|All praise to Thee, O Lord|127
+86|As with gladness men of old|128
+87|Jesus, Thy Church with longing eyes|129
+88|Lord, how joyful 'tis to see|130
+89|Fierce raged the storm of wind|131
+90|Bethlehem, of noblest cities|132
+91|Light of the lonely pilgrim's heart|133
+92|Jesu, lover of my soul|134
+93|O Lord of health and life, what tongue can tell|135
+94|Light of those whose dreary dwelling|137
+95|To bless Thy chosen race|137
+96|Eternal Beam of Light Divine|138
+97|Not by Thy mighty Hand|139
+98|Songs of thankfulness and praise|140
+99|Where shall we find the Lord|142
+100|O for a heart to praise my God|144
+101|The Son of Man shall come|145
+102|The spacious firmament on high|146
+103|There is a book, who runs may read|147
+104|O Thou, to Whose all-searching sight|148
+105|Lord, give me light to do Thy work|149
+106|O Lord, how happy should we be|151
+107|As pants the hart for cooling streams|152
+108|Commit thou all thy griefs|152
+109|Almighty God, Thy Word is cast|154
+110|Love Divine, all love excelling|155
+111|Gracious Spirit, Holy Ghost|156
+112|Lord, how little do we know|157
+113|Where high the Heavenly Temple stands|158
+114|O Lord, turn not Thy face away|159
+115|Just as I am, without one plea|160
+116|Lord, in this Thy mercy's day|161
+117|From lowest depths of woe|162
+118|O help us, Lord, each hour of need|163
+119|Christian, seek not yet repose|164
+120|Come, let us to the Lord our God|165
+121|Have mercy, Lord, on me|166
+122|O Thou from Whom all goodness flows|167
+123|When gathering clouds around I view|168
+124|Lord of mercy and of might|169
+125|Weary of earth, and laden with my sin|170
+126|Lord, have mercy when we strive|172
+127|O Thou, the contrite sinner's Friend|173
+128|Lord, when we bend before Thy throne|174
+129|Heal me, my Saviour, heal|175
+130|How shall a contrite spirit pray|176
+131|Jesu, Lord, we kneel before Thee|177
+132|Take up thy cross, the Saviour said|178
+133|Son of Man, to Thee we cry|179
+134|Lord, as to Thy dear Cross we flee|180
+135|Rock of Ages, cleft for me|181
+136|All glory, laud, and honour|182
+137|Hosanna to the living Lord|184
+138|Praise to the Holiest in the height|185
+139|Ride on, ride on in majesty|186
+140|Saviour, when in dust to Thee|187
+141|There is a fountain filled with Blood|188
+142|When, wounded sore, the stricken soul|190
+143|When the Paschal evening fell|191
+144|Go to dark Gethsemane|193
+145|When I survey the wondrous Cross|194
+146|Bound upon the accursed Tree|195
+147|Where shall we learn to die|196
+148|All is o'er: the pain, the sorrow|199
+149|Jesus Christ is risen to-day|200
+150|Christ the Lord is risen to-day|200
+151|Now morning lifts her dewy veil|201
+152|There is a land of pure delight|203
+153|At the Lamb's high feast we sing|204
+154|All hail the power of Jesu's Name|205
+155|Sing, with all the sons of glory|206
+156|We sing His love, Who once was slain|207
+157|The world is very evil|209
+158|Jesus lives!—thy terrors now|210
+159|O God of Hosts, the mighty Lord|211
+160|Hallelujah! Hallelujah! hearts to Heaven and voices raise|212
+161|Brief life is here our portion|212
+162|There is a blessed home|214
+163|Sing we the song of those who stand|215
+164|Jesus, the Shepherd of the sheep|216
+165|For thee, O dear, dear country|217
+166|For ever with the Lord|219
+167|Come, labour on|220
+168|Praise the Lord, ye heavens, adore Him|222
+169|Jerusalem the golden|223
+170|O God, Thy grace and blessing give|224
+171|Far from these narrow scenes of night|225
+172|Come, Holy Spirit, come|226
+173|From Egypt's bondage come|228
+174|Songs of praise the angels sang|229
+175|Let me be with Thee where Thou art|230
+176|Lord, in Thy Name Thy servants plead|230
+177|O Throned, O Crowned with all renown|231
+178|We thank Thee, Lord, for this fair earth|233
+179|Yes, God is good; in earth and sky|234
+180|Lift up your heads, eternal gates|235
+181|Hail the day that sees Him rise|236
+182|See the Conqueror mounts in triumph|237
+183|The eternal gates lift up their heads|241
+184|O Christ, Who hast prepared a place|242
+185|Thou art gone up on high|243
+186|He is gone—beyond the skies|244
+187|Come, Holy Ghost, our souls inspire|246
+188|Come, gracious Spirit, heavenly Dove|247
+189|Come, Holy Spirit, from above|248
+190|When God of old came down from Heaven|249
+191|Our blest Redeemer, ere He breathed|250
+192|Spirit of mercy, truth, and love|251
+193|Spirit of God, that moved of old|252
+194|Spirit unseen, our spirit's home|252
+195|Holy, holy, holy, Lord God Almighty|255
+196|Father of Heaven, Whose love profound|256
+197|Round the Lord in glory seated|257
+198|Three in One, and One in Three|258
+199|Art thou weary, art thou languid|258
+200|Come, let us join our cheerful songs|260
+201|Hark! the sound of holy voices, chanting at the crystal sea|260
+202|How bright these glorious spirits shine|262
+203|Lo, round the throne, at God's right hand|264
+204|Palms of glory, raiment bright|265
+205|There is a river, deep and broad|266
+206|Who are these in bright array|267
+207|Who are these, like stars appearing|268
+208|Jesus calls us;—o'er the tumult|269
+209|We walk by faith, and not by sight|270
+210|Lord, a Saviour's love displaying|270
+211|Blest are the pure in heart|271
+212|Guide Thou, O God, the guardian hands|272
+213|Lord, if Thou Thy grace impart|273
+214|Beset with snares on every hand|274
+215|Thou art the Way, by Thee alone|275
+216|O Thou, Who camest from above|276
+217|Who shall be the last great Seer|277
+218|O Thou, Who makest souls to shine|278
+219|Thou boundless source of every good|279
+220|Master, it is good to be|280
+221|With trembling awe the chosen three|282
+222|Pour down Thy Spirit, gracious Lord|283
+223|Eternal God, we look to Thee|284
+224|Father, before Thy throne of light|285
+225|Guide us, O Thou great Jehovah|286
+226|Try us, O God, and search the ground|287
+227|The Church's one Foundation|288
+249|Lord of the Church, we humbly pray|312
+250|Lord, pour Thy Spirit from on high|313
+251|Ye sons of earth, prepare the plough|314

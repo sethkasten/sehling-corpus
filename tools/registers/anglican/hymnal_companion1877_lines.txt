@@ -1,0 +1,457 @@
+# number | first line
+1|Awake, my soul, and with the sun
+2|O Jesu, Lord of heavenly grace
+3|New every morning is the love
+4|My God, how endless is thy love
+5|Lord, teach us how to pray aright
+6|Christ, whose glory fills the skies
+7|Jesu, Sun of righteousness
+8|O thou who camest from above
+9|Come to me, Lord, when first I wake
+10|Come to the morning prayer
+11|My God, is any hour so sweet
+12|Forth in thy name, O Lord, I go
+13|Abide with me; fast falls the eventide
+14|Father, again in Jesus' name we meet
+15|All praise to thee, my God, this night
+16|Sun of my soul, thou Saviour dear
+17|Jesu, still lead on
+18|Lead, kindly light
+19|At even, ere the sun was set
+20|The sun is sinking fast
+21|The day, O Lord, is spent
+22|The day is past and over
+23|Saviour, breathe an evening blessing
+24|What though my frail eyelids refuse
+25|Sweet Saviour, bless us ere we go
+26|God, that madest earth and heaven
+27|Through the day thy love has spared us
+28|Lord, in the day thou art about
+29|One sweetly solemn thought
+30|There is an eye that never sleeps
+31|Father, by thy love and power
+32|Peace, perfect peace, in this dark world of sin
+33|Holy, holy, holy, Lord God Almighty
+34|Bright the vision that delighted
+35|Saviour, when in dust to thee
+36|When our heads are bow'd with woe
+37|Lord of mercy and of might
+38|Great King of nations, hear our prayer
+39|God, the all-terrible King, who ordainest
+40|O thou that dwell'st in the heavens high
+41|Dread Jehovah, God of nations
+42|Lord, cause thy face on us to shine
+44|O Spirit of the living God
+45|Before Jehovah's awful throne
+46|Now thank we all our God
+47|Praise to God, immortal praise
+48|Praise, O praise our God and King
+49|Lord of the harvest, thee we hail
+51|Come, ye thankful people, come
+53|Rejoice to-day with one accord
+54|Hark, the glad sound, the Saviour comes
+55|Joy to the world, the Lord is come
+56|Draw nigh, draw nigh, Emmanuel
+57|Ye servants of the Lord
+58|Hark, 'tis the watchman's cry
+59|Thou Judge of quick and dead
+60|O quickly come, dread Judge of all
+61|The church has waited long
+62|The Lord will come, the earth shall quake
+63|That day of wrath, that dreadful day
+64|Lo, he comes with clouds descending
+65|Day of judgment, day of wonders
+66|Great God, what do I see and hear
+67|The Lord of might from Sinai's brow
+68|Day of wrath, O day of mourning
+69|The mighty God, the Lord hath spoken
+70|Rejoice, all ye believers
+71|Thou art coming, O my Saviour
+72|Ten thousand times ten thousand
+73|While shepherds watch'd their flocks by night
+74|Of the Father's love begotten
+75|O Saviour, whom this holy morn
+76|Christians, awake, salute the happy morn
+77|O come, all ye faithful
+78|Hark, the herald angels sing
+79|Joy fills our inmost heart to-day
+80|Angels from the realms of glory
+81|Who is this, so weak and helpless
+82|A few more years shall roll
+83|O God, the rock of ages
+84|For thy mercy and thy grace
+85|Days and moments quickly flying
+86|The year begins with thee
+87|Conquering kings their titles take
+88|My times are in thy hand
+89|O God of Bethel, by whose hand
+90|Now, gracious Lord, thine arm reveal
+91|O thou, who by a star didst guide
+92|Sons of men, behold from far
+93|As with gladness men of old
+94|Brightest and best of the sons of the morning
+95|Hail, thou source of every blessing
+96|Come, thou long-expected Jesus
+97|How beauteous are their feet
+98|To bless thy chosen race
+99|Arm of the Lord, awake, awake
+100|Hark, the swelling breezes
+101|Lift up your heads, ye gates of brass
+102|Behold the mountain of the Lord
+103|Zion's King shall reign victorious
+106|Jesus shall reign where'er the sun
+107|O'er the gloomy hills of darkness
+108|Sow in the morn thy seed
+110|Lord, her watch thy church is keeping
+112|From Greenland's icy mountains
+113|Hail to the Lord's anointed
+114|O brothers, lift your voices
+115|Hark, the song of Jubilee
+116|Hills of the north, rejoice
+117|Lord of all power and might
+118|Thou, whose almighty word
+119|Approach, my soul, the mercy-seat
+120|O Lord, turn not thy face from me
+121|When wounded sore the stricken soul
+122|O Jesu, Saviour of the lost
+123|Lord, when we bend before thy throne
+124|O thou from whom all goodness flows
+125|Come, let us to the Lord our God
+126|As pants the hart for cooling streams
+127|How shall a contrite spirit pray
+128|A broken heart, my God, my King
+129|Come, weary souls, in Christ your Lord
+130|O thou, to whose all-searching sight
+131|And dost thou say, Ask what thou wilt
+132|Weary of wandering from my God
+133|Rock of ages, cleft for me
+134|Not all the blood of beasts
+135|Far from my heavenly home
+136|No, not despairingly
+137|I could not do without thee
+138|Just as I am, without one plea
+139|O thou, the contrite sinner's Friend
+140|Jesu, lover of my soul
+141|I was a wandering sheep
+142|Art thou weary, art thou languid
+143|In the hour of trial
+144|I lay my sins on Jesus
+145|I need thee, precious Jesu
+146|Depth of mercy, can there be
+147|O for a closer walk with God
+148|Sinful, sighing to be blest
+149|Weary of earth, and laden with my sin
+150|Revive thy work, O Lord
+155|My God, my Father, dost thou call
+156|O Jesu, thou art standing
+158|Souls of men, why will ye scatter
+159|Jesus, I will trust thee
+160|All glory, laud, and honour
+161|Ride on, ride on in majesty
+162|A pilgrim through this lonely world
+163|Behold the Lamb of God, who bore
+164|Go to dark Gethsemane
+165|Great High Priest, we see thee stooping
+166|See the destined day arise
+167|When I survey the wondrous cross
+168|We sing the praise of him who died
+169|Cling to the Crucified
+170|O come and mourn with me awhile
+171|Sweet the moments, rich in blessing
+172|O sacred Head, once wounded
+173|Bound upon the accursed tree
+174|Hark, the voice of love and mercy
+175|Hail, thou once despised Jesus
+176|Sabbath of the saints of old
+177|The happy morn is come
+178|Awake, glad soul, awake, awake
+179|Welcome, happy morning
+180|The strife is o'er, the battle done
+181|Blow ye the trumpet, blow
+182|Christ the Lord is risen to-day
+183|Jesus Christ is risen to-day
+184|Again the Lord of life and light
+185|Jesus lives; no longer now
+186|The day of resurrection
+187|Hallelujah, hallelujah, hearts to heaven
+188|Come, condescending Saviour, come
+189|This is the day of light
+190|Hosanna to the living Lord
+191|O day of rest and gladness
+192|Welcome, sweet day of rest
+193|This is the day the Lord hath made
+194|Blest day of God, how calm, how bright
+195|Sweet is the work, my God, my King
+197|Our day of praise is done
+198|Ere another Sabbath's close
+199|O Lord, within thy sacred gates
+200|Great Shepherd of thy people, hear
+201|To thy temple I repair
+202|Pleasant are thy courts above
+203|Come, my soul, thy suit prepare
+204|Lord of the worlds above
+205|From every stormy wind that blows
+206|Great God, indulge my humble claim
+207|Jesu, where'er thy people meet
+208|In thy name, O Lord, assembling
+209|We love the place, O Lord
+210|Lo, God is here, let us adore
+211|Not unto us, but thee, O Lord
+212|Prayer is the soul's sincere desire
+213|What various hindrances we meet
+214|Saviour, again to thy dear name we raise
+215|Lord, dismiss us with thy blessing
+216|May the grace of Christ our Saviour
+217|Hail the day that sees him rise
+218|He is gone, a cloud of light
+219|The Head that once was crown'd with thorns
+220|O Christ, thou hast ascended
+221|Our Lord is risen from the dead
+222|See, the Conqueror mounts in triumph
+223|Where high the heavenly temple stands
+224|Thou art gone up on high
+225|Crown him with many crowns
+226|O Christ, the Lord of heaven, to thee
+227|Let me be with thee where thou art
+228|O for the robes of whiteness
+229|As when the weary traveller gains
+230|Jerusalem, my happy home
+231|Far from these narrow scenes of night
+232|There is a land of pure delight
+233|There is a blessed home
+234|Those eternal bowers
+235|I have a home above
+236|There is no night in heaven
+237|For ever with the Lord
+238|The sands of time are sinking
+239a|Brief life is here our portion
+239b|For thee, O dear, dear country
+239c|Jerusalem the golden
+240|For ever, beatific word
+241|Spirit of mercy, truth, and love
+242|Spirit of truth, on this thy day
+243|When God of old came down from heaven
+244|My Saviour, can it ever be
+245|Come, gracious Spirit, heavenly Dove
+246|Spirit divine, attend our prayers
+247|Come, Holy Spirit, heavenly Dove
+248|Creator Spirit, by whose aid
+249|Lord God, the Holy Ghost
+250|Come, Holy Spirit, come
+251|Come, thou Holy Paraclete
+252|Come to our dark nature's night
+253|Our blest Redeemer, ere he breathed
+254|Father of heaven, whose love profound
+256|Three in One, and One in Three
+257|Father of heaven above
+258|Mighty Father, blessed Son
+259|O Lord, thy mercy, my sure hope
+260|The heavens declare thy glory
+261|Father of mercies, in thy word
+262|There is a book, who runs may read
+263|O Word of God incarnate
+264|O God, our help in ages past
+265|O for a faith that will not shrink
+266|My faith looks up to thee
+267|I heard the voice of Jesus say
+268|We saw thee not when thou didst come
+269|Now I have found the ground wherein
+270|My hope is built on nothing less
+271|Change is our portion here
+273|I know that my Redeemer lives
+274|Jesu, thy blood and righteousness
+275|There is a fountain fill'd with blood
+276|When I can read my title clear
+277|Father, whate'er of earthly bliss
+278|God moves in a mysterious way
+279|Begone, unbelief, my Saviour is near
+280|O Rock of Ages, since on thee
+281|O Lord my God, do thou thy holy will
+282|Thine for ever, God of love
+283|Through the love of God our Saviour
+284|Glorious things of thee are spoken
+285|The church's one foundation
+286|Jesus, the very thought is sweet
+287|Jesu, the very thought of thee
+288|Jesu, these eyes have never seen
+289|Jesu, my Lord, my God, my all
+290|How sweet the name of Jesus sounds
+291|There is a name I love to hear
+292|My blessed Saviour, is thy love
+293|With joy we meditate the grace
+294|My God, the spring of all my joys
+295|Love divine, all love excelling
+296|O love divine, how sweet thou art
+297|Hark, my soul, it is the Lord
+298|From the guiding star that led
+299|Thee will I love, my strength, my tower
+300|He gave me back the bond
+301|We love thee, Lord, yet not alone
+302|When this passing world is done
+303|Lord, as to thy dear cross we flee
+304|I gave my life for thee
+305|O for a heart to praise my God
+306|Thou art the way; to thee alone
+307|O Saviour, may we never rest
+308|The dove let loose in eastern skies
+309|Take up thy cross, the Saviour said
+310|Jesu, my strength, my hope
+311|Jesus, I my cross have taken
+312|Nearer, my God, to thee
+313|The roseate hues of early dawn
+314|Thou hidden love of God, whose height
+315|Come, labour on
+316|Lord, speak to me, that I may speak
+317|Quiet, Lord, my froward heart
+318|Jesus calls us o'er the tumult
+319|Soldiers of Christ, arise
+320|Stand up, stand up for Jesus
+321|Christian, seek not yet repose
+322|Onward, Christian soldiers
+323|Forward be our watchword
+324|From Egypt's bondage come
+325|O happy band of pilgrims
+326|O holy Saviour, Friend unseen
+327|Oft in danger, oft in woe
+329|Guide me, O thou great Jehovah
+330|Lead us, heavenly Father, lead us
+331|The Lord my pasture shall prepare
+332|Leader of faithful souls, and guide
+333|Why should I fear the darkest hour
+334|We've no abiding city here
+335|O had I, my Saviour, the wings of a dove
+336|O for the peace that floweth as a river
+337|My God, my Father, while I stray
+338|I'm but a stranger here
+339|Rest of the weary
+340|Children of the heavenly King
+341|Through the night of doubt and sorrow
+342|Saviour, blessed Saviour
+343|To-morrow, Lord, is thine
+344|O where shall rest be found
+345|Come unto me, ye weary
+346|The Spirit in our hearts
+347|Glory to thee, O Lord
+348|In his temple now behold him
+349|Blest are the pure in heart
+350|O Saviour, who in love didst take
+351|For all thy saints, O Lord
+352|The Son of God goes forth to war
+353|From all thy saints in warfare
+354|For all the saints, who from their labours rest
+355|Tempted oft to go astray
+356|Sing we the song of those who stand
+357|Give me the wings of faith to rise
+358|Palms of glory, raiment bright
+359|How bright these glorious spirits shine
+360|Who are these, like stars appearing
+361|What are these in bright array
+362|Lo, round the throne, at God's right hand
+363|Jerusalem on high
+364|Stars of the morning, so gloriously bright
+365|Father, before thy throne of light
+366|Hark, hark, my soul, angelic songs are swelling
+367|It came upon the midnight clear
+368|Head of the church triumphant
+369|Come, let us join our friends above
+370|Hark, the sound of holy voices
+371|Fountain of good, to own thy love
+372|O Lord of heaven and earth and sea
+373|We give thee but thine own
+374|Is thy cruse of comfort wasting
+376|Jesu, thou joy of loving hearts
+378|I hunger and I thirst
+380|Jesu, thou wounded Lamb of God
+382|The hour is come, the feast is spread
+385|Not worthy, Lord, to gather up the crumbs
+387|Bread of the world, in mercy broken
+389|Lamb of God, whose bleeding love
+394|Lord, to whom except to thee
+395|The King of love my Shepherd is
+397|O King of mercy, from thy throne on high
+403|For ever here my rest shall be
+404|Hosanna, raise the pealing hymn
+425|Go when the morning shineth
+434|Jesus is our Shepherd
+440|Safe in the arms of Jesus
+441|Brightly gleams our banner
+443|O they've reach'd the sunny shore
+445|Around the throne of God in heaven
+447|We speak of the realms of the blest
+450|Jesus, and shall it ever be
+451|O Jesus, I have promised
+452|Awake, my soul, stretch every nerve
+453|Thine, thine for ever, blessed bond
+458|Lord, I am thine, but thou wilt prove
+460|Thou knowest, Lord, the weariness and sorrow
+461|Thou art my hiding-place, O Lord
+464|My rest is in heaven, my rest is not here
+465|My God, I thank thee, who hast made
+466|Father, I know that all my life
+467|Thy way, not mine, O Lord
+468|Toss'd with rough winds, and faint with fear
+469|O Lord, how happy should we be
+470|O the bitter shame and sorrow
+471|Long did I toil, and knew no earthly rest
+473|Lord, it belongs not to my care
+474|There is a stream which issues forth
+475|O Paradise, O Paradise
+476|We would see Jesus
+480|Hush, blessed are the dead
+483|How sweet the hour of closing day
+488|Lord, in this thy mercy's day
+489|Thou who didst on Calvary bleed
+490|All people that on earth do dwell
+491|O come, loud anthems let us sing
+492|O render thanks to God above
+493|From all that dwell below the skies
+494|Sing Alleluia forth in duteous praise
+495|I'll praise my Maker with my breath
+496|The spacious firmament on high
+497|When all thy mercies, O my God
+498|Come, let us join our cheerful songs
+499|All hail the power of Jesus' name
+500|Salvation, O the joyful sound
+501|For mercies countless as the sands
+502|O for a thousand tongues to sing
+503|Through all the changing scenes of life
+504|Awake, and sing the song
+505|Stand up, and bless the Lord
+506|Come, ye who love the Lord
+507|My soul, repeat his praise
+508|O bless the Lord, my soul
+509|Awake, my soul, in joyful lays
+510|Come, thou Fount of every blessing
+511|Your harps, ye trembling saints
+512|Brethren, let us join to bless
+513|Songs of praise the angels sang
+514|Let us with a gladsome mind
+515|Praise the Lord, his glories show
+516|We give immortal praise
+517|Rejoice, the Lord is King
+518|Join all the glorious names
+519|Ye boundless realms of joy
+520|O worship the King
+521|Ye servants of God
+522|Praise, my soul, the King of heaven
+523|To the name of our salvation
+524|Praise the Lord, ye heavens, adore him
+525|Sometimes a light surprises
+526|The God of Abraham praise
+527|How bright appears the morning star
+528|The strain upraise of joy and praise
+529|Praise the Lord through every nation
+530|Alleluia, song of gladness
+531|How are thy servants bless'd, O Lord
+533|Eternal Father, strong to save
+534|Fierce was the wild billow
+535|Fierce raged the tempest o'er the deep
+537|Come, Holy Ghost, our souls inspire
+538|Pour out thy Spirit from on high
+539|Come ye yourselves apart and rest awhile
+541|Christ is our corner-stone
+542|Blessed city, heavenly Salem
+546|Uncreated Fount of light
+547|Jesu, in thy dying woes
+549|Light, that from the dark abyss
+550|Jesu, with thy church abide

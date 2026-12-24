@@ -1,0 +1,146 @@
+# Henry Alford, Psalms and Hymns, adapted to the Sundays and Holydays throughout the Year (London: Rivington, 1844), Contents, pp. v-xiv:
+# the hymns and psalms of each day in their order. day label | day as printed | page | PDF page | hymn or psalm | first line
+Advent 1|First Sunday in Advent|v|10|I|The voice of one that cries
+Advent 1|First Sunday in Advent|v|10|II|Come to thy temple, Lord
+Advent 2|Second Sunday in Advent|v|10|III|That day of wrath, that dreadful day
+Advent 2|Second Sunday in Advent|v|10|IV|Earth is past away and gone
+Advent 3|Third Sunday in Advent|v|10|V|Great God, what do I see and hear
+Advent 3|Third Sunday in Advent|v|10|VI|When Christ the Lord would come on earth
+Advent 4|Fourth Sunday in Advent|v|10|VII|Ye servants of the Lord
+Advent 4|Fourth Sunday in Advent|v|10|VIII|In patient faith, till Christ shall come
+Christmas|Christmas Day|v|10|IX|Christians, awake
+Christmas|Christmas Day|v|10|X|While shepherds watched their flocks by night
+Christmas|Christmas Day|v|10|XI|Hark, the herald angels sing
+St Stephen|St. Stephen's Day|v|10|XII|Go forward in your course
+St John Evangelist|St. John's Day|v|10|XIII|Little children, dwell in love
+Holy Innocents|The Holy Innocents|v|10|XIV|The Lord our God is full of might
+Sunday after Christmas|Sunday after Christmas Day|vi|11|XV|Behold the long predicted sign
+Sunday after Christmas|Sunday after Christmas Day|vi|11|XVI|O ye, your Saviour's name who bear
+New Year (Circumcision)|Circumcision of Christ|vi|11|XVII|Thy blood, O Christ, hath made our peace
+Epiphany|Epiphany|vi|11|XVIII|Thou that art the Father's word
+Epiphany 1|First Sunday after Epiphany|vi|11|XIX|Thou who art enthroned above
+Epiphany 1|First Sunday after Epiphany|vi|11|Ps. CXI|Praise ye the Lord! our God to praise
+Epiphany 2|Second Sunday after Epiphany|vi|11|XX|Vouchsafe thy gracious presence, Lord
+Epiphany 2|Second Sunday after Epiphany|vi|11|XXI|All we, like wandering sheep, have strayed
+Epiphany 3|Third Sunday after Epiphany|vi|11|XXII|God, in the Gospel of his Son
+Epiphany 3|Third Sunday after Epiphany|vi|11|Ps. LXXII|The glory of Messiah's name
+Epiphany 4|Fourth Sunday after Epiphany|vi|11|XXIII|Lo, the storms of life are breaking
+Epiphany 4|Fourth Sunday after Epiphany|vi|11|Ps. LVII|O God, my heart is fixed, 'tis bent
+Epiphany 5|Fifth Sunday after Epiphany|vi|11|Ps. CXXXIX|Thou, Lord, by strictest search hast known
+Epiphany 5|Fifth Sunday after Epiphany|vi|11|Ps. XCIII|With glory clad, with strength array'd
+Epiphany 6|Sixth Sunday after Epiphany|vi|11|XXIV|The Lord shall come, the earth shall quake
+Epiphany 6|Sixth Sunday after Epiphany|vi|11|Ps. CII. Part II|Thou the foundation of the earth
+Septuagesima|Septuagesima Sunday|vii|12|XXV|Thou, whose Almighty word
+Septuagesima|Septuagesima Sunday|vii|12|Ps. CXLVIII|Ye boundless realms of joy
+Sexagesima|Sexagesima Sunday|vii|12|XXVI|O Thou, at whose divine command
+Sexagesima|Sexagesima Sunday|vii|12|Ps. CL|O praise the Lord in that blest place
+Quinquagesima|Quinquagesima Sunday|vii|12|XXVII|Jesus, thou man of sorrows, born
+Quinquagesima|Quinquagesima Sunday|vii|12|Ps. XXXIII. Part II|Let all the just to God with joy
+Ash Wednesday|Ash Wednesday|vii|12|XXVIII|Turn not, O Lord, thy face from me
+Lent 1|First Sunday in Lent|vii|12|XXIX|Jesus our Lord, who tempted wast
+Lent 1|First Sunday in Lent|vii|12|Ps. CXXIII|Up unto Thee I lift mine eyes
+Lent 2|Second Sunday in Lent|vii|12|Ps. LI|Have mercy, Lord, on me
+Lent 2|Second Sunday in Lent|vii|12|Ps. XXXVIII|Thy chastening wrath, O Lord, restrain
+Lent 3|Third Sunday in Lent|vii|12|XXX|When, rising from the bed of death
+Lent 3|Third Sunday in Lent|vii|12|Ps. CXXX|From lowest depths of woe
+Lent 4|Fourth Sunday in Lent|vii|12|XXXI|Have mercy, Lord; O Lord, forgive
+Lent 4|Fourth Sunday in Lent|vii|12|Ps. CXLIII|Lord, hear my pray'r, and to my cry
+Lent 5|Fifth Sunday in Lent|viii|13|XXXII|The Lord, who once on Calvary bled
+Lent 5|Fifth Sunday in Lent|viii|13|Ps. LXXXV|Lord, Thou hast shower'd on thy land
+Palm Sunday|Sunday next before Easter|viii|13|XXXIII|Glory of thy Father's face
+Palm Sunday|Sunday next before Easter|viii|13|Ps. CXXV|Who place on Sion's God their trust
+Good Friday|Good Friday|viii|13|XXXIV|Hail that Head with sorrows bowing
+Good Friday|Good Friday|viii|13|XXXV|Cleft are the rocks, the earth doth quake
+Holy Saturday|Easter Even|viii|13|Ps. XVI|I strive each action to approve
+Easter|Easter Day|viii|13|XXXVI|Jesus Christ is risen to-day
+Easter|Easter Day|viii|13|Ps. XCVIII|Sing to the Lord a new-made song
+Easter Monday|Monday in Easter Week|viii|13|Ps. LXXXIX|Lord God of Hosts, in all the world
+Easter Tuesday|Tuesday in Easter Week|viii|13|Ps. CXXIV|If God were not on our side
+Easter 1|First Sunday after Easter|viii|13|Ps. CXXXVI|Praise the Lord, for He is love
+Easter 1|First Sunday after Easter|viii|13|Ps. XXXIV|Through all the changing scenes of life
+Easter 2|Second Sunday after Easter|viii|13|XXXVII|The God of love my Shepherd is
+Easter 2|Second Sunday after Easter|viii|13|XXXVIII|Thou Saviour, who Thyself didst give
+Easter 3|Third Sunday after Easter|ix|14|XXXIX|Incarnate God, the soul that knows
+Easter 3|Third Sunday after Easter|ix|14|Ps. LXXII|All kings to Christ's superior sway
+Easter 4|Fourth Sunday after Easter|ix|14|XL|Come, Holy Spirit, come
+Easter 4|Fourth Sunday after Easter|ix|14|Ps. CVII|Hallelujah, praise the Lord
+Easter 5|Fifth Sunday after Easter|ix|14|XLI|Jesus, immortal King, display
+Easter 5|Fifth Sunday after Easter|ix|14|XLII|All hail the great Immanuel's name
+Ascension|Ascension Day|ix|14|XLIII|Lo! God to heav'n ascendeth
+Ascension|Ascension Day|ix|14|Ps. XXIV. Part I|The earth is God's, the fulness too
+Ascension 1|Sunday after Ascension Day|ix|14|XLIV|To God the only wise
+Ascension 1|Sunday after Ascension Day|ix|14|Ps. XXIV. Part II|Lift up your heads, eternal gates
+Pentecost|Whit Sunday|ix|14|XLV|Come, Holy Ghost, Creator, come
+Pentecost|Whit Sunday|ix|14|XLVI|Saviour, thy Father's promise send
+Pentecost Monday|Monday in Whitsun Week|ix|14|Ps. XLIV|O Lord, our fathers oft have told
+Pentecost Tuesday|Tuesday in Whitsun Week|ix|14|Ps. CXLIX|Sing ye unto the Lord our God
+Trinity Sunday|Trinity Sunday|ix|14|XLVII|Holy, Holy, Holy, Lord God Almighty
+Trinity Sunday|Trinity Sunday|ix|14|XLVIII|Father of heav'n, whose love profound
+Trinity 1|First Sunday after Trinity|x|15|Ps. XXIII|My shepherd is the living Lord
+Trinity 1|First Sunday after Trinity|x|15|XLIX|Fountain of good! to own thy love
+Trinity 2|Second Sunday after Trinity|x|15|L|Forth from the dark and stormy sky
+Trinity 2|Second Sunday after Trinity|x|15|Ps. IV|O Lord, Thou art my righteous judge
+Trinity 3|Third Sunday after Trinity|x|15|LI|Hark, through the courts of heaven
+Trinity 3|Third Sunday after Trinity|x|15|Ps. LXVII|God of mercy, God of grace
+Trinity 4|Fourth Sunday after Trinity|x|15|LII|O God for ever near
+Trinity 4|Fourth Sunday after Trinity|x|15|Ps. I|Blest is the man who walketh not
+Trinity 5|Fifth Sunday after Trinity|x|15|LIII|Happy the Church, thou sacred place
+Trinity 5|Fifth Sunday after Trinity|x|15|Ps. XCI|He who in the secret cell
+Trinity 6|Sixth Sunday after Trinity|x|15|Ps. LXVII|To bless thy chosen race
+Trinity 6|Sixth Sunday after Trinity|x|15|LIV|O Thou good Shepherd of the sheep
+Trinity 7|Seventh Sunday after Trinity|x|15|LV|Creator Spirit, by whose aid
+Trinity 7|Seventh Sunday after Trinity|x|15|Ps. XLVI. Part I|God is our refuge and our strength
+Trinity 8|Eighth Sunday after Trinity|x|15|LVI|O Thou who hast thy servants taught
+Trinity 8|Eighth Sunday after Trinity|x|15|Ps. XCVI. Part II|Fall down, and worship ye the Lord
+Trinity 9|Ninth Sunday after Trinity|xi|16|LVII|O Father of long-suffering grace
+Trinity 9|Ninth Sunday after Trinity|xi|16|Ps. XXXI|Into thy hands, Lord, I commit
+Trinity 10|Tenth Sunday after Trinity|xi|16|LVIII|Come, Holy Ghost, eternal God
+Trinity 10|Tenth Sunday after Trinity|xi|16|Ps. XX|God in time of trouble hear thee
+Trinity 11|Eleventh Sunday after Trinity|xi|16|Ps. XCIII|God the Lord a King remaineth
+Trinity 11|Eleventh Sunday after Trinity|xi|16|LIX|Praise to God, immortal praise
+Trinity 12|Twelfth Sunday after Trinity|xi|16|LX|Captain of Israel's host, and Guide
+Trinity 12|Twelfth Sunday after Trinity|xi|16|Ps. CXXXVI|Let us with a gladsome mind
+Trinity 13|Thirteenth Sunday after Trinity|xi|16|LXI|How beauteous are their feet
+Trinity 13|Thirteenth Sunday after Trinity|xi|16|Ps. XXXVI|Thy mercy is above all things
+Trinity 14|Fourteenth Sunday after Trinity|xi|16|LXII|Children of the heavenly King
+Trinity 14|Fourteenth Sunday after Trinity|xi|16|Ps. XCIX|The Lord is King of Heaven and earth
+Trinity 15|Fifteenth Sunday after Trinity|xi|16|Ps. XC|O God! our help in ages past
+Trinity 15|Fifteenth Sunday after Trinity|xi|16|Ps. CXIX. Part II|How shall the young preserve their ways
+Trinity 16|Sixteenth Sunday after Trinity|xi|16|LXIII|O Lord, our God, arise
+Trinity 16|Sixteenth Sunday after Trinity|xi|16|Ps. XIX|Heaven declares its Maker's glory
+Trinity 17|Seventeenth Sunday after Trinity|xi|16|LXIV|O purify my soul from stain
+Trinity 17|Seventeenth Sunday after Trinity|xi|16|LXV|Great the joy when Christians meet
+Trinity 18|Eighteenth Sunday after Trinity|xii|17|LXVI|Lo, He comes with clouds descending
+Trinity 18|Eighteenth Sunday after Trinity|xii|17|Ps. XCV|O come, let us lift up our voice
+Trinity 19|Nineteenth Sunday after Trinity|xii|17|LXVII|Jesus, exalted far on high
+Trinity 19|Nineteenth Sunday after Trinity|xii|17|Ps. IV|Offer to God the sacrifice
+Trinity 20|Twentieth Sunday after Trinity|xii|17|LXVIII|Forth to the land of promise bound
+Trinity 20|Twentieth Sunday after Trinity|xii|17|Ps. VIII|O Thou, to whom all creatures bow
+Trinity 21|Twenty-first Sunday after Trinity|xii|17|LXIX|Soldiers of Christ, arise
+Trinity 21|Twenty-first Sunday after Trinity|xii|17|LXX|O Thou who hast at thy command
+Trinity 22|Twenty-second Sunday after Trinity|xii|17|LXXI|Try us, O God, and search the ground
+Trinity 22|Twenty-second Sunday after Trinity|xii|17|LXXII|Good and pleasant 'tis to see
+Trinity 23|Twenty-third Sunday after Trinity|xii|17|LXXIII|All, all is vanity below
+Trinity 23|Twenty-third Sunday after Trinity|xii|17|Ps. LXXI. Part I|In Thee I put my stedfast trust
+Trinity 24|Twenty-fourth Sunday after Trinity|xii|17|LXXIV|Praise the Lord; ye heavens adore Him
+Trinity 24|Twenty-fourth Sunday after Trinity|xii|17|LXXV|Heaven and earth, and sea and air
+Trinity 25|Twenty-fifth Sunday after Trinity|xii|17|LXXVI|Brethren, let us join to bless
+Trinity 25|Twenty-fifth Sunday after Trinity|xii|17|LXXVII|Christ to my heart true joy can give
+St Andrew|Saint Andrew's Day|xii|17|Ps. CXXXIII|How vast must their advantage be
+St Thomas|Saint Thomas the Apostle|xiii|18|LXXVIII|We walk by faith and not by sight
+Conversion of St Paul|The Conversion of Saint Paul|xiii|18|LXXIX|The great Apostle, called by grace
+Purification|The Purification of St. Mary the Virgin|xiii|18|LXXX|Blest are the pure in heart
+St Matthias|St. Matthias's Day|xiii|18|LXXXI|The highest and the holiest place
+Annunciation|The Annunciation of the Blessed Virgin Mary|xiii|18|LXXXII|The first sad hours of shame
+SS Philip and James|St. Philip and St. James's Day|xiii|18|Ps. CXIII|Ye saints and servants of the Lord
+St Barnabas|St. Barnabas the Apostle|xiii|18|LXXXIV|Father of mercies, in thy word
+St John Baptist|St. John Baptist's Day|xiii|18|Ps. XCIII|God reigns in his eternal rest
+St Peter|St. Peter's Day|xiii|18|LXXXV|When, within sight of danger's hour
+St Mark|St. Mark's Day|xiii|18|LXXXIII|O who shall dare in this frail scene
+St James|St. James the Apostle|xiii|18|LXXXVI|Lo, round the throne at God's right hand
+St Bartholomew|St. Bartholomew the Apostle|xiii|18|Ps. XV|Within thy tabernacle, Lord
+St Matthew|St. Matthew the Apostle|xiii|18|LXXXVII|Ye servants of God
+St Michael|St. Michael and All Angels|xiv|19|LXXXVIII|Come let us join our cheerful songs
+St Luke|St. Luke the Evangelist|xiv|19|Ps. XIX. Part II|God's perfect law converts the soul
+SS Simon and Jude|St. Simon and St. Jude, Apostles|xiv|19|LXXXIX|How honourable is the place
+All Saints|All Saints' Day|xiv|19|XC|Jerusalem, my happy home
