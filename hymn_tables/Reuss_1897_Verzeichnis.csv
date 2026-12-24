@@ -57,28 +57,28 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 56,4. Advent,Advent 4,Epistle,,495,XXI,35,Der du mich als ein Vater liebst,Thou who lovest me as a Father,,German,,,,,,
 57,4. Advent,Advent 4,Epistle,,567,XXI,35,"Herr, mache meine Seele stille","Lord, make my soul still",,German,,,,,,
 58,4. Advent,Advent 4,Epistle,,639,XXI,35,"Ach, mein Herr Jesu, dein Nahesein","Ah, my Lord Jesus, thy being near",,German,certain,,WELS12 321,"Thy Nearness, Lord Jesus, Doth Impart",,
-59,1. Weihnachtsf.,Christmas Day,Gospel,,1,XXI,35,"Erhebt den Herrn, ihr Frommen","Exalt the Lord, ye pious",,German,certain,,KELG 448,"Rejoice, All Ye God-Fearing",,"The hymnal gives it to Michael Schirmer: it is his ""Nun jauchzet, all ihr Frommen"", rewritten. The register adds: Nos. 21-53."
-60,1. Weihnachtsf.,Christmas Day,Gospel,,4,XXI,35,"Das ist ein teures Wort, daß Jesus Christus kommen","That is a precious word, that Jesus Christ has come",,German,certain,,WELS12 139,A Word to Cheer Thee Wholly,,The register adds: Nos. 21-53.
-61,1. Weihnachtsf.,Christmas Day,Gospel,,5,XXI,35,"Gedanke, der uns Leben giebt",Thought that gives us life,,German,,,,,,The register adds: Nos. 21-53.
-62,1. Weihnachtsf.,Christmas Day,Gospel,,6,XXI,35,Gott sei Dank in aller Welt,Thanks be to God in all the world,,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,The register adds: Nos. 21-53.
-63,1. Weihnachtsf.,Christmas Day,Gospel,,7,XXI,35,"Jesu, komm doch selbst zu mir","Jesus, come thyself to me",,German,certain,,TLH 356,"Jesus, Savior, Come to Me",,The register adds: Nos. 21-53.
-64,1. Weihnachtsf.,Christmas Day,Gospel,,8,XXI,35,"Kommst du, kommst du, Licht der Heiden","Comest thou, comest thou, Light of the Gentiles",,German,certain,,KELG 447,"Thou Dost Come, Great Light of Nations",,The register adds: Nos. 21-53.
-65,1. Weihnachtsf.,Christmas Day,Gospel,,9,XXI,35,"Liebes Herz, bedenke doch deines Jesu große Güte","Dear heart, do consider thy Jesus' great goodness",,German,,,,,,The register adds: Nos. 21-53.
-66,1. Weihnachtsf.,Christmas Day,Gospel,,10,XXI,35,Lob sei dem allerhöchsten Gott,Praise be to God most high,,German,certain,Lob sei dem allmächtigen Gott,,,,The register adds: Nos. 21-53.
-67,1. Weihnachtsf.,Christmas Day,Gospel,,11,XXI,35,"Mit Ernst, ihr Menschenkinder","With earnestness, O children of men",,German,certain,,LSB 354,"Arise, O Christian People",,The register adds: Nos. 21-53.
-68,1. Weihnachtsf.,Christmas Day,Gospel,,12,XXI,35,"Heiland, den uns Gott verhieß","Saviour, whom God promised us",,German,,,,,,The register adds: Nos. 21-53.
-69,1. Weihnachtsf.,Christmas Day,Gospel,,14,XXI,35,Warum willst du draußen stehen,Why wilt thou stand outside,,German,certain,,WELS12 114,Warum Willt Du Draußen Stehen,,The register adds: Nos. 21-53.
-70,1. Weihnachtsf.,Christmas Day,Gospel,,15,XXI,35,Wie soll ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,The register adds: Nos. 21-53.
-71,1. Weihnachtsf.,Christmas Day,Gospel,,16,XXI,35,"Jesus ist gekommen! dankt ihm, seine Frommen","Jesus has come! Thank him, his pious ones",,German,,,,,,The register adds: Nos. 21-53.
-72,1. Weihnachtsf.,Christmas Day,Gospel,,18,XXI,35,"Lob, Ehre, Preis und Dank sei dir","Praise, honour, glory and thanks be to thee",,German,,,,,,The register adds: Nos. 21-53.
-73,1. Weihnachtsf.,Christmas Day,Gospel,,186,XXI,35,Allein Gott in der Höh' sei Ehr',To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,The register adds: Nos. 21-53.
-74,1. Weihnachtsf.,Christmas Day,Gospel,,206,XXI,35,"Kommt, Menschen, her und schauet","Come hither, men, and behold",,German,,,,,,The register adds: Nos. 21-53.
-75,1. Weihnachtsf.,Christmas Day,Gospel,,230,XXI,35,"Also hat Gott die Welt geliebet, daß er sein eingebornes Kind",God so loved the world that [he gave] his only-begotten Child,,German,certain,,WELS12 95,God Loved the World So That He Gave It,,The register adds: Nos. 21-53.
-76,1. Weihnachtsf.,Christmas Day,Gospel,,232,XXI,35,"Dich zu erzürnen, Gott, konnt' ich mich, leider! selbst erkühnen","To anger thee, God, I could, alas! make bold",,German,,,,,,The register adds: Nos. 21-53.
-77,1. Weihnachtsf.,Christmas Day,Epistle,,4,XXI,35,"Das ist ein teures Wort, daß Jesus Christus kommen","That is a precious word, that Jesus Christ has come",,German,certain,,WELS12 139,A Word to Cheer Thee Wholly,,
-78,1. Weihnachtsf.,Christmas Day,Epistle,,10,XXI,35,Lob sei dem allerhöchsten Gott,Praise be to God most high,,German,certain,Lob sei dem allmächtigen Gott,,,,
-79,1. Weihnachtsf.,Christmas Day,Epistle,,205,XXI,35,Wie schön leuchtet der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
-80,1. Weihnachtsf.,Christmas Day,Epistle,,509,XXI,35,"Gott, vor dessen Angesichte","God, before whose face",,German,,,,,,
+59,1. Weihnachtsf.,Christmas,Gospel,,1,XXI,35,"Erhebt den Herrn, ihr Frommen","Exalt the Lord, ye pious",,German,certain,,KELG 448,"Rejoice, All Ye God-Fearing",,"The hymnal gives it to Michael Schirmer: it is his ""Nun jauchzet, all ihr Frommen"", rewritten. The register adds: Nos. 21-53."
+60,1. Weihnachtsf.,Christmas,Gospel,,4,XXI,35,"Das ist ein teures Wort, daß Jesus Christus kommen","That is a precious word, that Jesus Christ has come",,German,certain,,WELS12 139,A Word to Cheer Thee Wholly,,The register adds: Nos. 21-53.
+61,1. Weihnachtsf.,Christmas,Gospel,,5,XXI,35,"Gedanke, der uns Leben giebt",Thought that gives us life,,German,,,,,,The register adds: Nos. 21-53.
+62,1. Weihnachtsf.,Christmas,Gospel,,6,XXI,35,Gott sei Dank in aller Welt,Thanks be to God in all the world,,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,The register adds: Nos. 21-53.
+63,1. Weihnachtsf.,Christmas,Gospel,,7,XXI,35,"Jesu, komm doch selbst zu mir","Jesus, come thyself to me",,German,certain,,TLH 356,"Jesus, Savior, Come to Me",,The register adds: Nos. 21-53.
+64,1. Weihnachtsf.,Christmas,Gospel,,8,XXI,35,"Kommst du, kommst du, Licht der Heiden","Comest thou, comest thou, Light of the Gentiles",,German,certain,,KELG 447,"Thou Dost Come, Great Light of Nations",,The register adds: Nos. 21-53.
+65,1. Weihnachtsf.,Christmas,Gospel,,9,XXI,35,"Liebes Herz, bedenke doch deines Jesu große Güte","Dear heart, do consider thy Jesus' great goodness",,German,,,,,,The register adds: Nos. 21-53.
+66,1. Weihnachtsf.,Christmas,Gospel,,10,XXI,35,Lob sei dem allerhöchsten Gott,Praise be to God most high,,German,certain,Lob sei dem allmächtigen Gott,,,,The register adds: Nos. 21-53.
+67,1. Weihnachtsf.,Christmas,Gospel,,11,XXI,35,"Mit Ernst, ihr Menschenkinder","With earnestness, O children of men",,German,certain,,LSB 354,"Arise, O Christian People",,The register adds: Nos. 21-53.
+68,1. Weihnachtsf.,Christmas,Gospel,,12,XXI,35,"Heiland, den uns Gott verhieß","Saviour, whom God promised us",,German,,,,,,The register adds: Nos. 21-53.
+69,1. Weihnachtsf.,Christmas,Gospel,,14,XXI,35,Warum willst du draußen stehen,Why wilt thou stand outside,,German,certain,,WELS12 114,Warum Willt Du Draußen Stehen,,The register adds: Nos. 21-53.
+70,1. Weihnachtsf.,Christmas,Gospel,,15,XXI,35,Wie soll ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,The register adds: Nos. 21-53.
+71,1. Weihnachtsf.,Christmas,Gospel,,16,XXI,35,"Jesus ist gekommen! dankt ihm, seine Frommen","Jesus has come! Thank him, his pious ones",,German,,,,,,The register adds: Nos. 21-53.
+72,1. Weihnachtsf.,Christmas,Gospel,,18,XXI,35,"Lob, Ehre, Preis und Dank sei dir","Praise, honour, glory and thanks be to thee",,German,,,,,,The register adds: Nos. 21-53.
+73,1. Weihnachtsf.,Christmas,Gospel,,186,XXI,35,Allein Gott in der Höh' sei Ehr',To God alone on high be glory,,German,certain,Allein Gott in der Höh sei Ehr,,,,The register adds: Nos. 21-53.
+74,1. Weihnachtsf.,Christmas,Gospel,,206,XXI,35,"Kommt, Menschen, her und schauet","Come hither, men, and behold",,German,,,,,,The register adds: Nos. 21-53.
+75,1. Weihnachtsf.,Christmas,Gospel,,230,XXI,35,"Also hat Gott die Welt geliebet, daß er sein eingebornes Kind",God so loved the world that [he gave] his only-begotten Child,,German,certain,,WELS12 95,God Loved the World So That He Gave It,,The register adds: Nos. 21-53.
+76,1. Weihnachtsf.,Christmas,Gospel,,232,XXI,35,"Dich zu erzürnen, Gott, konnt' ich mich, leider! selbst erkühnen","To anger thee, God, I could, alas! make bold",,German,,,,,,The register adds: Nos. 21-53.
+77,1. Weihnachtsf.,Christmas,Epistle,,4,XXI,35,"Das ist ein teures Wort, daß Jesus Christus kommen","That is a precious word, that Jesus Christ has come",,German,certain,,WELS12 139,A Word to Cheer Thee Wholly,,
+78,1. Weihnachtsf.,Christmas,Epistle,,10,XXI,35,Lob sei dem allerhöchsten Gott,Praise be to God most high,,German,certain,Lob sei dem allmächtigen Gott,,,,
+79,1. Weihnachtsf.,Christmas,Epistle,,205,XXI,35,Wie schön leuchtet der Morgenstern,How beautifully shines the morning star,,German,certain,Wie schön leuchtet der Morgenstern,,,,
+80,1. Weihnachtsf.,Christmas,Epistle,,509,XXI,35,"Gott, vor dessen Angesichte","God, before whose face",,German,,,,,,
 81,2. Weihnachtsf.,"Christmas (Second Day, 26 Dec)",Gospel,,6,XXII,36,Gott sei Dank in aller Welt,Thanks be to God in all the world,,German,certain,,LSB 352,Let the Earth Now Praise the Lord,,The register adds: Nos. 21 ff.
 82,2. Weihnachtsf.,"Christmas (Second Day, 26 Dec)",Gospel,,16,XXII,36,"Jesus ist gekommen! dankt ihm, seine Frommen","Jesus has come! Thank him, his pious ones",,German,,,,,,The register adds: Nos. 21 ff.
 83,2. Weihnachtsf.,"Christmas (Second Day, 26 Dec)",Gospel,,18,XXII,36,"Lob, Ehre, Preis und Dank sei dir","Praise, honour, glory and thanks be to thee",,German,,,,,,The register adds: Nos. 21 ff.
@@ -451,11 +451,11 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 450,Karfreitag.,Good Friday,,,385,XXIV,38,Ich habe nun den Grund gefunden,I have now [found] the ground,,German,certain,,TLH 385,Now I Have Found the Firm Foundation,,The register adds: Nos. 85 ff.
 451,Karfreitag.,Good Friday,,,684,XXIV,38,"Herr, wir singen deiner Ehre","Lord, we sing to thy glory",,German,,,,,,The register adds: Nos. 85 ff.
 452,Karfreitag.,Good Friday,,,690,XXIV,38,"Ich preise dich und singe, Herr, deiner Liebe Rat","I praise thee, Lord, and sing the counsel of thy love",,German,,,,,,The register adds: Nos. 85 ff.
-453,1. Osterfeiertag.,Easter Day,Gospel,,640,XXIV,38,Mein Glaub' ist meines Lebens Ruh',My faith is my life's rest,,German,,,,,,"The register adds: Nos. 133 ff., 818 ff."
-454,1. Osterfeiertag.,Easter Day,Epistle,,84,XXIV,38,"Ich preise dich und singe dir, Versöhner aller Sünder","I praise thee and sing to thee, Reconciler of all sinners",,German,,,,,,
-455,1. Osterfeiertag.,Easter Day,Epistle,,129,XXIV,38,Der du uns mit deinem Blute,Thou who with thy blood [hast bought] us,,German,,,,,,
-456,1. Osterfeiertag.,Easter Day,Epistle,,134,XXIV,38,Bringt Preis und Ruhm dem Heiland dar,Bring praise and glory to the Saviour,,German,,,,,,
-457,1. Osterfeiertag.,Easter Day,Epistle,,344,XXIV,38,"Dein bin ich, Herr, dir will ich mich","Thine am I, Lord, to thee will I",,German,,,,,,
+453,1. Osterfeiertag.,Easter,Gospel,,640,XXIV,38,Mein Glaub' ist meines Lebens Ruh',My faith is my life's rest,,German,,,,,,"The register adds: Nos. 133 ff., 818 ff."
+454,1. Osterfeiertag.,Easter,Epistle,,84,XXIV,38,"Ich preise dich und singe dir, Versöhner aller Sünder","I praise thee and sing to thee, Reconciler of all sinners",,German,,,,,,
+455,1. Osterfeiertag.,Easter,Epistle,,129,XXIV,38,Der du uns mit deinem Blute,Thou who with thy blood [hast bought] us,,German,,,,,,
+456,1. Osterfeiertag.,Easter,Epistle,,134,XXIV,38,Bringt Preis und Ruhm dem Heiland dar,Bring praise and glory to the Saviour,,German,,,,,,
+457,1. Osterfeiertag.,Easter,Epistle,,344,XXIV,38,"Dein bin ich, Herr, dir will ich mich","Thine am I, Lord, to thee will I",,German,,,,,,
 458,2. Osterfeiertag.,Easter Monday,Gospel,,5,XXIV,38,"Gedanke, der uns Leben giebt",Thought that gives us life,,German,,,,,,"The register prints the lesson as Luk. 14, 13-35, a misprint for Luk. 24, 13-35. The register adds: Nos. 133 ff."
 459,2. Osterfeiertag.,Easter Monday,Gospel,,247,XXIV,38,Ach bleib mit deiner Gnade,"Ah, abide with your grace",,German,certain,,LSB 919,"Abide, O Dearest Jesus",,"The register prints the lesson as Luk. 14, 13-35, a misprint for Luk. 24, 13-35. The register adds: Nos. 133 ff."
 460,2. Osterfeiertag.,Easter Monday,Gospel,,382,XXIV,38,"Ach, bleib bei uns, bleib bei uns, Jesu Christ","Ah, abide with us, abide with us, Jesus Christ",,German,,,,,,"The register prints the lesson as Luk. 14, 13-35, a misprint for Luk. 24, 13-35. The register adds: Nos. 133 ff."
@@ -594,17 +594,17 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 593,Rogate.,Easter 5 (Rogate),Epistle,,509,XXV,39,"Gott, vor dessen Angesichte","God, before whose face",,German,,,,,,The register adds: Nos. 246-280.
 594,Rogate.,Easter 5 (Rogate),Epistle,,519,XXV,39,"Wer Gottes Wort nicht hält, und spricht",Whoever does not keep God's Word and says,,German,certain,,,,Wer Gottes Wort nicht hält,"The register adds: Nos. 246-280. Named as Kern, Siona (1885) names it so."
 595,Rogate.,Easter 5 (Rogate),Epistle,,533,XXV,39,"Gott, heilig sei dein Nam' und Recht","God, holy be thy name and right",,German,,,,,,The register adds: Nos. 246-280.
-596,Himmelfahrt.,Ascension Day,Gospel,,206,XXV,39,"Kommt, Menschen, her und schauet","Come hither, men, and behold",,German,,,,,,"The register adds: Nos. 155-163, 851 ff."
-597,Himmelfahrt.,Ascension Day,Gospel,,412,XXV,39,"Himmelan, nur himmelan","Heavenward, only heavenward",,German,,,,,,"The register adds: Nos. 155-163, 851 ff."
-598,Himmelfahrt.,Ascension Day,Gospel,,652,XXV,39,Erhebe dich und suche nie,Lift thyself up and never seek,,German,,,,,,"The register adds: Nos. 155-163, 851 ff."
-599,Himmelfahrt.,Ascension Day,Gospel,,195,XXV,39,Preis ihm! er schuf und er erhält,Glory to him! he created and he preserves,,German,,,,,,"Only stanza 3. The register adds: Nos. 155-163, 851 ff."
-600,Himmelfahrt.,Ascension Day,Gospel,,312,XXV,39,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,"Only stanza 12. The register adds: Nos. 155-163, 851 ff."
-601,Himmelfahrt.,Ascension Day,Epistle,,275,XXV,39,Die Feinde deines Kreuzes drohn,The enemies of thy cross threaten,,German,certain,,,,Die Feinde deines Kreuzes drohn,"The register adds: Nos. 155-163. Named as Fiedler, Kancyonał (1880) names it so."
-602,Himmelfahrt.,Ascension Day,Epistle,,289,XXV,39,Halt im Gedächtnis Jesum Christ,Hold in remembrance Jesus Christ,,German,certain,,WELS12 212,Hold in Remembrance Christ the Lord,,The register adds: Nos. 155-163.
-603,Himmelfahrt.,Ascension Day,Epistle,,788,XXV,39,Dich krönte Gott mit Freuden,God crowned thee with joys,,German,,,,,,The register adds: Nos. 155-163.
-604,Himmelfahrt.,Ascension Day,Epistle,,268,XXV,39,"Nun, Gott Lob! es ist vollbracht","Now, praise God! it is accomplished",,German,certain,,TLH 45,Now the Hour of Worship O'er,,Only stanza 3. The register adds: Nos. 155-163.
-605,Himmelfahrt.,Ascension Day,Epistle,,827,XXV,39,"Jesus, meine Zuversicht","Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,Only stanzas 2 and 10. The register adds: Nos. 155-163.
-606,Himmelfahrt.,Ascension Day,Epistle,,846,XXV,39,"Am Tage, da mein Heiland spricht",On the day when my Saviour says,,German,,,,,,Only stanza 4. The register adds: Nos. 155-163.
+596,Himmelfahrt.,Ascension,Gospel,,206,XXV,39,"Kommt, Menschen, her und schauet","Come hither, men, and behold",,German,,,,,,"The register adds: Nos. 155-163, 851 ff."
+597,Himmelfahrt.,Ascension,Gospel,,412,XXV,39,"Himmelan, nur himmelan","Heavenward, only heavenward",,German,,,,,,"The register adds: Nos. 155-163, 851 ff."
+598,Himmelfahrt.,Ascension,Gospel,,652,XXV,39,Erhebe dich und suche nie,Lift thyself up and never seek,,German,,,,,,"The register adds: Nos. 155-163, 851 ff."
+599,Himmelfahrt.,Ascension,Gospel,,195,XXV,39,Preis ihm! er schuf und er erhält,Glory to him! he created and he preserves,,German,,,,,,"Only stanza 3. The register adds: Nos. 155-163, 851 ff."
+600,Himmelfahrt.,Ascension,Gospel,,312,XXV,39,Befiehl du deine Wege,Commit your ways,,German,certain,,LSB 754,Entrust Your Days and Burdens,,"Only stanza 12. The register adds: Nos. 155-163, 851 ff."
+601,Himmelfahrt.,Ascension,Epistle,,275,XXV,39,Die Feinde deines Kreuzes drohn,The enemies of thy cross threaten,,German,certain,,,,Die Feinde deines Kreuzes drohn,"The register adds: Nos. 155-163. Named as Fiedler, Kancyonał (1880) names it so."
+602,Himmelfahrt.,Ascension,Epistle,,289,XXV,39,Halt im Gedächtnis Jesum Christ,Hold in remembrance Jesus Christ,,German,certain,,WELS12 212,Hold in Remembrance Christ the Lord,,The register adds: Nos. 155-163.
+603,Himmelfahrt.,Ascension,Epistle,,788,XXV,39,Dich krönte Gott mit Freuden,God crowned thee with joys,,German,,,,,,The register adds: Nos. 155-163.
+604,Himmelfahrt.,Ascension,Epistle,,268,XXV,39,"Nun, Gott Lob! es ist vollbracht","Now, praise God! it is accomplished",,German,certain,,TLH 45,Now the Hour of Worship O'er,,Only stanza 3. The register adds: Nos. 155-163.
+605,Himmelfahrt.,Ascension,Epistle,,827,XXV,39,"Jesus, meine Zuversicht","Jesus, my confidence",,German,certain,,LSB 741,"Jesus Christ, My Sure Defense",,Only stanzas 2 and 10. The register adds: Nos. 155-163.
+606,Himmelfahrt.,Ascension,Epistle,,846,XXV,39,"Am Tage, da mein Heiland spricht",On the day when my Saviour says,,German,,,,,,Only stanza 4. The register adds: Nos. 155-163.
 607,Exaudi.,Sunday after Ascension (Exaudi),Gospel,,259,XXV,39,"O Jesu, Licht und Heil der Welt","O Jesus, light and salvation of the world",,German,,,,,,The register adds: Nos. 164-185.
 608,Exaudi.,Sunday after Ascension (Exaudi),Gospel,,468,XXV,39,"Zeuch, Israel, zu deiner Ruh'","Go, Israel, to thy rest",,German,,,,,,The register adds: Nos. 164-185.
 609,Exaudi.,Sunday after Ascension (Exaudi),Gospel,,475,XXV,39,"Ihr Mitgenossen, auf zum Streit","Ye fellow warriors, up to the fight",,German,,,,,,The register adds: Nos. 164-185.

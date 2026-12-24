@@ -28,7 +28,10 @@ LABELS = {'Nuernberg 1778 Register': 'Nürnberg hymnal (1778)', 'Frankfurt 1748 
           'Coburg 1763 Register': 'Coburg hymnal (1763)', 'Altenburg 1760 Register': 'Altenburg hymnal (1760)',
           'Braunschweig 1754 Register': 'Braunschweig hymnal (1754)', 'Brieg 1763 Register': 'Brieg hymnal (1763)',
           'Silesia 1787 Register': 'Silesian hymnal (1787)', 'Tallinn 1721 Register': 'Tallinn hymnal (1721)', 'Courland 1796 Register': 'Courland hymnal (1796)',
-          'Riga 1764 Register': 'Riga hymnal (1764)', 'Tartu 1783 Register': 'Tartu hymnal (1783)', 'Reval 1706 Register': 'Reval hymnal (1706)', 'Elberfeld 1898 Liedertafel': 'Elberfeld hymnal (1898)'}
+          'Riga 1764 Register': 'Riga hymnal (1764)', 'Tartu 1783 Register': 'Tartu hymnal (1783)', 'Reval 1706 Register': 'Reval hymnal (1706)', 'Elberfeld 1898 Liedertafel': 'Elberfeld hymnal (1898)',
+          'Norwegian Synod 1870 Psalmebog': 'Norwegian Synod Psalmebog (1870)', 'Reuss 1897 Verzeichnis': 'Reuß hymnal (1897)',
+          'Goerlitz 1807 Anweisung': 'Görlitz hymnal (1807)', 'Magdeburg 1817 Register': 'Magdeburg hymnal (1817)',
+          'Lueneburg 1800 Register': 'Lüneburg hymnal (1800)', 'Swedish 1819 Psalmbok Register': 'Swedish Psalmbok (1819)'}
 ORD = {1: 'first', 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth',
        10: 'tenth', 11: 'eleventh', 12: 'twelfth', 13: 'thirteenth', 14: 'fourteenth', 15: 'fifteenth', 16: 'sixteenth',
        17: 'seventeenth', 18: 'eighteenth', 19: 'nineteenth', 20: 'twentieth'}
@@ -104,7 +107,10 @@ ORDER = ['Brieg_1763_Register', 'Silesia_1787_Register', 'Cithara_1737_Register'
          'Henkel_1812_Gesangbuch', 'Henkel_1838_Church_Hymn_Book', 'Danish_1855_High_Mass_Psalms', 'Loehe_1861_Episteln_Evangelien',
          'Ohio_1870_Pericope_Hymns', 'Altenhausen_1870_Village_Hymns', 'Kern_1885_Service_Hymns',
          # not written with this kit, but later than all of these
-         'Ringwaldt_1582_Evangelia']
+         'Ringwaldt_1582_Evangelia',
+         # the six of write_1800s_2.py, whose names are kept in names_1800s_2.txt
+         'Norwegian_Synod_1870_Psalmebog', 'Reuss_1897_Verzeichnis', 'Goerlitz_1807_Anweisung', 'Magdeburg_1817_Register',
+         'Lueneburg_1800_Register', 'Swedish_1819_Psalmbok_Register']
 def exclude_from(name):
     """leave out of the evidence the list being written and every register written after it"""
     EXCLUDE.update(ORDER[ORDER.index(name):])

@@ -3,6 +3,8 @@
 
   Norwegian_Synod_1870_Psalmebog.csv  Psalmebog, udgiven af Synoden for den norske ev.-luth. Kirke i Amerika (1870), read
                                       in the printing of 1890 (the second, unchanged)
+  Goerlitz_1807_Anweisung.csv         Das vermehrte Görlitzische Gesang-Buch (Görlitz, 1807): hymns for the Gospel and
+                                      the Epistle of each day
   Reuss_1897_Verzeichnis.csv          Gesangbuch für die Fürstlich Reuß-Plauischen Lande Älterer Linie (20th ed., Greiz,
                                       1897): hymns and stanzas for the Gospel and the Epistle of each day
 
@@ -50,7 +52,7 @@ def norw():
     W.save('Norwegian_Synod_1870_Psalmebog.csv', out)
 
 # ---- the hymnal of the principality of Reuß, elder line -----------------------------------------------------------------
-W.DAYS.update({'Lent 5': 'Lent 5 (Judica)', '2nd Christmas Day': 'Christmas (Second Day, 26 Dec)', '3rd Christmas Day': 'Christmas (Third Day, 27 Dec)',
+W.DAYS.update({'Christmas Day': 'Christmas', 'Easter Day': 'Easter', 'Ascension Day': 'Ascension', 'Lent 5': 'Lent 5 (Judica)', '2nd Christmas Day': 'Christmas (Second Day, 26 Dec)', '3rd Christmas Day': 'Christmas (Third Day, 27 Dec)',
                'Day of Repentance': 'Day of Repentance (Bußtag)', 'Purification': 'Purification of Mary (2 Feb)', 'Visitation': 'Visitation of Mary (2 July)',
                'Nativity of John the Baptist': 'St John the Baptist (24 June)', 'Michaelmas': 'St Michael (29 Sept)'})
 # hymns whose opening the hymnal has rewritten, with what shows whose they are
@@ -92,6 +94,40 @@ def reuss():
             out.append(W.row(printed, day, rd, '', n, pages[int(pdf) - 35], pdf, L[n], '. '.join(x[:1].upper() + x[1:] for x in nt)))
     W.save('Reuss_1897_Verzeichnis.csv', out)
 
-ALL = {'norw': norw, 'reuss': reuss}
+# Görlitz, 1807: "Die vor dem Sternlein stehenden Lieder gehören zum Evangelio, die darauf folgenden aber zur Epistel."
+GOER_NOTE = {'816': 'the register opens it "Erwürgtes Lamm, das"; the hymn of that number opens "Erwürgtes Lamm, an einem Kreuz erhöhet"',
+             '96': 'the register opens it "Liebster Heyland, bist du"; the hymn of that number opens "Liebster Heyland, du bist mein"'}
+def goerlitz():
+    """each hymn the register names with its first line and number; its subject groups ("Vom Glauben, n. 197-201") are
+    noted on the day's hymns for that reading, not written out"""
+    L = W.numbered('goerlitz1807_lines.txt'); out = []; pdf = printed = day = rd = ''; block = []; secs = []
+    def flush():
+        nonlocal block, secs
+        add = 'the register adds: ' + '; '.join(f'{a}, Nos. {n.replace("=", "-")}' for a, n in secs) if secs else ''
+        if secs and not block:                      # a reading with subject groups only: told on the day's other reading
+            rest.append((rd, add.replace('the register adds: ', '')))
+        for p, n, note in block:
+            nt = [x for x in (GOER_NOTE.get(n, ''), add) if x]
+            out.append(W.row(printed, day, rd, '', n, '', p, L[n], '. '.join(x[:1].upper() + x[1:] for x in nt)))
+        block, secs = [], []
+    rest = []
+    def close():
+        for r0, t in rest:
+            for r in out:
+                if r['day'] == W.DAYS.get(day, day): r['note'] = ' '.join(x for x in (r['note'], f'For the {r0} the register names only {t}.') if x)
+        rest.clear()
+    for l in open('goerlitz1807_draft.txt', encoding='utf-8'):
+        l = l.rstrip('\n')
+        if not l or l.startswith('# '): continue
+        if l[0] == '@': pdf = l[1:]
+        elif l.startswith('## '): flush(); close(); printed, day = l[3:].split('|'); rd = 'Gospel'
+        elif l == '*': flush(); rd = 'Epistle'
+        elif l == '~': rd = ''                      # weddings
+        elif l[0] == '§': secs.append(tuple(l[1:].split('|')))
+        else: a, n = l.split('|'); block.append((pdf, n, a))
+    flush(); close()
+    W.save('Goerlitz_1807_Anweisung.csv', out)
+
+ALL = {'norw': norw, 'reuss': reuss, 'goer': goerlitz}
 if __name__ == '__main__':
     for k in sys.argv[1:] or ALL: ALL[k]()
