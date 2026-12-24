@@ -68,7 +68,7 @@ NOT_A_DAYS_HYMN = {merge_hymnals.ULM}
 # changed for it
 LATER = {merge_hymnals.MARBURG, merge_hymnals.GOTHA, merge_hymnals.LEIPZIG, merge_hymnals.MITAU,
          merge_hymnals.LAUBAN, merge_hymnals.FRANKFURT_ODER,
-         merge_hymnals.HERMAN, merge_hymnals.DRESDEN, merge_hymnals.MARBURG_1702, merge_hymnals.STRASSBURG,
+         merge_hymnals.HERMAN, merge_hymnals.RINGWALDT, merge_hymnals.DRESDEN, merge_hymnals.MARBURG_1702, merge_hymnals.STRASSBURG,
          merge_hymnals.MEININGEN, merge_hymnals.LUENEBURG, merge_hymnals.REVAL, merge_hymnals.CRUGER,
          merge_hymnals.WAGNER, merge_hymnals.KINGO, merge_hymnals.DRESDEN_1726, merge_hymnals.NUERNBERG,
          merge_hymnals.ALTDORF, merge_hymnals.WEISSENFELS, merge_hymnals.GREIZ, merge_hymnals.GERA,

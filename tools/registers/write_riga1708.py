@@ -86,6 +86,7 @@ SAME = {  # key: (what another list calls it, that list's CSV)
     'man spricht wen gott erfreut': ('Man spricht: Wen Gott erfreut', 'Swedish_1695_Psalms_of_the_Day'),
     'ach gott wem soll ichs klagen':
         ('O Gudh hwem skal jagh klaga then sorg och eländ jagh drager', 'Swedish_1695_Psalms_of_the_Day'),
+    'o herr gott der du deiner schaar': ('Gott Vater, der du deiner Schaar', 'Hermannstadt_1770_Seasonal_Hymns'),
     'wie lieblich sind dort oben': ('Wie lieblich sind', 'Lueneburg_1694_Register'),
     'thu rechnung rechnung will gott ernstlich': ('Thu Rechnung, Rechnung', 'Frankfurt_1748_Register'),
     'wach auf wach auf du sichre welt': ('Wach auff, wach auff du', 'Freylinghausen_1705_Register')}
@@ -94,7 +95,7 @@ LANG = {'ruehm du wehrte christenheit': 'Latin'}
 # lines that the lexicon's likeness of titles would take for another hymn: the first another paraphrase than Luther's,
 # which the list names beside it; the second not "Wir danken dir"
 NOT_LEX = {'vater unser im himmels thron', 'wir sagen dir herr jesu christ'}
-PROBABLE = {'o vater der barmherzigkeit', 'herr straf mich nicht in deinem zorn', 'ruehm du wehrte christenheit',
+PROBABLE = {'o herr gott der du deiner schaar', 'o vater der barmherzigkeit', 'herr straf mich nicht in deinem zorn', 'ruehm du wehrte christenheit',
             'herr der du erforschest mich', 'ach gott wem soll ichs klagen'}
 NOTE = {
     'o vater der barmherzigkeit': "The prayer days' songs give the same opening a word further, \"ich falle\"",
@@ -105,6 +106,7 @@ NOTE = {
     'herr der du erforschest mich': 'Psalm 139; without the "Gott" of the hymn\'s opening',
     'ach gott wem soll ichs klagen': "The German of King Erik XIV's Swedish song, no. 249 of the Swedish hymnal of 1695, by "
         'Franciscus Rhodus (Högmarck, 1736)',
+    'o herr gott der du deiner schaar': "Bartholomaeus Ringwaldt's prayer for the crops (1582), which begins \"GOtt Vater\"",
     'gott vater aller guetigkeit': 'Högmarck (1736) sets a German song of this opening beside no. 188 of the Swedish hymnal '
         'of 1695, "O Fader wår, barmhertig och godh", but calls them much unlike in sense'}
 GLOSS = {

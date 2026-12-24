@@ -503,6 +503,15 @@ def main():
          'spelling, else by its own first line (by its first two lines where the book has the first line twice). An old '
          'German witness, but a book of songs for the home, loaded after Appendix 8.A was frozen, which it does not '
          'count.', BODY),
+        ('Ringwaldt, Die Evangelia (1582): Bartholomaeus Ringwaldt\'s songs on the Gospels, "Die Euangelia Auff alle Sontag '
+         'vnd Fest / durchs gantze Jar" (Frankfurt an der Oder: Johan Eichorn, 1582): his own song on the Gospel of each '
+         'Sunday, Advent to the 26th Sunday after Trinity, and of the feasts and saints\' days, with a prayer after it, and '
+         'more songs for Christmas, the Supper, the Passion, Easter, the Ascension and weddings; 200 rows in hymns.db, one '
+         'witness, of which this workbook takes the 91 Gospel songs, the 24 other songs and the three prayers that later '
+         'books have as hymns; by first line, tune and the page of the scan, with a literal English gloss; named by its own '
+         'first line (by its first two lines where another song begins like it), the three later hymns by the Lutheran Hymn '
+         'Index\'s row or another list\'s spelling. An old German witness, but one poet\'s book of new songs, loaded after '
+         'Appendix 8.A was frozen, which it does not count.', BODY),
         ('Dresden court chapel (c. 1650-80): the chorale after the Epistle, the de tempore hymn of the Saxon order, in '
          'the morning service at the Dresden court chapel, year by year, from the orders of worship in the court diaries '
          'of Elector Johann Georg II, as Mary E. Frandsen compiles them (JSCM Instrumenta 5): for each Sunday and feast '

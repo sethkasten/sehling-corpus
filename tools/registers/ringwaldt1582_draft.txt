@@ -1,0 +1,303 @@
+# Bartholomaeus Ringwaldt, Die Euangelia Auff alle Sontag vnd Fest (Frankfurt an der Oder: Johan Eichorn, 1582), read by
+# eye on the page images of the copy in the Staatsbibliothek zu Berlin (PPN896382192), which the repository holds in two
+# PDFs ("Hymnal Index/Hymnal PDFs for hotd/Ringwaldt_1582_pages_001-279.pdf" and "..._280-557.pdf").
+# = the heading as printed | the day
+# page | part | tune ("Im thon ..."; empty where the song has none and its stanza of four lines takes any such tune) |
+#   first line as printed (and after " // " the second line, where the first alone would not tell the song) | literal
+#   English | note
+# page: a020 is page 20 of the first PDF; b002 is page 2 + 1 of the second, page 282 of the whole scan.
+# part: G the song on the day's Gospel; P the prayer after it; H a prayer that later books have as a hymn; A an admonition
+#   after the Gospel song, to its tune; S another song.
+= Euangelium am I. Sontag des Aduents, Matth. 21|Advent 1
+a020|G||ALs Christus vnser Herr vernam|When Christ our Lord perceived
+a023|P||DV starcker König Jesu Christ|Thou strong King, Jesus Christ
+= Euangelium am II. Sontag des Aduents, Luce 21|Advent 2
+a024|G||DEr Jüngste Tag/ auff welchem wird|The Last Day, on which shall [appear]
+a028|S|Es wird schier der letzte Tag herkomen|LAst von Sünd jr Menschen kind auff Erden|Leave off sin, ye children of men on earth|Headed "Ein vermanung zur Christlichen Buß/ vnd bereitung zum Jüngsten tag".
+= Euangelium am III. Sontag des Aduents, Matth. 11|Advent 3
+a031|G||JOhannes als er lag bestrickt|John, as he lay in bonds
+a035|P|Es ist das Heil vns komen her|O Du getrewer Jesu Christ // war Gott in vnserm fleische|O thou faithful Jesus Christ
+= Euangelium am IIII. Sontag des Aduents, Johan. 1|Advent 4
+a036|G||ALs der sehr hocherleuchte Man|When the highly enlightened man
+a040|P||O Jesu Christ des Vaters glantz|O Jesus Christ, the Father's brightness
+= Euangelium am Heiligen Christag, Luce 2|Christmas Day
+a041|G|Vom Himel hoch da kom ich her|ZVr zeit/ als von der Jüdenschar|At the time when from the Jews' host
+a045|P|Ein Kindelein so löbelich|HERR Christe der du vnser Blut|Lord Christ, who our blood
+= Euangelium Johan. 1|Christmas Day
+a046|G|Vom Himmel kam der Engelschar|JOhannes der Euangelist|John the Evangelist
+a051|S|Nunc angelorum gloria, oder Heut seind die lieben Engelein|FRewt euch von hertzen lieben Leut|Rejoice from your hearts, dear people|Headed "Ein Weinachten Lied/ von einigkeit beyder Naturen in Christo".
+a053|S|Ein Kindelein so löbelich|JR Menschenkinder frewt euch sehr|Ye children of men, rejoice greatly|Headed "Ein ander Weinacht Lied".
+a056|S|Gelobet seistu Jesu Christ|FRew dich du werde Christenheit // Denn du bist gebenedeit|Rejoice, thou worthy Christendom, for thou art blessed|Headed "Ein ander Weinacht Lied".
+a058|S|In dulci iubilo|FRewt euch jr lieben Leut|Rejoice, dear people|Headed "Ein ander Lied"; it goes on "euch ist geboren heut".
+a059|S|Nobis est natus hodie|JR lieben Völcker allerley|Ye dear peoples of every kind|Headed "Ein anders".
+a060|S|Ein Kindelein so löbelich|JR Menschen kind seid guter ding|Ye children of men, be of good cheer|Headed "Noch ein Weinacht Lied".
+= Euangelium am tage Stephani, Matth. 23|St Stephen (26 Dec)
+a063|G||JEsus die Heuchler hefftig schalt|Jesus sharply rebuked the hypocrites
+a066|P|Wenn mein stündlein verhanden ist|HERr Jesu Christ/ du höchstes gut // von dem all gnad entsprisset|Lord Jesus Christ, thou highest good, from whom all grace springs|Not Ringwaldt's later "Herr Jesu Christ, du höchstes Gut, du Brunnquell aller Gnaden".
+= Euangelium am tage Johannis des Euangelisten, Johan. 20|St John the Evangelist (27 Dec)
+a067|G||ALs Christus vnser Heyland klar|When Christ, our bright Saviour|The heading prints "Johan. 20"; the Gospel is John 21. The song ends with a "Morale".
+= Euangelium am tage Innocentium, Matth. 2|Holy Innocents (28 Dec)
+a074|G||ALs nu die Weissn aus Morgenland|When the Wise Men from the East
+a078|P|Ein kindelein so löbelich|O Christe sih doch auff die Erd|O Christ, look down upon the earth
+= Euangelium am Sontag nach dem Christag, Luce 2|Sunday after Christmas
+a079|G||ALs Maria zur Kirchen gieng|When Mary went to the Temple
+a083|P|Es ist das heil vns kommen her|HERR Christe weil in deinem reich|Lord Christ, since in thy kingdom
+= Euangelium am Newen Jarßtag, Luce 2|New Year / Circumcision
+a084|G|Ein Kindelein so löbelich|ALs nu die Jungfer Mutter klar|When the bright Virgin Mother
+a085|G|Vom Himmel kam der Engel schar|ALs nu Maria het geborn|When Mary had borne|Headed "Oder also": a second song on the day's Gospel.
+a085|P|Ein Kindelein so löbelich|GOtt Vater der du deinen Sohn|God the Father, who thy Son|Headed "Ein gebet am newen Jare".
+= Euangelium am Sontage nach dem Newen Jarstage, von der Tauffe Christi, Matth. 3|Sunday after New Year
+a087|G||ALs Jesus in das dreissigst Jar|When Jesus into the thirtieth year
+a090|P|Ein kindelein so löbelich|O Gott der du selbstendig heist|O God, who art called self-existent
+a091|S|Christ vnser HErr zum Jordan kam|O Gott du höchste Maiestat|O God, thou highest Majesty|Headed "Ein ander Lied/ von stifftung vnd nutz der Tauffe".
+= Euangelium am tage der heiligen drey Könige, Mat. 2|Epiphany
+a094|G||DA Jesus der Messias klar|When Jesus, the bright Messiah
+a101|P|Ein Kindelein so löbelich|HIlff Christe heller Morgenstern|Help, Christ, bright Morning Star
+= Euangelium am Sontage nach der heiligen drey König tag, Luce 2|Epiphany 1
+a101|G||SIh Joseph vnd Maria auch|Behold, Joseph and Mary also
+a107|P|Durch Adams fall ist gantz verderbt|O Gott der du in deinem Rath|O God, who in thy counsel|Headed "Ein gebet/ vom Creutz".
+= Euangelium am Andern Sontage nach der heiligen drey König tag, Johan. 2|Epiphany 2
+a109|G|HErr Christ der einig Gottes Son|ALs Jesus nach der Tauffe|When Jesus, after his baptism
+= Ein Lied vom Ehestande|Wedding
+a113|S|HErr Christ der einig Gottes Son|DEr Ehestand ist ein Orden|Marriage is an order|It stands after the song on the wedding at Cana, the Gospel of the 2nd Sunday after Epiphany.
+= Noch ein Lied nach der Traw|Wedding
+a115|S|HErr Christ der einig|HERR Christ du wolst beywonen|Lord Christ, be thou present|It stands after the song on the wedding at Cana, the Gospel of the 2nd Sunday after Epiphany.
+= Euangelium am tage Pauli bekerung, Acto. 9|Conversion of St Paul (25 Jan)
+a116|G|Es ist das heil vns kommen her|SAulus ein Jüd aus Ben Jamin|Saul, a Jew of Benjamin
+a121|P|Es ist das Heil vns kommen her|WJr bitten dich HErr Jesu Christ|We pray thee, Lord Jesus Christ
+= Euangelium am III. Sontag nach der heiligen drey König tag, Luce 7|Epiphany 3
+a122|G|Es ist das Heil vns|ALs Jesus in ein Wüsten war|When Jesus was in a desert|The song tells the leper and the centurion as Luke does (Luke 5 and 7), hence the "Luce 7" of the heading; the day's Gospel is Matthew 8.
+a127|P|Es ist das Heil vns|ERhör vns HERR in leibes not|Hear us, Lord, in bodily need
+= Euangelium am Vierdten Sontage nach der heiligen drey König tag, Matth. 8|Epiphany 4
+a128|G|Wo Gott der HErr nicht bey vns helt|ALs Jesus hat mit seiner Hand|When Jesus with his hand
+a130|P|Wo Gott der HErr nicht bey vns helt|HERR Jhesu das Wort jeder zeit|Lord Jesus, the Word at all times
+= Euangelium am tage Marie reinigung, Luce 2|Purification (2 Feb)
+a132|G|Ein Kindelein so löbelich|ALs nu die heilig Mutter zart|When the holy, tender Mother
+a135|P|Ein Kindelein so löbelich|O Reine frucht/ HERR Jesu Christ|O pure fruit, Lord Jesus Christ
+a136|S|HErr Christ der einig|HERR Christ nu sey gepreiset|Lord Christ, now be praised|Headed "Ein Lied/ wenn eine Sechswöchnerin zum Opffer gehet": for the churching of a mother, after the song on Mary's.
+= Euangelium am V. Sontag nach der heiligen drey König tag, Matth. 13|Epiphany 5
+a137|G|Es ist das heil vns kommen her|JEsus der sprach/ die Christenheit|Jesus said that Christendom
+a141|P|Es ist das heil vns kommen her|O Christe/ der du hast dein Wort|O Christ, who hast thy Word|A closing stanza without a heading.
+= Euangelium am VI. Sontag nach der heiligen Drey König tag, Von der verklerung Christi auff dem Berge Tabor, Luce 9, Math. 17 vnd Mar. 9|Epiphany 6
+a142|G|Es seind doch selig alle die/ im rechten glauben wandeln hie|JEsus das reine Gottes Lam|Jesus, the pure Lamb of God
+a145|P|Es seind doch selig alle die|O Gott der du aus deinem thron|O God, who from thy throne
+= Euangelium am tage Matthie, Matth. 11|St Matthias (24 Feb)
+a146|G|Ach Gott vom Himmel sih darein|ZVr zeit der HErr die Jüden schalt|Once the Lord rebuked the Jews
+a149|P|Ach Gott vom Himmel sih darein|HERR Christe Gottes Ebenbild|Lord Christ, God's image
+= Euangelium am Sontag Septuagesime, Matth. 20|Septuagesima
+a151|G|Wo Gott der HErr|CHristus zu trost der kleinen schar|Christ, for the comfort of the little flock
+a156|P|Wo Gott der HErr|O Du getrewer Jesu Christ // all vnser trost vnd leben|O thou faithful Jesus Christ, all our comfort and life
+= Euangelium am Sontag Sexagesime, Luce 8|Sexagesima
+a157|G|Es ist das heil vns kommen her|ALs Jhesus viel Volcks vmb sich hat|When Jesus had much people about him
+a161|P|Es ist das Heil vns|O Gott du frommer Ackerman|O God, thou good husbandman|Headed "Ein Gebet/ vor der Predigt zu singen".
+= Euangelium am Sontag Esto mihi, oder Faßnacht, Luce 18|Quinquagesima (Estomihi)
+a162|G|Es ist das heil vns kommen her|ALs nu die zeit des HERRen kam|When now the Lord's time came
+a166|P|Es ist das heil vns kommen her|O Jesu vnser Bruder milt|O Jesus, our gentle brother
+= Euangelium am Sontag Inuocauit, Matth. 4|Lent 1 (Invocavit)
+a167|G|Es ist das Heil|ALs Jesus nu war ordinirt|When Jesus was ordained
+a171|P|Es ist das Heil|HIlff Christe/ wenn der böse Feind|Help, Christ, when the evil Foe
+= Euangelium am Sontag Reminiscere, Matth. 15|Lent 2 (Reminiscere)
+a172|G|Durch Adams fall ist gantz verderbt|ALs Jhesus hat gestraffet sehr|When Jesus had sharply reproved
+a177|S|Durch Adams fall ist gantz verderbt|AVs schwerer angst vnd tieffer not|From heavy anguish and deep need|Headed "Ein Gebet im vorigen thon/ Psalm 130".
+= Euangelium am Sontag Oculi, Luce 11|Lent 3 (Oculi)
+a179|G|Wo Gott der HErr nicht bey vns helt|CHristus ist darumb auff der Welt|Christ therefore on earth
+a184|P|Wo Gott der HErr nicht bey vns helt|WJr dancken dir HErr Jesu Christ // sehr hoch zu allen stunden|We thank thee, Lord Jesus Christ, most highly at all hours
+= Euangelium am Sontag Lætare, Johan. 6|Lent 4 (Laetare)
+a186|G|Es ist das heil vns kommen her|ALs Jesus hört das Sanct Johan|When Jesus heard that St John
+a191|P|Es ist das heil vns kommen her|HERR Christe/ der du Leib vnnd Seel|Lord Christ, who body and soul
+= Euangelium am Tage der Verkündigung Marie, Luce 2|Annunciation (25 Mar)
+a193|G|Es ist das Heil vns kommen her|ALs nun die Welt gestanden war|When the world had stood|The heading prints "Luce 2"; the Gospel is Luke 1.
+a196|P|Es ist das Heil vns kommen her|HErr Christe warer Gottes Sohn // des Vaters glantz vnd bilde|Lord Christ, true Son of God, the Father's brightness and image
+= Euangelium am Sontag Iudica, Johan. 8|Lent 5 (Judica)
+a198|G|Hilff Gott wie geht das jmmerzu|VOn anfang hat die alte schlang|From the beginning the old serpent has
+a203|P|Hilff Gott wie geht das jmmerzu|HERR Christe der du hast gesagt|Lord Christ, who hast said
+= Euangelium am Palmsontag, Matth. 21|Palm Sunday
+a205|G|Es ist das Heil|ALs Jesus hat den Lazarum|When Jesus had Lazarus
+a208|P|Es ist das Heil|DV starcker Palmbawm Jesu Christ|Thou strong palm tree, Jesus Christ
+= Vom Sacrament des Altars|Maundy Thursday
+a210|G|Durch Adams fall ist gantz verderbt|ALs Jesus vnser HERR vernam|When Jesus our Lord perceived|Headed only "Vom Sacrament des Altars", with no day; it stands between Palm Sunday and the songs of the Passion.
+a213|S|Maria zart, oder O Jesu der du selig machst/ die bußfertigen Sünder|HERR Christ/ der du die deinen liebst|Lord Christ, who lovest thine own|Headed "Ein ander Lied/ von frucht vnd nutz des Tisches Christi", with no day.
+= Ein Lied, von vrsach, frucht vnd nutz des leidens Christi|Good Friday
+a215|S|Es seind doch selig alle die|O Mensch bedenck den Adams fall|O man, consider Adam's fall|Headed "Ein Lied/ von vrsach/ frucht vnd nutz des leidens Christi", with no day; it stands between the songs of the Supper and Easter's.
+a220|S|O Jesu Christ/ dein|O Jhesu Christ/ der du die list|O Jesus Christ, who the cunning|Headed "Ein ander Lied vom Leiden Christi", with no day; it stands between the songs of the Supper and Easter's.
+= Euangelium am Heiligen Ostertag, aus allen vier Euangelisten|Easter Day
+a222|G|Es ist das Heil vns kommen her|ALs Christus hat sein Ampt vollbracht|When Christ had fulfilled his office
+a230|P|Christ lag in todes banden|CHriste der du des Todes krafft|Christ, who death's power
+a231|S|Christ lag in todes banden|NV singt jr menschen kind vnd wist|Now sing, ye children of men, and know|Headed "Ein ander Oster Lied".
+a233|S|Erstanden ist der heilig Christ|GEgrüsset seistu hoher Tag|Hail to thee, exalted day|Headed "Ein ander Osterlied"; three full lines and one Alleluia to a stanza.
+a234|S|Erstanden ist der heilig Christ|FRewt euch jr Menschen in gemein|Rejoice, ye people, all together|Headed "Ein anders in gleichem thon".
+a235|S|Erstanden ist der heilig Christ|FRew dich du werde Christenheit // in dieser Osterlichen zeit|Rejoice, thou worthy Christendom, in this Easter time|Headed "Noch ein Osterlied".
+= Euangelium am Ostermontag, Luce 24|Easter Monday
+a237|G|Es ist das heil vns kommen her|AM Ostertag als Jesus war|On Easter Day, when Jesus was
+a242|P|Es ist das heil vns kommen her|JEsu der du den grund der Schrifft|Jesus, who the ground of Scripture
+= Euangelium am Osterdinstag, Luce 24|Easter Tuesday
+a244|G|Es ist das Heil vns|ALs nu von Emmahus die beyd|When the two from Emmaus
+a247|P|Es ist das Heil vns|DV letzter Adam Jesus Christ|Thou last Adam, Jesus Christ
+= Euangelium am Sontag Quasimodogeniti, Johan. 20|Easter 1 (Quasimodogeniti)
+a248|G|Es ist das Heil vns|AM Ostertag den Abend spat|On Easter Day, late in the evening
+a254|P|Es ist das Heil vns|HERR Jesu der du in der welt|Lord Jesus, who in the world
+= Euangelium am andern Sontag nach Ostern, Misericordiæ Domini, Johan. 10|Easter 2 (Misericordias)
+a255|G|Nu frewt euch lieben Christen gemein|JEsus im Tempel sich besprach|Jesus spoke in the Temple
+a258|P|Nu frewt euch lieben Christen gemein|DV frommer Hirt HERR Jhesu Christ|Thou good Shepherd, Lord Jesus Christ
+a260|S|Nu frewt euch lieben Christen gemein|DEr HERr ist mein getrewer Hirt // helt mich in seiner hute|The Lord is my faithful Shepherd, he keeps me in his care|Headed "Der XXIII. Psalm". It opens with the lines of Meuslin's psalm and from the fifth line goes its own way ("Wie sol vnd kan mirs vbel gehn/ weil Gottes Son thut bey mir stehn").
+= Euangelium am Sontag Jubilate, Johan. 20|Easter 3 (Jubilate)
+a262|G|Nu frewt euch lieben|CHristus zu seinen Jüngern spricht|Christ says to his disciples|The heading prints "Johan. 20"; the Gospel is John 16.
+a265|P|Nu frewt euch lieben|JEsu der du dein Christenheit|Jesus, who thy Christendom
+= Euangelium am Sontag Cantate, Johan. 16|Easter 4 (Cantate)
+a267|G|Nu frewd euch lieben Christen gemein|JEsus zu seinen Jüngern sprach // trostweis vnd auch zur Lehre|Jesus said to his disciples, for comfort and for teaching|
+a271|P|Nu frewd euch lieben Christen gemein|HERR Christe der du sprichst das wir|Lord Christ, who sayest that we
+= Euangelium am tage Philippi vnd Jacobi, Joh. 14|SS Philip and James (1 May)
+a272|G|Nu frewt euch lieben Christen gemein|BEy Nacht sprach Jhesus vber tisch|By night Jesus said at table
+a277|P|Nu frewt euch lieben Christen gemein|CHriste des Vaters Bild vnd glantz|Christ, the Father's image and brightness
+= Euangelium am Sontag Vocem Jucunditatis, Johan. 16|Easter 5 (Rogate)
+a278|G|Nu frewt euch lieben|WEnn euch bißweil der Sathan sticht|When Satan sometimes pricks you
+b002|P|Nu frewt euch lieben|HERR Christ der du befolen hast|Lord Christ, who hast commanded
+= Euangelium am tage der Himmelfarth Christi, Act. 1 & ex alijs Euangelistis|Ascension
+b004|G|Nu frewd euch lieben Christen gemein|NAch dem der HERR den Jüngern sein|After the Lord to his disciples
+b010|S|Nu frewd euch lieben Christen gemein|JR Menschen frewt euch alle gleich|Ye people, rejoice, all alike|Headed "Ein Lied von einigkeit beyder Naturen in Christo".
+b012|S|Erstanden ist der heilige Christ|NV frewt euch hertzlich alle frist|Now rejoice heartily at all times|Headed "Von nutz vnd frucht der Himmelfart Christi".
+= Euangelium am Sontag Exaudi, Johan. 16 vnd 17|Sunday after Ascension (Exaudi)
+b014|G|Wo Gott der HErr nicht bey vns helt|JEsus sprach zu den Jüngern sein|Jesus said to his disciples
+b018|P|Wo Gott der HErr nicht bey vns helt|HERR Christ der du ja haben wilt|Lord Christ, who wilt indeed have
+b019|H|Es ist das heil vns kommen her|O Heilger Geist du höchstes Gut|O Holy Ghost, thou highest good|Headed "Ein Gebet zum heiligen Geist"; it stands after Exaudi's own prayer, before Pentecost, and goes on "in Gott die dritt Persone".
+= Euangelium am Heiligen Pfingstag, Acto. 2|Pentecost
+b021|G|Nu frewt euch lieben Christen gemein|AM neundten tag da Christus war|On the ninth day after Christ had|The song is on Acts 2.
+b024|P|Nu frewt euch lieben Christen gemein|GOTT heilger Geist du Tröster werd|God Holy Ghost, thou worthy Comforter|Headed "Ein Gebet zum heiligen Geist"; it goes on "in aller not vnd schmertzen".
+= Euangelium am Pfingstag, Johan. 14|Pentecost
+b026|G|Nu frewt euch lieben|ALs Christus an dem Tische saß|When Christ sat at the table
+b030|A|Nu frewt euch lieben|DV menschen Kind prüff deinen sin|Thou child of man, examine thy mind|Headed "Ein vermanung an die Vnbußfertigen".
+= Euangelium am Pfingstmontag, Johan. 3|Pentecost Monday
+b033|G|Nu frewt euch lieben Christen gemein|ALso hat Gott die gantze Welt|God so [loved] the whole world|It goes on "aus sonder gnad geliebet".
+b035|P|Nu frewt euch lieben Christen gemein|HIlff du getrewer Vater gut|Help, thou faithful, good Father|A closing stanza without a heading.
+= Euangelium am Pfingstdinstag, Johan. 10|Pentecost Tuesday
+b035|G|Nu frewd euch lieben Christen gemein|ALs Christus hat eim blinden man|When Christ to a blind man had
+b038|P|Nu frewd euch lieben Christen gemein|CHriste du einig Himmels thür|Christ, thou only door of heaven
+= Euangelium am Sontag Trinitatis, Johan. 3|Trinity Sunday
+b039|G|Nu frewt euch lieben Christen gemein|EIn Mensch wont in Jerusalem|A man lived in Jerusalem
+b045|H|Nu frewt euch lieben Christen gemein|GOtt heilger Geist hilff vns mit grund|God Holy Ghost, help us thoroughly|Headed "Ein Gebet zum heiligen Geist"; it goes on "auff Jesum Christ zuschawen".
+b046|P|Es ist das heil vns komen her|GOtt Vater/ vrsprung/ Quell vnd grund|God the Father, origin, source and ground|Headed "Ein gebet an die drey Personen der einigen Gottheit"; it goes on "der hohen Gottheit reine".
+= Euangelium am tag Corporis Christi, Johan. 6|Corpus Christi
+b048|G|O Jesu der du selig machst/ die bußfertigen Sünder|JEsus sprach zu der Jüden schar|Jesus said to the crowd of the Jews
+b050|P|O Jesu der du selig machst|HIlff Christe das wir fruchtbarlich|Help, Christ, that we fruitfully|A closing stanza without a heading.
+= Euangelium am Ersten Sontag nach Trinitatis, Luce 16|Trinity 1
+b051|G|Es seind doch selig alle die/ im rechten glauben|ES war zur zeit ein reicher Man|There was once a rich man
+b056|A|Es seind doch selig alle die|DIs fast jr Reichen wol zu mut|Ye rich, take this well to heart|Headed "Ein vermanung".
+= Euangelium am Andern Sontag nach Trinitatis, Luce 14|Trinity 2
+b058|G|Wer Gott nicht mit vns diese zeit|JEsus beim Phariseer war|Jesus was at the Pharisee's
+b062|P|Wer Gott nicht mit vns diese zeit|O GOtt der du im letzten theil|O God, who in the last part
+= Euangelium am Dritten Sontag nach Trinitatis, Luce 15|Trinity 3
+b063|G|Nu frewd euch lieben Christen gemein|CHristus seins Ampts mit trewen wart|Christ faithfully performed his office
+b066|A|Nu frewd euch lieben Christen gemein|GEliebten Brüder mercket auff|Beloved brethren, give heed|Headed "Ein vermanung vnd Gebet".
+= Euangelium am Vierden Sontag nach Trinitatis, Luce 6|Trinity 4
+b068|G|Es ist das heil vns komen her|DEr HERR spricht zu den Jüngern sein|The Lord says to his disciples
+b074|P|Es ist das heil vns komen her|GOtt Vater der du alle frist|God the Father, who at all times
+= Euangelium am tage Johannis des Teuffers, Luce 1|St John the Baptist (24 June)
+b075|G|Nu frewt euch lieben Christen gemein|ALs nu die alt Elisabeth|When now the aged Elizabeth
+b079|P|Nu frewt euch lieben Christen gemein|WJr dancken dir du frommer Gott|We thank thee, thou good God
+= Euangelium am fünfften Sontag nach Trinitatis, Luce 5|Trinity 5
+b080|G|Nu frewt euch lieben Christen gemein|ES gschach zur zeit das zu dem HERRN|It happened once that to the Lord
+b084|P|Nu frewt euch lieben Christen gemein|HERR Jesu Christ/ thu glück vnd heil|Lord Jesus Christ, [give] good fortune and blessing
+= Euangelium am tage Petri vnd Pauli, Matth. 16|St Peter and St Paul (29 June)
+b085|G|Es ist das heil vns kommen her|DEr HERR zur zeit ohn allen rhum|The Lord once, without any boasting
+b088|P|Es ist das heil vns kommen her|WJr dancken dir gerechter Gott|We thank thee, righteous God
+= Euangelium am tag Marie heimsuchung, Luce 1|Visitation of Mary (2 July)
+b090|G|Nu frewt euch lieben Christen gemein|ALs Maria im glauben het|When Mary had in faith
+b092|S|Nu frewt euch lieben Christen gemein|Mein Seel/ hertz/ adern/ fleisch vnd blut|My soul, heart, veins, flesh and blood|Headed "Das Magnificat"; it stands within the Gospel song, which ends with one more stanza after it.
+b095|P|Nu frewt euch lieben Christen gemein|GEtrewer Gott wir dancken dir|Faithful God, we thank thee
+= Euangelium am Sechsten Sontag nach Trinitatis, Matth. 5|Trinity 6
+b097|G|Nu frewd euch lieben Christen gemein|JEsus sprach lieben Jünger mein|Jesus said: My dear disciples
+b103|P|Nu frewd euch lieben Christen gemein|HERr Jesu Christ du weist es wol|Lord Jesus Christ, thou knowest well
+= Euangelium am sibenden Sontag nach Trinitatis, Marci 8|Trinity 7
+b104|G|Nu frewt euch lieben Christen gemein|ALs sich am Galileischen Meer|When by the Sea of Galilee
+b108|H|Nu frewt euch lieben Christen gemein|GOtt Vater der du deiner schar|God the Father, who to thy flock|Headed "Ein Gebet wegen der Früchte auff dem Felde"; it goes on "hast zugesagt auff Erden".
+= Euangelium am tag Marie Magdalene, Luce 7|St Mary Magdalene (22 July)
+b110|G|Es ist das heil vns komen her|ES bat den HErrn ein Phariser|A Pharisee asked the Lord
+b115|P|Es ist das heil vns komen her|O Jesu der du als ein Artzt|O Jesus, who as a physician
+= Euangelium am Achten Sontag nach Trinitatis, Matth. 7|Trinity 8
+b116|G|Ach Gott vom Himmel sih darein|NAch dem der HERR mit seinem mund|After the Lord with his mouth
+b120|P|Ach Gott vom Himmel sih darein|WJr dancken dir von hertzen sehr|We thank thee greatly from our hearts
+= Euangelium am tage Jacobi, Matth. 20|St James (25 July)
+b121|G|Es ist das heil vns kommen her|JOhannis Mutter vnd so wol|The mother of John and also
+b125|P|Es ist das heil vns kommen her|GIb doch HERR Christ den Dienern dein|Give, Lord Christ, to thy servants
+= Euangelium am neunden Sontag nach Trinitatis, Luce 16|Trinity 9
+b126|G|Nu frewt euch lieben Christen gemein|JEsus vermant die Christenheit|Jesus admonishes Christendom
+b131|P|Nu frewt euch lieben Christen gemein|WJr preisen deine gütigkeit|We praise thy goodness
+= Euangelium am zehenden Sontag nach Trinitatis, Luce 19|Trinity 10
+b133|G|Ach Gott vom Himmel sih darein|ALs Jesus auff eim Esel saß|When Jesus sat on an ass
+b136|P|Ach Gott vom Himmel sih darein|WJr dancken dir das du zu vns|We thank thee that thou to us
+= Euangelium am Eilfften Sontag nach Trinitatis, Luce 11|Trinity 11
+b137|G|Nu frewd euch lieben Christen gemein|ALs Christus seine Jünger het|When Christ had [taught] his disciples|The heading prints "Luce 11"; the Gospel is Luke 18.
+b141|S|Durch Adams fall ist gantz verderbt|GErechter Gott ich kom zu dir|Righteous God, I come to thee|Headed "Der LI. Psalm Dauids"; it stands in the place of the prayer.
+= Euangelium am zwölfften Sontag nach Trinitatis, Marci 7|Trinity 12
+b143|G|Es ist das heil vns kommen her|ALs Jesus het dem Töchterlein|When Jesus had the little daughter
+b145|P|Es ist das heil vns kommen her|HERR Jesu dieser Taub vnd stum|Lord Jesus, this deaf and dumb man
+= Euangelium am tag Bartholomei, Luce 22|St Bartholomew (24 Aug)
+b147|G|Nu frewt euch lieben Christen gemein|ALs Jesus bey den Jüngern sein|When Jesus with his disciples
+b152|P|Nu frewt euch lieben Christen gemein|HIlff Jesu Christ den Dienern dein|Help, Jesus Christ, thy servants
+= Euangelium am XIII. Sontag nach Trinitatis, Luce 10|Trinity 13
+b153|G|Es ist das heil vns komen her|JEsus im Geist sich frewet sehr|Jesus rejoiced greatly in spirit
+b158|P|Es ist das heil vns komen her|WJr dancken dir HERR Jhesu Christ // das du in Knechts geberden|We thank thee, Lord Jesus Christ, that thou in a servant's form
+= Euangelium am XIIII. Sontag nach Trinitatis, Luce 17|Trinity 14
+b160|G|Wo Gott der HErr nicht bey vns helt|JEsus zog durch Samarien|Jesus went through Samaria
+b163|P|Wo Gott der HErr nicht bey vns helt|HERR Jhesu der du deinen hauff|Lord Jesus, who thy company
+= Euangelium am XV. Sontag nach Trinitatis, Matth. 6|Trinity 15
+b164|G|Es ist das Heil|NJemand vermag/ sprach Jesus Christ|No one can, said Jesus Christ
+b169|P|Es ist das Heil|HIlff CHriste das dein gleubig schar|Help, Christ, that thy believing flock
+= Euangelium am XVI. Sontag nach Trinitatis, Luce 7|Trinity 16
+b171|G|Wenn mein stündlein verhanden ist|ALs Jesus vnd die Jünger sein|When Jesus and his disciples
+b173|P|Wenn mein stündlein verhanden ist|HERR Christ du starcker Ehrenheld|Lord Christ, thou strong champion
+= Euangelium am XVII. Sontag nach Trinitatis, Luce 14|Trinity 17
+b175|G|Wo Gott der HErr nicht bey vns helt|ES ward zur zeit der Herre Christ|Once the Lord Christ was
+b180|P|Wo Gott der HErr nicht bey vns helt|HIlff Christe das wir jmmerzu|Help, Christ, that we always
+= Euangelium am tag Matthei des Euangelisten, Math. 9|St Matthew (21 Sept)
+b181|G|Nu frewt euch lieben Christen gemein|ALs Jesus Christus in die Stadt|When Jesus Christ into the city
+b184|P|Nu frewt euch lieben Christen gemein|HERR Jhesu Christ wir dancken dir // das du vns hast beruffen|Lord Jesus Christ, we thank thee, that thou hast called us
+= Euangelium am XVIII. Sontag nach Trinitatis, Matth. 22|Trinity 18
+b185|G|Ach Gott vom Himmel sih darein|DIe Jüden hatten sich verkart|The Jews had gone astray
+b191|P|Ach Gott vom Himmel sih darein|O HERR bewar dein Christenheit|O Lord, keep thy Christendom
+= Euangelium am tage Michaelis, Math. 18|St Michael (29 Sept)
+b192|G|Es ist das heil vns kommen her|DIe Jünger aller schwacheit vol|The disciples, full of all weakness
+b197|P|Es ist das heil vns kommen her|O Gott hilff doch/ das deine Kind|O God, help, that thy children
+= Euangelium am XIX. Sontag nach Trinitatis, Matth. 9|Trinity 19
+b199|G|Wer Gott nicht mit vns diese zeit|DA Jhesus hett ein Legion|When Jesus had a legion
+b202|P|Wer Gott nicht mit vns diese zeit|GIb du getrewer Jesu Christ|Give, thou faithful Jesus Christ
+= Euangelium am XX. Sontag nach Trinitatis, Matth. 22|Trinity 20
+b204|G|Nu frewd euch lieben Christen gemein|JEsus der sties die Phariseer|Jesus struck the Pharisees
+b208|P|Nu frewd euch lieben Christen gemein|WJr dancken dir HErr das du hast|We thank thee, Lord, that thou hast
+= Euangelium am XXI. Sontag nach Trinitatis, Johan. 4|Trinity 21
+b210|G|Es ist das heil vns kommen her|EIn Köngischer war in der Stad|A royal officer was in the city
+b212|P|Es ist das heil vns kommen her|HERR Christe wenn wir mit begir|Lord Christ, when we with longing
+= Euangelium am tage Simonis vnd Jude, Johan. 15|SS Simon and Jude (28 Oct)
+b213|G|Nu frewt euch lieben Christen gemein|ALs Jesus kurtz für seinem end|When Jesus, shortly before his end
+b217|P|Nu frewt euch lieben Christen gemein|HIlff HERR das alle Diener dein|Help, Lord, that all thy servants
+= Euangelium am XXII. Sontag nach Trinitatis, Matth. 18|Trinity 22
+b218|G|Vater vnser im Himmelreich|PEtrus zur zeit zu Christo spricht|Peter once says to Christ
+b223|P|Wer Gott nicht mit vns diese zeit|WJr dancken dir HERR Jhesu Christ // das du für vns ein Bürgen|We thank thee, Lord Jesus Christ, that thou a surety for us
+b223|P|Vater vnser|O lieber Gott schweig du nur still|O dear God, be thou but silent|Headed "Oder im Vater vnser thon": another prayer, of one stanza.
+= Euangelium am XXIII. Sontag nach Trinitatis, Matth. 22|Trinity 23
+b224|G|Vater vnser im Himmelreich|CHRistus mit manchem Gleichnis scharff|Christ with many a sharp parable
+b228|P|Wo Gott der HErr nicht bey vns helt|HERR Christ dir sey danck jederzeit|Lord Christ, thanks be to thee at all times
+= Euangelium am tage Aller Heiligen, Math. 5|All Saints (1 Nov)
+b229|G|Vater vnser im Himmelreich|WEr da im geist gern wissen wolt|Whoever would gladly know in spirit
+b232|A|Vater vnser im Himmelreich|AVs diesen Acht merckzeichen nu|From these eight marks now|Headed "Ein vermanung".
+= Euangelium am XXIIII. Sontag nach Trinitatis, Matth. 9|Trinity 24
+b233|G|Vater vnser im Himmelreich|ALs JEsus vnser Heylandt from|When Jesus, our good Saviour
+b239|P|Wenn mein stündlein|SIh Christe wie der mensch so gar|Behold, Christ, how man so entirely
+= Euangelium am XXV. Sontag nach Trinitatis, Matth. 25|Trinity 25
+b240|G|Nu last vns den Leib begraben, oder Erhalt vns HErr bey deinem wort|ALs Jesu Christo ward geweist|When Jesus Christ was shown|The heading prints "Matth. 25"; the Gospel is Matthew 24.
+b247|P|Ach Gott vom Himmel sih darein|HERR Christe vnser Tranck vnd speis|Lord Christ, our drink and food
+= Euangelium am tage Catharine, Math. 25|St Catherine (25 Nov)
+b249|G|Nu frewd euch lieben Christen gemein|DJE Christenheit zu aller frist|Christendom at all times
+b252|P|Nu frewd euch lieben Christen gemein|O Christe vnser Breutigam|O Christ, our Bridegroom
+= Euangelium am XXVI. Sontag nach Trinitatis, Matth. 26|Trinity 26
+b253|G|Nu frewt euch lieben Christen gemein|CHristus der spricht/ den Jüngsten tag|Christ says: the Last Day|The heading prints "Matth. 26"; the Gospel is Matthew 25.
+b258|A|Nu frewt euch lieben Christen gemein|O Lieben Christen jung vnd alt|O dear Christians, young and old|Headed "Ein vermanung".
+= Euangelium am tage Andree, Johan. 1|St Andrew (30 Nov)
+b260|G|Ach Gott vom Himmel sih darein|SAnct Andres war nach seinem stand|St Andrew was by his calling
+b262|P|Ach Gott vom Himmel sih darein|HERR Christ der du die Jünger dein|Lord Christ, who thy disciples
+= Euangelium am tage Nicolai, Luce 12|St Nicholas (6 Dec)
+b264|G|Wo Gott der HErr nicht bey vns helt|DEr HErr warnt vnd vermanet fein|The Lord warns and kindly admonishes
+b265|P|Wo Gott der HErr nicht bey vns helt|Das hilff vns Christe Gottes son|Help us in this, Christ, Son of God|A closing stanza without a heading.
+= Euangelium am Tage Thome, Johan. 20|St Thomas (21 Dec)
+b266|G|Nu frewt euch lieben|ALs Christus von den Todten war|When Christ from the dead had
+b269|P|Nu frewt euch lieben|HErr Christ der du in vnserm bein|Lord Christ, who in our bone
