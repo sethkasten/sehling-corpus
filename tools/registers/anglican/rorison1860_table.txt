@@ -1,0 +1,68 @@
+# Rorison, Hymns adapted to the Church Services throughout the Christian Year, 2nd ed. (1860), "II. Table of Approximate Use throughout the Year".
+# day label | day as printed | PDF page | morning 1 2 3 4 | evening 1 2 3
+# (the preface: "seven singings each Sunday - after the Third Collect, before the Communion Service, and before and after Sermon")
+Advent 1|Advent: Sun. 1|20|25 225b 26 1|27 232 13
+Advent 2|2|20|31 229 29 1b|152 208b 30
+Advent 3|3|20|27 247 32 163|29 238 17
+Advent 4|4|20|30 214 28 3|26 231 32
+Christmas|Christmas: Day|20|33 223 35 37|34 232b 39
+Sunday after Christmas|Christmas: Sunday 1|20|38 236b 35 43|199 204 24
+New Year (Circumcision)|Circumcn.|20|9 239 44 7|199 201 200
+Christmas 2|Christmas: Sunday 2|20|40 223 36 76|41 238 200
+Epiphany|Epiphany|20|46 226 45 4|49 227 16
+Epiphany 1|Epiphany: Sunday 1|20|46 230b 51 49|45 211 16
+Epiphany 2|2|20|47 215 52 2|48 202 14
+Epiphany 3|3|20|50 227 53 3|190 226 15
+Epiphany 4|4|20|56 212 54 4|47 233b 17
+Epiphany 5|5|20|11 220 48 5|56 232b 50
+Epiphany 6|6|20|9 229 55 6|23 235 56
+Septuagesima|Septuagesima|20|57 208 177 59|58 249 19
+Sexagesima|Sexag.|20|196 234c 61 141|60 249c 23
+Quinquagesima (Estomihi)|Quinquag.|20|195 233 62 12|161 208c 24
+Ash Wednesday|Lent: Ash Wed.|20|64 222 63 70|65 235 63
+Lent 1 (Invocavit)|Lent: Sunday 1|20|66 219 66b 67|68 208b 64
+Lent 2 (Reminiscere)|2|20|74 220 69 75|73 218 78
+Lent 3 (Oculi)|3|20|77 203 70 65|75 246 72
+Lent 4 (Laetare)|4|20|78 213 71 67|74 221 21
+Lent 5 (Judica)|5|20|76 229 72 66|77 224 78
+Palm Sunday|Passion-tide. 6|20|79 204 88 80|84 239 81
+Maundy Thursday|Thurs. b. E.|20|85 220 182 82|83 224 183
+Good Friday|G. Friday|20|87 244b 90 89|86 228 91
+Holy Saturday|Easter Eve|20|84 244 92 81|92 228 91
+Easter|Easter: Day|20|93 234 94 95|103 206 97
+Easter 1 (Quasimodogeniti)|Easter: Sunday 1|20|98 240 106 101|16 217 97
+Easter 2 (Misericordias Domini)|2|20|99 209b 104 141|103 238 95
+Easter 3 (Jubilate)|3|20|100 237 105 96|174 226 17
+Easter 4 (Cantate)|4|20|101 240b 10 95|176 248 179
+Easter 5 (Rogate)|5|20|102 249b 107 9|108 242 21
+Ascension|Ascension: Day|21|109 210 110 114|111 205 113
+Sunday after Ascension (Exaudi)|Ascension: Sunday|21|109 205 112 111|113 210 114
+Pentecost|Whitsuntide|21|115 243 116 119|117 212 120
+Trinity Sunday|Trinity Sunday|21|122 234b 121 123|123 250b 124
+Trinity 1|Sundays After 1|21|125 241 5 130|13b 236 24
+Trinity 2|2|21|128 241b 71 139|140 233 16
+Trinity 3|3|21|150 241c 154 6|141 242 18
+Trinity 4|4|21|151 241d 173 3|145 249c 15
+Trinity 5|5|21|136 209c 147 8|135 214 20
+Trinity 6|6|21|143 246 102 2|127 230b 14
+Trinity 7|7|21|138 208c 7 7b|189 207 19
+Trinity 8|8|21|127 233b 126 139|13b 249 21
+Trinity 9|9|21|144 234 146 152|153 212 23
+Trinity 10|10|21|1 230c 68 1b|13 209 13b
+Trinity 11|11|21|2 246b 156 118|146 232 14
+Trinity 12|12|21|119 234c 157 3|22 208 20
+Trinity 13|13|21|143 221b 158 163|137 218 18
+Trinity 14|14|21|192 225 10 150|161 213 194
+Trinity 15|15|21|134 216 160 159|149 242 22
+Trinity 16|16|21|162 247 84 8|20 209 15
+Trinity 17|17|21|9 245 164 151|165 210 21
+Trinity 18|18|21|1 209b 11 1b|13 236b 13b
+Trinity 19|19|21|148 221b 7 7b|155 216 131
+Trinity 20|20|21|3 225c 166 8|19 233 15
+Trinity 21|21|21|4 230 132 140|169 201b 16
+Trinity 22|22|21|6 241 167 5|168 230c 18
+Trinity 23|23|21|1 241b 178 1b|13 213 13b
+Trinity 24|24|21|129 241c 184 142|16 242 22
+Trinity 25|Sun. b. Ad.|21|170 241d 12 187|127 250 24
+Saints' days (common)|[Othe]r Days|21|171 201b 176 177|174 249b 178
+All Saints (1 Nov)|All Saints|21|179 205 172 175|178 210 180

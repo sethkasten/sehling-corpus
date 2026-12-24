@@ -1,0 +1,69 @@
+# Horne, Manual of Parochial Psalmody (1829), "Arrangement of Psalms and Hymns", pp. xxi-xxviii.
+# day label | day as printed | PDF page | M ... ; I ... ; S ... ; E ... ; F ...
+# M morning, after the third collect; I Introit; S morning, before the sermon; E evening, after the third collect; F evening, before the sermon
+# 51.1 = Psalm 51, Part 1; h1 = Hymn 1; "/" = or; "+" = two psalms named together; (…) the passage of the day it refers to
+# [printed: …] a psalm which the book does not print; corrected by the edition of 1852
+Advent 1|First Sunday [in Advent]|25|M 51.1 (Isa. i. 16-18); I 1; S h1; E 118.3 (Matt. xxi. 9); F h1
+Advent 2|Second Sun.|25|M 19.1 (Collect for the Day); I 121 [printed: 120]; S h3; E h2 (Collect for the Day); F h3/h85
+Advent 3|Third Sun.|25|M 96 (Collect for the Day); I 4; S h4; E 63 (Isa. xxvi. 8, 9); F h5
+Advent 4|Fourth Sun.|25|M 62 (Isa. xxx. 15); I 5; S h6; E 33.1 (Phil. iv. 5); F h7
+Christmas|Christmas Day|25|M 85 (one of the proper Psalms); I 98; S h8/h81; E 89.1 (one of the proper Psalms); F h9/h10
+Sunday after Christmas|First Sun. after Christmas|25|M 48 (Isa. xxxvii. 33-36); I 121; S 130.2 (Matt. i. 21-23, 25); E 8; F 66.2
+Christmas 2|Second Sun. after Christmas|26|M 103.1 (Praise for mercies received); I 27.1; S 32 (Rom. iv. 8)/h13; E 90.2; F h14
+Epiphany|Epiphany|26|M 67; I 96; S h16 (on the Collect for the Day); E 105; F h15
+Epiphany 1|First Sun. after Epiphany|26|M 103.2; I 13; S h15; E 116 (Rom. xii. 1); F h16
+Epiphany 2|Second Sun.|26|M 104.1 (Isa. li. 15-17); I 97; S 48 (Isa. li. 11); E 118.2 (Isa. liii. 10, 11); F 119.19 (Isa. liii. 6)
+Epiphany 3|Third Sun.|26|M 103.3 (Isa. lv. 7-9); I 15; S 37.1 (Rom. xii. 19); E 106.2 (Isa. lvi. 1, 2); F 1 (Isa. lvi. 2)
+Epiphany 4|Fourth Sun.|26|M 149; I 2 [verses 1-4]; S 147 (Isa. lvii. 15); E 119.11 (Isa. lvii. 13, 14); F 37.2 (Isa. lvii. 1, 2)
+Epiphany 5|Fifth Sun.|26|M 80 (Isa. lix.); I 20; S 105 (Col. iii. 16); E 73 (Isa. lxiv. 5); F 31.1
+Epiphany 6|Sixth Sun.|26|M 103.2; I 20; S 105 (Isa. lxv. 24); E 134/25.1; F 65 (Isa. lxvi. 24)
+Septuagesima|Septuagesima|27|M 8 (Gen. i. 26, 27); I 23.1; S 33.1 (Gen. i.)/h17; E 92 (Gen. ii. 2, 3)/139.2 (Gen. i. 26, 27); F h17
+Sexagesima|Sexagesima|27|M 90.1 (Gen. iii. 19); I 24.1; S 100.2 (Gen. iii. 15); E 104.2; F 66.1 (Gen. vi. 17, 18)
+Quinquagesima (Estomihi)|Quinquagesima|27|M 104.1 (Gen. ix. 9-11); I 26; S 145.2 (Luke xviii. 41-43); E 125.2 (Gen. xii.); F 144 (Gen. xii. 1-3)
+Ash Wednesday|Ash-Wednesday|27|M 51.1; I 6; S h18; E 51.2
+Lent 1 (Invocavit)|First Sund. in Lent|27|M 11 (Gen. xix. 12, 13, 24, 29); I 32; S h19/h85; E 25.1; F h20
+Lent 2 (Reminiscere)|Second Sun. in Lent|27|M 80; I 130.2; S 36; E 91; F 145.1
+Lent 3 (Oculi)|Third Sun. in Lent|27|M 4 (Gen. xxxix. 2, 21); I 43; S 1 (Luke xi. 28); E 139.1 (Gen. xlii. 21, 22); F 9 (Gen. xlii. 24)
+Lent 4 (Laetare)|Fourth Sun. in Lent|27|M 130.1 (Gen. xliii.); I 46; S 113 (Gal. iv. 27); E 135.1 (Gen. xlv. 5-7); F 146 (Gen. xlv.)
+Lent 5 (Judica)|Fifth Sun. in Lent|27|M 22 (Exod. iii. 7, 8, 17); I 51.2 [printed: 54]; S 145.3 (Exod. iii. 7, 8); E 145.2; F 57.1 (Exod. v. 22, 23)
+Palm Sunday|Sun. next before Easter|28|M 29 (Exod. ix. 20-23); I 62 [printed: 61]; S h21 (Matt. xxvii.); E 25.3 (Matt. xxvii. 46); F h22 (Exod. x.)
+Good Friday|Good Friday|28|M 31.1 (Luke xxiii. 46); I 22; S h23; E 40 (Heb. x. 5-10); F h24/h25
+Easter|Easter Day|28|M 118.1 (proper Psalm); I 16; S h26; E 107.1 (Exod. xiv.); F h27
+Easter Monday|Monday in Easter Week|28|I 62
+Easter Tuesday|Tuesday in Easter Week|28|I 113
+Easter 1 (Quasimodogeniti)|First Sunday after Easter|28|M 89.2 (1 John v. 4, 5); I 112; S 93 (Numb. xvi.); E 118.2 (Numb. xxii.); F 19.1
+Easter 2 (Misericordias Domini)|Second Sun.|28|M 37.2 (Numb. xxiii. 10); I 71.2; S 23.1/h25 (1 Pet. ii. 25); E 23.2 (1 Pet. ii. 25)/h42/h73
+Easter 3 (Jubilate)|Third Sun.|28|M 93 (Deut. iv. 39, 40); I 73; S 119.4 (Deut. v. 29); E 63; F 119.1 (Deut. v. 29, 33)
+Easter 4 (Cantate)|Fourth Sun.|28|M 9; I 71.2; S 146; E 62 (Deut. vii.); F 111.2 (Deut. vii. 17, 18)
+Easter 5 (Rogate)|Fifth Sun.|28|M 94 (Deut. viii. 2, 3); I 84.1; S 31.1 (John xvi. 32); E 119.13 (Deut. ix. 4, 5); F 1 (James i. 22, 25)
+Ascension|Ascension-Day|29|M 24.2 (proper Psalm); I 47; S h28; E 68
+Sunday after Ascension (Exaudi)|Sunday after Ascension Day|29|M 84.2 (Deut. xii. 5-7); I 93; S h28; E 84.3; F 24.2
+Pentecost|Whitsunday|29|M 122 (Deut. xvi. 16); I 33.2; S h29/h30; E 72 (Isa. xi.)/h32; F h31/h32
+Pentecost Monday|Monday in Whitsun. Week|29|I 100.1
+Pentecost Tuesday|Tuesday in Whitsun Week|29|I 100.2
+Trinity Sunday|Trinity Sunday|29|M 24.1 (Gen. i.); I 67; S h33; E 86.1 (Gen. xviii. 23-32); F h34
+Trinity 1|First Sun. [after Trinity]|29|M 73 (Josh. x.); I 119.1; S 135.2 (Josh. xxiii. 3); E 28.1; F 18 (Josh. xxiii. 8, 9)
+Trinity 2|Second Sun.|29|M 27.2/145.2 (1 John iii. 22); I 119.2; S 112; E 108 (Judg. v. 3); F 97
+Trinity 3|Third Sun.|29|M 121 (1 Pet. v. 7); I 119.3; S 138 (1 Sam. ii. 1-10); E 131; F 89.2
+Trinity 4|Fourth Sun.|29|M 115 (1 Sam. xii. 20-25); I 119.4; S 118.2 (1 Sam. xii. 24); E 89.1; F 73
+Trinity 5|Fifth Sun.|29|M 111.1; I 119.5; S 34.2 (1 Pet. iii. 12); E 44 (1 Sam. xvii. 34-37, 45, 46); F 9 (1 Sam. xvii. 49-54)
+Trinity 6|Sixth Sun.|29|M 51.1 (2 Sam. xii. 13); I 119.6; S 51.2 (2 Sam. xii. 13); E 42 (2 Sam. xix.); F 39 (2 Sam. xix. 34, 35)
+Trinity 7|Seventh Sun.|30|M 103.2; I 119.7; S 118.2; E 46 (2 Sam. xxiv. 14); F 25.2 (2 Sam. xxiv. 10)
+Trinity 8|Eighth Sun.|30|M 37.2; I 119.8; S 24.1 (Matt. vii. 21); E 119.4 (The Collect for the Day); F 37.2 (1 Kings xvii. 9-16)
+Trinity 9|Ninth Sun.|30|M 100.1 (1 Kings xviii. 39); I 119.9; S 66.1; E 28.1 (1 Kings xix. 1-8); F 18 (1 Kings xix. 1-8)
+Trinity 10|Tenth Sun.|30|M 132 (Luke xix. 46); I 119.10; S 99 (1 Kings xxi.); E 146; F 103.4 (1 Kings xxii. 19)
+Trinity 11|Eleventh Sun.|30|M 97; I 119.11; S h18 (Luke xviii. 14); E 51.1 (Luke xviii. 14); F 86.1 (2 Kings v. 15)
+Trinity 12|Twelfth Sun.|30|M 43; I 119.12; S 127 (2 Cor. iii. 4, 5); E 27.1 (2 Kings xviii.); F 3 (2 Kings xviii.)
+Trinity 13|Thirteenth Sun.|30|M 2 [verses 1-4]; I 119.13; S 48 (2 Kings xix. 32-34); E 143 (Gal. iii. 22); F 119.8
+Trinity 14|Fourteenth Sun.|30|M 147; I 119.14; S 119.1; E 25.1; F 97
+Trinity 15|Fifteenth Sun.|30|M 142; I 119.15; S 121 (Jer. xxxv.); E 106.1; F 95
+Trinity 16|Sixteenth Sun.|30|M 122; I 119.16; S 150; E 132 (Collect, generally); F 138
+Trinity 17|Seventeenth Sun.|31|M 29; I 119.17; S 34.2 (Ezek. xiv. 6-8); E 63; F 106.1 (Ezek. xviii. 5, 9)
+Trinity 18|Eighteenth Sun.|31|M 19.1 (Ezek. xx. 11); I 119.18; S 103.1; E 71.1; F 19.2
+Trinity 19|Nineteenth Sun.|31|M 48; I 119.19; S 34.1 (Dan. iii.); E 37.2 (Dan. vi.); F 34.2 (Dan. vi. 20-22)
+Trinity 20|Twentieth Sun.|31|M 31.1 (Joel ii.); I h71 (from Ps. 119); S 57.2 (Eph. v. 18-20); E 26 (Micah vi. 6); F 27.2
+Trinity 21|Twenty-first Sun.|31|M 119.7; I h72 (from Ps. 119); S h37 (Eph. vi. 10-13); E 28.2; F h37 (Eph. vi. 10-20)
+Trinity 22|Twenty-second Sun.|31|M 119.5; I h73 (from Ps. 119); S 37.1 (Prov. ii.); E 84.3; F 112 (Prov. iii.)
+Trinity 23|Twenty-third Sun.|31|M 11; I 124; S 1; E 4; F 16 (Prov. xii. 28)
+Trinity 24|Twenty-fourth Sun.|31|M 34.2 (Prov. xiii. 25); I 125.1; S 86.2 (Col. i. 9-11); E 125.2; F 91 (Prov. xiv. 26)
+Trinity 25|Twenty-fifth Sun.|31|M 139.1 (Prov. xv. 3); I 127; S 107.2 (Jer. xxiii. 7, 8); E 125.1; F 72 (Jer. xxiii. 5)

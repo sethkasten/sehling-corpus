@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Export the seventeen Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
+"""Export the twenty-four Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
 readers of those lists: the hymns they give for the Sundays and holy days, with the days named as the Book of
 Common Prayer (1662) names them and in its order. It only reads hymns.db and the lists' CSVs (through
 export_xlsx.load() and merge_anglican); hymns.xlsx, the whole database's workbook, is export_xlsx.py's and
@@ -42,10 +42,38 @@ LISTS = [
   "the feasts, Advent to Trinity Sunday (two at Christmas), for the saints' days of the Prayer Book, St Andrew to "
   "All Saints, and for Rogation week, St George's day and the Ember weeks, one to each. Its song for every Sunday "
   "and those for other occasions are not included."),
+ ("The Parish-Clerk's Guide (1709)", "Parish-Clerk's Guide 1709", '1709', 'Church of England',
+  "B[enjamin] P[ayne], The Parish-Clerk's Guide: or, the Singing Psalms used in the Parish-Churches suited to the "
+  "Feasts and Fasts of the Church of England (London, 1709), its 'Psalms suited for the Feasts and Fasts of the "
+  "Church': one to nine psalms of the Old Version for each of the great feasts and fasts and the state days, by "
+  "psalm and verse. The book prints no words: the first lines are those of the first verse it names, from editions of "
+  "the Old Version of 1705 and 1713. Its short portions for any Sunday, sung between the first and second service, "
+  "are not included."),
  ('Ken, Hymns for all the Festivals of the Year (1721)', 'Ken 1721', '1721', 'Church of England',
   "Thomas Ken, bishop of Bath and Wells, Hymns for all the Festivals of the Year (in his Works, 1721), read in the "
   "edition Bishop Ken's Christian Year (London, 1868): a poem for each Sunday and holy day, Advent Sunday to the "
   "twenty-fifth Sunday after Trinity, and the saints' days. Devotional verse rather than hymns for singing."),
+ ('Smart, Hymns for the Fasts and Festivals (1765)', 'Smart 1765', '1765', 'Church of England',
+  "Christopher Smart, 'Hymns and Spiritual Songs for the Fasts and Festivals of the Church of England', in his "
+  "Translation of the Psalms of David (London, 1765): thirty-five hymns of his own for the feasts, the saints' days, "
+  "the state days and the King's accession, one to each (New Year and the Circumcision have one each, both on 1 "
+  "January). Poems rather than hymns for singing; no place in the service is named."),
+ ('Romaine, An Essay on Psalmody (1775)', 'Romaine 1775', '1775', 'Church of England',
+  "William Romaine, An Essay on Psalmody (London, 1775), 'a Collection out of the Book of Psalms, suited to every "
+  "Sunday in the Year': two psalms for the morning and one for the afternoon of each Sunday and chief holy day, the "
+  "Old Version altered, most of them with his note on how the psalm fits the day. The two of the morning are given, "
+  "with his notes in full."),
+ ('Drummond and Miller, Select Portions of the New Version (1798)', 'Drummond and Miller 1798', '1798', 'Church of England',
+  "George Hay Drummond (words) and Edward Miller (music), Select Portions of the New Version of Psalms, for every "
+  "Sunday throughout the Year; with the principal Festivals and Fasts (10th edition, London, 1798; first edition, "
+  "1790): two psalms for the morning and one for the evening of each Sunday, and one for each of five holy days and state days. The "
+  "psalms of the morning are given, and those of the days that have only one."),
+ ('Woodd, An Arrangement of Select Psalms and Hymns (1800)', 'Woodd 1800', '1800', 'Church of England',
+  "Basil Woodd, The Psalms of David, and other Portions of the Sacred Scriptures (3rd edition, London, 1800; first "
+  "edition, 1794): 'An Arrangement of Select Psalms and Hymns, according to the Sundays, &c. throughout the Year', one to "
+  "four for each Sunday and holy day, chosen by the subject of the day or by its Epistle and Gospel. A different "
+  "choice from that of his edition of 1821, which is a list of its own here: the two give the same hymn for the same "
+  "day only eight times."),
  ('Woodd, Select Psalms and Hymns, according to the Sundays and Holidays (1821)', 'Woodd 1821', '1821',
   'Church of England',
   "Basil Woodd, Select Psalms and Hymns, according to the Sundays, Holidays, &c. throughout the year, the second "
@@ -60,6 +88,11 @@ LISTS = [
   "A Selection of Psalms and Hymns, adapted in portions, for every Sunday and festival of the Church of England, "
   "by a Layman (London: Rivington, 1829): for each day a metrical psalm and a hymn for the morning, and the same "
   "for the evening. The morning hymn is given."),
+ ('Horne, A Manual of Parochial Psalmody (1829)', 'Horne 1829', '1829', 'Church of England',
+  "Thomas Hartwell Horne, A Manual of Parochial Psalmody (London, 1829), its arrangement of psalms and hymns for the "
+  "Sundays, festivals and fasts, by their places in the service: after the third collect, before the Communion "
+  "Service (the Introit) and before the sermon in the morning, and two places in the evening. The psalm or hymn "
+  "before the morning sermon is given, with the passage of the day that it refers to."),
  ('Quebec, Psalms and Hymns (1834)', 'Quebec 1834', '1834', 'Church of England in Canada (Diocese of Quebec)',
   "A Selection of Psalms and Hymns for every Sunday and principal festival throughout the year, for the "
   "congregations of the Diocese of Quebec (Toronto, 1834): its general index gives each day three psalms of the "
@@ -69,6 +102,11 @@ LISTS = [
   "Year, as observed in the Church of England (London: Rivington, 1850): one to three hymns for each Sunday and "
   "holy day. Where a rubric lets a day's hymns serve the days after it, they are given on those days too. The "
   "hymns for Evensong and for occasions are not included."),
+ ('Rorison, Hymns Adapted to the Church Services (1860)', 'Rorison 1860', '1860', 'Scottish Episcopal Church',
+  "George Rorison, Hymns adapted to the Church Services throughout the Christian Year, with a selection of metrical "
+  "psalms (2nd edition, London, 1860; first edition, 1850-51): its 'Table of Approximate Use throughout the Year', seven singings "
+  "to each Sunday and holy day, four in the morning (after the third collect, before the Communion Service, before and "
+  "after the sermon) and three in the evening. The hymn before the morning sermon is given."),
  ('Wordsworth, The Holy Year (1864)', 'Wordsworth 1864', '1864', 'Church of England',
   "Christopher Wordsworth, The Holy Year (new edition, 1864): the hymns that its 'Calendar of Hymns for Sundays, "
   "Holydays, and other Occasions' gives each Sunday and holy day, his own and those of its supplement."),
@@ -151,7 +189,8 @@ DAYS = ([(f'Advent {i}', f'The {ORDINAL[i - 1]} Sunday in Advent') for i in rang
  ('Holy Saturday', 'Easter Even'),
  ('Easter', 'Easter Day'),
  ('Easter Monday', 'Monday in Easter Week'),
- ('Easter Tuesday', 'Tuesday in Easter Week')]
+ ('Easter Tuesday', 'Tuesday in Easter Week'),
+ ('Easter Wednesday', 'Wednesday in Easter Week')]
  + [(f'Easter {i} ({EASTER[i - 1]})', f'The {ORDINAL[i - 1]} Sunday after Easter') for i in range(1, 6)] + [
  ('Rogation days', 'The Rogation Days'),
  ('Ascension', 'Ascension Day'),
@@ -159,6 +198,7 @@ DAYS = ([(f'Advent {i}', f'The {ORDINAL[i - 1]} Sunday in Advent') for i in rang
  ('Pentecost', 'Whitsunday'),
  ('Pentecost Monday', 'Monday in Whitsun Week'),
  ('Pentecost Tuesday', 'Tuesday in Whitsun Week'),
+ ('Pentecost Wednesday', 'Wednesday in Whitsun Week'),
  ('Trinity Sunday', 'Trinity Sunday')]
  + [(f'Trinity {i}', f'The {ORDINAL[i - 1]} Sunday after Trinity') for i in range(1, 27)] + [
  # the lists' "Last Sunday after Trinity" and "Sunday next before Advent", whatever its number in the year
@@ -184,7 +224,14 @@ DAYS = ([(f'Advent {i}', f'The {ORDINAL[i - 1]} Sunday in Advent') for i in rang
  ('SS Simon and Jude (28 Oct)', 'Saint Simon and Saint Jude (28 Oct)'),
  ('All Saints (1 Nov)', "All Saints' Day (1 Nov)"),
  ('Remembrance Day (11 Nov)', 'Remembrance Day (11 Nov)'),
+ # the state days, whose services were printed with the Prayer Book of 1662 until 1859 (the Fire's in some printings)
+ ('King Charles the Martyr (30 Jan)', 'King Charles the Martyr (30 Jan)'),
+ ('Restoration of Charles II (29 May)', "King Charles the Second's Restoration (29 May)"),
+ ('Gunpowder Plot (5 Nov)', 'Gunpowder Treason (5 Nov)'),
+ ('Fire of London (2 Sept)', 'The Fire of London (2 Sept)'),
+ ('Accession of George III (25 Oct)', "The King's Accession (George III, 25 Oct)"),
  ('Common of Apostles', 'Apostles and Evangelists (in common)'),
+ ("Saints' days (common)", "Saints' days (in common)"),
  ('Feasts of the Virgin Mary', 'Feasts of the Blessed Virgin Mary'),
  ('Ember weeks', 'The Ember Days'),
  ('Church Dedication', 'The Dedication of a Church'),
@@ -205,7 +252,7 @@ def load():
         if traditions.tradition(r['wit']) != 'Anglican':
             continue
         if r['wit'] not in SHORT:
-            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the seventeen lists')
+            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the twenty-four lists')
         if r['occ'] not in DAY:
             raise SystemExit(f'export_anglican_xlsx: no Prayer Book name for the day {r["occ"]!r}')
         e = M._entry(r['src'])
@@ -217,10 +264,11 @@ def load():
         note = e['note']
         if e.get('issue'):                       # Douglas's weekly notes: the issue ("The Living Church, 3 December 1921")
             note = e['issue'] + (f'; {note}' if note else '')
+        said = '; '.join(x for x in (e.get('comment'), f'refers to {e["refers_to"]}' if e.get('refers_to') else '') if x)
         out.append({'occ': r['occ'], 'day': DAY[r['occ']], 'printed_day': e['day_printed'], 'wit': r['wit'],
                     'list': SHORT[r['wit']], 'use': e['use'], 'no': number(e['number']), 'page': number(e['page']),
                     'first': r['orig'], 'author': e['author'], 'hymn': DISPLAY.get(r['ident'], r['ident']),
-                    'original': original, 'note': note, 'seq': int(e['seq'])})
+                    'original': original, 'said': said, 'note': note, 'seq': int(e['seq'])})
     out.sort(key=lambda x: (DAY_ORDER[x['occ']], ORDER[x['wit']], x['seq']))
     return out
 
@@ -240,21 +288,21 @@ def main():
     days = sorted({r['occ'] for r in rows}, key=DAY_ORDER.get)
     n = len(rows)
     wb = Workbook()
-    wb.properties.title = 'Hymns for the Sundays and holy days in seventeen Anglican lists, 1623-1940'
+    wb.properties.title = 'Hymns for the Sundays and holy days in twenty-four Anglican lists, 1623-1940'
     wb.properties.creator = 'hymn_tables/export_anglican_xlsx.py'
 
     # ---------------- All entries ----------------
     ae = wb.active
     ae.title = 'All entries'
     header(ae, ['Day', 'Day as the book names it', 'List', 'Use', 'No.', 'Page', 'First line as printed', 'Author',
-                'Hymn', 'Original', 'Note'], [34, 30, 22, 20, 7, 7, 44, 24, 40, 30, 50])
+                'Hymn', 'Original', "The book's comment", 'Note'], [34, 30, 24, 26, 16, 7, 44, 24, 40, 30, 60, 50])
     for r in rows:
         ae.append([r['day'], r['printed_day'], r['list'], r['use'], r['no'], r['page'], r['first'], r['author'],
-                   r['hymn'], r['original'], r['note']])
-    for row in ae.iter_rows(min_row=2, max_row=n + 1, max_col=11):
+                   r['hymn'], r['original'], r['said'], r['note']])
+    for row in ae.iter_rows(min_row=2, max_row=n + 1, max_col=12):
         for c in row:
             c.font, c.alignment = BODY, TOP
-    ae.auto_filter.ref = f'A1:K{n + 1}'
+    ae.auto_filter.ref = f'A1:L{n + 1}'
     LIST_COL, HYMN_COL = f"'All entries'!$C$2:$C${n + 1}", f"'All entries'!$I$2:$I${n + 1}"
 
     # ---------------- By day ----------------
@@ -327,12 +375,12 @@ def main():
             c.font, c.alignment = BODY, (WRAP if c.column in (3, 4) else TOP)
         ls.cell(row=i, column=5).number_format = ls.cell(row=i, column=6).number_format = '0'
     total = len(LISTS) + 2
-    ls.cell(row=total, column=1, value='All seventeen').font = BOLD
+    ls.cell(row=total, column=1, value='All twenty-four').font = BOLD
     c = ls.cell(row=total, column=5, value=f'=SUM(E2:E{total - 1})')
     c.font, c.number_format = BOLD, '0'
     c = ls.cell(row=total, column=6, value=f'=COUNTA(Matrix!A2:A{mx_last})')
     c.font, c.number_format = BOLD, '0'
-    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all seventeen, the days '
+    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all twenty-four, the days '
             'on which any of them does.').font = BODY
 
     # ---------------- Read me ----------------
@@ -340,9 +388,9 @@ def main():
     rm.column_dimensions['A'].width = 110
     rm.column_dimensions['B'].width = 10
     text = [
-     ('Hymns for the Sundays and holy days in seventeen Anglican lists, 1623–1940', TITLE),
+     ('Hymns for the Sundays and holy days in twenty-four Anglican lists, 1623–1940', TITLE),
      ('', BODY),
-     ('This workbook gathers the hymns that seventeen books and lists of the Church of England and of the Anglican '
+     ('This workbook gathers the hymns that twenty-four books and lists of the Church of England and of the Anglican '
       'churches of Canada and the United States give for the Sundays and holy days of the Prayer Book year, from '
       'George Wither\'s Hymnes and Songs of the Church (1623) to the Hymnal 1940 of the Episcopal Church. The sheet '
       'Lists says what each book is and what is taken from it: a book\'s hymns for each day, or, where it gives '
@@ -357,17 +405,22 @@ def main():
       'they print it. Hymns given by three lists or more are in bold. Start here.', BODY),
      ('Matrix: one row to a day, one column to a list, with the first lines as the list prints them.', BODY),
      ('All entries: every entry of every list, with the day as the book names it, the place in the service, the '
-      'hymn\'s number and page, the author where the book gives one, and notes. Filter it by list or by day.', BODY),
-     ('Lists: the seventeen books, oldest first, and what is taken from each.', BODY),
-     ('On All entries, No. is the hymn\'s number in its book. Page is the book\'s page: the hymn\'s, for the lists '
-      'that cite their hymns by page (Ken, Woodd, Heber, Layman, Stretton) and for Wither\'s songs; for Lowrie\'s, '
-      'Songs of Praise\'s, the Book of Common Praise\'s and the Hymnal 1940\'s, the page of the table that gives '
-      'the list. The Sarum Hymnal\'s Kalendar is unpaged, and its entries have none.', BODY),
+      'hymn\'s number and page, the author where the book gives one, what the book says of the choice (Romaine\'s '
+      'notes, in full, and the passage of the day that Horne names), and the transcriber\'s notes. Filter it by list '
+      'or by day.', BODY),
+     ('Lists: the twenty-four books, oldest first, and what is taken from each.', BODY),
+     ('On All entries, No. is the hymn\'s number in its book, or the psalm and its verses. Page is the book\'s page: '
+      'the hymn\'s, for the lists that cite their hymns by page (Ken, both of Woodd\'s, Heber, Layman, Stretton) and for '
+      'Wither\'s songs, Smart\'s hymns, and Romaine\'s and Drummond and Miller\'s psalms; for the Parish-Clerk\'s '
+      'Guide\'s, Lowrie\'s, Songs of Praise\'s, the Book of Common Praise\'s and the Hymnal 1940\'s, the page of the table that gives '
+      'the list. The Sarum Hymnal\'s Kalendar is unpaged, and its entries have none; '
+      'nor have Horne\'s and Rorison\'s, cited by number.', BODY),
      ('', BODY),
      ('Days', HEAD),
      ('The days are named as the Book of Common Prayer (1662) names them, where it has them, and run in its order: the Sundays and '
       'holy days from Advent Sunday to the Sunday next before Advent, then the saints\' days from St Andrew, then '
-      'the days that are not of the calendar (the Ember Days, the dedication of a church, Thanksgiving Day). '
+      'the days that are not of the calendar (the state days of the older Prayer Books, the Ember Days, the '
+      'dedication of a church, Thanksgiving Day). '
       'Column B of All entries gives each book\'s own heading for the day ("Trinity XXIV", "2nd Christmas", '
       '"Sunday next before Advent"). The last Sunday of the Trinity season ("Last Sunday after Trinity", "Sunday '
       'next before Advent") is one day here, whatever its number in the year.', BODY),
@@ -386,8 +439,13 @@ def main():
       'has ..."). "The index" in the notes is the Lutheran Hymn Index.', BODY),
      ('', BODY),
      ('Reading the lists', HEAD),
-     ('Ken\'s are poems for each Sunday and holy day, devotional verse rather than hymns for singing. Wither gives '
-      'songs for the feasts and saints\' days only. Common Praise gives seven hymns it finds appropriate for each '
+     ('Ken\'s are poems for each Sunday and holy day, devotional verse rather than hymns for singing, and so are '
+      'Smart\'s for the fasts and festivals. Wither gives songs for the feasts and saints\' days only, and the '
+      'Parish-Clerk\'s Guide psalms for the great feasts and fasts only. The Guide, Romaine and Drummond and Miller '
+      'give metrical psalms and no hymns, and Horne mostly psalms: a psalm is named by the first line sung, so two '
+      'lists that give different verses of one psalm, or the Old Version and the New, stand as different hymns. '
+      'Horne\'s and Rorison\'s are the psalm or hymn before the morning sermon, and Romaine\'s and Drummond and '
+      'Miller\'s the two psalms of the morning, whose places in the service their books do not name. Common Praise gives seven hymns it finds appropriate for each '
       'Sunday, and the New Mitre Hymnal four or more; the others one to a few. Lowrie\'s, Douglas\'s, the Book of '
       'Common Praise\'s and the Hymnal 1940\'s are the hymn of one place in the service, chosen by number in their '
       'hymnals, and so are the Sarum Hymnal\'s, the hymn or hymns after the third collect of Morning Prayer, which '

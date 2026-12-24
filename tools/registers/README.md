@@ -56,3 +56,11 @@ The lexicon gives one for its hymns; the others take one from `suggest()` or fro
 | Reval 1706 (Göttingen, PPN660949512) | `reval1706_draft.txt` (read by eye: the days and their songs by first line and page, or by number), `reval1706_register.txt` (the fuller first lines by page, and the songs behind the numbers), `write_reval1706.py` | loaded by `merge_hymnals.py` as `Reval hymnal (1706)` (`Reval_1706_Register.csv`) |
 
 `baltkit.py` holds what the writers of the Estonian and Latvian lists share.
+
+## The Anglican books (`anglican/`)
+
+Seven English books of 1709–1860, read in December 2026 from the scans of the Internet Archive. `<book>_table.txt` gives each
+day and what the book names for it; `<book>_lines.txt`, where the table cites hymns by number or page, their first lines;
+`romaine1775_notes.txt`, Romaine's notes on his psalms, in full. The head of each file says how to read it. `rows.py` turns
+them into rows, `names.py` finds a first line in the Lutheran Hymn Index, and `write_lists.py` names the hymns and writes
+the seven CSVs that `merge_anglican.py` loads.

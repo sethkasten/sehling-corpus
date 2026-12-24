@@ -79,6 +79,8 @@ def load():
             continue                        # of the Gradual's whole order, hymns.db's, only these parts
         if wit == merge_hymnals.BORNEMISZA and merge_hymnals._entry(src)['kind'] not in merge_hymnals.BORNEMISZA_KINDS:
             continue                        # of the postil's songs, only the day's
+        if wit in merge_anglican.WORKBOOK_USES and not merge_anglican.in_workbooks(src):
+            continue                        # of the places in the service, only the morning's before the sermon
         ident = canon.get((norm(orig), src))
         # Te Laudamus, LBW, the SBH's Hymn of the Week and Krusemark name their hymns by number, and the
         # Augustana Service Book and Hymnal's Supplement by the number of the same text in another hymnal:
@@ -276,7 +278,8 @@ def main():
         ('Compare by day — every hymn proposed for each day, with how many witnesses back it. Start here.', BODY),
         ('Matrix — one row per day, one column per witness.', BODY),
         ('All prescriptions — the full table, one row per prescription (of Jesperssøn\'s Gradual, the two parts its '
-         'entry below names, and of Bornemisza\'s postil, the day\'s own songs), with autofilter.', BODY),
+         'entry below names, of Bornemisza\'s postil, the day\'s own songs, and of three Anglican lists, the morning\'s '
+         'psalm or hymn, as their entry says), with autofilter.', BODY),
         ('Witnesses — who each witness is, which document they were read from, and its church tradition.', BODY),
         ('', BODY),
         ('Two layers of evidence — do not flatten them', BOLD),
@@ -829,10 +832,22 @@ def main():
          'and the hymn that Songs of Praise (enlarged edition, 1931) marks (G), for the Gospel, under the Communion of each '
          'Sunday, the great days marking none; and the hymn or hymns that the Kalendar of the Sarum Hymnal (1868) gives '
          'each Sunday and holy day "After Third Collect", at Morning Prayer, those its preface calls "more especially '
-         'suited to the teaching of the Epistle and Gospel", by number, with Hymnary.org\'s first line. '
+         'suited to the teaching of the Epistle and Gospel", by number, with Hymnary.org\'s first line; '
+         'the psalms of the Old Version that "The Parish-Clerk\'s Guide" (1709) finds suited to the great feasts and fasts and '
+         'the state days, one to nine to each; Christopher Smart\'s thirty-five "Hymns and Spiritual Songs for the Fasts and '
+         'Festivals of the Church of England" (1765), one to a day (two on 1 January), poems like Ken\'s; the two morning '
+         'psalms of each Sunday and chief holy day in William Romaine\'s "Essay on Psalmody" (1775), the Old Version altered '
+         '(the afternoon psalm, and his notes on the psalms, are in hymns.db); the two morning psalms of each Sunday in '
+         'Drummond and Miller\'s "Select Portions of the New Version of Psalms" (tenth edition, 1798; first 1790), with the one '
+         'psalm of each of five holy days and state days; the psalms and hymns of the "Arrangement" of Basil Woodd\'s edition of '
+         '1800, one to four to a day, chosen anew in his edition of 1821, which is a witness of its own: the two agree on a '
+         'day\'s hymn only eight times; the psalm or hymn before the morning sermon in Thomas Hartwell Horne\'s "Manual of '
+         'Parochial Psalmody" (1829), and in the "Table of Approximate Use" of George Rorison\'s "Hymns adapted to the Church '
+         'Services" (second edition, 1860), whose other places in the service, morning and evening, are in hymns.db only. A '
+         'psalm is named by the first line sung, so that two portions of one psalm, or its Old Version and its New, are two hymns. '
          'Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
-         'first line. Appendix 8.A does not count them.', BODY),
+         'first line (one spelling, where the lists print it in several). Appendix 8.A does not count them.', BODY),
         ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day the old witnesses leave open '
          '(Easter Monday, Pentecost Monday), or divided until Vopelius\'s list was counted (Quinquagesima, where Appendix 8.A '
          'now shows the witnesses\' hymn, the same one). It is not a witness and is not counted.', BODY),

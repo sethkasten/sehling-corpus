@@ -8,11 +8,12 @@ Each row gives the hymn as the book gives it: the day as printed, the use the ta
 gives one (before the Gospel, at the offertory, ...), its number or page, its first line and author, the
 day's label, and the hymn it is or translates where the lexicon or the Lutheran Hymn Index has it. A hymn
 is named by the lexicon (a translation of one of its German or Latin hymns), else by the index's title
-for its row (index_ref, a hymnal number on it), else by its original's title, else by its own first
-line. An English hymn that is in the index is its row's hymn ('certain' when the first lines agree word
+for its row (index_ref, a hymnal number on it), else by its original's title, else by the spelling of its
+first line in another of the lists (named_as, where the lists print one text in several ways), else by its own
+first line. An English hymn that is in the index is its row's hymn ('certain' when the first lines agree word
 for word, 'probable' when they differ only in a word or two).
 """
-import csv, os, sqlite3, sys
+import csv, os, re, sqlite3, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import index_rows, index_titles, lexicon, traditions
@@ -58,7 +59,33 @@ LISTS = [
      'its hymns arranged for Sundays, the Gospel hymn (G)', set()),
     ('Sarum Hymnal (1868)', 'Sarum_Hymnal_1868_Third_Collect_Hymns.csv', 'its Kalendar, the hymns after the third collect',
      {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
+    ("The Parish-Clerk's Guide (1709)", 'Parish_Clerks_Guide_1709_Feasts_and_Fasts.csv',
+     'its psalms suited to the feasts and fasts',
+     {'Restoration of Charles II (29 May)', 'Gunpowder Plot (5 Nov)', 'King Charles the Martyr (30 Jan)',
+      'Fire of London (2 Sept)'}),
+    ('Smart, Hymns for the Fasts and Festivals (1765)', 'Smart_1765_Fasts_and_Festivals.csv',
+     'his hymns for the fasts and festivals',
+     {'Restoration of Charles II (29 May)', 'Gunpowder Plot (5 Nov)', 'King Charles the Martyr (30 Jan)',
+      'Accession of George III (25 Oct)', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)'}),
+    ('Romaine, An Essay on Psalmody (1775)', 'Romaine_1775_Psalms.csv', 'his psalms for every Sunday', set()),
+    ('Drummond and Miller, Select Portions of the New Version (1798)', 'Drummond_Miller_1798_Morning_Psalms.csv',
+     'its morning psalms',
+     {'Restoration of Charles II (29 May)', 'Gunpowder Plot (5 Nov)', 'King Charles the Martyr (30 Jan)'}),
+    ('Woodd, An Arrangement of Select Psalms and Hymns (1800)', 'Woodd_1800_Sunday_Hymns.csv',
+     'its psalms and hymns for the Sundays and holy days', set()),
+    ('Horne, A Manual of Parochial Psalmody (1829)', 'Horne_1829_Psalms_and_Hymns.csv',
+     'its arrangement of psalms and hymns, by their places in the service', set()),
+    ('Rorison, Hymns Adapted to the Church Services (1860)', 'Rorison_1860_Church_Services.csv',
+     'its table of use throughout the year, by the places in the service', {"Saints' days (common)"}),
 ]
+# of the lists that name several places in the service, the uses that the workbooks take (export_xlsx.load);
+# hymns.db has them all
+SERMON = 'Morning, before the sermon'
+WORKBOOK_USES = {
+    'Horne, A Manual of Parochial Psalmody (1829)': (SERMON,),
+    'Rorison, Hymns Adapted to the Church Services (1860)': (SERMON,),
+    'Romaine, An Essay on Psalmody (1775)': ('Morning, first psalm', 'Morning, second psalm'),
+}
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
 
@@ -72,7 +99,10 @@ def source(witness, via, e):
         return f'{witness} (via {via}; item {e["seq"]}, {use}{no}{e["issue"]}, PDF p. {e["pdf_page"]})'
     if e.get('image'):          # a table read from page images (Google Books), not a PDF: the book's page and the image
         return f'{witness} (via {via}; item {e["seq"]}, {use}no. {e["number"]}, p. {e["page"]}, {e["image"]})'
-    where = f'no. {e["number"]}' if e['number'] else f'p. {e["page"]}'
+    if not re.match(r'[A-Z]', e['number']):
+        where = f'no. {e["number"]}' if e['number'] else f'p. {e["page"]}'
+    else:                       # a psalm and its verses ("Ps. 51, v. 1"), not a hymn's number
+        where = e['number'] + (f', p. {e["page"]}' if e['page'] else '')
     return f'{witness} (via {via}; item {e["seq"]}, {use}{where}, PDF p. {e["pdf_page"]})'
 
 _BY_SOURCE = {}
@@ -90,11 +120,19 @@ def canonical(src):
     return e['lexicon'] if e['lexicon'] and e['confidence'] in NAMED else None
 
 def name(src):
-    """the index's title for the hymn's row, else the original's title, or None"""
+    """the index's title for the hymn's row, else the original's title, else the first line as another list
+    spells it, or None"""
     e = _entry(src)
     if e['index_title']:
         return e['index_title']
-    return e['original'] if e['original'] and e['confidence'] in NAMED else None
+    if e['original'] and e['confidence'] in NAMED:
+        return e['original']
+    return e.get('named_as') or None
+
+def in_workbooks(src):
+    """whether export_xlsx.py takes the row: of a list with several places in the service, only some"""
+    uses = WORKBOOK_USES.get(src.split(' (via')[0])
+    return uses is None or _entry(src)['use'] in uses
 
 def check(witness, es, known, new_days):
     if traditions.tradition(witness) != 'Anglican':
@@ -143,6 +181,10 @@ def main():
     rs, loaded = rows(known)
     c.executemany('INSERT INTO hymn_prescriptions (occasion,original_title,literal_english,'
                   'common_english,source) VALUES (?,?,?,?,?)', rs)
+    # what a book itself says of a day's psalm (Romaine's notes), by the row's source
+    c.execute('CREATE TABLE IF NOT EXISTS comments (source TEXT PRIMARY KEY, comment TEXT NOT NULL)')
+    c.executemany('INSERT INTO comments VALUES (?,?)',
+                  [(r[4], e['comment']) for r, (_w, e) in zip(rs, loaded) if e.get('comment')])
     have = {t for (t,) in c.execute('SELECT canonical_title FROM hymns')}
     new = sorted({e['lexicon'] for _w, e in loaded if e['lexicon'] and e['confidence'] in NAMED} - have)
     for t in new:

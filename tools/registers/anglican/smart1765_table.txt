@@ -1,0 +1,37 @@
+# Christopher Smart, "Hymns and Spiritual Songs for the Fasts and Festivals of the Church of England", in A Translation of the Psalms of David (London, 1765), pp. 159-183. All 35 are Smart's own. No place in the service is named.
+# day label | day as printed | hymn number | printed page | first line      (PDF page = printed page + 18)
+New Year (Circumcision)|New Year|1|159|Word of endless adoration
+New Year (Circumcision)|Circumcision|2|159|When Abraham was bless'd
+Epiphany|Epiphany|3|160|Grace, thou source of each perfection
+Conversion of St Paul (25 Jan)|Conversion of Saint Paul|4|161|Thro' him, the chief, begot by Nun
+King Charles the Martyr (30 Jan)|King Charles the Martyr|5|161|The persecutor was redeem'd
+Purification of Mary (2 Feb)|The Presentation of Christ in the Temple|6|162|Preserver of the church, thy spouse
+Ash Wednesday|Ash Wednesday. First Day of Lent|7|163|O Charity! that couldst receive
+St Matthias (24 Feb)|St. Matthias|8|163|Hark! the cock proclaims the morning
+Annunciation (25 March)|The Annunciation of the Blessed Virgin|9|164|O Purity, thou test
+Good Friday|The Crucifixion of our Blessed Lord|10|165|The world is but a sorry scene
+Easter|Easter Day|11|166|Awake - arise - lift up thy voice
+St Mark (25 April)|St. Mark|12|168|Pull up the bell-flow'rs of the spring
+SS Philip and James (1 May)|St. Philip and St. James|13|168|Now the winds are all composure
+Ascension|The Ascension of our Lord Jesus Christ|14|169|And other wond'rous works were done
+Pentecost|Whitsunday|15|170|King of sempiternal sway
+Trinity Sunday|Trinity Sunday|16|171|If Jesus be reveal'd
+Restoration of Charles II (29 May)|The King's Restoration|17|172|Almighty Jesu! first and last
+St Barnabas (11 June)|St. Barnabas|18|173|Daring as the noon-tide ray
+St John the Baptist (24 June)|The Nativity of St. John the Baptist|19|174|Great and bounteous Benefactor
+St Peter and St Paul (29 June)|St. Peter|20|174|High above the world's pursuit
+St James (25 July)|St. James|21|175|Sure a seaman's lot is bless'd
+St Bartholomew (24 Aug)|St. Bartholomew|22|176|Behold an Israelite indeed
+St Matthew (21 Sept)|St. Matthew|23|176|Ev'n exactors of the toll
+St Michael (29 Sept)|St. Michael and All Angels|24|177|Angelic natures, great in arms
+St Luke (18 Oct)|St. Luke|25|177|Luke, physician of the wound
+Accession of George III (25 Oct)|The Accession of King George III|26|178|By me, says Wisdom, monarchs reign
+SS Simon and Jude (28 Oct)|St. Simon and St. Jude|27|178|Peace be to the souls of those
+All Saints (1 Nov)|All Saints|28|179|Many male and female names
+Gunpowder Plot (5 Nov)|The Fifth of November|29|179|What impression God and reason
+St Andrew (30 Nov)|St. Andrew|30|180|O Lord, thou God of bliss
+St Thomas (21 Dec)|St. Thomas|31|181|Ah! Thomas, wherefore wouldst thou doubt
+Christmas|The Nativity of our Lord and Saviour Jesus Christ|32|181|Where is this stupendous stranger
+St Stephen (26 Dec)|St. Stephen|33|181|O Maker! of almighty skill
+St John the Evangelist (27 Dec)|St. John the Evangelist|34|182|Hosanna! yet again
+Holy Innocents (28 Dec)|The Holy Innocents|35|182|Love and pity are ally'd
