@@ -1,6 +1,6 @@
 seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
 1,1. Advent,Advent 1,Epistle,,16,607,635,"Mit Ernst, o Menschenkinder","With earnestness, O children of men",,German,certain,,LSB 354,"Arise, O Christian People",,
-2,1. Advent,Advent 1,Epistle,,415,607,635,"Ach wachet auf, ihr faulen Christen","Ah, wake up, you idle Christians",,German,,,,,,
+2,1. Advent,Advent 1,Epistle,,415,607,635,"Ach wachet auf, ihr faulen Christen","Ah, wake up, you idle Christians",,German,certain,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,
 3,1. Advent,Advent 1,Epistle,,416,607,635,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
 4,1. Advent,Advent 1,Gospel,,18,607,635,"Hosianna, Davids Sohn","Hosanna, David's Son",,German,certain,,ELHal 17,Glad Hosanna! David's Son,,
 5,1. Advent,Advent 1,Gospel,,19,607,635,"Macht hoch die Thür, die Thor macht weit",Lift up the door,,German,certain,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,
@@ -403,7 +403,7 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 402,19. Sonntag nach Trinitatis,Trinity 19,Epistle,,409,608,636,Gott ist ein Gott der Liebe,God is a God of love,,German,certain,,,,GOtt ist ein GOtt der Liebe,Named as Frankfurt am Main hymnal (1748) names it so.
 403,19. Sonntag nach Trinitatis,Trinity 19,Gospel,,274,608,636,"Wir danken dir, o treuer Gott","We thank thee, O faithful God",,German,certain,,TLH 321,"O Faithful God, Thanks Be to Thee",,
 404,19. Sonntag nach Trinitatis,Trinity 19,Gospel,,224,608,636,"O Gottes Sohn, Herr Jesu Christ","O Son of God, Lord",,German,certain,,KELG 244,"Lord Jesus Christ, God's Only Son",,
-405,19. Sonntag nach Trinitatis,Trinity 19,Gospel,,275,608,636,Wie fröhlich ist doch mein Gemüth,How joyful is my spirit,,German,,,,,,
+405,19. Sonntag nach Trinitatis,Trinity 19,Gospel,,275,608,636,Wie fröhlich ist doch mein Gebein,How joyful are my bones,,German,,,,,,
 406,20. Sonntag nach Trinitatis,Trinity 20,Epistle,,424,608,636,"Herr, aller Weisheit Quell und Grund","Lord, of all wisdom [the source]",,German,certain,,,,"Herr, aller Weisheit Quell und Grund",Named as Altenburg hymnal (1760) names it so.
 407,20. Sonntag nach Trinitatis,Trinity 20,Epistle,,421,608,636,"Ihr Christen, schickt euch in die Zeit","Ye Christians, prepare for the time",,German,certain,,,,Ihr christen schickt euch in die zeit,Named as the Mitau hymnal (1771) spells it.
 408,20. Sonntag nach Trinitatis,Trinity 20,Epistle,,422,608,636,"Mein Gott, weil ich in meinem Leben","My God, since I in my life",,German,certain,,WELS12 495,"My God, Since I in Life Should Hold Thee",,
@@ -449,7 +449,7 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 448,"26. Sonntag n. Trin., zu 2. Thes. 1",Trinity 26,Epistle,,531,608,636,"Herr, ich zähle Tag und Stunden","Lord, I count the days and hours",,German,certain,,,,Herr! ich zähle Tag und Stunden,Named as Hermannstadt hymnal (1770) names it so.
 449,"26. Sonntag n. Trin., zu 2. Thes. 1",Trinity 26,Epistle,,465,608,636,Es ist noch eine Ruh vorhanden,There remains still a rest,,German,certain,,TLH 615,A Rest Remaineth for the Weary,,
 450,"26. Sonntag n. Trin., zu 2. Thes. 1",Trinity 26,Epistle,,529,608,636,"O Ewigkeit, du Freudenwort","O eternity, thou word of joy",,German,certain,,,,"O Ewigkeit, du Freudenwort",Named as Hermannstadt hymnal (1770) names it so.
-451,27. Sonntag nach Trinitatis,Trinity 27,Epistle,,415,608,636,"Ach wachet auf, ihr faulen Christen","Ah, wake up, you idle Christians",,German,,,,,,
+451,27. Sonntag nach Trinitatis,Trinity 27,Epistle,,415,608,636,"Ach wachet auf, ihr faulen Christen","Ah, wake up, you idle Christians",,German,certain,,WELS12 504,"Rise, Ye Saints, No Longer Slumber",,
 452,27. Sonntag nach Trinitatis,Trinity 27,Epistle,,416,608,636,"Mache dich, mein Geist, bereit","Make thyself ready, my spirit",,German,certain,,LSB 663,"Rise, My Soul, to Watch and Pray",,
 453,27. Sonntag nach Trinitatis,Trinity 27,Epistle,,532,608,636,"Amen, Gott Vater und Sohn","Amen, God the Father and the Son",,German,certain,,,,"Amen, GOtt Vater und Sohne",Named as Altenburg hymnal (1760) names it so.
 454,27. Sonntag nach Trinitatis,Trinity 27,Gospel,,524,608,636,Zu Mitternacht ward ein Geschrei,At midnight there was a cry,,German,certain,,,,Zu mitternacht ward ein geschrey,Named as the Gotha hymnal (1767) spells it.

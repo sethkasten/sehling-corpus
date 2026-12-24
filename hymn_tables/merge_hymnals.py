@@ -831,6 +831,42 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   that original (Christus surrexit, mala nostra texit; Quicunque vult); else, where the Eperjes Gradual names the
   song too, by the Gradual's title for it (same_as), so that the two Hungarian witnesses group; the others keep
   their own first lines. An old witness in Hungarian, which Appendix 8.A does not count.
+- Paul Henkel's German hymnal, "Das neu eingerichtete Gesang-Buch" (2nd ed., New Market, Va.: Ambrosius Henkel und Co.,
+  1812; its preface is of 1810; archive.org dasneueingericht00henk): nos. 8-103, one or more hymns printed under each
+  Sunday and feast, whose heading names its Gospel and Epistle. The preface says that they are set "nach dem Inhalt der
+  so genannten Evangelien", so each is keyed Gospel, but Easter's no. 56, which paraphrases the Epistle. Its first
+  lines were read on the page images and agree with the book's register of tunes.
+- Henkel's English hymnal, "Church Hymn Book" (2nd ed., enlarged by Ambrose Henkel, New Market: Solomon Henkel, 1838;
+  archive.org churchhymnbook00henk): nos. 17-308, printed "for the Gospels and Epistles throughout the ecclesiastical
+  year", two or more for each text of a day, so that each is keyed Gospel or Epistle. Its first edition (1816,
+  churchhymnbookco00henk) has about one hymn for each of 57 Gospels and 50 Epistles, and is not loaded.
+- The Danish hymnal "Psalmebog til Kirke- og Huus-Andagt" (1855; the 81st printing, 1893, psalmebogtilkir00folkgoog):
+  its list "Fortegnelse over Høimesse-Psalmer" (pp. X-XII), one psalm for the High Mass of each Sunday and feast.
+- Wilhelm Löhe's "Die Episteln und Evangelien des Kirchenjahres" (Nürnberg: U. E. Sebald, 1861; archive.org 10524512bsb):
+  after each day's Gospel its psalms and hymns, taken, his preface says, from an old Nürnberg lectionary and from the
+  hymn table of Philipp Hahn's Kirchenbuch (Magdeburg, 1692), with Burg's hymnal as a help. A small rule parts the hymns
+  for the Epistle, above it, from those for the Gospel, below; a day without the rule has rows with no reading. A day
+  that refers to another ("S. den ersten Festtag") has that day's hymns too, with no reading (noted). His references to
+  whole parts of a hymnal ("Passionslieder") are not loaded, and leave Holy Monday, Holy Tuesday and Good Friday without
+  a row. The CSV gives the day's psalms besides (column psalms; the first is the introit's).
+- The Ohio Synod's "Gesang-Buch für Gemeinden des Evangelisch-Lutherischen Bekenntnisses" (Columbus, 1870; archive.org
+  gesangbuchfrgem00unkngoog): its "Liederverzeichniß zu den Perikopen" (pp. 607-608), mostly three hymns, by number, for
+  the Epistle and three for the Gospel of each Sunday and feast; the first lines are the hymns' own in the book.
+- The village of Altenhausen, near Magdeburg, about 1870, as Th. Plügge remembers its services ("Liturgische und
+  gottesdienstliche Einrichtungen in einem magdeburgischen Dorfe", Siona 27 (1902), pp. 9-10 and 98-99; archive.org
+  siona-27): the opening and chief hymns its pastor and cantor kept to from year to year, each row with its place in the
+  service. He says that the sermon's text had no part in the choice, so no row has a reading. A hymn sung on every
+  Sunday of a season is on each (noted); those he can no longer place are on the season ('Epiphany season', new to the
+  database, 'Trinity season').
+- F. Kern of Altdorf, "Vorschläge bezüglich der in den Hauptgottesdiensten der Sonn- und Festtage des Kirchenjahres zu
+  singenden Lieder" (Siona 10 (1885), pp. 55-64 and 71-80; Munich, bsb11648779): for the Gospel and for the Epistle of
+  each Sunday and feast an opening hymn, a chief hymn and closing stanzas, by number in the Bavarian hymnal of 1854,
+  with the hymn's opening words. Each row has its place in the service and its reading. New to the database:
+  'Confirmation' and "King's Birthday and Name Day (Bavaria)".
+  Of Kern's and Altenhausen's lists hymns.db has every place in the service; hymns.xlsx takes only the chief hymns
+  (WORKBOOK_PARTS). These seven books of 1812-1885 are named by one table (tools/registers/names_1800s.txt): the
+  lexicon, else the index's row, else as an earlier list names the hymn, else by the first line. They were loaded after
+  Appendix 8.A was frozen, and it does not count them (LATER in appendix_8a.py).
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -999,6 +1035,15 @@ LISTS = [
     ('Graduale (Skálholt, 1691)', 'Skalholt_1691_Graduale_Hymns.csv', 'its Masses for the Sundays and feasts', set()),
     ('Bornemisza, Prédikációk (1584)', 'Bornemisza_1584_Predikaciok_Songs.csv', 'its songs for the Sundays and feasts',
      {'Christmas (Fourth Day, 28 Dec)', 'Holy Monday'}),       # Holy Monday comes too with the Anglican lists, later
+    ('Henkel, Gesang-Buch (1812)', 'Henkel_1812_Gesangbuch.csv', 'its hymns on the Sunday and feast Gospels', set()),
+    ('Henkel, Church Hymn Book (1838)', 'Henkel_1838_Church_Hymn_Book.csv', 'its hymns for the Gospels and Epistles', set()),
+    ('Psalmebog til Kirke- og Huus-Andagt (1855)', 'Danish_1855_High_Mass_Psalms.csv', 'its list of High Mass psalms', set()),
+    ('Löhe, Episteln und Evangelien (1861)', 'Loehe_1861_Episteln_Evangelien.csv', 'its hymns for each day', {'Holy Wednesday'}),
+    ('Ohio Synod hymnal (1870)', 'Ohio_1870_Pericope_Hymns.csv', 'its list of hymns for the Epistles and Gospels', set()),
+    ('Altenhausen (c. 1870)', 'Altenhausen_1870_Village_Hymns.csv', "Plügge's account of the village's services",
+     {'Epiphany season', 'Commemoration of the dead', 'Harvest Festival'}),
+    ('Kern, Siona (1885)', 'Kern_1885_Service_Hymns.csv', 'his hymns for the chief services',
+     {'Confirmation', "King's Birthday and Name Day (Bavaria)", 'Harvest Festival', 'Day of Repentance (Bußtag)'}),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
@@ -1096,10 +1141,23 @@ TALLINN = 'Tallinn hymnal (1721)'
 RIGA_1764 = 'Riga hymnal (1764)'
 TARTU = 'Tartu hymnal (1783)'
 COURLAND = 'Courland hymnal (1796)'
+# seven lists of the nineteenth century: Paul Henkel's German and English hymnals, the Danish hymnal of 1855, Löhe's
+# lectionary, the Ohio Synod's hymnal, and two from the journal Siona, a village's custom and Kern's proposals; loaded
+# after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+HENKEL_1812 = 'Henkel, Gesang-Buch (1812)'
+HENKEL_1838 = 'Henkel, Church Hymn Book (1838)'
+DANISH_1855 = 'Psalmebog til Kirke- og Huus-Andagt (1855)'
+LOEHE = 'Löhe, Episteln und Evangelien (1861)'
+OHIO = 'Ohio Synod hymnal (1870)'
+ALTENHAUSEN = 'Altenhausen (c. 1870)'
+KERN = 'Kern, Siona (1885)'
 NO_SCAN = {MANCELIUS}      # read in a transcription without page images: its rows give the book's page alone
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
+# the places in the service that the workbook takes of a list whose every place hymns.db has: the chief hymn's
+WORKBOOK_PARTS = {KERN: ('chief hymn', 'chief and closing hymn', 'opening, chief or closing hymn'),
+                  ALTENHAUSEN: ('chief hymn', 'opening or chief hymn')}
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

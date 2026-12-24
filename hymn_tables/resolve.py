@@ -1,4 +1,4 @@
-import re, sys, unicodedata, json, collections
+import functools, re, sys, unicodedata, json, collections
 sys.path.insert(0, '/home/user/sehling-corpus/hymn_tables')
 import lexicon, difflib
 from canon_latin import canon as latin_canon
@@ -44,6 +44,7 @@ def preclean(s):
         s = re.sub(pat, rep, s, flags=re.I)
     return re.sub(r'\s+', ' ', s).strip(' ,.:;')
 
+@functools.lru_cache(maxsize=None)      # the merges ask for the same titles over and over
 def resolve(raw):
     raw = preclean(raw)
     if JUNK.match(raw) or len(raw) < 5:

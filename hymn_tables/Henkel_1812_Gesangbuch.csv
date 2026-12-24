@@ -21,7 +21,7 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 20,"Am Fest Epiphaniä oder der Erscheinung Christi, den Weisen aus Morgenlande",Epiphany,Gospel,,27,31,57,O König aller Frommen,O King of all the godly,,German,,,,,,
 21,Am ersten Sonntag nach Epiphaniä,Epiphany 1,Gospel,,28,33,59,Ach mein Jesus ist verloren,"Ah, my Jesus is lost",,German,certain,,,,Ach mein Jesus ist verlohren,Named as Mitau hymnal (1771) names it so.
 22,Am zweyten Sonntag nach Epiphaniä,Epiphany 2,Gospel,,29,34,60,Willst du mit Segen Hochzeit halten,If thou wouldst hold a wedding with blessing,,German,,,,,,
-23,Am dritten Sonntag nach Epiphaniä,Epiphany 3,Gospel,,30,35,61,Du geh'st Berg ab mit deinen Füßen,Thou goest down the mountain with thy feet,,German,,,,,,
+23,Am dritten Sonntag nach Epiphaniä,Epiphany 3,Gospel,,30,35,61,Du geh'st Berg ab mit deinen Füßen,Thou goest down the mountain with thy feet,,German,certain,,,,Du gehst berg ab mit deinen,Named as Gotha hymnal (1767) names it so.
 24,Am vierten Sonntag nach Epiphaniä,Epiphany 4,Gospel,,31,37,63,Der über große Wundermann,The more than mighty wonder-worker,,German,,,,,,
 25,Am fünften Sonntag nach Epiphaniä,Epiphany 5,Gospel,,32,39,65,Ach guter Säemann guten Saamen,"Ah, good sower of good seed",,German,,,,,,
 26,Am sechsten Sonntag nach Epiphaniä,Epiphany 6,Gospel,,33,40,66,Entweiche Weltgetümmel,"Depart, tumult of the world",,German,certain,,,,"Entweiche, weltgetümmel",Named as Gotha hymnal (1767) names it so.
@@ -31,7 +31,7 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 30,"Am ersten Sonntag in der Fasten, Invocavit",Lent 1 (Invocavit),Gospel,,37,47,73,Als Jesus in die Wüste gieng,When Jesus went into the wilderness,,German,,,,,,
 31,"Am zweyten Sonntag in der Fasten, Reminiscerä",Lent 2 (Reminiscere),Gospel,,38,49,75,Noch dennoch mußt du drum nicht ganz,Yet even so you must not [therefore wholly sink in sadness],,German,certain,,,,Noch dennoch must du drum nicht ganz in Traurigkeit versincken,Named as Braunschweig hymnal (1754) names it so.
 32,"Am dritten Sonntag in der Fasten, Oculi",Lent 3 (Oculi),Gospel,,39,52,78,Nun freut euch Christen allgemein,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
-33,"Am vierten Sonntag in der Fasten, Lätare",Lent 4 (Laetare),Gospel,,40,53,79,Gieb uns heut unser täglich Brod,Give us today our daily bread,,German,,,,,,
+33,"Am vierten Sonntag in der Fasten, Lätare",Lent 4 (Laetare),Gospel,,40,53,79,Gieb uns heut unser täglich Brod,Give us today our daily bread,,German,certain,,,,Gib uns heut unser täglich brod,Named as Gotha hymnal (1767) names it so.
 34,"Am fünften Sonntag in der Fasten, Judica",Lent 5 (Judica),Gospel,,41,55,81,"Ist Gott für mich, so trete","If God is for me, then let [all things] come",,German,certain,,LSB 724,If God Himself Be for Me,,
 35,Am sechsten Sonntag in der Fasten oder Palm-Sonntag,Palm Sunday,Gospel,,42,57,83,Wie werd ich dich empfangen,How shall I receive thee,,German,certain,Wie soll ich dich empfangen,,,,
 36,Am Charfreytage,Good Friday,Gospel,,43,59,85,Ach Menschenkinder kommt heran,"Ah, children of men, come near",,German,,,,,,
@@ -41,7 +41,7 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 40,Am Charfreytage,Good Friday,Gospel,,47,66,92,"O Haupt, voll Blut und Wunden","O head, full of blood and wounds",,German,certain,,CBUELC 176,"O Sacred Head, Now Wounded",,
 41,Am Charfreytage,Good Friday,Gospel,,48,68,94,O Liebe über alle Liebe,O love above all love,,German,certain,,WELS12 166,"O Love, All Other Love Excelling",,
 42,Am Charfreytage,Good Friday,Gospel,,49,70,96,O Welt! sieh hier dein Leben,"O world, see here thy life",,German,certain,,LSB 453,Upon the Cross Extended,,
-43,Am Charfreytage,Good Friday,Gospel,,50,71,97,"Seht, welch ein Mensch ist das","Behold, what a man is this",,German,,,,,,
+43,Am Charfreytage,Good Friday,Gospel,,50,71,97,"Seht, welch ein Mensch ist das","Behold, what a man is this",,German,probable,,,,Seht welch ein Mensch,Named as Weißenfels hymnal (1750) names it so.
 44,Von der Begräbniß Jesu Christi,Good Friday,Gospel,,51,73,99,Nun gibt mein Jesus gute Nacht,Now my Jesus says good night,,German,certain,,,,Nun giebt mein Jesus gute Nacht,"Under the heading ""Von der Begräbniß Jesu Christi"" (of the burial of Jesus Christ), the page headed ""Am Charfreytage"". Named as Gera hymnal (1725) names it so."
 45,Am Oster-Sonntag,Easter,Gospel,,52,75,101,Wir singen heut mit vieler Freuden,Today we sing with many joys,,German,,,,,,
 46,Am Oster-Sonntag,Easter,Gospel,,53,76,102,"Nun ist auferstanden, aus des Todes-Banden",Now is risen,,German,certain,,,,Nun ist auferstanden,Named as Lauban hymnal (1795) names it so.
@@ -72,7 +72,7 @@ seq,day_printed,day,reading,part,number,page,pdf_page,first_line,literal_english
 71,Am zweyten Sonntag nach Trinitatis,Trinity 2,Gospel,,78,113,139,Ach kommt ihr Menschen-Kinder all,"Ah, come, all ye children of men",,German,,,,,,
 72,Am dritten Sonntag nach Trinitatis,Trinity 3,Gospel,,79,115,141,Jesus nimmt die Sünder an,Jesus receives sinners,,German,certain,,LSB 609,Jesus Sinners Doth Receive,,
 73,Am vierten Sonntag nach Trinitatis,Trinity 4,Gospel,,80,117,143,"Kommt, laßt euch den Herren lehren","Come, let yourselves [be taught by] the",,German,certain,,KELG 277,Come and Hear Our Blessed Savior,,
-74,Am fünften Sonntag nach Trinitatis,Trinity 5,Gospel,,81,119,145,"Komm, Jesu! in mein Schiff getreten","Come, Jesus, step into my boat",,German,,,,,,
+74,Am fünften Sonntag nach Trinitatis,Trinity 5,Gospel,,81,119,145,"Komm, Jesu! in mein Schiff getreten","Come, Jesus, step into my boat",,German,certain,,,,"Komm, Jesu, in mein schiff",Named as Gotha hymnal (1767) names it so.
 75,Am sechsten Sonntag nach Trinitatis,Trinity 6,Gospel,,82,121,147,"Für uns, o Gott! gehört","For us, O God, is fitting",,German,,,,,,
 76,Am siebenten Sonntag nach Trinitatis,Trinity 7,Gospel,,83,122,148,"O Gott, von dem wir alles haben","O God, from whom we have all things",,German,certain,,,,"O GOtt, von dem wir alles haben",Named as Striegau hymnal (1749) names it so.
 77,Am achten Sonntag nach Trinitatis,Trinity 8,Gospel,,84,124,150,Merkt was dort Jesus saget,Mark what Jesus says there,,German,,,,,,

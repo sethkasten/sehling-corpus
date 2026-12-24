@@ -1,4 +1,4 @@
-# Wilhelm Loehe, Die Episteln und Evangelien des Kirchenjahres (Stuttgart: S. G. Liesching, 1861), "Psalmen und Lieder" after each day's Gospel; archive.org 10524512bsb, image = printed page + 15
+# Wilhelm Loehe, Die Episteln und Evangelien des Kirchenjahres (Nürnberg: U. E. Sebald, 1861), "Psalmen und Lieder" after each day's Gospel; archive.org 10524512bsb, image = printed page + 15
 # @image|day as printed|day|psalms      then one hymn a line: E = above the small rule (for the Epistle), G = below it (for the Gospel), - = no rule on the day; " # " a note; NOTE: a reference to a whole section
 @21|Am ersten Sonntage des Advents|Advent 1|25; 24, 118
 - Nun komm der Heiden Heiland

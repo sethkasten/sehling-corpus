@@ -23,7 +23,7 @@ import regkit as K
 COLS = ['seq', 'day_printed', 'day', 'reading', 'part', 'number', 'page', 'pdf_page', 'first_line', 'literal_english',
         'original', 'original_language', 'confidence', 'lexicon', 'index_ref', 'index_title', 'same_as', 'note']
 G, E, B = 'Gospel', 'Epistle', 'Gospel and Epistle'
-DAYS = {"New Year's Eve": "New Year's Eve (31 Dec)", 'Quinquagesima': 'Quinquagesima (Estomihi)', 'New Year': 'New Year (Circumcision)',
+DAYS = {"New Year's Eve": "New Year's Eve (31 Dec)", 'Pentecost Eve': 'Pentecost Vigil', 'Quinquagesima': 'Quinquagesima (Estomihi)', 'New Year': 'New Year (Circumcision)',
         'Christmas (Second Day)': 'Christmas (Second Day, 26 Dec)', 'Lent 1': 'Lent 1 (Invocavit)', 'Lent 2': 'Lent 2 (Reminiscere)',
         'Lent 3': 'Lent 3 (Oculi)', 'Lent 4': 'Lent 4 (Laetare)', 'Annunciation': 'Annunciation (25 March)',
         'Easter 1': 'Easter 1 (Quasimodogeniti)', 'Easter 2': 'Easter 2 (Misericordias Domini)', 'Easter 3': 'Easter 3 (Jubilate)',

@@ -1,7 +1,7 @@
 Ach bleib bei uns, Herr Jesu Christ|lex|Ach bleib bei uns, Herr Jesu Christ||Abide with us, Lord Jesus Christ|
 Ach bleib bei uns, HErr JEsu Christ|lex|Ach bleib bei uns, Herr Jesu Christ||Abide with us, Lord Jesus Christ|
 Ach bleib mit deiner Gnade|idx|LSB 919||Ah, abide with your grace|
-Ach wachet auf, ihr faulen Christen|own|||Ah, wake up, you idle Christians|
+Ach wachet auf, ihr faulen Christen|idx|WELS12 504||Ah, wake up, you idle Christians|
 Ach, wie erschrickt die böse Welt|same|Ach wie erschrikt die böse Welt|Frankfurt am Main hymnal (1748) names it so|Ah, how the wicked world takes fright|
 Ach wie viel, wie manche Jahr|own|||Ah, how many, how many a year|
 Ach wie heilig ist der Ort|idx|WELS12 266||Ah, how holy is the place|
@@ -130,7 +130,7 @@ Du weinest vor Jerusalem|same|Du weinest für Jerusalem|Dresden hymnal (1726) na
 Du wesentliches Wort|same|Du wesentliches Wort|Hildburghausen hymnal (1761) names it so|Thou Word of the very essence|
 Du Volk, das du getaufet bist|idx|LSB 596||Ye people who are baptised|
 Du Geber aller Güter|own|||Thou giver of all good things|
-Du geh'st Berg ab mit deinen Füßen|own|||Thou goest down the mountain with thy feet|
+Du geh'st Berg ab mit deinen Füßen|same|Du gehst berg ab mit deinen|Gotha hymnal (1767) names it so|Thou goest down the mountain with thy feet|
 Du Gesegneter des Herrn|same|Du Gesegneter des Herrn|the Elberfeld hymnal (1898) spells it|Thou blessed one of the Lord|
 Du Gott, du bist der Herr der Zeit|own|||Thou, God, thou art the Lord of time|
 Du, Herr, bist meine Zuversicht|own|||Thou, Lord, art my confidence|
@@ -243,7 +243,7 @@ Verzage nicht, o Häuflein klein|idx|LSB 666||O do not despair, little flock|
 Versuchet euch doch selbst|same|Versuchet euch doch selbst|Greiz hymnal (1766) names it so|Examine yourselves|
 Wie werd ich dich empfangen|lex|Wie soll ich dich empfangen||How shall I receive thee|
 Wie wohl ist mir, o Freund der Seelen|idx|TLH 362||How well it is with me, O Friend|
-Wie fröhlich ist doch mein Gemüth|own|||How joyful is my spirit|
+Wie fröhlich ist doch mein Gebein|own|||How joyful are my bones|
 Wie Gott mich führt, so will ich gehn|idx|TLHy 216||As God leads me, so will I go|
 Wie groß ist des Allmächtgen Güte|same|Wie groß ist des Allmächt'gen Güte|Fiedler, Kancyonał (1880) names it so|How great the goodness of the Almighty|
 Wie herrlich strahlt der Morgenstern|own|||How gloriously shines the morning star|
@@ -315,7 +315,7 @@ Für uns, o Gott! gehört|own|||For us, O God, is fitting|
 Geht hin, ihr gläubigen Gedanken|idx|WELS12 94||Go forth, ye believing thoughts|
 Geist vom Vater und vom Sohne|idx|WELS12 223||Spirit from the Father and the Son|
 Gekreuzigter, zu deinen Füßen|own|||Crucified One, at thy feet|
-Gelobt sei Gott im höchsten Thron|own|||Praised be God on the highest throne|
+Gelobt sei Gott im höchsten Thron|same|Gelobet sei Gott im höchsten Thron|Strassburg hymnal (1616) names it so|Praised be God on the highest throne|
 Gelobet sei der Herr|lex|Gelobet sei der Herr, der Gott Israel||Blessed be the Lord, the God of Israel|
 Gelobet sei der HErr, der Gott Israel|lex|Gelobet sei der Herr, der Gott Israel||Blessed be the Lord, the God of Israel|
 Gelobet sei Israels Gott|idx|CW93 275||Praised be the God of Israel|
@@ -323,7 +323,7 @@ Gelobet seist du, Jesu Christ|lex|Gelobet seist du, Jesu Christ||Praised be thou
 Gelobet seist Du, JEsu Christ|lex|Gelobet seist du, Jesu Christ||Praised be thou, Jesus Christ|
 Gesetz und Evangelium|idx|KELG 456||Law and Gospel|
 Getreuer Heiland, hilf mir|same|Getreuer Heyland, hilf mir bethen|Lauban hymnal (1795) names it so|Faithful Saviour, help me pray|
-Gieb uns heut unser täglich Brod|own|||Give us today our daily bread|
+Gieb uns heut unser täglich Brod|same|Gib uns heut unser täglich brod|Gotha hymnal (1767) names it so|Give us today our daily bread|
 Gott, der du wahrhaftig bist|idx|KELG 267||God, thou who art truthful|
 Gott, der du pflegst zu hassen|own|||God, who art wont to hate|
 Gott der Vater wohn uns bei|lex|Gott der Vater wohn uns bei||God the Father, dwell with us|
@@ -544,7 +544,7 @@ Kommt her, ihr Christen, voller Freud|idx|WELS12 265||Come here, you Christians,
 Kommt her zu mir, spricht Gottes Sohn|lex|Kommt her zu mir, spricht Gottes Sohn||Come here to me, says God's Son|
 Kommt her und schaut, kommt, laßt uns doch|idx|KELG 80||Come and behold, come, let us|
 Kommt, ihr Kinder dieser Zeit|own|||Come, ye children of this age|
-Komm, Jesu! in mein Schiff getreten|own|||Come, Jesus, step into my boat|
+Komm, Jesu! in mein Schiff getreten|same|Komm, Jesu, in mein schiff|Gotha hymnal (1767) names it so|Come, Jesus, step into my boat|
 Kommt, laßt euch den Herren lehren|idx|KELG 277||Come, let yourselves [be taught by] the|
 Kommt lasset uns in Jesu Namen|own|||Come, let us in Jesus' name|
 Komm, o komm, du Geist des Lebens|idx|TLH 226||Come, O come, thou Spirit of life|
@@ -714,7 +714,7 @@ Prange, Welt, mit deinem Wissen|idx|KELG 90||Boast, world, of thy knowledge|
 Rett, o Herr Jesu, rett dein Ehr|idx|TLH 265||Save, O Lord Jesus, thy honor|
 Ringe recht, wenn Gottes Gnade|idx|TLHy 255||Strive rightly when|
 Rüstet euch, ihr Christenleute|idx|LSB 668||Arm yourselves, ye Christian people|
-Seht, welch ein Mensch ist das|own|||Behold, what a man is this|
+Seht, welch ein Mensch ist das|same|Seht welch ein Mensch|Weißenfels hymnal (1750) names it so|Behold, what a man is this|probable
 Seid voll Glaubens, theure|own|||Be full of faith, dear [souls]|
 Sei getreu bis an das Ende|idx|KELG 283||Be faithful unto the end|
 Sei Gott getreu|idx|KELG 284||Be true to God, keep [his covenant]|
@@ -785,14 +785,14 @@ Da Døden slog Herodes ned|same|Da Døden slog Herodes ned|Landstad, Kirkesalmeb
 Hvor stor er dog den Glæde|idx|SSB03 125||How great indeed is the joy|
 Ak Sandhed, ak Gud hjælpe dig|same|Ak Sandhed, ak Gud hjælpe dig|Psalmebog for Kirke og Hjem (1905) names it so|Ah, Truth, ah, God help thee|
 Ved Galilæerhavets Bred|same|Ved Galilæerhavets Bred|Psalmebog for Kirke og Hjem (1905) names it so|By the shore of the Sea of Galilee|
-Hvad er det for en Snekke|same|Hvad er det for en Snekke|Landstad, Kirkesalmebog (1903) names it so|What kind of a boat is this|
+Hvad er det for en Snekke|same|Hvad er det for en Snække|Psalmebog for Kirke og Hjem (1905) names it so|What kind of a boat is this|
 Hvor saligt var det Ægtepar|same|Hvor saligt var det Ægtepar|Landstad, Kirkesalmebog (1903) names it so|How blessed was the married couple|
 Jesus græder, Verden leer|same|Jesus græder; — Verden leer|Icelandic hymnal (1886) names it so|Jesus weeps, the world laughs|
 O du, de Angergivnes Ven|own|||O thou, friend of the contrite|
 Guds Naade og Aarvaagenhed|same|Guds Naade og Aarvaagenhed|Landstad, Kirkesalmebog (1903) names it so|God's grace and watchfulness|
 O Herre Gud, din Lære|same|O Herre Gud, din Lære|Psalmebog for Kirke og Hjem (1905) names it so|O Lord God, thy teaching|
 O Gud, hvor sørgelig|own|||O God, how sorrowful|
-Jeg løfter Sjæl og Øie op|same|Jeg løfter Sjæl og Øie op|Landstad, Kirkesalmebog (1903) names it so|I lift up soul and eye|
+Jeg løfter Sjæl og Øie op|same|Jeg løfter Sjæl og Øje op|Psalmebog for Kirke og Hjem (1905) names it so|I lift up soul and eye|
 Seer, hvor nu Jesus træder|same|Se, hvor nu Jesus træder|Landstad, Kirkesalmebog (1903) names it so|See how Jesus now goes forth|
 Gak under Jesu Kors at staae|same|Gak under Jesu Kors at staa|Landstad, Kirkesalmebog (1903) names it so|Go to stand beneath Jesus' cross|
 I Døden Jesus blunded|idx|SSB03 213||In death Jesus slumbered|
@@ -807,14 +807,14 @@ Hvad kan der times os for Nød|lex|Was kann uns kommen an für Not||What distres
 Min Frelser er min Hyrde god|own|||My Saviour is my good shepherd|
 Jesus, som iblandt os staaer|same|Jesu, som iblandt os staar|Landstad, Kirkesalmebog (1903) names it so|Jesus, who standest among us|
 Lover Gud, I Christne fromme|same|Lover Gud, I Kristne fromme|Landstad, Kirkesalmebog (1903) names it so|Praise God, ye devout Christians|
-Nu bør ei Synden mere|idx|SSB03 321||Now sin shall no more [reign]|
-Mig længes nu at træde|own|||I long now to step|
+Nu bør ei Synden mere|same|Nu bør ej Synden mere|Psalmebog for Kirke og Hjem (1905) names it so|Now sin shall no more [reign]|
+Mig længes nu at træde|same|Mig lyster nu at træde|Landstad, Kirkesalmebog (1903) names it so, with the line reworked|I long now to step|
 Kom, Hjerte, tag dit Regnebræt|same|Kom, Hjerte, tag dit Regnebræt|Landstad, Kirkesalmebog (1903) names it so|Come, heart, take thy reckoning-board|
 Jesu, din søde Forening at smage|idx|SSB03 360||Jesus, to taste thy sweet union|
 Vor Herres Jesu Mindefest|idx|LBW 316||Our Lord Jesus' feast of remembrance|probable
 Søndag Morgen fra de Døde|own|||On Sunday morning from the dead|
 Din Synd den gjør dig blind og lam|same|Din Synd den gjør dig blind og lam|Landstad, Kirkesalmebog (1903) names it so|Thy sin, it makes thee blind and lame|
-Jesu, Livets rige Kilde|same|Jesu, Livets rige Kilde|Landstad, Kirkesalmebog (1903) names it so|Jesus, rich fountain of life|
+Jesu, Livets rige Kilde|same|Jesus, Livets rige Kilde|Psalmebog for Kirke og Hjem (1905) names it so|Jesus, rich fountain of life|
 Jerusalem, din Aske jeg beskuer|same|Jerusalem, din Aske jeg beskuer|Psalmebog for Kirke og Hjem (1905) names it so|Jerusalem, I behold thine ashes|
 Ak, vidste du, som gaaer i Syndens Lænke|same|Ak, vidste du, som gaar i Syndens Lænker|Landstad, Kirkesalmebog (1903) names it so|Ah, if thou knewest, who walkest in sin's chain|
 Af Dybsens Nød, o Gud, til dig|lex|Aus tiefer Not schrei ich zu dir||Out of the depth's distress, O God, to thee|
@@ -831,13 +831,13 @@ Far, Verden, far vel|idx|SSB03 396||Farewell, world, farewell|
 Hvo vil med til Himmerige|same|Hvo vil med til Himmerige|Landstad, Kirkesalmebog (1903) names it so|Who will come along to heaven|
 O Jesu, gaaer du da din Vei|same|O Jesus, gaar du da din Vej|Landstad, Kirkesalmebog (1903) names it so|O Jesus, goest thou then thy way|
 Hvor lifligt er det dog at gaae|same|Hvor lifligt er det dog at gaa|Landstad, Kirkesalmebog (1903) names it so|How lovely it is to walk|
-Min Jesu, du min Sjæletrøst|idx|SSB03 239||My Jesus, thou comfort of my soul|
+Min Jesu, du min Sjæletrøst|same|Min Jesus, du min Sjæletrøst|Psalmebog for Kirke og Hjem (1905) names it so|My Jesus, thou comfort of my soul|
 Lov og Tak og evig Priis|same|Lov og Tak og evig Priis|Psalmebog for Kirke og Hjem (1905) names it so|Praise and thanks and everlasting glory|
-Vor Gud er idel Kjærlighed|idx|SSB03 298||Our God is nothing but love|
+Vor Gud er idel Kjærlighed|same|Vor Gud er idel Kærlighed|Psalmebog for Kirke og Hjem (1905) names it so|Our God is nothing but love|
 Hvor deilig skal Guds Kirke staae|idx|ELH 418||How lovely shall God's church stand|
 Hvor seer det ud i Verdens Ørk|same|Hvor ser det ud i Verdens Ørk|Landstad, Kirkesalmebog (1903) names it so|How things look in the world's wilderness|
 De Rige byd, at de sig ei|same|De rige byd, at de sig ej|Psalmebog for Kirke og Hjem (1905) names it so|Charge the rich that they [be] not [high-minded]|
-Naar jeg betænker ret den Stund|own|||When I rightly consider the hour|
+Naar jeg betænker ret den Stund|same|Naar jeg betænker Tid og Stund|Landstad, Kirkesalmebog (1903) names it so, with the line reworked|When I rightly consider the hour|
 Come, O thou Prince of glory, come|own|||Come, O thou Prince of glory, come|
 Could we, O Savior! worthy be|own|||Could we, O Savior! worthy be|
 We are by the apostle taught|own|||We are by the apostle taught|

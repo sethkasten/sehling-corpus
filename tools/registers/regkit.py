@@ -99,7 +99,10 @@ EXCLUDE = set()      # the list being written: never its own evidence
 # the registers made with this kit, in the order written: each is named from the lists committed before it, so that
 # rerunning an earlier writer gives its committed CSV unchanged
 ORDER = ['Brieg_1763_Register', 'Silesia_1787_Register', 'Cithara_1737_Register', 'Swedish_1695_Psalms_of_the_Day',
-         'Riga_1708_Handbook_Songs', 'Riga_1643_Register', 'Mancelius_1643_Register', 'Tallinn_1721_Register', 'Courland_1796_Register', 'Riga_1764_Register', 'Tartu_1783_Register', 'Reval_1706_Register']
+         'Riga_1708_Handbook_Songs', 'Riga_1643_Register', 'Mancelius_1643_Register', 'Tallinn_1721_Register', 'Courland_1796_Register', 'Riga_1764_Register', 'Tartu_1783_Register', 'Reval_1706_Register',
+         # the seven of write_1800s.py, whose names are kept in names_1800s.txt
+         'Henkel_1812_Gesangbuch', 'Henkel_1838_Church_Hymn_Book', 'Danish_1855_High_Mass_Psalms', 'Loehe_1861_Episteln_Evangelien',
+         'Ohio_1870_Pericope_Hymns', 'Altenhausen_1870_Village_Hymns', 'Kern_1885_Service_Hymns']
 def exclude_from(name):
     """leave out of the evidence the list being written and every register written after it"""
     EXCLUDE.update(ORDER[ORDER.index(name):])
