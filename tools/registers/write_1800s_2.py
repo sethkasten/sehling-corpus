@@ -11,6 +11,8 @@
                                       cited by the page of the hymnal
   Reuss_1897_Verzeichnis.csv          Gesangbuch für die Fürstlich Reuß-Plauischen Lande Älterer Linie (20th ed., Greiz,
                                       1897): hymns and stanzas for the Gospel and the Epistle of each day
+  Swedish_1819_Psalmbok_Register.csv  Svenska Psalm-Boken af 1819 (Chicago, 1884): hymns for the High Mass texts of each
+                                      day, the old Gospel and the two series of new texts
 
 They are named as write_1800s.py names its seven, by names_1800s.txt and, first, names_1800s_2.txt (the same columns).
 pdf_page is the page of the archive.org PDF, which is also the page of its djvu.xml. `python3.13 write_1800s_2.py`
@@ -210,6 +212,53 @@ def lueneburg():
     flush(); print('named twice for one reading, written once:', twice)
     W.save('Lueneburg_1800_Register.csv', out)
 
-ALL = {'norw': norw, 'reuss': reuss, 'goer': goerlitz, 'magd': magdeburg, 'luen': lueneburg}
+# ---- the Swedish hymnal of 1819 ---------------------------------------------------------------------------------------
+SWED_PART = {'A': 'old Gospel', 'I': 'new texts, first year', 'II': 'new texts, second year'}
+# (day, series, number printed, the number before it): (number meant, note); 0 is a number damaged in the scan
+SWED_FIX = {
+    ('Trinity Sunday', 'II', 0, 110): (114, 'the number is damaged in the scan: 114 is probable'),
+    ('Transfiguration', 'II', 0, 328): (364, 'the number is damaged in the scan: 364 is probable'),
+    ('All Saints (1 Nov)', 'I', 0, 425): (430, 'the number is damaged in the scan: 430 is probable'),
+    ('Trinity 2', 'II', 174, 163): (164, 'printed 174, between 163 and 165, a misprint for 164'),
+    ('Trinity 6', 'A', 133, 182): (183, 'printed 133, between 182 and 188, a misprint for 183'),
+    ('Trinity 22', 'A', 397, 289): (307, 'printed 397 (a prayer in time of drought), between 289 and 330, a misprint: 307, "how good '
+                                    'and pleasant it is for brethren to dwell together", suits the Gospel of the unforgiving '
+                                    'servant best; 297 and 327 are possible too')}
+SWED_LESSON = {
+    ('Epiphany 1', 'Luk. 4: 42-52'): 'for Luke 2:42-52', ('Sexagesima', 'Matt. 36: 10-16'): 'for Matt. 13:10-16',
+    ('Quinquagesima (Estomihi)', 'Luk. 18: 21-43'): 'for Luke 18:31-43', ('Lent 4 (Laetare)', 'Luk. 6: 1-15'): 'for John 6:1-15',
+    ('Trinity 17', 'Matt. 2: 18-3: 5'): 'for Mark 2:18-3:5'}
+def swedish():
+    """one row for each number; the lists run in ascending order, so that no hymn is put first. The old text is the old
+    Gospel of the day, but Palm Sunday's, which is 1 Cor. 11"""
+    L = W.numbered('swedish1819_lines.txt'); out = []; pdf = printed = day = ''; have = set(); twice = []; fixed = set(); les = set()
+    O = {l.split('|')[0]: l.split('|')[1:] for l in W.lines('swedish1819_originals.txt')}; assert set(O) <= set(L)
+    for l in open('swedish1819_draft.txt', encoding='utf-8'):
+        l = l.rstrip('\n')
+        if not l or l.startswith('# '): continue
+        if l[0] == '@': pdf = l[1:]; continue
+        if l.startswith('## '): printed, day = l[3:].split('|'); continue
+        m = re.fullmatch(r'(A|I|II) ([^|]+)\|([\d ]+)', l); assert m, l
+        lesson = m[2]; add = ''
+        if (day, lesson) in SWED_LESSON: les.add((day, lesson)); add = f'the lesson is printed "{lesson}", {SWED_LESSON[day, lesson]}'
+        elif m[1] == 'A' and lesson.startswith('1 Kor'): add = 'the old text of the day here is the Epistle of the institution of the Supper'
+        prev = 0
+        for n in map(int, m[3].split()):
+            k = (day, m[1], n, prev); note = ''
+            if k in SWED_FIX: fixed.add(k); n, note = SWED_FIX[k]
+            elif n == prev: twice.append((day, m[1], n)); continue
+            assert n > prev and (day, m[1], n) not in have, k
+            have.add((day, m[1], n)); prev = n
+            n = str(n); lang, author, about = O.get(n, ('', '', ''))
+            r = W.row(printed, day, 'Epistle' if '1 Kor' in lesson else 'Gospel', SWED_PART[m[1]], n, '', pdf, L[n], '. '.join(
+                x[:1].upper() + x[1:] for x in (note, add, about, author and f'the printing of 1885 names {author} as its author') if x))
+            if r['original_language'] == 'German': r['original_language'] = lang or ('German' if r['lexicon'] else 'Swedish')
+            r['lesson'] = lesson; out.append(r)
+    assert fixed == set(SWED_FIX) and les == set(SWED_LESSON), (set(SWED_FIX) - fixed, set(SWED_LESSON) - les)
+    print('printed twice for one lesson, written once:', twice)
+    W.save('Swedish_1819_Psalmbok_Register.csv', out, extra=('lesson',))
+
+ALL = {'norw': norw, 'reuss': reuss, 'goer': goerlitz, 'magd': magdeburg, 'luen': lueneburg,
+       'swed': swedish}
 if __name__ == '__main__':
     for k in sys.argv[1:] or ALL: ALL[k]()
