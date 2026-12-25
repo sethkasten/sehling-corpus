@@ -2048,9 +2048,9 @@ and the Mitau hymnal of 1771, and later German hymns of the Hermannstadt hymnal 
 Lauban hymnal of 1795 that the index lacks
 (`HYMN_GUIDE.md`).
 
-**Assignments.** On Pentecost Monday and Easter Monday, where no hymn has three of the German lists made
-before 1623, the editor of the database assigns a hymn (two on Easter Monday), and so on Quinquagesima, where those
-lists are divided and no hymn has a quarter of them. These are marked "Assigned" and never counted as
+**Assignments.** On six days no hymn has three of the German lists made before 1623: the Sundays after Christmas and after New Year,
+Maundy Thursday, Easter Monday, Pentecost Monday and St Mary Magdalene. The editor of the database assigns each a hymn (two on
+Easter Monday), and so on Quinquagesima, where those lists are divided and no hymn has a quarter of them. These are marked "Assigned" and never counted as
 witnesses.
 
 **The sheets of the workbook.** Nine sheets give the hymns of each day, with the number of witnesses for each hymn and their
@@ -34879,13 +34879,11 @@ Both are counted, each as a list in its own right.
   figure. *Warum betrübst du dich, mein Herz* and *Vergebens ist all Müh und Kost* (5 each) are not shown. *Wo Gott zum Haus nicht gibt sein
   Gunst* has only four lists, but all four give it as the chief hymn (4 of 13), which is more than any other hymn has, and so it is shown
   for its second figure. Ten hymns are shown for their second figure alone.
-- **Days the lists leave open.** On seven days no hymn meets the conditions:
-  - On Easter Monday and Pentecost Monday no hymn has three lists, and on Quinquagesima the lists are divided.
-    The table gives the hymn that the editor of the corpus assigns to these days, marked ‡, with the number of
-    lists that do give it. The assignments are kept in a table of their own in [`hymns.db`](#repo-hymns), and
-    flagged "Assigned" in the workbook's by-day sheets. They are not prescriptions and are not counted.
-  - On the Sunday after Christmas, the Sunday after New Year, Maundy Thursday and St Mary Magdalene's Day no hymn has three lists, and
-    the table gives none ([§8.A.4](#s8-a-4)).
+- **Days the lists leave open.** On seven days no hymn meets the conditions.
+  On six of them, the Sundays after Christmas and after New Year, Maundy Thursday, Easter Monday, Pentecost Monday and St Mary Magdalene, no hymn has three lists, and on Quinquagesima
+  the lists are divided. The table gives the hymn that the editor of the corpus assigns to each of these days (two on Easter Monday),
+  marked ‡, with the number of lists that do give it ([§8.A.4](#s8-a-4)). The assignments are kept in a
+  table of their own in [`hymns.db`](#repo-hymns), and flagged "Assigned" in the workbook's by-day sheets. They are not prescriptions and are not counted.
 - **Titles.**
   - **Original title:** the hymn's standard spelling from the `hymns` lexicon.
   - **Literal English:** a word-for-word rendering of the incipit.
@@ -34914,9 +34912,9 @@ Both are counted, each as a list in its own right.
 |  | *Christum wir sollen loben schon* | Christ we should indeed praise | From East to West, from Shore to Shore | 12 of 26 | 5 of 18 |
 |  | *Vom Himmel hoch da komm ich her* | From heaven high I come here | From Heaven Above to Earth I Come | 12 of 26 | 3 of 18 |
 |  | *Vom Himmel kam der Engel Schar* | From heaven came the host of angels | To Shepherds as They Watched by Night | 12 of 26 | 3 of 18 |
-| **Sunday after Christmas** | (no hymn in three lists) | — | — | — of 6 | — of 5 |
+| **Sunday after Christmas** | *Gelobet seist du, Jesu Christ* | Praised be thou, Jesus Christ | We Praise You, Jesus, at Your Birth | 2 of 6 ‡ | 2 of 5 |
 | **New Year (Circumcision)** | *Helft mir Gotts Güte preisen* | Help me praise God's goodness | To God the Anthem Raising | 4 of 10 | 1 of 6 |
-| **Sunday after New Year** | (no hymn in three lists) | — | — | — of 4 | — of 2 |
+| **Sunday after New Year** | *Gelobet seist du, Jesu Christ* | Praised be thou, Jesus Christ | We Praise You, Jesus, at Your Birth | 2 of 4 ‡ | 1 of 2 |
 | **Epiphany** | *Was fürchtst du, Feind Herodes, sehr* | Why dost thou fear so, foe Herod | Why, Herod, Unrelenting Foe | 11 of 16 | 6 of 11 |
 | **Epiphany 1** | *Dies sind die heilgen zehn Gebot* | These are the holy ten commandments | These Are the Holy Ten Commands | 7 of 12 | 2 of 6 |
 |  | *Mensch, willst du leben seliglich* | Man, wouldst thou live blessedly | Wilt Thou, O Man, Live Happily | 5 of 12 | 0 of 6 |
@@ -34953,7 +34951,7 @@ Both are counted, each as a list in its own right.
 | **Lent 5 (Judica)** | *Christus, der uns selig macht* | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 5 of 17 | 2 of 12 |
 |  | *Wo Gott der Herr nicht bei uns hält* | If God the Lord does not stand by us | If God Were Not upon Our Side | 3 of 17 | 3 of 12 |
 | **Palm Sunday** | *Christus, der uns selig macht* | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 5 of 15 | 2 of 10 |
-| **Maundy Thursday** | (no hymn in three lists) | — | — | — of 6 | — of 6 |
+| **Maundy Thursday** | *Jesus Christus, unser Heiland* | Jesus Christ, our Savior | Jesus Christ, Our Blessed Savior | 2 of 6 ‡ | 2 of 6 |
 | **Good Friday** | *Da Jesus an dem Kreuze stund* | When Jesus on the cross stood | Our Blessed Savior Seven Times Spoke | 4 of 9 | 1 of 6 |
 |  | *Christus, der uns selig macht* | Christ, who makes us blessed | Christ, Who Saves Us by His Cross † | 3 of 9 | 1 of 6 |
 |  | *Hilf Gott, dass mir gelinge* | Help, God, that I may succeed | Assist Me, Great Creator † | 3 of 9 | 0 of 6 |
@@ -35047,7 +35045,7 @@ Both are counted, each as a list in its own right.
 | **St John the Baptist (24 June)** | *Christ, unser Herr, zum Jordan kam* | Christ our Lord came to the Jordan | To Jordan Came the Christ, Our Lord | 8 of 16 | 7 of 14 |
 |  | *Gelobet sei der Herr, der Gott Israel* | Blessed be the Lord, the God of Israel | Blessed Be the Lord, the God of Israel | 5 of 16 | 3 of 14 |
 | **Visitation of Mary (2 July)** | *Mein Seel erhebt den Herren* | My soul magnifies the Lord | My Soul Now Magnifies the Lord | 5 of 8 | 2 of 5 |
-| **St Mary Magdalene (22 July)** | (no hymn in three lists) | — | — | — of 4 | — of 3 |
+| **St Mary Magdalene (22 July)** | *Allein zu dir, Herr Jesu Christ* | In thee alone, Lord Jesus Christ | In Thee Alone, O Christ, My Lord | 2 of 4 ‡ | 1 of 3 |
 | **St Michael (29 Sept)** | *Nun lob, mein Seel, den Herren* | Now praise the Lord, my soul | My Soul, Now Praise Your Maker | 7 of 12 | 3 of 8 |
 | **Apostles' days** | *O Herre Gott, dein göttlich Wort* | O Lord God, thy divine word | O God, Our Lord, Your Holy Word | 4 of 6 | 3 of 5 |
 |  | *Ein feste Burg ist unser Gott* | A firm fortress is our God | A Mighty Fortress Is Our God | 3 of 6 | 2 of 5 |
@@ -35065,18 +35063,22 @@ lists that do give this hymn.
   das Heil uns kommen her* for the feasts of the Virgin as a class, which is not counted for any
   one of them. Six lists give *Nun komm, der Heiden Heiland* for Advent as a season.
 - **The open days.**
-  - *Sunday after Christmas* (6 lists). *Gelobet seist du, Jesu Christ* (Weissenfels and Hof) and *Hilf Gott, wie geht das
+  - *Sunday after Christmas* (6 lists). *Gelobet seist du, Jesu Christ*, the hymn assigned (Weissenfels and Hof, both as the chief
+    hymn), and *Hilf Gott, wie geht das
     immer zu* (Leipzig 1605 and Stiphelius) have two lists each.
-  - *Sunday after New Year* (4 lists). *Gelobet seist du, Jesu Christ* and *Danksagen wir alle Gott* have two lists each, Hof and
+  - *Sunday after New Year* (4 lists). *Gelobet seist du, Jesu Christ*, the hymn assigned, which keeps the Christmas season, and
+    *Danksagen wir alle Gott* have two lists each, Hof and
     Strassburg in both cases.
   - *Quinquagesima* (16 lists). *Durch Adams Fall ist ganz verderbt*, the hymn assigned (Pirna, Selnecker and Ludecus), and *Nun freut
     euch, lieben Christen gmein* (Weissenfels, Mansfeld and Annaberg) have three each.
-  - *Maundy Thursday* (6 lists). Luther's Communion hymn *Jesus Christus, unser Heiland* has two (Selnecker and Annaberg).
+  - *Maundy Thursday* (6 lists). Luther's Communion hymn *Jesus Christus, unser Heiland*, the hymn assigned, has two
+    (Selnecker and Annaberg), and no other hymn has more than one.
   - *Easter Monday* (2 lists). Only Herman and Ringwaldt have a song for the day, each his own. No list gives either of
     the two hymns assigned.
   - *Pentecost Monday* (3 lists). Nördlingen 1579 gives the assigned *Komm, Heiliger Geist, Herre Gott*, with *Nun bitten wir den Heiligen
     Geist*. The other two are Herman's and Ringwaldt's own songs.
-  - *St Mary Magdalene* (4 lists). Annaberg and Ludecus both give *Allein zu dir, Herr Jesu Christ* and *Erbarm dich mein, o Herre Gott*.
+  - *St Mary Magdalene* (4 lists). Annaberg and Ludecus both give *Allein zu dir, Herr Jesu Christ*, the hymn assigned, and
+    *Erbarm dich mein, o Herre Gott*. Both are hymns of repentance, which suit the day's Gospel of the woman that was a sinner (Luke 7).
 - **Thin days.** On some other days few lists give a hymn, and the "of" figure should be read with the count: the apostles'
   days (6 lists), Epiphany 6 and Quasimodogeniti (7 each), the Visitation (8) and Good Friday (9).
   Some lists give their Passion hymns for Lent or Holy Week as a whole, and these are not counted for Good Friday.
@@ -70932,7 +70934,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 1:39–56 — [12.8.2](#s12-8-2)
 - 2 — [13.23.2](#s13-23-2)
 - 6:27–28 — [13.21.6](#s13-21-6)
-- 7 — [12.8.8](#s12-8-8)
+- 7 — [8.A.4](#s8-a-4), [12.8.8](#s12-8-8)
 - 7:36–50 — [12.8.8](#s12-8-8)
 - 10:2 — [13.21.6](#s13-21-6)
 - 10:5 — [13.20.2](#s13-20-2)

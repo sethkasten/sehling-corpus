@@ -973,7 +973,7 @@ def main():
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line (one spelling, where the lists print it in several).', BODY),
         ('The column Editorial of the Lutheran sheets and of those of both: "Assigned" marks the hymn the editor assigns to a day that the German lists made before 1623 '
-         'leave open (Easter Monday, Pentecost Monday) or divide on (Quinquagesima). It is not a witness and is not counted.', BODY),
+         'leave open (the Sundays after Christmas and after New Year, Maundy Thursday, Easter Monday, Pentecost Monday, St Mary Magdalene) or divide on (Quinquagesima). It is not a witness and is not counted.', BODY),
         ('Appendix 8.A of LITURGICAL_AND_ECCLESIASTICAL_LIFE.md makes a table of the chief hymns from the twenty-eight German '
          'Lutheran lists made before 1623, which keeps to the time of Sehling\'s edition (1521-1620), and from no others.', BODY),
         ('', BODY),

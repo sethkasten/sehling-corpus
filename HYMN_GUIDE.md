@@ -5969,19 +5969,26 @@ a hymn and need all its spellings.
 
 ### `editorial_assignments` — hymns assigned to days the witnesses leave open
 
-Four rows: the hymn the editor of the corpus assigns to Quinquagesima
-(*Durch Adams Fall ist ganz verderbt*), Easter Monday (*Ach bleib bei uns,
-Herr Jesu Christ* and *Christ ist erstanden*) and Pentecost Monday (*Komm,
-Heiliger Geist, Herre Gott*). On the two Mondays no hymn has three of the German lists made before 1623. On Quinquagesima they are divided, and no hymn has a quarter of them: *Durch
-Adams Fall*, the hymn assigned, and *Nun freut euch, lieben Christen gmein* have
-three of sixteen each. Appendix 8.A shows the assigned hymns, marked ‡. The assignments come from
-`hymn_tables/editorial.py`. They are **not
+Eight rows, on seven days: the hymn the editor of the corpus assigns to each day that the German lists made before 1623
+leave open.
+
+| Day | Hymn assigned | Lists that give it |
+|---|---|---:|
+| Sunday after Christmas | *Gelobet seist du, Jesu Christ* | 2 of 6 |
+| Sunday after New Year | *Gelobet seist du, Jesu Christ* | 2 of 4 |
+| Quinquagesima | *Durch Adams Fall ist ganz verderbt* | 3 of 16 |
+| Maundy Thursday | *Jesus Christus, unser Heiland* | 2 of 6 |
+| Easter Monday | *Ach bleib bei uns, Herr Jesu Christ*; *Christ ist erstanden* | 0 of 2 |
+| Pentecost Monday | *Komm, Heiliger Geist, Herre Gott* | 1 of 3 |
+| St Mary Magdalene | *Allein zu dir, Herr Jesu Christ* | 2 of 4 |
+
+On Quinquagesima the lists are divided, and no hymn has a quarter of them: *Nun freut euch, lieben Christen gmein* has three too.
+On the other days no hymn has three lists. *Hilf Gott, wie geht das immer zu* on the Sunday after Christmas, *Danksagen wir alle
+Gott* on that after New Year and *Erbarm dich mein, o Herre Gott* on St Mary Magdalene's day have two like the hymn assigned.
+Appendix 8.A shows the assigned hymns, marked ‡. The assignments come from `hymn_tables/editorial.py`. They are **not
 prescriptions**: they are not in `hymn_prescriptions` and are never counted
 as witnesses. The workbook's by-day sheets, the Lutheran and the combined, flag them "Assigned".
-Maundy Thursday had an assignment too, Luther's Communion hymn, until
-Thompson's lists of Annaberg 1579 and Magdeburg 1632 gave it the third and
-fourth old witnesses for that hymn, after Carpzov and Selnecker.
-Quasimodogeniti had one too, *O filii et filiae*, the usual choice of the
+Quasimodogeniti had an assignment once, *O filii et filiae*, the usual choice of the
 modern lists, until Vopelius gave the day the hymns of Easter and *Christ lag
 in Todesbanden* three old witnesses of eight (Weissenfels 1578, Annaberg
 1579, Vopelius); it was then withdrawn.
