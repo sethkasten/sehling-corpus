@@ -95,7 +95,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **54,113 prescriptions** from **191 witnesses**, 155 of them Lutheran and thirty-six the
+The database holds **58,891 prescriptions** from **201 witnesses**, 162 of them Lutheran and thirty-nine the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -103,7 +103,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 53,286 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 58,064 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -201,7 +201,7 @@ The hymnals and compilations below are Lutheran too.
 ### The hymnal and compilation sources
 
 The table counts the rows whose source names the list. A row that two compilations attest counts for both, so the
-column adds up to 53 more than the 53,286 rows. The sections after the table describe the sources one by one. What a
+column adds up to 53 more than the 58,064 rows. The sections after the table describe the sources one by one. What a
 section says under "What it shows." about the other witnesses counts those that were loaded when it was written: a list
 loaded later is not in the figures. When names of hymns are corrected the figures are counted anew among the same
 witnesses, last in December 2026.
@@ -211,7 +211,7 @@ witnesses, last in December 2026.
 | Liliencron, *de tempore* concordance (pp. 61–77) | 1,827 | 15 | Collates fifteen hymnals, 1545–1694, Sunday by Sunday |
 | Krusemark, *Hymns ABC* (2018) | 1,047 | 19 | Three-year series collating seventeen lists for the LSB one-year lectionary |
 | Thompson, dissertation, Appendix 2 | 382 | 4 | His transcriptions of the lists of Antwerp 1567, Annaberg 1579, Eler 1588 and Magdeburg 1632 |
-| Hymn of the Day conflation table | 376 | 12 | Modern table collating Carpzov, Gehrke, SELK, Selnecker, Zion, LW, LSB and others |
+| Hymn of the Day conflation table | 336 | 11 | Modern table collating Carpzov, Gehrke, SELK, Selnecker, Zion, LW and others; its column for LSB is replaced by the official list |
 | Ludecus, *Ordo cantionum Germanicarum* (1589) | 312 | 1 | A single order, German incipits with English translation |
 | Selnecker, own account | 81 | 1 | His prose description of the scheme he kept |
 | *Te Laudamus* (2024), its table of chief hymns | 85 | 1 | The chief hymn of each Sunday and feast, by its number in the hymnal |
@@ -306,6 +306,14 @@ witnesses, last in December 2026.
 | The Magdeburg hymnal (Faber, 1817), its register of the hymns for the Gospels and Epistles | 1,074 | 1 | Five to twelve hymns for the Gospel and as many for the Epistle of each Sunday and feast, by first line and page; an older hymnal reprinted |
 | The Lüneburg hymnal (12th edition, Stern, 1800), its list of hymns for the Gospels and Epistles | 1,518 | 1 | Hymns for the Gospel and the Epistle of each Sunday and feast, first with their openings, then by number alone; the register of 1770 |
 | *Svenska Psalm-Boken af år 1819* (Chicago, 1884), its list of psalms for the High Mass texts | 4,367 | 1 | Hymns, by number, for the old Gospel of each Sunday and feast and for two series of new texts; the workbook takes the old Gospel's (1,729 rows); a modern witness in Swedish |
+| The Ohio Synod's *Evangelical Lutheran Hymnal* (Columbus, 1908), its hymns for the Epistles and Gospels | 581 | 1 | Five hymns for the Epistle and five for the Gospel of each Sunday and feast, by number; a modern witness in English |
+| *Common Service Book* (Philadelphia, 1918), its Table IX | 1,579 | 1 | Five to thirty-five hymns for each Sunday and festival, by number, with ranges taken hymn by hymn; no chief hymn; a modern witness |
+| The Swedish Gospel book of 1921 (hymnal printing of 1932), its hymns after the High Mass texts | 273 | 1 | One hymn, or two, after the old Gospel and after each text of two new series; the workbook takes the old Gospel's (103); a modern witness |
+| The Swedish handbook proposal of 1938 (SOU 1938:2) | 149 | 1 | A hymn for the entrance and one for the gradual of each Sunday and feast; the workbook takes the graduals (74); a modern witness |
+| "Suggested Chief Hymns for ELH" (Bethany Lutheran College) | 70 | 1 | One chief hymn for each Sunday and feast, by title; a modern witness |
+| *Lutheran Service Book* (2006), LCMS Worship's Hymn of the Day list | 226 | 1 | The hymn of the day in the one-year and the three-year lectionaries; the workbook takes the one-year's (128); a modern witness |
+| LCMS Worship's hymn suggestions, one-year lectionary, 2024-25 | 400 | 1 | Entrance, hymn of the day, distribution and closing hymns; the workbook takes the hymns of the day (71); a modern witness |
+| The EKD's *Ordnung gottesdienstlicher Texte und Lieder* (2018), its hymns of the week | 214 | 1 | Two hymns for each Sunday and holy day, by number in the *Evangelisches Gesangbuch*; a modern witness |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
 | Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
 | *A Selection of Psalms and Hymns for every Sunday and principal festival*, Diocese of Quebec (Toronto, 1834), its general index | 64 | 1 | **Anglican.** The hymn its index gives each Sunday and festival beside three psalms, by number |
@@ -342,6 +350,9 @@ witnesses, last in December 2026.
 | *The Hymnal Companion to the Book of Common Prayer*, with tunes (London, 1877), its tables of suitable hymns | 624 | 1 | **Anglican.** Eight hymns to each Sunday and four or so to each holy day, by number and first line |
 | *The Westminster Abbey Hymn-Book* (London, 1883) | 187 | 1 | **Anglican.** The hymns printed under each Sunday from Advent to Trinity Sunday, mostly four, and under each holy day, by number and first line |
 | *Songs of Praise*, enlarged edition (London, 1931), its hymns arranged for Sundays and other days | 51 | 1 | **Anglican.** The hymn of each day marked (G), the Gospel's, under the Communion, by number, with Hymnary.org's first line; the great days mark none |
+| *The Book of Common Praise* (Church of England in Canada, 1908), its "Hymns for Sundays and Holy Days" | 650 | 1 | **Anglican.** Eight to ten hymns for each Sunday, by number, and two to four solos or anthems; the workbooks take the hymns (535) |
+| "A Table of Hymns for 1914", in *The Living Church Annual* (Milwaukee, 1914) | 624 | 1 | **Anglican.** Four hymns for the morning and four for the evening of each Sunday and holy day of one year, by number in the Hymnal of 1892; the workbooks take the morning's (312) |
+| *The 1662 Book of Common Prayer: International Edition* (InterVarsity Press, 2021), its liturgical index of hymns | 52 | 1 | **Anglican.** One hymn for the Epistle and one for the Gospel of each Sunday and holy day from Advent to the fifth Sunday in Lent, by title; unfinished |
 
 #### Krusemark, and why only part of it is here
 
@@ -5484,6 +5495,122 @@ archive.org `densvenskapsalmb0000jhth`); where a hymn from the German keeps its 
 **Appendix 8.A.** They were loaded after the appendix was frozen. They are in `LATER` in `appendix_8a.py` and are not
 counted.
 
+#### Eight lists of the twentieth and twenty-first centuries
+
+Three hymnals and handbooks of the early 20th century in America and Sweden, a Swedish proposal of 1938, and four official or
+college lists in use today. All were read in December 2026. Each row is keyed to the Epistle or the Gospel, or to its place in
+the service, where the source gives one.
+
+- *Ohio Synod 1908.* *Evangelical Lutheran Hymnal* (Columbus: Lutheran Book Concern, 1908), archive.org `evanuthe00evan`,
+  pp. 103–104 of its indices (PDF pp. 613–614): "Hymns for the Epistles" and "Hymns for the Gospels", five of each for 58
+  days, by number. It is the English book of the synod whose German list of 1870 is loaded above.
+- *Common Service Book.* *Common Service Book of the Lutheran Church* (Philadelphia, 1918), archive.org
+  `commonserviceb00unknuoft`, pp. 630–631 (PDF pp. 946–947): Table IX, "Table of Hymns for Sundays and Festivals of the
+  Church Year", by number, with ranges of the book, taken hymn by hymn as the Church Book's are (615 rows, with a note).
+  Long dashes part a day's numbers into groups, which seem to follow the propers from the Introit to the Gospel; the book
+  does not say so, and the rows do not either.
+- *Swedish Gospel book 1921.* The Gospel book that the king confirmed in 1921, *Evangelier och epistlar*, in a printing of the
+  hymnal of 1932, read in Project Runeberg's proofread text (runeberg.org/psalmbok/1932, pages e9–e328). A hymn stands
+  after each text of the High Mass: the old Gospel's, and those of the two series of new texts (`old Gospel`, `new texts,
+  first year`, `new texts, second year`; the column `lesson` has the passage). Lent 3 to 5 have a Passion text as well. A
+  footnote may give another hymn from the *New Psalms* of 1921, which is its own row, with a note. The hymns set within the
+  Passion history (pp. e329–e351) are not loaded.
+- *Swedish proposal 1938.* The handbook committee's proposal in *Statens offentliga utredningar* 1938:2 (lagen.nu/sou/1938:2),
+  pp. 85–91 (scan pp. 96–102): a hymn for the entrance and one for the gradual on each of 74 days, by number in the hymnal of
+  1937 and, in the note, in Wallin's of 1819 or the *New Psalms*. The gradual is the place of the old chief hymn.
+- *ELH chief hymns.* "Suggested Chief Hymns for ELH", a page of Bethany Lutheran College's chapel
+  (chapel.blc.edu/comm/gargy/gargy1/chiefhymns.html): one hymn for each Sunday and feast, two on four days, by title; the
+  numbers are the *Evangelical Lutheran Hymnary*'s.
+- *Lutheran Service Book.* LCMS Worship's official Hymn of the Day list for *Lutheran Service Book* (2006), for the one-year
+  and the three-year lectionaries (`one-year`, `three-year`, `one-year and three-year`; the note has the series, A, B or C). The
+  Sundays of the three-year lectionary's green season are `Proper 3` to `Proper 29`. Two misprinted headings, "Proper (5C)" and
+  "Proper (15A)", are read as 5 and 15.
+- *LCMS suggestions 2024-25.* LCMS Worship's hymn suggestions for the one-year lectionary from Advent 2024 (files.lcms.org), by
+  their places in the service: entrance, hymn of the day, distribution, closing. An asterisk in the list marks a hymn of the
+  day that is not the official list's; the note says so. The psalm, the Litany and the Athanasian Creed, named in a hymn's
+  place on three days, are left out. Of the yearly lists only this one is loaded.
+- *EKD 2018.* The *Ordnung gottesdienstlicher Texte und Lieder* of the Evangelical Church in Germany and its unions, in force since
+  Advent 2018: two hymns of the week for each Sunday and holy day, read in the *Amtsblatt der VELKD* VII/32, pp. 570–578, as
+  the Nordkirche's synod printed it. The numbers are the *Evangelisches Gesangbuch*'s (EG) or those of three newer song books.
+  The Sundays before Lent are counted back from it ("5. So. vor der Passionszeit" is Epiphany 5), and the last three of the
+  year are Trinity 25 to 27.
+
+| List | Rows | Days | Hymns a day | In the workbook |
+|---|---:|---:|---|---|
+| Ohio Synod 1908 | 581 | 58 | 10 | all: 290 for the Epistle, 291 for the Gospel |
+| Common Service Book 1918 | 1,579 | 68 | 5 to 35; Holy Week 110, Lent 102 | all |
+| Swedish Gospel book 1921 | 273 | 74 | 2 to 7 | 103, the old Gospel's |
+| Swedish proposal 1938 | 149 | 74 | 2 | 74, the graduals |
+| ELH chief hymns | 70 | 66 | 1, on four days 2 | all |
+| Lutheran Service Book | 226 | 148 | 1 to 4 | 128, the one-year lectionary's |
+| LCMS 2024-25 | 400 | 68 | mostly 6 | 71, the hymns of the day |
+| EKD 2018 | 214 | 105 | 2 | all |
+
+**The official list replaces a copy.** The Hymn of the Day conflation table gave *Lutheran Service Book* forty hymns. The
+official list has every one of them on the same day, and so `parse_hotd_selnecker.py` no longer takes them from the table
+(`OWN_LIST`). The witness keeps its name, and it is still one witness.
+
+**Misprints.** Ohio 1908 prints 593 for the Gospel of Trinity 12, but the book ends at 516. It is read as 493, "There is an
+eye that never sleeps", with its "ear that never shuts", for the Gospel of the deaf man; 503, "Love divine", is the other
+possibility. The Swedish footnote that gives "N. Ps. 528" on the Transfiguration means 523. The ELH page's "Christ Jesus lay is
+death's strong bands" is corrected to "in".
+
+`merge_hymnals.py` loads them as `Ohio Synod Evangelical Lutheran Hymnal (1908)`, `Common Service Book (1918)`, `Swedish Gospel
+book (1921)`, `Swedish handbook proposal (1938)`, `ELH chief hymns (Bethany Lutheran College)`, `Lutheran Service Book (2006)`,
+`LCMS hymn suggestions (2024-25)` and `EKD hymns of the week (2018)`, with sources such as `EKD hymns of the week (2018) (via the
+Ordnung gottesdienstlicher Texte und Lieder; item 1, first hymn, no. EG 4, PDF p. 30)`. The CSVs are named in `LISTS`. The ELH
+list and the Swedish Gospel book were read as text on the web (`WEB`): their sources give the number, and the web edition's
+page where it has pages. New days are the Propers, `St Timothy (24 Jan)`, `St Joseph (19 March)`, `St James of Jerusalem (23
+Oct)`, `Christian Education`, `Remembrance of the victims of National Socialism (27 Jan)` and `Remembrance of the November
+pogroms (9 Nov)`.
+
+**Names.** A hymn cited by the number of an English hymnal is named by that number's row in the Lutheran Hymn Index, and so are
+all of the five American lists. In the Swedish and German lists the first lines are the source's own.
+
+| List | By the lexicon | By the Lutheran Hymn Index | As another witness names it | By the original | By the first line |
+|---|---:|---:|---:|---:|---:|
+| Ohio Synod 1908 | 57 | 524 | 0 | 0 | 0 |
+| Common Service Book 1918 | 69 | 1,510 | 0 | 0 | 0 |
+| Swedish Gospel book 1921 | 45 | 48 | 25 | 4 | 151 |
+| Swedish proposal 1938 | 28 | 29 | 12 | 1 | 79 |
+| ELH chief hymns | 48 | 22 | 0 | 0 | 0 |
+| Lutheran Service Book | 85 | 141 | 0 | 0 | 0 |
+| LCMS 2024-25 | 115 | 285 | 0 | 0 | 0 |
+| EKD 2018 | 38 | 58 | 6 | 0 | 112 |
+
+**What it shows.** All the rows are counted here, not only the workbook's, against the Lutheran witnesses loaded before these
+eight.
+
+| List | Hymns | Known from another witness | Hymn-and-day pairs | Shared with another witness | Most often with |
+|---|---:|---:|---:|---:|---|
+| Ohio Synod 1908 | 282 | 188 | 580 | 165 | the *Church Book* (71), the Ohio Synod's German hymnal (52), Altenburg (37) |
+| Common Service Book 1918 | 463 | 331 | 1,576 | 373 | the *Church Book* (244), *The Lutheran Hymnary* (74), Reuning (23) |
+| Swedish Gospel book 1921 | 218 | 200 | 266 | 137 | the Swedish *Psalmbok* (114), Löhe (17), Altenburg (17) |
+| Swedish proposal 1938 | 132 | 112 | 149 | 87 | the Swedish *Psalmbok* (68), the Swedish hymnal of 1695 (11), Finland 2021 (11) |
+| ELH chief hymns | 70 | 70 | 70 | 67 | Reuning (49), Zion (47), Gehrke (47) |
+| Lutheran Service Book | 168 | 145 | 226 | 106 | Stuckwisch (75), the LCMS selections of 2016-17 (73), Reuning (56) |
+| LCMS 2024-25 | 246 | 201 | 395 | 198 | Reuning (80), Stuckwisch (54), the LCMS selections of 2016-17 (53) |
+| EKD 2018 | 177 | 83 | 214 | 55 | the SELK hymnal (23), Reuning (22), Zion (18) |
+
+- *The old chief hymns today.* Appendix 8.A shows the hymns that the old sources share on each day. ELH's list has one of
+  them on 19 of the 63 days that both cover, the official LSB list for the one-year lectionary on 12 of 68, and the EKD's
+  two hymns on 13 of 67. The Swedish graduals of 1938 have one on 2 of 65 days.
+- *What today's lists agree on.* ELH, LSB (one-year), the LCMS of 2024-25 and the EKD give the same hymn on ten days, and nine of the
+  ten are old German chief hymns: *Nun komm, der Heiden Heiland* on Advent 1, *Gelobet seist du* at Christmas, *Wie schön
+  leuchtet* at the Epiphany, *Es ist das Heil* on Septuagesima, *Ein feste Burg* on Invocavit, *Jesu, meine Freude* on
+  Laetare, *Christ lag in Todesbanden* at Easter, *Vater unser* on Rogate and *Wachet auf* on the last Sunday; the tenth is
+  "O come, O come, Emmanuel" on Advent 4.
+- *The LCMS's yearly suggestions follow its own list on two days in three:* 48 of the 71 hymns of the day of 2024-25 are the
+  official ones.
+- *The* Common Service Book *is not the* Church Book *again.* 244 of its 1,576 pairs stand in the older table of the same church
+  body.
+- *Sweden kept Wallin's choice.* 114 of the 266 pairs of 1921 are among the psalms his hymnal lists for the text, and 49 of the
+  74 graduals of 1938 are the hymn that the Gospel book sets after the old Gospel. Only 9 pairs of the old Gospel's hymns
+  and 8 of the graduals go back to the list of 1695.
+
+**Appendix 8.A.** *Lutheran Service Book* was already among the witnesses of 1800 onward that the appendix leaves out. The other
+seven were loaded after it was frozen. They are in `LATER` in `appendix_8a.py` and are not counted.
+
 ### Lists of other churches
 
 A few lists of the Church of England and the churches in communion with it are loaded for comparison, by
@@ -6005,22 +6132,52 @@ another text, has its own name again. Hymns with one opening and two texts are k
 seven lists' are: "Arm of the Lord, awake" is Shrubsole's (TBW07 269) in Mercer's no. 478 and Wesley's in his 457,
 "Behold the Lamb of God" is three hymns, and "Jerusalem! Jerusalem!" is Heber's, not "Jerusalem, my happy home".
 
-**What they show.** The workbook of the Anglican lists now has 5,257 entries and 2,374 hymns, 1,675 of them in one
-list only. The great days gather round a few hymns: "Hark! the herald angels sing" is Christmas's in 22 of the 36
-lists, "Jesus Christ is risen to-day" Easter's in 19, *Veni creator Spiritus* Whitsunday's in 15, "Hail the day that
-sees him rise" Ascension's and "Holy, holy, holy" Trinity Sunday's in 14 each, and "Ride on, ride on in majesty" Palm
-Sunday's in 11. An ordinary Sunday rarely comes near that: the most is ten lists, for Milman's "O help us, Lord! each
-hour of need" on Lent II, then nine, for "Hark the glad sound" on Advent I, and eight, for "The angel comes, he comes to
-reap" on Epiphany 5; after Trinity Sunday no Sunday has a hymn that more than six lists share. The Introit that Alford sets in 1867 is on 30 of its 90 days a hymn
+**What they show.** The workbook of the Anglican lists now has 6,156 entries and 2,576 hymns, 1,749 of them in one
+list only. The great days gather round a few hymns: "Hark! the herald angels sing" is Christmas's in 23 of the 39
+lists, "Jesus Christ is risen to-day" Easter's in 21, *Veni creator Spiritus* Whitsunday's and "Holy, holy, holy" Trinity
+Sunday's in 16 each, "Hail the day that sees him rise" Ascension's in 15, and "Ride on, ride on in majesty" Palm Sunday's
+in 13. An ordinary Sunday rarely comes near that: the most is eleven lists, for Milman's "O help us, Lord! each hour of
+need" on Lent II, then ten, for "Hark the glad sound" on Advent I, and eight, for "The angel comes, he comes to reap" on
+Epiphany 5; after Trinity Sunday no Sunday has a hymn that more than seven lists share ("Soldiers of Christ, arise" on
+Trinity 21). The Introit that Alford sets in 1867 is on 30 of its 90 days a hymn
 he gave the day in 1844, and on 26 one that Green prints there. The Toronto book is the least its own (7 of the 87
 hymns of its mornings are in no other list), and Darling the most (55 of his 82).
+
+**Three lists of 1908–2021.** Added in December 2026, two hymnals' tables of the early 20th century and a web index of today.
+Their transcriptions are in `tools/registers/anglican/`, whose `write_lists_1908_2021.py` names the hymns by the rules and tables of
+the twelve and writes the three CSVs.
+
+- ***The Book of Common Praise***, being the Hymn Book of the Church of England in Canada (Toronto: Oxford University Press, 1908;
+  archive.org `cihm_84021`, pp. xvii–xviii): "Hymns for Sundays and Holy Days", eight to ten hymns for each of 54 Sundays, by
+  number, without places in the service, and two to four more a day "suggested as Solos or Anthems for small choirs" (use `Solo or
+  anthem`): 650 rows (`Book_of_Common_Praise_1908.csv`); workbook, 535, without the solos. The heading says that the
+  list, "if adhered to", "will help to introduce new hymns and prevent too frequent repetition". For the saints' days and holy days it sends
+  the reader to the table of contents, so they have no rows. It is not the source of the edition of 1938: 6 of that list's
+  90 Sequence hymns stand here on the same day.
+- ***The Living Church Annual*** for 1914 (Milwaukee: The Young Churchman Co.; archive.org `livingchurchannu1914unse`, pp. 96–97):
+  "A Table of Hymns for 1914", four hymns for the morning and four for the evening of 78 Sundays and holy days, by number in
+  the Hymnal of 1892: 624 rows (`Living_Church_Annual_1914.csv`); workbook, the 312 of the morning. The first lines are that
+  hymnal's, from its index and texts. The table is made for one year: All Saints' Day, a Sunday in 1914, stands in place of Trinity 21,
+  and the Sunday after Christmas in place of St John's. The hymns printed for 18 October as "19th Sunday after Trinity" are
+  hymns for saints, among them no. 172, "What thanks and praise to Thee we owe", the hymnal's for St Luke, whose day it
+  was. They stand on `St Luke (18 Oct)`, with a note. It is not Lowrie's table in the Annual for 1917: 7 of his 66 hymns
+  stand here on the same day.
+- ***The 1662 Book of Common Prayer: International Edition*** (InterVarsity Press, 2021), its "Liturgical Index of Hymns" on the
+  publisher's site (`liturgical-index-hymns.pdf`): "one hymn that is suitable for each of the Prayer Book propers". Only the
+  Epistle's and the Gospel's hymns are taken, not those of the lessons at Morning and Evening Prayer: 52 rows on 26 days
+  (`BCP_1662_International_Index.csv`), by title; workbook, all; the note has the passage. The index is unfinished ("this table
+  will, when complete, ...") and stops at the fifth Sunday in Lent. It asks the reader to "contact IVP for permission to
+  reproduce": the database gives its choices, not its text, but permission should be asked before the list is reprinted.
+
+Of their 1,326 rows, 1,003 are named by the index's row, 32 by the lexicon and 24 by the Latin or Greek original, some of them as
+the Canadian book's own notes name it ("Giver of the perfect gift", *Summi largitor praemii*).
 
 No Moravian list is loaded. The Moravian hymnal for Greenland, *Tuksiautit attuagækset illageennut innuit
 nunænnetunnut* (Gnadau, 1818), is arranged by subject, like the German *Brüdergesangbuch*, and has no
 table of hymns for the days; `traditions.py` has the tradition `Moravian` for one that has.
 
 **A workbook of the Anglican lists alone.** `hymn_tables/export_anglican_xlsx.py` writes
-`Anglican_Hymn_Lists.xlsx`, the thirty-six lists without the Lutheran ones, for readers of those lists; it
+`Anglican_Hymn_Lists.xlsx`, the thirty-nine lists without the Lutheran ones, for readers of those lists; it
 reads `hymns.db` and the lists' CSVs and leaves `hymns.xlsx` alone. Its days are named as the Book of
 Common Prayer (1662) names them, where it has them, and run in its order (the three holy days after
 Christmas Day after it, the saints' days from St Andrew, then the days that are not of the calendar);
@@ -6355,10 +6512,10 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 3,577 of the workbook's 9,902 hymns, and 32,723 of its 48,680
+So 3,903 of the workbook's 10,327 hymns, and 36,185 of its 52,359
 prescriptions, have an English title: 191 hymns from the lexicon, 129 from
-the table (64 from the index, 65 from *Hymnoglypt*), 3,160 whose own title
-is English, and 97 by rules 4 and 5. Before, 334 had one.
+the table (64 from the index, 65 from *Hymnoglypt*), 3,479 whose own title
+is English, and 104 by rules 4 and 5. Before, 334 had one.
 
 The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of
 its rows that no English hymnal has (244 hymns of the Wisconsin Synod's

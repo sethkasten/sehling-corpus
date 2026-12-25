@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Export the thirty-six Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
+"""Export the thirty-nine Anglican lists of hymns.db to a workbook of their own, Anglican_Hymn_Lists.xlsx, for
 readers of those lists: the hymns they give for the Sundays and holy days, with the days named as the Book of
 Common Prayer (1662) names them and in its order. It only reads hymns.db and the lists' CSVs (through
 export_xlsx.load() and merge_anglican); hymns.xlsx, the whole database's workbook, is export_xlsx.py's and
@@ -326,7 +326,7 @@ def load():
         if traditions.tradition(r['wit']) != 'Anglican':
             continue
         if r['wit'] not in SHORT:
-            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the thirty-six lists')
+            raise SystemExit(f'export_anglican_xlsx: {r["wit"]} is not among the thirty-nine lists')
         if r['occ'] not in DAY:
             raise SystemExit(f'export_anglican_xlsx: no Prayer Book name for the day {r["occ"]!r}')
         e = M._entry(r['src'])
@@ -362,7 +362,7 @@ def main():
     days = sorted({r['occ'] for r in rows}, key=DAY_ORDER.get)
     n = len(rows)
     wb = Workbook()
-    wb.properties.title = 'Hymns for the Sundays and holy days in thirty-six Anglican lists, 1623-1940'
+    wb.properties.title = 'Hymns for the Sundays and holy days in thirty-nine Anglican lists, 1623-2021'
     wb.properties.creator = 'hymn_tables/export_anglican_xlsx.py'
 
     # ---------------- All entries ----------------
@@ -449,12 +449,12 @@ def main():
             c.font, c.alignment = BODY, (WRAP if c.column in (3, 4) else TOP)
         ls.cell(row=i, column=5).number_format = ls.cell(row=i, column=6).number_format = '0'
     total = len(LISTS) + 2
-    ls.cell(row=total, column=1, value='All thirty-six').font = BOLD
+    ls.cell(row=total, column=1, value='All thirty-nine').font = BOLD
     c = ls.cell(row=total, column=5, value=f'=SUM(E2:E{total - 1})')
     c.font, c.number_format = BOLD, '0'
     c = ls.cell(row=total, column=6, value=f'=COUNTA(Matrix!A2:A{mx_last})')
     c.font, c.number_format = BOLD, '0'
-    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all thirty-six, the days '
+    ls.cell(row=total + 1, column=1, value='Days: the days on which the list gives a hymn; for all thirty-nine, the days '
             'on which any of them does.').font = BODY
 
     # ---------------- Read me ----------------
@@ -462,11 +462,11 @@ def main():
     rm.column_dimensions['A'].width = 110
     rm.column_dimensions['B'].width = 10
     text = [
-     ('Hymns for the Sundays and holy days in thirty-six Anglican lists, 1623–1940', TITLE),
+     ('Hymns for the Sundays and holy days in thirty-nine Anglican lists, 1623–2021', TITLE),
      ('', BODY),
-     ('This workbook gathers the hymns that thirty-six books and lists of the Church of England and of the Anglican '
+     ('This workbook gathers the hymns that thirty-nine books and lists of the Church of England and of the Anglican '
       'churches of Canada and the United States give for the Sundays and holy days of the Prayer Book year, from '
-      'George Wither\'s Hymnes and Songs of the Church (1623) to the Hymnal 1940 of the Episcopal Church. The sheet '
+      'George Wither\'s Hymnes and Songs of the Church (1623) to the index of the 1662 Prayer Book\'s International Edition (2021). The sheet '
       'Lists says what each book is and what is taken from it: a book\'s hymns for each day, or, where it gives '
       'several services, the hymn of one place in the service (the Sequence before the Gospel, the morning hymn '
       'before the sermon, the Introit, the hymn after the third collect of Morning Prayer) or the hymns of the morning.', BODY),
@@ -482,11 +482,11 @@ def main():
       'hymn\'s number and page, the author where the book gives one, what the book says of the choice (Romaine\'s '
       'notes, in full, and the passage of the day that Horne names), and the transcriber\'s notes. Filter it by list '
       'or by day.', BODY),
-     ('Lists: the thirty-six books, oldest first, and what is taken from each.', BODY),
+     ('Lists: the thirty-nine books, oldest first, and what is taken from each.', BODY),
      ('On All entries, No. is the hymn\'s number in its book, or the psalm and its verses. Page is the book\'s page: '
       'the hymn\'s, for the lists that cite their hymns by page (Ken, both of Woodd\'s, Heber, Layman, Cotterill, Stretton) and for '
       'Wither\'s songs, Smart\'s hymns, and Romaine\'s and Drummond and Miller\'s psalms; for the Parish-Clerk\'s '
-      'Guide\'s, Lowrie\'s, Songs of Praise\'s, the Book of Common Praise\'s and the Hymnal 1940\'s, and '
+      'Guide\'s, both of the Living Church Annual\'s, Songs of Praise\'s, both of the Books of Common Praise\'s, the Hymnal 1940\'s and the 1662 International Edition\'s, and '
       'for Alford\'s of 1844, the Manual of Psalmody\'s and the Hymnal Companion\'s, the page of the table that gives '
       'the list. The Sarum Hymnal\'s Kalendar is unpaged, and its entries have none; '
       'nor have those of the other books that number their hymns.', BODY),
