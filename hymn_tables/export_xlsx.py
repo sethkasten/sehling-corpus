@@ -47,6 +47,10 @@ def sort_key(occ):
         base, k = AFTER[occ]
         b = sort_key(base)
         return b[:3] + (b[3] + '\x7f' + str(k),)
+    week = re.fullmatch(r'(.*), (Wednesday|Friday)', occ)       # the weekday sermons (Hof's), after their Sunday or feast
+    if week:
+        b = sort_key(week[1])
+        return b[:3] + (b[3] + '\x7f' + str(1 + (week[2] == 'Friday')),)
     for i, s in enumerate(SEASON):
         if occ == s or occ.startswith(s + ' '):
             m = re.search(r'(\d+)', occ[len(s):])
@@ -60,9 +64,13 @@ def norm(s):
     t = re.sub(r'[^a-z0-9 \u03b1-\u03c9\u0430-\u044f]', ' ', t)
     return re.sub(r'\s+', ' ', t).strip()
 
-def load():
+# the orders that name a song for every place of the service: the workbook takes the chief hymns alone (chief_hymns.py)
+CHIEF_ONLY = {merge_hymnals.HOF, merge_hymnals.ZWEIBRUECKEN, merge_hymnals.HOHENLOHE, merge_hymnals.HEILBRONN, merge_hymnals.NOERDLINGEN_1579}
+
+def load(everything=False):
     """One identity per hymn, so the same hymn cited in German, Latin or English
-    -- or merely under a different capitalisation -- collapses to one row."""
+    -- or merely under a different capitalisation -- collapses to one row. everything: every
+    row of hymns.db, those the workbook leaves out too, before chief_hymns.py has marked them."""
     db = sqlite3.connect(DB)
     canon = {}
     for printed, c, src in db.execute('SELECT printed_title, canonical_title, source FROM attestations'):
@@ -71,17 +79,22 @@ def load():
     for c, com in db.execute('SELECT canonical_title, common_english FROM hymns'):
         if com: english[c] = com
     rows, cache = [], {}
-    for occ, orig, lit, com, src in db.execute(
-            'SELECT occasion, original_title, literal_english, common_english, source '
-            'FROM hymn_prescriptions'):
+    marks = 'NULL, NULL' if everything else 'chief_hymn, chief_basis'
+    for rowid, occ, orig, lit, com, src, chief, basis in db.execute(
+            'SELECT id, occasion, original_title, literal_english, common_english, source, '
+            f'{marks} FROM hymn_prescriptions'):
         wit = src.split(' (via')[0]
-        if wit == merge_hymnals.JESPERSSON and merge_hymnals._entry(src)['part'] not in JESPERSSON_PARTS:
+        if everything:
+            pass
+        elif wit in CHIEF_ONLY and not chief:
+            continue
+        elif wit == merge_hymnals.JESPERSSON and merge_hymnals._entry(src)['part'] not in JESPERSSON_PARTS:
             continue                        # of the Gradual's whole order, hymns.db's, only these parts
-        if wit == merge_hymnals.BORNEMISZA and merge_hymnals._entry(src)['kind'] not in merge_hymnals.BORNEMISZA_KINDS:
+        elif wit == merge_hymnals.BORNEMISZA and merge_hymnals._entry(src)['kind'] not in merge_hymnals.BORNEMISZA_KINDS:
             continue                        # of the postil's songs, only the day's
-        if wit in merge_hymnals.WORKBOOK_PARTS and merge_hymnals._entry(src)['part'] not in merge_hymnals.WORKBOOK_PARTS[wit]:
+        elif wit in merge_hymnals.WORKBOOK_PARTS and merge_hymnals._entry(src)['part'] not in merge_hymnals.WORKBOOK_PARTS[wit]:
             continue                        # of the places in the service, only the chief hymn's
-        if wit in merge_anglican.WORKBOOK_USES and not merge_anglican.in_workbooks(src):
+        elif wit in merge_anglican.WORKBOOK_USES and not merge_anglican.in_workbooks(src):
             continue                        # of the places in the service, only the morning's before the sermon
         ident = canon.get((norm(orig), src))
         # Te Laudamus, LBW, the SBH's Hymn of the Week and Krusemark name their hymns by number, and the
@@ -157,9 +170,10 @@ def load():
             if a: ident = a; break
         # the hymn's English title: the lexicon's, else English_Titles.csv's (the index's row for the
         # hymn's original, else Carver's translation on Hymnoglypt); the rest is english_titles.fill's
-        rows.append({'occ': occ, 'orig': orig, 'lit': lit, 'com': com, 'src': src,
+        rows.append({'id': rowid, 'chief': chief, 'basis': basis, 'occ': occ, 'orig': orig, 'lit': lit, 'com': com, 'src': src,
                      'wit': wit, 'ident': ident,
                      'eng': english.get(ident) or english_titles.titles().get(ident) or ''})
+    if everything: return rows
     # else the hymn's own title where it is English, or the first line of an English witness that
     # names it by the original it translates, or the English title a source gives it (a hymn of the
     # lexicon that the lexicon gives none, only the last)
@@ -277,17 +291,31 @@ def main():
         ('Counts are computed at export time, not by live formulas — re-run the exporter after changing the database.', BODY),
         ('', BODY),
         ('Sheets', BOLD),
-        ('Compare by day — every hymn proposed for each day, with how many witnesses back it. Start here.', BODY),
+        ('Compare by day — every hymn proposed for each day, with how many witnesses back it, and how many of them give it as '
+         'the chief hymn. Start here.', BODY),
         ('Matrix — one row per day, one column per witness.', BODY),
         ('All prescriptions — the full table, one row per prescription (of Jesperssøn\'s Gradual, the two parts its '
          'entry below names, of Bornemisza\'s postil, the day\'s own songs, and of ten Anglican lists, the morning\'s '
          'psalms or hymns or the first hymn of the day, as their entry says), with autofilter.', BODY),
-        ('Witnesses — who each witness is, which document they were read from, and its church tradition.', BODY),
+        ('Witnesses — who each witness is, which document they were read from, its church tradition, and how many chief hymns '
+         'it has.', BODY),
+        ('', BODY),
+        ('Chief hymns', BOLD),
+        ('All prescriptions, column Chief hymn, says whether a row gives the day its chief hymn, and the column Why by which of '
+         'four rules. A: the list says so itself, by the place in the service (after the Epistle, the gradual, the sequence) or '
+         'by name (the hymn of the day or of the week). B: the list gives most occasions one hymn (the median or the mode of its '
+         'hymns to an occasion is 1, or their mean is under 1.5), so that all of them are chief hymns, unless a row is keyed '
+         'for another place. C: the hymn is the only one that the list gives the occasion. D: the songs of the '
+         'Wednesday and Friday sermon in the orders of Hof, Pfalz-Zweibrücken and Hohenlohe. Hof\'s have days of their own '
+         '("Trinity 4, Wednesday"). A row that is not a chief hymn is one of several for its occasion, or is keyed for another '
+         'place. hymn_tables/chief_hymns.py applies the rules.', BODY),
         ('', BODY),
         ('Two layers of evidence — do not flatten them', BOLD),
         ('Sehling rows are 16th-c. churches ORDERING what shall be sung.', BODY),
-        ('Of the Hof order (1592), which names a song for every place of every service, this workbook takes the hymn after the '
-         'Epistle; hymns.db has all 1,082 rows, each with its service and its place in it.', BODY),
+        ('Of five Sehling orders that key each song by its place in the service, this workbook takes the chief hymns alone: Hof '
+         '1592 (after the Epistle, and the Wednesday and Friday sermon), Pfalz-Zweibrücken 1565 (the same), Hohenlohe 1596 '
+         '(between the lesson and the sermon, and the Friday sermon), Nördlingen 1579 (its psalms after the Epistle, not its '
+         'Latin Vespers) and Heilbronn 1543, which has none and so is not among the witnesses here. hymns.db has every row.', BODY),
         ('Hymnal and compilation rows are books RECORDING what was sung, sometimes a century later.', BODY),
         ('', BODY),
         ('Not every witness is Lutheran', BOLD),
@@ -964,13 +992,14 @@ def main():
     # ---------------- All prescriptions ----------------
     ws = wb.create_sheet('All prescriptions')
     heads = ['Occasion','Original title','Literal English','Common English title','Source','Witness','Hymn (comparable)',
-             'English title']
+             'English title','Chief hymn','Why']
     ws.append(heads)
     ordered = sorted(rows, key=lambda r: (sort_key(r['occ']), r['wit'], r['ident']))
     for r in ordered:
-        ws.append([r['occ'], r['orig'], r['lit'], r['com'], r['src'], r['wit'], r['ident'], r['eng']])
+        ws.append([r['occ'], r['orig'], r['lit'], r['com'], r['src'], r['wit'], r['ident'], r['eng'],
+                   'yes' if r['chief'] else 'no', r['basis']])
     style_header(ws, len(heads))
-    for w, col in zip([30, 42, 40, 40, 62, 34, 40, 40], 'ABCDEFGH'):
+    for w, col in zip([30, 42, 40, 40, 62, 34, 40, 40, 12, 50], 'ABCDEFGHIJ'):
         ws.column_dimensions[col].width = w
     for row in ws.iter_rows(min_row=2, max_row=ws.max_row, max_col=len(heads)):
         for c in row: c.font = BODY; c.alignment = Alignment(vertical='top', wrap_text=False)
@@ -979,15 +1008,16 @@ def main():
     # ---------------- Compare by day ----------------
     last_data = len(rows) + 1          # last row of 'All prescriptions'
     ws = wb.create_sheet('Compare by day', 1)
-    heads = ['Occasion','Hymn','English title','Witnesses','Who','Editorial']
+    heads = ['Occasion','Hymn','English title','Witnesses','As chief hymn','Who','Editorial']
     ws.append(heads)
     by = collections.defaultdict(lambda: collections.defaultdict(set))
     edit = {(o, h) for o, h, _n in EDITORIAL}
     for o, h, _n in EDITORIAL:      # an assigned hymn is listed even without a witness
         by[o][h]
-    eng = {}
+    eng, chiefs = {}, collections.defaultdict(set)
     for r in rows:
         by[r['occ']][r['ident']].add(r['wit'])
+        if r['chief']: chiefs[(r['occ'], r['ident'])].add(r['wit'])
         if r['eng']: eng.setdefault(r['ident'], r['eng'])
     band, rownum = False, 2
     for occ in occasions:
@@ -1002,21 +1032,22 @@ def main():
             # writes them with no cached value -- they would read as blank everywhere
             # except Excel itself.
             ws.cell(row=rownum, column=4, value=len(wits))
-            ws.cell(row=rownum, column=5, value='; '.join(traditions.label(w) for w in sorted(wits)))
+            ws.cell(row=rownum, column=5, value=len(chiefs[(occ, ident)]))
+            ws.cell(row=rownum, column=6, value='; '.join(traditions.label(w) for w in sorted(wits)))
             if (occ, ident) in edit:
-                ws.cell(row=rownum, column=6, value='Assigned')
-            for col in range(1, 7):
+                ws.cell(row=rownum, column=7, value='Assigned')
+            for col in range(1, 8):
                 cell = ws.cell(row=rownum, column=col)
                 cell.font = BOLD if (col <= 2 and (len(wits) >= 3 or (occ, ident) in edit)) else BODY
-                cell.alignment = Alignment(vertical='top', wrap_text=(col == 5))
+                cell.alignment = Alignment(vertical='top', wrap_text=(col == 6))
                 cell.border = Border(bottom=THIN)
                 if band: cell.fill = ALT_FILL
             rownum += 1
     style_header(ws, len(heads))
     ws.freeze_panes = 'C2'          # keep occasion and hymn in view while reading Who
-    for w, col in zip([30, 40, 38, 11, 78, 12], 'ABCDEF'):
+    for w, col in zip([30, 40, 38, 11, 11, 78, 12], 'ABCDEFG'):
         ws.column_dimensions[col].width = w
-    ws.auto_filter.ref = f'A1:F{ws.max_row}'
+    ws.auto_filter.ref = f'A1:G{ws.max_row}'
 
     # ---------------- Matrix ----------------
     ws = wb.create_sheet('Matrix', 2)
@@ -1044,7 +1075,7 @@ def main():
 
     # ---------------- Witnesses ----------------
     ws = wb.create_sheet('Witnesses', 4)
-    heads = ['Witness','Prescriptions','Read from (compilation)','Layer','Tradition']
+    heads = ['Witness','Prescriptions','Read from (compilation)','Layer','Tradition','Chief hymns']
     ws.append(heads)
     meta = {}
     for r in rows:
@@ -1057,9 +1088,10 @@ def main():
         ws.cell(row=i, column=3, value=' | '.join(sorted(meta[w]))).font = BODY
         ws.cell(row=i, column=4, value=layer).font = BODY
         ws.cell(row=i, column=5, value=traditions.tradition(w)).font = BODY
+        ws.cell(row=i, column=6, value=sum(1 for r in rows if r['wit'] == w and r['chief'])).font = BODY
         ws.cell(row=i, column=3).alignment = Alignment(wrap_text=True, vertical='top')
     style_header(ws, len(heads))
-    for w_, col in zip([46, 14, 72, 22, 12], 'ABCDE'):
+    for w_, col in zip([46, 14, 72, 22, 12, 12], 'ABCDEF'):
         ws.column_dimensions[col].width = w_
     ws.auto_filter.ref = f'A1:E{ws.max_row}'
 

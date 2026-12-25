@@ -342,7 +342,8 @@ def load():
         out.append({'occ': r['occ'], 'day': DAY[r['occ']], 'printed_day': e['day_printed'], 'wit': r['wit'],
                     'list': SHORT[r['wit']], 'use': e['use'], 'no': number(e['number']), 'page': number(e['page']),
                     'first': r['orig'], 'author': e['author'], 'hymn': DISPLAY.get(r['ident'], r['ident']),
-                    'original': original, 'said': said, 'note': note, 'seq': int(e['seq'])})
+                    'original': original, 'said': said, 'note': note, 'seq': int(e['seq']),
+                    'chief': 'yes' if r['chief'] else 'no', 'basis': r['basis']})
     out.sort(key=lambda x: (DAY_ORDER[x['occ']], ORDER[x['wit']], x['seq']))
     return out
 
@@ -369,14 +370,14 @@ def main():
     ae = wb.active
     ae.title = 'All entries'
     header(ae, ['Day', 'Day as the book names it', 'List', 'Use', 'No.', 'Page', 'First line as printed', 'Author',
-                'Hymn', 'Original', "The book's comment", 'Note'], [34, 30, 24, 26, 16, 7, 44, 24, 40, 30, 60, 50])
+                'Hymn', 'Original', "The book's comment", 'Note', 'Chief hymn', 'Why'], [34, 30, 24, 26, 16, 7, 44, 24, 40, 30, 60, 50, 11, 50])
     for r in rows:
         ae.append([r['day'], r['printed_day'], r['list'], r['use'], r['no'], r['page'], r['first'], r['author'],
-                   r['hymn'], r['original'], r['said'], r['note']])
-    for row in ae.iter_rows(min_row=2, max_row=n + 1, max_col=12):
+                   r['hymn'], r['original'], r['said'], r['note'], r['chief'], r['basis']])
+    for row in ae.iter_rows(min_row=2, max_row=n + 1, max_col=14):
         for c in row:
             c.font, c.alignment = BODY, TOP
-    ae.auto_filter.ref = f'A1:L{n + 1}'
+    ae.auto_filter.ref = f'A1:N{n + 1}'
     LIST_COL, HYMN_COL = f"'All entries'!$C$2:$C${n + 1}", f"'All entries'!$I$2:$I${n + 1}"
 
     # ---------------- By day ----------------
@@ -483,6 +484,11 @@ def main():
       'notes, in full, and the passage of the day that Horne names), and the transcriber\'s notes. Filter it by list '
       'or by day.', BODY),
      ('Lists: the thirty-nine books, oldest first, and what is taken from each.', BODY),
+     ('On All entries, Chief hymn says whether the entry is the day\'s chief hymn, and Why by which rule: A, the list says so by its '
+      'place in the service (before the Gospel, the Sequence, before the morning sermon) or calls it the hymn most appropriate for the '
+      'day (Darling\'s first); B, the list gives most days one hymn (the median or the mode is 1, or the mean is under 1.5); C, it is '
+      'the only hymn that the list gives the day. The rest are one of several, or are keyed for another place in the service, as '
+      'Alford\'s first hymn of 1867, for the Introit, is.', BODY),
      ('On All entries, No. is the hymn\'s number in its book, or the psalm and its verses. Page is the book\'s page: '
       'the hymn\'s, for the lists that cite their hymns by page (Ken, both of Woodd\'s, Heber, Layman, Cotterill, Stretton) and for '
       'Wither\'s songs, Smart\'s hymns, and Romaine\'s and Drummond and Miller\'s psalms; for the Parish-Clerk\'s '

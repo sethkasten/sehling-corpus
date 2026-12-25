@@ -20,6 +20,8 @@ SPELLINGS = {
     'Easter 5 (Rogate/Vocem jucunditatis)': 'Easter 5 (Rogate)',
     'Body and Blood of Christ': 'Corpus Christi',
     'Trinity xxiiii': 'Trinity 24',
+    'Easter, Wednesday': 'Easter Wednesday',        # Hof's weekday sermon of Easter week
+    'Pentecost, Wednesday': 'Pentecost Wednesday',
     'St Michael (29 September)': 'St Michael (29 Sept)',
 }
 

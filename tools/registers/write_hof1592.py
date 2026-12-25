@@ -23,6 +23,11 @@ PLACE = {'in': 'introit', 'ky': 'Kyrie', 'gl': 'in place of the Gloria', 'ep': '
          'ac': 'after the joining of the couple', 'wa': 'on the way'}
 FESTIVAL = ', festival music'          # the choir's settings in parts (pp. 456-470)
 
+WEEKDAY = {'W': 'Wednesday', 'F': 'Friday'}   # the sermon services of the week, which have days of their own in the list
+def on(day, service):
+    w = WEEKDAY.get(service.rstrip('*'))
+    return f'{day}, {w}' if w and day not in ('Wednesdays and Fridays', 'Holy Wednesday') else day
+
 def key(service, place):
     s = service.rstrip('*')
     return f'{SERVICE[s]}, {PLACE[place]}' + (FESTIVAL if service.endswith('*') else '')
@@ -242,7 +247,7 @@ def write():
         kind, name, en, about, conf = named(line, day, place)
         used.add(name)
         r = dict.fromkeys(COLS, '')
-        r.update(day_printed=day, day=day, part=key(s, place) + (', in case of need' if note.startswith('in case of need') else ''), choice=choice, page=page.replace('p. ', ''), first_line=cap(line),
+        r.update(day_printed=day, day=on(day, s), part=key(s, place) + (', in case of need' if note.startswith('in case of need') else ''), choice=choice, page=page.replace('p. ', ''), first_line=cap(line),
                  literal_english=en, original_language='Latin' if LATIN.match(line) else 'German', confidence=conf)
         if kind == 'lex': r['lexicon'] = name
         elif kind == 'idx':

@@ -937,7 +937,7 @@ those that are hymns of the Czech lists (the Slovak lists of merge_slovak.py and
 the Czech first line as that list prints it, so that they group; and a hymn that is the same as one of
 theirs, though the Czech is not shown to be its original, by that list's title for it (same_as).
 """
-import csv, os, sqlite3, sys
+import csv, os, re, sqlite3, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import index_rows, index_titles, lexicon
@@ -1141,6 +1141,16 @@ LISTS = [
       'St Laurence (10 Aug)', 'Wedding', 'Wednesdays and Fridays',
       *(f'Early service, week {n}, {d}' for n in range(1, 7)
         for d in ('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'))}),
+    ('Sehling 18, I/23 (Pfalz-Zweibrücken, Ordnung der Kirchengesänge, 1565), pp. 337-341', 'Zweibruecken_1565_Kirchengesaenge.csv',
+     'its songs for three weeks and the feasts',
+     {'Ordinary Sundays', 'Wedding', 'Wednesdays and Fridays',
+      *(f'Week {n}, {d}' for n in (1, 2, 3) for d in ('Sunday', 'Wednesday', 'Friday', 'Saturday'))}),
+    ('Sehling 17, II/17 (Heilbronn, Ordnung des Kirchengesangs, 1543), pp. 320-326', 'Heilbronn_1543_Kirchengesang.csv',
+     'its song for the Vespers and the Mass', {'Epiphany season', 'Ordinary Sundays', 'St Kilian (8 July)'}),
+    ('Sehling 12, VIII.7 (Nördlingen, Kirchenordnung, 1579), pp. 335-393', 'Noerdlingen_1579_Vespers.csv',
+     'its Latin song for the Vespers', set()),
+    ('Sehling 15, Nr. 54 (Hohenlohe, Schul- und Gesangsordnung, 1596), pp. 641-660', 'Hohenlohe_1596_Gesangsordnung.csv',
+     'its songs for the feasts, the Sundays and the Friday sermon', {'Fridays', 'Ordinary Sundays'}),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
@@ -1272,7 +1282,11 @@ EKD = 'EKD hymns of the week (2018)'
 # one of Sehling's church orders, with every song it sets, by its place in the service; Appendix 8.A keeps to the 58 rows it
 # had when the appendix was frozen (appendix_8a_hof_1592.json)
 HOF = 'Sehling 11, IV.20 (Hof, Ordo ecclesiasticus, 1592), pp. 407-477'
-NO_SCAN = {MANCELIUS, HOF} # read in a transcription without page images, or cited by Sehling's pages: the book's page alone
+ZWEIBRUECKEN = 'Sehling 18, I/23 (Pfalz-Zweibrücken, Ordnung der Kirchengesänge, 1565), pp. 337-341'
+HEILBRONN = 'Sehling 17, II/17 (Heilbronn, Ordnung des Kirchengesangs, 1543), pp. 320-326'
+NOERDLINGEN_1579 = 'Sehling 12, VIII.7 (Nördlingen, Kirchenordnung, 1579), pp. 335-393'   # its Vespers; its psalms are rows_sunday.json's
+HOHENLOHE = 'Sehling 15, Nr. 54 (Hohenlohe, Schul- und Gesangsordnung, 1596), pp. 641-660'
+NO_SCAN = {MANCELIUS, HOF, ZWEIBRUECKEN, HEILBRONN, NOERDLINGEN_1579, HOHENLOHE} # read in a transcription without page images, or cited by Sehling's pages: the book's page alone
 WEB = {ELH, SWEDISH_1921}  # read as text on the web: the hymn's number, and the web edition's page where it has pages
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
@@ -1285,7 +1299,7 @@ WORKBOOK_PARTS = {KERN: ('chief hymn', 'chief and closing hymn', 'opening, chief
                   RINGWALDT: ('Gospel song', 'another song', 'prayer, a hymn in later books'),
                   NORWEGIAN_SYNOD: ('High Mass', ''), SWEDISH_1819: ('old Gospel',),
                   SWEDISH_1921: ('old Gospel',), SWEDISH_1938: ('gradual',), LCMS_2024: ('of the day',),
-                  LSB: ('one-year', 'one-year and three-year'), HOF: ('Mass, after the Epistle',)}
+                  LSB: ('one-year', 'one-year and three-year')}
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
@@ -1355,7 +1369,8 @@ def check(witness, es, known, new_days):
     names = {e[0] for e in lexicon.L} | set(lexicon.LATIN_EN)
     for e in es:
         where = f'merge_hymnals: {witness}, item {e["seq"]} (no. {e["number"]})'
-        if e['day'] not in known and e['day'] not in new_days:
+        day = re.sub(', (Wednesday|Friday)$', '', e['day'])     # the weekday sermons of a Sunday's week (Hof's)
+        if day not in known and not {day, e['day']} & new_days:
             raise SystemExit(f'{where}: no such day {e["day"]!r}')
         if e['lexicon'] and e['lexicon'] not in names:
             raise SystemExit(f'{where}: {e["lexicon"]!r} is not in the lexicon')

@@ -29,7 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LIST = 'Ingemann_1825_High_Mass_Hymns.csv'
 WITNESS = 'Ingemann, Høimesse-Psalmer (1825)'
 VIA = 'its hymns'
-NEW_DAYS = {'General Prayer Day (Store Bededag)'}
+NEW_DAYS = {'General Prayer Day (Store Bededag)', 'Passiontide'}
 
 def entries():
     return list(csv.DictReader(open(os.path.join(HERE, LIST), encoding='utf-8')))
