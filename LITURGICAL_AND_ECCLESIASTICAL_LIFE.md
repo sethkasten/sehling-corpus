@@ -2035,15 +2035,17 @@ hymns for a Sunday is sung in the place of the introit, so only the second is ta
 rendering, and with its English title where it has one. 136 of the 230 hymns take their title
 from the Lutheran Hymn Index ([below](#repo-hymn-index)). 19 of these titles are Matthew
 Carver's, from *Walther's Hymnal* (2012) or *Liber Hymnorum* (2016), for hymns that no older
-English book has. For 31 hymns that the index lacks, the title of Carver's translation on his
-blog *Hymnoglypt* is given. 25 others keep the English title their sources give them, or the
-English name of a canticle or creed. 38 hymns have no English title at all. Where a hymn has
+English book has. For 33 hymns that the index lacks, the title of Carver's translation on his
+blog *Hymnoglypt* is given. 26 others keep the English title their sources give them, or the
+English name of a canticle or creed. 35 hymns have no English title at all. Where a hymn has
 rival English titles, the index's title is taken, and the others are kept in the database.
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
-*Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 4,336 of its 11,046 hymns have one; most of the rest are songs in other languages whose
-original is not known, the new songs of Laurenti's book of 1700, the Wernigerode book of 1755
+*Hymnoglypt*, else of a translation named in John Julian's *Dictionary of Hymnology* (1907), else
+the hymn's own English title or the first line of an English hymnal that sings it. A Danish,
+Swedish, Polish or other version of a German, Latin or English hymn is counted with that hymn
+where it is known to be one. 5,282 of its 10,834 hymns have an English title; the rest are mostly
+songs native to other languages or whose original is not known, the new songs of Laurenti's book of 1700, the Wernigerode book of 1755
 and the Mitau hymnal of 1771, and later German hymns of the Hermannstadt hymnal of 1770 and the
 Lauban hymnal of 1795 that the index lacks
 (`HYMN_GUIDE.md`).

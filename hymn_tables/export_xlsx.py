@@ -171,8 +171,11 @@ def load(everything=False, whole=False):
         for cand in ((ident,) if by_number and ident in english else (orig, com, ident)):
             a = ALIAS.get(bridge.keyify(cand or ''))
             if a: ident = a; break
+        # a hymn that is another of the workbook in another language or spelling takes its name
+        ident = english_titles.matches().get(ident, ident)
         # the hymn's English title: the lexicon's, else English_Titles.csv's (the index's row for the
-        # hymn's original, else Carver's translation on Hymnoglypt); the rest is english_titles.fill's
+        # hymn's original, else Carver's translation on Hymnoglypt, else one that Julian's Dictionary
+        # or another book names); the rest is english_titles.fill's
         rows.append({'id': rowid, 'chief': chief, 'basis': basis, 'occ': occ, 'orig': orig, 'lit': lit, 'com': com, 'src': src,
                      'wit': wit, 'ident': ident,
                      'eng': english.get(ident) or english_titles.titles().get(ident) or ''})
@@ -351,6 +354,9 @@ def main():
     stale = sorted(h for h in english_titles.titles() if h not in idents)
     if stale:                       # the table must name hymns as the workbook names them
         raise SystemExit(f'export_xlsx: English_Titles.csv names hymns the workbook lacks: {stale}')
+    stale = sorted(h for h in english_titles.matches().values() if h not in idents)
+    if stale:
+        raise SystemExit(f'export_xlsx: Hymn_Matches.csv matches hymns to names the workbook lacks: {stale}')
     occasions = sorted({r['occ'] for r in rows}, key=sort_key)
     witnesses = sorted({r['wit'] for r in rows})
     by_trad = collections.Counter(traditions.tradition(w) for w in witnesses)
@@ -980,10 +986,13 @@ def main():
         ('English titles', BOLD),
         ('The by-day sheets and All prescriptions give each hymn the English title that is known for it: the title of its '
          'row in the Lutheran Hymn Index, matched by the original the index records; else the title of Matthew Carver\'s '
-         'translation on his blog Hymnoglypt (matthaeusglyptes.blogspot.com), the first line of the translation; else '
+         'translation on his blog Hymnoglypt (matthaeusglyptes.blogspot.com), the first line of the translation; else the first line of a '
+         'translation that another book names, mostly John Julian\'s Dictionary of Hymnology (1907); else '
          'the hymn\'s own title where it is English, or the first line that an English hymnal prints for a hymn it names '
-         'by the Latin or other original. hymn_tables/English_Titles.csv lists the index rows and the posts. A blank '
-         'means that no English version of the hymn is known; the literal English of each first line is in All '
+         'by the Latin or other original. hymn_tables/English_Titles.csv lists the index rows, the posts and the books. A Danish, Swedish, '
+         'Polish, Latvian or other version of a German, Latin or English hymn is counted with that hymn and has its title, where '
+         'it is known to be one (hymn_tables/Hymn_Matches.csv). A blank '
+         'means that no English version of the hymn has been found; the literal English of each first line is in All '
          'prescriptions.', BODY),
         ('', BODY),
         ('See HYMN_GUIDE.md in the repository for the full account.', BODY),

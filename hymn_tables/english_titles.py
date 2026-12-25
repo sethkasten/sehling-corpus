@@ -14,6 +14,9 @@ A hymn's English title in the workbook is, in this order:
      (matthaeusglyptes.blogspot.com; url), in title case, from a survey of all its posts in
      December 2026. A row whose hymn is a hymn of the lexicon gives the lexicon its title instead
      (lexicon.CARVER), so that it reaches hymns.db and the book as the other Carver titles do;
+   - else the first line of an English translation that another book names (source), mostly those
+     that John Julian's Dictionary of Hymnology (1907) lists under the hymn's first line, the one
+     in common use before the others;
 3. the hymn's own title, where it is English: the title of a row of the index that an English hymnal
    prints, or the title an English-language witness gives it;
 4. where an English-language witness names the hymn by its original (an Anglican hymnal's Latin
@@ -23,7 +26,12 @@ A hymn's English title in the workbook is, in this order:
    this, not rules 3 and 4.
 A hymn with none of these keeps no English title: the literal gloss is in All prescriptions.
 
-The table gives only certain and probable identifications: "certain", the same first line and the
+Hymn_Matches.csv names the hymns that are another hymn of the workbook in another language or
+spelling (hymn, same_as): a Danish, Swedish, Polish, Latvian or other version of a German, Latin or
+English hymn, or a second spelling of one line. export_xlsx.load() gives such a row the other hymn's
+name, and with it its English title.
+
+The tables give only certain and probable identifications: "certain", the same first line and the
 same text; "probable", the same first line where another hymn of it could be meant, or a reworked
 form of the text (each says which in its note).
 
@@ -34,6 +42,7 @@ import index_titles, traditions
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CSV = os.path.join(HERE, 'English_Titles.csv')
+MATCHES = os.path.join(HERE, 'Hymn_Matches.csv')
 HOST = 'https://matthaeusglyptes.blogspot.com/'
 NAMED = ('certain', 'probable')
 
@@ -41,7 +50,7 @@ NAMED = ('certain', 'probable')
 ENGLISH_LUTHERAN = {
  'Augustana Service Book and Hymnal, Supplement (2022)', 'Church Book (1868)', 'Common Service Book (1918)',
  'ELH chief hymns (Bethany Lutheran College)', 'Eckardt, The Lutheran Propers', 'Gehrke',
- 'Hymn of the Week (SBH, 1965)', 'Judisch', 'Krusemark, Even Year', 'Krusemark, Every Year',
+ 'Henkel, Church Hymn Book (1838)', 'Hymn of the Week (SBH, 1965)', 'Judisch', 'Krusemark, Even Year', 'Krusemark, Every Year',
  'Krusemark, Odd Year', 'Krusemark, Year A', 'Krusemark, Year B', 'Krusemark, Year C',
  'LCMS Synod selections (2016-17)', 'LCMS hymn suggestions (2024-25)', 'LSB Hymnal Committee', 'Lutheran Book of Worship (1978)',
  'Lutheran Service Book (2006)', 'Lutheran Worship (1982)', 'MC (private scheme)',
@@ -84,21 +93,40 @@ def check(es=None):
         seen.add(e['hymn'])
         if e['confidence'] not in NAMED:
             raise SystemExit(f'{where}: an identification that is not certain or probable')
-        if bool(e['index_ref']) == bool(e['url']):
-            raise SystemExit(f'{where}: give either the index row or the Hymnoglypt post, not both')
+        if sum(bool(e[k]) for k in ('index_ref', 'url', 'source')) != 1:
+            raise SystemExit(f'{where}: give one of the index row, the Hymnoglypt post and the other source')
         if e['index_ref'] and e['english_title'] != index_title(e['index_ref']):
             raise SystemExit(f"{where}: {e['index_ref']} gives {index_title(e['index_ref'])!r}")
         if e['url'] and not (e['url'].startswith(HOST) and e['url'].endswith('.html')):
             raise SystemExit(f'{where}: not a post of Hymnoglypt')
     return es
 
-_TITLES = None
+_TITLES = _MATCHES = None
 def titles():
     """hymn -> English title, from the table"""
     global _TITLES
     if _TITLES is None:
         _TITLES = {e['hymn']: e['english_title'] for e in check()}
     return _TITLES
+
+def matches():
+    """hymn -> the hymn of the workbook that it is in another language or spelling"""
+    global _MATCHES
+    if _MATCHES is None:
+        with open(MATCHES, encoding='utf-8', newline='') as f:
+            rows = list(csv.DictReader(f))
+        _MATCHES = {e['hymn']: e['same_as'] for e in rows}
+        for e in rows:
+            where = f"english_titles: Hymn_Matches.csv {e['hymn']!r}"
+            if not e['hymn'] or not e['same_as'] or e['confidence'] not in NAMED:
+                raise SystemExit(f'{where}: a row needs the hymn, the hymn it is, and certain or probable')
+            if e['same_as'] in _MATCHES:
+                raise SystemExit(f'{where}: the hymn it is, is itself matched to another')
+            if e['hymn'] in titles():
+                raise SystemExit(f'{where}: English_Titles.csv names the hymn too')
+        if len(_MATCHES) != len(rows):
+            raise SystemExit('english_titles: Hymn_Matches.csv lists a hymn twice')
+    return _MATCHES
 
 def hymnoglypt():
     """hymn -> the title of Carver's translation on Hymnoglypt (for lexicon.CARVER)"""
@@ -174,7 +202,8 @@ def fill(rows, lexicon_hymns=()):
 
 if __name__ == '__main__':
     es = check()
-    n = collections.Counter('index' if e['index_ref'] else 'Hymnoglypt' for e in es)
+    n = collections.Counter('index' if e['index_ref'] else 'Hymnoglypt' if e['url'] else 'other' for e in es)
     c = collections.Counter(e['confidence'] for e in es)
-    print(f"{len(es)} hymns: {n['index']} from the index, {n['Hymnoglypt']} from Hymnoglypt; "
-          f"{c['certain']} certain, {c['probable']} probable")
+    print(f"{len(es)} hymns: {n['index']} from the index, {n['Hymnoglypt']} from Hymnoglypt, {n['other']} from "
+          f"other books; {c['certain']} certain, {c['probable']} probable")
+    print(f'{len(matches())} hymns that are another hymn in another language or spelling')
