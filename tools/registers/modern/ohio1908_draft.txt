@@ -1,0 +1,61 @@
+# Evangelical Lutheran Hymnal (Columbus, Ohio: Lutheran Book Concern, 1908), Indices, p. 103 "Hymns for the Epistles" and
+# p. 104 "Hymns for the Gospels", read on the page images. printed heading|day|Epistle numbers|Gospel numbers. 493*: printed
+# 593, but the book ends at 516
+1. Advent|Advent 1|5 121 396 298 471|15 16 17 18 20
+2. Advent|Advent 2|189 278 392 51 164|514 24 457 458 459
+3. Advent|Advent 3|335 338 387 391 394|21 22 161 288 276
+4. Advent|Advent 4|23 363 279 275 366|19 119 120 121 327
+Christmas|Christmas|26 27 30 252 370|25 28 32 33 34 473
+Sunday after Christmas|Sunday after Christmas|19 216 219 286 249|30 35 250 284 59
+New Year's Day|New Year (Circumcision)|45 47 247 48 50|43 44 474 46 49
+Sunday after New Year's|Sunday after New Year|370 249 256 259 381|174 196 197 412 201
+Epiphany|Epiphany|51 54 55 160 161|52 53 56 58 362
+1. Sunday after Epiphany|Epiphany 1|387 327 399 328 389|194 351 344 348 355
+2. Sunday after Epiphany|Epiphany 2|325 330 383 392 193|340 344 339 53 175
+3. Sunday after Epiphany|Epiphany 3|277 383 254 388 330|363 21 210 214 290
+4. Sunday after Epiphany|Epiphany 4|182 186 206 397 391|168 175 411 412 181
+5. Sunday after Epiphany|Epiphany 5|361 490 383 504 406|396 197 199 192 393
+6. Sunday after Epiphany|Epiphany 6|188 180 179 278 288|357 200 500 169 453
+Septuagesima|Septuagesima|395 399 372 415 400|394 328 251 256 504
+Sexagesima|Sexagesima|403 411 413 465 425|6 189 165 10 11
+Quinquagesima|Quinquagesima (Estomihi)|187 286 504 392 405|61 67 167 389 171
+1. Sunday in Lent|Lent 1 (Invocavit)|377 378 193 337 330|60 144 181 395 494
+2. Sunday in Lent|Lent 2 (Reminiscere)|63 212 381 385 186|65 211 213 244 214
+3. Sunday in Lent|Lent 3 (Oculi)|66 383 279 386 477|169 280 144 177 189
+4. Sunday in Lent|Lent 4 (Laetare)|182 276 476 259 255|364 331 281 174 184
+5. Sunday in Lent|Lent 5 (Judica)|67 253 254 75 260|70 275 289 508 434
+6. Sunday in Lent|Palm Sunday|61 19 327 381 357|17 20 22 169 279
+Easter Day|Easter|83 84 87 480 90|79 80 81 86 88
+1. Sunday after Easter|Easter 1 (Quasimodogeniti)|92 288 255 258 414|210 211 257 245 246
+2. Sunday after Easter|Easter 2 (Misericordias Domini)|387 212 384 389 402|172 173 287 501 348
+3. Sunday after Easter|Easter 3 (Jubilate)|383 381 406 155 391|399 195 403 407 412
+4. Sunday after Easter|Easter 4 (Cantate)|230 189 504 490 186|108 109 104 110 481
+5. Sunday after Easter|Easter 5 (Rogate)|212 386 389 390 388|215 219 494 495 414
+Ascension Day|Ascension|94 95 97 98 466|96 99 100 163 165
+6. Sunday after Easter|Sunday after Ascension (Exaudi)|193 395 390 391 393|382 399 109 415 411
+Whitsunday|Pentecost|106 107 481 108 110|101 102 103 104 105
+Trinity Sunday|Trinity Sunday|117 357 174 166 482|114 118 221 387 227
+1. Sunday after Trinity|Trinity 1|171 174 504 365 405|390 377 432 434 467
+2. Sunday after Trinity|Trinity 2|406 389 395 399 388|184 380 370 368 375
+3. Sunday after Trinity|Trinity 3|327 395 384 326 411|287 244 498 502 371
+4. Sunday after Trinity|Trinity 4|415 456 219 407 414|387 391 393 503 193
+5. Sunday after Trinity|Trinity 5|392 388 398 399 402|328 329 411 330 385
+6. Sunday after Trinity|Trinity 6|227 381 212 290 286|179 182 260 397 238
+7. Sunday after Trinity|Trinity 7|386 374 503 243 385|361 364 369 506 331
+8. Sunday after Trinity|Trinity 8|387 383 216 219 415|337 335 181 203 190
+9. Sunday after Trinity|Trinity 9|396 384 189 507 378|169 390 370 458 330
+10. Sunday after Trinity|Trinity 10|325 328 193 108 110|373 372 194 196 483
+11. Sunday after Trinity|Trinity 11|398 92 288 402 370|397 495 215 216 371
+12. Sunday after Trinity|Trinity 12|469 183 191 508 258|167 175 493* 164 408
+13. Sunday after Trinity|Trinity 13|247 249 259 182 260|490 187 504 287 388
+14. Sunday after Trinity|Trinity 14|383 381 212 325 186|21 276 363 248 254
+15. Sunday after Trinity|Trinity 15|387 393 504 394 389|211 326 418 173 509
+16. Sunday after Trinity|Trinity 16|171 325 492 366 284|168 451 456 510 511
+17. Sunday after Trinity|Trinity 17|327 330 199 193 391|167 171 489 328 509
+18. Sunday after Trinity|Trinity 18|183 116 457 249 359|182 210 278 207 256
+19. Sunday after Trinity|Trinity 19|330 391 392 503 247|276 249 397 372 210
+20. Sunday after Trinity|Trinity 20|361 369 350 396 207|77 278 161 162 460
+21. Sunday after Trinity|Trinity 21|144 395 399 411 507|189 439 290 276 214
+22. Sunday after Trinity|Trinity 22|160 189 200 193 383|238 257 504 381 392
+23. Sunday after Trinity|Trinity 23|407 515 467 198 199|155 159 365 369 154
+24. Sunday after Trinity|Trinity 24|160 250 218 166 246|510 426 285 502 290

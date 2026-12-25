@@ -1,0 +1,151 @@
+# SOU 1938:2, the Swedish handbook committee's proposal, hymns for entrance and gradual at High Mass, printed pp. 85-91.
+# day|printed day|place|number in the hymnal of 1937|stanzas|W = Wallin's hymnal of 1819, N Ps = New psalms of 1921|stanzas|first line|note|scan page
+Advent 1|Första söndagen i Advent|entrance|43|1-2|W 53|1-2|Bereden väg för Herran||96
+Advent 1|Första söndagen i Advent|gradual|41|1-7|W 51|1-7|Gläd dig, du Kristi brud||96
+Advent 2|Andra söndagen i Advent|entrance|42|4|W 52|4|Gör porten hög, gör dörren bred||96
+Advent 2|Andra söndagen i Advent|gradual|49|1-5|N Ps 513|1-5|Jag höja vill till Gud min sång||96
+Advent 3|Tredje söndagen i Advent|entrance|42|1|W 52|1|Gör porten hög, gör dörren bred||96
+Advent 3|Tredje söndagen i Advent|gradual|35|1-6|W 73|1-6|Vänligt över jorden glänser||96
+Advent 4|Fjärde söndagen i Advent|entrance|41|1-2|W 51|1-2|Gläd dig, du Kristi brud||96
+Advent 4|Fjärde söndagen i Advent|gradual|44|1-4|W 54|1-4|Jerusalem, häv upp din röst||96
+Christmas|Juldagen|entrance|63|1-3|W 63|1-3|Av himlens höjd oss kommet är|at the usual hour|96
+Christmas|Juldagen|entrance|55|1-4|W 55|1-4|Var hälsad, sköna morgonstund|at the hour of matins|96
+Christmas|Juldagen|gradual|60|1-3|W 60|1-3|En jungfru födde ett barn i dag||96
+Christmas (Second Day, 26 Dec)|Annandag Jul|entrance|50|1-2|W 50|1-2|Förlossningen är vunnen||96
+Christmas (Second Day, 26 Dec)|Annandag Jul|gradual|150|1-6|||O Gud, för de trogna martyrer||96
+Sunday after Christmas|Söndagen efter Jul|entrance|62|5-6|W 62|5-6|Gud Faders Son av himmelrik||96
+Sunday after Christmas|Söndagen efter Jul|gradual|63|8-15|W 63|8-15|Välkommen var, o Herre kär||96
+New Year (Circumcision)|Nyårsdagen|entrance|461|1|W 413|1|Giv, o Jesu, fröjd och lycka||96
+New Year (Circumcision)|Nyårsdagen|gradual|66|1-4|W 66|1-4|Si, Jesus är ett tröstrikt namn||96
+Sunday after New Year|Söndagen näst efter Nyår|entrance|184|1|N Ps 557|1|Glad jag städse vill bekänna||97
+Sunday after New Year|Söndagen näst efter Nyår|gradual|182|1-3|W 148|1-3|Helge Ande, du som samlar||97
+Epiphany|Trettondedag Jul|entrance|69|1|W 69|1|Nu segrar alla trognas hopp||97
+Epiphany|Trettondedag Jul|gradual|67|1-7|W 67|1-7|En stjärna gick på himlen fram||97
+Epiphany 1|Första söndagen efter Trettondedagen|entrance|206|1-2|W 324|1-2|O Gud, det är en hjärtans tröst||97
+Epiphany 1|Första söndagen efter Trettondedagen|gradual|207|1-6|W 325|1-6|O huru ljuvlig är||97
+Epiphany 2|Andra söndagen efter Trettondedagen|entrance|69|2|W 69|2|I nåd och sanning bland oss bor||97
+Epiphany 2|Andra söndagen efter Trettondedagen|gradual|482|1-5|N Ps 616|1-5|Välsignat är det hem förvisst||97
+Epiphany 3|Tredje söndagen efter Trettondedagen|entrance|269|1|W 194|1|Till dig allena, Jesu Krist||97
+Epiphany 3|Tredje söndagen efter Trettondedagen|gradual|425|3-6|W 425|3-6|Förlän mig trona rena||97
+Epiphany 4|Fjärde söndagen efter Trettondedagen|entrance|171|3|N Ps 532|3|Herrens kyrka bjuder alla||97
+Epiphany 4|Fjärde söndagen efter Trettondedagen|gradual|310|1-6|W 227|1-6|Gud är vår starkhet och vårt stöd||97
+Epiphany 5|Femte söndagen efter Trettondedagen|entrance|166|1-2|N Ps 530|1-2|Kom, Helge Ande, med ditt ljus||97
+Epiphany 5|Femte söndagen efter Trettondedagen|gradual|25|1-4|W 21|1-4|O Fader vår, barmhärtig, god||97
+Epiphany 6|Sjätte söndagen efter Trettondedagen|entrance|426|5|W 426|5|Låt vår lampas olja brinna||97
+Epiphany 6|Sjätte söndagen efter Trettondedagen|gradual|597|1-4|N Ps 666|1-4|Nu upp och redo våren||97
+Septuagesima|Septuagesima|entrance|38|9|W 144|9|Sann kärlek söker ingen lön||97
+Septuagesima|Septuagesima|gradual|298|1-4|W 224|1-4|Befall i Herrens händer||97
+Sexagesima|Sexagesima|entrance|173|4-5|W 140|4-5|Ett klarligt ljus av dina bud||97
+Sexagesima|Sexagesima|gradual|401|1-4|W 273|1-4|Anamma from de dyra nådeorden||97
+Quinquagesima (Estomihi)|Fastlagssöndagen|entrance|70|1-4|||Se, vi gå upp till Jerusalem||97
+Quinquagesima (Estomihi)|Fastlagssöndagen|gradual|89|1-4|W 89|1-4|Du bar ditt kors, o Jesu mild||97
+Lent 1 (Invocavit)|Första söndagen i Fastan|entrance|349|2|W 294|3|Tänk på honom som var frestad||97
+Lent 1 (Invocavit)|Första söndagen i Fastan|gradual|193|8-13|W 157|8-13|O Konung, över alla stor||97
+Lent 2 (Reminiscere)|Andra söndagen i Fastan|entrance|86|1-2|W 86|1-2|Du går, Guds Lamm, du milda||97
+Lent 2 (Reminiscere)|Andra söndagen i Fastan|gradual|278|1-5|W 182|1-5|Av djupets nöd, o Gud, till dig||97
+Lent 3 (Oculi)|Tredje söndagen i Fastan|entrance|76|1|W 76|1|Jesu, du mitt liv, min hälsa||98
+Lent 3 (Oculi)|Tredje söndagen i Fastan|gradual|347|1-4|||Seger giv, du segerrike||98
+Lent 4 (Laetare)|Midfastosöndagen|entrance|193|13-14|W 157|13-14|Du kom till oss av himlen ned||98
+Lent 4 (Laetare)|Midfastosöndagen|gradual|202|1-3|||Gud, vår lösta tunga||98
+Lent 5 (Judica)|Femte söndagen i Fastan|entrance|79|1|N Ps 518|1|Det går ett tyst och tåligt lamm||98
+Lent 5 (Judica)|Femte söndagen i Fastan|gradual|33|1-7|W 146|1-7|När världens hopp förtvinat stod||98
+Palm Sunday|Palmsöndagen|entrance|71|1-2|||Min själ, du måste nu glömma||98
+Palm Sunday|Palmsöndagen|gradual|80|1-6|W 80|1-6|Vilken kärlek oss bevisad||98
+Good Friday|Långfredagen|entrance|98|5-8|W 98|5-8|Han trädde fram||98
+Good Friday|Långfredagen|gradual|92|1-5|W 92|1-5|Skåder, skåder nu här alle||98
+Easter|Påskdagen|entrance|102|1|W 102|1|Vad ljus över griften||98
+Easter|Påskdagen|gradual|106|1-4|W 106|1-4|Upp, min tunga||98
+Easter Monday|Annandag Påsk|entrance|113|1|||I dödens band låg Herren Krist||98
+Easter Monday|Annandag Påsk|gradual|110|3-6|W 110|7-10|Nu är den stora dagen||98
+Easter 1 (Quasimodogeniti)|Första söndagen efter Påsk|entrance|105|1-2|W 105|1-2|Du segern oss förkunnar||98
+Easter 1 (Quasimodogeniti)|Första söndagen efter Påsk|gradual|108|1-4|W 108|1-4|Han lever! O min ande, känn||98
+Easter 2 (Misericordias Domini)|Andra söndagen efter Påsk|entrance|307|1|N Ps 587|1|Herren är min Herde god||98
+Easter 2 (Misericordias Domini)|Andra söndagen efter Påsk|gradual|119|1-5|W 119|1-5|Den korta stund jag vandrar här||98
+Easter 3 (Jubilate)|Tredje söndagen efter Påsk|entrance|104|4-6|W 104|4-6|Vårt påskalamm, o Jesu Krist||98
+Easter 3 (Jubilate)|Tredje söndagen efter Påsk|gradual|114|1-6|W 128|1-6|O min Jesu, dit du gått||98
+Easter 4 (Cantate)|Fjärde söndagen efter Påsk|entrance|111|7-8|W 111|7-8|När mitt hjärta måste bäva||98
+Easter 4 (Cantate)|Fjärde söndagen efter Påsk|gradual|138|3-7|W 138|3-7|Hjälp, Herre, nåderik och blid||98
+Easter 5 (Rogate)|Bönsöndagen|entrance|306|1|W 33|1|Jag lyfter mina händer||98
+Easter 5 (Rogate)|Bönsöndagen|gradual|337|1-4|W 261|1-4|Mitt hjärta, fröjda dig, må själ och sinnen röras||98
+Ascension|Kristi Himmelfärdsdag|entrance|125|1-2|W 113|1-2|Till härlighetens land igen||98
+Ascension|Kristi Himmelfärdsdag|gradual|127|1-9|W 115|1-9|Uppfaren är vår Herre Krist||98
+Sunday after Ascension (Exaudi)|Sjätte söndagen efter Påsk|entrance|37|7|W 46|7|Han upp till Fadern for igen||99
+Sunday after Ascension (Exaudi)|Sjätte söndagen efter Påsk|gradual|137|3-6|W 137|3-6|När betryck och jämmer||99
+Pentecost|Pingstdagen|entrance|134|1|W 134|1|Kom, Helge Ande, Herre Gud||99
+Pentecost|Pingstdagen|gradual|136|1-5|W 136|1-5|Helge Ande, hjärtats nöje||99
+Pentecost Monday|Annandag Pingst|entrance|130|1|||Livets Ande, kom från ovan||99
+Pentecost Monday|Annandag Pingst|gradual|30|1-5|W 147|1-5|Så högt har Gud, oss till stor fröjd||99
+Trinity Sunday|Heliga Trefaldighetsdag|entrance|22||W 22||Gud trefaldig, statt oss bi||99
+Trinity Sunday|Heliga Trefaldighetsdag|gradual|292|1-5|W 199|1-5|O Gud, ditt rike ingen ser||99
+Trinity 1|Första söndagen efter Trefaldighet|entrance|421|5|W 421|5|Vår kraft, o Gud, föröka||99
+Trinity 1|Första söndagen efter Trefaldighet|gradual|545|4-8|W 455|4-8|Ack, vad kan oss nyttigt vara||99
+Trinity 2|Andra söndagen efter Trefaldighet|entrance|255|1-2|W 163|4-5|Till den himmel som blir allas||99
+Trinity 2|Andra söndagen efter Trefaldighet|gradual|256|1-5|W 164|1-5|Allt är redo, fallna släkte||99
+Trinity 3|Tredje söndagen efter Trefaldighet|entrance|335|1-2|W 14|1-2|Fader, jag i detta namn||99
+Trinity 3|Tredje söndagen efter Trefaldighet|gradual|362|3-7|W 192|3-7|Du i Gud en Fader finner||99
+Trinity 4|Fjärde söndagen efter Trefaldighet|entrance|395|1|W 203|1|Hjälp mig, Jesu, troget vandra||99
+Trinity 4|Fjärde söndagen efter Trefaldighet|gradual|407|1-4|W 285|1-4|I mänskors barn, som alla ägen||99
+Trinity 5|Femte söndagen efter Trefaldighet|entrance|207|9-10|W 325|9-10|Ack Herre, hör min röst||99
+Trinity 5|Femte söndagen efter Trefaldighet|gradual|288|1-5|W 195|1-5|O Jesu Krist, Till dig förvisst||99
+Trinity 6|Sjätte söndagen efter Trefaldighet|entrance|397|1|W 206|1|Vad gott kan jag dock göra||99
+Trinity 6|Sjätte söndagen efter Trefaldighet|gradual|38|1-5|W 144|1-5|Gud har av sin barmhärtighet||99
+Transfiguration|Kristi Förklaringsdag|entrance|212|3|W 328|3|O du härlighetens sken||99
+Transfiguration|Kristi Förklaringsdag|gradual|140|1-3|N Ps 523|1-3|Vår blick mot helga berget går||99
+Trinity 8|Åttonde söndagen efter Trefaldighet|entrance|134|2|W 134|2|Du helga ljus, all sannings port||99
+Trinity 8|Åttonde söndagen efter Trefaldighet|gradual|175|4-9|W 120|4-9|Behåll oss vid ditt rena ord||99
+Trinity 9|Nionde söndagen efter Trefaldighet|entrance|431|4-6|W 431|4-6|Upplys vår själ||99
+Trinity 9|Nionde söndagen efter Trefaldighet|gradual|421|2-5|W 421|2-5|O må vi noga märka||99
+Trinity 10|Tionde söndagen efter Trefaldighet|entrance|261|1-2|W 172|1-2|Tiden flyr: när vill du börja||100
+Trinity 10|Tionde söndagen efter Trefaldighet|gradual|159|1-6|W 388|1-6|Store Gud, med skäl du klagar||100
+Trinity 11|Elfte söndagen efter Trefaldighet|entrance|279|1-2|W 183|1-2|Till dig av hjärtans grunde||100
+Trinity 11|Elfte söndagen efter Trefaldighet|gradual|260|1-5|W 170|1-5|Vart flyr jag för Gud och hans eviga lag||100
+Trinity 12|Tolfte söndagen efter Trefaldighet|entrance|214|1-2|W 330|1-2|O Jesu Krist, dig till oss vänd||100
+Trinity 12|Tolfte söndagen efter Trefaldighet|gradual|414|1-6|||Ord av evighet||100
+Trinity 13|Trettonde söndagen efter Trefaldighet|entrance|402|1|W 274|1|Allt mänskosläktet av ett blod||100
+Trinity 13|Trettonde söndagen efter Trefaldighet|gradual|237|1-5|N Ps 567|1-5|Din kärlek, Jesu, gräns ej vet||100
+Trinity 14|Fjortonde söndagen efter Trefaldighet|entrance|297|2|W 221|2|Åt dig, o Gud, som allt förmår||100
+Trinity 14|Fjortonde söndagen efter Trefaldighet|gradual|329|1-3|N Ps 591|1-3|Pris vare Gud! Allena han||100
+Trinity 15|Femtonde söndagen efter Trefaldighet|entrance|462|4-5|W 407|4-5|Herrens öga aldrig blundar||100
+Trinity 15|Femtonde söndagen efter Trefaldighet|gradual|317|1-6|W 298|1-6|Oss kristna bör tro och besinna||100
+Trinity 16|Sextonde söndagen efter Trefaldighet|entrance|259|3-4|W 168|4-5|Skingra, Gud, all tvivlans dimma||100
+Trinity 16|Sextonde söndagen efter Trefaldighet|gradual|378|1-5|N Ps 597|1-5|När ingen dager ögat skådar||100
+Trinity 17|Sjuttonde söndagen efter Trefaldighet|entrance|128|4|||O människa, gläd dig och prisa din Gud||100
+Trinity 17|Sjuttonde söndagen efter Trefaldighet|gradual|417|1-3|N Ps 614|1-3|Gud gav i skaparorden||100
+Trinity 18|Adertonde söndagen efter Trefaldighet|entrance|349|1|W 294|1|Ho är den för Herren träder||100
+Trinity 18|Adertonde söndagen efter Trefaldighet|gradual|174|9-14|W 141|9-14|O människa, det är dig sagt||100
+Trinity 19|Nittonde söndagen efter Trefaldighet|entrance|278|1-2|W 182|1-2|Av djupets nöd, o Gud, till dig||100
+Trinity 19|Nittonde söndagen efter Trefaldighet|gradual|269|1-4|W 194|1-4|Till dig allena, Jesu Krist||100
+Trinity 20|Tjugonde söndagen efter Trefaldighet|entrance|424|6-7|W 424|6-7|Ack låtom oss lova och bedja vår Gud||100
+Trinity 20|Tjugonde söndagen efter Trefaldighet|gradual|280|2-6|W 184|2-6|Mig nådig och barmhärtig var||100
+Trinity 21|Tjugoförsta söndagen efter Trefaldighet|entrance|279|4|W 183|4|Min själ, ditt hopp till Herran||100
+Trinity 21|Tjugoförsta söndagen efter Trefaldighet|gradual|341|1-4|W 226|1-4|På dig jag hoppas, Herre kär||100
+Trinity 22|Tjugoandra söndagen efter Trefaldighet|entrance|135|3|W 135|3|O kärlekseld, uppvärm vårt sinn||100
+Trinity 22|Tjugoandra söndagen efter Trefaldighet|gradual|407|3-6|W 285|3-6|Den Helige du fåfängt prisar||100
+Trinity 23|Tjugotredje söndagen efter Trefaldighet|entrance|426|4|W 426|4|Styrk din kyrkas svaga skara||101
+Trinity 23|Tjugotredje söndagen efter Trefaldighet|gradual|500|1-5|W 306|1-5|Förgäves all den omsorg är||101
+Trinity 24|Tjugofjärde söndagen efter Trefaldighet|entrance|577|1-3|N Ps 660|1-3|Saliga de som ifrån världens öden||101
+Trinity 24|Tjugofjärde söndagen efter Trefaldighet|gradual|308|3-8|W 223|3-8|Mig hade dödens snara||101
+Trinity 25|Tjugofemte söndagen efter Trefaldighet|entrance|588|5|W 497|5|O Herre Gud, av kärlek rik||101
+Trinity 25|Tjugofemte söndagen efter Trefaldighet|gradual|590|2-5|W 499|2-5|Herre, för din helga vrede||101
+Trinity 26|Tjugosjätte söndagen efter Trefaldighet|entrance|257|1|W 165|1|Vak upp! Hör vakten ljuder||101
+Trinity 26|Tjugosjätte söndagen efter Trefaldighet|gradual|597|1-4|N Ps 666|1-4|Nu upp och redo våren||101
+Trinity 27|Domssöndagen|entrance|589|2-3|W 498|2-3|När domsbasuners stränga ljud||101
+Trinity 27|Domssöndagen|gradual|587|1-3|W 496|1-3|Vaken upp! en stämma bjuder||101
+Purification of Mary (2 Feb)|Jungfrun Marias Kyrkogångsdag|entrance|35|1-2|W 73|1-2|Vänligt över jorden glänser||101
+Purification of Mary (2 Feb)|Jungfrun Marias Kyrkogångsdag|gradual|32|1-4|N Ps 509|1-4|Hell morgonstjärna, mild och ren||101
+Annunciation (25 March)|Jungfrun Marias Bebådelsedag|entrance|36|1-2|W 74|1-2|Kriste, som ditt ursprung leder||101
+Annunciation (25 March)|Jungfrun Marias Bebådelsedag|gradual|45|6-8|W 45|6-8|Ner i dödligheten stiga||101
+St John the Baptist (24 June)|Den helige Johannes döparens dag|entrance|3|4|W 3|4|Fader, allt i dig sig gläder||101
+St John the Baptist (24 June)|Den helige Johannes döparens dag|gradual|474|1-6|W 394|1-6|Den blomstertid nu kommer||101
+St Michael (29 Sept)|Den helige Mikaels dag|entrance|143|1|W 36|1|Gud vare tack och ära||101
+St Michael (29 Sept)|Den helige Mikaels dag|gradual|142|1-5|W 35|1-5|Gud låter sina trogna här||101
+All Saints (1 Nov)|Alla Helgons dag|entrance|4|2-3|||Helig, helig, helig sjunga helgon alla||101
+All Saints (1 Nov)|Alla Helgons dag|gradual|144|1-7|W 486|1-7|I himmelen, i himmelen||101
+Day of Repentance (Bußtag)|Botdagen (Första Böndagen)|entrance|158|1|W 384|1|Herre, dig i nåd förbarma||101
+Day of Repentance (Bußtag)|Botdagen (Första Böndagen)|gradual|154|3-8|W 387|3-8|Böner så varma||101
+Reformation (31 Oct)|Reformationsdagen (Andra Böndagen)|entrance|176|5-6|W 121|5-6|Si, Herrens ord är rent och klart||101
+Reformation (31 Oct)|Reformationsdagen (Andra Böndagen)|gradual|124|1-4|W 124|1-4|Vår Gud är oss en väldig borg||101
+Missions|Missionsdagen (Tredje Böndagen)|entrance|118|1|W 118|1|Din spira, Jesu, sträckes ut||102
+Missions|Missionsdagen (Tredje Böndagen)|gradual|162|1-4|W 139|1-4|Vi lova dig, o store Gud||102
+Thanksgiving|Tacksägelsedagen (Fjärde Böndagen)|entrance|16|1|W 16|1|Min själ skall lova Herran||102
+Thanksgiving|Tacksägelsedagen (Fjärde Böndagen)|gradual|12|1-3|W 272|1-3|Nu täcker Gud, allt folk||102
