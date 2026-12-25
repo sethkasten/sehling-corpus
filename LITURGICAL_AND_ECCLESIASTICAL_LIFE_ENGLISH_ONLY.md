@@ -1709,15 +1709,15 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 54,113 prescriptions from 191 witnesses, in two layers that must be kept apart.
-Thirty-six of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
+The database holds 58,891 prescriptions from 201 witnesses, in two layers that must be kept apart.
+Thirty-nine of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
 - **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
   1555–1569, Pfalz-Zweibrücken 1565, Pomerania 1569, Weissenfels 1578, Nördlingen 1579,
   Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 53,286 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 58,064 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -1960,7 +1960,15 @@ Thirty-six of the witnesses are Anglican lists, loaded for comparison and flagge
     1897); three older books still in print, those of Lüneburg (1800), Görlitz (1807) and Magdeburg (1817), which like
     Reuß's name hymns for the Gospel and for the Epistle; and the Swedish *Psalmbok* of 1819 (in a Chicago printing of
     1884), for the old Gospel of each Sunday and feast and for two series of new texts;
-  - for comparison, thirty-six Anglican lists, flagged as such: George Wither's songs for the feasts,
+  - eight lists of the twentieth and twenty-first centuries: the hymns for the Epistles and Gospels in the Ohio Synod's
+    *Evangelical Lutheran Hymnal* (Columbus, 1908); the table of hymns for the Sundays and festivals in the *Common Service
+    Book* (Philadelphia, 1918), five to thirty-five to most days; the hymns that the Swedish Gospel book of 1921 sets after the texts of
+    the High Mass; the entrance and gradual hymns of the Swedish handbook committee's proposal of 1938; the chief hymns that
+    Bethany Lutheran College suggests for the *Evangelical Lutheran Hymnary*; the official Hymn of the Day list for *Lutheran
+    Service Book* (2006), in the one-year and the three-year lectionary; the hymns that the Missouri Synod suggests for the
+    one-year lectionary of 2024–25, by their places in the service; and the two hymns of the week that the Evangelical Church
+    in Germany has given each Sunday and holy day since Advent 2018;
+  - for comparison, thirty-nine Anglican lists, flagged as such: George Wither's songs for the feasts,
     the saints' days, Rogation and the Ember weeks (*The Hymnes and Songs of the Church*, 1623), the psalms
     of the Old Version that *The Parish-Clerk's Guide* (1709) finds suited to the feasts and fasts, Thomas Ken's poems for the Sundays and
     holy days (*Hymns for all the Festivals of the Year*, 1721), Christopher Smart's hymns for the fasts and
@@ -1998,8 +2006,11 @@ Thirty-six of the witnesses are Anglican lists, loaded for comparison and flagge
     Douglas suggested for each Sunday and holy day in *The Living Church* (1921–22), the Sequence
     hymn of each Sunday and holy day in the Liturgical Index of *The Hymnal 1940* of the Episcopal
     Church, the Sequence hymn that the table of the Canadian *Book of Common Praise* (1938) gives
-    each Sunday and holy day, and the hymn that *Songs of Praise* (1931) marks for the Gospel of each
-    Sunday.
+    each Sunday and holy day, the hymn that *Songs of Praise* (1931) marks for the Gospel of each
+    Sunday, the eight to ten hymns for each Sunday in the first Canadian *Book of Common Praise* (1908), the hymns for the
+    morning and the evening of each Sunday and holy day of one year in *The Living Church Annual* (1914), and those for the
+    Epistle and the Gospel, as far as the fifth Sunday in Lent, in the unfinished liturgical index of hymns to *The 1662 Book of
+    Common Prayer: International Edition* (2021).
 
 An order commands what shall be sung. A hymnal records what was sung, sometimes long after.
 
@@ -2017,17 +2028,17 @@ hymns for a Sunday is sung in the place of the introit, so only the second is ta
 ([§8.8.7](#s8-8-7)). `HYMN_GUIDE.md` sets out the comparison.
 
 **Titles.** Each hymn is named by its German or Latin incipit as printed, with a literal English
-rendering, and with its English title where it has one. 136 of the 228 hymns take their title
+rendering, and with its English title where it has one. 136 of the 231 hymns take their title
 from the Lutheran Hymn Index ([below](#repo-hymn-index)). 19 of these titles are Matthew
 Carver's, from *Walther's Hymnal* (2012) or *Liber Hymnorum* (2016), for hymns that no older
 English book has. For 31 hymns that the index lacks, the title of Carver's translation on his
 blog *Hymnoglypt* is given. 25 others keep the English title their sources give them, or the
-English name of a canticle or creed. 36 hymns have no English title at all. Where a hymn has
+English name of a canticle or creed. 39 hymns have no English title at all. Where a hymn has
 rival English titles, the index's title is taken, and the others are kept in the database.
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 2,420 of its 6,155 hymns have one; most of the rest are songs in other languages whose
+it. 3,903 of its 10,327 hymns have one; most of the rest are songs in other languages whose
 original is not known, the new songs of Laurenti's book of 1700, the Wernigerode book of 1755
 and the Mitau hymnal of 1771, and later German hymns of the Hermannstadt hymnal of 1770 and the
 Lauban hymnal of 1795 that the index lacks

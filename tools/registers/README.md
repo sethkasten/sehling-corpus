@@ -58,13 +58,15 @@ The lexicon gives one for its hymns; the others take one from `suggest()` or fro
 | Ringwaldt 1582 (Staatsbibliothek zu Berlin, PPN896382192; two PDFs in the repository) | `ringwaldt1582_draft.txt` (read by eye: the days, and each song by part, tune and first line, with an English gloss), `write_ringwaldt1582.py` (does not use `regkit`) | loaded by `merge_hymnals.py` as `Ringwaldt, Die Evangelia (1582)` (`Ringwaldt_1582_Evangelia.csv`) |
 | Six longer registers of 1800-1897 (archive.org): the Norwegian Synod's *Psalmebog* of 1870, Reuß 1897, Görlitz 1807, Magdeburg 1817, Lüneburg 1800 and the Swedish *Psalmbok* of 1819 | `norw1890_draft.txt`, `reuss1897_draft.txt`, `goerlitz1807_draft.txt`, `magdeburg1817_draft.txt`, `lueneburg1800_draft.txt`, `swedish1819_draft.txt` (the registers as printed, misprints and all: the days and their hymns); a `_lines.txt` beside each (the first line of each hymn, from the hymnal); `norw1890_pages.txt`, `norw1890_originals.txt` and `swedish1819_originals.txt` (the pages; the language of the originals); `names_1800s_2.txt` (names the hymns of all six, before `names_1800s.txt`), `write_1800s_2.py` (all six CSVs, or those named on the command line, with the corrections of the misprints) | loaded by `merge_hymnals.py` (*Six longer registers of 1800-1897* in `HYMN_GUIDE.md`) |
 
+| Eight lists of 1908-2025 (`modern/`): the Ohio Synod's hymnal of 1908 and the *Common Service Book* of 1918 (archive.org), the Swedish Gospel book of 1921 (Project Runeberg) and handbook proposal of 1938 (SOU 1938:2), the ELH chief hymns, LSB's official Hymn of the Day list, the LCMS suggestions of 2024-25 and the EKD's hymns of the week of 2018 | in `modern/`: `ohio1908_draft.txt`, `csb1918_draft.txt`, `swe1921_draft.txt`, `swe1938_draft.txt`, `elh_draft.txt`, `lsb_draft.txt`, `lcms2024_draft.txt`, `ekd2018_draft.txt` (the days and their hymns, with the reading and the place in the service); `swe_openings.txt` (fuller first lines of the Swedish hymns); `names_modern.txt` (names the Swedish and German hymns, before the two tables of the 19th century), `write_modern.py` (all eight CSVs, or those named on the command line) | loaded by `merge_hymnals.py` (*Eight lists of the twentieth and twenty-first centuries* in `HYMN_GUIDE.md`) |
+
 `baltkit.py` holds what the writers of the Estonian and Latvian lists share.
 
 ## The Anglican books (`anglican/`)
 
-Nineteen English and Canadian books of 1709–1883, read in December 2026 from the scans of the Internet Archive. `<book>_table.txt` gives each
+Nineteen English and Canadian books of 1709–1883 and three lists of 1908–2021, Canadian and American, read in December 2026 from the scans of the Internet Archive (the index of 2021 from its publisher's site). `<book>_table.txt` gives each
 day and what the book names for it; `<book>_lines.txt`, where the table cites hymns by number or page, their first lines;
 `romaine1775_notes.txt`, Romaine's notes on his psalms, in full. The head of each file says how to read it. `rows.py` turns
 them into rows, `names.py` finds a first line in the Lutheran Hymn Index, and `write_lists.py` names the hymns of the
-seven books of 1709–1860 loaded first and `write_lists_1829_1883.py` those of the twelve loaded after them; they write the
+seven books of 1709–1860 loaded first and `write_lists_1829_1883.py` those of the twelve loaded after them, and `write_lists_1908_2021.py`, with the same rules and tables, those of the last three; they write the
 CSVs that `merge_anglican.py` loads.

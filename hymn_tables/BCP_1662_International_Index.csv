@@ -1,0 +1,53 @@
+seq,day_printed,use,number,page,pdf_page,first_line,author,original,original_language,confidence,day,lexicon,index_ref,index_title,named_as,note
+1,The First Sunday in Advent,Epistle,,2,2,"""Sleepers, wake!"" a voice astounds us",,,,certain,Advent 1,"Wachet auf, ruft uns die Stimme",LSB 516,"Wake, Awake, for Night Is Flying",,Rom. 13:8-14
+2,The First Sunday in Advent,Gospel,,2,2,"Lift up your heads, ye mighty gates",,,,certain,Advent 1,,LSB 340,"Lift Up Your Heads, Ye Mighty Gates",,Matt. 21:1-13
+3,The Second Sunday in Advent,Epistle,,2,2,O Word of God incarnate,,,,certain,Advent 2,,LSB 523,O Word of God Incarnate,,Rom. 15:4-13
+4,The Second Sunday in Advent,Gospel,,2,2,Lo! he comes with clouds descending,,,,certain,Advent 2,,LSB 336,Lo! He Comes with Clouds Descending,,Luke 21:25-33
+5,The Third Sunday in Advent,Epistle,,2,2,Pour out thy Spirit from on high,,,,certain,Advent 3,,TLH 490,Pour Out Thy Spirit from on High,,1 Cor. 4:1-5
+6,The Third Sunday in Advent,Gospel,,2,2,On Jordan's bank the Baptist's cry,,Jordanis ora praevia,Latin,certain,Advent 3,,LSB 344,On Jordan's Bank the Baptist's Cry,,Matt. 11:2-10
+7,The Fourth Sunday in Advent,Epistle,,2,2,"O come, O come Emmanuel",,,,certain,Advent 4,,LSB 357,"O Come, O Come, Emmanuel",,Phil. 4:4-7
+8,The Fourth Sunday in Advent,Gospel,,2,2,Hark! a thrilling voice is sounding,,En clara vox redarguit,Latin,certain,Advent 4,,LSB 345,Hark! a Thrilling Voice Is Sounding,,John 1:19-28
+9,Christmas Day,Epistle,,3,3,"All praise to thee, eternal Lord",,,,certain,Christmas,"Gelobet seist du, Jesu Christ",LSB 382,"We Praise You, Jesus, at Your Birth",,Heb. 1:1-12
+10,Christmas Day,Gospel,,3,3,"O come, all ye faithful",,Adeste fideles,Latin,certain,Christmas,,LSB 379,"O Come, All Ye Faithful",,John 1:1-14
+11,St. Stephen's Day,Epistle,,3,3,"Holy Ghost, illuminator",,,,,St Stephen (26 Dec),,,,,Acts 7:55-60
+12,St. Stephen's Day,Gospel,,3,3,As birds their infant brood protect,,,,,St Stephen (26 Dec),,,,,Matt. 23:34-39
+13,St. John the Evangelist's Day,Epistle,,3,3,Of the Father's love begotten,,,,certain,St John the Evangelist (27 Dec),Corde natus ex parentis,LSB 384,Of the Father's Love Begotten,,1 John 1
+14,St. John the Evangelist's Day,Gospel,,3,3,"Word supreme, before creation",,,,certain,St John the Evangelist (27 Dec),,TLH 271,"Word Supreme, Before Creation",,John 21:19-25
+15,Innocents' Day,Epistle,,3,3,Behold a host arrayed in white,,,,certain,Holy Innocents (28 Dec),,LSB 676,"Behold a Host, Arrayed in White",,Rev. 14:1-5
+16,Innocents' Day,Gospel,,3,3,"Lully, lullay, thou little tiny child",,,,,Holy Innocents (28 Dec),,,,,Matt. 2:13-18
+17,First Sunday after Christmas,Epistle,,4,4,"Sing, O sing, this blessed morn",,,,,Sunday after Christmas,,,,,Gal. 4:1-7
+18,First Sunday after Christmas,Gospel,,4,4,"Come, thou long-expected Jesus",,,,certain,Sunday after Christmas,,LSB 338,"Come, Thou Long-Expected Jesus",,Matt. 1:18-25
+19,The Circumcision of Christ,Epistle,,4,4,Not what my hands have done,,,,certain,New Year (Circumcision),,CW21 572,Not What My Hands Have Done,,Rom. 4:8-14
+20,The Circumcision of Christ,Gospel,,4,4,The ancient law departs,,Debilis cessent elementa legis,Latin,certain,New Year (Circumcision),,LSB 898,The Ancient Law Departs,,Luke 2:15-21
+21,The Epiphany,Epistle,,4,4,"Hail, thou source of ev'ry blessing",,,,certain,Epiphany,,LSB 409,"Hail, O Source of Every Blessing",,Eph. 3:1-12
+22,The Epiphany,Gospel,,4,4,Earth has many a noble city,,,,certain,Epiphany,,LW 76,"O Chief of Cities, Bethlehem",,Matt. 2:1-12
+23,The First Sunday after the Epiphany,Epistle,,4,4,"O God, what offering shall I give",,,,,Epiphany 1,,,,,Rom. 12:1-5
+24,The First Sunday after the Epiphany,Gospel,,4,4,Once in royal David's city,,,,certain,Epiphany 1,,LSB 376,Once in Royal David's City,,Luke 2:41-52
+25,The Second Sunday after the Epiphany,Epistle,,5,5,"Awake, awake, to love and work!",,,,,Epiphany 2,,,,,Rom. 12:6-16
+26,The Second Sunday after the Epiphany,Gospel,,5,5,Songs of thankfulness and praise,,,,certain,Epiphany 2,,LSB 394,Songs of Thankfulness and Praise,,John 2:1-11
+27,The Third Sunday after the Epiphany,Epistle,,5,5,"Lord of glory, who hast bought us",,,,certain,Epiphany 3,,LSB 851,"Lord of Glory, You Have Bought Us",,Rom. 12:16-21
+28,The Third Sunday after the Epiphany,Gospel,,5,5,Hasten the time appointed,,,,certain,Epiphany 3,,ALH 101,Hasten the Time Appointed,,Matt. 8:1-13
+29,The Fourth Sunday after the Epiphany,Epistle,,5,5,"Lord, for the years",,,,,Epiphany 4,,,,,Rom. 13:1-7
+30,The Fourth Sunday after the Epiphany,Gospel,,5,5,'Away from us' the demon cried,,,,certain,Epiphany 4,,LSB 541,Away from Us! the Demon Cried,,Matt. 8:23-34
+31,The Fifth Sunday after the Epiphany,Epistle,,5,5,When in our music God is glorified,,,,certain,Epiphany 5,,LSB 796,When in Our Music God Is Glorified,,Col. 3:12-17
+32,The Fifth Sunday after the Epiphany,Gospel,,5,5,"Come, ye thankful people, come",,,,certain,Epiphany 5,,LSB 892,"Come, Ye Thankful People, Come",,Matt. 13:24-30
+33,The Sixth Sunday after the Epiphany,Epistle,,6,6,"Love divine, all loves excelling",,,,certain,Epiphany 6,,LSB 700,"Love Divine, All Loves Excelling",,1 John 3:1-8
+34,The Sixth Sunday after the Epiphany,Gospel,,6,6,The King shall come when morning dawns,,,,certain,Epiphany 6,,LSB 348,The King Shall Come When Morning Dawns,,Matt. 24:23-31
+35,Septuagesima,Epistle,,6,6,Fight the good fight,,,,certain,Septuagesima,,LSB 664,Fight the Good Fight,,1 Cor. 9:24-27
+36,Septuagesima,Gospel,,6,6,"Come, labor on",,,,,Septuagesima,,,,"Come, labour on",Matt. 20:1-16
+37,Sexagesima,Epistle,,6,6,All my hope on God is founded,,,,certain,Sexagesima,,ELH 203,All My Hope on God Is Founded,,2 Cor. 11:19-31
+38,Sexagesima,Gospel,,6,6,Behold a Sower! from afar,,,,,Sexagesima,,,,,Luke 8:4-15
+39,Quinquagesima,Epistle,,6,6,"Gracious Spirit, Holy Ghost",,,,certain,Quinquagesima (Estomihi),,SBH 119,"Gracious Spirit, Holy Ghost",,1 Cor. 13
+40,Quinquagesima,Gospel,,6,6,O for a thousand tongues to sing,,,,certain,Quinquagesima (Estomihi),,LSB 528,"Oh, for a Thousand Tongues to Sing",,Luke 18:31-43
+41,Ash Wednesday,Epistle,,6,6,"O kind Creator, bow thine ear",,,,certain,Ash Wednesday,Audi benigne conditor,LH 34,"O Kind Creator, Bend Thine Ear",,Joel 2:12-17
+42,Ash Wednesday,Gospel,,6,6,"Spirit of God, descend upon my heart",,,,certain,Ash Wednesday,,LBW 486,"Spirit of God, Descend upon My Heart",,Matt. 6:16-21
+43,The First Sunday in Lent,Epistle,,7,7,Am I a soldier of the cross,,,,certain,Lent 1 (Invocavit),,TLH 445,Am I a Soldier of the Cross,,2 Cor. 6:1-10
+44,The First Sunday in Lent,Gospel,,7,7,"Lord, who throughout these forty days",,,,certain,Lent 1 (Invocavit),,LSB 418,"O Lord, Throughout These Forty Days",,Matt. 4:1-11
+45,The Second Sunday in Lent,Epistle,,7,7,"Jesu, Lord of life and glory",,,,certain,Lent 2 (Reminiscere),,TLHy 25,"Jesus, Lord of Life and Glory",,1 Thess. 4:1-8
+46,The Second Sunday in Lent,Gospel,,7,7,"Heal us, Emmanuel, hear our pray'r",,,,,Lent 2 (Reminiscere),,,,"Heal us, Emmanuel! hear our prayer",Matt. 15:21-28
+47,The Third Sunday in Lent,Epistle,,7,7,I want to walk as a child of the light,,,,certain,Lent 3 (Oculi),,LSB 411,I Want to Walk as a Child of the Light,,Eph. 5:1-14
+48,The Third Sunday in Lent,Gospel,,7,7,Dear Lord and Father of mankind,,,,certain,Lent 3 (Oculi),,LBW 506,Dear Lord and Father of Mankind,,Luke 11:14-28
+49,The Fourth Sunday in Lent,Epistle,,7,7,Glorious things of thee are spoken,,,,certain,Lent 4 (Laetare),,LSB 648,Glorious Things of You Are Spoken,,Gal. 4:21-31
+50,The Fourth Sunday in Lent,Gospel,,7,7,O Bread of Life from heaven,,,,certain,Lent 4 (Laetare),,ELH 266,O Bread of Life from Heaven,,John 6:1-14
+51,The Fifth Sunday in Lent,Epistle,,7,7,"Let thy blood, in mercy poured",,,,certain,Lent 5 (Judica),,CSB 188,Let Thy Blood in Mercy Poured,,Heb. 9:11-15
+52,The Fifth Sunday in Lent,Gospel,,7,7,"We come, O Christ, to thee",,,,,Lent 5 (Judica),,,,,John 8:46-59

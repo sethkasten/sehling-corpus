@@ -1,0 +1,72 @@
+# "Suggested Chief Hymns for ELH" (Bethany Lutheran College, web page), title only; the numbers are those of the
+# Evangelical Lutheran Hymnary (1996). printed day|day|ELH number|title
+Advent 1|Advent 1|90|Savior of the nations come
+Advent 2|Advent 2|100|The Bridegroom soon will call us
+Advent 3|Advent 3|105|Rise, children of the kingdom!
+Advent 4|Advent 4|110|O come, O come, Emmanuel
+Christmas|Christmas|115|All my heart sings and rejoices
+Christmas|Christmas|136|O Jesus Christ, all praise to Thee
+Christmas 1|Sunday after Christmas|154|To shepherds as they watched by night
+Circumcision and Name of Jesus|New Year (Circumcision)|157|O blessed day when first was poured
+Christmas 2|Sunday after New Year|163|Oh, rejoice, ye Christians, loudly
+Epiphany|Epiphany|167|How lovely shines the morning star
+Epiphany 1|Epiphany 1|181|Of the Father's love begotten
+Epiphany 2|Epiphany 2|189|In house and home where man and wife
+Epiphany 2|Epiphany 2|190|O blest the house, whate'er befall
+Epiphany 3|Epiphany 3|198|O Christ, our true and only light
+Epiphany 4|Epiphany 4|207|Seek where ye may to find a way
+Epiphany 5|Epiphany 5|211|Built on the Rock
+Epiphany 6|Epiphany 6|224|The only Son from heaven
+Septuagesima|Septuagesima|227|Salvation unto us is come
+Sexagesima|Sexagesima|591|May God bestow on us his grace
+Quinquagesima|Quinquagesima (Estomihi)|236|Let us ever walk with Jesus
+Baptism of Jesus|Baptism of Christ (Octave of Epiphany)|247|To Jordan came our Lord, the Christ
+Lent 1|Lent 1 (Invocavit)|250|A mighty fortress is our God
+Lent 2|Lent 2 (Reminiscere)|257|When in the hour of utmost need
+Lent 3|Lent 3 (Oculi)|18|God the Father, be our stay
+Lent 4|Lent 4 (Laetare)|263|Jesus, priceless treasure
+Lent 5 (Annunciation)|Annunciation (25 March)|267|From east to west
+Lent 5 (Annunciation)|Annunciation (25 March)|268|On Mary, virgin undefiled
+Lent 5|Lent 5 (Judica)|273|The royal banners forward go
+Palm Sunday|Palm Sunday|277|All glory, laud, and honor
+Maundy Thursday|Maundy Thursday|316|Jesus Christ, our blessed Savior
+Good Friday|Good Friday|331|A Lamb goes uncomplaining forth
+Easter|Easter|343|Christ Jesus lay in death's strong bands
+Easter 2|Easter 1 (Quasimodogeniti)|366|Ye sons and daughters of the King
+Easter 3|Easter 2 (Misericordias Domini)|368|The Lord my faithful Shepherd is
+Easter 4|Easter 3 (Jubilate)|375|O little flock, fear not the foe
+Easter 5|Easter 4 (Cantate)|378|Dear Christians, one and all, rejoice
+Easter 6|Easter 5 (Rogate)|383|Our Father, Thou in heaven above
+Ascension|Ascension|392|On Christ's ascension I now build
+Easter 7|Sunday after Ascension (Exaudi)|396|If God had not been on our side
+Pentecost|Pentecost|2|Come, Holy Ghost, God and Lord!
+Trinity|Trinity Sunday|10|Come, Holy Ghost, Creator blest
+Trinity|Trinity Sunday|37|We all believe in one true God
+Trinity 1|Trinity 1|406|Lord, Thee I love with all my heart
+Trinity 2|Trinity 2|414|Through Jesus' blood and merit
+Trinity 3|Trinity 3|415|I trust, O Christ, in You Alone
+Trinity 4|Trinity 4|418|How fair the Church of Christ
+Trinity 5|Trinity 5|422|Come, follow Me, the Savior spake
+Trinity 6|Trinity 6|430|By Adam's fall
+Trinity 7|Trinity 7|435|All praise to God who reigns above
+Trinity 8|Trinity 8|440|O Lord, look down from heaven, behold
+Trinity 9|Trinity 9|446|What is the world to me
+Trinity 10|Trinity 10|450|Lord, to Thee I make confession
+Trinity 11|Trinity 11|452|Out of the depths I cry to Thee
+Trinity 12|Trinity 12|456|My soul, now bless thy Maker!
+Trinity 13|Trinity 13|459|Lord of glory, who hast bought us
+Trinity 14|Trinity 14|465|From God shall naught divide me
+Trinity 15|Trinity 15|467|In God, my faithful God
+Trinity 16|Trinity 16|477|The will of God is always best
+Trinity 17|Trinity 17|486|The Church's one foundation
+Trinity 18|Trinity 18|488|These are the holy Ten Commands
+Trinity 19|Trinity 19|497|Praise the Almighty, my soul, adore him!
+Trinity 20|Trinity 20|511|Lord Jesus Christ, with us abide
+Trinity 21|Trinity 21|517|If God Himself be for me
+Trinity 22|Trinity 22|522|O faithful God, thanks be to thee
+Trinity 23|Trinity 23|524|In Thee, Lord, have I put my trust
+Trinity 24|Trinity 24|527|In the midst of earthly life
+Trinity 25|Trinity 25|535|Farewell I gladly bid thee
+Trinity 26|Trinity 26|538|The day is surely drawing near
+Trinity 27|Trinity 27|544|Wake, awake for night is flying
+Michaelmas|St Michael (29 Sept)|545|Lord God, we all to thee give praise

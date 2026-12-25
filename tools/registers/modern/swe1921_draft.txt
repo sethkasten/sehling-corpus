@@ -1,0 +1,275 @@
+# Den svenska evangelieboken, 1921 (in Den svenska psalmboken, 1932 printing, runeberg.org/psalmbok/1932). day|printed day|text
+# (Gospel, High Mass text I/II, Passion text in Lent)|reading|number (501 on: New psalms)|stanzas|first line|page|alternative to
+Advent 1|1 SÖNDAGEN I ADVENT|Gospel|Matt. 21: 1—9|51||Gläd dig, du Kristi brud|e10|
+Advent 1|1 SÖNDAGEN I ADVENT|Gospel|Matt. 21: 1—9|53|1-3|Bereden väg för Herran|e10|
+Advent 1|1 SÖNDAGEN I ADVENT|High Mass text I|Joh. 18: 36, 37|53|4-7|Ej kommer han med härar|e10|
+Advent 1|1 SÖNDAGEN I ADVENT|High Mass text II|Luk. 4: 16–22|52||Gör porten hög, gör dörren bred|e11|
+Advent 2|2 SÖNDAGEN I ADVENT|Gospel|Luk. 21:25–36|461|1-3|O hoppets dag, som klarnar opp|e14|
+Advent 2|2 SÖNDAGEN I ADVENT|High Mass text I|Luk. 12: 35–40|421|2-5|O, må vi noga märka|e15|
+Advent 2|2 SÖNDAGEN I ADVENT|High Mass text II|Luk. 17: 20–30|459|2-5|Här söka världens barn med makt|e16|
+Advent 3|3 SÖNDAGEN I ADVENT|Gospel|Matt. 11: 2–10|73||Vänligt över jorden glänser|e18|
+Advent 3|3 SÖNDAGEN I ADVENT|High Mass text I|Matt. 11: 11–19|145||Om, Jesu, på min vandringsstig|e18|
+Advent 3|3 SÖNDAGEN I ADVENT|High Mass text II|Luk. 3: 1–15|53|1-4|Bereden väg för Herran|e20|
+Advent 4|4 SÖNDAGEN I ADVENT|Gospel|Joh. 1: 19–28|54||Jerusalem, häv upp din röst|e22|
+Advent 4|4 SÖNDAGEN I ADVENT|High Mass text I|Joh. 3: 22–36|50|3-5|O Kriste, oss benåda|e23|
+Advent 4|4 SÖNDAGEN I ADVENT|High Mass text II|Joh. 5: 31–39|48|1-5|Jesu, lär mig rätt betrakta|e24|
+Christmas|JULDAGEN|Gospel|Luk. 2: 1–20|55||Var hälsad, sköna morgonstund|e27|
+Christmas|JULDAGEN|Gospel|Luk. 2: 1–20|60||En jungfru födde ett barn i dag|e27|
+Christmas|JULDAGEN|Gospel|Luk. 2: 1–20|58||Världens Frälsare kom här|e28|
+Christmas|JULDAGEN|Gospel|Luk. 2: 1–20|62||Lov vare dig, o Jesu Krist|e28|
+Christmas|JULDAGEN|High Mass text II|Matt. 1: 18–24|56||Se, natten flyr för dagens fröjd|e29|
+Christmas|JULDAGEN|High Mass text II|Matt. 1: 18–24|63||Av himlens höjd oss kommet är|e29|
+Christmas (Second Day, 26 Dec)|ANNANDAG JUL|Gospel|Matt. 23: 34–39|122||O Gud, vår broder Abels blod|e32|
+Christmas (Second Day, 26 Dec)|ANNANDAG JUL|High Mass text I|Matt. 10: 32–39|208||Till dig jag ropar, Herre Krist|e32|
+Christmas (Second Day, 26 Dec)|ANNANDAG JUL|High Mass text II|Luk. 12: 49–53|123|4-7|Se, jag hörer dina böner|e33|
+Sunday after Christmas|SÖNDAGEN NÄST EFTER JUL|Gospel|Luk. 2: 33–40|63|8-15|Välkommen var, o Herre kär|e35|
+Sunday after Christmas|SÖNDAGEN NÄST EFTER JUL|High Mass text I|Luk. 12:32|72||På krubbans strå man lade dig|e36|
+Sunday after Christmas|SÖNDAGEN NÄST EFTER JUL|High Mass text II|Matt. 2: 13–23|62|3-7|Den världen ej begripa kan|e37|
+New Year (Circumcision)|NYÅRSDAGEN|Gospel|Luk. 2: 21|64||Välsignat vare Jesu namn|e39|
+New Year (Circumcision)|NYÅRSDAGEN|Gospel|Luk. 2: 21|413||Giv, o Jesu, fröjd och lycka|e39|
+New Year (Circumcision)|NYÅRSDAGEN|High Mass text I|Joh. 14: 13|66||Se, Jesus är ett tröstrikt namn|e39|
+New Year (Circumcision)|NYÅRSDAGEN|High Mass text II|Luk. 13: 6–9|414|4-6|Jag är det trädet i din gård|e40|
+Sunday after New Year|SÖNDAGEN NÄST EFTER NYÅR|Gospel|Matt. 3: 13–17|148|1-3|Helge Ande, du som samlar|e42|
+Sunday after New Year|SÖNDAGEN NÄST EFTER NYÅR|High Mass text I|Joh. 1: 29–34|71|1-3|Dig jag ödmjukt vill betrakta|e43|
+Sunday after New Year|SÖNDAGEN NÄST EFTER NYÅR|High Mass text I|Joh. 1: 29–34|557||Glad jag städse vill bekänna|e43|alt 71
+Sunday after New Year|SÖNDAGEN NÄST EFTER NYÅR|High Mass text II|Matt. 3: 11, 12|127|1-3|Jesus hav i ständigt minne|e44|
+Epiphany|TRETTONDEDAG JUL|Gospel|Matt. 2: 1–12|67||En stjärna gick på himlen fram|e47|
+Epiphany|TRETTONDEDAG JUL|High Mass text I|Joh. 8: 12|68||Statt upp, o Sion, och lovsjung|e47|
+Epiphany|TRETTONDEDAG JUL|High Mass text II|Matt. 12: 15–21|69||Nu segrar alla trognas hopp|e48|
+Epiphany 1|1 SÖNDAGEN EFTER TRETTONDEDAGEN|Gospel|Luk. 2: 42–52|325|1-6|O huru ljuvlig är|e50|
+Epiphany 1|1 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text I|Joh. 7: 14–18|46|4-8|Till ende Sonen sade han|e50|
+Epiphany 1|1 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text II|Matt. 12: 46–50|49||O Jesu Krist, som mandom tog|e51|
+Epiphany 2|2 SÖNDAGEN EFTER TRETTONDEDAGEN|Gospel|Joh. 2: 1–11|33||Jag lyfter mina händer|e54|
+Epiphany 2|2 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text I|Joh. 4: 5–26|146||När världens hopp förtvinat stod|e55|
+Epiphany 2|2 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text II|Luk. 19: 1–10|223|8-12|Min själ har Gud uttagit|e56|
+Epiphany 3|3 SÖNDAGEN EFTER TRETTONDEDAGEN|Gospel|Matt. 8: 1–13|239|1-4|Min själ och sinne, låt Gud råda|e58|
+Epiphany 3|3 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text I|Joh. 4: 27–42|194||Till dig allena, Jesu Krist|e59|
+Epiphany 3|3 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text II|Matt. 8: 14–17|191|6-10|Om tron dig synes matt och svag|e62|
+Epiphany 3|3 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text II|Matt. 8: 14–17|629||Herre Jesu, vi befalla|e62|alt 191
+Epiphany 4|4 SÖNDAGEN EFTER TRETTONDEDAGEN|Gospel|Matt. 8: 23–27|227||Gud är vår starkhet och vårt stöd|e63|
+Epiphany 4|4 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text I|Joh. 6: 66–69|193||Jag vet på vem jag tror|e64|
+Epiphany 4|4 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text II|Matt. 14: 22–33|224|5-7|Tro ej han löftet bryter|e66|
+Epiphany 5|5 SÖNDAGEN EFTER TRETTONDEDAGEN|Gospel|Matt. 13: 24–30|21||O Fader vår, barmhärtig, god|e68|
+Epiphany 5|5 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text I|Mark. 9: 38–41|275|1-5|Stilla jag på dig vill akta|e68|
+Epiphany 5|5 SÖNDAGEN EFTER TRETTONDEDAGEN|High Mass text II|Mark. 4: 26–29|203||Hjälp mig, Jesu, troget vandra|e69|
+Septuagesima|SEPTUAGESIMA|Gospel|Matt. 20: 1–16|224|1-4|Befall i Herrens händer|e72|
+Septuagesima|SEPTUAGESIMA|High Mass text I|Matt. 19: 27–30|144|8-10|Sann tro ej utan kärlek är|e72|
+Septuagesima|SEPTUAGESIMA|High Mass text II|Luk. 17: 7–10|274|4-7|En tjänarenas tjänare|e74|
+Sexagesima|SEXAGESIMA|Gospel|Luk. 8: 4–15|273||Anamma from de dyra nådeorden|e77|
+Sexagesima|SEXAGESIMA|High Mass text I|Joh. 12: 35–38|140|4-6|Ett klarligt ljus av dina bud|e77|
+Sexagesima|SEXAGESIMA|High Mass text II|Matt. 10: 2–16|316|2-4|Dem som arbeta i din säd|e79|
+Quinquagesima (Estomihi)|FASTLAGSSÖNDAGEN|Gospel|Luk. 18: 31–43|89||Du bar ditt kors, o Jesu mild|e82|
+Quinquagesima (Estomihi)|FASTLAGSSÖNDAGEN|High Mass text I|Joh. 12: 20–33|72|4-6|Du tålig var till smädlig död|e83|
+Quinquagesima (Estomihi)|FASTLAGSSÖNDAGEN|High Mass text II|Mark. 10: 32–45|75|3-6|Efter jag all världslig tanka|e84|
+Quinquagesima (Estomihi)|FASTLAGSSÖNDAGEN|High Mass text II|Mark. 10: 32–45|518||Det går ett tyst och tåligt lamm|e84|alt 75
+Lent 1 (Invocavit)|1 SÖNDAGEN I FASTAN|Gospel|Matt.  4: 1–11|77|1-3|Jesu, djupa såren dina|e87|
+Lent 1 (Invocavit)|1 SÖNDAGEN I FASTAN|High Mass text I|Matt. 16: 21–23|210|1-4|Vaka, själ, och bed|e87|
+Lent 1 (Invocavit)|1 SÖNDAGEN I FASTAN|High Mass text II|Luk. 10: 17–20|230|6-8|Var glad, min själ, hav Herren kär|e88|
+Lent 2 (Reminiscere)|2 SÖNDAGEN I FASTAN|Gospel|Matt. 15: 21–28|182||Av djupsens nöd, o Gud, till dig|e90|
+Lent 2 (Reminiscere)|2 SÖNDAGEN I FASTAN|Gospel|Matt. 15: 21–28|576||Ingen hinner fram till den eviga ron|e90|alt 182
+Lent 2 (Reminiscere)|2 SÖNDAGEN I FASTAN|High Mass text I|Luk. 7: 36–50|191|6-10|Om tron dig synes matt och svag|e91|
+Lent 2 (Reminiscere)|2 SÖNDAGEN I FASTAN|High Mass text II|Mark. 9: 14–32|175|7-9|Jag tror: o Gud, min otro värdes hjälpa|e93|
+Lent 3 (Oculi)|3 SÖNDAGEN I FASTAN|Passion text|Matt. 26: 36–46|86||Du går, Guds lamm, du milda|e95|
+Lent 3 (Oculi)|3 SÖNDAGEN I FASTAN|Gospel|Luk. 11: 14–28|211||Upp, kristen, upp till kamp och strid|e96|
+Lent 3 (Oculi)|3 SÖNDAGEN I FASTAN|Gospel|Luk. 11: 14–28|577||Två väldiga strida om människans själ|e96|alt 211
+Lent 3 (Oculi)|3 SÖNDAGEN I FASTAN|Passion text I|Luk. 22: 31–38|80|1-5|Vilken kärlek oss bevisad|e97|
+Lent 3 (Oculi)|3 SÖNDAGEN I FASTAN|High Mass text I|Joh. 7: 19–31|208|4, 5|Låt ingen lust, ej heller nöd|e98|
+Lent 3 (Oculi)|3 SÖNDAGEN I FASTAN|Passion text II|Joh. 13: 31–38|80|9, 10|Petrus sig i faran kastar|e99|
+Lent 3 (Oculi)|3 SÖNDAGEN I FASTAN|High Mass text II|Luk. 4: 31–37|216|3-5|Jag på Kristus bygger|e99|
+Lent 4 (Laetare)|MIDFASTOSÖNDAGEN|Passion text|Matt. 26: 59–66|75|10-12|Du blev för ett ringa värde|e103|
+Lent 4 (Laetare)|MIDFASTOSÖNDAGEN|Gospel|Joh. 6: 1–15|224|2-4|För lycka, bröd och ära|e103|
+Lent 4 (Laetare)|MIDFASTOSÖNDAGEN|Passion text I|Mark. 14: 43–50|85|1, 2|Jesu, dig i djupa nöden|e104|
+Lent 4 (Laetare)|MIDFASTOSÖNDAGEN|High Mass text I|Joh. 6: 24–36|153|9-11|Dig själv du åt de trogna bjöd|e105|
+Lent 4 (Laetare)|MIDFASTOSÖNDAGEN|Passion text II|Joh. 18: 15–27|85|4-6|Vem var den som dig ej kände|e107|
+Lent 4 (Laetare)|MIDFASTOSÖNDAGEN|High Mass text II|Joh. 6: 52–66|205|1-3|Jesu, du som själen spisar|e107|
+Lent 5 (Judica)|5 SÖNDAGEN I FASTAN|Passion text|Matt. 27: 15–26|76|5-8|Du dig lät så rycka, draga|e111|
+Lent 5 (Judica)|5 SÖNDAGEN I FASTAN|Gospel|Joh. 8: 46–59|89||Du bar ditt kors, o Jesu mild|e111|
+Lent 5 (Judica)|5 SÖNDAGEN I FASTAN|Passion text I|Luk. 23: 1–12|75|8, 9|Huru avund dem förtrycker|e113|
+Lent 5 (Judica)|5 SÖNDAGEN I FASTAN|High Mass text I|Joh. 11: 47–57|88||Jerusalem, i överdåd|e113|
+Lent 5 (Judica)|5 SÖNDAGEN I FASTAN|Passion text II|Joh. 19: 1–11|76|2-4|Du, o Jesu, måst utstånda|e115|
+Lent 5 (Judica)|5 SÖNDAGEN I FASTAN|High Mass text II|Joh. 8: 31–45|230|4-6|När människor bespotta mig|e115|
+Lent 5 (Judica)|5 SÖNDAGEN I FASTAN|High Mass text II|Joh. 8: 31–45|520||O huvud, blodigt sårat|e115|alt 230
+Palm Sunday|PALMSÖNDAGEN|Gospel|Joh. 12: 1–16|80|1-4|Vilken kärlek oss bevisad|e118|
+Palm Sunday|PALMSÖNDAGEN|High Mass text I|1 Kor. 11: 23–29|157|12-15|Din kärlek som i döden brann|e119|
+Palm Sunday|PALMSÖNDAGEN|High Mass text II|Luk. 22: 14–22|150||O Jesu, än de dina|e119|
+Good Friday|LÅNGFREDAGEN|Gospel|Luk. 23: 32-43.|92||Skåder, skåder nu här alle|e124|
+Good Friday|LÅNGFREDAGEN|Gospel|Luk. 23: 32-43.|94||Guds rena lamm, oskyldig|e124|
+Good Friday|LÅNGFREDAGEN|Gospel|Luk. 23: 32-43.|96||Vi tacke dig, o Jesu god|e124|
+Good Friday|LÅNGFREDAGEN|Gospel|Luk. 23: 32-43.|519||Han på korset, han allena|e124|alt 96
+Easter|PÅSKDAGEN|Gospel|Mark. 16: 1–8|102||Vad ljus över griften|e126|
+Easter|PÅSKDAGEN|Gospel|Mark. 16: 1–8|106||Upp, min tunga|e126|
+Easter|PÅSKDAGEN|High Mass text I|Joh. 20: 10–18|104||Nu kommen är vår påskafröjd|e126|
+Easter|PÅSKDAGEN|High Mass text I|Joh. 20: 10–18|112|1-5|Denna är den stora dagen|e126|
+Easter|PÅSKDAGEN|High Mass text II|Matt. 28: 1–8|105||Du segern oss förkunnar|e128|
+Easter|PÅSKDAGEN|High Mass text II|Matt. 28: 1–8|109||Låt oss fröjdas, gladligt sjunga|e128|
+Easter Monday|ANNANDAG PÅSK|Gospel|Luk. 24: 13–35|110||Låt oss nu Jesus prisa|e131|
+Easter Monday|ANNANDAG PÅSK|High Mass text I|Joh. 20: 1–10|107||Sig fröjde nu var kristen man|e132|
+Easter Monday|ANNANDAG PÅSK|High Mass text II|Matt. 28: 9–15|112|6-9|Jude släkt, din otro spegla|e133|
+Easter 1 (Quasimodogeniti)|1 SÖNDAGEN EFTER PÅSK|Gospel|Joh. 20: 19–31|108||Han lever! o, min ande, känn|e136|
+Easter 1 (Quasimodogeniti)|1 SÖNDAGEN EFTER PÅSK|High Mass text I|Joh. 21: 1–14|111||Jesu, du dig själv uppväckte|e137|
+Easter 1 (Quasimodogeniti)|1 SÖNDAGEN EFTER PÅSK|High Mass text II|Joh. 21: 15–23|103||Sitt öga Jesus öppnat har|e139|
+Easter 2 (Misericordias Domini)|2 SÖNDAGEN EFTER PÅSK|Gospel|Joh. 10: 11–16|119||Den korta stund jag vandrar här|e141|
+Easter 2 (Misericordias Domini)|2 SÖNDAGEN EFTER PÅSK|High Mass text I|Matt. 9: 36–38|192|4-6|Hör hans ord: Så sant jag lever|e141|
+Easter 2 (Misericordias Domini)|2 SÖNDAGEN EFTER PÅSK|High Mass text II|Joh. 10: 1–10|146|4-7|Han ljuset är och sanningen|e142|
+Easter 3 (Jubilate)|3 SÖNDAGEN EFTER PÅSK|Gospel|Joh. 16: 16–22|243|3-7|Som guldet genom elden prövas|e145|
+Easter 3 (Jubilate)|3 SÖNDAGEN EFTER PÅSK|High Mass text I|Joh. 17: 1–8|50|3-5|O Kriste, oss benåda|e145|
+Easter 3 (Jubilate)|3 SÖNDAGEN EFTER PÅSK|High Mass text II|Joh. 14: 1–12|45|5-8|Himlens, jordens och mitt hjärtas|e146|
+Easter 4 (Cantate)|4 SÖNDAGEN EFTER PÅSK|Gospel|Joh. 16: 5–15|208||Till dig jag ropar, Herre Krist|e149|
+Easter 4 (Cantate)|4 SÖNDAGEN EFTER PÅSK|High Mass text I|Joh. 17: 9–17|213||Jesus är min vän den bäste|e149|
+Easter 4 (Cantate)|4 SÖNDAGEN EFTER PÅSK|High Mass text II|Joh. 15: 10–17|128||O min Jesu, dit du gått|e150|
+Easter 5 (Rogate)|BÖNSÖNDAGEN|Gospel|Joh. 16: 23–33|258|1-4|Att bedja Gud han själv oss bjöd|e153|
+Easter 5 (Rogate)|BÖNSÖNDAGEN|High Mass text I|Joh. 17: 18–23|274|4-7|En tjänarenas tjänare|e153|
+Easter 5 (Rogate)|BÖNSÖNDAGEN|High Mass text I|Joh. 17: 18–23|531||En Fader oss förenar|e153|alt 274
+Easter 5 (Rogate)|BÖNSÖNDAGEN|High Mass text II|Luk. 11: 1–13|261||Mitt hjärta, fröjda dig; må själ och sinnen röras|e154|
+Ascension|KRISTI HIMMELSFÄRDS DAG|Gospel|Mark. 16: 14–20|115||Uppfaren är vår Herre Krist|e157|
+Ascension|KRISTI HIMMELSFÄRDS DAG|High Mass text I|Joh. 17: 24–26|113||Till härlighetens land igen|e157|
+Ascension|KRISTI HIMMELSFÄRDS DAG|High Mass text II|Luk. 24: 49–53|114||Du som oss frälst ur syndens band|e158|
+Sunday after Ascension (Exaudi)|6 SÖNDAGEN EFTER PÅSK|Gospel|Joh. 15: 26–16: 4|21||O Fader vår, barmhärtig, god|e160|
+Sunday after Ascension (Exaudi)|6 SÖNDAGEN EFTER PÅSK|High Mass text I|Matt. 10: 24–31|216|4-8|Vid min Jesu sida|e160|
+Sunday after Ascension (Exaudi)|6 SÖNDAGEN EFTER PÅSK|High Mass text I|Matt. 10: 24–31|595||Är Gud i himlen för mig|e160|alt 216
+Sunday after Ascension (Exaudi)|6 SÖNDAGEN EFTER PÅSK|High Mass text II|Joh. 15: 18–25|211|4, 5|Här gäller liv, här gäller död|e162|
+Pentecost|PINGSTDAGEN|Gospel|Joh. 14: 23–31|134||Kom, helge Ande, Herre Gud|e165|
+Pentecost|PINGSTDAGEN|Gospel|Joh. 14: 23–31|131||Helige Ande, sanningens Ande|e165|
+Pentecost|PINGSTDAGEN|High Mass text I|Joh. 7: 37–39|136|3-6|Kärlekseld och nådekälla|e165|
+Pentecost|PINGSTDAGEN|High Mass text I|Joh. 7: 37–39|137|5-8|Hjorten häftigt längtar|e165|
+Pentecost|PINGSTDAGEN|High Mass text II|Joh. 14: 15–21|137|1-4|Ande, full av nåde|e166|
+Pentecost|PINGSTDAGEN|High Mass text II|Joh. 14: 15–21|138|1-5|Kom, helge Ande, till mig in|e166|
+Pentecost Monday|ANNANDAG PINGST|Gospel|Joh. 3: 16–21|132||O du helge Ande, kom till oss in|e168|
+Pentecost Monday|ANNANDAG PINGST|Gospel|Joh. 3: 16–21|147||Så högt har Gud, oss till stor fröjd|e168|
+Pentecost Monday|ANNANDAG PINGST|High Mass text I|Joh. 6: 44–47|133||Kom, helge Ande, Herre god|e169|
+Pentecost Monday|ANNANDAG PINGST|High Mass text II|Joh. 12: 44–50|135||Dig, helge Ande, bedja vi|e171|
+Trinity Sunday|HELIGA TREFALDIGHETS DAG|Gospel|Joh. 3: 1–15|22||Gud trefaldig, statt oss bi|e173|
+Trinity Sunday|HELIGA TREFALDIGHETS DAG|Gospel|Joh. 3: 1–15|199|1-4|O Gud, ditt rike ingen ser|e173|
+Trinity Sunday|HELIGA TREFALDIGHETS DAG|High Mass text I|Joh. 15: 1–9|214|1-4|Jesus är mitt liv och hälsa|e174|
+Trinity Sunday|HELIGA TREFALDIGHETS DAG|High Mass text II|Matt. 28: 18–20|118||Din spira, Jesu, sträckes ut|e175|
+Trinity Sunday|HELIGA TREFALDIGHETS DAG|High Mass text II|Matt. 28: 18–20|547||Du, för vars allmaktsord|e175|alt 118
+Trinity 1|1 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 16: 19–31|221||Av hjärtat haver jag dig kär|e178|
+Trinity 1|1 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Luk. 12: 13–21|454|1-4|I levernets bekymmer sänkt|e179|
+Trinity 1|1 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 16: 24–27|455|4-8|Ack, vad kan oss nyttigt vara|e179|
+Trinity 2|2 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 14: 16–24|164||Allt är redo, fallna släkte|e182|
+Trinity 2|2 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Luk. 14: 25–35|173|4-7|Fly världen, innan hon dig flyr|e183|
+Trinity 2|2 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Luk. 9: 51–62|215||Jesus allt mitt goda är|e184|
+Trinity 3|3 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 15: 1–10|192|5-9|Ingen herde kan så leta|e186|
+Trinity 3|3 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Luk. 15: 11–32|192|1-4|Bort, mitt hjärta, med de tankar|e188|
+Trinity 3|3 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 9: 9–13|155|5-7|Jag är, o Gud, din nåd ej värd|e189|
+Trinity 4|4 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 6: 36–42|285|1-3|I mänskors barn som alla ägen|e191|
+Trinity 4|4 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Joh. 8: 1–11|212||Har jag nåd hos Gud i höjden|e192|
+Trinity 4|4 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Luk. 13: 1–5|257|4-7|Allt vad vi med ögon skåda|e193|
+Trinity 5|5 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 5: 1–11|163|5-7|Kommen alla som arbeten|e196|
+Trinity 5|5 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Joh. 1: 35–51|129|2-4|Jesu, låt din helga vandel|e197|
+Trinity 5|5 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 16: 13–20|17||Vi tro på en allsmäktig Gud|e198|
+Trinity 5|5 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 16: 13–20|522||Vi tro på Gud, som himmel, jord|e198|alt 17
+Trinity 6|6 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 5: 20–26|144|1-5|Gud har av sin barmhärtighet|e202|
+Trinity 6|6 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 5: 17–19|141|9-14|O människa, det är dig sagt|e203|
+Trinity 6|6 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 5: 38–42|232|4-7|För avundsmäns försåt och list|e204|
+Trinity 6|6 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 5: 38–42|570||Får ej i vårt hjärta bo|e204|alt 232
+Transfiguration|KRISTI FÖRKLARINGS DAG|Gospel|Matt. 17: 1–8|141|3-8|Väl har naturens rika prakt|e206|
+Transfiguration|KRISTI FÖRKLARINGS DAG|High Mass text I|Joh. 13: 31, 32|128|4-8|Jag mitt kött korsfästa vill|e206|
+Transfiguration|KRISTI FÖRKLARINGS DAG|Gospel|Matt. 17: 1–8|528||Vår blick mot helga berget går|e206|alt 141
+Transfiguration|KRISTI FÖRKLARINGS DAG|High Mass text II|Matt. 17: 9–13|241|4-6|Gud sina barn med vishet leder|e208|
+Trinity 8|8 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 7: 15–21|120|4-9|Behåll oss vid ditt rena ord|e210|
+Trinity 8|8 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 7: 13, 14|454|5-7|En port är vid, en väg är bred|e210|
+Trinity 8|8 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 7: 22–29|228|3-5|Gud gör mig bistånd, ger mig tröst|e211|
+Trinity 9|9 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 16: 1–9|206|1-4|Vad gott kan jag dock göra|e214|
+Trinity 9|9 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Luk. 12: 42–48|421|2-5|O, må vi noga märka|e214|
+Trinity 9|9 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Luk. 16: 10–15|273|5-8|Att bliva fri de brister vid mig låda|e215|
+Trinity 9|9 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Luk. 16: 10–15|614||Gud gav i skaparorden|e215|alt 273
+Trinity 10|10 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 19: 41–47|388|1-4|Store Gud, med skäl du klagar|e218|
+Trinity 10|10 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Luk. 4: 23–30|385|5-7|Lyft upp vår själ ur jordens mull|e218|
+Trinity 10|10 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 11: 20–24|172|1-4|Tiden flyr: när vill du börja|e219|
+Trinity 11|11 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 18: 9–14|170||Vart flyr jag för Gud och hans eviga lag|e222|
+Trinity 11|11 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 21: 28–31|430|8-11|På det jag nu dess bättre må|e222|
+Trinity 11|11 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 23: 1–12|141|9-14|O människa, det är dig sagt|e224|
+Trinity 12|12 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Mark. 7: 31–37|297|1-4|Du som åt människan|e226|
+Trinity 12|12 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 12: 33–37|207|3-5|Mitt tal det falle så|e227|
+Trinity 12|12 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 5: 33–37|297|7, 8|Vad rätt, vad ärligt är|e227|
+Trinity 13|13 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 10: 23–37|144|8-10|Sann tro ej utan kärlek är|e231|
+Trinity 13|13 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 10: 23–37|567||Din kärlek, Jesu, gräns ej vet|e231|alt 144
+Trinity 13|13 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 5: 43–6: 4|289|3-7|Med kristligt saktmod, o min själ|e232|
+Trinity 13|13 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Mark. 12: 41–44|429|6-10|Jag kan ej rätt dig lova|e233|
+Trinity 14|14 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 17: 11–19|264||Lova vill jag Herran, Herran|e235|
+Trinity 14|14 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Joh. 5: 1–14|229|6-9|Du, Herre, du men icke jag|e235|
+Trinity 14|14 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 11: 25–30|24|2-5|Vi prisa, vi tillbedja dig|e236|
+Trinity 15|15 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 6: 24–34|298||Oss kristna bör tro och besinna|e239|
+Trinity 15|15 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Luk. 10: 38–42|204||Jesu, du min fröjd och fromma|e240|
+Trinity 15|15 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Luk. 10: 38–42|559||Salig är den stilla stunden|e240|alt 204
+Trinity 15|15 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 6: 19–23|450||Ack, att i synd vi slumre bort|e241|
+Trinity 16|16 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 7: 11–17|448||Gud, lär mig dock besinna|e243|
+Trinity 16|16 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Joh. 11: 1–44|471|1-4|O Jesu, när jag hädan skall|e245|
+Trinity 16|16 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Joh. 5: 19–21|469|1-5|O Jesu Krist, sann Gud och man|e246|
+Trinity 17|17 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Luk. 14: 1–11|206|3-8|Lär mig det onda dämpa|e248|
+Trinity 17|17 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Mark. 2: 23–3: 5|231|1-5|Ack, min själ, hav gladligt mod|e249|
+Trinity 17|17 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Joh. 8: 31–36|220|3-5|Min tid förgick, mitt liv förtärdes|e250|
+Trinity 18|18 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 22: 34–46|219|1-4|Gud, fullkomlighetens källa|e253|
+Trinity 18|18 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 13: 44–46|138|7-9|Giv lycka, Gud, till allt gott verk|e253|
+Trinity 18|18 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Mark. 10: 17–27|425|3-6|Förlän mig trona rena|e255|
+Trinity 19|19 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 9: 1–8|195||O Jesu Krist, Till dig förvisst|e257|
+Trinity 19|19 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Joh. 9: 1–41|167|6-9|Miskundlig Gud, låt nådens sol upprinna|e260|
+Trinity 19|19 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Joh. 7: 40–52|176|8-10|Om värld och ont begär|e261|
+Trinity 20|20 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 22: 1–14|184|4-6|O Herre, slipper jag ej in|e263|
+Trinity 20|20 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 25: 14–30|424|6-9|Ack, låtom oss lova och bedja vår Gud|e265|
+Trinity 20|20 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 21: 33–46|121||Hjälp, Gud, de trogna äro få|e266|
+Trinity 21|21 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Joh. 4: 46–53|226||På dig jag hoppas, Herre kär|e269|
+Trinity 21|21 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 16: 1–4|168|2-5|Giv, att jag må kunna skåda|e269|
+Trinity 21|21 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Joh. 10: 22–30|213||Jesus är min vän den bäste|e270|
+Trinity 22|22 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 18: 23–35|285|3-6|Den Helige du fåfängt prisar|e273|
+Trinity 22|22 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 18: 15–22|289||Mitt vittne vare Gud|e273|
+Trinity 22|22 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Mark. 4: 21–25|135|2-4|O ädla ljus, gör med ditt sken|e274|
+Trinity 23|23 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 22: 15–22|306||Förgäves all den omsorg är|e276|
+Trinity 23|23 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Matt. 7: 12|278||O, mänska, hör det bud vartill|e277|
+Trinity 23|23 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 17: 24–27|299||Om nåd och rätt jag tänker sjunga|e277|
+Trinity 24|24 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 9: 18–26|223|3-12|Mig hade dödens snara|e280|
+Trinity 24|24 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Joh. 6: 37–40|187|6-10|Gör du med mig|e280|
+Trinity 24|24 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 9: 18–26|661||Jag vet mig en sömn i Jesu namn|e280|alt 223
+Trinity 24|24 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Luk. 20: 27–40|47|9-11|Jag usla mask och vandringsman|e282|
+Trinity 25|25 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 24: 15–28|499|2-5|Herre, för din helga vrede|e285|
+Trinity 25|25 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Luk. 13: 22–29|291|4, 5|Vak upp, bed Gud om kraft och mod|e285|
+Trinity 25|25 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 24: 1–14|460|1-4|Såsom hjorten träget längtar|e287|
+Trinity 26|26 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 25: 1–13|165||Vak upp! hör, väkten ljuder|e290|
+Trinity 26|26 SÖNDAGEN EFTER TREFALDIGHET|Gospel|Matt. 25: 1–13|666||Nu upp och redo varen|e290|alt 165
+Trinity 26|26 SÖNDAGEN EFTER TREFALDIGHET|High Mass text I|Mark. 13: 31–37|489|4-6|Lär då att nyttja tiden rätt|e291|
+Trinity 26|26 SÖNDAGEN EFTER TREFALDIGHET|High Mass text II|Matt. 24: 35–44|183|2-4|Ho varder väl befunnen|e292|
+Trinity 27|Domssöndagen|Gospel|Matt. 25: 31–46|496||Vaken upp! en stämma bjuder|e295|
+Trinity 27|Domssöndagen|Gospel|Matt. 25: 31–46|663||Uppvaknen, I kristne alla|e295|alt 496
+Trinity 27|Domssöndagen|High Mass text I|Joh. 5: 22–29|484||Så skön går morgonstjärnan fram|e296|
+Trinity 27|Domssöndagen|High Mass text II|Matt. 13: 47–50|498|5-7|O Jesu, hjälp, när detta sker|e297|
+Purification of Mary (2 Feb)|JUNGFRUN MARIAS KYRKOGÅNGSDAG|Gospel|Luk. 2: 22–32|324||O Gud, det är en hjärtans tröst|e300|
+Purification of Mary (2 Feb)|JUNGFRUN MARIAS KYRKOGÅNGSDAG|Gospel|Luk. 2: 22–32|474||Älskar barnet modersfamnen|e300|
+Purification of Mary (2 Feb)|JUNGFRUN MARIAS KYRKOGÅNGSDAG|High Mass text I|Joh. 1: 16–18|50|1-3|Förlossningen är vunnen|e300|
+Purification of Mary (2 Feb)|JUNGFRUN MARIAS KYRKOGÅNGSDAG|High Mass text I|Joh. 1: 16–18|330||O Jesu Krist, dig till oss vänd|e300|
+Purification of Mary (2 Feb)|JUNGFRUN MARIAS KYRKOGÅNGSDAG|High Mass text II|Matt. 13: 31–33|56|4-8|Hans kyrka, i sitt frö så späd|e301|
+Purification of Mary (2 Feb)|JUNGFRUN MARIAS KYRKOGÅNGSDAG|High Mass text II|Matt. 13: 31–33|325|3-9|Som fågeln fri och snar|e301|
+Annunciation (25 March)|JUNGFRUN MARIAS BEBÅDELSEDAG|Gospel|Luk. 1: 26–38|1|3-5|Så kom i helig prydnad|e304|
+Annunciation (25 March)|JUNGFRUN MARIAS BEBÅDELSEDAG|Gospel|Luk. 1: 26–38|45|6-8|Ner i dödligheten stiga|e304|
+Annunciation (25 March)|JUNGFRUN MARIAS BEBÅDELSEDAG|High Mass text I|Luk. 1: 39–45|424|3-5|Ack, saliga dag, ej uppenbar|e304|
+Annunciation (25 March)|JUNGFRUN MARIAS BEBÅDELSEDAG|High Mass text I|Luk. 1: 39–45|500|4-6|O min själ, du skall dig svinga|e304|
+Annunciation (25 March)|JUNGFRUN MARIAS BEBÅDELSEDAG|High Mass text II|Luk. 1: 46–55|16|1, 2|Min själ skall lova Herran|e305|
+Annunciation (25 March)|JUNGFRUN MARIAS BEBÅDELSEDAG|High Mass text II|Luk. 1: 46–55|57|3|Dig kläd i helighetens skrud|e305|
+St John the Baptist (24 June)|DEN HELIGE JOHANNES DÖPARENS DAG|Gospel|Luk. 1: 57–80|3|1-4|Höga Majestät, vi alla|e308|
+St John the Baptist (24 June)|DEN HELIGE JOHANNES DÖPARENS DAG|Gospel|Luk. 1: 57–80|394||Den blomstertid nu kommer|e308|
+St John the Baptist (24 June)|DEN HELIGE JOHANNES DÖPARENS DAG|High Mass text I|Luk. 1: 5–25|321|3, 4|Skall jag då ensam vara stum|e309|
+St John the Baptist (24 June)|DEN HELIGE JOHANNES DÖPARENS DAG|High Mass text I|Luk. 1: 5–25|423|2-5|Samma sol som fordomtima|e309|
+St John the Baptist (24 June)|DEN HELIGE JOHANNES DÖPARENS DAG|High Mass text II|Mark. 6: 14–29|29|6-10|Gud är den som med ett ord|e312|
+St John the Baptist (24 June)|DEN HELIGE JOHANNES DÖPARENS DAG|High Mass text II|Mark. 6: 14–29|326|2-4|Vak upp, min själ, var glad och märk|e312|
+St Michael (29 Sept)|DEN HELIGE MIKAELS DAG|Gospel|Matt. 18: 1–10|35||Gud låter sina trogna här|e314|
+St Michael (29 Sept)|DEN HELIGE MIKAELS DAG|Gospel|Matt. 18: 1–10|16|3, 4|Som sig en far förbarmar|e314|
+St Michael (29 Sept)|DEN HELIGE MIKAELS DAG|High Mass text I|Mark. 10: 13–16|36||Gud vare tack och ära|e315|
+St Michael (29 Sept)|DEN HELIGE MIKAELS DAG|High Mass text I|Mark. 10: 13–16|341|3-5|Jesu, i din vård vi ge|e315|
+St Michael (29 Sept)|DEN HELIGE MIKAELS DAG|High Mass text II|Matt. 21: 14–17|3|5-7|Helige, som bor i ljuset|e315|
+St Michael (29 Sept)|DEN HELIGE MIKAELS DAG|High Mass text II|Matt. 21: 14–17|34|4, 5|Gud, med dina änglahärar|e315|
+All Saints (1 Nov)|ALLA HELGONS DAG|Gospel|Matt. 5: 1–12|134||Kom, helge Ande, Herre Gud|e319|
+All Saints (1 Nov)|ALLA HELGONS DAG|Gospel|Matt. 5: 1–12|486||I himmelen, i himmelen|e319|
+All Saints (1 Nov)|ALLA HELGONS DAG|High Mass text I|Matt. 5: 13–16|294|5-7|Fly bespottarenas skara|e319|
+All Saints (1 Nov)|ALLA HELGONS DAG|High Mass text I|Matt. 5: 13–16|487|3-7|Som fågelen vid ljusan dag|e319|
+All Saints (1 Nov)|ALLA HELGONS DAG|High Mass text II|Luk. 6: 20–26|210|4-11|Vaka, bed, min själ|e320|
+All Saints (1 Nov)|ALLA HELGONS DAG|High Mass text II|Luk. 6: 20–26|488|2-6|Med alla Herrens fromma|e320|
+Day of Repentance (Bußtag)|FÖRSTA BÖNDAGEN|Gospel|Matt. 11: 20–24|26||Vi på jorden leva här|e323|
+Day of Repentance (Bußtag)|FÖRSTA BÖNDAGEN|Gospel|Matt. 11: 20–24|387|3-8|Böner så varma|e323|
+Reformation (31 Oct)|ANDRA BÖNDAGEN|Gospel|Matt. 11: 25–30|124||Vår Gud är oss en väldig borg|e324|
+Reformation (31 Oct)|ANDRA BÖNDAGEN|Gospel|Matt. 11: 25–30|378||Förfäras ej, du lilla hop|e324|
+Missions|TREDJE BÖNDAGEN|Gospel|Matt. 28: 18–20|118||Din spira, Jesu, sträckes ut|e326|
+Missions|TREDJE BÖNDAGEN|Gospel|Matt. 28: 18–20|139||Vi lova dig, o store Gud|e326|
+Thanksgiving|FJÄRDE BÖNDAGEN|Gospel|Rom. 11: 33–36|272||Nu tacken Gud, allt folk|e327|
+Thanksgiving|FJÄRDE BÖNDAGEN|Gospel|Rom. 11: 33–36|402||Gud över oss förbarmar sig|e327|
+Church Dedication|KYRKMÄSSA|Gospel|Luk. 19: 1–10|265||Dig vare lov och pris, o Krist|e328|
+Church Dedication|KYRKMÄSSA|Gospel|Luk. 19: 1–10|500||Du som fromma hjärtan vårdar|e328|

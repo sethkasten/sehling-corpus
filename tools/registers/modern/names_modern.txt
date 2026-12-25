@@ -1,0 +1,172 @@
+# first line|kind (lex, idx, same, orig, own)|value|why|literal English|probable: the names of the hymns of write_modern.py's lists that no hymnal number of the Lutheran Hymn Index names; taken before those of names_1800s_2.txt and names_1800s.txt
+# ---- the hymns of the week of 2018 (EKD)
+O Heiland, reiß die Himmel auf|idx|LSB 355||O Saviour, tear the heavens open|
+Es kommt die Zeit, in der die Träume sich erfüllen|own|||The time is coming when dreams are fulfilled|
+Die Nacht ist vorgedrungen|idx|LSB 337||The night is far advanced|
+O komm, o komm, du Morgenstern|idx|LSB 357||O come, O come, thou morning star|
+Es ist ein Ros entsprungen|idx|LSB 359||A rose has sprung forth|
+Herbei, o ihr Gläub’gen|idx|LSB 379||Come hither, O ye faithful|
+Zu Bethlehem geboren|own|||Born in Bethlehem|
+Kommt und lasst uns Christus ehren|idx|LSB 375||Come and let us honour Christ|
+Freuet euch, ihr Christen alle|idx|LSB 897||Rejoice, all ye Christians|
+Freut euch, ihr Christen alle|idx|KELG 128||Rejoice, all ye Christians|
+Von guten Mächten treu und still umgeben|idx|ELW 626||By good powers faithfully and quietly surrounded|
+Der du die Zeit in Händen hast|own|||Thou who hast time in thy hands|
+Du bist der Weg|own|||Thou art the way|
+Weil Gott in tiefster Nacht erschienen|own|||Because God has appeared in deepest night|
+Auf, Seele, auf und säume nicht|own|||Up, soul, up, and do not tarry|
+Stern über Bethlehem|own|||Star over Bethlehem|
+Christus, das Licht der Welt|idx|CW21 515||Christ, the light of the world|
+Du höchstes Licht, du ewger Schein|own|||Thou highest light, thou everlasting brightness|
+Du Morgenstern, du Licht vom Licht|own|||Thou morning star, thou light of light|
+In Christus gilt nicht Ost noch West|idx|LSB 653||In Christ neither east nor west counts|
+Gott liebt diese Welt|own|||God loves this world|
+Wach auf, wach auf, ’s ist hohe Zeit|own|||Awake, awake, it is high time|
+Stimme, die Stein zerbricht|own|||Voice that breaks stone|
+Er weckt mich alle Morgen|own|||He wakes me every morning|
+Herr, für dein Wort sei hoch gepreist|own|||Lord, be highly praised for thy word|
+Gott hat das erste Wort|own|||God has the first word|
+Wir gehn hinauf nach Jerusalem|own|||We are going up to Jerusalem|
+O Herr, nimm unsre Schuld|own|||O Lord, take our guilt|
+Das Kreuz ist aufgerichtet|own|||The cross is raised up|
+Du schöner Lebensbaum des Paradieses|idx|ELW 342||Thou fair tree of life of paradise|
+Jesu, geh voran|idx|LSB 718||Jesus, go before [us]|
+Kreuz, auf das ich schaue|own|||Cross upon which I look|
+Korn, das in die Erde|idx|LBW 148||Grain that [sinks to death] in the earth|
+Holz auf Jesu Schulter|own|||Wood on Jesus' shoulder|
+Dein König kommt in niedern Hüllen|own|||Thy king comes in lowly guise|
+Das Wort geht von dem Vater aus|idx|LH 53||The Word goes forth from the Father|
+Ich bin das Brot, lade euch ein|own|||I am the bread, I invite you|
+O Haupt voll Blut und Wunden|idx|LSB 449||O head, full of blood and wounds|
+In einer fernen Zeit|own|||In a far-off time|
+Du Schöpfer aller Wesen|idx|LH 21||Thou creator of all beings|
+Wir stehen im Morgen|own|||We stand in the morning|
+Wir wollen alle fröhlich sein|own|||We will all be joyful|
+Er ist erstanden, Halleluja|idx|LSB 466||He is risen, hallelujah|
+Mit Freuden zart|idx|LSB 483||With tender joy|
+Der schöne Ostertag|idx|LSB 482||The beautiful Easter day|
+Es kennt der Herr die Seinen|own|||The Lord knows his own|
+Die ganze Welt, Herr Jesu Christ|idx|HS91 745||The whole world, Lord Jesus Christ|
+Gott gab uns Atem|own|||God gave us breath|
+Ich sing dir mein Lied|own|||I sing thee my song|
+Unser Vater|own|||Our Father|
+Jesus Christus herrscht als König|idx|ALH 628||Jesus Christ reigns as king|
+Wir feiern deine Himmelfahrt|own|||We celebrate thy ascension|
+Heilger Geist, du Tröster mein|idx|TLHy 378||Holy Ghost, thou my comforter|
+Atme in uns, Heiliger Geist|own|||Breathe in us, Holy Spirit|
+Strahlen brechen viele|idx|HS91 820||Many rays break [from one light]|
+Gelobet sei der Herr|idx|LSB 794||Praised be the Lord|
+Brunn alles Heils, dich ehren wir|own|||Fount of all salvation, we honour thee|
+Ich steh vor dir mit leeren Händen, Herr|own|||I stand before thee with empty hands, Lord|
+Kommt her, ihr seid geladen|own|||Come hither, ye are invited|
+Komm, sag es allen weiter|own|||Come, tell it to everyone|
+Ich lobe meinen Gott, der aus der Tiefe mich holt|own|||I praise my God, who fetches me out of the depth|
+Komm in unsre stolze Welt|own|||Come into our proud world|
+Jesus, der zu den Fischern lief|own|||Jesus, who ran to the fishermen|
+Ich sage ja zu dem, der mich erschuf|own|||I say yes to him who created me|
+Brich dem Hungrigen dein Brot|own|||Break thy bread for the hungry|
+Sonne der Gerechtigkeit|own|||Sun of righteousness|
+Lass uns in deinem Namen, Herr|own|||Let us in thy name, Lord, [take the needful steps]|
+Die Erde ist des Herrn|own|||The earth is the Lord's|
+Nun danket Gott, erhebt und preiset|own|||Now thank God, exalt and praise|
+Lobt und preist die herrlichen Taten|own|||Laud and praise the glorious deeds|
+Aus tiefer Not lasst uns zu Gott|own|||Out of deep distress let us [cry] to God|
+Und suchst du meine Sünde|own|||And if thou seekest my sin|
+Meine engen Grenzen|own|||My narrow limits|
+Wir haben Gottes Spuren festgestellt|own|||We have found God's traces|
+Wenn das Brot, das wir teilen, als Rose blüht|own|||When the bread that we share blooms as a rose|
+Danket dem Herrn! Wir danken dem Herrn|own|||Give thanks to the Lord! We give thanks to the Lord|
+Lobe den Herrn, meine Seele|own|||Praise the Lord, my soul|
+Solang es Menschen gibt auf Erden|own|||As long as there are people on earth|
+Gelobt sei deine Treu|own|||Praised be thy faithfulness|
+Mit dir, o Herr, die Grenzen überschreiten|own|||With thee, O Lord, to cross the borders|
+Lass uns den Weg der Gerechtigkeit gehn|own|||Let us go the way of righteousness|
+Da wohnt ein Sehnen tief in uns|own|||There dwells a longing deep in us|
+Wohl denen, die da wandeln|own|||Blessed are they who walk [before God in holiness]|
+Meinem Gott gehört die Welt|own|||To my God belongs the world|
+Zieh an die Macht, du Arm des Herrn|own|||Put on strength, thou arm of the Lord|
+Damit aus Fremden Freunde werden|own|||That strangers may become friends|
+Herz und Herz vereint zusammen|own|||Heart and heart united together|
+Wo Menschen sich vergessen|own|||Where people forget themselves|
+Gib Frieden, Herr, gib Frieden|own|||Give peace, Lord, give peace|
+Wir warten dein, o Gottes Sohn|idx|ELH 536||We wait for thee, O Son of God|
+Es wird sein in den letzten Tagen|own|||It shall be in the last days|
+Es mag sein, dass alles fällt|own|||It may be that everything falls|
+Der Himmel, der ist, ist nicht der Himmel, der kommt|own|||The heaven that is, is not the heaven that is coming|
+Du kannst nicht tiefer fallen|own|||Thou canst not fall deeper|
+Herr, mach uns stark im Mut, der dich bekennt|own|||Lord, make us strong in the courage that confesses thee|
+In dem Herren freuet euch|own|||Rejoice in the Lord|
+Menschen gehen zu Gott in ihrer Not|own|||People go to God in their need|
+Die Kirche steht gegründet|idx|LSB 644||The church stands founded|
+Die Heiligen, uns weit voran|own|||The saints, far ahead of us|
+O lieber Herre Jesu Christ|own|||O dear Lord Jesus Christ|
+Mit dir, Maria, singen wir|own|||With thee, Mary, we sing|
+Wir wollen singn ein’ Lobgesang|own|||We will sing a song of praise|
+Kam einst zum Ufer nach Gottes Wort und Plan|own|||Once came to the bank, by God's word and plan|
+Hoch hebt den Herrn mein Herz und meine Seele|own|||My heart and my soul lift the Lord on high|
+Christus ist König, jubelt laut|idx|LBW 386||Christ is king, rejoice aloud|probable
+In Gottes Namen fahren wir|idx|KELG 330||In God's name we journey|
+Gott, aller Schöpfung heilger Herr|own|||God, holy Lord of all creation|
+Großer Gott, wir loben dich|idx|LSB 940||Great God, we praise thee|
+Auf, Seele, Gott zu loben|own|||Up, soul, to praise God|
+Die ganze Welt hast du uns überlassen, Herr|own|||The whole world hast thou left to us, Lord|
+Ich glaube, dass die Heiligen|own|||I believe that the saints|
+Geist des Glaubens, Geist der Stärke|own|||Spirit of faith, spirit of strength|
+Herr, du hast darum gebetet|own|||Lord, thou hast prayed for this|
+Preis, Lob und Dank|own|||Praise, laud and thanks|
+Nun jauchzet, all ihr Frommen|idx|KELG 448||Now rejoice, all ye pious|
+Nun lasst uns gehn und treten|idx|TLH 122||Now let us go and step [before him]|
+In dir ist Freude|same|In dir ist Freude|Meiningen hymnal (1683) spells it|In thee is joy|
+Lobt Gott den Herrn, ihr Heiden all|same|Lobt GOtt den HErrn, ihr Heiden all|Altenburg hymnal (1760) names it so|Praise God the Lord, all ye heathen|
+Ein reines Herz, Herr, schaff in mir|idx|WELS12 410||A pure heart, Lord, create in me|
+O Mensch, bewein dein Sünde groß|lex|O Mensch, bewein dein Sünde groß||O man, bewail thy great sin|
+Christ ist erstanden|lex|Christ ist erstanden||Christ is risen|
+Du meine Seele, singe|same|Du, meine Seele, singe|Dresden hymnal (1726) names it so|You, my soul, sing|
+Wer nur den lieben Gott lässt walten|idx|LSB 750||Whoever lets only the dear God rule|
+Lass mich, o Herr, in allen Dingen|same|Laß mich, o Herr, in allen Dingen|Reuß hymnal (1897) names it so|Let me, O Lord, in all things|
+Im Frieden dein, o Herre mein|lex|Im Frieden dein||In thy peace|
+Mein Seel, o Herr, muss loben dich|same|Mein Seel o Herr muß loben dich|Meiningen hymnal (1683) names it so|My soul, O Lord, must praise|
+Nun freut euch, lieben Christen g’mein|lex|Nun freut euch, lieben Christen gmein||Now rejoice, dear Christians together|
+# ---- the Swedish lists of 1921 and 1938 ------------------------------------------------------------------------------
+Ack, hjärtans ve|lex|O Traurigkeit, o Herzeleid|||
+Gud låter sina trogna här|own|||God lets his faithful here [learn all good by grace]|
+Jesu, dig i djupa nöden|own|||Jesus, in deep need your own [forsake you]|
+Lova Herren Gud, min själ|own|||Praise the Lord God, my soul|
+Jag höja vill till Gud min sång|own|||I will raise my song to God|
+Glad jag städse vill bekänna|own|||Gladly I will always confess [that I am baptized in Jesus' name]|
+Välsignat är det hem förvisst|idx|LSB 862||Blessed for certain is the home [that has its all in Jesus Christ]|
+Tack, o Gud, att i din kyrka|own|||Thanks, O God, that in your church|
+Kom, Helge Ande!|own|||Come, Holy Spirit, [with your light]|
+Nu upp och redo varen|idx|LSB 515||Now up, and be ready|
+Det går ett tyst och tåligt lamm|lex|Ein Lämmlein geht und trägt die Schuld|||
+Herren är min Herde god|own|||The Lord is my good shepherd (Psalm 23)|
+Vår blick mot helga berget går|own|||Our gaze goes to the holy mountain|
+Din kärlek, Jesu, gräns ej vet|own|||Your love, Jesus, knows no bound|
+Pris vare Gud! Allena han|own|||Praise be to God! He alone [gives perfect gifts]|
+När ingen dager ögat skådar|own|||When the eye sees no daylight|
+Gud gav i skaparorden|own|||God gave in the word of creation|
+Saliga de, som ifrån världens öden|own|||Blessed are they who from the world's fates [go home early]|
+Hell, morgonstjärna, mild och ren|lex|Wie schön leuchtet der Morgenstern|||
+Herre Jesu, vi befalla|own|||Lord Jesus, we commend [our sick to your care]|
+Ingen hinner fram till den eviga ron|own|||No one reaches the eternal rest [who does not press on with fire]|
+Två väldiga strida om människans själ|own|||Two mighty ones contend for the soul of man|
+O huvud, blodigt sårat|idx|LSB 450||O head, bloodied and wounded|
+Han på korset, han allena|own|||He on the cross, he alone [is my joy and salvation]|
+En Fader oss förenar|own|||One Father unites us|
+Är Gud i himlen för mig|idx|LSB 724||If God in heaven is for me|
+Du, för vars allmaktsord|idx|TLH 508||You, before whose almighty word [the dark was forced to flee]|
+Vi tro på Gud, som himmel, jord|own|||We believe in God, who [made] heaven and earth|
+Får ej i vårt hjärta bo|own|||If [love for brothers] may not dwell in our heart|
+Salig är den stilla stunden|own|||Blessed is the quiet hour|
+Jag vet mig en sömn i Jesu namn|idx|TLH 592||I know of a sleep in Jesus' name|
+Uppvaknen, I kristne alla|own|||Wake up, all you Christians [Doomsday draws near]|
+O Gud, för de trogna martyrer|own|||O God, for the faithful martyrs|
+Se, vi gå upp till Jerusalem|own|||See, we go up to Jerusalem|
+Seger giv, du segerrike|own|||Give victory, you rich in victory|
+Gud, vår lösta tunga|own|||God, our loosened tongue|
+Min själ, du måste nu glömma|own|||My soul, you must now forget|
+I dödens band låg Herren Krist|lex|Christ lag in Todesbanden|||
+Livets Ande, kom från ovan|own|||Spirit of life, come from above|
+Ord av evighet|own|||Word of eternity|
+O människa, gläd dig och prisa din Gud|own|||O man, rejoice and praise your God|
+Helig, helig, helig, Herre Gud allsmäktig|idx|LSB 507||Holy, holy, holy, Lord God almighty|probable

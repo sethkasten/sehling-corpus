@@ -1,0 +1,58 @@
+# The Book of Common Praise, being the Hymn Book of the Church of England in Canada (Toronto and London: Oxford University Press, 1908/09), "Hymns for Sundays and Holy Days",
+# pp. xvii-xviii (images 17-18 of archive.org cihm_84021): "The following hymns are suggested for Sundays and Holy Days; if this list be adhered to it will help to introduce new
+# hymns and prevent too frequent repetition." "The following hymns are suggested as Solos or Anthems for small choirs. If such hymns are repeated on the following Sunday,
+# the congregations will thus easily learn many new tunes."   day label | day as printed | image | hymns | solos or anthems
+Advent 1|First Sunday in Advent|17|617 646 67 588 784 66 56 605 65 18|65 646
+Advent 2|Second Sunday in Advent|17|62 550 529 396 64 65 647 494 60 20|69 486
+Advent 3|Third Sunday in Advent|17|63 59 652 413 670 285 287 481 206 600|63 481
+Advent 4|Fourth Sunday in Advent|17|58 524 507 693 286 785 527 63 70 108|56 527
+Sunday after Christmas|First Sunday after Christmas|17|668 514 79 780 723 712 657 390 444 469|76 81
+Epiphany 1|First Sunday after Epiphany|17|95 463 517 308 94 417 423 501 533 531|88 90
+Epiphany 2|Second Sunday after Epiphany|17|376 310 99 93 478 301 583 558 427 37|296 321
+Epiphany 3|Third Sunday after Epiphany|17|432 460 630 584 501 502 101 528 541 21|417 322
+Epiphany 4|Fourth Sunday after Epiphany|17|96 487 624 402 530 389 579 542 458 34|302 319
+Epiphany 5|Fifth Sunday after Epiphany|17|92 543 12 424 298 482 195 429 562 710|306 311
+Epiphany 6|Sixth Sunday after Epiphany|17|100 485 257 679 510 314 650 387 507 484|312 292
+Septuagesima|Septuagesima|17|50 448 686 103 412 611 629 469 637 51|629 448
+Sexagesima|Sexagesima|17|104 491 642 575 522 516 351 451 343 28|351 516
+Quinquagesima (Estomihi)|Quinquagesima|17|534 470 578 492 483 608 105 584 471 23|325 38
+Lent 1 (Invocavit)|First Sunday in Lent|17|110 121 113 590 285 564 613 540 607 108|108 144
+Lent 2 (Reminiscere)|Second Sunday in Lent|17|401 116 123 480 109 506 574 610 554 559|112 127
+Lent 3 (Oculi)|Third Sunday in Lent|17|114 567 408 697 563 450 580 436 421 117|116 146
+Lent 4 (Laetare)|Fourth Sunday in Lent|17|395 415 403 118 498 782 500 404 112 497|126 141
+Lent 5 (Judica)|Fifth Sunday in Lent|17|130 138 120 640 633 131 623 475 788|149 407 150
+Palm Sunday|Sixth Sunday in Lent|17|132 136 691 137 133 406 142 141 143 496|136 139
+Easter|Easter Day|17|157 520 170 163 169 158 173 166 160 29|160 43 751
+Easter 1 (Quasimodogeniti)|First Sunday after Easter|17|162b 159 196 161 165 163 174 41 167 48|170 48
+Easter 2 (Misericordias Domini)|Second Sunday after Easter|17|44 342 688 707 634 598 759 775 592 572|171 24
+Easter 3 (Jubilate)|Third Sunday after Easter|17|168 47 45 455 172 683 536 632 615 484|174 39
+Easter 4 (Cantate)|Fourth Sunday after Easter|17|171 635 577 440 344 394 190 594 19|165 25
+Easter 5 (Rogate)|Fifth Sunday after Easter|17|43 175 42 595 618 177 576 606 411 36|14 639
+Sunday after Ascension (Exaudi)|Sunday after Ascension|17|178 179 184 186 183 180 185 182 181 627|180 379 186 181
+Pentecost|Whitsunday|17|187 435 441 191 470 189 188 538 594 604|435 188
+Trinity Sunday|Trinity Sunday|17|1 483 416 625 456 192 430 648 193 631|32 193
+Trinity 1|First Sunday after Trinity|17|2 228 115 679 383 658 643 764 603 30|637 33
+Trinity 2|Second Sunday after Trinity|17|3 462 433 534 405 544 479 504 762 26|573 636
+Trinity 3|Third Sunday after Trinity|17|612 422 392 418 378 597 306 753 515 25|563 634
+Trinity 4|Fourth Sunday after Trinity|17|4 556 291 635 382 376 591 494 596 33|474 569
+Trinity 5|Fifth Sunday after Trinity|17|645 599 385 580 573 379 305 600 606 495|410 477
+Trinity 6|Sixth Sunday after Trinity|17|602 525 473 467 636 474 510 443 479 399|453 489
+Trinity 7|Seventh Sunday after Trinity|17|6 469 536 652 511 447 445 414 476 32|142 386
+Trinity 8|Eighth Sunday after Trinity|17|7 560 620 654 468 619 407 752 140 38|445 557
+Trinity 9|Ninth Sunday after Trinity|17|8 518 476 608 601 469 398 219 680 35|385 391
+Trinity 10|Tenth Sunday after Trinity|17|9 653 549 548 568 434 571 513 760|358 375
+Trinity 11|Eleventh Sunday after Trinity|17|666 107 701 404 44 521 263 477 303 31|398 605
+Trinity 12|Twelfth Sunday after Trinity|17|14 466 446 686 703 386 490 634 622 27|400 609
+Trinity 13|Thirteenth Sunday after Trinity|17|15 49 452 417 566 482 488 398 420 711|402 620
+Trinity 14|Fourteenth Sunday after Trinity|17|10 565 429 535 624 626 553 368 651 22|693 359
+Trinity 15|Fifteenth Sunday after Trinity|17|5 579 718 464 505 380 641 667 638 24|458 753
+Trinity 16|Sixteenth Sunday after Trinity|17|523 307 757 225 397 388 503 765 420 52|461 684
+Trinity 17|Seventeenth Sunday after Trinity|17|1 456 408 650 660 474 489 547|347 683
+Trinity 18|Eighteenth Sunday after Trinity|17|290 509 700 402 312 226 588 465 589 537|349 678
+Trinity 19|Nineteenth Sunday after Trinity|17|11 256 436 119 391 767 493 497 508 531|473 676
+Trinity 20|Twentieth Sunday after Trinity|17|664 10 630 656 616 614 659 328 220 39|498 671
+Trinity 21|Twenty-first Sunday after Trinity|17|543 617 526 419 362 400 493 517 393 662|501 507
+Trinity 22|Twenty-second Sunday after Trinity|18|14 463 111 296 384 453 129 768 439 669|350 503
+Trinity 23|Twenty-third Sunday after Trinity|18|97 566 534 501 532 457 713 459 367 562|37 352 551
+Trinity 24|Twenty-fourth Sunday after Trinity|18|661 445 677 628 569 300 639 539 623 24|493 672 716
+Trinity 25|Twenty-fifth Sunday after Trinity|18|43 291 634 109 322 587 605 779 622 31|531 682 48

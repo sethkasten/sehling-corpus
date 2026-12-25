@@ -185,15 +185,7 @@ BY={('manual','115'):('name','Come, Holy Spirit, from above, Eternal source of h
  ('mercer','238'):('name','Glory be to God on high, Praise Him, all below the sky'),
  ('mercer','457'):('name','Arm of the Lord, awake! awake! Thine own immortal strength put on'),
  ('companion','163'):('name','Behold the Lamb of God, who bore')}
-kin=collections.defaultdict(list)            # the lists already loaded: their hymns by first line
-for w,p,_v,_n in M.LISTS:
-    if p in NEW.values(): continue
-    for e in M.entries(p): kin[key(e['first_line'])].append((w,e))
-books={k:rows.B[k]() for k in NEW}
-first={}
-for k in books:
-    for r in books[k]: first.setdefault(key(r['first_line']),r['first_line'])
-used=set(); report=collections.defaultdict(set)
+kin=collections.defaultdict(list); first={}; used=set(); report=collections.defaultdict(set)
 
 def by_ref(o,ref,conf):
     h=index_titles.row(ref); o.update(index_ref=ref,index_title=index_titles.title_of_row(h),lexicon=index_rows.hymn(h)[0] or '',confidence=conf)
@@ -229,18 +221,27 @@ def ident(b,r):
     return o
 
 F=['seq','day_printed','use','number','page','pdf_page','first_line','author','original','original_language','confidence','day','lexicon','index_ref','index_title','named_as','note']
-stat=collections.defaultdict(collections.Counter)
-for b,rs in books.items():
-    with open(R+'hymn_tables/'+NEW[b],'w',encoding='utf-8',newline='') as fh:
-        w=csv.DictWriter(fh,F,lineterminator='\n'); w.writeheader()
-        for i,r in enumerate(rs,1):
-            o=ident(b,r)
-            if o['named_as'] and norm(o['named_as'])==norm(r['first_line']): o['named_as']=''
-            row={f:'' for f in F}; row.update({f:v for f,v in r.items() if f in F}); row.update(o); row['seq']=i
-            w.writerow(row); stat[b]['lexicon' if o['lexicon'] else 'index' if o['index_ref'] else 'original' if o['original'] else 'named_as' if o['named_as'] else 'own line']+=1
-for t,n in (('IX',IX),('NO',NO),('OR',OR),('NA',NA)):
-    u=[l for l in n if (t,l) not in used]
-    if u: print(t,'unused',u)
-print('BY unused',[k for k in BY if k not in used])
-for s,v in report.items(): print(s,len(v),sorted(v))
-for b in books: print(b,len(books[b]),dict(stat[b]))
+def run(NEW, tables=True):
+    """write the lists NEW names: book in rows.B -> CSV"""
+    stat=collections.defaultdict(collections.Counter)
+    for w,p,_v,_n in M.LISTS:                # the lists already loaded: their hymns by first line
+        if p in NEW.values(): continue
+        for e in M.entries(p): kin[key(e['first_line'])].append((w,e))
+    books={k:rows.B[k]() for k in NEW}
+    for k in books:
+        for r in books[k]: first.setdefault(key(r['first_line']),r['first_line'])
+    for b,rs in books.items():
+        with open(R+'hymn_tables/'+NEW[b],'w',encoding='utf-8',newline='') as fh:
+            w=csv.DictWriter(fh,F,lineterminator='\n'); w.writeheader()
+            for i,r in enumerate(rs,1):
+                o=ident(b,r)
+                if o['named_as'] and norm(o['named_as'])==norm(r['first_line']): o['named_as']=''
+                row={f:'' for f in F}; row.update({f:v for f,v in r.items() if f in F}); row.update(o); row['seq']=i
+                w.writerow(row); stat[b]['lexicon' if o['lexicon'] else 'index' if o['index_ref'] else 'original' if o['original'] else 'named_as' if o['named_as'] else 'own line']+=1
+    for t,n in () if not tables else (('IX',IX),('NO',NO),('OR',OR),('NA',NA)):
+        u=[l for l in n if (t,l) not in used]
+        if u: print(t,'unused',u)
+    if tables: print('BY unused',[k for k in BY if k not in used])
+    for s,v in report.items(): print(s,len(v),sorted(v))
+    for b in books: print(b,len(books[b]),dict(stat[b]))
+if __name__=='__main__': run(NEW)
