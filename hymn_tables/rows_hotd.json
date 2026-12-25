@@ -13,15 +13,6 @@
   "german": null,
   "english": "Savior of the Nations, Come",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Advent 1",
-  "german": null,
-  "english": "Savior of the Nations, Come",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -130,15 +121,6 @@
   "german": null,
   "english": "We Praise Y ou, Jesus, at Y our Birth",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Christmas",
-  "german": null,
-  "english": "We Praise Y ou, Jesus, at Y our Birth",
-  "literal_only": false,
   "witness": "Lutheran Worship (1982)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -184,15 +166,6 @@
   "german": null,
   "english": "Sweet Flowerets of the Martyr Band",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Holy Innocents (28 Dec)",
-  "german": null,
-  "english": "Sweet Flowerets of the Martyr Band",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -230,15 +203,6 @@
   "english": "Let All Together Praise Our God",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Christmas 1",
-  "german": null,
-  "english": "Let All Together Praise Our God",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -364,15 +328,6 @@
   "german": null,
   "english": "How Lovely Shines the Morning-Star",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Epiphany",
-  "german": null,
-  "english": "How Lovely Shines the Morning-Star",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -401,15 +356,6 @@
   "english": "The Only Son from Heaven",
   "literal_only": false,
   "witness": "MC (private scheme)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Baptism of Christ (Octave of Epiphany)",
-  "german": null,
-  "english": "To Jordan Came the Christ Our Lord",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -526,15 +472,6 @@
   "german": null,
   "english": "Seek Where Ye May to Find a Way",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Epiphany 4",
-  "german": null,
-  "english": "Seek Where Ye May to Find a Way",
-  "literal_only": false,
   "witness": "Zion",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -643,15 +580,6 @@
   "german": null,
   "english": "Salvation Unto Us Has Come",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Septuagesima",
-  "german": null,
-  "english": "Salvation Unto Us Has Come",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -680,15 +608,6 @@
   "english": "May God Bestow on Us His Grace",
   "literal_only": false,
   "witness": "Gehrke",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Sexagesima",
-  "german": null,
-  "english": "May God Bestow on Us His Grace",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -796,15 +715,6 @@
   "german": null,
   "english": "From Depths of Woe I Cry to Thee",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Ash Wednesday",
-  "german": null,
-  "english": "From Depths of Woe I Cry to Thee",
-  "literal_only": false,
   "witness": "Zion",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -841,15 +751,6 @@
   "german": null,
   "english": "A Mighty Fortress Is Our God",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Lent 1 (Invocavit)",
-  "german": null,
-  "english": "A Mighty Fortress Is Our God",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -877,15 +778,6 @@
   "german": null,
   "english": "When In the Hour of Utmost Need",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Lent 2 (Reminiscere)",
-  "german": null,
-  "english": "When In the Hour of Utmost Need",
-  "literal_only": false,
   "witness": "Zion",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -905,15 +797,6 @@
   "english": "Lord of Our Life and God of Our",
   "literal_only": false,
   "witness": "Gehrke",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Lent 3 (Oculi)",
-  "german": null,
-  "english": "Lord of Our Life and God of Our",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -959,15 +842,6 @@
   "english": "Jesus, Priceless Treasure,",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Lent 4 (Laetare)",
-  "german": null,
-  "english": "Jesus, Priceless Treasure,",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -1174,25 +1048,7 @@
   "german": null,
   "english": "Sing, My Tongue, the Glorious Battle",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Good Friday",
-  "german": null,
-  "english": "Sing, My Tongue, the Glorious Battle",
-  "literal_only": false,
   "witness": "Redeemer",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Holy Saturday",
-  "german": null,
-  "english": "O Darkest Woe",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -1229,15 +1085,6 @@
   "english": "Christ Jesus Lay in Death’s Strong Bands",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Easter",
-  "german": null,
-  "english": "Christ Jesus Lay in Death’s Strong Bands",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -1327,15 +1174,6 @@
   "german": null,
   "english": "Ye Sons and Daughters of the King",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Easter 1 (Quasimodogeniti)",
-  "german": null,
-  "english": "Ye Sons and Daughters of the King",
-  "literal_only": false,
   "witness": "Gehrke",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -1381,15 +1219,6 @@
   "german": null,
   "english": "With High Delight Let Us Unite",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Easter 3 (Jubilate)",
-  "german": null,
-  "english": "With High Delight Let Us Unite",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -1426,15 +1255,6 @@
   "german": null,
   "english": "Dear Christians, One and All, Rejoice",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Easter 4 (Cantate)",
-  "german": null,
-  "english": "Dear Christians, One and All, Rejoice",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -1463,15 +1283,6 @@
   "english": "Our Father, Who from Heaven Above",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Easter 5 (Rogate)",
-  "german": null,
-  "english": "Our Father, Who from Heaven Above",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -1615,15 +1426,6 @@
   "german": null,
   "english": "Come, Holy Ghost, God and Lord",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Pentecost",
-  "german": null,
-  "english": "Come, Holy Ghost, God and Lord",
-  "literal_only": false,
   "witness": "Zion",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -1696,15 +1498,6 @@
   "german": null,
   "english": "Come, Holy Ghost, Creator Blest",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity Sunday",
-  "german": null,
-  "english": "Come, Holy Ghost, Creator Blest",
-  "literal_only": false,
   "witness": "SELK hymnal",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -1742,15 +1535,6 @@
   "english": "We Now Implore God the Holy Ghost",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 1",
-  "german": null,
-  "english": "We Now Implore God the Holy Ghost",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -1822,15 +1606,6 @@
   "german": null,
   "english": "Lord, to Thee I Make Confession",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 3",
-  "german": null,
-  "english": "Lord, to Thee I Make Confession",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -1885,15 +1660,6 @@
   "german": null,
   "english": "O God, Thou Faithful God",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 4",
-  "german": null,
-  "english": "O God, Thou Faithful God",
-  "literal_only": false,
   "witness": "SELK hymnal",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -1913,15 +1679,6 @@
   "english": "Come, Follow Me, the Savior Spake",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 5",
-  "german": null,
-  "english": "Come, Follow Me, the Savior Spake",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -1958,15 +1715,6 @@
   "english": "All Mankind Fell in Adam’s Fall",
   "literal_only": false,
   "witness": "Gehrke",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 6",
-  "german": null,
-  "english": "All Mankind Fell in Adam’s Fall",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -2047,15 +1795,6 @@
   "german": null,
   "english": "All Praise to God Who Reigns Above",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 7",
-  "german": null,
-  "english": "All Praise to God Who Reigns Above",
-  "literal_only": false,
   "witness": "SELK hymnal",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -2075,15 +1814,6 @@
   "english": "Lord Jesus Christ, Life-Giving Bread",
   "literal_only": false,
   "witness": "Redeemer",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 8",
-  "german": null,
-  "english": "In God, My Faithful God",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -2120,15 +1850,6 @@
   "english": "One Thing’s Needful, Lord This Treasure",
   "literal_only": false,
   "witness": "Gehrke",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 9",
-  "german": null,
-  "english": "What is the World to Me",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -2290,15 +2011,6 @@
   "german": null,
   "english": "Jesus, Thy Boundless Love to Me",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 13",
-  "german": null,
-  "english": "Jesus, Thy Boundless Love to Me",
-  "literal_only": false,
   "witness": "Zion",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -2407,15 +2119,6 @@
   "german": null,
   "english": "What God Ordains is Always Good",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 15",
-  "german": null,
-  "english": "What God Ordains is Always Good",
-  "literal_only": false,
   "witness": "Redeemer",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -2444,15 +2147,6 @@
   "english": "The Will of God Is Always Best",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 16",
-  "german": null,
-  "english": "The Will of God Is Always Best",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -2497,15 +2191,6 @@
   "german": null,
   "english": "Seek Where Ye May to Find a Way",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 17",
-  "german": null,
-  "english": "Seek Where Ye May to Find a Way",
-  "literal_only": false,
   "witness": "Zion",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -2543,15 +2228,6 @@
   "english": "Lord, Thee I Love With All My Heart",
   "literal_only": false,
   "witness": "SELK hymnal",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 18",
-  "german": null,
-  "english": "Thee Will I Love, My Strength, My",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -2776,15 +2452,6 @@
   "german": null,
   "english": "In the Very Midst of Life",
   "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 24",
-  "german": null,
-  "english": "In the Very Midst of Life",
-  "literal_only": false,
   "witness": "Zion",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
@@ -2835,15 +2502,6 @@
   "note": null
  },
  {
-  "occasion": "Trinity 25",
-  "german": null,
-  "english": "Preserve Y our Word, O Savior",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
   "occasion": "Trinity 26",
   "german": null,
   "english": "The Day Is Surely Drawing Near",
@@ -2858,15 +2516,6 @@
   "english": "The Day Is Surely Drawing Near",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 26",
-  "german": null,
-  "english": "The Day Is Surely Drawing Near",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },
@@ -2912,15 +2561,6 @@
   "english": "Wake, Awake, for Night is Flying",
   "literal_only": false,
   "witness": "Lutheran Worship (1982)",
-  "compilation": "Hymn of the Day conflation table (modern compilation)",
-  "note": null
- },
- {
-  "occasion": "Trinity 27",
-  "german": null,
-  "english": "Wake, Awake, for Night is Flying",
-  "literal_only": false,
-  "witness": "Lutheran Service Book (2006)",
   "compilation": "Hymn of the Day conflation table (modern compilation)",
   "note": null
  },

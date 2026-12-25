@@ -23,6 +23,8 @@ HOTD_SIGLA = {
 }
 # the historical witnesses among them, whose English titles render the German hymns they sang
 HISTORICAL = {'Carpzov', 'Selnecker', 'Mecklenburg hymnal (1855)', 'Bach’s Leipzig usage'}
+# given by a list of its own (merge_hymnals.py), which has every hymn the table gives it
+OWN_LIST = {'LSB'}
 SIG_RE = re.compile(r'\b(Meckl\. 1855|LSB|LW|SD|MC|Bach|[CGKRSZ])\b')
 
 ROMAN = {'I':1,'II':2,'III':3,'IV':4,'V':5,'VI':6,'VII':7,'VIII':8,'IX':9,'X':10,
@@ -92,7 +94,7 @@ def parse_hotd():
         if len(title) < 6: continue
         for tag in SIG_RE.findall(sig_part):
             wit = HOTD_SIGLA.get(tag)
-            if not wit: continue
+            if not wit or tag in OWN_LIST: continue
             key = (occ, title.lower(), wit)
             if key in seen: continue       # the OCR repeats one block of the page
             seen.add(key)

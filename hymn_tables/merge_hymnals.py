@@ -902,6 +902,28 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
     since the other lists here choose for that lesson.
   They are named as the seven above, by names_1800s.txt and names_1800s_2.txt; a single stanza is named as its hymn. They
   were loaded after Appendix 8.A was frozen, and it does not count them (LATER in appendix_8a.py).
+- Eight lists of the twentieth and twenty-first centuries, from the drafts of tools/registers/modern:
+  - the Ohio Synod's "Evangelical Lutheran Hymnal" (Columbus, 1908; archive.org evanuthe00evan), pp. 103-104 (PDF pp.
+    613-614): "Hymns for the Epistles" and "Hymns for the Gospels", five of each for a day, by number. The number printed
+    for the Gospel of Trinity 12, 593, is past the book's end; it is read as 493, the hymn on the healing of the deaf man.
+  - the "Common Service Book" (Philadelphia, 1918; commonserviceb00unknuoft), its Table IX, pp. 630-631 (PDF pp. 946-947),
+    by number, with ranges of the book, which are taken hymn by hymn as the Church Book's are.
+  - the Swedish Gospel book of 1921, "Evangelier och epistlar", in the hymnal's printing of 1932 (runeberg.org/psalmbok/1932),
+    read as text on the web, by the page numbers of that site: the hymn it prints after each text of the High Mass, the
+    old Gospel's and those of two new series, in Lent also the Passion texts' (part, lesson).
+  - the Swedish handbook committee's proposal of 1938 (SOU 1938:2), printed pp. 85-91: a hymn for the entrance and one for
+    the gradual of each day.
+  - "Suggested Chief Hymns for ELH" (Bethany Lutheran College, web page): titles only; the numbers are the Evangelical
+    Lutheran Hymnary's.
+  - the Hymn of the Day list of LCMS Worship for "Lutheran Service Book" (2006), for the one-year and the three-year
+    lectionary (part). It replaces the forty hymns that the Hymn of the Day conflation table gives that book
+    (parse_hotd_selnecker.py), every one of which it has.
+  - LCMS Worship's hymn suggestions for the one-year lectionary, 2024-25, by their places in the service.
+  - the two hymns of the week of each Sunday and holy day in the Evangelical Church in Germany's "Ordnung gottesdienstlicher
+    Texte und Lieder" (2018), from the Amtsblatt der VELKD, pp. 570-578.
+  hymns.db has all their rows, hymns.xlsx those of WORKBOOK_PARTS. New to the database: the three-year lectionary's
+  Propers, the days of St Joseph, St Timothy and St James of Jerusalem, 'Christian Education', and Germany's two days of
+  remembrance (27 Jan and 9 Nov). Appendix 8.A does not count them (LATER in appendix_8a.py).
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -1094,6 +1116,25 @@ LISTS = [
      'its list of hymns on the Gospels and Epistles of the Sundays and feasts', {'Hail Day (Hagelfeier)', 'Harvest Festival'}),
     ('Swedish Psalmbok (1819)', 'Swedish_1819_Psalmbok_Register.csv',
      'its list of psalms for the High Mass texts of the church year', set()),
+    ('Ohio Synod Evangelical Lutheran Hymnal (1908)', 'Ohio_1908_Gospels_and_Epistles.csv',
+     'its lists of hymns for the Epistles and Gospels', set()),
+    ('Common Service Book (1918)', 'Common_Service_Book_1918_Table.csv',
+     'its table of hymns for the Sundays and festivals', set()),
+    ('Swedish Gospel book (1921)', 'Swedish_1921_Evangeliebok.csv', 'its hymns after the High Mass texts',
+     {'Day of Repentance (Bußtag)', 'Missions'}),
+    ('Swedish handbook proposal (1938)', 'Swedish_1938_Handbook_Proposal.csv',
+     'its list of hymns for the entrance and the gradual', {'Day of Repentance (Bußtag)', 'Missions'}),
+    ('ELH chief hymns (Bethany Lutheran College)', 'ELH_Chief_Hymns.csv', 'its list of suggested chief hymns', set()),
+    ('Lutheran Service Book (2006)', 'LSB_Hymn_of_the_Day.csv', "LCMS Worship's Hymn of the Day list",
+     {'Christian Education', 'Easter Wednesday', 'Harvest Festival', 'Holy Monday', 'Holy Tuesday', 'Holy Wednesday',
+      'Missions', *(f'Proper {n}' for n in range(3, 30)), 'St Barnabas (11 June)', 'St James of Jerusalem (23 Oct)',
+      'St Joseph (19 March)', 'St Luke (18 Oct)', 'St Mark (25 April)', 'St Timothy (24 Jan)'}),
+    ('LCMS hymn suggestions (2024-25)', 'LCMS_2024-25_Hymn_Suggestions.csv',
+     "LCMS Worship's suggestions for the one-year lectionary", set()),
+    ('EKD hymns of the week (2018)', 'EKD_2018_Hymns_of_the_Week.csv', 'the Ordnung gottesdienstlicher Texte und Lieder',
+     {'Commemoration of the dead', 'Day of Repentance (Bußtag)', 'Harvest Festival', 'St Luke (18 Oct)',
+      'St Mark (25 April)', 'St Nicholas (6 Dec)', 'Remembrance of the November pogroms (9 Nov)',
+      'Remembrance of the victims of National Socialism (27 Jan)'}),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
@@ -1212,16 +1253,29 @@ GOERLITZ = 'Görlitz hymnal (1807)'
 MAGDEBURG = 'Magdeburg hymnal (1817)'
 LUENEBURG_1800 = 'Lüneburg hymnal (1800)'
 SWEDISH_1819 = 'Swedish Psalmbok (1819)'
+# eight lists of the twentieth and twenty-first centuries; loaded after Appendix 8.A was frozen, and so not counted in it
+# (LATER in appendix_8a.py; Lutheran Service Book is there among the MODERN)
+OHIO_1908 = 'Ohio Synod Evangelical Lutheran Hymnal (1908)'
+COMMON_SERVICE = 'Common Service Book (1918)'
+SWEDISH_1921 = 'Swedish Gospel book (1921)'
+SWEDISH_1938 = 'Swedish handbook proposal (1938)'
+ELH = 'ELH chief hymns (Bethany Lutheran College)'
+LSB = 'Lutheran Service Book (2006)'
+LCMS_2024 = 'LCMS hymn suggestions (2024-25)'
+EKD = 'EKD hymns of the week (2018)'
 NO_SCAN = {MANCELIUS}      # read in a transcription without page images: its rows give the book's page alone
+WEB = {ELH, SWEDISH_1921}  # read as text on the web: the hymn's number, and the web edition's page where it has pages
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
 # the places in the service (or the lessons) that the workbook takes of a list whose every one hymns.db has: the chief
-# hymn's; the High Mass's; the old Gospel's
+# hymn's; the High Mass's; the old Gospel's; the gradual; the hymn of the day; the one-year lectionary's
 WORKBOOK_PARTS = {KERN: ('chief hymn', 'chief and closing hymn', 'opening, chief or closing hymn'),
                   ALTENHAUSEN: ('chief hymn', 'opening or chief hymn'),
                   RINGWALDT: ('Gospel song', 'another song', 'prayer, a hymn in later books'),
-                  NORWEGIAN_SYNOD: ('High Mass', ''), SWEDISH_1819: ('old Gospel',)}
+                  NORWEGIAN_SYNOD: ('High Mass', ''), SWEDISH_1819: ('old Gospel',),
+                  SWEDISH_1921: ('old Gospel',), SWEDISH_1938: ('gradual',), LCMS_2024: ('of the day',),
+                  LSB: ('one-year', 'one-year and three-year')}
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
@@ -1247,6 +1301,8 @@ def source(witness, via, e):
         page = f'page missing from the scan; 1899 printing, PDF p. {e["pdf_page_1899"]}'
     elif witness in NO_SCAN:
         return f'{witness} (via {via}; item {e["seq"]}, {series}p. {e["page"]})'
+    elif witness in WEB:
+        return f'{witness} (via {via}; item {e["seq"]}, {series}no. {e["number"]}{", p. " + e["page"] if e["page"] else ""})'
     else:
         page = 'page missing from the scan'
     if e['number']:

@@ -49,6 +49,9 @@ NOT_LUTHERAN = {
     'Alford, The Year of Praise (1867)': 'Anglican',
     'The Hymnal Companion to the Book of Common Prayer (1877)': 'Anglican',
     'Westminster Abbey Hymn-Book (1883)': 'Anglican',
+    'Book of Common Praise (1908)': 'Anglican',
+    'Living Church Annual, Table of Hymns (1914)': 'Anglican',
+    'The 1662 Book of Common Prayer: International Edition (2021)': 'Anglican',
 }
 
 def tradition(witness):

@@ -113,6 +113,12 @@ LISTS = [
     ('Westminster Abbey Hymn-Book (1883)', 'Westminster_Abbey_Hymn_Book_1883.csv',
      'its hymns under their Sundays and holy days',
      {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday', 'St Mark (25 April)', 'St Barnabas (11 June)', 'St Luke (18 Oct)', "Saints' days (common)", 'Ember weeks'}),
+    ('Book of Common Praise (1908)', 'Book_of_Common_Praise_1908.csv',
+     'its hymns for Sundays and holy days', set()),
+    ('Living Church Annual, Table of Hymns (1914)', 'Living_Church_Annual_1914.csv',
+     'its table of hymns for the church year, morning and evening', {'St Barnabas (11 June)'}),
+    ('The 1662 Book of Common Prayer: International Edition (2021)', 'BCP_1662_International_Index.csv',
+     'its liturgical index of hymns, the Epistles and Gospels', set()),
 ]
 # of the lists that name several places in the service, the uses that the workbooks take (export_xlsx.load);
 # hymns.db has them all
@@ -129,6 +135,8 @@ WORKBOOK_USES = {
     'Mercer, The Church Psalter and Hymn Book (1864)': MORNING,
     'Green, A Book of Church Hymns (1865)': ('Morning', ''),            # Advent's three are marked morning, any time, evening
     'Alford, The Year of Praise (1867)': ('First hymn, the Introit', ''),               # '': the days with one hymn
+    'Book of Common Praise (1908)': ('',),                              # not those for solos or anthems of small choirs
+    'Living Church Annual, Table of Hymns (1914)': MORNING + ('Morning, fourth hymn',),
 }
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')

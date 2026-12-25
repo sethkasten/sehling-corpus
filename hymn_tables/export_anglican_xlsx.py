@@ -184,6 +184,16 @@ LISTS = [
   "The English Hymnal (London, 1906): its table 'Hymns arranged for Sundays and Holy Days' gives hymns for "
   "Mattins, the Holy Communion, Evensong and the procession. The first hymn of the Holy Communion, sung before the "
   "Gospel (often the medieval sequence), is given."),
+ ('Book of Common Praise (1908)', 'Book of Common Praise 1908', '1908', 'Church of England in Canada',
+  "The Book of Common Praise, being the Hymn Book of the Church of England in Canada (1908): its 'Hymns for Sundays "
+  "and Holy Days' suggests eight to ten hymns for each Sunday, without places in the service, to 'help to introduce new "
+  "hymns and prevent too frequent repetition'. The hymns are given; the two to four a day that it suggests as solos or "
+  "anthems for small choirs are not. It leaves the saints' days to the book's table of contents."),
+ ('Living Church Annual, Table of Hymns (1914)', 'Living Church Annual 1914', '1914', 'Episcopal Church (USA)',
+  "'A Table of Hymns for 1914', in The Living Church Annual (Milwaukee: The Young Churchman Co., 1914): four hymns for "
+  "the morning and four for the evening of each Sunday and holy day of that year, by number in the Hymnal of 1892. The "
+  "hymns of the morning are given. The hymns printed for 18 October as the nineteenth Sunday after Trinity are those of "
+  "Saint Luke, whose day it was, and stand on his day."),
  ('Lowrie, A Yearly Table of Hymns (1917)', 'Lowrie 1917', '1917', 'Episcopal Church (USA)',
   "Walter Lowrie, 'A Yearly Table of Hymns', in The Living Church Annual and Churchman's Almanac for 1917 "
   "(Milwaukee): the table he used at St Paul's Church in Rome, five hymns for the morning service and five for "
@@ -204,6 +214,11 @@ LISTS = [
  ('The Hymnal 1940 (Episcopal Church)', 'Hymnal 1940', '1940', 'Episcopal Church (USA)',
   "The Hymnal 1940 of the Protestant Episcopal Church in the U.S.A.: its 'Liturgical Index. Hymns Suggested for "
   "the Services of the Church Year'. The Sequence hymn of the Holy Communion is given."),
+ ('The 1662 Book of Common Prayer: International Edition (2021)', '1662 International Edition', '2021', 'Anglican (USA)',
+  "'Liturgical Index of Hymns: For the Propers in The 1662 Book of Common Prayer: International Edition' (InterVarsity "
+  "Press, web document): one hymn that suits each lesson of Morning and Evening Prayer and each Epistle and Gospel. The "
+  "hymns for the Epistle and the Gospel are given, without those of Morning and Evening Prayer. The index is unfinished "
+  "and ends at the fifth Sunday in Lent."),
 ]
 SHORT = {w: s for w, s, _y, _c, _d in LISTS}
 ORDER = {w: i for i, (w, *_rest) in enumerate(LISTS)}

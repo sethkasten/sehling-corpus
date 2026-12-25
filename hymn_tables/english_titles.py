@@ -39,11 +39,13 @@ NAMED = ('certain', 'probable')
 
 # the Lutheran witnesses that name their hymns in English (the Anglican lists all do)
 ENGLISH_LUTHERAN = {
- 'Augustana Service Book and Hymnal, Supplement (2022)', 'Church Book (1868)', 'Eckardt, The Lutheran Propers', 'Gehrke',
+ 'Augustana Service Book and Hymnal, Supplement (2022)', 'Church Book (1868)', 'Common Service Book (1918)',
+ 'ELH chief hymns (Bethany Lutheran College)', 'Eckardt, The Lutheran Propers', 'Gehrke',
  'Hymn of the Week (SBH, 1965)', 'Judisch', 'Krusemark, Even Year', 'Krusemark, Every Year',
  'Krusemark, Odd Year', 'Krusemark, Year A', 'Krusemark, Year B', 'Krusemark, Year C',
- 'LCMS Synod selections (2016-17)', 'LSB Hymnal Committee', 'Lutheran Book of Worship (1978)',
- 'Lutheran Service Book (2006)', 'Lutheran Worship (1982)', 'MC (private scheme)', 'Redeemer',
+ 'LCMS Synod selections (2016-17)', 'LCMS hymn suggestions (2024-25)', 'LSB Hymnal Committee', 'Lutheran Book of Worship (1978)',
+ 'Lutheran Service Book (2006)', 'Lutheran Worship (1982)', 'MC (private scheme)',
+ 'Ohio Synod Evangelical Lutheran Hymnal (1908)', 'Redeemer',
  'Reuning', 'SD (private scheme)', 'SELK hymnal', 'Stuckwisch (sword-in-hat list)',
  'Te Laudamus (2024)', 'The Lutheran Hymnary (1913)', 'Zion'}
 
