@@ -1,0 +1,365 @@
+# Four song orders of Sehling's edition, each song keyed by its place in the service, read in the corpus's text
+# (sehling/eko18/eko18.md, eko17/eko17.md, eko12/eko12.md, eko15/eko15.md). write_sehling_places.py makes the lists of it.
+#   # order      # Zweibruecken | Heilbronn | Noerdlingen | Hohenlohe
+#   = day [+ day ...]      one set of songs may serve several days
+#   @ page
+#   ! note                 a note for every song of the day
+#   place: song ~note ; song // song       ";" and, "//" or
+# Not taken: Kyries, introits and Alleluias named by their kind, antiphons, responsories, the litany.
+# Zweibruecken
+= Week 1, Sunday
+@ 337
+morning service, introit: Nun freudt euch, lieben Christen gemein ~the first melody ; Kom, heilliger Geist
+morning service, Creed after the Epistle: Ich glaub an gott
+morning service, before the sermon: Nun bitten wir
+morning service, after the sermon: Herr, wie lanng wilt vergessen
+morning service, close: Christum, unnsern Heylanndt
+afternoon service, introit: Mensch, wiltu leben seliglich ; O Herr, wer wirt wonung haben
+afternoon service, after the Catechism: Der Herr ist mein getreuer hirt
+afternoon service, after the sermon: Ein veste burg
+afternoon service, close: Herre, nun lessestu deinen
+= Week 1, Wednesday
+Wednesday sermon, introit: Erbarm dich mein, O Here gott ; Hilf, Herre gott, dein armen knecht
+Wednesday sermon, after the sermon: Herr gott, dich loben wir
+Wednesday sermon, close: Im friden dein
+= Week 1, Friday
+! After the sermon the order sets the litany.
+Friday sermon, introit: Wo gott, der herr, nit bey uns helt ; Mitten wir im leben
+Friday sermon, close: Erhalt unns, herr
+= Week 1, Saturday
+Saturday Vespers, before the lesson: Da Israel auß Egipten ; Christ, der du bist
+Saturday Vespers, after the lesson: Mein seel erhebt den Herren und main geist
+Saturday Vespers, close: Gib fridt zu unnser zeit
+= Week 2, Sunday
+morning service, introit: Es seind doch selig ; O Herre gott, begnade mich
+morning service, Creed after the Epistle: Wir glauben all
+morning service, before the sermon: Nun bitten wir
+morning service, after the sermon: Wer gott nit mit uns
+morning service, close: Danckh sagen wir
+afternoon service, introit: Es spricht der unweisen mundt wol ; Dis seind die Heillgen zehen
+afternoon service, after the Catechism: Nun welche hie ir hoffnung
+afternoon service, after the sermon: Es wöll uns gott gnedig sein
+afternoon service, close: Mit fridt unnd freudt
+= Week 2, Wednesday
+Wednesday sermon, introit: Auß difer not ; An wasser flüssen
+Wednesday sermon, after the sermon: Herr gott, dich loben wir
+Wednesday sermon, close: Christum, unsern heylanndt
+= Week 2, Friday
+! After the sermon the order sets the litany.
+Friday sermon, introit: Ich ruf zu dir, Herr Jesu Crist ; Mitten wir im leben
+Friday sermon, close: Herr, nun lessestu
+= Week 2, Saturday
+@ 338
+Saturday Vespers, before the lesson: Herr Crist, der einig gottes son ; Gelobt seie der herr
+Saturday Vespers, after the lesson: Mein seel erhebt den herren mein
+Saturday Vespers, close: Im friden dein
+= Week 3, Sunday
+morning service, introit: Herr gott, der du erforschest mich
+morning service, Creed after the Epistle: Ich glaub in gott
+morning service, before the sermon: Nun bitten wir
+morning service, after the sermon: Ach gott, von himel ~the other melody
+morning service, close: Erhalt uns, herr
+afternoon service, introit: Durch adams fall ist gantz verderbt ; Vatter unser im Himelreich
+afternoon service, after the Catechism: Der thorricht spricht
+afternoon service, after the sermon: Ach gott, wie lanng vergissest mein
+afternoon service, close: Gib fridt zu unnser zeit
+= Week 3, Wednesday
+Wednesday sermon, introit: Es ist das hail uns khomen
+Wednesday sermon, after the sermon: Herr gott, dich loben wir
+Wednesday sermon, close: Danckh sagen wir alle
+= Week 3, Friday
+! After the sermon the order sets the litany.
+Friday sermon, introit: Auß difer not ~the other melody ; Mitten wir im leben
+Friday sermon, close: Mit fridt unnd freudt
+= Week 3, Saturday
+Saturday Vespers, before the lesson: Nun freud euch, lieben ~the other melody ; Der du bist drey
+Saturday Vespers, after the lesson: Mein seel erhebt den herren und mein
+Saturday Vespers, close: Christum, unsern heylanndt
+= Ordinary Sundays
+during Communion: Isaia, dem Propheten ~on high feasts besides the day's songs, on Sundays in place of the songs after the sermon ; Got sey gelobet ; Jesus Cristus, unser heilannd, der von uns ; O lam gottes
+afternoon service, at a baptism: Christ, unnser Herr, zum Jordan kam ~in place of one of the day's songs
+= Wednesdays and Fridays
+weekday sermon, close, at a baptism: Christ, unser herr, zum Jordan kam
+= Wedding
+wedding: Woll dem, der in gottes forchten steet ; Wo gott zum hauß nit ~for a wedding on a Monday ; Wo das hauß nit bauet ~for a wedding on a Monday
+= Burial
+@ 339
+burial: Mitten wir im leben seindt ; Nun last uns den leib begraben ; Mit frid und freudt ~if need be ; Im friden dein ~if need be ; Herr, nun lessestu deinen ~if need be
+= Easter
+morning service, introit: Christ lag in todtes bannden ; Es ist das hail uns khomen her
+morning service, after the Epistle: Jhesus Cristus, unser heilanndt
+morning service, before the sermon: Christ ist erstannden
+morning service, after the sermon: Also heillig ist diser tag
+morning service, close: Dannckh sagen wir alle
+morning service, during Communion: Jesus Christus, unnser Heylanndt, der fur uns ; Got sey gelobet ; Ich dannckh dem herrn ; O lamb gottes, unschuldig
+afternoon service, introit: Nun freudt euch, lieben Christen gemain ; Christ lag in todes bannden
+afternoon service, after the Catechism: Jesus Christus, unnser heilanndt
+afternoon service, after the sermon: Also haillig ist diser tag
+afternoon service, close: Christum, unsern heillanndt
+= Easter Monday
+! Easter Tuesday and the Sundays from Quasimodogeniti to Cantate are kept in the same way, "mutatis mutandis", with other psalms mixed in at times.
+morning service, introit: Gelobet sey der Herr ; Jesus Christus, unser
+morning service, Creed after the Epistle: Wir glauben all an einen gott
+morning service, before the sermon: Christ ist erstannden
+morning service, after the sermon: Christ lag in todesbanden
+morning service, close: Also hailig ist diser tag
+= Easter to Ascension
+morning service, before the sermon: Christ ist erstannden ~"allemal": always, from Easter to the Ascension
+= Ascension
+morning service, introit: Auf disen tag, so denckhen wir ; Nun freudt euch
+morning service, Creed after the Epistle: Wir glauben alle
+morning service, before the sermon: Christ fur gen Himel
+morning service, after the sermon: Gott, der vatter, won
+morning service, close: Gib fridt zu unnser zeit
+afternoon service, introit: Es ist das Hail ; Mensch, wiltu leben seliglich
+afternoon service, after the Catechism: Mein seel erhebt den Herren mein
+afternoon service, after the sermon: Auf disen tag, so denckhen wir
+afternoon service, close: Danckh sagen wir alle
+= Sunday after Ascension (Exaudi)
+! Sung as on the Ascension, but for the songs that the order names.
+morning service, introit: Auf disen tag, so denckhen wir ~by reference ; Nun freudt euch ~by reference
+morning service, Creed after the Epistle: Wir glauben alle ~by reference
+morning service, before the sermon: Christ fur gen Himel ~by reference
+morning service, after the sermon: Der thoricht spricht, es ist
+morning service, close: Gib fridt zu unnser zeit ~by reference
+afternoon service, before the Catechism: Vatter unser im himelreich
+afternoon service, after the Catechism: Mein seel erhebt den Herren mein ~by reference
+afternoon service, after the sermon: Auf disen tag, so denckhen wir ~by reference
+afternoon service, close: Im friden dein
+= Pentecost
+morning service, introit: Khom, Hailliger gaist, Herre gott ; Es ist das hail unns
+morning service, Creed after the Epistle: Wir glauben alle
+morning service, before the sermon: Nun bitten wir
+morning service, after the sermon: Got, der vatter, won unns bey
+morning service, close: Danckh sagen wir alle
+@ 340
+morning service, during Communion: Jesus Christus, unnser Heylanndt, der fur uns ~as on Easter Day ; Got sey gelobet ~as on Easter Day ; Ich dannckh dem herrn ~as on Easter Day ; O lamb gottes, unschuldig ~as on Easter Day
+afternoon service, introit: Kom heilliger geist ; Da Israel auß egibten zog
+afternoon service, after the Catechism: Mensch, wiltu leben
+afternoon service, after the sermon: Mein seel erhebt den herren
+afternoon service, close: Mit fridt unnd freudt
+= Pentecost Monday
+morning service, introit: Kom, heilliger geist ~with another psalm that the schoolmaster may choose
+morning service, Creed after the Epistle: Ich glaub in gott
+morning service, before the sermon: Nun bitten wir
+morning service, after the sermon: Wo das haus nit baut der herr
+morning service, close: Cristum, unsern heillanndt
+= Pentecost Tuesday
+morning service, introit: Kom, heilliger geist ~with another psalm that the schoolmaster may choose
+morning service, Creed after the Epistle: Wir glauben
+morning service, before the sermon: Nun bitten wir
+morning service, after the sermon: Auß tifer not
+morning service, close: Herre, nun lessestu
+= Trinity Sunday
+morning service, introit: Gott, der vatter, won uns bey ; Es woll uns gott gnedig sein
+morning service, Creed after the Epistle: Ich glaub in gott
+morning service, before the sermon: Nun bitten wir
+morning service, after the sermon: Der du bist drey in einigkhait
+morning service, close: Danckh sagen wir
+afternoon service, introit: Vatter unnser im himel ; Diß seind die heiligen
+afternoon service, after the Catechism: Mein seel erhebt den herren unnd
+afternoon service, after the sermon: Der du bist drey in einigkhait
+afternoon service, close: Im friden dein
+= Trinity season
+morning service, before the sermon: Nun bitten wir ~every Sunday from Pentecost until Christmas
+= Advent
+morning service, introit: Nun khom, der heiden heilanndt ~with the songs of the three weeks' order
+= Christmas
+morning service, introit: Christum wir sollen loben schon ; Nun khom der heiden heilanndt
+morning service, after the Confession: Gelobet seistu, Jesu Christ
+morning service, after the Epistle: Der tag, der ist so freudennreich
+morning service, before the sermon: Ein kindelin so lobelich
+morning service, after the sermon: Von himel kham der Engel schar
+morning service, close: Danckh sagen wir
+afternoon service, introit: Von himel hoch, da kham ich her ; Gelobet seistu
+afternoon service, after the Catechism: Puer natus in Betlehem
+afternoon service, after the sermon: In dulci iubilo
+afternoon service, close: Danckh sagen wir
+= Christmas to Purification
+morning service, before the sermon: Das kindelin ~always, until the Purification; from then until Easter *Nun bitten wir*
+= New Year (Circumcision)
+with the Christmas songs: In friden dein ; Herr, nun lessestu
+# Heilbronn
+= Advent
+@ 320
+Vespers, hymn: Veni redemptor gentium ~on Saturdays and Sundays
+= Christmas Eve
+Vespers, hymn: A solis ortus cardine ~one stanza sung and one played in turn
+= Christmas
+Vespers, hymn: A solis ortus
+Vespers, after the sermon: Dies est letitiae ~in German and in Latin, with the organ; or the German Magnificat
+@ 323
+Mass, Creed after the sermon: Wir glauben all ~"Glaub (deutsch mit Orgel)"
+Mass, during Communion: A solis ortus ~in Latin and in German, with the organ // Te deum laudamus ~when there are many communicants
+= St Stephen (26 Dec) + St John the Evangelist (27 Dec) + Sunday after Christmas + New Year (Circumcision)
+@ 320
+Vespers, hymn: A solis ortus ~as on Christmas Day
+Vespers, after the sermon: Dies est letitiae ~as on Christmas Day
+@ 323
+Mass, before the sermon: Quare fremuerunt ~the psalm, in Latin and in German, with the organ
+Mass, after the sermon: Dies est laetitiae ~in Latin and in German, and on the organ
+= Epiphany
+@ 320
+Vespers on the eve, hymn: Hostis Herodes
+@ 323
+Mass, after the sermon: Dies est laetitiae ~"wie am Jahrtag": as on New Year's Day
+= Epiphany season
+@ 320
+Vespers, hymn: Corde natus ex parentis ~on the Saturdays and Sundays from the Epiphany to Septuagesima
+= Septuagesima + Sexagesima + Quinquagesima (Estomihi)
+@ 320
+Vespers, hymn: Dies absoluti ~on the Saturday and the Sunday
+= Lent 1 (Invocavit)
+@ 321
+Vespers, hymn: Audi benigne conditor
+= Lent 2 (Reminiscere) + Lent 3 (Oculi)
+Vespers, hymn: Christe, qui lux
+= Lent 4 (Laetare)
+Vespers, hymn: Vexilla regis
+= Palm Sunday
+Vespers, hymn: Rex Christe factor omnium
+@ 324
+Mass, Creed after the sermon: Wir glauben all ~"Glaub, wie oben"
+Mass, during Communion: Gloria laus // Pange lingua ~if the Communion is long
+= Maundy Thursday
+@ 321
+Vespers, after the sermon: Rex Christe
+= Good Friday
+Vespers, after the sermon: Crux fidelis
+= Easter
+Vespers, after the sermon: Victimae paschali ; Christ ist erstanden
+@ 324
+Mass, Creed after the sermon: Wir glauben all ~"Glaub, deutsch und mit der Orgel"
+Mass, after the sermon: Victimae ~on the organ, in Latin and in German ; Christ ist erstanden
+Mass, during Communion: Te deum laudamus
+= Easter Monday
+@ 321
+Vespers, after the sermon: Victimae paschali ; Christ ist erstanden
+@ 324
+Mass, after the sermon: Victimae ; Christ ist erstanden
+= Easter Tuesday
+Mass, after the sermon: Victimae ; Christ ist erstanden
+= Easter to Ascension
+@ 321
+Vespers, hymn: Ad coenam agni // Vita sanctorum
+@ 324
+Mass, Creed after the sermon: Wir glauben all ~"Glaub"
+Mass, after the sermon: Victimae ~the sequence, on the Sundays from Easter to Pentecost
+= Ascension
+@ 321
+Vespers, hymn: Festum nunc celebre ~on the eve and on the day
+@ 325
+Mass, after the sermon: Summi triumphum regis ~the sequence // Festum nunc celebre
+= Pentecost
+@ 321
+Vespers, hymn: Veni creator ~on the eve and the week after it
+@ 325
+Mass, before the sermon: Veni sancte ~in Latin, on the organ
+Mass, Creed after the sermon: Wir glauben all ~"Glaub wie oben"
+Mass, after the sermon: Veni sancte Spiritus ~the sequence, in Latin, on the organ ; Nun bitten wir den Heiligen Geist
+Mass, during Communion: Te deum laudamus ~when there are many communicants
+= Trinity season
+@ 321
+Vespers, hymn: O lux beata Trinitas
+= Purification of Mary (2 Feb)
+@ 322
+Vespers, hymn: Quod chorus vatum ~before its stanza *Tu libens votis*, which is left out
+= Annunciation (25 March)
+Vespers, hymn: Sit porta
+= All Saints (1 Nov)
+Vespers, hymn: Rex gloriose ~or the responsory *Te sanctum dominum*
+@ 326
+after the sermon: Es woll uns Gott gnädig sein ~or one of two responsories
+= Common of Apostles
+@ 325
+Mass, after the sermon: Clare sanctorum ~the sequence
+= St Kilian (8 July)
+Mass, after the sermon: Aus tiefer Not
+= Ordinary Sundays
+@ 323
+Mass, during Communion: Pange lingua ~in Latin and in German, with the organ; or the Sanctus or the Agnus Dei // Te deum laudamus ~on high feasts or with many communicants, in German and in Latin
+Mass, close: Grates nunc omnes ~on the organ ; Dank sagen wir alle ~sung in Latin and in German
+after the common prayer: Es woll uns Gott genedig sein ; Aus tiefer Not ; Quare fremuerunt ~"Warum toben"
+# Noerdlingen
+= Advent 1
+@ 378
+Vespers, hymn: Veni, redemptor gentium
+= Advent 2
+Vespers, hymn: Veni, redemptor gentium ~"ut supra"
+= Advent 3
+Vespers, hymn: Conditor alme siderum
+= Advent 4
+Vespers, hymn: Conditor alme siderum ~"ut supra"
+= Christmas
+Vespers, hymn: A solis ortus ~until the Epiphany
+= Epiphany + Epiphany 1
+Vespers, hymn: Hostis Herodes
+= Septuagesima
+Vespers, hymn: Corde natus
+= Sexagesima
+Vespers, hymn: Corde natus ~"ut supra"
+= Lent 1 (Invocavit)
+@ 379
+Vespers, hymn: Christe, qui lux es et dies
+= Lent 2 (Reminiscere) + Lent 3 (Oculi) + Lent 4 (Laetare)
+Vespers, hymn: Christe, qui lux es et dies ~"H manet usque ad festum Palmarum"
+= Lent 5 (Judica) + Palm Sunday
+Vespers, hymn: Vexilla regis
+= Easter
+Vespers, hymn: Vita sanctorum // Ad caenam agni
+= Easter 1 (Quasimodogeniti) + Easter 2 (Misericordias Domini) + Easter 4 (Cantate) + Easter 5 (Rogate)
+Vespers, hymn: Vita sanctorum ~"ut supra" // Ad caenam agni ~"ut supra"
+= Ascension
+Vespers, hymn: Festum nunc celebre
+= Sunday after Ascension (Exaudi)
+Vespers, hymn: Festum nunc celebre ~"ut supra in festo Ascensionis"
+= Pentecost
+Vespers, hymn: Veni, creator Spiritus
+= Trinity Sunday + Trinity 1 + Trinity 2
+Vespers, hymn: O lux, beata Trinitas ~"per tres hebdomadas"
+# Hohenlohe
+= Christmas
+@ 653
+at the start, before the lesson: Der tag, der ist so freydenreich ; Gelobet seistu Jesu Christ ; Von himel hoch ; Vom himel kam ; Ein kind geborn zue
+after the lesson, before the sermon: Ein kind geboren ; Ein kindelein so löbenlich
+@ 654
+after the sermon: Ein kind geborn ; Herr Christ, der einig
+= Maundy Thursday + Good Friday
+! "Wan man den Paßion predigt", "Zum Paßion": the Passion was preached on these two days (Sehling's n. 4).
+@ 653
+at the start, before the lesson: O mensch bewein dein sünde
+@ 654
+after the sermon: Wir danken dir, lieber Herr // O lamb Gottes
+= Easter
+@ 653
+at the start, before the lesson: Christ lag in todtes ; Jesus ist ein süeßer nam
+after the lesson, before the sermon: Christ ist erstanden
+@ 654
+after the sermon: Christ ist erstanden ; Jesus Christus, unser heiland
+= Ascension
+@ 653
+at the start, before the lesson: Auf disen tag, so denken wir
+@ 654
+after the sermon: Christ fur gen himel ; Nun ihr völker all ~Psalm 47 in Lobwasser's version
+= Pentecost
+@ 653
+at the start, before the lesson: Komm, Heyliger Geist
+@ 654
+after the sermon: Nun bitten wir ; Christ fur gehn himel ~so printed, though it is the Ascension's song
+= St John the Baptist (24 June)
+@ 653
+at the start, before the lesson: Gebenedeit sey Gott der Herr
+= Annunciation (25 March)
+at the start, before the lesson: Mein seel erhebt
+= Advent
+at the start, before the lesson: Nun komm der heyden
+= Ordinary Sundays
+after the lesson, before the sermon: Nun bitten wir // Wir glauben all // Ich glaub an Gott // Es ist das heyl uns ~its last two stanzas, *Sei Lob und Ehr*, when the hymn was sung before the lesson // Herr Christ, der einig ~if it fits the sermon // Auß tieffer nott ~if it fits the sermon // Nun welche hie ir hoffnung ~if it fits the sermon // Ir lieben christen freyet euch nun ~when the sermon is on the Last Day; the rest of it after the sermon
+@ 654
+after the sermon, when there are many communicants: Danksagen wir alle
+= Fridays
+! The Friday sermon, with the litany after it.
+@ 655
+Friday sermon, before the lesson: O Herre Gott, begnade mich ; Erbarm dich mein, o Herre Gott
+Friday sermon, after the lesson: O Gott, du höchster gnadenhort // O Herr, wer wird wohnnung // Ach Gott, wie lang // Herr wie lang wilt vergessen
+Friday sermon, after the sermon: Erhalt uns Herr ~with *Verleih uns Frieden*

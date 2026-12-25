@@ -3,7 +3,7 @@
 NOT_LUTHERAN: the lists of the Church of England and the churches in communion with it ('Anglican') and of
 the Moravian Church ('Moravian'), loaded for comparison and flagged so that they are not taken for
 Lutheran ones. export_xlsx.py shows the flag (the Witnesses sheet's Tradition column, and a mark after
-the witness's name in Compare by day and the Matrix), and appendix_8a.py counts no witness that is not
+the witness's name in the by-day sheets and the Matrix), and appendix_8a.py counts no witness that is not
 Lutheran, whatever its date.
 
     py hymn_tables/traditions.py      writes the flag of every witness into hymns.db (witness_traditions);

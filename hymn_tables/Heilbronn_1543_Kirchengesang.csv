@@ -1,0 +1,79 @@
+seq,day_printed,day,reading,part,choice,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,Advent,Advent,,"Vespers, hymn",,,320,,Veni redemptor gentium,"Come, redeemer of the nations",,Latin,certain,Veni redemptor gentium,,,,On Saturdays and Sundays.
+2,Christmas Eve,Christmas Eve,,"Vespers, hymn",,,320,,A solis ortus cardine,From the hinge of the rising sun,,Latin,certain,A solis ortus cardine,,,,One stanza sung and one played in turn.
+3,Christmas,Christmas,,"Vespers, hymn",,,320,,A solis ortus,From the hinge of the rising sun,,Latin,certain,A solis ortus cardine,,,,
+4,Christmas,Christmas,,"Vespers, after the sermon",,,320,,Dies est letitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"In German and in Latin, with the organ; or the German Magnificat. Heilbronn sings its Latin, or both."
+5,Christmas,Christmas,,"Mass, Creed after the sermon",,,323,,Wir glauben all,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,"""Glaub (deutsch mit Orgel)""."
+6,Christmas,Christmas,,"Mass, during Communion",or,,323,,A solis ortus,From the hinge of the rising sun,,Latin,certain,A solis ortus cardine,,,,"In Latin and in German, with the organ. One of several songs that the order gives for this place."
+7,Christmas,Christmas,,"Mass, during Communion",or,,323,,Te deum laudamus,"We praise thee, O God",,Latin,certain,Te Deum laudamus,,,,When there are many communicants. One of several songs that the order gives for this place.
+8,St Stephen (26 Dec),St Stephen (26 Dec),,"Vespers, hymn",,,320,,A solis ortus,From the hinge of the rising sun,,Latin,certain,A solis ortus cardine,,,,As on Christmas Day.
+9,St John the Evangelist (27 Dec),St John the Evangelist (27 Dec),,"Vespers, hymn",,,320,,A solis ortus,From the hinge of the rising sun,,Latin,certain,A solis ortus cardine,,,,As on Christmas Day.
+10,Sunday after Christmas,Sunday after Christmas,,"Vespers, hymn",,,320,,A solis ortus,From the hinge of the rising sun,,Latin,certain,A solis ortus cardine,,,,As on Christmas Day.
+11,New Year (Circumcision),New Year (Circumcision),,"Vespers, hymn",,,320,,A solis ortus,From the hinge of the rising sun,,Latin,certain,A solis ortus cardine,,,,As on Christmas Day.
+12,St Stephen (26 Dec),St Stephen (26 Dec),,"Vespers, after the sermon",,,320,,Dies est letitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"As on Christmas Day. Heilbronn sings its Latin, or both."
+13,St John the Evangelist (27 Dec),St John the Evangelist (27 Dec),,"Vespers, after the sermon",,,320,,Dies est letitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"As on Christmas Day. Heilbronn sings its Latin, or both."
+14,Sunday after Christmas,Sunday after Christmas,,"Vespers, after the sermon",,,320,,Dies est letitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"As on Christmas Day. Heilbronn sings its Latin, or both."
+15,New Year (Circumcision),New Year (Circumcision),,"Vespers, after the sermon",,,320,,Dies est letitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"As on Christmas Day. Heilbronn sings its Latin, or both."
+16,St Stephen (26 Dec),St Stephen (26 Dec),,"Mass, before the sermon",,,323,,Quare fremuerunt,Why do the heathen rage,Quare fremuerunt gentes,Latin,certain,,,,,"The psalm, in Latin and in German, with the organ. Psalm 2, a psalm, not a hymn: ""Quare fremuerunt - Warum toben""."
+17,St John the Evangelist (27 Dec),St John the Evangelist (27 Dec),,"Mass, before the sermon",,,323,,Quare fremuerunt,Why do the heathen rage,Quare fremuerunt gentes,Latin,certain,,,,,"The psalm, in Latin and in German, with the organ. Psalm 2, a psalm, not a hymn: ""Quare fremuerunt - Warum toben""."
+18,Sunday after Christmas,Sunday after Christmas,,"Mass, before the sermon",,,323,,Quare fremuerunt,Why do the heathen rage,Quare fremuerunt gentes,Latin,certain,,,,,"The psalm, in Latin and in German, with the organ. Psalm 2, a psalm, not a hymn: ""Quare fremuerunt - Warum toben""."
+19,New Year (Circumcision),New Year (Circumcision),,"Mass, before the sermon",,,323,,Quare fremuerunt,Why do the heathen rage,Quare fremuerunt gentes,Latin,certain,,,,,"The psalm, in Latin and in German, with the organ. Psalm 2, a psalm, not a hymn: ""Quare fremuerunt - Warum toben""."
+20,St Stephen (26 Dec),St Stephen (26 Dec),,"Mass, after the sermon",,,323,,Dies est laetitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"In Latin and in German, and on the organ. Heilbronn sings its Latin, or both."
+21,St John the Evangelist (27 Dec),St John the Evangelist (27 Dec),,"Mass, after the sermon",,,323,,Dies est laetitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"In Latin and in German, and on the organ. Heilbronn sings its Latin, or both."
+22,Sunday after Christmas,Sunday after Christmas,,"Mass, after the sermon",,,323,,Dies est laetitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"In Latin and in German, and on the organ. Heilbronn sings its Latin, or both."
+23,New Year (Circumcision),New Year (Circumcision),,"Mass, after the sermon",,,323,,Dies est laetitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"In Latin and in German, and on the organ. Heilbronn sings its Latin, or both."
+24,Epiphany,Epiphany,,"Vespers on the eve, hymn",,,320,,Hostis Herodes,"Herod, thou impious foe",,Latin,certain,Hostis Herodes impie,,,,
+25,Epiphany,Epiphany,,"Mass, after the sermon",,,323,,Dies est laetitiae,It is a day of gladness,,Latin,certain,"Der Tag, der ist so freudenreich",,,,"""wie am Jahrtag"": as on New Year's Day. Heilbronn sings its Latin, or both."
+26,Epiphany season,Epiphany season,,"Vespers, hymn",,,320,,Corde natus ex parentis, Born of the Father's heart,,Latin,certain,Corde natus ex parentis,,,,On the Saturdays and Sundays from the Epiphany to Septuagesima.
+27,Septuagesima,Septuagesima,,"Vespers, hymn",,,320,,Dies absoluti,The days of freedom pass away,,Latin,certain,Dies absoluti praetereunt,,,,On the Saturday and the Sunday.
+28,Sexagesima,Sexagesima,,"Vespers, hymn",,,320,,Dies absoluti,The days of freedom pass away,,Latin,certain,Dies absoluti praetereunt,,,,On the Saturday and the Sunday.
+29,Quinquagesima (Estomihi),Quinquagesima (Estomihi),,"Vespers, hymn",,,320,,Dies absoluti,The days of freedom pass away,,Latin,certain,Dies absoluti praetereunt,,,,On the Saturday and the Sunday.
+30,Lent 1 (Invocavit),Lent 1 (Invocavit),,"Vespers, hymn",,,321,,Audi benigne conditor,"Hear, kindly creator",,Latin,certain,Audi benigne conditor,,,,
+31,Lent 2 (Reminiscere),Lent 2 (Reminiscere),,"Vespers, hymn",,,321,,"Christe, qui lux","Christ, who art the light and the day",,Latin,certain,Christe qui lux es et dies,,,,
+32,Lent 3 (Oculi),Lent 3 (Oculi),,"Vespers, hymn",,,321,,"Christe, qui lux","Christ, who art the light and the day",,Latin,certain,Christe qui lux es et dies,,,,
+33,Lent 4 (Laetare),Lent 4 (Laetare),,"Vespers, hymn",,,321,,Vexilla regis,The banners of the King go forth,,Latin,certain,Vexilla regis prodeunt,,,,
+34,Palm Sunday,Palm Sunday,,"Vespers, hymn",,,321,,Rex Christe factor omnium,"King Christ, maker of all things",,Latin,certain,Rex Christe factor omnium,,,,
+35,Palm Sunday,Palm Sunday,,"Mass, Creed after the sermon",,,324,,Wir glauben all,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,"""Glaub, wie oben""."
+36,Palm Sunday,Palm Sunday,,"Mass, during Communion",or,,324,,Gloria laus,"Glory, praise and honour",,Latin,certain,Gloria laus et honor,,,,One of several songs that the order gives for this place.
+37,Palm Sunday,Palm Sunday,,"Mass, during Communion",or,,324,,Pange lingua,"Sing, my tongue, of the glorious",,Latin,certain,Pange lingua gloriosi,,,,If the Communion is long. One of several songs that the order gives for this place.
+38,Maundy Thursday,Maundy Thursday,,"Vespers, after the sermon",,,321,,Rex Christe,"King Christ, maker of all things",,Latin,certain,Rex Christe factor omnium,,,,
+39,Good Friday,Good Friday,,"Vespers, after the sermon",,,321,,Crux fidelis,Faithful cross,,Latin,certain,Crux fidelis,,,,
+40,Easter,Easter,,"Vespers, after the sermon",,,321,,Victimae paschali,Praises to the paschal victim,,Latin,certain,Victimae paschali laudes,,,,
+41,Easter,Easter,,"Vespers, after the sermon",,,321,,Christ ist erstanden,Christ is risen,,German,certain,Christ ist erstanden,,,,
+42,Easter,Easter,,"Mass, Creed after the sermon",,,324,,Wir glauben all,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,"""Glaub, deutsch und mit der Orgel""."
+43,Easter,Easter,,"Mass, after the sermon",,,324,,Victimae,Praises to the paschal victim,,Latin,certain,Victimae paschali laudes,,,,"On the organ, in Latin and in German."
+44,Easter,Easter,,"Mass, after the sermon",,,324,,Christ ist erstanden,Christ is risen,,German,certain,Christ ist erstanden,,,,
+45,Easter,Easter,,"Mass, during Communion",,,324,,Te deum laudamus,"We praise thee, O God",,Latin,certain,Te Deum laudamus,,,,
+46,Easter Monday,Easter Monday,,"Vespers, after the sermon",,,321,,Victimae paschali,Praises to the paschal victim,,Latin,certain,Victimae paschali laudes,,,,
+47,Easter Monday,Easter Monday,,"Vespers, after the sermon",,,321,,Christ ist erstanden,Christ is risen,,German,certain,Christ ist erstanden,,,,
+48,Easter Monday,Easter Monday,,"Mass, after the sermon",,,324,,Victimae,Praises to the paschal victim,,Latin,certain,Victimae paschali laudes,,,,
+49,Easter Monday,Easter Monday,,"Mass, after the sermon",,,324,,Christ ist erstanden,Christ is risen,,German,certain,Christ ist erstanden,,,,
+50,Easter Tuesday,Easter Tuesday,,"Mass, after the sermon",,,324,,Victimae,Praises to the paschal victim,,Latin,certain,Victimae paschali laudes,,,,
+51,Easter Tuesday,Easter Tuesday,,"Mass, after the sermon",,,324,,Christ ist erstanden,Christ is risen,,German,certain,Christ ist erstanden,,,,
+52,Easter to Ascension,Easter to Ascension,,"Vespers, hymn",or,,321,,Ad coenam agni,Provided for the Lamb's supper,,Latin,certain,Ad coenam agni providi,,,,One of several songs that the order gives for this place.
+53,Easter to Ascension,Easter to Ascension,,"Vespers, hymn",or,,321,,Vita sanctorum,"Life of the saints, glory of the angels",,Latin,certain,Vita sanctorum decus angelorum,,,,One of several songs that the order gives for this place.
+54,Easter to Ascension,Easter to Ascension,,"Mass, Creed after the sermon",,,324,,Wir glauben all,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,"""Glaub""."
+55,Easter to Ascension,Easter to Ascension,,"Mass, after the sermon",,,324,,Victimae,Praises to the paschal victim,,Latin,certain,Victimae paschali laudes,,,,"The sequence, on the Sundays from Easter to Pentecost."
+56,Ascension,Ascension,,"Vespers, hymn",,,321,,Festum nunc celebre,Now the famed festival,,Latin,certain,Festum nunc celebre,,,,On the eve and on the day.
+57,Ascension,Ascension,,"Mass, after the sermon",or,,325,,Summi triumphum regis,The triumph of the highest King,Summi triumphum regis,Latin,certain,,,,,The sequence. One of several songs that the order gives for this place. The sequence of the Ascension.
+58,Ascension,Ascension,,"Mass, after the sermon",or,,325,,Festum nunc celebre,Now the famed festival,,Latin,certain,Festum nunc celebre,,,,One of several songs that the order gives for this place.
+59,Pentecost,Pentecost,,"Vespers, hymn",,,321,,Veni creator,"Come, creator Spirit",,Latin,certain,Veni creator Spiritus,,,,On the eve and the week after it.
+60,Pentecost,Pentecost,,"Mass, before the sermon",,,325,,Veni sancte,"Come, Holy Spirit",,Latin,certain,Veni sancte Spiritus,,,,"In Latin, on the organ."
+61,Pentecost,Pentecost,,"Mass, Creed after the sermon",,,325,,Wir glauben all,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,"""Glaub wie oben""."
+62,Pentecost,Pentecost,,"Mass, after the sermon",,,325,,Veni sancte Spiritus,"Come, Holy Spirit",,Latin,certain,Veni sancte Spiritus,,,,"The sequence, in Latin, on the organ."
+63,Pentecost,Pentecost,,"Mass, after the sermon",,,325,,Nun bitten wir den Heiligen Geist,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+64,Pentecost,Pentecost,,"Mass, during Communion",,,325,,Te deum laudamus,"We praise thee, O God",,Latin,certain,Te Deum laudamus,,,,When there are many communicants.
+65,Trinity season,Trinity season,,"Vespers, hymn",,,321,,O lux beata Trinitas,"O light, blessed Trinity",,Latin,certain,O lux beata Trinitas,,,,
+66,Purification of Mary (2 Feb),Purification of Mary (2 Feb),,"Vespers, hymn",,,322,,Quod chorus vatum,What the venerable choir of prophets once,,Latin,certain,,LH 56,What Once the Rev'rend Choir of Prophets Chanted,,"Before its stanza *Tu libens votis*, which is left out."
+67,Annunciation (25 March),Annunciation (25 March),,"Vespers, hymn",,,322,,Sit porta,The gate of Christ is opened,,Latin,certain,,LH 57,"Christ's Beauteous Portal, Full of Grace",,"Printed ""Sit porta"", for *Fit porta Christi pervia*."
+68,All Saints (1 Nov),All Saints (1 Nov),,"Vespers, hymn",,,322,,Rex gloriose,O glorious King of the martyrs,Rex gloriose martyrum,Latin,certain,,,,,Or the responsory *Te sanctum dominum*.
+69,All Saints (1 Nov),All Saints (1 Nov),,after the sermon,,,326,,Es woll uns Gott gnädig sein,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,Or one of two responsories.
+70,Common of Apostles,Common of Apostles,,"Mass, after the sermon",,,325,,Clare sanctorum,Bright senate of the holy apostles,Clare sanctorum senatus apostolorum,Latin,certain,,,,,The sequence. The sequence of the apostles' days.
+71,St Kilian (8 July),St Kilian (8 July),,"Mass, after the sermon",,,325,,Aus tiefer Not,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+72,Ordinary Sundays,Ordinary Sundays,,"Mass, during Communion",or,,323,,Pange lingua,"Sing, my tongue, of the glorious",,Latin,certain,Pange lingua gloriosi,,,,"In Latin and in German, with the organ; or the Sanctus or the Agnus Dei. One of several songs that the order gives for this place."
+73,Ordinary Sundays,Ordinary Sundays,,"Mass, during Communion",or,,323,,Te deum laudamus,"We praise thee, O God",,Latin,certain,Te Deum laudamus,,,,"On high feasts or with many communicants, in German and in Latin. One of several songs that the order gives for this place."
+74,Ordinary Sundays,Ordinary Sundays,,"Mass, close",,,323,,Grates nunc omnes,Now let us all give thanks,,Latin,certain,Grates nunc omnes,,,,On the organ.
+75,Ordinary Sundays,Ordinary Sundays,,"Mass, close",,,323,,Dank sagen wir alle,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,Sung in Latin and in German.
+76,Ordinary Sundays,Ordinary Sundays,,after the common prayer,,,323,,Es woll uns Gott genedig sein,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+77,Ordinary Sundays,Ordinary Sundays,,after the common prayer,,,323,,Aus tiefer Not,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+78,Ordinary Sundays,Ordinary Sundays,,after the common prayer,,,323,,Quare fremuerunt,Why do the heathen rage,Quare fremuerunt gentes,Latin,certain,,,,,"""Warum toben"". Psalm 2, a psalm, not a hymn: ""Quare fremuerunt - Warum toben""."

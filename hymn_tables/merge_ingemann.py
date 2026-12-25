@@ -10,8 +10,7 @@ the Danish church year, 73 in all: each is headed by its number, its day, the Go
 the day's Gospel. It is not a list of hymns chosen from a hymnal, but it gives each day its hymn,
 and it is loaded as a witness of the Danish church's year in 1825. The hymns are Ingemann's own,
 none a translation, and each is named by its Danish first line, which the transcription takes from
-the text and the book's register, checked against the scan where the two disagree. A modern
-witness, which Appendix 8.A leaves out.
+the text and the book's register, checked against the scan where the two disagree.
 
 The days are those of the Danish church after the reduction of its holy days in 1770, with this
 database's labels. St Stephen's Day is the second day of Christmas, and has two hymns, as Easter
@@ -29,7 +28,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LIST = 'Ingemann_1825_High_Mass_Hymns.csv'
 WITNESS = 'Ingemann, Høimesse-Psalmer (1825)'
 VIA = 'its hymns'
-NEW_DAYS = {'General Prayer Day (Store Bededag)'}
+NEW_DAYS = {'General Prayer Day (Store Bededag)', 'Passiontide'}
 
 def entries():
     return list(csv.DictReader(open(os.path.join(HERE, LIST), encoding='utf-8')))

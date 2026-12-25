@@ -1,0 +1,175 @@
+seq,day_printed,day,reading,part,choice,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,"Week 1, Sunday","Week 1, Sunday",,"morning service, introit",,,337,,"Nun freudt euch, lieben Christen gemein","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,The first melody.
+2,"Week 1, Sunday","Week 1, Sunday",,"morning service, introit",,,337,,"Kom, heilliger Geist","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+3,"Week 1, Sunday","Week 1, Sunday",,"morning service, Creed after the Epistle",,,337,,Ich glaub an gott,I believe in God,,German,certain,Ich glaub an Gott,,,,
+4,"Week 1, Sunday","Week 1, Sunday",,"morning service, before the sermon",,,337,,Nun bitten wir,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+5,"Week 1, Sunday","Week 1, Sunday",,"morning service, after the sermon",,,337,,"Herr, wie lanng wilt vergessen","Lord, how long wilt thou forget me",,German,certain,"Herr, wie lang willst du vergessen mein",,,,
+6,"Week 1, Sunday","Week 1, Sunday",,"morning service, close",,,337,,"Christum, unnsern Heylanndt","Christ, our Savior",,German,certain,"Christum, unsern Heiland",,,,
+7,"Week 1, Sunday","Week 1, Sunday",,"afternoon service, introit",,,337,,"Mensch, wiltu leben seliglich","Man, wouldst thou live blessedly",,German,certain,"Mensch, willst du leben seliglich",,,,
+8,"Week 1, Sunday","Week 1, Sunday",,"afternoon service, introit",,,337,,"O Herr, wer wirt wonung haben","O Lord, who shall have his dwelling",,German,certain,"O Herr, wer wird sein Wohnung han",,,,
+9,"Week 1, Sunday","Week 1, Sunday",,"afternoon service, after the Catechism",,,337,,Der Herr ist mein getreuer hirt,The Lord is my faithful shepherd,,German,certain,Der Herr ist mein getreuer Hirt,,,,
+10,"Week 1, Sunday","Week 1, Sunday",,"afternoon service, after the sermon",,,337,,Ein veste burg,A firm fortress is our God,,German,certain,Ein feste Burg ist unser Gott,,,,
+11,"Week 1, Sunday","Week 1, Sunday",,"afternoon service, close",,,337,,"Herre, nun lessestu deinen","Lord, now lettest thou thy servant",,German,certain,"Herr, nun lässest du deinen Diener",,,,
+12,"Week 1, Wednesday","Week 1, Wednesday",,"Wednesday sermon, introit",,,337,,"Erbarm dich mein, O Here gott","Have mercy on me, O Lord God",,German,certain,"Erbarm dich mein, o Herre Gott",,,,
+13,"Week 1, Wednesday","Week 1, Wednesday",,"Wednesday sermon, introit",,,337,,"Hilf, Herre gott, dein armen knecht","Help, Lord God, thy servant","Hilf, Herre Gott, dem deinen Knecht",German,certain,,,,,
+14,"Week 1, Wednesday","Week 1, Wednesday",,"Wednesday sermon, after the sermon",,,337,,"Herr gott, dich loben wir","Lord God, we praise thee",,German,certain,"Herr Gott, dich loben wir",,,,
+15,"Week 1, Wednesday","Week 1, Wednesday",,"Wednesday sermon, close",,,337,,Im friden dein,In thy peace,,German,certain,Im Frieden dein,,,,
+16,"Week 1, Friday","Week 1, Friday",,"Friday sermon, introit",,,337,,"Wo gott, der herr, nit bey uns helt",If God the Lord does not stand by us,,German,certain,Wo Gott der Herr nicht bei uns hält,,,,After the sermon the order sets the litany.
+17,"Week 1, Friday","Week 1, Friday",,"Friday sermon, introit",,,337,,Mitten wir im leben,In the midst of life we are,,German,certain,Mitten wir im Leben sind,,,,After the sermon the order sets the litany.
+18,"Week 1, Friday","Week 1, Friday",,"Friday sermon, close",,,337,,"Erhalt unns, herr","Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,After the sermon the order sets the litany.
+19,"Week 1, Saturday","Week 1, Saturday",,"Saturday Vespers, before the lesson",,,337,,Da Israel auß Egipten,When Israel went out of Egypt,,German,certain,Da Israel aus Ägypten zog,,,,
+20,"Week 1, Saturday","Week 1, Saturday",,"Saturday Vespers, before the lesson",,,337,,"Christ, der du bist","Christ, thou who art day and light",,German,probable,"Christe, der du bist Tag und Licht",,,,"Read as the evening hymn, not *Christe, du bist der helle Tag*; the order cuts the line short."
+21,"Week 1, Saturday","Week 1, Saturday",,"Saturday Vespers, after the lesson",,,337,,Mein seel erhebt den Herren und main geist,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,
+22,"Week 1, Saturday","Week 1, Saturday",,"Saturday Vespers, close",,,337,,Gib fridt zu unnser zeit,Give peace in our time,,German,certain,Gib Fried zu unser Zeit,,,,
+23,"Week 2, Sunday","Week 2, Sunday",,"morning service, introit",,,337,,Es seind doch selig,Blessed indeed are all those who,,German,certain,"Es sind doch selig alle, die",,,,
+24,"Week 2, Sunday","Week 2, Sunday",,"morning service, introit",,,337,,"O Herre gott, begnade mich","O Lord God, show me grace",,German,certain,"O Herre Gott, begnade mich",,,,
+25,"Week 2, Sunday","Week 2, Sunday",,"morning service, Creed after the Epistle",,,337,,Wir glauben all,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,
+26,"Week 2, Sunday","Week 2, Sunday",,"morning service, before the sermon",,,337,,Nun bitten wir,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+27,"Week 2, Sunday","Week 2, Sunday",,"morning service, after the sermon",,,337,,Wer gott nit mit uns,Were God not with us at this time,,German,certain,Wär Gott nicht mit uns diese Zeit,,,,
+28,"Week 2, Sunday","Week 2, Sunday",,"morning service, close",,,337,,Danckh sagen wir,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,
+29,"Week 2, Sunday","Week 2, Sunday",,"afternoon service, introit",,,337,,Es spricht der unweisen mundt wol,The mouth of the unwise says indeed,,German,certain,Es spricht der Unweisen Mund wohl,,,,
+30,"Week 2, Sunday","Week 2, Sunday",,"afternoon service, introit",,,337,,Dis seind die Heillgen zehen,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
+31,"Week 2, Sunday","Week 2, Sunday",,"afternoon service, after the Catechism",,,337,,Nun welche hie ir hoffnung,Now those who here their hope,,German,certain,Nun welche hie ihr Hoffnung gar,,,,
+32,"Week 2, Sunday","Week 2, Sunday",,"afternoon service, after the sermon",,,337,,Es wöll uns gott gnedig sein,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+33,"Week 2, Sunday","Week 2, Sunday",,"afternoon service, close",,,337,,Mit fridt unnd freudt,With peace and joy I depart,,German,certain,Mit Fried und Freud ich fahr dahin,,,,
+34,"Week 2, Wednesday","Week 2, Wednesday",,"Wednesday sermon, introit",,,337,,Auß difer not,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+35,"Week 2, Wednesday","Week 2, Wednesday",,"Wednesday sermon, introit",,,337,,An wasser flüssen,By the waters of Babylon,,German,certain,An Wasserflüssen Babylon,,,,
+36,"Week 2, Wednesday","Week 2, Wednesday",,"Wednesday sermon, after the sermon",,,337,,"Herr gott, dich loben wir","Lord God, we praise thee",,German,certain,"Herr Gott, dich loben wir",,,,
+37,"Week 2, Wednesday","Week 2, Wednesday",,"Wednesday sermon, close",,,337,,"Christum, unsern heylanndt","Christ, our Savior",,German,certain,"Christum, unsern Heiland",,,,
+38,"Week 2, Friday","Week 2, Friday",,"Friday sermon, introit",,,337,,"Ich ruf zu dir, Herr Jesu Crist","I call to thee, Lord Jesus Christ",,German,certain,"Ich ruf zu dir, Herr Jesu Christ",,,,After the sermon the order sets the litany.
+39,"Week 2, Friday","Week 2, Friday",,"Friday sermon, introit",,,337,,Mitten wir im leben,In the midst of life we are,,German,certain,Mitten wir im Leben sind,,,,After the sermon the order sets the litany.
+40,"Week 2, Friday","Week 2, Friday",,"Friday sermon, close",,,337,,"Herr, nun lessestu","Lord, now lettest thou thy servant",,German,certain,"Herr, nun lässest du deinen Diener",,,,After the sermon the order sets the litany.
+41,"Week 2, Saturday","Week 2, Saturday",,"Saturday Vespers, before the lesson",,,338,,"Herr Crist, der einig gottes son","Lord Christ, the only Son of God",,German,certain,"Herr Christ, der einig Gotts Sohn",,,,
+42,"Week 2, Saturday","Week 2, Saturday",,"Saturday Vespers, before the lesson",,,338,,Gelobt seie der herr,"Blessed be the Lord, the God of Israel",,German,certain,"Gelobet sei der Herr, der Gott Israel",,,,
+43,"Week 2, Saturday","Week 2, Saturday",,"Saturday Vespers, after the lesson",,,338,,Mein seel erhebt den herren mein,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,
+44,"Week 2, Saturday","Week 2, Saturday",,"Saturday Vespers, close",,,338,,Im friden dein,In thy peace,,German,certain,Im Frieden dein,,,,
+45,"Week 3, Sunday","Week 3, Sunday",,"morning service, introit",,,338,,"Herr gott, der du erforschest mich","Lord God, thou who searchest me",,German,certain,"Herr Gott, der du erforschest mich",,,,
+46,"Week 3, Sunday","Week 3, Sunday",,"morning service, Creed after the Epistle",,,338,,Ich glaub in gott,I believe in God,,German,certain,Ich glaub an Gott,,,,
+47,"Week 3, Sunday","Week 3, Sunday",,"morning service, before the sermon",,,338,,Nun bitten wir,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+48,"Week 3, Sunday","Week 3, Sunday",,"morning service, after the sermon",,,338,,"Ach gott, von himel","O God, look down from heaven",,German,certain,"Ach Gott, vom Himmel sieh darein",,,,The other melody.
+49,"Week 3, Sunday","Week 3, Sunday",,"morning service, close",,,338,,"Erhalt uns, herr","Keep us, Lord, in thy word",,German,certain,"Erhalt uns, Herr, bei deinem Wort",,,,
+50,"Week 3, Sunday","Week 3, Sunday",,"afternoon service, introit",,,338,,Durch adams fall ist gantz verderbt,Through Adam's fall all is wholly corrupted,,German,certain,Durch Adams Fall ist ganz verderbt,,,,
+51,"Week 3, Sunday","Week 3, Sunday",,"afternoon service, introit",,,338,,Vatter unser im Himelreich,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+52,"Week 3, Sunday","Week 3, Sunday",,"afternoon service, after the Catechism",,,338,,Der thorricht spricht,The foolish man says,,German,certain,Der Törichte spricht,,,,
+53,"Week 3, Sunday","Week 3, Sunday",,"afternoon service, after the sermon",,,338,,"Ach gott, wie lanng vergissest mein","O God, how long wilt thou forget me",,German,certain,"Ach Gott, wie lang vergissest mein",,,,
+54,"Week 3, Sunday","Week 3, Sunday",,"afternoon service, close",,,338,,Gib fridt zu unnser zeit,Give peace in our time,,German,certain,Gib Fried zu unser Zeit,,,,
+55,"Week 3, Wednesday","Week 3, Wednesday",,"Wednesday sermon, introit",,,338,,Es ist das hail uns khomen,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+56,"Week 3, Wednesday","Week 3, Wednesday",,"Wednesday sermon, after the sermon",,,338,,"Herr gott, dich loben wir","Lord God, we praise thee",,German,certain,"Herr Gott, dich loben wir",,,,
+57,"Week 3, Wednesday","Week 3, Wednesday",,"Wednesday sermon, close",,,338,,Danckh sagen wir alle,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,
+58,"Week 3, Friday","Week 3, Friday",,"Friday sermon, introit",,,338,,Auß difer not,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,The other melody. After the sermon the order sets the litany.
+59,"Week 3, Friday","Week 3, Friday",,"Friday sermon, introit",,,338,,Mitten wir im leben,In the midst of life we are,,German,certain,Mitten wir im Leben sind,,,,After the sermon the order sets the litany.
+60,"Week 3, Friday","Week 3, Friday",,"Friday sermon, close",,,338,,Mit fridt unnd freudt,With peace and joy I depart,,German,certain,Mit Fried und Freud ich fahr dahin,,,,After the sermon the order sets the litany.
+61,"Week 3, Saturday","Week 3, Saturday",,"Saturday Vespers, before the lesson",,,338,,"Nun freud euch, lieben","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,The other melody.
+62,"Week 3, Saturday","Week 3, Saturday",,"Saturday Vespers, before the lesson",,,338,,Der du bist drey,Thou who art three in unity,,German,certain,Der du bist drei in Einigkeit,,,,
+63,"Week 3, Saturday","Week 3, Saturday",,"Saturday Vespers, after the lesson",,,338,,Mein seel erhebt den herren und mein,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,
+64,"Week 3, Saturday","Week 3, Saturday",,"Saturday Vespers, close",,,338,,"Christum, unsern heylanndt","Christ, our Savior",,German,certain,"Christum, unsern Heiland",,,,
+65,Ordinary Sundays,Ordinary Sundays,,during Communion,,,338,,"Isaia, dem Propheten",To Isaiah the prophet it happened,,German,certain,"Jesaja, dem Propheten, das geschah",,,,"On high feasts besides the day's songs, on Sundays in place of the songs after the sermon."
+66,Ordinary Sundays,Ordinary Sundays,,during Communion,,,338,,Got sey gelobet,God be praised and blessed,,German,certain,Gott sei gelobet und gebenedeiet,,,,
+67,Ordinary Sundays,Ordinary Sundays,,during Communion,,,338,,"Jesus Cristus, unser heilannd, der von uns","Jesus Christ, our Savior",,German,certain,"Jesus Christus, unser Heiland",,,,
+68,Ordinary Sundays,Ordinary Sundays,,during Communion,,,338,,O lam gottes,"O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+69,Ordinary Sundays,Ordinary Sundays,,"afternoon service, at a baptism",,,338,,"Christ, unnser Herr, zum Jordan kam",Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,In place of one of the day's songs.
+70,Wednesdays and Fridays,Wednesdays and Fridays,,"weekday sermon, close, at a baptism",,,338,,"Christ, unser herr, zum Jordan kam",Christ our Lord came to the Jordan,,German,certain,"Christ, unser Herr, zum Jordan kam",,,,
+71,Wedding,Wedding,,wedding,,,338,,"Woll dem, der in gottes forchten steet",Blessed is he who stands in the fear of God,,German,certain,"Wohl dem, der in Gottes Furcht steht",,,,
+72,Wedding,Wedding,,wedding,,,338,,Wo gott zum hauß nit,If the Lord does not build the house,,German,certain,Wo Gott zum Haus nicht gibt sein Gunst,,,,For a wedding on a Monday.
+73,Wedding,Wedding,,wedding,,,338,,Wo das hauß nit bauet,Where the Lord builds not the house,Wo das Haus nicht bauet der Herr,German,certain,,,,,"For a wedding on a Monday. On Psalm 127, another hymn than *Wo Gott zum Haus*, which the order names beside it for weddings."
+74,Burial,Burial,,burial,,,339,,Mitten wir im leben seindt,In the midst of life we are,,German,certain,Mitten wir im Leben sind,,,,
+75,Burial,Burial,,burial,,,339,,Nun last uns den leib begraben,Now let us bury the body,,German,certain,Nun lasst uns den Leib begraben,,,,
+76,Burial,Burial,,burial,,,339,,Mit frid und freudt,With peace and joy I depart,,German,certain,Mit Fried und Freud ich fahr dahin,,,,If need be.
+77,Burial,Burial,,burial,,,339,,Im friden dein,In thy peace,,German,certain,Im Frieden dein,,,,If need be.
+78,Burial,Burial,,burial,,,339,,"Herr, nun lessestu deinen","Lord, now lettest thou thy servant",,German,certain,"Herr, nun lässest du deinen Diener",,,,If need be.
+79,Easter,Easter,,"morning service, introit",,,339,,Christ lag in todtes bannden,Christ lay in death's bonds,,German,certain,Christ lag in Todesbanden,,,,
+80,Easter,Easter,,"morning service, introit",,,339,,Es ist das hail uns khomen her,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+81,Easter,Easter,,"morning service, after the Epistle",,,339,,"Jhesus Cristus, unser heilanndt","Jesus Christ, our Saviour, who overcame death",,German,certain,"Jesus Christus, unser Heiland, der den Tod überwand",,,,
+82,Easter,Easter,,"morning service, before the sermon",,,339,,Christ ist erstannden,Christ is risen,,German,certain,Christ ist erstanden,,,,
+83,Easter,Easter,,"morning service, after the sermon",,,339,,Also heillig ist diser tag,Thus holy is this day,,German,certain,Also heilig ist der Tag,,,,
+84,Easter,Easter,,"morning service, close",,,339,,Dannckh sagen wir alle,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,
+85,Easter,Easter,,"morning service, during Communion",,,339,,"Jesus Christus, unnser Heylanndt, der fur uns","Jesus Christ, our Savior",,German,certain,"Jesus Christus, unser Heiland",,,,"Printed ""der fur uns"": the Communion hymn, *der von uns den Gottes Zorn wandt*."
+86,Easter,Easter,,"morning service, during Communion",,,339,,Got sey gelobet,God be praised and blessed,,German,certain,Gott sei gelobet und gebenedeiet,,,,
+87,Easter,Easter,,"morning service, during Communion",,,339,,Ich dannckh dem herrn,I thank the Lord with all my heart,,German,certain,Ich danke dem Herrn von ganzem Herzen,,,,
+88,Easter,Easter,,"morning service, during Communion",,,339,,"O lamb gottes, unschuldig","O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,
+89,Easter,Easter,,"afternoon service, introit",,,339,,"Nun freudt euch, lieben Christen gemain","Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+90,Easter,Easter,,"afternoon service, introit",,,339,,Christ lag in todes bannden,Christ lay in death's bonds,,German,certain,Christ lag in Todesbanden,,,,
+91,Easter,Easter,,"afternoon service, after the Catechism",,,339,,"Jesus Christus, unnser heilanndt","Jesus Christ, our Saviour, who overcame death",,German,certain,"Jesus Christus, unser Heiland, der den Tod überwand",,,,
+92,Easter,Easter,,"afternoon service, after the sermon",,,339,,Also haillig ist diser tag,Thus holy is this day,,German,certain,Also heilig ist der Tag,,,,
+93,Easter,Easter,,"afternoon service, close",,,339,,"Christum, unsern heillanndt","Christ, our Savior",,German,certain,"Christum, unsern Heiland",,,,
+94,Easter Monday,Easter Monday,,"morning service, introit",,,339,,Gelobet sey der Herr,"Blessed be the Lord, the God of Israel",,German,certain,"Gelobet sei der Herr, der Gott Israel",,,,"Easter Tuesday and the Sundays from Quasimodogeniti to Cantate are kept in the same way, ""mutatis mutandis"", with other psalms mixed in at times."
+95,Easter Monday,Easter Monday,,"morning service, introit",,,339,,"Jesus Christus, unser","Jesus Christ, our Saviour, who overcame death",,German,certain,"Jesus Christus, unser Heiland, der den Tod überwand",,,,"Easter Tuesday and the Sundays from Quasimodogeniti to Cantate are kept in the same way, ""mutatis mutandis"", with other psalms mixed in at times."
+96,Easter Monday,Easter Monday,,"morning service, Creed after the Epistle",,,339,,Wir glauben all an einen gott,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,"Easter Tuesday and the Sundays from Quasimodogeniti to Cantate are kept in the same way, ""mutatis mutandis"", with other psalms mixed in at times."
+97,Easter Monday,Easter Monday,,"morning service, before the sermon",,,339,,Christ ist erstannden,Christ is risen,,German,certain,Christ ist erstanden,,,,"Easter Tuesday and the Sundays from Quasimodogeniti to Cantate are kept in the same way, ""mutatis mutandis"", with other psalms mixed in at times."
+98,Easter Monday,Easter Monday,,"morning service, after the sermon",,,339,,Christ lag in todesbanden,Christ lay in death's bonds,,German,certain,Christ lag in Todesbanden,,,,"Easter Tuesday and the Sundays from Quasimodogeniti to Cantate are kept in the same way, ""mutatis mutandis"", with other psalms mixed in at times."
+99,Easter Monday,Easter Monday,,"morning service, close",,,339,,Also hailig ist diser tag,Thus holy is this day,,German,certain,Also heilig ist der Tag,,,,"Easter Tuesday and the Sundays from Quasimodogeniti to Cantate are kept in the same way, ""mutatis mutandis"", with other psalms mixed in at times."
+100,Easter to Ascension,Easter to Ascension,,"morning service, before the sermon",,,339,,Christ ist erstannden,Christ is risen,,German,certain,Christ ist erstanden,,,,"""allemal"": always, from Easter to the Ascension."
+101,Ascension,Ascension,,"morning service, introit",,,339,,"Auf disen tag, so denckhen wir",Upon this day we call to mind,,German,certain,Auf diesen Tag so denken wir,,,,
+102,Ascension,Ascension,,"morning service, introit",,,339,,Nun freudt euch,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,
+103,Ascension,Ascension,,"morning service, Creed after the Epistle",,,339,,Wir glauben alle,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,
+104,Ascension,Ascension,,"morning service, before the sermon",,,339,,Christ fur gen Himel,Christ went up to heaven,,German,certain,Christ fuhr gen Himmel,,,,
+105,Ascension,Ascension,,"morning service, after the sermon",,,339,,"Gott, der vatter, won","God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+106,Ascension,Ascension,,"morning service, close",,,339,,Gib fridt zu unnser zeit,Give peace in our time,,German,certain,Gib Fried zu unser Zeit,,,,
+107,Ascension,Ascension,,"afternoon service, introit",,,339,,Es ist das Hail,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+108,Ascension,Ascension,,"afternoon service, introit",,,339,,"Mensch, wiltu leben seliglich","Man, wouldst thou live blessedly",,German,certain,"Mensch, willst du leben seliglich",,,,
+109,Ascension,Ascension,,"afternoon service, after the Catechism",,,339,,Mein seel erhebt den Herren mein,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,
+110,Ascension,Ascension,,"afternoon service, after the sermon",,,339,,"Auf disen tag, so denckhen wir",Upon this day we call to mind,,German,certain,Auf diesen Tag so denken wir,,,,
+111,Ascension,Ascension,,"afternoon service, close",,,339,,Danckh sagen wir alle,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,
+112,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"morning service, introit",,,339,,"Auf disen tag, so denckhen wir",Upon this day we call to mind,,German,certain,Auf diesen Tag so denken wir,,,,"By reference. Sung as on the Ascension, but for the songs that the order names."
+113,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"morning service, introit",,,339,,Nun freudt euch,"Now rejoice, dear Christians together",,German,certain,"Nun freut euch, lieben Christen gmein",,,,"By reference. Sung as on the Ascension, but for the songs that the order names."
+114,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"morning service, Creed after the Epistle",,,339,,Wir glauben alle,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,"By reference. Sung as on the Ascension, but for the songs that the order names."
+115,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"morning service, before the sermon",,,339,,Christ fur gen Himel,Christ went up to heaven,,German,certain,Christ fuhr gen Himmel,,,,"By reference. Sung as on the Ascension, but for the songs that the order names."
+116,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"morning service, after the sermon",,,339,,"Der thoricht spricht, es ist",The foolish man says,,German,certain,Der Törichte spricht,,,,"Sung as on the Ascension, but for the songs that the order names."
+117,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"morning service, close",,,339,,Gib fridt zu unnser zeit,Give peace in our time,,German,certain,Gib Fried zu unser Zeit,,,,"By reference. Sung as on the Ascension, but for the songs that the order names."
+118,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"afternoon service, before the Catechism",,,339,,Vatter unser im himelreich,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,"Sung as on the Ascension, but for the songs that the order names."
+119,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"afternoon service, after the Catechism",,,339,,Mein seel erhebt den Herren mein,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,"By reference. Sung as on the Ascension, but for the songs that the order names."
+120,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"afternoon service, after the sermon",,,339,,"Auf disen tag, so denckhen wir",Upon this day we call to mind,,German,certain,Auf diesen Tag so denken wir,,,,"By reference. Sung as on the Ascension, but for the songs that the order names."
+121,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"afternoon service, close",,,339,,Im friden dein,In thy peace,,German,certain,Im Frieden dein,,,,"Sung as on the Ascension, but for the songs that the order names."
+122,Pentecost,Pentecost,,"morning service, introit",,,339,,"Khom, Hailliger gaist, Herre gott","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+123,Pentecost,Pentecost,,"morning service, introit",,,339,,Es ist das hail unns,Salvation has come to us,,German,certain,Es ist das Heil uns kommen her,,,,
+124,Pentecost,Pentecost,,"morning service, Creed after the Epistle",,,339,,Wir glauben alle,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,
+125,Pentecost,Pentecost,,"morning service, before the sermon",,,339,,Nun bitten wir,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+126,Pentecost,Pentecost,,"morning service, after the sermon",,,339,,"Got, der vatter, won unns bey","God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+127,Pentecost,Pentecost,,"morning service, close",,,339,,Danckh sagen wir alle,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,
+128,Pentecost,Pentecost,,"morning service, during Communion",,,340,,"Jesus Christus, unnser Heylanndt, der fur uns","Jesus Christ, our Savior",,German,certain,"Jesus Christus, unser Heiland",,,,"As on Easter Day. Printed ""der fur uns"": the Communion hymn, *der von uns den Gottes Zorn wandt*."
+129,Pentecost,Pentecost,,"morning service, during Communion",,,340,,Got sey gelobet,God be praised and blessed,,German,certain,Gott sei gelobet und gebenedeiet,,,,As on Easter Day.
+130,Pentecost,Pentecost,,"morning service, during Communion",,,340,,Ich dannckh dem herrn,I thank the Lord with all my heart,,German,certain,Ich danke dem Herrn von ganzem Herzen,,,,As on Easter Day.
+131,Pentecost,Pentecost,,"morning service, during Communion",,,340,,"O lamb gottes, unschuldig","O Lamb of God, innocent",,German,certain,"O Lamm Gottes, unschuldig",,,,As on Easter Day.
+132,Pentecost,Pentecost,,"afternoon service, introit",,,340,,Kom heilliger geist,"Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,
+133,Pentecost,Pentecost,,"afternoon service, introit",,,340,,Da Israel auß egibten zog,When Israel went out of Egypt,,German,certain,Da Israel aus Ägypten zog,,,,
+134,Pentecost,Pentecost,,"afternoon service, after the Catechism",,,340,,"Mensch, wiltu leben","Man, wouldst thou live blessedly",,German,certain,"Mensch, willst du leben seliglich",,,,
+135,Pentecost,Pentecost,,"afternoon service, after the sermon",,,340,,Mein seel erhebt den herren,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,
+136,Pentecost,Pentecost,,"afternoon service, close",,,340,,Mit fridt unnd freudt,With peace and joy I depart,,German,certain,Mit Fried und Freud ich fahr dahin,,,,
+137,Pentecost Monday,Pentecost Monday,,"morning service, introit",,,340,,"Kom, heilliger geist","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,With another psalm that the schoolmaster may choose.
+138,Pentecost Monday,Pentecost Monday,,"morning service, Creed after the Epistle",,,340,,Ich glaub in gott,I believe in God,,German,certain,Ich glaub an Gott,,,,
+139,Pentecost Monday,Pentecost Monday,,"morning service, before the sermon",,,340,,Nun bitten wir,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+140,Pentecost Monday,Pentecost Monday,,"morning service, after the sermon",,,340,,Wo das haus nit baut der herr,Where the Lord builds not the house,Wo das Haus nicht bauet der Herr,German,certain,,,,,"On Psalm 127, another hymn than *Wo Gott zum Haus*, which the order names beside it for weddings."
+141,Pentecost Monday,Pentecost Monday,,"morning service, close",,,340,,"Cristum, unsern heillanndt","Christ, our Savior",,German,certain,"Christum, unsern Heiland",,,,
+142,Pentecost Tuesday,Pentecost Tuesday,,"morning service, introit",,,340,,"Kom, heilliger geist","Come, Holy Spirit, Lord God",,German,certain,"Komm, Heiliger Geist, Herre Gott",,,,With another psalm that the schoolmaster may choose.
+143,Pentecost Tuesday,Pentecost Tuesday,,"morning service, Creed after the Epistle",,,340,,Wir glauben,We all believe in one God,,German,certain,Wir glauben all an einen Gott,,,,
+144,Pentecost Tuesday,Pentecost Tuesday,,"morning service, before the sermon",,,340,,Nun bitten wir,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+145,Pentecost Tuesday,Pentecost Tuesday,,"morning service, after the sermon",,,340,,Auß tifer not,Out of deep distress I cry to thee,,German,certain,Aus tiefer Not schrei ich zu dir,,,,
+146,Pentecost Tuesday,Pentecost Tuesday,,"morning service, close",,,340,,"Herre, nun lessestu","Lord, now lettest thou thy servant",,German,certain,"Herr, nun lässest du deinen Diener",,,,
+147,Trinity Sunday,Trinity Sunday,,"morning service, introit",,,340,,"Gott, der vatter, won uns bey","God the Father, dwell with us",,German,certain,Gott der Vater wohn uns bei,,,,
+148,Trinity Sunday,Trinity Sunday,,"morning service, introit",,,340,,Es woll uns gott gnedig sein,May God be gracious to us,,German,certain,Es wolle Gott uns gnädig sein,,,,
+149,Trinity Sunday,Trinity Sunday,,"morning service, Creed after the Epistle",,,340,,Ich glaub in gott,I believe in God,,German,certain,Ich glaub an Gott,,,,
+150,Trinity Sunday,Trinity Sunday,,"morning service, before the sermon",,,340,,Nun bitten wir,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,
+151,Trinity Sunday,Trinity Sunday,,"morning service, after the sermon",,,340,,Der du bist drey in einigkhait,Thou who art three in unity,,German,certain,Der du bist drei in Einigkeit,,,,
+152,Trinity Sunday,Trinity Sunday,,"morning service, close",,,340,,Danckh sagen wir,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,
+153,Trinity Sunday,Trinity Sunday,,"afternoon service, introit",,,340,,Vatter unnser im himel,Our Father in the kingdom of heaven,,German,certain,Vater unser im Himmelreich,,,,
+154,Trinity Sunday,Trinity Sunday,,"afternoon service, introit",,,340,,Diß seind die heiligen,These are the holy ten commandments,,German,certain,Dies sind die heilgen zehn Gebot,,,,
+155,Trinity Sunday,Trinity Sunday,,"afternoon service, after the Catechism",,,340,,Mein seel erhebt den herren unnd,My soul magnifies the Lord,,German,certain,Mein Seel erhebt den Herren,,,,
+156,Trinity Sunday,Trinity Sunday,,"afternoon service, after the sermon",,,340,,Der du bist drey in einigkhait,Thou who art three in unity,,German,certain,Der du bist drei in Einigkeit,,,,
+157,Trinity Sunday,Trinity Sunday,,"afternoon service, close",,,340,,Im friden dein,In thy peace,,German,certain,Im Frieden dein,,,,
+158,Trinity season,Trinity season,,"morning service, before the sermon",,,340,,Nun bitten wir,Now we pray to the Holy Spirit,,German,certain,Nun bitten wir den Heiligen Geist,,,,Every Sunday from Pentecost until Christmas.
+159,Advent,Advent,,"morning service, introit",,,340,,"Nun khom, der heiden heilanndt","Now come, Savior of the heathen",,German,certain,"Nun komm, der Heiden Heiland",,,,With the songs of the three weeks' order.
+160,Christmas,Christmas,,"morning service, introit",,,340,,Christum wir sollen loben schon,Christ we should indeed praise,,German,certain,Christum wir sollen loben schon,,,,
+161,Christmas,Christmas,,"morning service, introit",,,340,,Nun khom der heiden heilanndt,"Now come, Savior of the heathen",,German,certain,"Nun komm, der Heiden Heiland",,,,
+162,Christmas,Christmas,,"morning service, after the Confession",,,340,,"Gelobet seistu, Jesu Christ","Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+163,Christmas,Christmas,,"morning service, after the Epistle",,,340,,"Der tag, der ist so freudennreich",The day that is so full of joy,,German,certain,"Der Tag, der ist so freudenreich",,,,
+164,Christmas,Christmas,,"morning service, before the sermon",,,340,,Ein kindelin so lobelich,A little child so praiseworthy,,German,certain,Ein Kindelein so löbelich,,,,
+165,Christmas,Christmas,,"morning service, after the sermon",,,340,,Von himel kham der Engel schar,From heaven came the host of angels,,German,certain,Vom Himmel kam der Engel Schar,,,,
+166,Christmas,Christmas,,"morning service, close",,,340,,Danckh sagen wir,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,
+167,Christmas,Christmas,,"afternoon service, introit",,,340,,"Von himel hoch, da kham ich her",From heaven high I come here,,German,certain,Vom Himmel hoch da komm ich her,,,,
+168,Christmas,Christmas,,"afternoon service, introit",,,340,,Gelobet seistu,"Praised be thou, Jesus Christ",,German,certain,"Gelobet seist du, Jesu Christ",,,,
+169,Christmas,Christmas,,"afternoon service, after the Catechism",,,340,,Puer natus in Betlehem,A boy is born in Bethlehem,,Latin,certain,Puer natus in Bethlehem,,,,
+170,Christmas,Christmas,,"afternoon service, after the sermon",,,340,,In dulci iubilo,In sweet rejoicing,,Latin,certain,In dulci jubilo,,,,
+171,Christmas,Christmas,,"afternoon service, close",,,340,,Danckh sagen wir,Let us all give thanks to God,,German,certain,Danksagen wir alle Gott,,,,
+172,Christmas to Purification,Christmas to Purification,,"morning service, before the sermon",,,340,,Das kindelin,A little child so praiseworthy,,German,certain,Ein Kindelein so löbelich,,,,"Always, until the Purification; from then until Easter *Nun bitten wir*."
+173,New Year (Circumcision),New Year (Circumcision),,with the Christmas songs,,,340,,In friden dein,In thy peace,,German,certain,Im Frieden dein,,,,
+174,New Year (Circumcision),New Year (Circumcision),,with the Christmas songs,,,340,,"Herr, nun lessestu","Lord, now lettest thou thy servant",,German,certain,"Herr, nun lässest du deinen Diener",,,,

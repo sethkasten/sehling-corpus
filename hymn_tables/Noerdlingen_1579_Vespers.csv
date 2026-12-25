@@ -1,0 +1,32 @@
+seq,day_printed,day,reading,part,choice,number,page,pdf_page,first_line,literal_english,original,original_language,confidence,lexicon,index_ref,index_title,same_as,note
+1,Advent 1,Advent 1,,"Vespers, hymn",,,378,,"Veni, redemptor gentium","Come, redeemer of the nations",,Latin,certain,Veni redemptor gentium,,,,
+2,Advent 2,Advent 2,,"Vespers, hymn",,,378,,"Veni, redemptor gentium","Come, redeemer of the nations",,Latin,certain,Veni redemptor gentium,,,,"""ut supra""."
+3,Advent 3,Advent 3,,"Vespers, hymn",,,378,,Conditor alme siderum,Kindly creator of the stars,,Latin,certain,Conditor alme siderum,,,,
+4,Advent 4,Advent 4,,"Vespers, hymn",,,378,,Conditor alme siderum,Kindly creator of the stars,,Latin,certain,Conditor alme siderum,,,,"""ut supra""."
+5,Christmas,Christmas,,"Vespers, hymn",,,378,,A solis ortus,From the hinge of the rising sun,,Latin,certain,A solis ortus cardine,,,,Until the Epiphany.
+6,Epiphany,Epiphany,,"Vespers, hymn",,,378,,Hostis Herodes,"Herod, thou impious foe",,Latin,certain,Hostis Herodes impie,,,,
+7,Epiphany 1,Epiphany 1,,"Vespers, hymn",,,378,,Hostis Herodes,"Herod, thou impious foe",,Latin,certain,Hostis Herodes impie,,,,
+8,Septuagesima,Septuagesima,,"Vespers, hymn",,,378,,Corde natus, Born of the Father's heart,,Latin,certain,Corde natus ex parentis,,,,
+9,Sexagesima,Sexagesima,,"Vespers, hymn",,,378,,Corde natus, Born of the Father's heart,,Latin,certain,Corde natus ex parentis,,,,"""ut supra""."
+10,Lent 1 (Invocavit),Lent 1 (Invocavit),,"Vespers, hymn",,,379,,"Christe, qui lux es et dies","Christ, who art the light and the day",,Latin,certain,Christe qui lux es et dies,,,,
+11,Lent 2 (Reminiscere),Lent 2 (Reminiscere),,"Vespers, hymn",,,379,,"Christe, qui lux es et dies","Christ, who art the light and the day",,Latin,certain,Christe qui lux es et dies,,,,"""H manet usque ad festum Palmarum""."
+12,Lent 3 (Oculi),Lent 3 (Oculi),,"Vespers, hymn",,,379,,"Christe, qui lux es et dies","Christ, who art the light and the day",,Latin,certain,Christe qui lux es et dies,,,,"""H manet usque ad festum Palmarum""."
+13,Lent 4 (Laetare),Lent 4 (Laetare),,"Vespers, hymn",,,379,,"Christe, qui lux es et dies","Christ, who art the light and the day",,Latin,certain,Christe qui lux es et dies,,,,"""H manet usque ad festum Palmarum""."
+14,Lent 5 (Judica),Lent 5 (Judica),,"Vespers, hymn",,,379,,Vexilla regis,The banners of the King go forth,,Latin,certain,Vexilla regis prodeunt,,,,
+15,Palm Sunday,Palm Sunday,,"Vespers, hymn",,,379,,Vexilla regis,The banners of the King go forth,,Latin,certain,Vexilla regis prodeunt,,,,
+16,Easter,Easter,,"Vespers, hymn",or,,379,,Vita sanctorum,"Life of the saints, glory of the angels",,Latin,certain,Vita sanctorum decus angelorum,,,,One of several songs that the order gives for this place.
+17,Easter,Easter,,"Vespers, hymn",or,,379,,Ad caenam agni,Provided for the Lamb's supper,,Latin,certain,Ad coenam agni providi,,,,One of several songs that the order gives for this place.
+18,Easter 1 (Quasimodogeniti),Easter 1 (Quasimodogeniti),,"Vespers, hymn",or,,379,,Vita sanctorum,"Life of the saints, glory of the angels",,Latin,certain,Vita sanctorum decus angelorum,,,,"""ut supra"". One of several songs that the order gives for this place."
+19,Easter 1 (Quasimodogeniti),Easter 1 (Quasimodogeniti),,"Vespers, hymn",or,,379,,Ad caenam agni,Provided for the Lamb's supper,,Latin,certain,Ad coenam agni providi,,,,"""ut supra"". One of several songs that the order gives for this place."
+20,Easter 2 (Misericordias Domini),Easter 2 (Misericordias Domini),,"Vespers, hymn",or,,379,,Vita sanctorum,"Life of the saints, glory of the angels",,Latin,certain,Vita sanctorum decus angelorum,,,,"""ut supra"". One of several songs that the order gives for this place."
+21,Easter 2 (Misericordias Domini),Easter 2 (Misericordias Domini),,"Vespers, hymn",or,,379,,Ad caenam agni,Provided for the Lamb's supper,,Latin,certain,Ad coenam agni providi,,,,"""ut supra"". One of several songs that the order gives for this place."
+22,Easter 4 (Cantate),Easter 4 (Cantate),,"Vespers, hymn",or,,379,,Vita sanctorum,"Life of the saints, glory of the angels",,Latin,certain,Vita sanctorum decus angelorum,,,,"""ut supra"". One of several songs that the order gives for this place."
+23,Easter 4 (Cantate),Easter 4 (Cantate),,"Vespers, hymn",or,,379,,Ad caenam agni,Provided for the Lamb's supper,,Latin,certain,Ad coenam agni providi,,,,"""ut supra"". One of several songs that the order gives for this place."
+24,Easter 5 (Rogate),Easter 5 (Rogate),,"Vespers, hymn",or,,379,,Vita sanctorum,"Life of the saints, glory of the angels",,Latin,certain,Vita sanctorum decus angelorum,,,,"""ut supra"". One of several songs that the order gives for this place."
+25,Easter 5 (Rogate),Easter 5 (Rogate),,"Vespers, hymn",or,,379,,Ad caenam agni,Provided for the Lamb's supper,,Latin,certain,Ad coenam agni providi,,,,"""ut supra"". One of several songs that the order gives for this place."
+26,Ascension,Ascension,,"Vespers, hymn",,,379,,Festum nunc celebre,Now the famed festival,,Latin,certain,Festum nunc celebre,,,,
+27,Sunday after Ascension (Exaudi),Sunday after Ascension (Exaudi),,"Vespers, hymn",,,379,,Festum nunc celebre,Now the famed festival,,Latin,certain,Festum nunc celebre,,,,"""ut supra in festo Ascensionis""."
+28,Pentecost,Pentecost,,"Vespers, hymn",,,379,,"Veni, creator Spiritus","Come, creator Spirit",,Latin,certain,Veni creator Spiritus,,,,
+29,Trinity Sunday,Trinity Sunday,,"Vespers, hymn",,,379,,"O lux, beata Trinitas","O light, blessed Trinity",,Latin,certain,O lux beata Trinitas,,,,"""per tres hebdomadas""."
+30,Trinity 1,Trinity 1,,"Vespers, hymn",,,379,,"O lux, beata Trinitas","O light, blessed Trinity",,Latin,certain,O lux beata Trinitas,,,,"""per tres hebdomadas""."
+31,Trinity 2,Trinity 2,,"Vespers, hymn",,,379,,"O lux, beata Trinitas","O light, blessed Trinity",,Latin,certain,O lux beata Trinitas,,,,"""per tres hebdomadas""."
