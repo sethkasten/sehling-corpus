@@ -171,8 +171,11 @@ def load(everything=False, whole=False):
         for cand in ((ident,) if by_number and ident in english else (orig, com, ident)):
             a = ALIAS.get(bridge.keyify(cand or ''))
             if a: ident = a; break
+        # a hymn that is another of the workbook in another language or spelling takes its name
+        ident = english_titles.matches().get(ident, ident)
         # the hymn's English title: the lexicon's, else English_Titles.csv's (the index's row for the
-        # hymn's original, else Carver's translation on Hymnoglypt); the rest is english_titles.fill's
+        # hymn's original, else Carver's translation on Hymnoglypt, else one that Julian's Dictionary
+        # or another book names); the rest is english_titles.fill's
         rows.append({'id': rowid, 'chief': chief, 'basis': basis, 'occ': occ, 'orig': orig, 'lit': lit, 'com': com, 'src': src,
                      'wit': wit, 'ident': ident,
                      'eng': english.get(ident) or english_titles.titles().get(ident) or ''})
@@ -351,6 +354,9 @@ def main():
     stale = sorted(h for h in english_titles.titles() if h not in idents)
     if stale:                       # the table must name hymns as the workbook names them
         raise SystemExit(f'export_xlsx: English_Titles.csv names hymns the workbook lacks: {stale}')
+    stale = sorted(h for h in english_titles.matches().values() if h not in idents)
+    if stale:
+        raise SystemExit(f'export_xlsx: Hymn_Matches.csv matches hymns to names the workbook lacks: {stale}')
     occasions = sorted({r['occ'] for r in rows}, key=sort_key)
     witnesses = sorted({r['wit'] for r in rows})
     by_trad = collections.Counter(traditions.tradition(w) for w in witnesses)
