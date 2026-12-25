@@ -1900,7 +1900,7 @@ sung with the Wednesday or Friday sermon at Hof, in Pfalz-Zweibrücken or in Hoh
     Luther's and the Latin hymns' in Hungarian;
   - the songs that Péter Bornemisza's Hungarian postil, *Prédikációk egész esztendő által minden
     vasárnapra rendeltetett evangéliomból* (Detrekő, 1584), names in the first sermon of each Sunday
-    and feast, of which the workbook takes the day's own, not the Creed songs or the song before the
+    and feast, the day's own beside the Creed songs and the song before the
     sermon; some of them, as his hymnal of 1582 shows, Luther's and the Latin hymns' in Hungarian;
   - the chief hymns of the Supplement (2022) of the *Augustana Service Book and Hymnal*, the
     hymnal the Evangelical Lutheran Diocese of North America is preparing, one to each Sunday and
@@ -1924,8 +1924,8 @@ sung with the Wednesday or Friday sermon at Hof, in Pfalz-Zweibrücken or in Hoh
   - the Danish hymns that Niels Jesperssøn's *Gradual* (Copenhagen, 1573), the gradual of the Danish
     church, gives in its order of the Mass for each Sunday and feast: the Danish introit, the sequence,
     the offertory and the other songs of the day or season, each season's order on the days it is kept,
-    named by the German or Latin hymn they translate; of these the workbook takes only the Danish Alleluia of the country churches and the songs from the pulpit, with Good
-    Friday's song before the Passion;
+    named by the German or Latin hymn they translate; its chief hymns are the Danish Alleluia of the
+    country churches and the songs from the pulpit before the text, with Good Friday's song before the Passion;
   - the hymns that Ove Høegh-Guldberg's Danish *Psalme-Bog* (Copenhagen, 1778), which has no list for
     the Sundays, puts under the feasts and seasons in its register of subjects, Advent to the Trinity;
   - the psalm on the Gospel of each Sunday and feast in the first part of Guðbrandur Þorláksson's
@@ -2045,7 +2045,7 @@ rival English titles, the index's title is taken, and the others are kept in the
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 3,903 of its 10,352 hymns have one; most of the rest are songs in other languages whose
+it. 4,336 of its 11,046 hymns have one; most of the rest are songs in other languages whose
 original is not known, the new songs of Laurenti's book of 1700, the Wernigerode book of 1755
 and the Mitau hymnal of 1771, and later German hymns of the Hermannstadt hymnal of 1770 and the
 Lauban hymnal of 1795 that the index lacks
@@ -2055,6 +2055,12 @@ Lauban hymnal of 1795 that the index lacks
 before 1623, the editor of the database assigns a hymn (two on Easter Monday), and so on Quinquagesima, where those
 lists are divided and no hymn has a quarter of them. These are marked "Assigned" and never counted as
 witnesses.
+
+**The sheets of the workbook.** Nine sheets give the hymns of each day, with the number of witnesses for each hymn and their
+names: the chief hymns alone (**Chief**); these and the hymns that a list assigns to the day without naming a part of the
+service (**Chief + no part**); and every hymn assigned to the day (**All**); each for the Lutheran lists, the Anglican lists
+and both together. The Matrix has a row for each day and a column for each witness, All prescriptions lists every row of the
+database, and Witnesses says what each list is.
 
 #### <a id="repo-hymn-index"></a>The Lutheran Hymn Index (`Hymnal Index/hymnal.db`)
 
@@ -27687,8 +27693,8 @@ Every order quoted in this chapter is listed below by region. The table gives:
 
 This appendix sets out the hymn of each Sunday and feast as the German lists made before 1623 give it. That limit
 keeps the lists to the time of Sehling's edition, whose texts run from 1521 to 1620: the latest list counted is of
-1619. The evidence is that of [`hymns.db`](#repo-hymns), whose workbook shows
-every hymn that any witness assigns to a day in its **Compare by day** sheet. Here it is cut down in two ways,
+1619. The evidence is that of [`hymns.db`](#repo-hymns), whose workbook gives every hymn that any witness assigns to a day
+in its by-day sheets, for the Lutheran lists, the Anglican lists and both. Here it is cut down in two ways,
 so that the hymn of each day can be read at a glance:
 
 - **Every German Lutheran list made before 1623 is counted, and no other.** There are twenty-eight of them ([§8.A.1](#s8-a-1)):
@@ -27797,7 +27803,7 @@ Both are counted, each as a list in its own right.
   - On Easter Monday and Pentecost Monday no hymn has three lists, and on Quinquagesima the lists are divided.
     The table gives the hymn that the editor of the corpus assigns to these days, marked ‡, with the number of
     lists that do give it. The assignments are kept in a table of their own in [`hymns.db`](#repo-hymns), and
-    flagged "Assigned" in the Compare by day sheet. They are not prescriptions and are not counted.
+    flagged "Assigned" in the workbook's by-day sheets. They are not prescriptions and are not counted.
   - On the Sunday after Christmas, the Sunday after New Year, Maundy Thursday and St Mary Magdalene's Day no hymn has three lists, and
     the table gives none ([§8.A.4](#s8-a-4)).
 - **Titles.**

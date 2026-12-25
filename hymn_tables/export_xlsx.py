@@ -2,6 +2,7 @@
 """Export hymns.db to an Excel workbook for comparing chief-hymn choices by day."""
 import sqlite3, re, os, sys, unicodedata, collections
 from openpyxl import Workbook
+from openpyxl.cell import Cell
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -64,13 +65,15 @@ def norm(s):
     t = re.sub(r'[^a-z0-9 \u03b1-\u03c9\u0430-\u044f]', ' ', t)
     return re.sub(r'\s+', ' ', t).strip()
 
-# the orders that name a song for every place of the service: the workbook takes the chief hymns alone (chief_hymns.py)
+# the orders that name a song for every place of the service: without load(whole=True), their chief hymns alone (chief_hymns.py)
 CHIEF_ONLY = {merge_hymnals.HOF, merge_hymnals.ZWEIBRUECKEN, merge_hymnals.HOHENLOHE, merge_hymnals.HEILBRONN, merge_hymnals.NOERDLINGEN_1579}
 
-def load(everything=False):
+def load(everything=False, whole=False):
     """One identity per hymn, so the same hymn cited in German, Latin or English
     -- or merely under a different capitalisation -- collapses to one row. everything: every
-    row of hymns.db, those the workbook leaves out too, before chief_hymns.py has marked them."""
+    row of hymns.db, before chief_hymns.py has marked them. whole: every row, marked, for the sheets of hymns.xlsx;
+    without it the rows of the lists that name several places in the service are those of the chief hymn's place, or
+    the nearest to it, which Appendix 8.A (appendix_8a.py) and the Anglican workbook take."""
     db = sqlite3.connect(DB)
     canon = {}
     for printed, c, src in db.execute('SELECT printed_title, canonical_title, source FROM attestations'):
@@ -84,7 +87,7 @@ def load(everything=False):
             'SELECT id, occasion, original_title, literal_english, common_english, source, '
             f'{marks} FROM hymn_prescriptions'):
         wit = src.split(' (via')[0]
-        if everything:
+        if everything or whole:
             pass
         elif wit in CHIEF_ONLY and not chief:
             continue
@@ -260,6 +263,28 @@ _ALIAS_SRC = {
 # keyed through the same normaliser the lookup uses, or nothing would ever match
 ALIAS = {bridge.keyify(k): v for k, v in _ALIAS_SRC.items()}
 
+CHIEF, NO_PART, OTHER_PART = 'chief hymn', 'no part named', 'another part'
+def kind(r):
+    """what a list says of a hymn: the day's chief hymn, one of the day's with no part of the service named for it, or
+    a hymn for another part of the service (chief_hymns.py's chief_hymn and chief_basis)"""
+    if r['chief']: return CHIEF
+    return OTHER_PART if r['basis'].startswith('another place') else NO_PART
+
+# the by-day sheets: (whose lists, their traditions, tab colour) by (what is taken, the kinds of row)
+WHOSE = [('Lutheran', {'Lutheran'}, '1F3864'), ('Anglican', {'Anglican'}, '7F1D1D'), ('Both', {'Lutheran', 'Anglican'}, '4B5563')]
+TAKEN = [('Chief', (CHIEF,)), ('Chief + no part', (CHIEF, NO_PART)), ('All', (CHIEF, NO_PART, OTHER_PART))]
+
+def style(ws, font=BODY, wrap=False, band=False, line=True, count=False, _made={}):
+    """the style of a cell, made once for a workbook: openpyxl is slow to style each cell by itself"""
+    key = (id(ws.parent), id(font), wrap, band, line, count)
+    if key not in _made:
+        cell = Cell(ws, row=1, column=1)        # not put into the sheet
+        cell.font, cell.alignment = font, Alignment(vertical='top', horizontal='center' if count else None, wrap_text=wrap)
+        if line: cell.border = Border(bottom=THIN)
+        if band: cell.fill = ALT_FILL
+        _made[key] = cell._style
+    return _made[key]
+
 def style_header(ws, ncols, row=1):
     for c in range(1, ncols + 1):
         cell = ws.cell(row=row, column=c)
@@ -268,8 +293,60 @@ def style_header(ws, ncols, row=1):
     ws.row_dimensions[row].height = 30
     ws.freeze_panes = ws.cell(row=row + 1, column=2)
 
+def by_day(wb, rows, whose, trads, colour, taken, kinds):
+    """a sheet with a row for each hymn of each day, the hymns that most witnesses give first; -> its number of rows"""
+    ws = wb.create_sheet(f'{whose} - {taken}')
+    ws.sheet_properties.tabColor = colour
+    both, lutheran = len(trads) > 1, 'Lutheran' in trads
+    by = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(set)))  # day, hymn, kind
+    parts, eng = collections.defaultdict(set), {}
+    for r in rows:
+        if traditions.tradition(r['wit']) not in trads or kind(r) not in kinds: continue
+        by[r['occ']][r['ident']][kind(r)].add(r['wit'])
+        if kind(r) == OTHER_PART:
+            parts[(r['occ'], r['ident'], r['wit'])].add(r['basis'].partition(': ')[2])
+    for r in rows:
+        if r['eng']: eng.setdefault(r['ident'], r['eng'])
+    edit = {(o, h) for o, h, _n in EDITORIAL} if lutheran else set()
+    for o, h in edit: by[o][h]                  # an assigned hymn is listed even without a witness
+    split = {CHIEF: 'As chief hymn', NO_PART: 'No part named', OTHER_PART: 'For another part'}
+    heads = (['Occasion', 'Hymn', 'English title', 'Witnesses'] + (['Lutheran', 'Anglican'] if both else [])
+             + ([split[k] for k in kinds] if len(kinds) > 1 else []) + ['Who'] + (['Editorial'] if lutheran else []))
+    ws.append(heads)
+    def who(occ, ident, wits, own):
+        out = []
+        for w in sorted(wits):
+            named = ', '.join(sorted(parts.get((occ, ident, w), ())))
+            out.append(traditions.label(w) + (f': {"also " if w in own else ""}{named}' if named else ''))
+        return '; '.join(out)
+    rownum, band = 1, False
+    for occ in sorted(by, key=sort_key):
+        band = not band
+        wits_of = {h: set().union(*k.values()) for h, k in by[occ].items()}
+        for ident in sorted(wits_of, key=lambda h: (-len(wits_of[h]), h)):
+            wits, ks = wits_of[ident], by[occ][ident]
+            line = [occ, ident, eng.get(ident, ''), len(wits)]
+            if both: line += [sum(traditions.tradition(w) == t for w in wits) for t in ('Lutheran', 'Anglican')]
+            if len(kinds) > 1: line += [len(ks[k]) for k in kinds]
+            line.append(who(occ, ident, wits, ks[CHIEF] | ks[NO_PART]))
+            if lutheran: line.append('Assigned' if (occ, ident) in edit else None)
+            rownum += 1
+            strong = BOLD if len(wits) >= 3 or (occ, ident) in edit else BODY
+            for col, value in enumerate(line, start=1):
+                cell = ws.cell(row=rownum, column=col, value=value)
+                cell._style = style(ws, strong if col <= 2 else BODY, heads[col - 1] == 'Who', band, count=isinstance(value, int))
+    style_header(ws, len(heads))
+    ws.freeze_panes = 'C2'                      # keep occasion and hymn in view while reading Who
+    width = {'Occasion': 30, 'Hymn': 40, 'English title': 38, 'Who': 78, 'Editorial': 12}
+    for i, h in enumerate(heads, start=1): ws.column_dimensions[get_column_letter(i)].width = width.get(h, 11)
+    ws.auto_filter.ref = f'A1:{get_column_letter(len(heads))}{ws.max_row}'
+    return rownum - 1
+
 def main():
-    rows = load()
+    rows = load(whole=True)
+    unknown = {traditions.tradition(r['wit']) for r in rows} - {t for _w, trads, _c in WHOSE for t in trads}
+    if unknown:
+        raise SystemExit(f'export_xlsx: no by-day sheet takes the witnesses of {sorted(unknown)}')
     idents = {r['ident'] for r in rows}
     stale = sorted(h for h in english_titles.titles() if h not in idents)
     if stale:                       # the table must name hymns as the workbook names them
@@ -291,14 +368,19 @@ def main():
         ('Counts are computed at export time, not by live formulas — re-run the exporter after changing the database.', BODY),
         ('', BODY),
         ('Sheets', BOLD),
-        ('Compare by day — every hymn proposed for each day, with how many witnesses back it, and how many of them give it as '
-         'the chief hymn. Start here.', BODY),
-        ('Matrix — one row per day, one column per witness.', BODY),
-        ('All prescriptions — the full table, one row per prescription (of Jesperssøn\'s Gradual, the two parts its '
-         'entry below names, of Bornemisza\'s postil, the day\'s own songs, and of ten Anglican lists, the morning\'s '
-         'psalms or hymns or the first hymn of the day, as their entry says), with autofilter.', BODY),
-        ('Witnesses — who each witness is, which document they were read from, its church tradition, and how many chief hymns '
-         'it has.', BODY),
+        ('Nine sheets give the hymns by day, one row for each hymn of each day, with how many witnesses give it and who they are, '
+         'the hymn that most give first. They are three choices of hymns, each for the Lutheran lists, the Anglican lists and '
+         'both together. Start with Lutheran - Chief.', BODY),
+        ('… - Chief: only the hymns that a list gives as the chief hymn of the day.', BODY),
+        ('… - Chief + no part: these, and the hymns that a list assigns to the day without naming a part of the service for them.', BODY),
+        ('… - All: every hymn that a list assigns to the day, those for another part of the service too (the introit, the '
+         'Communion, Vespers, the evening). In the column Who the part follows the name of the list.', BODY),
+        ('The columns As chief hymn, No part named and For another part count the witnesses that give the hymn in each way. One that '
+         'gives it in two ways is counted in both, but once under Witnesses.', BODY),
+        ('Matrix — one row per day, one column per witness: the hymns of the sheet Both - Chief + no part.', BODY),
+        ('All prescriptions — the full table, one row for each prescription of hymns.db, with autofilter. The columns Kind and '
+         'Tradition sort the rows into the nine sheets.', BODY),
+        ('Witnesses — who each witness is, which document they were read from, its church tradition, and how many of its hymns are of each kind.', BODY),
         ('', BODY),
         ('Chief hymns', BOLD),
         ('All prescriptions, column Chief hymn, says whether a row gives the day its chief hymn, and the column Why by which of '
@@ -307,22 +389,15 @@ def main():
          'hymns to an occasion is 1, or their mean is under 1.5), so that all of them are chief hymns, unless a row is keyed '
          'for another place. C: the hymn is the only one that the list gives the occasion. D: the songs of the '
          'Wednesday and Friday sermon in the orders of Hof, Pfalz-Zweibrücken and Hohenlohe. Hof\'s have days of their own '
-         '("Trinity 4, Wednesday"). A row that is not a chief hymn is one of several for its occasion, or is keyed for another '
-         'place. hymn_tables/chief_hymns.py applies the rules.', BODY),
+         '("Trinity 4, Wednesday"). A row that is not a chief hymn is one of several for its occasion with no part of the service named (Kind: no part named), or is keyed for another place (Kind: another part). "Gospel" and "Epistle" name the lesson that a hymn suits, "Morning, second hymn" its number in the service, and neither is counted as a part. hymn_tables/chief_hymns.py applies the rules.', BODY),
         ('', BODY),
         ('Two layers of evidence — do not flatten them', BOLD),
         ('Sehling rows are 16th-c. churches ORDERING what shall be sung.', BODY),
-        ('Of five Sehling orders that key each song by its place in the service, this workbook takes the chief hymns alone: Hof '
-         '1592 (after the Epistle, and the Wednesday and Friday sermon), Pfalz-Zweibrücken 1565 (the same), Hohenlohe 1596 '
-         '(between the lesson and the sermon, and the Friday sermon), Nördlingen 1579 (its psalms after the Epistle, not its '
-         'Latin Vespers) and Heilbronn 1543, which has none and so is not among the witnesses here. hymns.db has every row.', BODY),
+        ('Five Sehling orders key each song by its place in the service. Their chief hymns are those of Hof 1592 (after the Epistle, and the Wednesday and Friday sermon), Pfalz-Zweibrücken 1565 (the same), Hohenlohe 1596 (between the lesson and the sermon, and the Friday sermon) and Nördlingen 1579 (its psalms after the Epistle, not its Latin Vespers); Heilbronn 1543 has none. Their other songs are only in the sheets of all hymns.', BODY),
         ('Hymnal and compilation rows are books RECORDING what was sung, sometimes a century later.', BODY),
         ('', BODY),
         ('Not every witness is Lutheran', BOLD),
-        ('A few lists of the Church of England and the churches in communion with it, and of the Moravian Church, '
-         'are loaded for comparison. They are flagged: the Witnesses sheet gives each witness\'s tradition, and '
-         'Compare by day and the Matrix put [Anglican] or [Moravian] after the name. Count them apart from the '
-         'Lutheran witnesses.', BODY),
+        ('Thirty-nine lists of the Church of England and the churches in communion with it are loaded for comparison. They have by-day sheets of their own. In the sheets of both, and in the Matrix, [Anglican] follows the name, and the columns Lutheran and Anglican count them apart.', BODY),
         ('', BODY),
         ('Things that will bite you', BOLD),
         ('Counting is by WITNESS, not by document. Selnecker is attested by three compilations and counted once.', BODY),
@@ -380,9 +455,7 @@ def main():
         ('Bornemisza, Prédikációk (1584): the songs that Péter Bornemisza\'s Hungarian postil, "Prédikációk egész '
          'esztendő által minden vasárnapra rendeltetett evangéliomból" (Detrekő, 1584), names in the section "Ezkorra '
          'való éneklésről" (of the singing for this time) of its first sermon for each Sunday and feast, Advent to the '
-         '27th Sunday after Trinity, one witness. This workbook takes the day\'s own songs (293 rows on 69 days); hymns.db '
-         'has besides the Creed songs, the song before the sermon ("Jer, mi kérjük a Szentlelket") and the register of '
-         'songs for four kinds of trouble that the section of Epiphany 4 is. Its rows give the first words in modern '
+         '27th Sunday after Trinity, one witness. The day\'s own songs are 293 rows on 69 days. The Creed songs, the song before the sermon ("Jer, mi kérjük a Szentlelket") and the register of songs for four kinds of trouble that the section of Epiphany 4 is, are keyed for another part. Its rows give the first words in modern '
          'spelling, completed from Bornemisza\'s hymnal of 1582 or the Eperjes Gradual, with a literal English gloss; a '
          'song is named by the German or Latin hymn where the hymnal\'s text of it shows that it is one (Vater unser im '
          'Himmelreich, Christ lag in Todesbanden, Erbarm dich mein, Conditor alme siderum, Veni sancte Spiritus, Ein feste '
@@ -521,9 +594,7 @@ def main():
         ('Ringwaldt, Die Evangelia (1582): Bartholomaeus Ringwaldt\'s songs on the Gospels, "Die Euangelia Auff alle Sontag '
          'vnd Fest / durchs gantze Jar" (Frankfurt an der Oder: Johan Eichorn, 1582): his own song on the Gospel of each '
          'Sunday, Advent to the 26th Sunday after Trinity, and of the feasts and saints\' days, with a prayer after it, and '
-         'more songs for Christmas, the Supper, the Passion, Easter, the Ascension and weddings; 200 rows in hymns.db, one '
-         'witness, of which this workbook takes the 91 Gospel songs, the 24 other songs and the three prayers that later '
-         'books have as hymns; by first line, tune and the page of the scan, with a literal English gloss; named by its own '
+         'more songs for Christmas, the Supper, the Passion, Easter, the Ascension and weddings; 200 rows, one witness: the 91 Gospel songs, the 24 other songs and the three prayers that later books have as hymns are chief hymns, the other prayers and the admonitions are keyed for another part; by first line, tune and the page of the scan, with a literal English gloss; named by its own '
          'first line (by its first two lines where another song begins like it), the three later hymns by the Lutheran Hymn '
          'Index\'s row or another list\'s spelling.', BODY),
         ('Dresden court chapel (c. 1650-80): the chorale after the Epistle, the de tempore hymn of the Saxon order, in '
@@ -775,14 +846,7 @@ def main():
          'gloss; a hymn is named by the lexicon, else by the index\'s row, by the German original that the book\'s '
          'register of hymns from the German gives, else as Heczko\'s Kancjonał names the same hymn, else by that German, '
          'else by its own first line. A modern witness.', BODY),
-        ('Jesperssøn, Graduale (1573): of the Danish hymns that Niels Jesperssøn\'s Gradual for the Danish church '
-         '(Copenhagen, 1573; facsimile of 1935) gives each Sunday and feast in its order of the Mass, this workbook takes '
-         'two parts, one witness: the Danish Alleluia of the country churches (Epiphany 4 to Maundy Thursday, the '
-         'Purification and the Visitation) and the songs from the pulpit, before the text and after the sermon (the '
-         'Christmas songs until Candlemas, the Easter song until Exaudi, Pentecost, Good Friday and St Michael), with Good '
-         'Friday\'s Nu bede wi before the Passion. hymns.db '
-         'has the whole order, the Danish introit, the sequence, the offertory and the song after the blessing besides, '
-         'on each day the book keeps a season\'s order. Its rows give the first lines with a literal English gloss, named '
+        ('Jesperssøn, Graduale (1573): the Danish hymns that Niels Jesperssøn\'s Gradual for the Danish church (Copenhagen, 1573; facsimile of 1935) gives each Sunday and feast in its order of the Mass, one witness. Its chief hymns are the Danish Alleluia of the country churches (Epiphany 4 to Maundy Thursday, the Purification and the Visitation) and the songs from the pulpit before the text (the Christmas songs until Candlemas, the Easter song until Exaudi, and Pentecost), with Good Friday\'s Nu bede wi before the Passion. The Danish introit, the sequence, the offertory and the songs after the sermon and after the blessing, on each day the book keeps a season\'s order, are keyed for another part. Its rows give the first lines with a literal English gloss, named '
          'by the lexicon, else by their own first lines.', BODY),
         ('The Lutheran Hymnary (1913): the hymns that the English hymnal of the Norwegian Lutheran synods in America '
          'prints under each Sunday and holy day of its section "The Church Year", one witness; its general hymns for '
@@ -801,14 +865,12 @@ def main():
          'hymnal\'s one psalm for the High Mass of each Sunday and feast; Löhe\'s hymns for the Epistle and the Gospel, '
          'drawn from old lists; the Ohio Synod\'s three hymns for each Epistle and each Gospel; the chief hymns of the '
          'village of Altenhausen, near Magdeburg; and the chief hymns that F. Kern of Altdorf proposed for the Gospel '
-         'and the Epistle (hymns.db has the opening and closing hymns of the last two besides). By first line and '
+         'and the Epistle (the opening and closing hymns of the last two are keyed for another part). By first line and '
          'number or page, with a literal English gloss; named by the lexicon, else by the index\'s row, else by another'
          ' list\'s spelling, else by the first line.', BODY),
         ('Norwegian Synod Psalmebog (1870): the hymnal of the Synod for the Norwegian Evangelical Lutheran Church in '
          'America (read in the printing of Decorah, 1890), its register of the hymns for the Sundays and feasts, with '
-         'weddings, burials, missions and other occasions; 439 rows on 77 days in hymns.db, one witness, of which this'
-         ' workbook takes the 245 for the High Mass and the 72 on days without a service named, not the 122 for '
-         'evensong; by number and first line (in Dano-Norwegian), with a literal English gloss; named by the lexicon, '
+         'weddings, burials, missions and other occasions; 439 rows on 77 days, one witness: 245 for the High Mass, 72 on days without a service named, and 122 for evensong, which are keyed for another part; by number and first line (in Dano-Norwegian), with a literal English gloss; named by the lexicon, '
          'else by the index\'s row, else by another list\'s spelling.', BODY),
         ('Reuß hymnal (1897), Görlitz hymnal (1807), Magdeburg hymnal (1817), Lüneburg hymnal (1800): four German '
          'hymnals of the nineteenth century, the last three older books reprinted, four witnesses, with many hymns for'
@@ -821,9 +883,7 @@ def main():
         ('Swedish Psalmbok (1819): Wallin\'s hymnal, "Svenska Psalm-Boken af år 1819", in an American printing '
          '(Chicago: Engberg-Holmberg, copyright 1884), its list of psalms suited to the High Mass texts of the church '
          'year: for each Sunday and feast the psalms for the old Gospel and for the lessons of two series of new '
-         'texts, by number in ascending order, so that none is first; 4,367 rows on 70 days in hymns.db, one witness, '
-         'of which this workbook takes the 1,729 for the old Gospel (Palm Sunday\'s old text is 1 Cor. 11), the lesson '
-         'for which the other lists choose; by number and first line (in Swedish), with a literal English gloss; named'
+         'texts, by number in ascending order, so that none is first; 4,367 rows on 70 days, one witness: 1,729 for the old Gospel (Palm Sunday\'s old text is 1 Cor. 11), the lesson for which the other lists choose, and 2,638 for the new texts; by number and first line (in Swedish), with a literal English gloss; named'
          ' by the lexicon, else by the index\'s row, else by another list\'s spelling, else by the first line.', BODY),
         ('Ohio Synod Evangelical Lutheran Hymnal (1908), Common Service Book (1918): two American hymnals in English, two '
          'witnesses, by number, first line and the index\'s row, each of which has every hymn. The Ohio Synod\'s gives five hymns '
@@ -833,18 +893,16 @@ def main():
          'groups whose meaning it does not explain.', BODY),
         ('Swedish Gospel book (1921), Swedish handbook proposal (1938): two Swedish witnesses. The Gospel book, "Evangelier '
          'och epistlar", read in the hymnal\'s printing of 1932, sets a hymn after each text of the High Mass, the old Gospel '
-         'and two series of new texts: 273 rows on 74 days in hymns.db, of which this workbook takes the 103 for the old '
-         'Gospel. The handbook committee\'s proposal (SOU 1938:2) gives each of 74 days an entrance hymn and a gradual hymn: '
-         '149 rows in hymns.db, of which this workbook takes the 74 graduals. By number and first line (in Swedish), with a '
+         'and two series of new texts: 273 rows on 74 days, 103 of them for the old Gospel, all chief hymns, since each text has one. The handbook committee\'s proposal (SOU 1938:2) gives each of 74 days an entrance hymn and a gradual hymn: '
+         '149 rows, of which the 74 graduals are the chief hymns. By number and first line (in Swedish), with a '
          'literal English gloss; named by the lexicon, else by the index\'s row, else by another list\'s spelling, else by '
          'the first line.', BODY),
         ('ELH chief hymns (Bethany Lutheran College), Lutheran Service Book (2006), LCMS hymn suggestions (2024-25): three '
          'American lists of today, three witnesses, whose hymns are named by the index\'s rows. The Suggested Chief Hymns '
          'for the Evangelical Lutheran Hymnary, 70 rows on 66 days. The Hymn of the Day list of LCMS Worship for Lutheran '
-         'Service Book: 226 rows on 148 days in hymns.db, of which this workbook takes the 128 for the one-year lectionary; '
+         'Service Book: 226 rows on 148 days, 128 for the one-year lectionary and 98 for the three-year; '
          'it stands in place of the forty hymns that the Hymn of the Day table gives that book, and has them all. LCMS '
-         'Worship\'s suggestions for the one-year lectionary of 2024-25: 400 rows on 68 days in hymns.db, by their places in '
-         'the service, of which this workbook takes the 71 hymns of the day.', BODY),
+         'Worship\'s suggestions for the one-year lectionary of 2024-25: 400 rows on 68 days, by their places in the service, of which the 71 hymns of the day are the chief hymns.', BODY),
         ('EKD hymns of the week (2018): the two hymns of the week that the "Ordnung gottesdienstlicher Texte und Lieder" of '
          'the Evangelical Church in Germany (Lutheran, Reformed and United) gives each Sunday and holy day, one witness, '
          'read in the official gazette of the VELKD: 214 rows on 105 days, by number in the Evangelisches Gesangbuch, or '
@@ -885,13 +943,13 @@ def main():
          'the state days, one to nine to each; Christopher Smart\'s thirty-five "Hymns and Spiritual Songs for the Fasts and '
          'Festivals of the Church of England" (1765), one to a day (two on 1 January), poems like Ken\'s; the two morning '
          'psalms of each Sunday and chief holy day in William Romaine\'s "Essay on Psalmody" (1775), the Old Version altered '
-         '(the afternoon psalm, and his notes on the psalms, are in hymns.db); the two morning psalms of each Sunday in '
+         '(the afternoon psalm is keyed for another part, and his notes on the psalms are in hymns.db); the two morning psalms of each Sunday in '
          'Drummond and Miller\'s "Select Portions of the New Version of Psalms" (tenth edition, 1798; first 1790), with the one '
          'psalm of each of five holy days and state days; the psalms and hymns of the "Arrangement" of Basil Woodd\'s edition of '
          '1800, one to four to a day, chosen anew in his edition of 1821, which is a witness of its own: the two agree on a '
          'day\'s hymn only eight times; the psalm or hymn before the morning sermon in Thomas Hartwell Horne\'s "Manual of '
          'Parochial Psalmody" (1829), and in the "Table of Approximate Use" of George Rorison\'s "Hymns adapted to the Church '
-         'Services" (second edition, 1860), whose other places in the service, morning and evening, are in hymns.db only; '
+         'Services" (second edition, 1860), whose other places in the service, morning and evening, are keyed for another part; '
          'the psalms and hymns that the index of Thomas Cotterill\'s "Selection of Psalms and Hymns" (1829) finds '
          'applicable to each Sunday\'s lessons, collect, Epistle or Gospel, one to nine, by page (of two pieces that begin '
          'on a page, the one that suits the day, or both); the one or two psalms and hymns of each Sunday and holy day in '
@@ -909,20 +967,18 @@ def main():
          'Trinity left out because the book does not divide them by Sunday; the eight to ten hymns for each Sunday of the '
          'Canadian Book of Common Praise of 1908; the four morning hymns of each Sunday and holy day in the Living Church '
          'Annual\'s table for 1914; and the hymns for the Epistle and the Gospel, from Advent to the fifth Sunday in Lent, of '
-         'the liturgical index of hymns to the 1662 Prayer Book, International Edition (2021). The other hymns of Woodford, '
-         'Darling, Carlyle, Toronto, Mercer, Green, Alford, the Book of Common Praise of 1908 and the Living Church Annual, '
-         'with their places in the service, are in hymns.db only. A '
+         'the liturgical index of hymns to the 1662 Prayer Book, International Edition (2021). The other hymns of Woodford, Carlyle, Toronto, Mercer, Green, Alford\'s Year of Praise, the Book of Common Praise of 1908 and the Living Church Annual, those of the evening among them, are given with their places in the service; Darling\'s name none. A '
          'psalm is named by the first line sung, so that two portions of one psalm, or its Old Version and its New, are two hymns. '
          'Their rows give the English first lines; a hymn is named by the lexicon where it translates one of its '
          'hymns, else by the Lutheran Hymn Index\'s title for its row, else by its original\'s title, else by its own '
          'first line (one spelling, where the lists print it in several).', BODY),
-        ('Compare by day, column Editorial: "Assigned" marks the hymn the editor assigns to a day that the German lists made before 1623 '
+        ('The column Editorial of the Lutheran sheets and of those of both: "Assigned" marks the hymn the editor assigns to a day that the German lists made before 1623 '
          'leave open (Easter Monday, Pentecost Monday) or divide on (Quinquagesima). It is not a witness and is not counted.', BODY),
         ('Appendix 8.A of LITURGICAL_AND_ECCLESIASTICAL_LIFE.md makes a table of the chief hymns from the twenty-eight German '
          'Lutheran lists made before 1623, which keeps to the time of Sehling\'s edition (1521-1620), and from no others.', BODY),
         ('', BODY),
         ('English titles', BOLD),
-        ('Compare by day and All prescriptions give each hymn the English title that is known for it: the title of its '
+        ('The by-day sheets and All prescriptions give each hymn the English title that is known for it: the title of its '
          'row in the Lutheran Hymn Index, matched by the original the index records; else the title of Matthew Carver\'s '
          'translation on his blog Hymnoglypt (matthaeusglyptes.blogspot.com), the first line of the translation; else '
          'the hymn\'s own title where it is English, or the first line that an English hymnal prints for a hymn it names '
@@ -939,68 +995,32 @@ def main():
     # ---------------- All prescriptions ----------------
     ws = wb.create_sheet('All prescriptions')
     heads = ['Occasion','Original title','Literal English','Common English title','Source','Witness','Hymn (comparable)',
-             'English title','Chief hymn','Why']
+             'English title','Chief hymn','Why','Kind','Tradition']
     ws.append(heads)
     ordered = sorted(rows, key=lambda r: (sort_key(r['occ']), r['wit'], r['ident']))
     for r in ordered:
         ws.append([r['occ'], r['orig'], r['lit'], r['com'], r['src'], r['wit'], r['ident'], r['eng'],
-                   'yes' if r['chief'] else 'no', r['basis']])
+                   'yes' if r['chief'] else 'no', r['basis'], kind(r), traditions.tradition(r['wit'])])
     style_header(ws, len(heads))
-    for w, col in zip([30, 42, 40, 40, 62, 34, 40, 40, 12, 50], 'ABCDEFGHIJ'):
+    for w, col in zip([30, 42, 40, 40, 62, 34, 40, 40, 12, 50, 16, 12], 'ABCDEFGHIJKL'):
         ws.column_dimensions[col].width = w
+    flat = style(ws, line=False)
     for row in ws.iter_rows(min_row=2, max_row=ws.max_row, max_col=len(heads)):
-        for c in row: c.font = BODY; c.alignment = Alignment(vertical='top', wrap_text=False)
+        for c in row: c._style = flat
     ws.auto_filter.ref = f'A1:{get_column_letter(len(heads))}{ws.max_row}'
 
-    # ---------------- Compare by day ----------------
-    last_data = len(rows) + 1          # last row of 'All prescriptions'
-    ws = wb.create_sheet('Compare by day', 1)
-    heads = ['Occasion','Hymn','English title','Witnesses','As chief hymn','Who','Editorial']
-    ws.append(heads)
-    by = collections.defaultdict(lambda: collections.defaultdict(set))
-    edit = {(o, h) for o, h, _n in EDITORIAL}
-    for o, h, _n in EDITORIAL:      # an assigned hymn is listed even without a witness
-        by[o][h]
-    eng, chiefs = {}, collections.defaultdict(set)
-    for r in rows:
-        by[r['occ']][r['ident']].add(r['wit'])
-        if r['chief']: chiefs[(r['occ'], r['ident'])].add(r['wit'])
-        if r['eng']: eng.setdefault(r['ident'], r['eng'])
-    band, rownum = False, 2
-    for occ in occasions:
-        items = sorted(by[occ].items(), key=lambda kv: (-len(kv[1]), kv[0]))
-        band = not band
-        for ident, wits in items:
-            ws.cell(row=rownum, column=1, value=occ)
-            ws.cell(row=rownum, column=2, value=ident)
-            ws.cell(row=rownum, column=3, value=eng.get(ident, ''))
-            # computed at export rather than as a formula: this runtime's LibreOffice
-            # cannot load xlsx, so formulas could not be recalculated, and openpyxl
-            # writes them with no cached value -- they would read as blank everywhere
-            # except Excel itself.
-            ws.cell(row=rownum, column=4, value=len(wits))
-            ws.cell(row=rownum, column=5, value=len(chiefs[(occ, ident)]))
-            ws.cell(row=rownum, column=6, value='; '.join(traditions.label(w) for w in sorted(wits)))
-            if (occ, ident) in edit:
-                ws.cell(row=rownum, column=7, value='Assigned')
-            for col in range(1, 8):
-                cell = ws.cell(row=rownum, column=col)
-                cell.font = BOLD if (col <= 2 and (len(wits) >= 3 or (occ, ident) in edit)) else BODY
-                cell.alignment = Alignment(vertical='top', wrap_text=(col == 6))
-                cell.border = Border(bottom=THIN)
-                if band: cell.fill = ALT_FILL
-            rownum += 1
-    style_header(ws, len(heads))
-    ws.freeze_panes = 'C2'          # keep occasion and hymn in view while reading Who
-    for w, col in zip([30, 40, 38, 11, 11, 78, 12], 'ABCDEFG'):
-        ws.column_dimensions[col].width = w
-    ws.auto_filter.ref = f'A1:G{ws.max_row}'
+    # ---------------- the nine by-day sheets ----------------
+    counts = {f'{whose} - {taken}': by_day(wb, rows, whose, trads, colour, taken, kinds)
+              for whose, trads, colour in WHOSE for taken, kinds in TAKEN}
 
     # ---------------- Matrix ----------------
-    ws = wb.create_sheet('Matrix', 2)
+    ws = wb.create_sheet('Matrix')
+    placed = [r for r in rows if kind(r) != OTHER_PART]     # the rows of the sheet Both - Chief + no part
+    occasions = sorted({r['occ'] for r in placed}, key=sort_key)
+    witnesses = sorted({r['wit'] for r in placed})
     ws.append(['Occasion', 'Witnesses'] + [traditions.label(w) for w in witnesses])
     cells = collections.defaultdict(list)
-    for r in rows:
+    for r in placed:
         if r['ident'] not in cells[(r['occ'], r['wit'])]:
             cells[(r['occ'], r['wit'])].append(r['ident'])
     for i, occ in enumerate(occasions, start=2):
@@ -1021,30 +1041,33 @@ def main():
         ws.column_dimensions[get_column_letter(j)].width = 34
 
     # ---------------- Witnesses ----------------
-    ws = wb.create_sheet('Witnesses', 4)
-    heads = ['Witness','Prescriptions','Read from (compilation)','Layer','Tradition','Chief hymns']
+    ws = wb.create_sheet('Witnesses')
+    heads = ['Witness','Prescriptions','Read from (compilation)','Layer','Tradition','Chief hymns','No part named','For another part']
     ws.append(heads)
-    meta = {}
+    meta, tally = {}, collections.Counter((r['wit'], kind(r)) for r in rows)
     for r in rows:
         via = r['src'].split(' (via ')[1].rstrip(')') if ' (via ' in r['src'] else '(direct)'
         meta.setdefault(r['wit'], set()).add(via)
     for i, w in enumerate(sorted(meta), start=2):
         layer = 'Sehling church order' if w.startswith('Sehling') else 'Hymnal / compilation'
         ws.cell(row=i, column=1, value=w).font = BODY
-        ws.cell(row=i, column=2, value=sum(1 for r in rows if r['wit'] == w)).font = BODY
+        ws.cell(row=i, column=2, value=sum(tally[(w, k)] for k in (CHIEF, NO_PART, OTHER_PART))).font = BODY
         ws.cell(row=i, column=3, value=' | '.join(sorted(meta[w]))).font = BODY
         ws.cell(row=i, column=4, value=layer).font = BODY
         ws.cell(row=i, column=5, value=traditions.tradition(w)).font = BODY
-        ws.cell(row=i, column=6, value=sum(1 for r in rows if r['wit'] == w and r['chief'])).font = BODY
+        for col, k in enumerate((CHIEF, NO_PART, OTHER_PART), start=6):
+            ws.cell(row=i, column=col, value=tally[(w, k)]).font = BODY
         ws.cell(row=i, column=3).alignment = Alignment(wrap_text=True, vertical='top')
     style_header(ws, len(heads))
-    for w_, col in zip([46, 14, 72, 22, 12, 12], 'ABCDEF'):
+    for w_, col in zip([46, 14, 72, 22, 12, 12, 14, 14], 'ABCDEFGH'):
         ws.column_dimensions[col].width = w_
-    ws.auto_filter.ref = f'A1:E{ws.max_row}'
+    ws.auto_filter.ref = f'A1:H{ws.max_row}'
 
+    # the by-day sheets first, after the Read me
+    wb._sheets = [wb['Read me']] + [wb[n] for n in counts] + [wb[n] for n in ('Matrix', 'All prescriptions', 'Witnesses')]
     wb.save(OUT)
     print('wrote', OUT)
-    print(f'  Compare by day: {len(rows)} prescriptions grouped into hymn/day pairs')
+    print(f'  {len(rows)} prescriptions; hymn/day pairs by sheet:', ', '.join(f'{n} {k}' for n, k in counts.items()))
     print(f'  Matrix: {len(occasions)} occasions x {len(witnesses)} witnesses')
 
 if __name__ == '__main__':

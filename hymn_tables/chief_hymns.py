@@ -103,13 +103,15 @@ WEEKDAY_SERMON = {H.HOF, H.ZWEIBRUECKEN, H.HOHENLOHE}
 # the other places in the service, by which a row is not a chief hymn's
 OTHER = re.compile(r'evening|evensong|vesper|afternoon|matins|opening|clos(?:e|ing)|entrance|introit|distribution|communion|procession'
                    r'|after the (?:sermon|Gospel|blessing|Passion|common prayer)|offertory|prayer|admonition|solo or anthem|Bidding|Reproaches|at the '
-                   r'|before the (?:rite|Passion)|between the parts|Creed|Kyrie|register|sermon|wedding|burial|weekday|Holy Week|sequence|Further hymn'
+                   r'|before the (?:rite|Passion)|between the parts|Creed|Kyrie|register|sermon|wedding|burial|weekday|Holy Week|sequence'
                    r'|third collect', re.I)
 # keys that name a lesson, a text-year or the way the list prints a hymn, and no place in the service
 NO_PLACE = {'old Gospel', 'new texts, first year', 'new texts, second year', 'Passion text, year of the old Gospel',
             'Passion text, first year', 'Passion text, second year', 'with opening', 'number only', 'three-year', 'one-year',
             'one-year and three-year', 'High Mass', 'Gospel', 'Epistle', 'songs for the day', 'Gospel song', 'another song',
             'prayer, a hymn in later books', 'After Third Collect', 'morning hymn', 'Morning', 'Second hymn', 'Third hymn', 'Fourth hymn'}
+# the other hymns of a list that puts its chief hymn first (Darling): not the chief hymn, and no place in the service either
+LATER = {'Further hymn'}
 # counted by the year of the texts
 SERIES = {'Psalmebog for Kirke og Hjem (1905)': 'series', 'Swedish Gospel book (1921)': 'part', 'Swedish Psalmbok (1819)': 'part'}
 # two lists in one book: the Passion sermons' order and the hymns of the seasons; the Mass and the songs of the seasons
@@ -137,6 +139,7 @@ def place(w, src, p, occ):
     if w.startswith('Sehling 2, Grafschaft Mansfeld') and occ in MANSFELD: return 'chief', f'A: {MANSFELD[occ]}'
     if any(t in src for t in CHIEF_TABLES): return 'chief', 'A: the Hymn of the Day in its table'
     if not p or p in NO_PLACE: return None, ''
+    if p in LATER: return 'other', 'one of several hymns of the occasion, not the first'
     if w in CHIEF_PLACES or OTHER.search(p): return 'other', f'another place: {p}'
     if re.match(r'Morning, (first|second|third|fourth) (hymn|psalm)', p): return None, ''
     raise SystemExit(f'chief_hymns: {w}: the place {p!r} is not known')

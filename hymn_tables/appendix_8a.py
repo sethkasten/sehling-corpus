@@ -4,7 +4,7 @@
 The rules are those of §8.A.2. Every Lutheran list in German, High or Low, made before 1623 is counted, to keep to the time of
 Sehling's edition (1521-1620), and no other (COUNTED). The lists of that time in other languages (OTHER_LANGUAGES)
 are left out. A list counts with the hymns that it gives for the day, but not with those that it keys for another place in the service than the chief hymn's (chief_hymns.py); one hymn is
-one row, with the identities of the Compare by day sheet of hymns.xlsx; grouped entries are shared out; a season
+one row, with the identities of the by-day sheets of hymns.xlsx; grouped entries are shared out; a season
 counts only for the feast at its head. Each hymn has two figures, the lists that give it and the lists that give it
 as the day's chief hymn (the column chief_hymn), and it is shown when in either of them it has at least three lists,
 three fifths of the leading hymn's and a quarter of the day's. On a day where no hymn has, the hymn assigned in
