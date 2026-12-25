@@ -20,7 +20,7 @@ Epiphany 6|Epiphany 6|224|The only Son from heaven
 Septuagesima|Septuagesima|227|Salvation unto us is come
 Sexagesima|Sexagesima|591|May God bestow on us his grace
 Quinquagesima|Quinquagesima (Estomihi)|236|Let us ever walk with Jesus
-Baptism of Jesus|Baptism of our Lord|247|To Jordan came our Lord, the Christ
+Baptism of Jesus|Baptism of Christ (Octave of Epiphany)|247|To Jordan came our Lord, the Christ
 Lent 1|Lent 1 (Invocavit)|250|A mighty fortress is our God
 Lent 2|Lent 2 (Reminiscere)|257|When in the hour of utmost need
 Lent 3|Lent 3 (Oculi)|18|God the Father, be our stay

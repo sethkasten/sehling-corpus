@@ -180,9 +180,30 @@ def spans(stem,use):
 def alford67(): return spans('alford1867',lambda d,n,i,k:('' if k==1 else ('First hymn, the Introit','Second hymn','Third hymn','Fourth hymn')[i],''))
 def abbey(): return spans('westminster1883',lambda d,n,i,k:('',''))
 def green(): return spans('green1865',lambda d,n,i,k:({1:'Morning',3:'Evening'}.get(n,''),'may be used throughout Advent' if n<4 else ''))
+def praise08():
+    L=lines('common_praise1908_lines.txt'); out=[]
+    for day,pr,pdf,h,solo in tab('common_praise1908_table.txt'):
+        for use,x in (('',h),('Solo or anthem',solo)):
+            for n in x.split(): out.append(row(day,pr,use,re.sub(r'b$',' (2)',n),L[n][0],pdf,{'17':'xvii','18':'xviii'}[pdf]))
+    return out
+def annual14():
+    L=lines('living_church_annual1914_lines.txt'); out=[]
+    for day,pr,pg,m,e in tab('living_church_annual1914_table.txt'):
+        nt={}
+        if day.startswith('St Luke'):
+            nt={(day,n):"printed under the Sunday, but the day's hymns are for saints, and no. 172 is the hymnal's for St Luke, whose day this was" for n in (m+' '+e).split()}
+        pdf=str(int(pg)+59)
+        out+=choices(day,pr,'Morning',m,L,pdf,pg,notes=nt)+choices(day,pr,'Evening',e,L,pdf,pg,notes=nt)
+    return out
+def bcp1662():
+    out=[]
+    for day,pr,pg,ep,h1,go,h2 in tab('bcp1662_index_table.txt'):
+        out+=[row(day,pr,'Epistle','',h1,pg,pg,ep),row(day,pr,'Gospel','',h2,pg,pg,go)]
+    return out
 B=dict(clerk=clerk,smart=smart,romaine=romaine,drummond=drummond,woodd=woodd,horne=horne,rorison=rorison,
        cotterill=cotterill,alford44=alford44,woodford=woodford,churchhymnbook=churchhymnbook,darling=darling,manual=manual,toronto=toronto,mercer=mercer,
-       green=green,alford67=alford67,companion=companion,abbey=abbey)
+       green=green,alford67=alford67,companion=companion,abbey=abbey,
+       praise08=praise08,annual14=annual14,bcp1662=bcp1662)
 if __name__=='__main__':
     import collections
     for k,f in B.items():

@@ -1,0 +1,30 @@
+# "Liturgical Index of Hymns: For the Propers in The 1662 Book of Common Prayer: International Edition" (InterVarsity Press, web document, unfinished: Advent to the fifth Sunday in Lent).
+# "This table will, when complete, offer hymns for all of the readings assigned to Sundays and other holy days ... Suggestive rather than exhaustive, this index indicates one hymn
+# that is suitable for each of the Prayer Book propers". Only the Communion's Epistle and Gospel are taken here; the hymns for the lessons of Morning and Evening Prayer are left out.
+# The document says "Please contact IVP for permission to reproduce".   day label | day as printed | page | Epistle | its hymn | Gospel | its hymn
+Advent 1|The First Sunday in Advent|2|Rom. 13:8-14|"Sleepers, wake!" a voice astounds us|Matt. 21:1-13|Lift up your heads, ye mighty gates
+Advent 2|The Second Sunday in Advent|2|Rom. 15:4-13|O Word of God incarnate|Luke 21:25-33|Lo! he comes with clouds descending
+Advent 3|The Third Sunday in Advent|2|1 Cor. 4:1-5|Pour out thy Spirit from on high|Matt. 11:2-10|On Jordan's bank the Baptist's cry
+Advent 4|The Fourth Sunday in Advent|2|Phil. 4:4-7|O come, O come Emmanuel|John 1:19-28|Hark! a thrilling voice is sounding
+Christmas|Christmas Day|3|Heb. 1:1-12|All praise to thee, eternal Lord|John 1:1-14|O come, all ye faithful
+St Stephen (26 Dec)|St. Stephen's Day|3|Acts 7:55-60|Holy Ghost, illuminator|Matt. 23:34-39|As birds their infant brood protect
+St John the Evangelist (27 Dec)|St. John the Evangelist's Day|3|1 John 1|Of the Father's love begotten|John 21:19-25|Word supreme, before creation
+Holy Innocents (28 Dec)|Innocents' Day|3|Rev. 14:1-5|Behold a host arrayed in white|Matt. 2:13-18|Lully, lullay, thou little tiny child
+Sunday after Christmas|First Sunday after Christmas|4|Gal. 4:1-7|Sing, O sing, this blessed morn|Matt. 1:18-25|Come, thou long-expected Jesus
+New Year (Circumcision)|The Circumcision of Christ|4|Rom. 4:8-14|Not what my hands have done|Luke 2:15-21|The ancient law departs
+Epiphany|The Epiphany|4|Eph. 3:1-12|Hail, thou source of ev'ry blessing|Matt. 2:1-12|Earth has many a noble city
+Epiphany 1|The First Sunday after the Epiphany|4|Rom. 12:1-5|O God, what offering shall I give|Luke 2:41-52|Once in royal David's city
+Epiphany 2|The Second Sunday after the Epiphany|5|Rom. 12:6-16|Awake, awake, to love and work!|John 2:1-11|Songs of thankfulness and praise
+Epiphany 3|The Third Sunday after the Epiphany|5|Rom. 12:16-21|Lord of glory, who hast bought us|Matt. 8:1-13|Hasten the time appointed
+Epiphany 4|The Fourth Sunday after the Epiphany|5|Rom. 13:1-7|Lord, for the years|Matt. 8:23-34|'Away from us' the demon cried
+Epiphany 5|The Fifth Sunday after the Epiphany|5|Col. 3:12-17|When in our music God is glorified|Matt. 13:24-30|Come, ye thankful people, come
+Epiphany 6|The Sixth Sunday after the Epiphany|6|1 John 3:1-8|Love divine, all loves excelling|Matt. 24:23-31|The King shall come when morning dawns
+Septuagesima|Septuagesima|6|1 Cor. 9:24-27|Fight the good fight|Matt. 20:1-16|Come, labor on
+Sexagesima|Sexagesima|6|2 Cor. 11:19-31|All my hope on God is founded|Luke 8:4-15|Behold a Sower! from afar
+Quinquagesima (Estomihi)|Quinquagesima|6|1 Cor. 13|Gracious Spirit, Holy Ghost|Luke 18:31-43|O for a thousand tongues to sing
+Ash Wednesday|Ash Wednesday|6|Joel 2:12-17|O kind Creator, bow thine ear|Matt. 6:16-21|Spirit of God, descend upon my heart
+Lent 1 (Invocavit)|The First Sunday in Lent|7|2 Cor. 6:1-10|Am I a soldier of the cross|Matt. 4:1-11|Lord, who throughout these forty days
+Lent 2 (Reminiscere)|The Second Sunday in Lent|7|1 Thess. 4:1-8|Jesu, Lord of life and glory|Matt. 15:21-28|Heal us, Emmanuel, hear our pray'r
+Lent 3 (Oculi)|The Third Sunday in Lent|7|Eph. 5:1-14|I want to walk as a child of the light|Luke 11:14-28|Dear Lord and Father of mankind
+Lent 4 (Laetare)|The Fourth Sunday in Lent|7|Gal. 4:21-31|Glorious things of thee are spoken|John 6:1-14|O Bread of Life from heaven
+Lent 5 (Judica)|The Fifth Sunday in Lent|7|Heb. 9:11-15|Let thy blood, in mercy poured|John 8:46-59|We come, O Christ, to thee

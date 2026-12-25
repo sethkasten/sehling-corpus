@@ -271,5 +271,5 @@ Missions|TREDJE BÖNDAGEN|Gospel|Matt. 28: 18–20|118||Din spira, Jesu, sträck
 Missions|TREDJE BÖNDAGEN|Gospel|Matt. 28: 18–20|139||Vi lova dig, o store Gud|e326|
 Thanksgiving|FJÄRDE BÖNDAGEN|Gospel|Rom. 11: 33–36|272||Nu tacken Gud, allt folk|e327|
 Thanksgiving|FJÄRDE BÖNDAGEN|Gospel|Rom. 11: 33–36|402||Gud över oss förbarmar sig|e327|
-Church dedication (Kirchweih)|KYRKMÄSSA|Gospel|Luk. 19: 1–10|265||Dig vare lov och pris, o Krist|e328|
-Church dedication (Kirchweih)|KYRKMÄSSA|Gospel|Luk. 19: 1–10|500||Du som fromma hjärtan vårdar|e328|
+Church Dedication|KYRKMÄSSA|Gospel|Luk. 19: 1–10|265||Dig vare lov och pris, o Krist|e328|
+Church Dedication|KYRKMÄSSA|Gospel|Luk. 19: 1–10|500||Du som fromma hjärtan vårdar|e328|
