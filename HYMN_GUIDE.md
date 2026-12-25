@@ -6390,7 +6390,7 @@ his own account, is the main case.
 
 ## Where `common_english` comes from
 
-**136 of the 228 hymns take the title of the Lutheran Hymn Index.** The
+**136 of the 231 hymns take the title of the Lutheran Hymn Index.** The
 folder `Hymnal Index` holds the index: `hymnal.db` has a row for every
 hymn of 34 English Lutheran hymnals and supplements (with Walther's German
 hymnal and its English translation, and *Liber Hymnorum*), and its README
@@ -6435,7 +6435,7 @@ titles in the workbook](#english-titles-in-the-workbook)).
 **25 other hymns keep the English title their sources give them**, or the
 English name of a canticle or creed (*The Litany*, *Athanasian Creed*).
 
-**36 hymns have no `common_english` at all** (three of them are group
+**39 hymns have no `common_english` at all** (three of them are group
 rubrics such as "the Christmas hymns"). These are hymns that never entered
 the English-language tradition — mostly Low German psalm paraphrases and
 local compositions — and that neither the index nor *Hymnoglypt* has in
