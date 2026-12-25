@@ -881,6 +881,27 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   (WORKBOOK_PARTS). These seven books of 1812-1885 are named by one table (tools/registers/names_1800s.txt): the
   lexicon, else the index's row, else as an earlier list names the hymn, else by the first line. They were loaded after
   Appendix 8.A was frozen, and it does not count them (LATER in appendix_8a.py).
+- Six longer registers in hymnals of the nineteenth century, each with many hymns a day (tools/registers/write_1800s_2.py):
+  - the "Psalmebog, udgiven af Synoden for den norske evangelisk-lutherske Kirke i Amerika" (1870; read in the "second,
+    unchanged edition", Decorah, 1890; archive.org psalmebog01amergoog): its register of the hymns for the Sundays, feasts
+    and other occasions, by number, the High Mass's first, then those under "Aftensang" (evensong). hymns.db has both
+    (part), hymns.xlsx only the first (WORKBOOK_PARTS). New to the database: 'Churching of Women' and 'Ordination'.
+  - the hymnal of the principality of Reuß, elder line (20th edition, Greiz, 1897; 11814992bsb): hymns and single
+    stanzas, by number, for the Gospel and the Epistle of each Sunday and feast.
+  - "Das vermehrte Görlitzische Gesang-Buch" (Görlitz, 1807; 10593352bsb), an older hymnal reprinted: its "Anweisung",
+    by number, in which an asterisk parts the hymns on the Gospel from those on the Epistle.
+  - the Magdeburg hymnal (Faber, 1817; 10593231bsb), also older: five to twelve hymns on the Gospel and as many on the
+    Epistle of each day, by first line and page.
+  - the Lüneburg hymnal (12th edition, Lüneburg: Stern, 1800; 10590273bsb; the register was already in the printing of
+    1770): hymns for the Gospel and the Epistle, first six to fifteen with their openings, then others by number alone
+    (part: 'with opening', 'number only'). New to the database: 'Hail Day (Hagelfeier)'.
+  - "Svenska Psalm-Boken af år 1819" (Chicago: Engberg-Holmberg, copyright 1884; svenskapsalmbok00kyrkgoog): its
+    "Uppgift på psalmer lämpade efter kyrkoårets högmessotexter", by number in ascending order, for the old High Mass
+    text of each Sunday and feast and for the two series of new texts (part: 'old Gospel', 'new texts, first year', 'new
+    texts, second year'; column lesson). hymns.db has all three, hymns.xlsx only the old Gospels' hymns (WORKBOOK_PARTS),
+    since the other lists here choose for that lesson.
+  They are named as the seven above, by names_1800s.txt and names_1800s_2.txt; a single stanza is named as its hymn. They
+  were loaded after Appendix 8.A was frozen, and it does not count them (LATER in appendix_8a.py).
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -1060,6 +1081,19 @@ LISTS = [
      {'Epiphany season', 'Commemoration of the dead', 'Harvest Festival'}),
     ('Kern, Siona (1885)', 'Kern_1885_Service_Hymns.csv', 'his hymns for the chief services',
      {'Confirmation', "King's Birthday and Name Day (Bavaria)", 'Harvest Festival', 'Day of Repentance (Bußtag)'}),
+    ('Norwegian Synod Psalmebog (1870)', 'Norwegian_Synod_1870_Psalmebog.csv',
+     'its register of the hymns for the Sundays, feasts and other occasions',
+     {'Churching of Women', 'Ordination', 'Confirmation', 'Harvest Festival', 'Missions', 'Wedding'}),
+    ('Reuß hymnal (1897)', 'Reuss_1897_Verzeichnis.csv',
+     'its list of the hymns and stanzas that suit the Gospels and Epistles', {'Day of Repentance (Bußtag)', 'Harvest Festival'}),
+    ('Görlitz hymnal (1807)', 'Goerlitz_1807_Anweisung.csv',
+     'its instruction on the hymns for the Sundays and feasts', {'Wedding'}),
+    ('Magdeburg hymnal (1817)', 'Magdeburg_1817_Register.csv',
+     'its register of the hymns that agree with the Gospels and Epistles of the Sundays and feasts', set()),
+    ('Lüneburg hymnal (1800)', 'Lueneburg_1800_Register.csv',
+     'its list of hymns on the Gospels and Epistles of the Sundays and feasts', {'Hail Day (Hagelfeier)', 'Harvest Festival'}),
+    ('Swedish Psalmbok (1819)', 'Swedish_1819_Psalmbok_Register.csv',
+     'its list of psalms for the High Mass texts of the church year', set()),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
@@ -1170,14 +1204,24 @@ LOEHE = 'Löhe, Episteln und Evangelien (1861)'
 OHIO = 'Ohio Synod hymnal (1870)'
 ALTENHAUSEN = 'Altenhausen (c. 1870)'
 KERN = 'Kern, Siona (1885)'
+# six longer registers in hymnals of the nineteenth century, three of them (Görlitz, Magdeburg, Lüneburg) older hymnals
+# reprinted; loaded after Appendix 8.A was frozen, and so not counted in it (LATER in appendix_8a.py)
+NORWEGIAN_SYNOD = 'Norwegian Synod Psalmebog (1870)'
+REUSS = 'Reuß hymnal (1897)'
+GOERLITZ = 'Görlitz hymnal (1807)'
+MAGDEBURG = 'Magdeburg hymnal (1817)'
+LUENEBURG_1800 = 'Lüneburg hymnal (1800)'
+SWEDISH_1819 = 'Swedish Psalmbok (1819)'
 NO_SCAN = {MANCELIUS}      # read in a transcription without page images: its rows give the book's page alone
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
-# the places in the service that the workbook takes of a list whose every place hymns.db has: the chief hymn's
+# the places in the service (or the lessons) that the workbook takes of a list whose every one hymns.db has: the chief
+# hymn's; the High Mass's; the old Gospel's
 WORKBOOK_PARTS = {KERN: ('chief hymn', 'chief and closing hymn', 'opening, chief or closing hymn'),
                   ALTENHAUSEN: ('chief hymn', 'opening or chief hymn'),
-                  RINGWALDT: ('Gospel song', 'another song', 'prayer, a hymn in later books')}
+                  RINGWALDT: ('Gospel song', 'another song', 'prayer, a hymn in later books'),
+                  NORWEGIAN_SYNOD: ('High Mass', ''), SWEDISH_1819: ('old Gospel',)}
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')
