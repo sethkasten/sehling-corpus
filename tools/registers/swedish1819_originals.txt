@@ -1,0 +1,93 @@
+# Svenska Psalm-Boken af 1819: number|language of the original, where it is not Swedish|the author the printing of 1885 (Rock Island) names, given where the hymn is named by its own line|note
+6|German|B. Münter|
+31|German|B. Münter|
+34|German|J. A. Cramer|
+36|German|Melanchthon and G. W. Sacer|
+37|German|C. C. Sturm|
+50|German||the hymn as J. Åström rewrote it; the printing of 1885 traces it to Knöpken (whose the hymn was once thought) and O. Petri
+51|Danish||
+52|German||
+61|Latin||
+69|Swedish||named by the sense of the English opening
+76|German||
+77|German||
+86|German|C. C. Sturm|
+91|German||Bernard's and Gerhardt's hymn in a free reworking (the printing of 1885 names them, Bellman, Lohman and Ödmann)
+92|German|J. Quirsfeld|
+104|Latin||
+106|Latin||
+107|Latin|Ambrose|
+109|German|E. C. Homburg|
+112|German|J. Franck|
+115|Latin||
+123|German||
+132|Latin||
+136|German||the printing of 1885 names Gerhardt
+137|German||the printing of 1885 names J. Franck
+151|German||
+155|German||
+156|German|J. Olearius|
+157|Latin|Bernard|
+160|German|J. Heermann|
+161|German|J. Olearius|
+162|German|C. C. Sturm|
+169|German|B. Münter|
+174|German|B. Münter|
+176|German||
+177|German|J. Vulthejus|
+178|German|J. Rist|
+179|German|J. Quirsfeld|
+180|Danish||
+183|German||
+189|German|S. Liscow|
+192|German||
+195|Danish||
+197|German|S. Liscow|
+200|German|J. A. Schlegel|
+205|German|J. Flitner|
+209|Danish||
+214|German|J. Gerdesen|
+215|German|A. Fritsch|
+217|German||the printing of 1885 names D. Denicke
+220|German||
+227|German||
+230|German||
+231|German|A. Falck|
+232|German||
+235|German||
+239|German||
+244|German||
+250|German|B. Förtsch|
+253|German||
+254|German||
+261|German|J. Olearius|
+265|Danish||
+268|German||the printing of 1885 names J. Franck
+272|German||
+296|German|A. H. Niemeyer|
+328|German||
+330|German||
+332|German||the printing of 1885 names H. Schenk
+378|German||
+387|German||
+389|German|P. Gerhardt|
+399|German||
+404|German|B. Münter|
+408|German|B. Münter|
+411|German|J. Ebert|
+413|German||
+417|German|B. Förtsch|
+429|German||
+438|Danish||
+452|Danish||Brorson's hymn, reworded
+453|German|C. F. Gellert|
+457|German||
+458|German|B. Müller|
+460|German||
+463|German||
+464|German|G. P. Harsdörffer|
+465|Swedish||Lucidor's hymn as Svedberg and Wallin reworked it
+470|German||
+477|German||
+489|German|G. W. Sacer|
+492|Latin||

@@ -95,7 +95,7 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **44,685 prescriptions** from **185 witnesses**, 149 of them Lutheran and thirty-six the
+The database holds **54,113 prescriptions** from **191 witnesses**, 155 of them Lutheran and thirty-six the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
@@ -103,7 +103,7 @@ conclusions:
 | Layer | Rows | What it is |
 |---|---:|---|
 | Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
-| Hymnals and compilations | 43,858 | hymnals, other lists and modern conflations, read from separate documents |
+| Hymnals and compilations | 53,286 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
 in the second is a hymnal or editor *recording* what was sung, sometimes
@@ -201,7 +201,7 @@ The hymnals and compilations below are Lutheran too.
 ### The hymnal and compilation sources
 
 The table counts the rows whose source names the list. A row that two compilations attest counts for both, so the
-column adds up to 53 more than the 43,858 rows. The sections after the table describe the sources one by one. What a
+column adds up to 53 more than the 53,286 rows. The sections after the table describe the sources one by one. What a
 section says under "What it shows." about the other witnesses counts those that were loaded when it was written: a list
 loaded later is not in the figures. When names of hymns are corrected the figures are counted anew among the same
 witnesses, last in December 2026.
@@ -300,6 +300,12 @@ witnesses, last in December 2026.
 | The Ohio Synod's *Gesang-Buch für Gemeinden des Evangelisch-Lutherischen Bekenntnisses* (Columbus, 1870), its list of hymns for the pericopes | 456 | 1 | Three hymns for the Epistle and three for the Gospel of each Sunday and feast, by number; a modern witness in German |
 | Altenhausen near Magdeburg (c. 1870), its hymns as Th. Plügge remembers them (*Siona* 27, 1902) | 82 | 1 | The opening and chief hymns of a village's Sundays and feasts, each with its place in the service; no reading; the workbook takes the chief hymns (47 rows); a modern witness |
 | Kern, "Vorschläge" (*Siona* 10, 1885), his hymns for the chief services | 580 | 1 | An opening hymn, a chief hymn and closing stanzas for the Gospel and for the Epistle of each Sunday and feast, by number in the Bavarian hymnal of 1854, each with its place in the service; the workbook takes the chief hymns (314 rows); a modern witness |
+| The Norwegian Synod's *Psalmebog* (1870; printing of Decorah, 1890), its register of hymns for the Sundays, feasts and other occasions | 439 | 1 | Two to twenty-four hymns a day, by number, for the High Mass and for evensong; no reading; the workbook leaves out the evensong's (317 rows remain); a modern witness in Dano-Norwegian |
+| Reuß, elder line, *Gesangbuch* (20th edition, Greiz, 1897), its hymns and stanzas for the Gospels and Epistles | 1,502 | 1 | About ten hymns or single stanzas for the Gospel and as many for the Epistle of each Sunday and feast, by number; a modern witness in German |
+| *Das vermehrte Görlitzische Gesang-Buch* (Görlitz, 1807), its instruction on the hymns for the Sundays and feasts | 528 | 1 | Two to seven hymns for the Gospel and two to six for the Epistle of each Sunday and feast, by number; an older hymnal reprinted |
+| The Magdeburg hymnal (Faber, 1817), its register of the hymns for the Gospels and Epistles | 1,074 | 1 | Five to twelve hymns for the Gospel and as many for the Epistle of each Sunday and feast, by first line and page; an older hymnal reprinted |
+| The Lüneburg hymnal (12th edition, Stern, 1800), its list of hymns for the Gospels and Epistles | 1,518 | 1 | Hymns for the Gospel and the Epistle of each Sunday and feast, first with their openings, then by number alone; the register of 1770 |
+| *Svenska Psalm-Boken af år 1819* (Chicago, 1884), its list of psalms for the High Mass texts | 4,367 | 1 | Hymns, by number, for the old Gospel of each Sunday and feast and for two series of new texts; the workbook takes the old Gospel's (1,729 rows); a modern witness in Swedish |
 | Heber, *Hymns, written and adapted to the weekly church service of the year* (New York, 1827) | 89 | 1 | **Anglican.** His hymns for each Sunday and holy day, by first line |
 | Wordsworth, *The Holy Year* (new edition, 1864), its calendar of hymns | 151 | 1 | **Anglican.** The hymns its calendar gives each Sunday and holy day, his own and those of its Supplement, by number |
 | *A Selection of Psalms and Hymns for every Sunday and principal festival*, Diocese of Quebec (Toronto, 1834), its general index | 64 | 1 | **Anglican.** The hymn its index gives each Sunday and festival beside three psalms, by number |
@@ -4024,14 +4030,16 @@ misprints, corrected (noted): it gives *O Herre Gott, dein göttlich Wort* p. 33
 `Freylinghausen hymnal (1705)`, with sources such as `Freylinghausen hymnal (1705) (via its second register, of the
 songs that agree with the Gospels and Epistles of the Sundays and feasts; item 1, Gospel, p. 798, PDF p. 1220)`.
 
-**Names.** 365 rows are named by the lexicon, 319 by the Lutheran Hymn Index's row, 124 by another list's spelling, 25
-by a fuller form of the first line, and 265 keep their own first line, with a literal English gloss.
+**Names.** 361 rows are named by the lexicon, 319 by the Lutheran Hymn Index's row, 125 by another list's spelling, 25
+by a fuller form of the first line, and 268 keep their own first line, with a literal English gloss. Two names were
+corrected when the Magdeburg hymnal of 1817, which prints the songs in full, was read: *Hilff GOtt, wie gehts doch jetzo
+zu* is not *Hilf Gott, wie geht das immer zu*, and *Du bist ja, JEsu, meine freude* is not *Jesu, meine Freude*.
 
-**What it shows.** Its 1,098 rows give 349 hymns, 269 of them another witness's. On 792 of its 1,043 hymn-and-day pairs
-another witness gives the same hymn on the same day: the Hildburghausen hymnal most often (545), then the Cithara
-Sanctorum of 1737 (340), the Nördlingen hymnal (332), the Coburg hymnal (309), the Altenburg hymnal (227) and the
+**What it shows.** Its 1,098 rows give 350 hymns, 270 of them another witness's. On 792 of its 1,043 hymn-and-day pairs
+another witness gives the same hymn on the same day: the Hildburghausen hymnal most often (546), then the Cithara
+Sanctorum of 1737 (340), the Nördlingen hymnal (332), the Coburg hymnal (307), the Altenburg hymnal (227) and the
 Meiningen hymnal (201). *Vater unser im Himmelreich* (23 rows), *Herr Christ, der einig Gotts Sohn* (17) and *Wie schön
-leuchtet der Morgenstern* (16) are the commonest. 170 of its hymns have an English title.
+leuchtet der Morgenstern* (16) are the commonest. 169 of its hymns have an English title.
 
 **Appendix 8.A.** It is an old German witness, but it was loaded after the appendix was frozen. It is in `LATER` in
 `appendix_8a.py` and is not counted.
@@ -4064,8 +4072,8 @@ Gospels and Epistles of the Sundays and feasts; item 1, Gospel, p. 494, PDF p. 1
 **Names.** 414 rows are named by the lexicon, 214 by the Lutheran Hymn Index's row, 89 by another list's spelling, 21 by
 a fuller form of the first line, and 180 keep their own first line, with a literal English gloss.
 
-**What it shows.** Its 918 rows give 298 hymns, 242 of them another witness's. On 544 of its 865 hymn-and-day pairs
-another witness gives the same hymn on the same day: the Freylinghausen hymnal most often (309), then the Hildburghausen
+**What it shows.** Its 918 rows give 298 hymns, 242 of them another witness's. On 543 of its 865 hymn-and-day pairs
+another witness gives the same hymn on the same day: the Freylinghausen hymnal most often (307), then the Hildburghausen
 hymnal (301), the Nördlingen hymnal (247), the Meiningen hymnal (223), the Altenburg hymnal (201) and the Striegau
 hymnal (172). *Herr Christ, der einig Gotts Sohn* (22 rows), *Kommt her zu mir, spricht Gottes Sohn* (17) and *Ich ruf
 zu dir, Herr Jesu Christ* (16) are the commonest. 155 of its hymns have an English title.
@@ -4247,17 +4255,17 @@ psalms and songs for the Gospels and Epistles of the Sundays and feasts; item 1,
 
 **Names.** A song is named by its number, not by its Czech line. The hymnal's own register of the German songs it
 translates ("Register, Was für teutsche Lieder unter folgenden Numern befindlich",
-`tools/registers/cith1737_german.txt`) gives a number's German (or Latin) original: 189 rows are named by the lexicon,
-130 by the Lutheran Hymn Index's row, 134 as the other lists name the German song, and 18 by its first line (one a
+`tools/registers/cith1737_german.txt`) gives a number's German (or Latin) original: 187 rows are named by the lexicon,
+130 by the Lutheran Hymn Index's row, 136 as the other lists name the German song, and 18 by its first line (one a
 French song). Of the Czech songs, 42 rows are named as the Levoča register of 1674 in Ruščin's table names the same
 line, 86 by the song's fullest first line, and 2 keep the register's line, with a literal English gloss.
 
 **What it shows.** Its 601 rows give 304 hymns, 223 of them another witness's. On 446 of its 601 hymn-and-day pairs
 another witness gives the same hymn on the same day: the Freylinghausen hymnal most often (340, more than half of its
-pairs), then the Hildburghausen hymnal (250), the Nördlingen hymnal (148), the Coburg hymnal (130), the Altenburg hymnal
+pairs), then the Hildburghausen hymnal (250), the Nördlingen hymnal (148), the Coburg hymnal (129), the Altenburg hymnal
 (103) and the Silesian hymnal (100). *Kommt her zu mir, spricht Gottes Sohn* ("Taktoť wolá sám Syn Božj", 10 rows),
 "Swatý Gežu prawdě swatosti" (TLHy's "Holy Jesus! Fountain Streaming"), *Es ist das Heil uns kommen her* and *Nun freut
-euch, lieben Christen gmein* (9 each) are the commonest. 112 of its hymns have an English title.
+euch, lieben Christen gmein* (9 each) are the commonest. 111 of its hymns have an English title.
 
 **Appendix 8.A.** It is an old witness, in Czech, loaded after the appendix was frozen. It is in `LATER` in
 `appendix_8a.py` and is not counted.
@@ -5360,6 +5368,122 @@ database.
 **Appendix 8.A.** They are modern witnesses, loaded after the appendix was frozen. They are in `LATER` in
 `appendix_8a.py` and are not counted.
 
+#### Six longer registers of 1800-1897
+
+These six hymnals name many hymns for each day, from a handful to some ninety. Three are hymnals of
+19th-century churches, Norwegian, Swedish and German (Reuß). The other three, Lüneburg 1800, Görlitz 1807 and Magdeburg
+1817, are older hymnals still in print: their choice is the 18th century's, in 19th-century use. Each row is keyed to the Gospel or the Epistle where the source
+tells which, and to its place in the service where the source gives one.
+
+- *Norwegian Synod 1870.* *Psalmebog, udgiven af Synoden for den norske evangelisk-lutherske Kirke i Amerika*, read in
+  the "second, unchanged edition" (Decorah, Iowa: Synodens Forlag, 1890), archive.org `psalmebog01amergoog`. It is the
+  book whose numbers the Lutheran Hymn Index gives as SSB'70. Its register names hymns for each Sunday and feast by
+  number. Those that stand first are for the High Mass (`High Mass`); a second group stands under the heading "Aftensang"
+  (`evensong`). Lists for Lent, confirmation, weddings, churching, ordination, church dedication, missions, harvest and
+  burial follow, with no service named. No reading is given.
+- *Reuß 1897.* *Gesangbuch für die Fürstlich Reuß-Plauischen Lande Älterer Linie*, 20th edition (Greiz, 1897),
+  `11814992bsb`. Its "Verzeichnis der Evangelien und Episteln der Sonn- und Festtage mit dazu passenden Liedern und
+  Liederversen" (pp. XXI-XXXI) gives hymns, and single stanzas of hymns, for each Gospel and each Epistle, by number.
+- *Görlitz 1807.* *Das vermehrte Görlitzische Gesang-Buch* (Görlitz, 1807), `10593352bsb`: "Anweisung, was für Lieder
+  sich auf die Sonn- und Fest-Tage schicken" (PDF pp. 1016-1029), by number. "Die vor dem Sternlein stehenden Lieder
+  gehören zum Evangelio, die darauf folgenden aber zur Epistel": the hymns before the asterisk belong to the Gospel,
+  those after it to the Epistle.
+- *Magdeburg 1817.* The Magdeburg hymnal (Faber, 1817; preface by Johann Julius Struve), `10593231bsb`: "Register der
+  Gesänge so mit den Sonn- und Festtags-Evangelien und Episteln übereinkommen" (PDF pp. 23-38). It lists five to twelve
+  hymns for the Gospel and as many for the Epistle, in alphabetical order, by first line and page.
+- *Lüneburg 1800.* The Lüneburg hymnal, 12th edition (Lüneburg: Stern, 1800), `10590273bsb`: "Verzeichniß einiger
+  Lieder zu den Sonn- und Festtags-Evangelien und Episteln" (PDF pp. 683-698). For each lesson it names six to fifteen
+  hymns with their openings (`with opening`), then a row of further numbers (`number only`). The printing of 1770
+  (`11288569bsb`) has the same register. The Lüneburg hymnal of 1694, loaded above, is an older book with another
+  list: 42 of its 540 hymn-and-day pairs are still here.
+- *Swedish 1819.* *Svenska Psalm-Boken af år 1819*, Wallin's hymnal, in an American printing (Chicago: Engberg-Holmberg,
+  copyright 1884, title page 1892), `svenskapsalmbok00kyrkgoog`: "Uppgift på psalmer lämpade efter kyrkoårets
+  högmessotexter" (pp. XVI-XXIV), by number. For each Sunday and feast it has three lists, one for each High Mass text:
+  the old Gospel ("Gamla texten"; `old Gospel`), and the lessons of the first and the second series of new texts (`new
+  texts, first year`, `new texts, second year`). The CSV gives each row's lesson (column `lesson`).
+
+| List | Rows | Days | Hymns to a day | Gospel | Epistle | Other |
+|---|---:|---:|---|---:|---:|---|
+| Norwegian Synod 1870 | 439 | 77 | 2 to 24, mostly 4 to 6 | | | 245 High Mass, 122 evensong, 72 no service |
+| Reuß 1897 | 1,502 | 78 | 3 to 39 | 760 | 643 | 99 without a reading |
+| Görlitz 1807 | 528 | 74 | 2 to 12 | 273 | 244 | 11 without a reading |
+| Magdeburg 1817 | 1,074 | 74 | 10 to 20 | 552 | 512 | 10 without a reading |
+| Lüneburg 1800 | 1,518 | 72 | 4 to 46 | 814 | 671 | 33 without a reading |
+| Swedish 1819 | 4,367 | 70 | 20 to 93, for the old Gospel 14 to 35 | 4,343 | 24 | |
+
+**No chief hymn.** None of the six marks one hymn as the day's first. The Swedish numbers and Magdeburg's first lines
+stand in order, so that even the first place says nothing.
+
+**What the workbook takes.** `hymns.db` has every row. `hymns.xlsx` leaves out the Norwegian book's evensong hymns (317
+of its 439 rows remain) and the hymns for the Swedish new texts (1,729 of 4,367 remain), by `WORKBOOK_PARTS` in
+`merge_hymnals.py`. The new texts are lessons of their own, not those of the historic year, and in the
+workbook, which goes by the day alone, their hymns would seem to be chosen for the day's old Gospel.
+
+**Days.** New to the database are `Churching of Women` and `Ordination` (Norwegian) and `Hail Day (Hagelfeier)`
+(Lüneburg). Reuß and Magdeburg give Good Friday one list, without a reading, and Lüneburg gives it none. Harvest, the
+Reformation feast, New Year's Eve, the day of repentance, the hail day and weddings, where a book has them, have no
+reading either, nor has Lüneburg's Palm Sunday for its morning lesson. In the Swedish book the old text of Palm Sunday is
+1 Cor. 11, on the Supper, so its hymns are keyed `Epistle`; Good Friday has one list, and Maundy Thursday none. Reuß also
+closes with five stanzas "after the sermon" for any day (nos. 124, 332, 488, 531 and
+873), which are not loaded.
+
+**Parts of the books.** Where a register adds whole sections of the hymnal ("und andere Advents-Gesänge", "Nos. 1-20"),
+they are in the note of the day's rows and are not written out. The same holds where the Norwegian book sends one
+occasion to another day's list.
+
+**Reading.** The registers were read from the page images. Misprints are corrected with a note. In the Swedish list three
+numbers are damaged in the scan and given as probable (114 on Trinity Sunday, 364 on the Transfiguration, 430 on All
+Saints), and three are misprints: 174 for 164 on Trinity 2, 133 for 183 on Trinity 6, and 397 on Trinity 22, a prayer in
+time of drought. For that last one 307, *Si, huru godt och ljufligt är* ("how good and pleasant it is for brethren to
+dwell together"), suits the Gospel of the unforgiving servant best; 297 and 327 are possible too. Misprinted lessons are
+noted: Reuß's Luke 14 for 24 on Easter Monday, Magdeburg's Matthew 2 for 21 on Advent 1, and five of the Swedish ones.
+A number printed twice for one lesson is one row.
+
+`merge_hymnals.py` loads them as `Norwegian Synod Psalmebog (1870)`, `Reuß hymnal (1897)`, `Görlitz hymnal (1807)`,
+`Magdeburg hymnal (1817)`, `Lüneburg hymnal (1800)` and `Swedish Psalmbok (1819)`, with sources such as `Swedish Psalmbok
+(1819) (via its list of psalms for the High Mass texts of the church year; item 1, Gospel, old Gospel, no. 1, PDF p.
+23)`. The CSVs are `Norwegian_Synod_1870_Psalmebog.csv`, `Reuss_1897_Verzeichnis.csv`, `Goerlitz_1807_Anweisung.csv`,
+`Magdeburg_1817_Register.csv`, `Lueneburg_1800_Register.csv` and `Swedish_1819_Psalmbok_Register.csv`. The PDF page is
+that of archive.org's PDF.
+
+**Names.** The first line of every hymn is the hymnal's own. Single stanzas are named as the hymn they belong to (195
+rows, in Reuß). A hymn that the book rewrote but gives to its old author is named as the old hymn, with a note. The
+authors of the Swedish hymns are those that a printing of 1885 names (Rock Island: Lutheran Augustana Book Concern,
+archive.org `densvenskapsalmb0000jhth`); where a hymn from the German keeps its own Swedish line, the note gives them.
+
+| List | By the lexicon | By the Lutheran Hymn Index | As another witness names it | By a fuller first line or the original | By the first line |
+|---|---:|---:|---:|---:|---:|
+| Norwegian Synod 1870 | 52 | 262 | 125 | 0 | 0 |
+| Reuß 1897 | 96 | 433 | 207 | 1 | 765 |
+| Görlitz 1807 | 59 | 208 | 180 | 1 | 80 |
+| Magdeburg 1817 | 191 | 351 | 347 | 26 | 159 |
+| Lüneburg 1800 | 108 | 299 | 322 | 22 | 767 |
+| Swedish 1819 | 700 | 667 | 405 | 31 | 2,564 |
+
+**What it shows.** All the rows are counted here, not only the workbook's, against the witnesses loaded before these six.
+
+| List | Hymns | Known from another witness | Hymn-and-day pairs | Shared with another witness | Most often with | Hymns with an English title |
+|---|---:|---:|---:|---:|---|---:|
+| Norwegian Synod 1870 | 419 | 258 | 439 | 181 | Landstad (104), *The Lutheran Hymnary* (45), *Psalmebog for Kirke og Hjem* (34) | 137 |
+| Reuß 1897 | 522 | 237 | 1,485 | 325 | Hildburghausen (112), the Silesian hymnal (82), Nördlingen (76) | 174 |
+| Görlitz 1807 | 233 | 186 | 527 | 199 | Hildburghausen (96), Freylinghausen (65), Nördlingen (51) | 117 |
+| Magdeburg 1817 | 541 | 439 | 1,066 | 649 | Freylinghausen (322), Hildburghausen (279), Altenburg (180) | 231 |
+| Lüneburg 1800 | 569 | 257 | 1,495 | 304 | Hildburghausen (95), Nördlingen (85), Tartu (75) | 136 |
+| Swedish 1819 | 399 | 107 | 3,313 | 413 | Hildburghausen (107), Striegau (101), Brieg (99) | 100 |
+
+- *Magdeburg is the old register nearest to Freylinghausen's.* Three pairs in ten are also in his list of 1705, and six
+  in ten are in some earlier list. In Reuß and Lüneburg only one in five is: more than half of their hymns
+  are in no earlier list.
+- *Reuß and Lüneburg go together.* They share 126 hymns and 100 pairs, more than either shares with Magdeburg or Görlitz.
+- *The Norwegian Synod and Landstad draw on one stock.* 104 of the 439 pairs are also in Landstad's, the
+  hymnal of the church in Norway.
+- *Wallin's book broke with the hymnal of 1695.* Of the 256 pairs of the Swedish list of 1695, 35 are among the hymns for
+  the old Gospel here, and 41 of its 116 hymns are in the whole list.
+- *What five of the six have in common* on one day is *Ein feste Burg ist unser Gott* on Lent 1.
+
+**Appendix 8.A.** They were loaded after the appendix was frozen. They are in `LATER` in `appendix_8a.py` and are not
+counted.
+
 ### Lists of other churches
 
 A few lists of the Church of England and the churches in communion with it are loaded for comparison, by
@@ -6212,7 +6336,9 @@ hymn the English title known for it, not only the hymns of the lexicon.
    and text) or probable (the same first line, where another hymn of it could
    be meant, or a reworked form), and its note says why. A row whose hymn is
    in the lexicon gives the lexicon its title instead (above). The table has
-   132 rows: 57 index rows and 75 posts, 108 certain and 24 probable;
+   139 rows: 64 index rows and 75 posts, 115 certain and 24 probable. Seven of
+   the index rows are Swedish hymns in the Augustana Synod's translations,
+   whose originals the index does not record;
 3. the hymn's own title, where it is English: the title of an index row that
    an English hymnal prints, or that the index has titled with an English
    translation found elsewhere (Other English Title: the Hymnoglypt
@@ -6229,9 +6355,9 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 3,522 of the workbook's 8,841 hymns, and 30,270 of its 42,012
-prescriptions, have an English title: 191 hymns from the lexicon, 122 from
-the table (57 from the index, 65 from *Hymnoglypt*), 3,112 whose own title
+So 3,577 of the workbook's 9,902 hymns, and 32,723 of its 48,680
+prescriptions, have an English title: 191 hymns from the lexicon, 129 from
+the table (64 from the index, 65 from *Hymnoglypt*), 3,160 whose own title
 is English, and 97 by rules 4 and 5. Before, 334 had one.
 
 The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of

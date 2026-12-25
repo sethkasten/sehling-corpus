@@ -1,0 +1,152 @@
+# Gesangbuch für die Fürstlich Reuß-Plauischen Lande Älterer Linie, 20th edition (Greiz, 1897), pp. XXI-XXXI (PDF pp. 35-45): "Verzeichnis der Evangelien
+# und Episteln der Sonn- und Festtage mit dazu passenden Liedern und Liederversen. (Nach der Nummer angegeben.)" Transcribed from the page images.
+# PDF page|day|day in English|reading (Gospel, Epistle or empty)|the lesson|numbers as printed: "225,3" is stanza 3 of no. 225; "85ff" and "1-20" are sections of the book, not written out
+35|1. Advent|Advent 1|Gospel|Matth. 21, 1-9|1-20 21 44 50 81 225,3 508,5+6
+35|1. Advent|Advent 1|Epistle|Röm. 13, 11-14|84 220 369 397 409 456 458 479 480 506,5 846,5
+35|2. Advent|Advent 2|Gospel|Luk. 21, 25-36|10 454 471 802 839-850
+35|2. Advent|Advent 2|Epistle|Röm. 15, 4-13|176 196 234 236 246-280 254 377 391 425 653 671 47,4
+35|3. Advent|Advent 3|Gospel|Matth. 11, 2-10|14 81 255 450 516 551 556 625 647 422,4
+35|3. Advent|Advent 3|Epistle|1. Kor. 4, 1-5|1-20 430 457 467
+35|4. Advent|Advent 4|Gospel|Joh. 1, 19-28|11 14 226 281ff
+35|4. Advent|Advent 4|Epistle|Phil. 4, 4-7|199 205 207 238 312 325 447 495 567 639
+35|1. Weihnachtsf.|Christmas Day|Gospel|Luk. 2, 1-14|1 4 5 6 7 8 9 10 11 12 14 15 16 18 21-53 186 206 230 232
+35|1. Weihnachtsf.|Christmas Day|Epistle|Tit 2, 11-14|4 10 205 509
+36|2. Weihnachtsf.|2nd Christmas Day|Gospel|Luk. 2, 15-20|6 16 18 20 21ff 10,7
+36|2. Weihnachtsf.|2nd Christmas Day|Epistle|Tit. 3, 4-7|84 177 238 245 426 491ff
+36|3. Weihnachtsf.|3rd Christmas Day|Gospel|Joh. 1, 1-14|18 21ff 71 206 641
+36|Sonnt. n. Weihn.|Sunday after Christmas|Gospel|Luk. 2, 23-40|21ff 75 274 647 (Dank- und Loblieder)
+36|Sonnt. n. Weihn.|Sunday after Christmas|Epistle|Gal. 4, 1-7|5 6 16 20 21 36 181 379
+36|Neujahr.|New Year|Gospel|Luk. 2, 21|54ff 83 456 457 477 660ff
+36|Neujahr.|New Year|Epistle|Gal. 3, 23-29|232 242 279 284 285 382 391 708,6+7
+36|Sonnt. n. Neuj.|Sunday after New Year|Gospel|Matth. 2, 13-23|275 312 314 329 340 549 556 609 627
+36|Sonnt. n. Neuj.|Sunday after New Year|Epistle|1. Petr. 4, 12-19|130 323 324 340 537 548ff 552 405,7-11
+36|Epiph.-Fest.|Epiphany|Gospel|Matth. 2, 1-12|18 21 40 67ff 514 533 882 883 884 885
+36|Epiph.-Fest.|Epiphany|Epistle|Jes. 60, 1-6|254 259 260 271 279
+36|1. n. Epiph.|Epiphany 1|Gospel|Luk. 2, 41-52|255 263 266 496 529 537 540 878
+36|1. n. Epiph.|Epiphany 1|Epistle|Röm. 12, 1-6|332 344 408 428 453 461 484 494 509 547 727 284,5
+36|2. n. Epiph.|Epiphany 2|Gospel|Joh. 2, 1-11|310 311 320 326 327 338 479 599 668 683 876 877
+36|2. n. Epiph.|Epiphany 2|Epistle|Röm. 12, 7-16|416 418 424 426 430 431 433 438 489 490
+36|3. n. Epiph.|Epiphany 3|Gospel|Matth. 8, 1-13|213ff 380 382 384 439ff 558
+36|3. n. Epiph.|Epiphany 3|Epistle|Röm. 12, 17-21|436 455 488 527 539 541
+36|4. n. Epiph.|Epiphany 4|Gospel|Matth. 8, 23-27|229 273 275 277 314 316 318 321 323 325 550 571 608 647 618,3 857,5+6
+37|4. n. Epiph.|Epiphany 4|Epistle|Röm. 13, 8-10|425 429 431 522 411,5+6 644,6
+37|5. n. Epiph.|Epiphany 5|Gospel|Matth. 13, 24-30|191 246 248 259 270 275 278 454 839 849
+37|5. n. Epiph.|Epiphany 5|Epistle|Kol. 3, 12-17|243 246-280 431 433 539 541
+37|6. n. Epiph.|Epiphany 6|Gospel|Matth. 17, 1-9|106 232 238 274 391 858
+37|6. n. Epiph.|Epiphany 6|Epistle|2. Petr. 1, 16-21|168 181 251 252 263 279
+37|Septuagesimä.|Septuagesima|Gospel|Matth. 20, 1-16|257 272 327 408 411 418 422 424 437 449 461 489 855 338,6 347,2 468,9
+37|Septuagesimä.|Septuagesima|Epistle|1. Kor. 9, 24-10, 5|165 410 412 413 423 451 460ff 481
+37|Sexagesimä.|Sexagesima|Gospel|Luk. 8, 4-15|218 220 428 246-280 453 460 464 494 604
+37|Sexagesimä.|Sexagesima|Epistle|2. Kor. 11, 19-12, 9|314 316 322 323 324 340 495 548ff 624
+37|Estomihi.|Quinquagesima|Gospel|Luk. 18, 31-43|88 91 96 100 103 104 110 114 126 241 242 544 203,6 531,5 538,7
+37|Estomihi.|Quinquagesima|Epistle|1. Kor. 13|228 346 429 431 432 517 519
+37|Invocavit.|Lent 1|Gospel|Matth. 4, 1-11|454 455 459 464 472 473 475 505 636
+37|Invocavit.|Lent 1|Epistle|2. Kor. 6, 1-10|369 409 411 420 425 458 461 488 421,5
+37|Reminiscere.|Lent 2|Gospel|Matth. 15, 21-28|312 314 316 323 380 381 383 384 394 405 478 551 553 615 630 606
+37|Reminiscere.|Lent 2|Epistle|1. Thess. 4, 1-7|234 272 414 418 420 430 432 509 510 528
+37|Oculi.|Lent 3|Gospel|Luk. 11, 14-28|129 223 226 252 259 262 263 272 377 453 454
+38|Oculi.|Lent 3|Epistle|Eph. 5, 1-9|429 486 491 509 510 513 515 519 523 526
+38|Lätare.|Lent 4|Gospel|Joh. 6, 1-15|229 233 240 243 313 320 326 330 333 336 337 535 763ff 321,5
+38|Lätare.|Lent 4|Epistle|Gal. 4, 21-31|5 16 36 43 75 207 375 389 391
+38|Judica.|Lent 5|Gospel|Joh. 8, 46-59|248 251 274 278 279 462 467 537 539 540 776 780 787
+38|Judica.|Lent 5|Epistle|Ebr. 9, 11-15|20 85ff 206 376 385 395 405
+38|Palmarum.|Palm Sunday|Gospel|Matth. 21, 1-9|12 50 84 85-132 466 508
+38|Palmarum.|Palm Sunday|Epistle|Phil. 2, 5-11|18 81 114 115 126 130 163 232 239 788
+38|Grün-Donnerstg.|Maundy Thursday|Gospel|Joh. 13, 1-15|85ff 288 289 296 301 302 304 306
+38|Grün-Donnerstg.|Maundy Thursday|Epistle|1. Kor. 11, 23-32|288ff
+38|Karfreitag.|Good Friday|||85ff 232 236 239 242 278 344 350 355 357 358 362 364 385 684 690
+38|1. Osterfeiertag.|Easter Day|Gospel|Mark. 16, 1-8|133ff 640 818ff
+38|1. Osterfeiertag.|Easter Day|Epistle|1. Kor. 5, 6-8|84 129 134 344
+38|2. Osterfeiertag.|Easter Monday|Gospel|Luk. 14, 13-35 [for 24, 13-35]|5 133ff 247 382 384 497 685 289,3 708,4 824,8
+38|2. Osterfeiertag.|Easter Monday|Epistle|A.-Gesch. 10, 34-41|67 133ff 255 271 274 279 416
+38|3. Osterfeiertag.|Easter Tuesday|Gospel|Luk. 24, 36-47|34 133ff 506 546 818ff
+38|Quasimodogeniti.|Easter 1|Gospel|Joh. 20, 19-31|133ff 207 346 353 369 375 376 382 384 513 635 640 642 655
+38|Quasimodogeniti.|Easter 1|Epistle|1. Joh. 5, 4-10|106 189 206 230 238 241 378 386 390 391 519
+39|Miseric. Domini.|Easter 2|Gospel|Joh. 10, 12-16|207 235 241 255 259 273 399 401 402 524 659 496,9 885,1
+39|Miseric. Domini.|Easter 2|Epistle|1. Petr. 2, 21-25|109 129 130 131 357 503 516 526 537 538 539 540 655,11+12
+39|Jubilate.|Easter 3|Gospel|Joh. 16, 16-23|493 549 552 556 559 462 567 604 609 615 623 625 655 656
+39|Jubilate.|Easter 3|Epistle|1. Petr. 2, 11-20|408 409 412 421 471 488
+39|Cantate.|Easter 4|Gospel|Joh. 16, 5-15|165 166 169 172 173 175 184 243 259 313 326 424 497 529
+39|Cantate.|Easter 4|Epistle|Jak. 1, 16-21|249 251 263 264 272 276 326 430 669 684
+39|Rogate.|Easter 5|Gospel|Joh. 16, 23-30|163 206 207 238 240 255 341 389 439-450 493 498 514 517 635 639 658 316,6 321,2 701,9 749,7
+39|Rogate.|Easter 5|Epistle|Jak. 1, 22-27|246-280 420 423 426 427 509 519 533
+39|Himmelfahrt.|Ascension Day|Gospel|Mark. 16, 14-20|155-163 851ff 206 412 652 195,3 312,12
+39|Himmelfahrt.|Ascension Day|Epistle|A.-Gesch. 1, 1-11|155-163 275 289 788 268,3 827,2+10 846,4
+39|Exaudi.|Easter 6|Gospel|Joh. 15, 26-16, 4|164-185 259 468 475 556 559 658 330,7 454,9
+39|Exaudi.|Easter 6|Epistle|1. Petr. 4, 8-11|161 164 166 179 261 371 382 427 454 493 497 599 658 61,14
+39|1. Pfingstfeiertag.|Pentecost|Gospel|Joh. 14, 23-31|164-185 169 174 175 179 238 243 265 670 61,14 410,5
+39|1. Pfingstfeiertag.|Pentecost|Epistle|A.-Gesch. 2, 1-13|164-185 265 873
+40|2. Pfingstfeiertag.|Pentecost Monday|Gospel|Joh. 3, 16-21|36 164ff 207 230 365 374ff
+40|2. Pfingstfeiertag.|Pentecost Monday|Epistle|A.-Gesch. 10, 42-48|164ff 285 353 839ff
+40|3. Pfingstfeiertag.|Pentecost Tuesday|Gospel|Joh. 10, 1-11|235 238 241 245 275
+40|Trinitatis-Fest.|Trinity Sunday|Gospel|Joh. 3, 1-15|186ff 215 219 221 349 359 362 365 371 669 244,13 702,5 316,1
+40|Trinitatis-Fest.|Trinity Sunday|Epistle|Röm. 11, 33-36|186ff 313 335 392 520 535 708
+40|1. n. Trinitatis.|Trinity 1|Gospel|Luk. 16, 19-31|263 323 410 412 454 457 481 499 529 652 775 839-850
+40|1. n. Trinitatis.|Trinity 1|Epistle|1. Joh. 4, 16-21|229 240 242 244 491 497 499 503 517 522 531
+40|2. n. Trinitatis.|Trinity 2|Gospel|Luk. 14, 16-24|257 259 271 367 455 458 460 480 496 529 632
+40|2. n. Trinitatis.|Trinity 2|Epistle|1. Joh. 3, 13-18|425 429 431 433 539
+40|3. n. Trinitatis.|Trinity 3|Gospel|Luk. 15, 1-10|235 244 245 344 349 357 361 385 401 402 403 451,12
+40|3. n. Trinitatis.|Trinity 3|Epistle|1. Petr. 1, 6-11|165 312 314 322 332 338 339 454 472 475 599 604 617 623 629
+40|4. n. Trinitatis.|Trinity 4|Gospel|Luk. 6, 36-42|219 385 430 431 432 433 434 435 436 438 522 839 205,3 273,7 540,4
+40|4. n. Trinitatis.|Trinity 4|Epistle|Röm. 8, 18-23|407 466 493 546 551 556 558 625 634 640 654 656 834 852 856 609,7
+40|5. n. Trinitatis.|Trinity 5|Gospel|Luk. 5, 1-11|310 311 312 327 331 416 421 496 526 529 703 64,12 319,1 329,9 503,6
+40|5. n. Trinitatis.|Trinity 5|Epistle|1. Petr. 3, 8-15|339 427 430 432 509 538 644 647
+41|6. n. Trinitatis.|Trinity 6|Gospel|Matth. 5, 20-26|347 387 389 390 395 423 424 426 490 522 539 644 653 183,6 388,6 421,4 461,2 771,8
+41|6. n. Trinitatis.|Trinity 6|Epistle|Röm. 6, 3-11|101 134 149 281ff 344 371 414 508 509 516 650 391,7
+41|7. n. Trinitatis.|Trinity 7|Gospel|Mark. 8, 1-9|310 316 320 324 326 333 335 336 338 340 520 683 715 763ff 321,5
+41|7. n. Trinitatis.|Trinity 7|Epistle|Röm. 6, 19-23|214 215 216 218 226 344 348 354 359 396 471 822
+41|8. n. Trinitatis.|Trinity 8|Gospel|Matth. 7, 15-23|248 255 266 276 380 381 390 420 427 451 454 460 481 284,5
+41|8. n. Trinitatis.|Trinity 8|Epistle|Röm. 8, 12-17|165 172 173 177 180 193 242 332 471 493 528 647 667
+41|9. n. Trinitatis.|Trinity 9|Gospel|Luk. 16, 1-9|417 420 427 430 455 456 457 458 471 480 485 496 843 848 647
+41|9. n. Trinitatis.|Trinity 9|Epistle|1. Kor. 10, 6-13|199 214 215 218 322 340 348 359 454 465 468 488 561
+41|10. n. Trinitatis.|Trinity 10|Gospel|Luk. 19, 41-48|231 235 244 358 369 388 454 468 569 648 848 551,11-13
+41|10. n. Trinitatis.|Trinity 10|Epistle|1. Kor. 12, 1-11|165 177 241 253 378 380 427 474 645
+41|11. n. Trinitatis.|Trinity 11|Gospel|Luk. 18, 9-14|185 220 222 251 341-373 398 414 439 645 646
+41|11. n. Trinitatis.|Trinity 11|Epistle|1. Kor. 15, 1-10|103 104 129 259 274 279 354 449 471 480 497 646 421,5
+41|12. n. Trinitatis.|Trinity 12|Gospel|Mark. 7, 31-37|225 244 257 276 346 387 405 626 649 683 872
+42|12. n. Trinitatis.|Trinity 12|Epistle|2. Kor. 3, 4-11|166 177 259 264 265 272 274 276 385 389 422 538 645 873 882 466,7 488,4
+42|13. n. Trinitatis.|Trinity 13|Gospel|Luk. 10, 23-37|241 260 279 385 425 429 434 491 495 503 522 523 659 378,8 496,6 643,3+8+9
+42|13. n. Trinitatis.|Trinity 13|Epistle|Gal. 3, 15-22|383 384 389 391 496 645 646
+42|14. n. Trinitatis.|Trinity 14|Gospel|Luk. 17, 11-19|113 213ff 365 511 520 571 622 640 662 663 665 683 687
+42|14. n. Trinitatis.|Trinity 14|Epistle|Gal. 5, 16-24|408 409 410 412 415 416 503 506 538
+42|15. n. Trinitatis.|Trinity 15|Gospel|Matth. 6, 24-34|198 310ff 410 412 456 496 529 554 622 623 769 321,5 344,5 434,5 461,4
+42|15. n. Trinitatis.|Trinity 15|Epistle|Gal. 5, 25-6, 10|179 371 416 420 432 434 453 457 483 483 540 541 839ff 328,14 433,7 455,7 529,6 727,6
+42|16. n. Trinitatis.|Trinity 16|Gospel|Luk. 7, 11-17|148 149 550 551 774ff 818ff 430,7 603,5
+42|16. n. Trinitatis.|Trinity 16|Epistle|Eph. 3, 13-21|167 197 386 478 493 496 499 503 504 529 262,4 528,4
+42|17. n. Trinitatis.|Trinity 17|Gospel|Luk. 14, 1-11|280 424 453 483 496 529 537 371,7 451,12
+42|17. n. Trinitatis.|Trinity 17|Epistle|Eph. 4, 1-6|386 425 426 429 435 645 650 283,4 287,5
+42|18. n. Trinitatis.|Trinity 18|Gospel|Matth. 22, 34-46|81 241 242 346 385 426 496 499 523 529 637 387,7 455,4 503,6 523,2
+42|18. n. Trinitatis.|Trinity 18|Epistle|1. Kor. 1, 4-9|193 244 251 398 532 625 646 667 260,5 716,8
+43|19. n. Trinitatis.|Trinity 19|Gospel|Matth. 9, 1-8|341 346 347 382 401 402 499 503 529 566 603 780 852 399,1 523,4 699,2
+43|19. n. Trinitatis.|Trinity 19|Epistle|Eph. 4, 22-28|344 379 424 427 509 526 538 727 316,5 371,6
+43|20. n. Trinitatis.|Trinity 20|Gospel|Matth. 22, 1-14|17 241 244 245 253 257 259 455 516 645 651 792 389,6 461,1 496,6 727,5+6 863,7
+43|20. n. Trinitatis.|Trinity 20|Epistle|Eph. 5, 15-21|440ff 454 457 460 461 471 625 660ff 428,19 452,10 486,5 697,4
+43|21. n. Trinitatis.|Trinity 21|Gospel|Joh. 4, 47-54|225 338 380 384 385 499 503 504 529 552 558 561 571 599 615 651 665 672 250,12 556,1 559,6
+43|21. n. Trinitatis.|Trinity 21|Epistle|Eph. 6, 10-17|275 277 378 410 452 453 454 459 462 468 471 475 538 387,6 464,6 465,2 466,6 472,10
+43|22. n. Trinitatis.|Trinity 22|Gospel|Matth. 18, 23-35|341ff 426 429 490 522 539 646 802 850 431,6 438,2 454,10
+43|22. n. Trinitatis.|Trinity 22|Epistle|Phil. 1, 3-11|244 259 316 379 454 458 496 653 181,8 253,1 371,7 379,6
+43|23. n. Trinitatis.|Trinity 23|Gospel|Matth. 22, 15-22|188 242 255 275 276 338 371 416 418 430 537 540 647 486,5 519,1 701,8
+43|23. n. Trinitatis.|Trinity 23|Epistle|Phil. 3, 17-21|196 391 409 412 427 499 509 513 519 529 532 637 640 652 779 858 859 888 158,4 162,4 316,15
+44|24. n. Trinitatis.|Trinity 24|Gospel|Matth. 9, 18-26|225 311 312 321 322 323 324 383 551 555 560 561 774ff 818ff 655,4 697,5 804,2
+44|24. n. Trinitatis.|Trinity 24|Epistle|Kol. 1, 9-14|251 260 263 266 387 407 422 423 461 468 639 653 90,6 253,2 796,1
+44|25. n. Trinitatis.|Trinity 25|Gospel|Matth. 24, 15-28|248 273 368 454 455 456 570 571 774 802 842 848 387,8 456,6 843,6
+44|25. n. Trinitatis.|Trinity 25|Epistle|1. Thess. 4, 13-18|122 148 149 153 458 634 640 642 656 659 818ff 859 152,2+4 331,1 789,9
+44|26. n. Trinitatis.|Trinity 26|Gospel|Matth. 25, 31-46|198 420 540 839ff 851ff 160,7 359,1 430,8
+44|26. n. Trinitatis.|Trinity 26|Epistle|2. Petr. 3, 3-14|231 253 278 409 458 460 471 472 556 841 842 843 844 847 849 867 241,13 482,2 659,4 856,7
+44|27. n. Trinitatis.|Trinity 27|Gospel|Matth. 25, 1-13|220 388 397 455 456 457 458 496 508 774 802 839ff 851ff 275,9 560,6 655,11 827,10
+44|27. n. Trinitatis.|Trinity 27|Epistle|1. Thess. 5, 1-11|369 454 458 461 465 497 839ff 845 851ff 458,2 468,6 474,8 475,5 779,6 792,1 812,3 821,4
+44|F. Mariä Rein.|Purification|Gospel|Luk. 2, 22-32|73ff 777 787 808 809 823 863 381,5
+44|F. Mariä Rein.|Purification|Epistle|Mal. 3, 1-4|1 4 10 12 73ff 198 200 271 268,3 280,3
+44|F. Mariä Verk.|Annunciation|Gospel|Luk. 1, 26-38|80ff 224 647 507,4
+44|F. Mariä Verk.|Annunciation|Epistle|Jes. 7, 10-16|12 27 80ff
+45|F. Mariä Heims.|Visitation|Gospel|Luk. 1, 39-56|204ff 523 635 666 676 684 555,6 699,6
+45|F. Mariä Heims.|Visitation|Epistle|Jes. 11, 1-5|6 12 255 259 271 275
+45|Johannisfest.|Nativity of John the Baptist|Gospel|Luk. 1, 57-80|197ff 251 253 257 428
+45|Johannisfest.|Nativity of John the Baptist|Epistle|Jes. 40, 1-5|1 4 197ff 385
+45|Michaelisfest.|Michaelmas|Gospel|Matth. 18, 1-11|165 208ff 508 509 540 847 744,8
+45|Michaelisfest.|Michaelmas|Epistle|Offb. Joh. 12, 7-12|81 206 208ff 277 636
+45|Erntefest|Harvest Festival|||326 335 336 520 667 676 679 681 683 692 693 694 769 771 772 244,2 276,7 434,2+5
+45|Reformationsfest|Reformation|||247 249 251 253 254 258 260 264 266 270 274 275 276 277 279 385 450 636 646 647 654
+45|Bußtag|Day of Repentance|||14 129 202 213-228 231 341ff 397 401 402 428 443 456 754 92,11 109,8 131,5 169,3-5 232,5 291,6 293,1 560,5 699,3 705,14 715,5 716,7 719,4 721,9 728,5 741,9 742,5 753,3+4
+45|Sylvesterabend|New Year's Eve|||54 56 61 65 86 246 456 193,1+3+8 244,1ff 268,3 687,1+10 791,5 794,2 788,5 802,5 890,3
+45|Verse nach der Predigt|after the sermon|||124,6 332,13 488,9 531,5 873

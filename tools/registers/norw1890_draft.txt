@@ -1,0 +1,80 @@
+# Psalmebog, udgiven af Synoden for den norske evangelisk-lutherske Kirke i Amerika, "Anden uforandrede Udgave" (Decorah, Iowa: Synodens Forlag, 1890); archive.org psalmebog01amergoog; the hymnal of 1870
+# day as printed|day|numbers before the heading "Aftensang"|numbers under "Aftensang"|numbers the day cites ("Se Nr. ...")
+1. Søndag i Advent|Advent 1|46-51|52-53
+2. Søndag i Advent|Advent 2|54-59|60-62
+3. Søndag i Advent|Advent 3|63-65|66-67
+4. Søndag i Advent|Advent 4|68-71|72-73
+1. Juledag|Christmas|74-85|86-89
+2. Juledag|Christmas (Second Day)|90-93|94-95
+Søndag efter Jul|Sunday after Christmas|96-99|100-102
+Nytaarsdag|New Year|103-109|110-112
+Søndag efter Nytaar|Sunday after New Year|113-117|118-119
+Hellig-Tre-Kongers Dag|Epiphany|120-122|123-124
+1. Søndag efter Hellig-Tre-Kongers Dag|Epiphany 1|125-127|128-129
+2. Søndag efter Hellig-Tre-Kongers Dag|Epiphany 2|130-133|134-136
+3. Søndag efter Hellig-Tre-Kongers Dag|Epiphany 3|137-138|139
+4. Søndag efter Hellig-Tre-Kongers Dag|Epiphany 4|140-143|144-146
+5. Søndag efter Hellig-Tre-Kongers Dag|Epiphany 5|147-149|150-151
+6. Søndag efter Hellig-Tre-Kongers Dag|Epiphany 6|152-153|154
+Søndag Septuagesima|Septuagesima|155-157|158-159
+Søndag Sexagesima|Sexagesima|160-163|164-165
+Fastelavnssøndag|Quinquagesima|166-168|169-170
+1. Søndag i Faste|Lent 1|171-173|174-175
+2. Søndag i Faste|Lent 2|176-179|180
+3. Søndag i Faste|Lent 3|181-183|184-185
+4. Søndag i Faste|Lent 4|186-189|190-191
+Mariæ Bebudelsesdag|Annunciation|192-195|196-197
+Palmesøndag|Palm Sunday|198-199|200-201
+Skjærthorsdag|Maundy Thursday|202-203|204-205
+Langfredag|Good Friday|206-211|
+1. Paaskedag|Easter|212-219|220-221
+2. Paaskedag|Easter Monday|222-225|226-227
+1. Søndag efter Paaske|Easter 1|228-229|230-231
+2. Søndag efter Paaske|Easter 2|232-234|235-237
+3. Søndag efter Paaske|Easter 3|238-241|242-243
+Bededag|Store Bededag|244-250|
+4. Søndag efter Paaske|Easter 4|251-254|255
+5. Søndag efter Paaske|Easter 5|256-258|259-260
+Christi Himmelfartsdag|Ascension|261-265|266-268
+6. Søndag efter Paaske|Easter 6|269-272|273
+1. Pintsedag|Pentecost|274-282|283-284
+2. Pintsedag|Pentecost Monday|285-286|287-288
+Trinitatis-Søndag|Trinity Sunday|289-293|
+1. Søndag efter Trinitatis|Trinity 1|294-297|298-299
+2. Søndag efter Trinitatis|Trinity 2|300-303|304
+3. Søndag efter Trinitatis|Trinity 3|305-308|309-310
+4. Søndag efter Trinitatis|Trinity 4|311|312-314
+5. Søndag efter Trinitatis|Trinity 5|315-317|318-319
+6. Søndag efter Trinitatis|Trinity 6|320|321
+7. Søndag efter Trinitatis|Trinity 7|322-323|324
+8. Søndag efter Trinitatis|Trinity 8|325-327|328-329
+9. Søndag efter Trinitatis|Trinity 9|330-331|332-333
+10. Søndag efter Trinitatis|Trinity 10|334-336|337
+11. Søndag efter Trinitatis|Trinity 11|338-340|341
+12. Søndag efter Trinitatis|Trinity 12|342-343|344
+13. Søndag efter Trinitatis|Trinity 13|345|346-347
+14. Søndag efter Trinitatis|Trinity 14|348-350|351
+15. Søndag efter Trinitatis|Trinity 15|352-354|355-356
+16. Søndag efter Trinitatis|Trinity 16|357-359|360-361
+17. Søndag efter Trinitatis|Trinity 17|362-363|364-365
+18. Søndag efter Trinitatis|Trinity 18|366-368|369
+19. Søndag efter Trinitatis|Trinity 19|370-371|372
+20. Søndag efter Trinitatis|Trinity 20|373-376|377
+Allehelgensdag|All Saints|378-379|380-381
+Reformationsfest|Reformation|382-385|
+21. Søndag efter Trinitatis|Trinity 21|386-387|388-389
+22. Søndag efter Trinitatis|Trinity 22|390-392|393
+23. Søndag efter Trinitatis|Trinity 23|394-395|396-397
+24. Søndag efter Trinitatis|Trinity 24|398-400|401
+25. Søndag efter Trinitatis|Trinity 25|402-405|406-408
+26. Søndag efter Trinitatis|Trinity 26|409-410|411-412
+# "27. Søndag efter Trinitatis. Se 6te Søndag efter Hellig-Tre-Kongers Dag." (p. 465); then the hymns without a Sunday
+@Passionspsalmer|Lent|413-436|
+@Psalmer ved Katechisation og Konfirmation|Confirmation|11-17|
+@Psalmer ved Brudevielser|Wedding|437-440|103 233
+@Psalmer ved Barselskoners Kirkegang|Churching of Women|441|9 35 130 131
+@Psalmer ved Prestevielse|Ordination|442|147 228 229 279 326 327 411 412
+@Psalmer ved Kirkevielse|Church Dedication|443|35 125 277 278 378
+@Psalmer ved Missionsmøder|Missions|444-447|
+@Psalmer ved Høstfeste|Harvest Festival|448-449|35 377 292
+@Psalmer ved Begravelser|Burial|458-463|
