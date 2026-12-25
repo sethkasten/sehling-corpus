@@ -1068,8 +1068,8 @@ parentheses. The church first put hymn numbers in its calendar for 2021-22,
 chosen by the pastor and the chief organist of its cathedral of St Mary.
 
 The numbers are those of the church's hymnal, "Сборник гимнов
-Евангелическо-Лютеранской Церкви Ингрии" (2015, 1,010 pages, on elci.ru; not
-in the repository). Its table of contents gives each hymn's number and first
+Евангелическо-Лютеранской Церкви Ингрии" (2015, 1,010 pages,
+https://elci.ru/wp-content/uploads/2020/03/Sbornik-gimnov.pdf; not in the repository). Its table of contents gives each hymn's number and first
 line, two pages short of the true pages (hymn 1 is on p. 228, not 226), and
 each hymn closes with its credits, the author, the translator or the source,
 under the tune named above it.
@@ -1113,6 +1113,23 @@ original's row (18, most of them English hymns, such as *Rock of Ages* and
 first line. `export_xlsx.norm` keeps Cyrillic letters: it had kept only a-z,
 so that every Russian title came to the same empty key, and the Russian hymns
 the lexicon does not name had all been taken for one hymn.
+
+45 of the 73 hymns had no English title by these names. In December 2026 their texts were read in
+the hymnal and compared with the originals, whole stanzas and not only first lines, and 12 of
+them are now identified. Seven are hymns that other lists have too, and are joined with
+them in `Hymn_Matches.csv`: Clausnitzer's *Liebster Jesu, wir sind hier*
+(*Господь! Душа внимать готова*), *Gloria laus et honor*, *Adesto Sancta Trinitas*, *O lux
+beata Trinitas*, *The First Noel*, the Polish *Jezu Chryste, Panie miły*, and *O Heiland, reiß die
+Himmel auf*, probable, since the Russian is free. *Ищи везде* is, probably, Weissel's
+*Such, wer da will, ein ander Ziel*. Two more take a title from
+`English_Titles.csv`: Fanny Crosby's *Jesus, Keep Me Near the Cross* and Novalis's *Ich sag es
+jedem, daß er lebt*; and two are English hymns under their own titles (*A Debtor to Mercy
+Alone*, *Live Out Thy Life within Me*). So 39 of the 73 have an English title. Of four others
+the original is known, but no English version was found: Jörgens's *Wo findet die Seele
+die Heimat, die Ruh*, the Polish *Panie, dobry jak chleb*, the Finnish *Kun maass' on
+hanki* and Topelius's *Giv mig ej glans*. The rest are Russian or modern Finnish songs, or
+translations whose original the hymnal's credit does not name closely enough (a baptism
+hymn of Schmolck's of 1720, a hymn of Heermann's of 1630, one of Hiller's of 1762).
 
 **Days.** The 1st Sunday after the Epiphany is kept as the Baptism of the Lord
 (`Baptism of Christ (Octave of Epiphany)`), and the 2nd Sunday after Christmas
@@ -6158,32 +6175,33 @@ index calls Luther's Creed hymn *We All Believe in One True God, Maker*,
 to tell it from Clausnitzer's, and `common_english` gives it as the
 hymnals do.
 
-**50 hymns carry the title of Matthew Carver's translation.** Of the
+**52 hymns carry the title of Matthew Carver's translation.** Of the
 index titles, 19 are Carver's, from *Walther's Hymnal* (Concordia, 2012),
 which he translated, or *Liber Hymnorum* (2016), for hymns that no older
-English book has. For 31 hymns that the index lacks, `common_english`
+English book has. For 33 hymns that the index lacks, `common_english`
 gives the title of Carver's translation on his blog *Hymnoglypt*
 (matthaeusglyptes.blogspot.com). 21 of these titles are as Krusemark prints
 them with the reference "HG" (his pp. 95–96 name Carver as the translator),
 each matched to its German hymn by Ludecus's entries and those of
-Krusemark's Thompson column for the same day. The other ten were found by
-reading all of Hymnoglypt's posts (2,064 of them, in December 2026) against
+Krusemark's Thompson column for the same day. The other twelve were found by
+reading all of Hymnoglypt's posts (2,075 of them, in December 2026) against
 the hymns that had no English title: the title is the first line of the
 translation, and each post was checked against the hymn's text, author or
 day (*Als Jesus geboren war*, *Capitan, Herre Gott Vater mein*, *Der
-Heiligen Leben*, *Herr, wer wird wohnen in deiner Hütte*, Hans Sachs's
-Psalm 15, *In Gott gelaub ich*, *Jesu, nun sei gepreiset*, *O Jesu Christ,
+Heiligen Leben*, *Gelobet sei der ewige Gott*, *Herr, wer wird wohnen in
+deiner Hütte*, Hans Sachs's Psalm 15, *Herr, wie lang willst du vergessen
+mein*, *In Gott gelaub ich*, *Jesu, nun sei gepreiset*, *O Jesu Christ,
 dein Nam, der ist*, *Sei gegrüßt, Jesu*, Heyden's *Als Jesus Christus,
 unser Herr*; and *Herr Gott, der du erforschest mich*, of which Carver
 translates Denicke's shorter reworking, a probable match). They are listed
-in `hymn_tables/lexicon.py` (`CARVER`), the ten through
+in `hymn_tables/lexicon.py` (`CARVER`), the twelve through
 `hymn_tables/English_Titles.csv`, which gives the posts (see [English
 titles in the workbook](#english-titles-in-the-workbook)).
 
-**25 other hymns keep the English title their sources give them**, or the
+**26 other hymns keep the English title their sources give them**, or the
 English name of a canticle or creed (*The Litany*, *Athanasian Creed*).
 
-**38 hymns have no `common_english` at all** (three of them are group
+**35 hymns have no `common_english` at all** (three of them are group
 rubrics such as "the Christmas hymns"). These are hymns that never entered
 the English-language tradition — mostly Low German psalm paraphrases and
 local compositions — and that neither the index nor *Hymnoglypt* has in
@@ -6226,9 +6244,9 @@ Lutheran lists, the Anglican lists and both together:
 
 | | Lutheran | Anglican | Both |
 |---|---:|---:|---:|
-| **Chief**: the chief hymns alone | 4,335 | 1,529 | 5,819 |
-| **Chief + no part**: these and the hymns assigned to the day without a part of the service | 25,406 | 5,367 | 30,335 |
-| **All**: every hymn assigned to the day | 26,829 | 6,819 | 33,119 |
+| **Chief**: the chief hymns alone | 4,335 | 1,529 | 5,817 |
+| **Chief + no part**: these and the hymns assigned to the day without a part of the service | 25,383 | 5,367 | 30,310 |
+| **All**: every hymn assigned to the day | 26,806 | 6,819 | 33,094 |
 
 The figures are the sheets' rows. A hymn that both traditions give on a day is one row in the sheet of both.
 
@@ -6265,12 +6283,12 @@ hymn the English title known for it, not only the hymns of the lexicon.
      first line; the first in common use is taken. A few of these translate
      another stanza or a cento of the hymn.
 
-   Each row says whether the identification is certain (the same first line
-   and text) or probable (the same first line, where another hymn of it could
+   Each row says whether the identification is certain (the same first
+   line and text, or the same first line with the same author, day or hymnal) or probable (the same first line, where another hymn of it could
    be meant, or a reworked form), and its note says why. A row whose hymn is
    in the lexicon gives the lexicon its title instead (above). The table has
-   371 rows: 108 index rows, 75 posts and 188 from other books, 343 certain and
-   28 probable. Seven of the index rows are Swedish hymns in the Augustana Synod's translations,
+   861 rows: 108 index rows, 570 posts and 183 from other books, 797 certain and
+   64 probable. Seven of the index rows are Swedish hymns in the Augustana Synod's translations,
    whose originals the index does not record;
 3. the hymn's own title, where it is English: the title of an index row that
    an English hymnal prints, or that the index has titled with an English
@@ -6288,15 +6306,15 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 4,792 of the workbook's 10,866 hymns, and 43,374 of its 60,083
-prescriptions, have an English title: 192 hymns from the lexicon, 361 from
-the table (108 from the index, 65 from *Hymnoglypt*, 188 from other books), 4,122 whose own title
+So 5,282 of the workbook's 10,834 hymns, and 44,629 of its 60,083
+prescriptions, have an English title: 194 hymns from the lexicon, 849 from
+the table (108 from the index, 558 from *Hymnoglypt*, 183 from other books), 4,122 whose own title
 is English, and 117 by rules 4 and 5.
 
 ### Hymns that are one hymn in two languages
 
 `hymn_tables/Hymn_Matches.csv` (`hymn`, `same_as`, `confidence`, `note`)
-names 180 hymns that are another hymn of the workbook in another language or
+names 212 hymns that are another hymn of the workbook in another language or
 spelling, and `export_xlsx.load()` counts such a hymn with the other, under
 its name and with its English title: Landstad's *Af Dybsens Nød jeg raabe maa* is
 *Aus tiefer Not schrei ich zu dir*, Heczko's *Kto w ufności i w miłości* is
@@ -6306,16 +6324,56 @@ second spellings of one line. The grounds are the author and
 original that the hymnal itself names (Heczko, Landstad, the Swedish
 printing of 1885), the author register of *Den svenska psalmboken* of 1937
 (runeberg.org), the originals of the Lutheran Hymn Index, and the text;
-"probable" marks the rest, most of them known only by a like opening. The table is
+"probable" marks the rest. The table is
 applied after the lexicon and before the English titles. `hymns.db` keeps
 each hymn as its list prints it, and Appendix 8.A does not change by it.
+
+**How the probable ones were checked.** A like opening is weak evidence, so
+the 58 matches and titles first marked "probable" were compared by whole
+stanzas, in the hymnals of `Hymnal Index/Hymnal PDFs for hotd`, the scans of the
+German hymnals, and Carver's posts, which print the German under the English. 28 of them were right
+and are now certain, and 15 were wrong. Eight joins are gone: *Drogą wązką, drogą trudną* is not
+*Der schmale Weg ist breit*, nor *JEsu, wollst uns weisen* (Lindemann's own
+text) *In dir ist Freude*, nor *Stilles Lamm, und Friede*, *Wie freuet sich
+mein gantzes ich*, *Nun Hosianna! Davids*, Ebert's *Das alte Jahr ist nun
+vergahn* and Ringwaldt's New Year prayer *GOtt Vater der du deinen Sohn* the
+hymns they open like. *Nimm von uns, Herr Gott, all unser Sünd und
+Missethat* (Spangenberg's litany; Gotha 1767, no. 240) is again kept apart from Moller's
+*Nimm von uns, Herr, du treuer Gott*, as above. Six rows had the wrong original and now have
+another (Landstad's *O kom dog hver, som Synd har gjort* is Lehr's *Mein Heiland nimmt
+die Sünder an*), four of them certain; and *Herr, lehre mich bedenken* lost its title, since the hymn in Fiedler is
+not the one of Neumeister's that Carver translates. 15 stay "probable":
+six are the Latvian church's hymns of 2006, of which only the list of
+first lines is at hand; in the others two hymns share the line, or only its beginning is printed.
+
+The titles from Julian were checked too, against his articles and the dates he gives:
+a list cannot name a hymn younger than itself. Eight were wrong or unproven, and are gone or replaced. *Endlich, endlich muß* (Brieg, 1763) is not
+Knapp's hymn of 1823, nor *Ich glaube, darum rede ich* (Mitau, 1771) and *Jesu, meine
+Sonne* (Wagner, 1697) Spitta's of 1833; *Seelenbräutigam* is Drese's hymn, not Zinzendorf's.
+
+**Hymnoglypt read again.** The first reading of the blog was made before
+some fifty of the German hymnals were loaded. All 2,075 posts were then compared
+with the hymns that still lacked an English title, and 496 more hymns take Carver's title.
+The note of each row says what the match rests on:
+
+| Rests on | Hymns |
+|---|---:|
+| the German text of the post, found in the hymnals too ("texts compared") | 170 |
+| the first line, and the author whose own book the list is (Herman, Ringwaldt, Laurenti, Olearius) | 145 |
+| the first line, and the day for which Carver gives the hymn | 83 |
+| the first line, in the hymnal Carver translates from (the Ohio Synod's, Henkel's) | 45 |
+| the first line alone; these are "probable" | 53 |
+
+For those of the last four kinds no hymnal with the text was at hand. A line
+that opens two hymns, or that the register cuts too short to tell (*Also hat
+Gott die Welt geliebt*, *Nach dir, o HErr, verlanget*, *Herr Jesu Christ …*), takes no title.
 
 Lines that several hymns share are left apart (*Ich weiß, daß mein Erlöser
 lebt*, *Meinen Jesum laß ich nicht*, *Der Herr ist mein getreuer Hirt*), and so are
 the 1819 Swedish hymnal's hymns whose German author is known but not
 which of his hymns they translate.
 
-The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of
+The first reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of
 its rows that no English hymnal has (244 hymns of the Wisconsin Synod's
 German hymnal of 1912, three Danish hymns of the Norwegian Synod's) were
 titled in German or Danish and now carry Carver's translation as their title,
