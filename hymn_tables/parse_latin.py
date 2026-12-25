@@ -1,14 +1,13 @@
-"""Hof 1592, Nördlingen 1579, Heilbronn 1543: Latin office propers.
+"""Nördlingen 1579, Heilbronn 1543: Latin office propers.
 Only the HYMN field (H: / Hymnus:) is taken -- introits, antiphons and
-responsories are propers but not hymns."""
+responsories are propers but not hymns. (Hof 1592 was read here too, 58 rows, some of them
+misread; Hof_1592_Ordo.csv now has the whole scheme, from the page images.)"""
 import re, sys
 sys.path.insert(0, '/home/user/sehling-corpus/hymn_tables')
 import extract
 from canon_latin import canon
 
 SOURCES = {
- 294:  ('Sehling 11, IV.20 (Hof, Ordo ecclesiasticus, 1592), pp. 407-477',
-        'Ordo ecclesiasticus in Hof'),
  375:  ('Sehling 12, VIII.7 (Nördlingen, Kirchenordnung, 1579), pp. 335-393',
         'Verzaichnus der lateinischen gesang'),
  782:  ('Sehling 17, II/17 (Heilbronn, Ordnung des Kirchengesangs, 1543), pp. 320-326',

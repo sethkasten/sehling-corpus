@@ -286,6 +286,8 @@ def main():
         ('', BODY),
         ('Two layers of evidence — do not flatten them', BOLD),
         ('Sehling rows are 16th-c. churches ORDERING what shall be sung.', BODY),
+        ('Of the Hof order (1592), which names a song for every place of every service, this workbook takes the hymn after the '
+         'Epistle; hymns.db has all 1,082 rows, each with its service and its place in it.', BODY),
         ('Hymnal and compilation rows are books RECORDING what was sung, sometimes a century later.', BODY),
         ('', BODY),
         ('Not every witness is Lutheran', BOLD),

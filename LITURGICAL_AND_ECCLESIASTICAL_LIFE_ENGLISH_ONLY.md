@@ -1709,12 +1709,14 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses its "Compare by day" sheet.
 
-The database holds 58,891 prescriptions from 201 witnesses, in two layers that must be kept apart.
+The database holds 59,915 prescriptions from 201 witnesses, in two layers that must be kept apart.
 Thirty-nine of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran:
-- **The church orders.** 827 prescriptions come from the twelve orders in Sehling that carry a
+- **The church orders.** 1,851 prescriptions come from the twelve orders in Sehling that carry a
   table of hymns: Naumburg 1537/38, Heilbronn 1543, Nördlingen 1544/1555, Anhalt 1551, Pirna
   1555–1569, Pfalz-Zweibrücken 1565, Pomerania 1569, Weissenfels 1578, Nördlingen 1579,
-  Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Naumburg and Weissenfels
+  Mansfeld 1580, Hof 1592 and Hohenlohe 1596. All are Lutheran. Hof has the most, 1,082: every song it
+  sets for the year, by its place in the Mass, Vespers, the Wednesday and Friday sermons and the weekday
+  services ([§4.4.4](#s4-4-4), [§4.10.4](#s4-10-4)). Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
 - **The hymnals and compilations.** 58,064 prescriptions come from other books and lists:
@@ -2033,12 +2035,12 @@ from the Lutheran Hymn Index ([below](#repo-hymn-index)). 19 of these titles are
 Carver's, from *Walther's Hymnal* (2012) or *Liber Hymnorum* (2016), for hymns that no older
 English book has. For 31 hymns that the index lacks, the title of Carver's translation on his
 blog *Hymnoglypt* is given. 25 others keep the English title their sources give them, or the
-English name of a canticle or creed. 39 hymns have no English title at all. Where a hymn has
+English name of a canticle or creed. 38 hymns have no English title at all. Where a hymn has
 rival English titles, the index's title is taken, and the others are kept in the database.
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
 *Hymnoglypt*, else the hymn's own English title or the first line of an English hymnal that sings
-it. 3,903 of its 10,327 hymns have one; most of the rest are songs in other languages whose
+it. 3,903 of its 10,336 hymns have one; most of the rest are songs in other languages whose
 original is not known, the new songs of Laurenti's book of 1700, the Wernigerode book of 1755
 and the Mitau hymnal of 1771, and later German hymns of the Hermannstadt hymnal of 1770 and the
 Lauban hymnal of 1795 that the index lacks
@@ -12704,9 +12706,12 @@ one may also learn and sing in German in the villages, or use in their stead: "N
 So Rich in Cheer" etc., "Christ Jesus Lay in Death's Strong Bands" etc., "Salvation unto Us Has
 Come" etc.
 
-**Hof 1592.** Hof's weekly table ([§4.10.3](#s4-10-3)) gives German prose introits for ordinary Sundays:
-"Art thou he that should come?" (Advent III), "Unto us a child is born" (Epiphany I), "I am the resurrection" (Cantate) (Sehling 11, pp. 433–440). The festal introits are kept in Latin, in
-polyphony.
+**Hof 1592.** Hof's weekly table ([§4.10.4](#s4-10-4)) gives German prose introits for ordinary Sundays:
+"Art thou he that should come?" (Advent III), "Unto us a child is born" (Epiphany I), "I am the resurrection" (Cantate) (Sehling 11, pp. 433–440). One introit serves a run of Sundays: "Herre,
+sei mir ein starker fels" (Psalm 31) is sung on every Sunday from Trinity IV to XV (pp. 443–446).
+The feasts have one too, "Ihr menner von Galilea" on the Ascension (p. 441). The table is written
+out for use when public mourning keeps out polyphony (p. 450); otherwise the introits of the feasts
+are sung in Latin, in polyphony.
 
 **Hymns in the introit's place.** These are treated in the hymn-practice chapter
 ([Chapter 8](#ch8), [§8.5](#s8-5)): "a German psalm" (Ps 67, 51, 130, 12, 124 or 14), "Komm heiliger
@@ -57134,6 +57139,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 22 — [12.12.3](#s12-12-3)
 - 23 — [8.14.6](#s8-14-6), [13.12.1](#s13-12-1)
 - 25:1–2 — [7.4.1](#s7-4-1)
+- 31 — [4.4.4](#s4-4-4)
 - 32:5 — [3.4.5](#s3-4-5)
 - 33:1–7 — [8.10.4](#s8-10-4)
 - 34:1–23 — [3.3.7](#s3-3-7)

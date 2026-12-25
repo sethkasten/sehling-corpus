@@ -1135,6 +1135,12 @@ LISTS = [
      {'Commemoration of the dead', 'Day of Repentance (Bußtag)', 'Harvest Festival', 'St Luke (18 Oct)',
       'St Mark (25 April)', 'St Nicholas (6 Dec)', 'Remembrance of the November pogroms (9 Nov)',
       'Remembrance of the victims of National Socialism (27 Jan)'}),
+    ('Sehling 11, IV.20 (Hof, Ordo ecclesiasticus, 1592), pp. 407-477', 'Hof_1592_Ordo.csv',
+     'its scheme for the whole year',
+     {'Ascension to Pentecost', 'Common of Martyrs', 'Holy Wednesday', 'Last Sunday after Trinity', 'Ordinary Sundays',
+      'St Laurence (10 Aug)', 'Wedding', 'Wednesdays and Fridays',
+      *(f'Early service, week {n}, {d}' for n in range(1, 7)
+        for d in ('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'))}),
 ]
 GULDBERG = 'Guldberg, Psalme-Bog (1778)'      # an old witness in Danish, which Appendix 8.A does not count
 VISNABOK = 'Guðbrandur, Vísnabók (1612)'      # an old witness in Icelandic, which Appendix 8.A does not count
@@ -1263,19 +1269,23 @@ ELH = 'ELH chief hymns (Bethany Lutheran College)'
 LSB = 'Lutheran Service Book (2006)'
 LCMS_2024 = 'LCMS hymn suggestions (2024-25)'
 EKD = 'EKD hymns of the week (2018)'
-NO_SCAN = {MANCELIUS}      # read in a transcription without page images: its rows give the book's page alone
+# one of Sehling's church orders, with every song it sets, by its place in the service; Appendix 8.A keeps to the 58 rows it
+# had when the appendix was frozen (appendix_8a_hof_1592.json)
+HOF = 'Sehling 11, IV.20 (Hof, Ordo ecclesiasticus, 1592), pp. 407-477'
+NO_SCAN = {MANCELIUS, HOF} # read in a transcription without page images, or cited by Sehling's pages: the book's page alone
 WEB = {ELH, SWEDISH_1921}  # read as text on the web: the hymn's number, and the web edition's page where it has pages
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
 # the places in the service (or the lessons) that the workbook takes of a list whose every one hymns.db has: the chief
-# hymn's; the High Mass's; the old Gospel's; the gradual; the hymn of the day; the one-year lectionary's
+# hymn's; the High Mass's; the old Gospel's; the gradual; the hymn of the day; the one-year lectionary's; the hymn after
+# the Epistle
 WORKBOOK_PARTS = {KERN: ('chief hymn', 'chief and closing hymn', 'opening, chief or closing hymn'),
                   ALTENHAUSEN: ('chief hymn', 'opening or chief hymn'),
                   RINGWALDT: ('Gospel song', 'another song', 'prayer, a hymn in later books'),
                   NORWEGIAN_SYNOD: ('High Mass', ''), SWEDISH_1819: ('old Gospel',),
                   SWEDISH_1921: ('old Gospel',), SWEDISH_1938: ('gradual',), LCMS_2024: ('of the day',),
-                  LSB: ('one-year', 'one-year and three-year')}
+                  LSB: ('one-year', 'one-year and three-year'), HOF: ('Mass, after the Epistle',)}
 JESPERSSON = 'Jesperssøn, Graduale (1573)'   # an old witness in Danish, which Appendix 8.A does not count
 # the Icelandic Graduale in three editions: old witnesses in Icelandic, which Appendix 8.A does not count
 GRADUALE = ('Graduale (Hólar, 1594)', 'Graduale (Hólar, 1607)', 'Graduale (Skálholt, 1691)')

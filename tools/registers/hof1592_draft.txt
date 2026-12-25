@@ -1,0 +1,995 @@
+# Hof, Ordo ecclesiasticus (Enoch Widmann, 1592), Sehling 11, IV.20, pp. 407-477: every song that the order sets for a
+# day, read on the page images of the Heidelberg copy (pp. 432-451) and in Sehling's text (pp. 411-431).
+#   = day [+ day ...]        the heading; one set of songs may serve several days
+#   @ page
+#   SERVICE place: song ~note // song ~note && song      // "or", && "and" (two choirs in turn, or one after the other)
+#   SERVICE ref day [place ...]                           the order sends back to another day for these songs
+# Services: E the Latin Vespers on the eve, L the Latin Vespers of the days after the feast, T Matins, H the evening office of
+# Holy Week, M the Mass, V Vespers, W the Wednesday sermon, F the Friday sermon, D the weekday service at eight, R the weekday
+# early service, P the procession, B a wedding. A * after the letter: the choir's festival music (pp. 456-470), of which only
+# the songs are taken, not the masses, motets and psalms. Places: in the introit (German prose), ky the Kyrie, gl in place of the Gloria, ep after the
+# Epistle, cr in place of the Creed, be before the sermon, po after the sermon, sa in place of the Sanctus and Agnus,
+# co during Communion, ce at the end of the Communion, op at the start, hy the hymn, b1 before / l1 after the first lesson,
+# l2 after the second lesson, ea the song, cl at the close, ma in place of the Magnificat, cd the Creed, ba before a baptism,
+# bc before / ac after the joining of the couple, wa on the way. Chants named only by their kind (Kyrie angelicum, Sanctus et Agnus paschale) are not songs
+# and are left out.
+= Advent 1
+@ 432
+M in: Bistu, der da kommen soll
+M ep: Durch Adams fall ist ganz verderbt // Ich ruf zu dir, Herr Jesu ~if it is very cold; the other hymn is then kept for the Communion // Als der gutige Got vollenden wolt ~the sequence
+M be: Vivo ego, dicit Dominus // So war ich leb ~in German; before the sermon here, after it on the other Sundays
+M co: Jesus Christus, unser Heiland
+V hy: Nun kom der heiden Heiland // Lob sei dem allmechtigen Gott ~in the Vespers book
+V be: Herr Christ, der einig Gottes sohn
+W be: Durch Adams fall
+W po: So war ich leb
+F be: Ich sprach, nun muß ich zur hellen ~in the Vespers book // Nun komm der heiden Heiland
+F po: Wer Gott nicht mit uns diese zeit
+= Advent 2
+M in: Bistu, der da kommen sol
+M ep: Hilf Got, wie ist der menschen not // Aus tiefer not schrei ich ~if it is very cold // Als der gutige Gott ~the sequence
+M po: So war ich leb
+M co: Es wird schier der letzte tag herkommen && Hilf Gott, wie ist der menschen not so gros ~if it was left out before
+V ref Advent 1
+@ 433
+W be: O Gott Vater, du hast gewalt // Durch Adams fall
+W po: Erhalt uns, Herr, bei deinem wort
+F be: Hilf Gott, wie ist der menschen not
+F po: O Herr Gott, gib uns deinen frid
+= Advent 3
+M in: Bistu, der da kommen soll
+M ep: Durch Adams fall // Ich ruf zu dir, Herr Jesu Christ
+M po: Vivo ego, dicit Dominus
+V hy: Nun kom der heiden Heiland // Lob sei dem allmechtigen Gott
+V be: Herr Christ, der einig Gottes Sohn
+W be: Ich ruf zu dem Herren in meiner not // Nun kom, der heiden Heiland
+W po: So war ich leb
+F be: Durch Adams fall
+F po: Wir danken dir, o treuer Gott
+= Advent 4
+M in: Bistu, der da kommen soll
+M ep: Hilf Gott, wie ist der menschen not // Aus tiefer not schrei ich zu dir
+M po: So war ich leb
+V ref Advent 3
+W be: Ich ruf zu dir, Herr Jesu Christ
+W po: O Herr Gott, gib uns deinen frid
+F be: Herr ich hab dein gerucht gehoret // Nun kom, der heiden Heiland
+F po: Wer Got nicht mit uns diese zeit
+= Christmas
+M in: Ein kindelein ist uns geboren
+M ky: O Vater allmechtiger Gott
+M ep: Der tag der ist so freudenreich
+M be: Ein kindelein so löbelich
+M po: Grates nunc omnes // Dank sagen wir all Gott
+M sa: Esaia dem propheten && Vom himel hoch da kom ich her
+V op: In natali Domini ~the first day; four voices, the scholars in Latin and the girls in German && Parvulus nobis nascitur ~the second day; four voices, the scholars in Latin and the girls in German && Puer natus in Bethlehem ~the third day; four voices, the scholars in Latin and the girls in German
+V hy: Christum wir sollen loben schon
+V be: Hört, ihr lieben kinderlein ~one of seven, sung by turns // Geborn ist uns der heilig Christ ~one of seven, sung by turns // Lobt Gott ihr Christen alle gleich ~one of seven, sung by turns // In dulci jubilo ~one of seven, sung by turns // Resonet in laudibus ~one of seven, sung by turns // Nunc angelorum gloria ~one of seven, sung by turns // Vom himel kam der engel schar ~one of seven, sung by turns
+@ 434
+W be: Dies est laetitiae ~the first choir && Der tag der ist so freudenreich ~the second choir
+W po: Grates nunc omnes ~the first choir && Dank sagen wir all Got ~the second choir, the girls
+F be: Gelobet seistu, Jesu Christ
+F po: Grates nunc omnes ~with its second part, Huic oportet, ut canamus && Danksagen wir all ~with its second part, Dem sollen wir
+= Sunday after Christmas + New Year (Circumcision) + Sunday after New Year
+M in: Ein kindlein ist uns geboren
+M ky: O Vater, allmechtiger Gott
+M gl: All ehr und lob sol Gottes sein
+M ep: Gelobet seistu, Jesu Christ // Grates nunc omnes ~if it is very cold; the scholars, in turn with the girls // Dank sagen wir all Got ~if it is very cold; the girls, in turn with the scholars
+M be: Ein kindelein so löbelich
+M po: In dulci jubilo
+M sa: Esaia dem propheten && Vom himel hoch da kom ich her
+V ref Christmas
+W be: A solis ortus cardine ~the boys && Christum wir sollen loben schon ~the girls
+W po: Vom himel kam der engel schar
+F be: Vom himel hoch da kom ich her
+F po: In dulci jubilo
+= Epiphany
+M ref Christmas
+V op: Puer natus in Bethlehem ~four voices
+V hy: Was fürchstu, feind Herodes
+V ref Christmas be
+WF be: Gelobet seistu, Jesu Christ
+WF po: Vom himel kam der engel schar
+= Epiphany 1
+M in: Ein kindlein ist uns geboren
+M ky: O Vater, allmechtiger Got
+M gl: All ehr und lob
+M ep: Der tag der ist so freudenreich // Hört ihr lieben kindelein
+M po: Grates nunc omnes
+M co: Esaia dem propheten && Jesus Christus unser Heiland
+V hy: Was furchstu, feind Herodes, sehr
+V be: Geborn ist uns der heilig Christ
+W be: Herodes hostis impie ~the boys && Was furchstu, feind Herodes ~the girls
+W po: Lobet Gott, o lieben Christen
+@ 435
+F be: Von Adam her ein lange zeit
+F po: Grates nunc omnes ~in Latin and German by turns
+= Epiphany 2
+M in: Ein kindelein ist uns geboren
+M ep: Gelobet seistu, Jesu Christ
+M po: Danksagen wir all Gott
+M co: Jesus Christus unser Heiland
+V hy: Was furchstu, feind Herodes, sehr
+V be: In dulci jubilo
+W be: Lobsinget Got und schweiget nicht
+W po: Grates nunc omnes
+F be: Dies est laetitiae ~the first choir && Der tag ist so freudenreich ~the second choir
+F po: Dank sagen wir all Gott
+= Epiphany 3
+M ref Epiphany 2 in
+M ep: Vom himel hoch da kom ich her
+M po: Grates nunc omnes
+M ref Epiphany 2 co
+V hy: Christ unser Herr zum Jordan kam // Was furchstu, feind Herodes, sehr ~the hymn of the Sunday before
+V be: In natali Domini
+W be: Vom Adam her ein lange zeit
+W po: In dulci jubilo
+F be: Was furchstu, feind Herodes
+F po: Dank sagen wir all Gott
+= Epiphany 4
+M in: Ein kindlein ist uns geboren // Erwecke dich, Herr ~if the Sunday falls after the Purification
+M ep: Vom himel kam der engelschar // Aus tiefer not ~if the Sunday falls after the Purification
+M po: Dank sagen wir all Got // Vivo ego ~if the Sunday falls after the Purification // So war ich leb ~if the Sunday falls after the Purification
+V hy: Christ unser Herr zum Jordan kam // Was fürchstu feind
+V be: In dulci jubilo // O Vater aller frommen ~if the Sunday falls after the Purification
+W be: Lobsinget Gott und schweiget nicht
+W po: Vom himel kam der engel schar
+F be: Was furchstu, feind Herodes
+F po: Grates nunc omnes
+= Epiphany 5
+M in: Erwecke dich, Herre! Warumb schlefestu
+@ 436
+M ep: Ach Gott, vom himel sihe darein
+M po: Geheiliget werd der name dein
+V hy: Was furchstu, feind // Christ unser Herr zum
+V be: So war ich leb
+W be: Von Adam her ein lange zeit // Ach Gott vom himmel
+W po: Vater unser, der du bist im himel
+F be: Herodes hostis impie ~the boys && Was furchstu, feind Herodes ~the girls
+F po: O lamb Gottes unschuldig
+= Epiphany 6
+M ref Epiphany 5
+V ref Epiphany 5
+W ref Epiphany 5
+F ref Epiphany 5
+= Purification of Mary (2 Feb)
+M in: Ein kindlein ist uns geboren // Freuet euch allesampt
+M ky: O Vater, allmechtiger Gott
+M gl: All ehr und lob sol Gottes sein
+M ep: Mit frid und freud ich fahr dahin
+M po: Mit frid und freud in guter ru
+M co: Esaja dem propheten das
+V hy: Herre, nun lestu deinen diener in fride fahren
+V be: In frid bin ich dahin gefahren
+WF be: Nunc dimittis servum tuum, Domine ~the first choir && Herre, nun lestu deinen diener in fride ~the second choir // Mit frid und freud ich fahr dahin
+WF po: Mit frid und freud in guter ru // In frid bin ich dahin gefahren
+= Septuagesima
+M in: Erwecke dich, Herre, warumb schlefestu
+M ep: Herr Got, dein namen rufn wir // Ach Gott vom himel sih darein ~in its place, because the people do not know the other hymn, nor the next Sunday's, and only hear the tune // An wasserflüssen Babylon ~"yet one may also sing" it
+M po: Erhalt uns, Her, bei deinem wort
+@ 437
+V hy: Christ unser Herr zum Jordan kam
+V be: O Herr Gott, gib uns deinen frid
+W be: An wasserflüssen Babylon // Herr Gott, dein namen rufen
+W po: Vater unser, der du bist im himel
+F be: Ach Gott vom himel
+F po: So war ich leb // Behüt uns heut, o treuer Gott
+= Sexagesima
+M ref Septuagesima in
+M ep: Herr, es sind heiden in dein erb // O Herre Gott, dein göttlich wort ~"or much rather" // Herr Gott dein namen rufen
+M po: Erhalt uns, Herr, bei deinem wort
+V hy: Christ unser Herr zum Jordan kam
+V be: O Herr Gott, gib uns deinen frid
+W be: O Herre Gott, dein göttlich wort
+W po: Vater unser, der du bist in dem himel
+F be: Ach Gott vom himel sich darein
+F po: So war ich leb
+= St Matthias (24 Feb)
+M ref Common of Apostles -ep
+M ep: Kombt her zu mir, spricht Gottes Sohn
+V ref Common of Apostles
+= Quinquagesima (Estomihi)
+M in: Er hat sich selbs geniedriget
+M ep: Ewig Gotts wort tut bleiben ~as far as the stanza "Und in denselben tagen Jesus sein"
+M po: O lamb Gottes unschuldig
+V hy: Christe, der du bist tag und licht
+V be: O lamb Gottes unschuldig // So war ich leb
+W be: Ewig Gottes wort tut bleiben
+W po: Vater unser, der du bist im himel
+F be: Hilf, Gott, wie geht das immer zu
+F po: O lamb Gottes unschuldig
+= Lent 1 (Invocavit)
+M ref Quinquagesima (Estomihi) in
+M ep: O Gott, verleih mir dein genad
+M po: So war ich leb, spricht Gott der Herr
+V hy: Christe der du bist tag und licht
+V be: Herr, gib, das mesig fasten wir
+W be: Rex Christe, factor omnium ~the first choir && König Christe, Gottes Vaters wort ~the second choir
+W po: Vivo ego, dicit Dominus ~the boys && So war ich leb ~the girls
+F be: Mag ich unglück nicht // Christus, der uns mit seinem blut
+@ 438
+F po: Christe, du lamb Gottes, das du tregst
+= Lent 2 (Reminiscere)
+M in: Er hat sich selbs geniedriget
+M ep: Ewig Gotts wort tut bleiben
+M po: O lamb Gottes unschuldig
+V hy: Christe, der du bist tag und licht
+V be: So war ich leb
+W be: Die propheten haben prophezeit // Christe, einiger trost und du höchste
+W po: Wer Gott nicht mit uns diese zeit
+F be: Da Jesus an dem creuze stund
+F po: O lamb Gottes unschuldig
+= Lent 3 (Oculi)
+M ref Lent 2 (Reminiscere) in
+M ep: O Gott, verleih mir dein genad
+M po: So war ich leb
+V hy: Christe, der du bist tag und licht
+V be: Herr, gib das mesig fasten wir
+W be: Gott dem Vater sei lob und dem Sohn
+W po: Vivo ego, dicit Dominus ~the first choir && So war ich leb ~the second choir
+F be: Da Jesus an dem creuze stund // Christe einiger trost // Mag ich unglück nicht
+F po: O lamb Gottes unschuldig
+= Lent 4 (Laetare)
+M in: Er hat sich selbst geniedriget
+M ep: Mitten wir im leben sind
+M po: O lamb Gottes unschuldig
+V hy: Christe, der du bist tag und licht
+V be: So war ich leb
+W be: Ewig Gotts wort tut bleiben
+W po: Vater unser, der du bist im himel
+F be: Christus, der uns mit seinem blut // Die propheten haben prophezeit
+F po: O lamb Gottes unschuldig
+= Lent 5 (Judica)
+M ref Lent 4 (Laetare) in
+M ep: Ewig Gottes wort tut bleiben
+M po: So war ich leb
+V hy: Christe, der du bist tag und licht
+V be: Herr, gib das mesig fasten wir
+@ 439
+W be: Got dem Vater sei lob und
+W po: Christus, der uns mit seinem blut
+F be: Da Jesus an dem creuze stund
+F po: König Christe, Gott des Vaters wort
+= Palm Sunday
+M in: Er hat sich selbs geniedriget
+M ep: Als Christus gen Jerusalem // Christus der uns selig macht
+M po: Gloria, laus et honor tibi sit ~three choirs in turn: some trebles in Latin, before the high altar && Glori und ehr sei dir sanftmutiger ~three choirs in turn: the whole choir in German, the girls the refrain
+V hy: Als Christus gen Jerusalem uf einem // König Christe, Gottes Vaters wort ~if the other was sung in the morning
+V be: O lamb Gottes unschuldig
+= Holy Wednesday
+W be: König Christe, Gott des Vaters wort
+W po: Christe, einiger trost
+= Maundy Thursday
+M in: Er hat sich selbst geniedriget
+M ep: Da Christus zu Jerusalem uf ostern
+M po: O lamb Gottes unschuldig
+= Good Friday
+M ref Maundy Thursday in
+M gl: Christus, der uns selig macht
+M ep: Christus, der uns mit seinem blut
+M cr: Got dem Vater sei lob und dem Sohn ~the last stanza sung kneeling, in place of Nun bitten wir
+M po: O lamb Gottes unschuldig
+= Annunciation (25 March)
+M in: Freuet euch allesampt
+M ep: Herr Christ, der einig Gottes Sohn
+M po: Sei lob und ehr mit hohem preis
+V be: Herr Christ, der einig Gottes sohn
+= Holy Saturday
+D op: Christe einiger trost
+D l1: König Christi, Gottes Vaters
+D l2: Sei lob und ehr mit hohem
+= Easter
+M in: Ich bin die auferstehung und das leben ~by turns with the other until the Ascension // Ich bin auferstanden ~by turns with the other until the Ascension
+@ 440
+M ep: Christ lag in todesbanden
+M be: Christ ist erstanden
+M po: Also heilig ist der tag
+V op: Surrexit Christus hodie ~four voices, the scholars in Latin and the girls in German // Surrexit Christus Dominus ~four voices, the scholars in Latin and the girls in German
+V hy: Da Israel aus Ägypten zog ~in place of the hymn
+V be: Jesus Christus, unser Heiland
+W be: Christ lag in todesbanden
+W po: Jesus Christus, unser Heiland
+F be: Fröhlich wöllen wir Alleluja singen
+F po: Christ ist die warheit und das leben
+= Easter 1 (Quasimodogeniti)
+M ref Easter in
+M ep: Frölich wollen wir alleluja singen
+M po: Jesus Christus unser heiland
+V op: Erschienen ist der herrliche tag ~four voices, the boys and the girls by turns
+V hy: Dem lemblein, das zur osterzeit
+V be: Also heilig ist der tag
+W be: Christus das leben den seinen tut geben
+W po: Jesus Christus, unser Heiland
+F be: Christ lag in todesbanden
+F po: Christ ist erstanden
+= Easter 2 (Misericordias Domini)
+M in: Ich bin die auferstehung und das leben
+M ep: Christ lag in todesbanden // Wir christen opfern allesambt ~the sequence Victimae paschali in German
+M po: Christ ist erstanden
+V hy: Christus das leben den seinen tut geben
+V be: Surrexit Christus hodie ~four voices
+W be: Frolich wöllen wir alleluja singen
+W po: Christ ist die warheit und das leben
+F be: Dem lemblein, das zur osterzeit
+F po: In meinem elend war dis mein trost
+= Easter 3 (Jubilate)
+M ref Easter 2 (Misericordias Domini) in
+M ep: Frölich wollen wir alleluja singen
+M po: Also heilig ist der tag
+V hy: Dem lemblein, das zur osterzeit
+V be: Christ ist erstanden
+W be: Christ lag in todesbanden
+W po: Also heilig ist der tag
+F be: Frölich wöllen wir alleluja singen
+F po: Jesus Christus unser Heiland
+= Easter 4 (Cantate)
+M in: Ich bin die auferstehung
+@ 441
+M ep: Christ lag in todes banden // Wir christen opfern allesambt ~the order says only "the German sequence Victimae paschali"
+M po: Also heilig ist der tag
+V hy: Christus das leben
+V be: Jesus Christus unser Heiland
+W be: Dem lemblein, das zur osterzeit
+W po: Christ ist die warheit
+F be: Frölich wollen wir alleluja
+F po: Jesus Christus unser Heiland
+= Easter 5 (Rogate)
+M ref Easter 4 (Cantate) in
+M ep: Vater unser im himelreich
+M po: Vater unser, der du bist in dem himel
+V hy: Dem lemblein das zur osterzeit
+V be: Jesus Christus unser Heiland
+V ref Trinity 10 op be po
+W be: Christ lag in todesbanden
+W po: Vater unser, der du bist in dem himel
+= Ascension
+M in: Ihr menner von Galilea
+M ep: Als vierzig tag erschienen
+M be: Christ fuhr gen himmel
+M po: Gen himmel zu dem Vater mein fahr ich
+V hy: Christo Gott dem Herrn singen wir von
+V be: Gen himel zu dem Vater mein
+F be: Als vierzig tag erschienen
+F po: Christ fuhr gen himmel
+= Sunday after Ascension (Exaudi)
+M ref Ascension
+V ref Ascension
+W be: Festum nunc celebre ~the first choir && Christo Gott dem Herrn singen ~the second choir
+W po: Christ fuhr gen himmel
+F be: Als vierzig tag erschienen
+F po: Gen himel zu dem Vater mein
+= Pentecost
+M in: Der ganze weltkreis ist vol des Geistes
+M ky: Kyrie, Gott Vater in ewigkeit
+M gl: All ehr und lob soll Gottes sein
+M ep: Als zehen tag erschienen nach Christus
+M be: Christ fuhr gen himmel // Kom du herzlicher tröster, Gott Heiliger Geist
+M po: Veni Sancte Spiritus, reple tuo
+M co: Jesaia dem propheten das geschah
+V op: Spiritus Sancti gloria ~four voices, the boys in Latin and the girls in German
+@ 442
+V hy: Kom, Gott schöpfer, Heiliger Geist
+V be: Kom, Heiliger Geist, Herre Gott
+W be: Veni creator spiritus ~the first choir && Kom, Gott schöpfer Heiliger Geist ~the second choir
+W po: Veni Sancte Spiritus ~the first choir && Kom, du herzlicher tröster, Gott Heiliger ~the second choir
+F be: Als zehen tag erschienen
+F po: Kom, Heiliger Geist Herre Gott
+= Trinity Sunday
+M in: Gebenedeit sei die Heilige Dreifaltigkeit
+M ep: Gott der Vater wohn uns bei
+M po: Sei lob und ehr mit hohem preis
+V hy: O lux, beata Trinitas ~until St John the Baptist's day; the first choir && Der du bist drei in einigkeit ~until St John the Baptist's day; the second choir
+V be: Vater unser, der du bist in dem himel
+W be: Gott der Vater wohn uns bei
+W po: Sei lob und ehr mit hohem preis
+F be: O lux beata Trinitas ~in Latin and German by turns && Der du bist drei in einigkeit ~in Latin and German by turns; the order says "latine et germanice"
+F po: Vater unser, der du bist in dem himel
+= Trinity 1
+M ref Trinity Sunday in
+M ep: O allerheiligste Dreifaltigkeit ~the sequence
+M po: Sei lob und ehr mit hohem preis
+V hy: O lux beata Trinitas ~the first choir && Der du bist drei in einigkeit ~the second choir
+V be: Vater unser, der du bist in dem
+W be: Gott der Vater wohn uns bei
+W po: Erhalt uns, Herr, bei deinem wort
+F be: O lux, beata Trinitas ~the first choir && Der du bist drei in einigkeit ~the second choir
+F po: Vater unser, der du bist
+= Trinity 2
+M in: Gebenedeit sei die heilige Dreifaltigkeit
+M ep: O allerheiligste Dreifaltigkeit ~the sequence
+M po: Vater unser, der du bist in dem
+V hy: Der du bist drei in einigkeit
+V be: Sei lob und ehr mit hohem preis
+W be: O lux beata Trinitas ~the first choir && Der du bist drei in einigkeit ~the second choir
+W po: So war ich leb // Behüt uns heut o treuer Gott
+@ 443
+F be: Gott der Vater wohn uns bei
+F po: Sei lob und ehr mit hohem preis
+= Trinity 3
+M ref Trinity 2 in
+M ep: Nun freut euch, lieben Christen gmein
+M po: Vater unser, der du bist in dem
+V hy: O lux beata Trinitas ~the first choir && Der du bist drei in einigkeit ~the second choir
+V be: So war ich leb
+W be: Nun freut euch, lieben Christen
+W po: Wir danken dir, o treuer Gott
+F be: O lux, beata Trinitas ~in Latin and German by turns && Der du bist drei in einigkeit ~in Latin and German by turns; the order says "latine et germanice"
+F po: O Vater aller frommen
+= Trinity 4
+M in: Herre, sei mir ein starker fels
+M ep: Es ist das heil uns kommen her
+M po: Vater unser, der du bist
+V hy: O lux, beata Trinitas ~the first choir && Der du bist drei in einigkeit ~the second choir
+V be: Sei lob und ehr mit hohem preis
+W be: Ich ruf zu dir, Herr Jesu Christ
+W po: Verleih uns friden gnediglich
+F be: Es ist das heil uns kommen her
+F po: O lamb Gottes unschuldig
+= St John the Baptist (24 June)
+M in: Die anfechtung sind gros, so die auserwelten leiden ~the introit of the martyrs
+M ep: O Herre Gott, dein göttlich wort
+M po: Erhalt uns, Herr, bei deinem wort
+V hy: Gelobet sei der Herr, der Gott Israel ~until St Laurence's day
+V be: Wir danken dir, o treuer Gott
+= Trinity 5
+M in: Herre, sei mir ein starker fels
+M ep: Wo Gott zum haus nicht gibt sein gunst
+M po: Vater unser, der du bist in dem himel
+V hy: Gelobet sei der Herr, der Gott Israel
+V be: Gib uns heut unser teglich brot ~with the last stanza, Amen, das ist: es werde war
+W be: Wo Gott zum haus nicht
+W po: Es wolt uns Gott genedig sein
+@ 444
+F be: Ich ruf zu dir, Herr Jesu Christ
+F po: Vivo ego, dicit Dominus ~in Latin and German && So war ich leb, spricht Gott der Herr ~in Latin and German
+= Trinity 6
+M ref Trinity 5 in
+M ep: Dis sind die heiligen zehen gebot
+M po: So war ich leb
+V hy: Gelobet sei der Herr, der Gott Israel
+V be: Mensch, wiltu leben seliglich
+W be: Dis sind die heiligen zehen gebot
+W po: O Herr Gott, gib uns deinen frid
+F be: Mensch, wiltu leben seliglich
+F po: Wir danken dir, o treuer Gott
+= Visitation of Mary (2 July)
+M in: Freuet euch allesampt in dem Herren
+M ep: Herr Christ, der einig Gottes Sohn
+M po: Sei lob und ehr mit hohem preis
+V hy: Gelobet sei der Herr, der Gott Israel
+V be: Sei lob und ehr mit hohem
+= Trinity 7
+M in: Herre, sei mir ein starker fels
+M ep: Vater unser im himel reich
+M po: O Vater aller frommen
+V hy: Gelobet sei der Herr, der Gott
+V be: Wer Gott nicht mit uns diese zeit
+W be: Ich sprach, nun mus ich zur hellen // Ach Gott vom himel
+W po: Vater unser, der du bist in dem himel
+F be: Vater unser im himelreich
+F po: O lamb Gottes unschuldig
+= Trinity 8
+M ref Trinity 7 in
+M ep: Ach Gott, vom himel sich darein
+M po: Erhalt uns, Herr, bei deinem wort
+V hy: Gelobet sei der Herr, der Gott Israel
+V be: Wir danken dir, o treuer Gott
+W be: Herr, ich hab dein gerucht gehöret // Ein feste burg
+W po: Wer Gott nicht mit uns diese zeit
+F be: Ach Gott, vom himel sich darein
+F po: So war ich leb
+= Trinity 9
+M in: Herre, sei mir ein starker fels
+@ 445
+M ep: Es spricht der unweisen mund wol
+M po: Von allem ubel uns erlös
+V hy: Gelobet sei der Herr, der Gott
+V be: Da pacem Domine, in ~the first choir && Verleih uns friden gnediglich ~the second choir
+W be: O Herre Gott, dein göttlich wort
+W po: Da pacem, Domine in diebus nostris // Behüt uns heut o treuer Gott // Verleih uns friden gnediglich
+F be: Es spricht der unweisen mund
+F po: O lamb Gottes unschuldig
+= St Laurence (10 Aug)
+M in: Die anfechtung sind gros ~the introit of the martyrs
+M ep: Wer Gott nicht mit uns diese zeit
+M po: Von allem ubel uns erlös
+V hy: Ich dank dem Herrn von ganzem herzen ~until St Michael's day
+V be: Sei lob und ehr mit hohem preis
+= Trinity 10
+M in: Herre, sei mir ein starker fels
+M ep: Ich ruf zu dir, Herr Jesu Christ
+M po: Verleih uns friden gnediglich
+V hy: Ich dank dem Herrn von ganzem herzen
+V op: Aufer immensam ~in the margin: the penitential Vespers; four voices, together with the psalm that follows && Aus tiefer not ~in the margin: the penitential Vespers; with Aufer immensam
+V be: O Herr Gott, gib uns deinen frid // die litanei ~in the margin: the penitential Vespers
+V po: O Herr Gott, gib uns deinen frid ~in the margin: the penitential Vespers; in place of the Magnificat
+W be: O Herre Gott, dein göttlich wort
+W po: So war ich leb
+F be: O Gott Vater, du hast gewalt // Hilf Gott, wie ist der menschen not so gros
+F po: Gib unserm fürsten und aller
+= Trinity 11
+M ref Trinity 10 in
+M ep: Ach Gott, vom himel sih darein // Erbarm dich mein, o Herre Gott
+M po: Vater unser, der du bist in dem himel
+V hy: Ich dank dem Herrn von ganzem herzen
+V be: Sei lob und ehr mit hohem preis
+W be: O Gott, verleih mir dein genad
+W po: Wir danken dir, o treuer Gott
+F be: Es ist das heil uns kommen her
+F po: O Herr Gott, gieb uns deinen frid
+= Trinity 12
+M in: Herre, sei mir ein starker fels
+@ 446
+M ep: O Herre Gott, begnade mich
+M po: So war ich leb
+V hy: Ich dank dem Herrn von ganzen herzen
+V be: Herr Christ, der einig Gottessohn
+W be: Durch Adams fall ist ganz
+W po: Erhalt uns, Herr, bei deinem wort
+F be: Erbarm dich mein, o Herre Gott
+F po: Es wolt uns Gott gnedig sein
+= Trinity 13
+M ref Trinity 12 in
+M ep: Es ist das heil uns kommen her
+M po: O lamb Gottes unschuldig
+V hy: Ich dank dem Herrn von ganzen herzen
+V be: O Vater aller frommen
+W be: Wo Gott der Herr nicht bei uns helt
+W po: Wer Gott nicht mit uns diese zeit
+F be: Ich ruf zu dir, Herr Jesu Christ
+F po: Vivo ego dicit Dominus ~the first choir && So war ich leb, spricht ~the second choir
+= Trinity 14
+M in: Herre, sei mir ein starker fels
+M ep: Erbarm dich mein, o Herre Gott
+M po: Vater unser, der du bist in dem himmel
+V hy: Ich dank dem Herrn von ganzen herzen
+V be: Erhalt uns, Herr, bei deinem wort
+W be: Vergebens ist all müh und kost // Nun freut euch lieben christen gmein
+W po: Vater unser, der du bist in dem himel ~Gruser's
+F be: Herr wer wird wohn in deiner hutt // Aus tiefer not schrei ich zu dir
+F po: Wir danken dir o treuer Gott
+= Trinity 15
+M in: Herre, sei mir ein starker fels
+M ep: Ich ruf zu dir, Herr Jesu Christ
+M po: Gib unserm fürsten und aller
+V hy: Ich dank dem Herrn von ganzem herzen
+V be: Es wolt uns Gott genedig sein
+W be: Vater unser im himmelreich
+W po: Vater unser, der du bist ~Gruser's
+F be: Ich sprach: Nun mus ich zur hellen // Ich ruf zu dir, Herr Jesu Christ
+F po: Erhalt uns, Herr, bei deinem wort // Behüt uns heut o treuer Gott
+= St Michael (29 Sept)
+M ref Trinity 15 in
+@ 447
+M ep: Heut singt die liebe Christenheit ~"in Nicolaus Herman's Gospels in rhyme"
+M po: Sei lob und ehr mit hohem preis
+M co: Esaia dem propheten das geschah
+V hy: Herr Gott, dich loben wir ~until Advent
+V be: Dicimus grates tibi, summe // Sei lob und ehr mit hohem preis
+= Trinity 16
+M in: Erbarm dich mein, o Herre Gott; dann ich ruf
+M ep: Gott der Vater wohn uns bei
+M po: Von allem ubel uns erlos
+V hy: Herr Gott, dich loben wir
+V be: Verleih uns friden gnediglich
+W be: Herr, ich hab dein gerucht gehört // Dis sind die heiligen zehen gebot
+W po: Es wolt uns Gott genedig sein
+F be: Mensch, wiltu leben seliglich // Mag ich unglück nicht
+F po: O lamb Gottes unschuldig
+= Trinity 17
+M in: Erbarm dich mein, o Herre Gott
+M ep: Wo Gott der Herr nicht bei uns helt
+M po: Vivo ego, dicit Dominus
+V hy: Herr Gott, dich loben wir
+V be: So war ich leb
+W be: Gott der Vater wohn uns bei
+W po: Erhalt uns, Herr, bei deinem wort
+F be: Vater unser im himelreich
+F po: Vivo ego, dicit Dominus ~in Latin and German && So war ich leb ~in Latin and German
+= Trinity 18
+M in: Erbarm dich mein, o Herre Gott
+M ep: O Herre Gott, dein göttlich wort
+M po: Da pacem, Domine, in diebus nostris
+V hy: Herr Gott, dich loben wir
+V be: O Herr Gott, gieb uns deinen frid
+W be: Wo Gott der Herr nicht bei uns helt
+W po: Wir danken dir, o treuer Gott // Behüt uns heut, o treuer Gott
+F be: O Herre Gott, dein gottlich wort
+F po: Vater unser, der du bist in dem himel
+= Trinity 19
+M ref Trinity 18 in
+M ep: Aus tiefer not schrei ich zu dir
+M po: Wer Gott nicht mit uns diese zeit
+@ 448
+V hy: Herr Gott dich loben wir
+V be: Wir danken dir, o treuer Gott
+W be: Ich ruf zu dir, Herr Jesu Christ
+W po: O Herr Gott, gib uns deinen frid
+F be: Aus tiefer not schrei ich zu dir // Mag ich unglück nicht
+F po: O lamb Gottes unschuldig
+= Trinity 20
+M in: Erbarm dich mein, o Herr Gott
+M ep: Ich freue mich in dem Herren ~"in the fifth tone"
+M po: Sei lob und ehr mit hohem preis
+V hy: Herr Gott dich loben wir
+V be: Herr Christ, der einig Gottes Sohn
+W be: Ein feste burg ist unser Gott
+W po: Es wolt uns Gott genedig sein
+F be: Es spricht der unweisen mund wol
+F po: Behüt uns heut, o treuer Gott
+= Trinity 21
+M in: Erbarm dich mein, o Herre Gott
+M ep: Ich ruf zu dir, Herr Jesu Christ
+M po: So war ich leb
+V hy: Herr Gott, dich loben wir
+V be: O Vater aller frommen
+W be: Ach Gott vom himel sich darein
+W po: Erhalt uns, Herr bei deinem wort
+F be: Ich ruf zu dir, Herr Jesu Christ
+F po: O lamb Gottes unschuldig
+= Trinity 22
+M in: So du, Herre Gott, wilt dem menschen
+M ep: Aus tiefer not schrei ich zu dir
+M po: Vater unser, der du bist in dem himel ~Gruser's
+V hy: Herr Gott, dich loben wir
+V be: Erhalt uns, Herr, bei deinem wort
+W be: Vater unser im himelreich
+W po: Vivo ego, dicit Dominus ~the first choir && So war ich leb spricht Gott ~the second choir
+F be: Aus tiefer not schrei ich zu dir
+F po: O Herr Gott, gib uns deinen frid
+= Trinity 23
+M in: So du, Herre Gott, wilt dem menschen
+M ep: Wo Gott der Herr nicht bei uns helt
+M po: Gib unserm fürsten und aller
+V hy: Herr Gott dich loben wir
+V be: Verleih uns friden genediglich
+W be: Wo Gott der Herr nicht bei uns helt
+W po: Behüt uns heut, o treuer Gott
+@ 449
+F be: Mag ich unglück nicht widerstan // Ach Gott vom himmel
+F po: Sei lob und ehr mit hohem preis
+= Trinity 24
+M in: So du, Herre Gott, wilt den menschen
+M ep: O Gott, verleih mir dein genad // Mitten wir im leben sind
+M po: Von allem ubel uns erlös
+V hy: Herr Gott, dich loben wir
+V be: Wer Gott nicht mit uns diese zeit
+W be: Mitten wir im leben sind
+W po: Es wolt uns Gott genedig sein
+F be: O Gott, verleih mir dein genad
+F po: O lamb Gottes unschuldig
+= Trinity 25
+M in: So du, Herre Gott, wilt dem menschen
+M ep: An wasserflüssen Babylon
+M po: Wer Gott nicht mit uns diese zeit
+V hy: Herr Gott dich loben wir
+V be: So war ich leb
+W be: An wasserflüssen Babylon
+W po: Erhalt uns, Herr, bei deinem wort
+F be: Ich ruf zu dir, Herr Jesu Christ
+F po: O lamb Gottes unschuldig
+= Trinity 26
+M in: So du, Herr Gott, wilt dem menschen
+M ep: Es wird schir der letzte tag herkommen // Es wolt uns got genedig sein ~if the other is kept for the Communion
+M po: Behüt uns heut, o treuer Gott // Ecce Dominus veniet
+V hy: Herr Gott, dich loben wir
+V be: O Vater aller frommen
+W be: Es wird schir der letzte tag
+W po: Da pacem, Domine, in diebus ~the first choir && Verleih uns friden gnediglich ~the second choir
+F be: O Herre Gott, dein gottlich wort
+F po: O Herr Gott, gib uns deinen frid
+= Last Sunday after Trinity
+M in: Gebenedeit sei die heilige Dreifaltigkeit
+M ep: O allerheiligste Dreifaltigkeit
+M po: Sei lob und ehr mit hohem preis
+V hy: O lux, beata Trinitas ~the first choir && Der du bist drei in einigkeit ~the second choir
+@ 450
+V be: Vater unser, der du bist in dem himel ~Gruser's
+W be: Gott der Vater wohn uns bei
+W po: Behüt uns heut, o treuer Gott
+F be: O lux, beata Trinitas ~the first choir && Der du bist drei in einigkeit ~the second choir
+F po: O lamb Gottes unschuldig // Sei lob und ehr mit hohem preis
+= Feasts of the Virgin Mary
+M in: Freuet euch allesambt in dem Herrn
+M ep: Herr Christ der einig Gottes Sohn
+M po: Sei lob und ehr mit hohem preis
+V be: Herr Christ der einig Gottes Sohn // Vater unser der du bist in dem himmel
+= Common of Apostles
+M in: Ich sende euch wie die schaf
+M ep: Ein feste burg ist unser Gott
+M po: O Vater aller frommen
+V be: Behüt uns heut, o treuer Gott // Verleih uns friden
+= Common of Martyrs
+M in: Die anfechtung sind gros, so die auserwelten
+M ep: O Herre Gott, dein göttlich wort
+M po: Erhalt uns, Herr, bei deinem wort
+= Early service, week 1, Monday
+R ea: Aus tiefer not schrei ich zu dir
+= Early service, week 1, Tuesday
+R ea: Erbarm dich mein, o Herre Gott
+= Early service, week 1, Wednesday
+R ea: Mitten wir im leben sind
+= Early service, week 1, Thursday
+R ea: Vater unser im himelreich
+= Early service, week 1, Friday
+R ea: Ich ruf zu dir, Herr Jesu Christ
+= Early service, week 1, Saturday
+R ea: Ach Gott, vom himmel sih darein
+= Early service, week 2, Monday
+R ea: Gott der Vater wohn uns bei
+= Early service, week 2, Tuesday
+R ea: Es wolt uns Gott genedig sein
+= Early service, week 2, Wednesday
+R ea: Wer Gott nicht mit uns diese zeit
+= Early service, week 2, Thursday
+R ea: Wo Gott der Herr nicht bei uns helt
+= Early service, week 2, Friday
+R ea: Hilf Gott, wie ist der menschen not so gros
+= Early service, week 2, Saturday
+R ea: Vater unser im himmelreich
+@ 451
+= Early service, week 3, Monday
+R ea: Hilf Gott, wie get das immerzu
+= Early service, week 3, Tuesday
+R ea: Wo Gott zum haus nicht gibt sein gunst
+= Early service, week 3, Wednesday
+R ea: Ein feste burg ist unser Gott
+= Early service, week 3, Thursday
+R ea: O Herre Gott, dein göttlich wort
+= Early service, week 3, Friday
+R ea: Es spricht der unweisen mund wol
+= Early service, week 3, Saturday
+R ea: Vergebens ist all müh und kost
+= Early service, week 4, Monday
+R ea: Nun lob, mein seel, den Herren
+= Early service, week 4, Tuesday
+R ea: Herr Christ, der einig Gottes Sohn
+= Early service, week 4, Wednesday
+R ea: Durch Adams fall ist ganz verderbt
+= Early service, week 4, Thursday
+R ea: An wasserflüssen Babylon
+= Early service, week 4, Friday
+R ea: Herr Jesu Christ, war mensch und Gott
+= Early service, week 4, Saturday
+R ea: Aus tiefer not schrei ich zu dir
+= Early service, week 5, Monday
+R ea: Dis sind die heiligen zehen gebot
+= Early service, week 5, Tuesday
+R ea: Mensch, wiltu leben seliglich
+= Early service, week 5, Wednesday
+R ea: Wir glauben all an einen Gott
+= Early service, week 5, Thursday
+R ea: Herr Gott, begnade mich
+= Early service, week 5, Friday
+R ea: Vater unser im himelreich
+= Early service, week 5, Saturday
+R ea: Nun freut euch, lieben Christen gmein
+= Early service, week 6, Monday
+R ea: Herr Gott, dich loben wir
+= Early service, week 6, Tuesday
+R ea: Es ist das heil uns kommen her
+= Early service, week 6, Wednesday
+R ea: O Gott verleih mir dein genad
+= Early service, week 6, Thursday
+R ea: Mag ich unglück nicht widerstan
+= Early service, week 6, Friday
+R ea: Allein zu dir, Herr Jesu Christ
+= Early service, week 6, Saturday
+R ea: Ich dank dir, lieber Herre
+# the Latin Vespers on the eve (pp. 411-424)
+= Advent 1
+@ 411
+E hy: Veni redemtor gentium
+= Advent 2
+@ 412
+E hy: Veni redemtor gentium // Conditor alme siderum ~in the margin
+= Advent 3
+E hy: Veni redemtor
+= Advent 4
+E hy: Conditor alme siderum ~"let this hymn not be left out"
+= Christmas
+E hy: Conditor alme siderum
+@ 413
+T po: Herr Got, dich loben wir ~all the bells are rung meanwhile
+T cl: Ein kindelein so löbelich // Gelobet seistu, Jesu Christ ~with the last stanza, Das hat er alles uns getan
+L hy: A solis ortus cardine
+= Sunday after Christmas + New Year (Circumcision) + Sunday after New Year
+E hy: A solis ortus cardine
+= Epiphany + Epiphany 1
+@ 414
+E hy: Herodes, hostis impie
+= Epiphany 2
+E hy: Corde natus ex parentis
+= Epiphany 3 + Epiphany 4
+E hy: Corde natus ex parentis // Herodes hostis
+= Epiphany 5 + Epiphany 6
+E hy: Corde natus
+= Septuagesima
+E hy: Dies absoluti praetereunt ~"formerly sung"
+= Sexagesima
+@ 415
+E hy: Dies absoluti
+= Quinquagesima (Estomihi)
+E hy: Dies absoluti // Christe, qui lux es et dies ~the next Sunday's hymn
+= Lent 1 (Invocavit) + Lent 2 (Reminiscere) + Lent 3 (Oculi) + Lent 4 (Laetare)
+E hy: Christe, qui lux es et dies
+= Lent 5 (Judica)
+E hy: Vexilla regis prodeunt
+= Palm Sunday
+E hy: Rex Christe, factor omnium
+= Holy Wednesday + Maundy Thursday + Good Friday
+@ 416
+H l2: Christe, einiger trost und du höchste zuversicht ~the German responsory, before the sermon
+H po: König Christe, Gottes Vaters wort ~after the troped Kyrie and the boys' two lamentations; the great choir && Ach wir armen menschen, was haben wir getan ~"the new poor Judas", sung by the trebles at the font between the stanzas of the hymn
+= Easter
+@ 417
+E hy: Jesu, nostra redemtio, amor et desiderium
+@ 418
+T po: Herr Gott, dich loben wir
+T cl: Christ ist erstanden // Also heilig ist der tag
+L hy: Ad caenam agni providi
+= Easter 1 (Quasimodogeniti)
+E hy: Vita sanctorum decus angelorum
+= Easter 2 (Misericordias Domini)
+E hy: Ad coenam agni providi
+= Easter 3 (Jubilate)
+@ 419
+E hy: Vita sanctorum
+= Easter 4 (Cantate)
+E hy: Ad coenam agni providi
+= Easter 5 (Rogate)
+E hy: Vita sanctorum
+= Ascension + Sunday after Ascension (Exaudi)
+E hy: Festum nunc celebre magnaque gaudia
+= Pentecost
+E hy: Veni creator Spiritus
+= Trinity Sunday + Trinity 1 + Trinity 2
+E hy: O lux, beata Trinitas
+= Trinity 3 + Trinity 4 + Trinity 5 + Trinity 6 + Trinity 7 + Trinity 8 + Trinity 9 + Trinity 10 + Trinity 11 + Trinity 12 + Trinity 13
+@ 420
+E hy: O lux, beata Trinitas
+= Trinity 14 + Trinity 15 + Trinity 16 + Trinity 17 + Trinity 18 + Trinity 19 + Trinity 20 + Trinity 21 + Trinity 22 + Trinity 23 + Trinity 24
+@ 421
+E hy: O lux, beata Trinitas
+= Trinity 25 + Trinity 26 + Last Sunday after Trinity
+@ 422
+E hy: O lux, beata Trinitas
+= Church Dedication
+E hy: Urbs beata Jerusalem
+= Conversion of St Paul (25 Jan)
+E hy: Pauli diem, Pauli fidem ~"see Lossius"
+= Purification of Mary (2 Feb)
+E hy: Quod chorus vatum venerandus olim
+= Annunciation (25 March)
+@ 423
+E hy: Fit porta Christi pervia
+= SS Philip and James (1 May)
+E hy: Vita sanctorum // Festum nunc celebre ~if the feast falls after the Ascension
+= St John the Baptist (24 June)
+E hy: Ut queant laxis ~"corrected in Lossius"
+= St Peter and St Paul (29 June)
+E hy: O lux, beata Trinitas
+= Visitation of Mary (2 July)
+E hy: Adsunt festa jubilea ~"in Lossius"
+= St Laurence (10 Aug)
+E hy: O lux, beata Trinitas
+= St Michael (29 Sept)
+E hy: Christe, sanctorum decus ~"corrected in Lossius"
+= Common of Apostles
+@ 424
+E hy: Exultet coelum laudibus ~"corrected in Lossius"
+# the general rules (pp. 424-430)
+= Ordinary Sundays
+M op: Veni, sancte && Kom, du herzlich tröster ~before the introit when the organ is silent; sung kneeling // Kom, Heiliger Geist, Herre Gott ~may also be sung before the introit
+@ 425
+M ep: Gott Vater, der du deine sun ~in case of need, for rain or fair weather; "from Nicolaus Herman's Gospels in rhyme"
+M cd: Wir glauben all an einen Gott
+M be: Nun bitten wir den Heiligen Geist ~sung kneeling
+M po: Domine rex, Deus Abraham ~when needed, for rain or fair weather; the choir prostrate && O Gott, Vater unsers Heilands Christi ~when needed, for rain or fair weather; the choir prostrate
+@ 426
+M sa: Esaia, dem propheten, das geschah
+M co: Jesus Christus unser Heiland ~if there are many communicants; "Jan Hus's" && Ich dank dem Herrn von ganzem herzen ~if there are many communicants && Erbarm dich mein, o Herr Gott ~if there are many communicants && Es wolt uns Gott genedig sein ~if there are many communicants
+M ce: O lamb Gottes unschuldig ~sung three times // So war ich leb, spricht Gott der Herr // Sei lob und ehr mit hohem preis // Vater unser, der du bist in dem himel ~Gruser's // Erhalt uns, Herr, bei deinem wort // Gib unserem fürsten und aller oberkeit // Verleih uns friden gnediglich
+@ 428
+V ba: Christ unser Herr zum Jordan kam ~one stanza
+= Wednesdays and Fridays
+@ 429
+WF op: Veni Sancte Spiritus ~the scholars, kneeling && Kom, du herzlicher tröster, Gott Heiliger Geist ~the girls
+WF cd: Wir glauben all ~with four stanzas
+WF be: Nun biten wir den Heiligen Geist
+WF po: Sei lob und ehr mit hohem preis ~one of the short closing songs // Herr Christ, der einig Gottes Son ~one of the short closing songs // Vivo ego, dicit Dominus ~one of the short closing songs // So war ich leb ~one of the short closing songs // O lamb Gottes unschuldig ~one of the short closing songs; sung three times // O Vater aller frommen ~one of the short closing songs // Vater unser, der du bist in dem himel ~one of the short closing songs; Gruser's // Es wölt uns Gott gnedig sein ~one of the short closing songs // Erhalt uns, Herr bei deinem wort ~one of the short closing songs // Gib unserm fürsten und aller oberkeit ~one of the short closing songs // Verleih uns friden gnediglich ~one of the short closing songs // Da pacem, Domine, in diebus nostris ~one of the short closing songs // O Herr Gott, gib uns deinen frid ~one of the short closing songs // Wer Gott nicht mit uns diese zeit ~one of the short closing songs
+@ 430
+WF po: Wir danken dir, o frommer Gott ~one of the short closing songs // Domine rex, Deus Abraham ~one of the short closing songs, for rain or fair weather // O Gott, Vater unsers Heilands ~one of the short closing songs, for rain or fair weather // Von allem ubel uns erlös ~one of the short closing songs // Behüt uns heut, o treuer Gott ~one of the short closing songs
+WF ba: Christ unser Herr zum Jordan kam ~one stanza
+= Wedding
+B bc: Wol dem, der in Gottes furchten steht
+B ac: Wo Gott zum haus nicht gibt sein // Dein eh soltu bewahren rein ~from the hymn on the Ten Commandments, with its last stanza
+# the weekday service at eight, a canticle of the season (pp. 454-455)
+= Advent
+@ 454
+D b1: Ich rief zu dem Herren in meiner not ~Jonah's prayer, Jonah 2
+= Christmas season
+D b1: Lobet Gott, o lieben Christen ~to the tune of Grates nunc omnes
+= Septuagesima
+D b1: Ich will dem Herren singen ~Moses's song, Exodus 15
+= Lent
+D b1: Merket auf ihr himmel ~Moses's song, Deuteronomy 32; to Palm Sunday, by turns with the next // Herr, ich hab dein gerucht gehöret ~Habakkuk 3; to Palm Sunday, by turns with the other
+= Easter to Ascension
+D b1: Da Israel aus Ägypten zog ~Psalm 114
+= Ascension to Pentecost
+D b1: Nun freut euch lieben Christen gmein && Als vierzig tag erschienen
+= Trinity season
+D b1: Lobet den Herren, das Israel wider frei ist worden ~Deborah's song, Judges 5; until St John the Baptist's day // Gelobet sei der Herr, der Got Israel ~the Benedictus; after St John's day // Mein herz ist frölich in dem Herren ~Hannah's song, 1 Samuel 2; after the Visitation // Wir haben ein feste stadt ~Isaiah 26; after St Laurence's day
+@ 455
+D b1: Ich will der gut des Herren gedenken ~Isaiah 63-64; from St Michael's day to Advent, by turns with the next // Ich sprach: Nun mus ich zur hellen pforten fahren ~Hezekiah's prayer, Isaiah 38; from St Michael's day to Advent, by turns with the other
+# the songs of the choir's festival music (pp. 456-470)
+= Advent 1
+@ 456
+E* hy: Veni redemtor gentium ~five voices, Ludwig Senfl
+= Christmas
+@ 457
+E* hy: Veni, redemtor gentium ~five voices, Ludwig Senfl
+M* be: Resonet in laudibus ~five voices, Lassus
+V* op: Parvulus nobis nascitur ~four voices; the girls add the German to each stanza
+V* hy: Beatus autor seculi ~four voices; the second stanza of the hymn
+V* be: Der engelschar sang hell ~three voices, Heinrich Isaac
+= St Stephen (26 Dec)
+@ 458
+M* gl: Grates nun omnes ~five voices, Ludwig Senfl
+V* op: In natali Domini ~four voices; the girls answer in German
+V* be: Castae parentis viscera ~six voices, Cornelius Canis; the third stanza of the hymn
+= New Year (Circumcision)
+E* hy: Beatus autor seculi ~five voices; the second stanza of the hymn
+V* op: Puer natus in Bethlehem ~four voices; the girls add the German stanzas
+V* be: Das alte jare vergangen ist ~four voices, Arnoldus de Fine
+= Epiphany
+E* hy: Ibant magi, quam viderant ~five voices, Ludwig Senfl; the second stanza of the hymn
+= Palm Sunday
+@ 460
+M* po: Gloria laus et honor ~in plainsong
+M* co: Vexilla regis prodeunt ~six voices, Lassus && Gloria laus et honor ~four voices, Heinrich Isaac
+= Maundy Thursday
+@ 461
+M* be: Stabat mater dolorosa ~five voices, Josquin
+= Easter
+M* co: Erschienen ist der herrliche tag ~four voices, the scholars in parts and the girls in unison by turns
+V* op: Surrexit Christus hodie ~four voices; the girls add the German; every other year // Surrexit Christus Dominus ~four voices; the girls add the German; every other year
+V* hy: Vita sanctorum // Tu tuo laetos ~four voices; the next stanza of the hymn
+= Easter Monday
+V* op: Erschienen ist der herrliche tag ~four voices; the girls follow in unison
+V* hy: Vita sanctorum ~four voices
+= Easter 4 (Cantate)
+@ 462
+M* be: Jesu nostra redemtio ~six voices, Lassus
+= Ascension
+E* hy: Festum nunc celebre ~five voices, Johann Walter
+V* hy: Festum nunc celebre ~five voices, Johann Walter
+= Pentecost
+E* hy: Qui paracletus diceris ~six voices, Adam Rener; the second stanza of the hymn
+V* op: Spiritus Sancti gloria ~four voices; the girls put in the German stanzas
+@ 463
+V* hy: Qui paracletus diceris ~six voices, Adam Rener; the second stanza of the hymn
+= Pentecost Monday
+P wa: Veni, Sancte Spiritus && Spiritus Sancti gloria ~four voices, in German and Latin && Sei lob und ehr mit hohem preis ~the women and girls && Herre Gott, wir loben dich ~the women and girls
+@ 464
+M* ep: Veni Sancte Spiritus ~the sequence; six voices, Josquin
+M* be: Nun bitten wir den Heiligen Geist ~six voices, Johann Walter
+= Trinity Sunday
+@ 465
+E* hy: O lux, beata Trinitas ~four voices, Heinrich Isaac
+= St John the Baptist (24 June)
+@ 466
+E* hy: O lux, beata Trinitas ~four voices, Heinrich Isaac
+= Visitation of Mary (2 July)
+E* hy: O lux beata ~four voices, Heinrich Isaac
+= Church Dedication
+@ 467
+P wa: Sei lob und ehr mit hohem preis ~the scholars at the start, and the women and girls && Erhalt uns, Herr, bei deinem wort ~the scholars && Laus Deo fonti bonorum ~the scholars, four voices && Herr Gott dich loben wir ~the women and girls
+@ 468
+V* hy: O lux, beata ~four voices, Heinrich Isaac
+V* ma: Erhalt uns, Herr, bei deinem wort ~six voices
+= St Laurence (10 Aug)
+@ 469
+E* hy: O lux, beata Trinitas ~four voices, Heinrich Isaac
+= St Michael (29 Sept)
+E* hy: O lux, beata Trinitas ~four voices, Heinrich Isaac
