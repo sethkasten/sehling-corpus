@@ -15,7 +15,7 @@ a quarter of the day's. Like export_xlsx.py, it needs openpyxl.
     py hymn_tables/appendix_8a.py --check    compare it with the table in the book
     py hymn_tables/appendix_8a.py --stats    the figures that §8.A.4 quotes
 """
-import collections, os, re, sqlite3, sys
+import collections, json, os, re, sqlite3, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import export_xlsx as X
@@ -140,7 +140,11 @@ def build(exclude=(), count=()):
     """-> [(day, [(hymn, witnesses, assigned?)], witnesses of the day)], and the counts by day"""
     day_w = collections.defaultdict(set)
     day_h = collections.defaultdict(lambda: collections.defaultdict(set))
-    if not _ROWS: _ROWS.extend(X.load())
+    if not _ROWS:
+        # Hof's order (1592) was loaded in full after this appendix was frozen: here it keeps the rows it had, one hymn a day
+        _ROWS.extend(r for r in X.load() if r['wit'] != merge_hymnals.HOF)
+        with open(os.path.join(HERE, 'appendix_8a_hof_1592.json'), encoding='utf-8') as f:
+            _ROWS.extend({'occ': occ, 'ident': ident, 'orig': orig, 'wit': merge_hymnals.HOF} for occ, ident, orig in json.load(f))
     for r in _ROWS:
         if (r['wit'] in MODERN or r['wit'] in NEW_SONGS or r['wit'] in NOT_A_DAYS_HYMN or r['wit'] in LATER
                 or r['wit'] in exclude or GENERIC.match(r['ident'] or '')):
