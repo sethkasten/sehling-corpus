@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """Make the table of Appendix 8.A of LITURGICAL_AND_ECCLESIASTICAL_LIFE.md from hymns.db.
 
-The rules are those of §8.A.2. Every Lutheran list made before 1623, to keep to the time of Sehling's edition (1521-1620), is counted,
-in whatever language, and no other (BEFORE_1623); a list counts with the hymns that it gives for the day, but
-not with those that it keys for another place in the service than the chief hymn's (chief_hymns.py); one hymn is
+The rules are those of §8.A.2. Every Lutheran list in German, High or Low, made before 1623 is counted, to keep to the time of
+Sehling's edition (1521-1620), and no other (COUNTED). The lists of that time in other languages (OTHER_LANGUAGES)
+are left out. A list counts with the hymns that it gives for the day, but not with those that it keys for another place in the service than the chief hymn's (chief_hymns.py); one hymn is
 one row, with the identities of the Compare by day sheet of hymns.xlsx; grouped entries are shared out; a season
 counts only for the feast at its head. Each hymn has two figures, the lists that give it and the lists that give it
 as the day's chief hymn (the column chief_hymn), and it is shown when in either of them it has at least three lists,
@@ -25,7 +25,7 @@ from editorial import EDITORIAL
 
 BOOK = os.path.join(HERE, '..', 'LITURGICAL_AND_ECCLESIASTICAL_LIFE.md')
 
-# the lists made before 1623, beside the twelve orders in Sehling (the witnesses "Sehling ..."); §8.A.1 names them all
+# the German lists made before 1623, beside the twelve orders in Sehling (the witnesses "Sehling ..."); §8.A.1 names them all
 CONCORDANCE = {'Spangenberg, Cantiones (1545)', 'Keuchenthal, Kirchengesänge (1573)', 'Selnecker',
                'Gesius, Geistliche Lieder (1601)', 'Leipzig Geistliche Lieder (1605)',
                'Stiphelius, Libellus scholasticus (1607)', 'Augsburg hymnal (1619)'}
@@ -34,14 +34,14 @@ GERMAN = {'Ludecus, Ordo cantionum Germanicarum (1589)', 'Frankfurt an der Oder 
           'Riga church order (1592)', 'Strassburg hymnal (1616)'}
 # books of new songs on the Gospels of the Sundays and feasts, one poet's work each
 GERMAN_SONGS = {'Herman, Die Sontags Evangelia (1561)', 'Ringwaldt, Die Evangelia (1582)'}
+COUNTED = CONCORDANCE | THOMPSON | GERMAN | GERMAN_SONGS
+# the lists before 1623 in other languages, not counted
 OTHER_LANGUAGES = {'Jesperssøn, Graduale (1573)', 'Bornemisza, Prédikációk (1584)', 'Graduale (Hólar, 1594)',
                    'Graduale (Hólar, 1607)', 'Závorka, Písně chval božských (1602-06)', 'Guðbrandur, Vísnabók (1612)',
                    'Finnish handbook (Sorolainen, 1614)'}
-NEW_SONGS = GERMAN_SONGS | {'Guðbrandur, Vísnabók (1612)'}
-BEFORE_1623 = CONCORDANCE | THOMPSON | GERMAN | GERMAN_SONGS | OTHER_LANGUAGES
 
 def counted(wit):
-    return wit.startswith('Sehling ') or wit in BEFORE_1623
+    return wit.startswith('Sehling ') or wit in COUNTED
 
 LAST = 'Trinity 25–27 (the last Sundays)'
 DAYS = (['Advent 1', 'Advent 2', 'Advent 3', 'Advent 4', 'Christmas Day', 'Sunday after Christmas',
@@ -93,16 +93,16 @@ def days_of(occasion):
 
 _ROWS = []
 def rows():
-    """the workbook's rows of the lists before 1623, without those keyed for another place"""
+    """the workbook's rows of the German lists before 1623, without those keyed for another place"""
     if not _ROWS:
         found = X.load()
         wits = {r['wit'] for r in found}
-        if BEFORE_1623 - wits:
-            raise SystemExit(f'appendix_8a: not in hymns.db: {sorted(BEFORE_1623 - wits)}')
-        for w in wits:                       # a list with a year before 1623 in its name must be among them
+        if (COUNTED | OTHER_LANGUAGES) - wits:
+            raise SystemExit(f'appendix_8a: not in hymns.db: {sorted((COUNTED | OTHER_LANGUAGES) - wits)}')
+        for w in wits:                       # a list with a year before 1623 in its name must be in one of the two sets
             years = [int(y) for y in re.findall(r'\b1[4-6]\d\d\b', w)]
-            if traditions.tradition(w) == 'Lutheran' and not counted(w) and years and min(years) < 1623:
-                raise SystemExit(f'appendix_8a: {w} is older than 1623 and not among the lists counted')
+            if traditions.tradition(w) == 'Lutheran' and not counted(w) and w not in OTHER_LANGUAGES and years and min(years) < 1623:
+                raise SystemExit(f'appendix_8a: {w} is older than 1623 and in neither COUNTED nor OTHER_LANGUAGES')
         _ROWS.extend(r for r in found if counted(r['wit']) and not r['basis'].startswith('another place')
                      and not GENERIC.match(r['ident'] or ''))
     return _ROWS
@@ -208,8 +208,8 @@ def stats(built):
     print('hymns shown on three days or more:', {h: ds for h, ds in days.items() if len(ds) >= 3})
     only = build(chief=True)[0]
     print('by the chief hymns alone,', sum(1 for _d, s, _t in only if s and not s[0][2]), 'days have a hymn over the line')
-    compare('without the three books of new songs', table, build(exclude=NEW_SONGS)[0])
-    compare('without the seven books in other languages', table, build(exclude=OTHER_LANGUAGES)[0])
+    compare('without the two books of new songs', table, build(exclude=GERMAN_SONGS)[0])
+    compare('without Antwerp and Riga', table, build(exclude={'Antwerp (Andorff, 1567)', 'Riga church order (1592)'})[0])
 
 if __name__ == '__main__':
     built = build(chief='--chief' in sys.argv)

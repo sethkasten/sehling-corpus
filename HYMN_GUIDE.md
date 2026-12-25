@@ -66,10 +66,10 @@ table as Markdown; `--check` compares it with the table in the book,
 `--stats` prints the figures that §8.A.4 quotes, and `--chief` makes the
 table from the chief hymns alone. Run it after any change to the database,
 and paste its output over the table in §8.A.3 if they differ. **The table
-counts every Lutheran list made before 1623, and no other**, so that it
-keeps to the time that Sehling's edition covers: the twelve orders in
-Sehling and the twenty-three lists of `BEFORE_1623` in the script, in
-whatever language (*The lists before 1623*, below).
+counts every German Lutheran list made before 1623, and no other**, so that
+it keeps to the time of Sehling's edition (1521–1620): the twelve orders in
+Sehling and the sixteen lists of `COUNTED` in the script (*The German lists
+before 1623*, below).
 
 To re-extract from the sources instead — after an OCR fix, say — re-run
 the parsers. The first five *do* need `eko.db` (see `DB_GUIDE.md`), since
@@ -160,16 +160,19 @@ Some lists needed a judgement:
 - **Ludecus (1589).** His title calls the hymns fitting for the Epistles and Gospels, which is no place in the service, and he gives several.
 - **Alford's *Year of Praise* (1867).** His first hymn of the day is the Introit, and so is not the chief hymn.
 
-### The lists before 1623
+### The German lists before 1623
 
-Appendix 8.A of the book counts these thirty-five lists: the twelve orders in Sehling; the seven hymnals of Liliencron's concordance down to
+Appendix 8.A of the book counts these twenty-eight lists: the twelve orders in Sehling; the seven hymnals of Liliencron's concordance down to
 Augsburg 1619 (Spangenberg, Keuchenthal, Selnecker, Gesius, Leipzig 1605, Stiphelius, Augsburg); Antwerp, Annaberg and Eler, from
-Thompson; Ludecus, Frankfurt an der Oder 1590, Riga 1592 and Strassburg 1616; Herman's and Ringwaldt's songs on the Gospels; and seven
-books in other languages, Jesperssøn's gradual, Bornemisza's postil, the Hólar graduals of 1594 and 1607, Závorka's hymnal,
-Guðbrandur's *Vísnabók* and the Finnish handbook of 1614. Each counts with the hymns it gives for the day, but not with those keyed
+Thompson; Ludecus, Frankfurt an der Oder 1590, Riga 1592 and Strassburg 1616; and Herman's and Ringwaldt's songs on the Gospels.
+"German" is the language, High or Low, so that the German church of Antwerp and the Low German order of Riga are among them. Each counts
+with the hymns it gives for the day, but not with those keyed
 for another place in the service, so that Heilbronn, which names no song for the chief hymn's place, adds nothing. The table has two figures
-for each hymn: how many lists give it for the day, and how many give it as the chief hymn. Later lists, from Wither (1623) and
-Liegnitz (1625-30) on, are not counted.
+for each hymn: how many lists give it for the day, and how many give it as the chief hymn.
+
+Not counted are the seven lists of that time in other languages (`OTHER_LANGUAGES` in the script): Jesperssøn's gradual, Bornemisza's postil,
+the Hólar graduals of 1594 and 1607, Závorka's hymnal, Guðbrandur's *Vísnabók* and the Finnish handbook of 1614; and the later lists, from
+Wither (1623) and Liegnitz (1625-30) on. The script stops if a Lutheran list with a year before 1623 in its name is in neither set.
 
 ### Witness vs. compilation, and why it matters
 
@@ -5331,9 +5334,9 @@ eight.
 | LCMS 2024-25 | 246 | 201 | 395 | 198 | Reuning (80), Stuckwisch (54), the LCMS selections of 2016-17 (53) |
 | EKD 2018 | 177 | 83 | 214 | 55 | the SELK hymnal (23), Reuning (22), Zion (18) |
 
-- *The old chief hymns today.* Appendix 8.A shows the hymns that the lists before 1623 share on each day. ELH's list has one of
-  them on 15 of the 61 days that both cover, the LSB list on 10 of 65, and the EKD's two hymns on 12 of 64. The Swedish
-  graduals of 1938 have one on 2 of 64 days.
+- *The old chief hymns today.* Appendix 8.A shows the hymns that the German lists before 1623 share on each day. ELH's list has one of
+  them on 15 of the 60 days that both cover, the LSB list on 10 of 65, and the EKD's two hymns on 12 of 64. The Swedish
+  graduals of 1938 have one on 2 of 63 days.
 - *What today's lists agree on.* ELH, LSB (one-year), the LCMS of 2024-25 and the EKD give the same hymn on ten days, and nine of the
   ten are old German chief hymns: *Nun komm, der Heiden Heiland* on Advent 1, *Gelobet seist du* at Christmas, *Wie schön
   leuchtet* at the Epiphany, *Es ist das Heil* on Septuagesima, *Ein feste Burg* on Invocavit, *Jesu, meine Freude* on
@@ -5969,9 +5972,9 @@ a hymn and need all its spellings.
 Four rows: the hymn the editor of the corpus assigns to Quinquagesima
 (*Durch Adams Fall ist ganz verderbt*), Easter Monday (*Ach bleib bei uns,
 Herr Jesu Christ* and *Christ ist erstanden*) and Pentecost Monday (*Komm,
-Heiliger Geist, Herre Gott*). On the two Mondays no hymn has three of the lists made before 1623. On Quinquagesima they are divided, and no hymn has a quarter of them: *Durch
+Heiliger Geist, Herre Gott*). On the two Mondays no hymn has three of the German lists made before 1623. On Quinquagesima they are divided, and no hymn has a quarter of them: *Durch
 Adams Fall*, the hymn assigned, and *Nun freut euch, lieben Christen gmein* have
-three of twenty-three each. Appendix 8.A shows the assigned hymns, marked ‡. The assignments come from
+three of sixteen each. Appendix 8.A shows the assigned hymns, marked ‡. The assignments come from
 `hymn_tables/editorial.py`. They are **not
 prescriptions**: they are not in `hymn_prescriptions` and are never counted
 as witnesses. The workbook's Compare by day sheet flags them "Assigned".
