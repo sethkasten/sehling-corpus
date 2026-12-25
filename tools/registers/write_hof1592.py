@@ -98,7 +98,7 @@ SONGS = [
  ('so du, herre? gott, wilt', 'own', 'So du, Herre Gott, willt den Menschen (Introitus)', 'If thou, Lord God, wilt [mark iniquities against] men', INTROIT + ' Si iniquitates, Psalm 130.'),
  ('ich sende euch wie die', 'own', 'Ich sende euch wie die Schaf (Introitus)', 'I send you forth as sheep', INTROIT + ' Matthew 10.'),
  # stanzas sung by themselves
- ('sei lob und ehr mit hohem', 'lex', 'Es ist das Heil uns kommen her', 'Praise and honour be with high laud', 'The hymn\'s closing stanza of praise, which the order says was very often sung without the stanzas before it, with "umb aller guttat willen" for "dieser" (p. 426).'),
+ ('sei lob und ehr mit hohem', 'lex', 'Es ist das Heil uns kommen her', 'Praise and honour be with high laud', 'The hymn\'s stanza of praise, near its end, which the order says was very often sung without the stanzas before it, with "umb aller guttat willen" for "dieser" (p. 426).'),
  ('geheiliget werd der name', 'lex', 'Vater unser im Himmelreich', 'Hallowed be thy name', 'The hymn\'s second stanza, sung by itself.'),
  ('gib uns heut unser teglich', 'lex', 'Vater unser im Himmelreich', 'Give us today our daily bread', 'The hymn\'s fifth stanza, sung by itself.'),
  ('von allem ubel uns', 'lex', 'Vater unser im Himmelreich', 'From all evil deliver us', 'The hymn\'s eighth stanza, sung by itself.'),

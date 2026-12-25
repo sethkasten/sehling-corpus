@@ -95,14 +95,14 @@ Sehling orders beside `rows_sunday.json` (see *Thompson's lists* below).
 
 ## Two layers of evidence
 
-The database holds **58,891 prescriptions** from **201 witnesses**, 162 of them Lutheran and thirty-nine the
+The database holds **59,915 prescriptions** from **201 witnesses**, 162 of them Lutheran and thirty-nine the
 Anglican lists loaded for comparison (*Lists of other churches*, below), in two
 quite different evidentiary layers. Keep them apart when you draw
 conclusions:
 
 | Layer | Rows | What it is |
 |---|---:|---|
-| Sehling church orders | 827 | 16th-c. orders prescribing hymns, read from the corpus itself |
+| Sehling church orders | 1,851 | 16th-c. orders prescribing hymns, read from the corpus itself |
 | Hymnals and compilations | 58,064 | hymnals, other lists and modern conflations, read from separate documents |
 
 A row in the first layer is a church *ordering* what shall be sung. A row
@@ -151,13 +151,13 @@ all the same kind of document:
 
 | Source | Rows | Kind |
 |---|---:|---|
+| Hof, *Ordo ecclesiasticus* 1592 (`Sehling 11, IV.20`, pp. 407–477) | 1,082 | German and Latin, every song of every service of the year, by its place in the service (*The full scheme of Hof*, below) |
 | Pommern, Agenda 1569 (`Sehling 4`, pp. 425–480) | 166 | Low German, per-Sunday, 2–4 options each |
 | Mansfeld, *Kirchen-Agenda* 1580 (`Sehling 2`, pp. 210–247) | 165 | German: by season (Part I), then per Sunday and feast, 2–4 options each (Parts III–IV) |
 | Pfalz-Zweibrücken 1565 (`Sehling 18, I/23`, pp. 337–341) | 121 | German, **3-week rotating cycle** by liturgical slot |
 | Pirna, Lauterbach's *Kirchenordnung*, 1555–1569 (`Sehling 1, Nr. 128`, pp. 642–643) | 42 | German, two hymns per Sunday, Septuagesima → Advent 4, of which the second (after the epistle) is taken; the high feasts mostly Latin |
 | Nördlingen 1579 (`Sehling 12, VIII.7`, pp. 335–393) | 66 | German, the psalm after the epistle, per Sunday (54); Latin office hymns (12) |
 | Nördlingen, St George's, 1544/1555 (`Sehling 12, VIII.5`, pp. 321–323) | 61 | German, the psalm after the epistle, per Sunday and feast; taken from Naumburg |
-| Hof, *Ordo ecclesiasticus* 1592 (`Sehling 11, IV.20`, pp. 407–477) | 58 | Latin office propers, per-Sunday |
 | Weissenfels 1578 (`Sehling 1, Nr. 159`, pp. 693–696) | 55 | German, one hymn per Sunday, Advent 1 → Trinity 25 |
 | Naumburg, St Wenzel, 1537/38 (`Sehling 2, Nr. 13`, pp. 76–77) | 48 | German, the psalm after the epistle, one per Sunday and feast |
 | Hohenlohe 1596 (`Sehling 15, Nr. 54`, pp. 641–660) | 21 | German, by feast |
@@ -4715,6 +4715,73 @@ shown, beside *Komm, Heiliger Geist, Herre Gott* and *Nun bitten wir den Heilige
 table has 133 rows, one fewer than before. Without Thompson's lists, Easter Day and the Ascension would show
 their lesser hymns again.
 
+#### The full scheme of Hof (1592)
+
+The *Ordo ecclesiasticus in Hof* of Enoch Widmann (Sehling 11, IV.20, pp. 407-477) names a song for nearly every place
+of every service of the year. Until this list was made the database had only 58 rows of it, the Latin office hymn for
+the eve of the Sunday, as `parse_latin.py` read them from the corpus's text; twelve of those had a wrong day or hymn
+(days called *Dominica 5* or *In vigilia sancti*, *Veni creator Spiritus* on the Ascension instead of Pentecost, and
+*Vespertina oratio*, which is a versicle). `Hof_1592_Ordo.csv` replaces them with **1,082 rows on 127 days**: 91
+Sundays, feasts, seasons and general headings, and the 36 mornings of a six-week round of early services. The order's
+lists stand in two columns, which the text of the corpus runs together; pp. 412-414 and 432-451 were read on
+Heidelberg's page images, the rest in Sehling's text. The transcription is `tools/registers/hof1592_draft.txt`, and
+`write_hof1592.py` names the songs.
+
+**The place in the service.** `part` keys every row to the service and to the place in it, and the source string gives
+it (*... item 647, Mass, after the Epistle, p. 446*):
+
+| Service | Rows | Places |
+|---|---:|---|
+| Mass (pp. 424-426, 432-450) | 330 | introit 77, Kyrie 8, in place of the Gloria 8, **after the Epistle 99**, in place of the Creed 1, Creed 1, before the sermon 17, after the sermon 81, in place of the Sanctus and Agnus 11, during Communion 17, end of the Communion 7, at the start 3 |
+| Vespers | 232 | at the start 28, hymn 87, before the sermon 113, after the sermon 2, in place of the Magnificat 1, before a baptism 1 |
+| Wednesday sermon; Friday sermon | 178; 173 | at the start, Creed, before the sermon (83; 82), after the sermon (91; 87), before a baptism |
+| Vespers on the eve, in Latin (pp. 411-424) | 88 | hymn |
+| Latin Vespers after the feast; Matins; evening office of Holy Week | 2; 6; 9 | hymn; after the sermon, close; after the second lesson, after the sermon |
+| Weekday service at eight (pp. 454-455) | 17 | a canticle of the season before the first lesson; at the start, after either lesson |
+| Weekday early service (pp. 450-451) | 36 | one song a morning, Monday to Saturday, for six weeks (*Early service, week 1, Monday*) |
+| Procession (Pentecost Monday, Church Dedication); wedding | 8; 3 | on the way; before and after the joining of the couple |
+
+The Wednesday and Friday of a Sunday's row are those of the week that it begins. 39 of the rows are marked *festival
+music*: songs of the choir's settings in parts (pp. 456-470), of which only the songs are taken, not the masses,
+motets and psalms. The general rules for all Sundays and weekdays are on *Ordinary Sundays*, *Wednesdays and Fridays*
+and *Wedding*, and the weekday canticles on their seasons.
+
+**How it is read.** `choice` is *or* where the order leaves a choice (*oder*) and *and* where two songs are sung
+together, often one choir in Latin and the other in German; each song has its row, and the Latin and the German of one
+hymn have one each. Where the order sends back to another day ("as on Christmas") that day's songs are written out,
+and the note says so. The 77 German introits are prose, not hymns: they are loaded because they have a place in the
+service, and are named with *(Introitus)*. That of Trinity 16-21, *Erbarm dich mein, o Herre Gott, dann ich ruf*, is
+Psalm 86 (*Miserere mei, Domine*), not Hegenwalt's hymn. A stanza sung alone is named by its hymn: *Sei lob und ehr
+mit hohem preis*, which closes so many of the sermons, is the stanza of praise near the end of *Es ist das Heil uns
+kommen her* (the order says that it was very often sung alone, "the stanzas before it left out", p. 426), *Gen himel zu
+dem Vater mein* is the ninth of *Nun freut euch*, *Behüt uns heut, o treuer Gott* probably a line of Luther's German Te
+Deum. *Vater unser, der du bist in dem himel* is the short Our Father of Valentin Gruser of Hof (p. 427), not Luther's
+hymn. 190 songs in all, 175 without the introits.
+
+**What it leaves out.** Antiphons, responsories, versicles, psalms, the masses and motets, and chants named only by
+their kind (*Kyrie paschale*); and the baptismal songs of pp. 430-431, which the order gives as the custom of former
+times.
+
+**In the workbook** Hof has its hymn after the Epistle, as Naumburg, Nördlingen, Pirna and Anhalt have
+(`WORKBOOK_PARTS`): 97 rows on 73 days, 49 hymns. (The Mass's other row in that place, *Gott Vater, der du deine
+Sonn*, is for rain or fair weather in case of need, and one is the choir's.) The rest is in hymns.db alone. The office
+hymns that the workbook had before are thus no longer in it.
+
+**What it shows.** 63 of the 97 rows give a hymn that another witness gives on the same day, most often Vopelius (28),
+the Meiningen hymnal (27), Ludecus and Löhe (25 each). It has the common hymn on the Purification (*Mit Fried und
+Freud*), Easter (*Christ lag in Todesbanden*), Rogate (*Vater unser im Himmelreich*) and Trinity 8 (*Ach Gott, vom
+Himmel*); ten hymns are in no other witness, among them those of the high feasts: *Da Christus zu Jerusalem uf ostern*
+(Maundy Thursday), *Christus, der uns mit seinem blut* (Good Friday), *Als vierzig tag erschienen* (Ascension) and
+*Als zehen tag erschienen* (Pentecost). In Advent *Durch Adams Fall* or *Ich ruf zu dir* (Advent 1 and 3) alternates
+with *Hilf Gott, wie ist der Menschen Not* or *Aus tiefer Not* (Advent 2 and 4). On Septuagesima the order sets *Herr
+Gott, dein namen rufen wir*, "or in its place" *Ach Gott, vom Himmel*, because that hymn is unknown to the common man,
+"and he only hears the tune" (p. 436). The table of plain song is written out, it says, so that it can be used when
+public mourning leaves no room for music in parts (p. 450).
+
+**Appendix 8.A** counted Hof before this list was loaded. As the appendix is not to be changed for now, it keeps the
+58 rows it was computed from, wrong ones included, in `appendix_8a_hof_1592.json`; `appendix_8a.py` reads that file in
+place of the new rows. When the appendix is taken up again, the file can go.
+
 #### Heczko's Kancjonał (1914)
 
 Jerzy Heczko's *Kancjonał czyli Śpiewnik dla chrześcijan ewangelickich*, "zatwierdzony przez Synod walny
@@ -6220,7 +6287,7 @@ using each and the number of distinct printed spellings. Does the
 
 ### `attestations` — printed spelling → canonical hymn
 
-581 rows. The corpus prints the same hymn many different ways
+566 rows. The corpus prints the same hymn many different ways
 (`Nu kum der heiden heiland` / `Nun kom der heiden heiland` /
 `Nun komm der heyden`), and this table records every one of them against
 its canonical identity. Useful if you want to search the corpus text for
@@ -6281,9 +6348,10 @@ JOIN hymns h ON h.canonical_title = a.canonical_title
 GROUP BY h.canonical_title;
 ```
 
-The correct join is 1:1 — it returns exactly 827 rows, one for each
-prescription from the Sehling orders, which are the rows `attestations`
-covers. If a `SUM` over your grouping doesn't come to 827, the join is
+The correct join is 1:1 — it returns exactly 769 rows, one for each
+prescription from the Sehling orders but Hof's, which are the rows `attestations`
+covers (Hof's printed lines and their hymns are in `Hof_1592_Ordo.csv`). If a
+`SUM` over your grouping doesn't come to 769, the join is
 wrong. The `hymn_prescriptions_by_hymn` view does this correctly
 and is the easier path.
 
@@ -6390,7 +6458,7 @@ his own account, is the main case.
 
 ## Where `common_english` comes from
 
-**136 of the 231 hymns take the title of the Lutheran Hymn Index.** The
+**136 of the 230 hymns take the title of the Lutheran Hymn Index.** The
 folder `Hymnal Index` holds the index: `hymnal.db` has a row for every
 hymn of 34 English Lutheran hymnals and supplements (with Walther's German
 hymnal and its English translation, and *Liber Hymnorum*), and its README
@@ -6435,7 +6503,7 @@ titles in the workbook](#english-titles-in-the-workbook)).
 **25 other hymns keep the English title their sources give them**, or the
 English name of a canticle or creed (*The Litany*, *Athanasian Creed*).
 
-**39 hymns have no `common_english` at all** (three of them are group
+**38 hymns have no `common_english` at all** (three of them are group
 rubrics such as "the Christmas hymns"). These are hymns that never entered
 the English-language tradition — mostly Low German psalm paraphrases and
 local compositions — and that neither the index nor *Hymnoglypt* has in
@@ -6512,7 +6580,7 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 3,903 of the workbook's 10,327 hymns, and 36,185 of its 52,359
+So 3,903 of the workbook's 10,336 hymns, and 36,205 of its 52,398
 prescriptions, have an English title: 191 hymns from the lexicon, 129 from
 the table (64 from the index, 65 from *Hymnoglypt*), 3,479 whose own title
 is English, and 104 by rules 4 and 5. Before, 334 had one.
@@ -6544,11 +6612,12 @@ no English title.
 **It is not the complete contents of those twelve orders.** Three
 deliberate scoping decisions, and one gap:
 
-- **From the Latin orders, only the hymn is taken.** Hof and Nördlingen
-  1579 give a full set of propers per Sunday — introit, antiphon, responsory,
+- **From the Latin orders, only the hymn is taken.** Nördlingen
+  1579 gives a full set of propers per Sunday — introit, antiphon, responsory,
   versicle, Magnificat antiphon, Benedicamus. Only the hymn field (`H:`)
   is extracted, because the rest are propers but not *hymns*. The other
-  fields are still in `eko.db`'s document text if you want them.
+  fields are still in `eko.db`'s document text if you want them. Hof is the
+  exception: every song it sets is loaded, by its place in the service.
 - **From Naumburg, Nördlingen 1544/1555 and Anhalt, only the hymn after the
   epistle is taken** (Anhalt: "before the gospel"). Their hymns for the
   introit, before and after the sermon, at vespers and on weekdays are left
