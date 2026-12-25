@@ -11,6 +11,7 @@ second of Christmas keep labels of their own.
 import os, re, sqlite3
 
 SPELLINGS = {
+    'St Laurence (10 Aug)': 'St Lawrence (10 Aug)',
     'Christmas Day': 'Christmas',
     "New Year's Eve": "New Year's Eve (31 Dec)",
     'Holy Innocents': 'Holy Innocents (28 Dec)',

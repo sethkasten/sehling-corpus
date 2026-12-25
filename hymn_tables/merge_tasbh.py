@@ -11,8 +11,7 @@ hymn of each Sunday and feast of the one-year series in the order of the year, n
 (Advent 1 to Trinity 27), and of some saints' days (67-109), whose numbers leave gaps, it seems
 for the days the full hymnal will add. Neither the Supplement nor an index of it has been seen:
 the review gives each hymn's number, day and first line, and names the tune it is set to (the
-Supplement prints no tune names, but often the German original's first line). It is a modern
-witness, which Appendix 8.A leaves out.
+Supplement prints no tune names, but often the German original's first line).
 
 Each hymn is found by the number of the same text in another hymnal of the Lutheran Hymn Index
 (the transcription's `ref`: TLH 95 for "Savior of the heathen, come"), whose row must bear the
