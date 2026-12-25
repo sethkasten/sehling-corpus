@@ -6226,9 +6226,9 @@ Lutheran lists, the Anglican lists and both together:
 
 | | Lutheran | Anglican | Both |
 |---|---:|---:|---:|
-| **Chief**: the chief hymns alone | 4,342 | 1,529 | 5,826 |
-| **Chief + no part**: these and the hymns assigned to the day without a part of the service | 25,554 | 5,367 | 30,484 |
-| **All**: every hymn assigned to the day | 26,978 | 6,819 | 33,269 |
+| **Chief**: the chief hymns alone | 4,335 | 1,529 | 5,819 |
+| **Chief + no part**: these and the hymns assigned to the day without a part of the service | 25,406 | 5,367 | 30,335 |
+| **All**: every hymn assigned to the day | 26,829 | 6,819 | 33,119 |
 
 The figures are the sheets' rows. A hymn that both traditions give on a day is one row in the sheet of both.
 
@@ -6258,14 +6258,19 @@ hymn the English title known for it, not only the hymns of the lexicon.
      some Latin songs on the row of their German version (*Dies est
      laetitiae* on that of *Der Tag, der ist so freudenreich*); or
    - a post of *Hymnoglypt* (`url`): the first line of Carver's
-     translation, in title case.
+     translation, in title case; or
+   - another book (`source`): the first line of a translation it gives or
+     names, in title case. Nearly all are from John Julian's *Dictionary of
+     Hymnology* (1907), which lists the translations of a hymn under its
+     first line; the first in common use is taken. A few of these translate
+     another stanza or a cento of the hymn.
 
    Each row says whether the identification is certain (the same first line
    and text) or probable (the same first line, where another hymn of it could
    be meant, or a reworked form), and its note says why. A row whose hymn is
    in the lexicon gives the lexicon its title instead (above). The table has
-   139 rows: 64 index rows and 75 posts, 115 certain and 24 probable. Seven of
-   the index rows are Swedish hymns in the Augustana Synod's translations,
+   371 rows: 108 index rows, 75 posts and 188 from other books, 343 certain and
+   28 probable. Seven of the index rows are Swedish hymns in the Augustana Synod's translations,
    whose originals the index does not record;
 3. the hymn's own title, where it is English: the title of an index row that
    an English hymnal prints, or that the index has titled with an English
@@ -6283,10 +6288,32 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 3,903 of the workbook's 10,352 hymns, and 36,363 of its 52,630
-prescriptions, have an English title: 191 hymns from the lexicon, 129 from
-the table (64 from the index, 65 from *Hymnoglypt*), 3,479 whose own title
-is English, and 104 by rules 4 and 5. Before, 334 had one.
+So 4,792 of the workbook's 10,866 hymns, and 43,374 of its 60,083
+prescriptions, have an English title: 192 hymns from the lexicon, 361 from
+the table (108 from the index, 65 from *Hymnoglypt*, 188 from other books), 4,122 whose own title
+is English, and 117 by rules 4 and 5.
+
+### Hymns that are one hymn in two languages
+
+`hymn_tables/Hymn_Matches.csv` (`hymn`, `same_as`, `confidence`, `note`)
+names 180 hymns that are another hymn of the workbook in another language or
+spelling, and `export_xlsx.load()` counts such a hymn with the other, under
+its name and with its English title: Landstad's *Af Dybsens Nød jeg raabe maa* is
+*Aus tiefer Not schrei ich zu dir*, Heczko's *Kto w ufności i w miłości* is
+*Who Trusts in God, a Strong Abode*, the Swedish *Ljus af ljus, o
+morgonstjerna!* is Opitz's *O Licht, geboren aus dem Lichte*. The rest are
+second spellings of one line. The grounds are the author and
+original that the hymnal itself names (Heczko, Landstad, the Swedish
+printing of 1885), the author register of *Den svenska psalmboken* of 1937
+(runeberg.org), the originals of the Lutheran Hymn Index, and the text;
+"probable" marks the rest, most of them known only by a like opening. The table is
+applied after the lexicon and before the English titles. `hymns.db` keeps
+each hymn as its list prints it, and Appendix 8.A does not change by it.
+
+Lines that several hymns share are left apart (*Ich weiß, daß mein Erlöser
+lebt*, *Meinen Jesum laß ich nicht*, *Der Herr ist mein getreuer Hirt*), and so are
+the 1819 Swedish hymnal's hymns whose German author is known but not
+which of his hymns they translate.
 
 The same reading of *Hymnoglypt* went into the Lutheran Hymn Index: 247 of
 its rows that no English hymnal has (244 hymns of the Wisconsin Synod's
@@ -6296,11 +6323,13 @@ and three hymns of Walther's 1917 supplement gain one
 (`Hymnal Index/README.md`, step 23). The Elberfeld, Fiedler, Heczko,
 Landstad, Finnish (2021), *Psalmebog* and Vopelius lists that name those
 rows by the index's title now name them in English, and the table above
-keeps only the hymns that the index does not title. Most of the rest
-are the Polish, Hungarian, Czech, Finnish, Swedish, Icelandic, Danish and Norwegian
-songs whose original the transcriptions do not record, or which translate
-nothing; a few are German hymns that neither the index nor *Hymnoglypt* has
-in English (*Weltlich Ehr und zeitlich Gut*).
+keeps only the hymns that the index does not title. Of the hymns still
+without an English title, more than half are German hymns that neither the index nor
+*Hymnoglypt* nor Julian has in English (*Weltlich Ehr und zeitlich Gut*);
+the rest are Polish, Czech, Danish, Norwegian, Swedish, Hungarian, Finnish,
+Icelandic and Baltic songs, most of them native to their language (Kingo, Brorson and
+Grundtvig, Spegel and Wallin, the Hungarian psalm songs, the Icelandic
+Gospel songs), for which no English version was found.
 
 The English title does not change a hymn's identity. Guldberg's *O Haupt
 voll Blut und Wunden* stays a hymn of its own in the by-day sheets, apart from

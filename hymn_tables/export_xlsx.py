@@ -986,10 +986,13 @@ def main():
         ('English titles', BOLD),
         ('The by-day sheets and All prescriptions give each hymn the English title that is known for it: the title of its '
          'row in the Lutheran Hymn Index, matched by the original the index records; else the title of Matthew Carver\'s '
-         'translation on his blog Hymnoglypt (matthaeusglyptes.blogspot.com), the first line of the translation; else '
+         'translation on his blog Hymnoglypt (matthaeusglyptes.blogspot.com), the first line of the translation; else the first line of a '
+         'translation that another book names, mostly John Julian\'s Dictionary of Hymnology (1907); else '
          'the hymn\'s own title where it is English, or the first line that an English hymnal prints for a hymn it names '
-         'by the Latin or other original. hymn_tables/English_Titles.csv lists the index rows and the posts. A blank '
-         'means that no English version of the hymn is known; the literal English of each first line is in All '
+         'by the Latin or other original. hymn_tables/English_Titles.csv lists the index rows, the posts and the books. A Danish, Swedish, '
+         'Polish, Latvian or other version of a German, Latin or English hymn is counted with that hymn and has its title, where '
+         'it is known to be one (hymn_tables/Hymn_Matches.csv). A blank '
+         'means that no English version of the hymn has been found; the literal English of each first line is in All '
          'prescriptions.', BODY),
         ('', BODY),
         ('See HYMN_GUIDE.md in the repository for the full account.', BODY),
