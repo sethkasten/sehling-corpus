@@ -67,6 +67,10 @@ Sources
                                          first lines (pp. vii-xvii) checked against its hymns, and its
                                          doxologies (11-27, which the index leaves out) from the
                                          hymn pages, each with its metre in the note
+  ans_index.csv                          the Protes'tant Conference's hymnal A New Song (no year known):
+                                         number, first line, tune (';' between two), from its index of
+                                         first lines and its index of tunes (photographs in ANS/), the
+                                         indexes' misprints in the note
   cl21_index.csv                         Matthew Carver's Cantionale Lutheranum (2021), Latin versions of
                                          the Lutheran chorales: number, Latin first line, the German
                                          hymn it renders, its KELG, TL and LH numbers, the book's
@@ -262,6 +266,9 @@ HYMNARY_CSVS["RCH"] = HERE / "rch_index.csv"
 # (the HathiTrust scan's text), each line checked against the hymn and taken from it where the index's is
 # cut short, and the one-stanza doxologies it numbers 11-27 from the hymn pages.
 HYMNARY_CSVS["BOH"] = HERE / "boh_index.csv"
+# The Protes'tant Conference's hymnal, A New Song, from its own indexes of first lines and of tunes, which
+# were checked against each other (photographs in ANS/).
+HYMNARY_CSVS["ANS"] = HERE / "ans_index.csv"
 # The General Council's Church Book (1868), in Hymnary.org's table of its music edition (1872), whose
 # numbers the PDF's printing of 1900 keeps.
 HYMNARY_CSVS["CBUELC"] = HERE / "CBUELC" / "CBUELC_index.csv"
@@ -325,6 +332,7 @@ HYMNALS = {
     "HCSS#": ("HCSS", "Hymnal for Churches and Sunday-schools of the Augustana Synod", 1899),
     "RCH#": ("RCH", "ReClaim Hymnal for Church and Home", 2006),
     "BOH#": ("BOH", "Book of Hymns for the Evangelical Lutheran Joint Synod of Wisconsin and Other States", 1920),
+    "ANS#": ("ANS", "A New Song (the Protes'tant Conference)", None),  # its photographs give no year
     # from Hymnary.org's table
     "CBUELC#": ("CBUELC", "Church Book, for the Use of Evangelical Lutheran Congregations (with music)", 1872),
     # from Jesse Krusemark's index of it

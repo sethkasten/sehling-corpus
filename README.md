@@ -6,7 +6,7 @@
 Orders from 1521–1620* is in one file,
 [`LITURGICAL_AND_ECCLESIASTICAL_LIFE.md`](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md). It has a table
 of contents, an Introduction (which also describes this repository and how the book was made),
-Conventions, eighteen chapters, a Scripture index, an Index of persons and a Glossary of the
+Conventions, nineteen chapters, a Scripture index, an Index of persons and a Glossary of the
 rarer terms. Every reference to a section, and every entry in the contents and the indexes, is a
 link.
 
@@ -28,8 +28,9 @@ link.
 | 14 | [Art, Architecture, Paraments and Vestments](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md#ch14) |
 | 15 | [Ecclesiastical Duties](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md#ch15) |
 | 16 | [Minor Orders, Deacons and Elders](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md#ch16) |
-| 17 | [Confessional Subscription](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md#ch17) |
-| 18 | [Church Fellowship Between the Traditions](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md#ch18) |
+| 17 | [Visitations](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md#ch17) |
+| 18 | [Confessional Subscription](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md#ch18) |
+| 19 | [Church Fellowship Between the Traditions](LITURGICAL_AND_ECCLESIASTICAL_LIFE.md#ch19) |
 
 The chapters were first written as separate guides. They are kept in [`archive/`](archive/), as
 they stood when the book was assembled.
@@ -86,7 +87,7 @@ For the general prayers (Prayers of the Church) and `general_prayers.db` see
 |---|---|---|
 | `sehling/` | The compiled corpus — every segmented church order, OCR'd | (scraped; see `CORPUS_GUIDE.md`) |
 | `eko.db` | Full-text search over the corpus + Sehling's own registers | `build_database.py` |
-| `hymns.db` | Chief-hymn prescriptions by Sunday and feast, with English titles; `Anglican_Hymn_Lists.xlsx` has the Anglican lists alone | `hymn_tables/build_hymn_db.py` and the merges (`HYMN_GUIDE.md`); the transcriptions of many lists are in `tools/registers/` |
+| `hymns.db` | Chief-hymn prescriptions by Sunday and feast, with English titles and one name for each hymn in all its languages; `Anglican_Hymn_Lists.xlsx` has the Anglican lists alone | `hymn_tables/build_hymn_db.py` and the merges (`HYMN_GUIDE.md`); links between languages also from *Tunes and Texts* (John Hutchins, <https://tunesandtexts.github.io/>); the transcriptions of many lists are in `tools/registers/` |
 | `Hymnal Index/hymnal.db` | The Lutheran Hymn Index: every hymn of 34 English Lutheran hymnals and supplements, with its titles and numbers | `Hymnal Index/Python/build_db.py` |
 | `general_prayers.db` | The general prayer of the Sunday service in 57 orders, petition by petition: original + Jacobean English, bid/rubric, standard category | `general_prayers/build_gp_db.py` |
 
