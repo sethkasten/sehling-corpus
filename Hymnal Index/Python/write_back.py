@@ -159,7 +159,8 @@ ALT_WIDTH = 34  # the 'Alternative English Title N' columns
 # WS'69, LW, HS'98 and LSB, with LH and CL21 (Carver's Latin books); the Norwegian Synod's Danish-Norwegian SSB'70
 # and SSB'03, then TLHy, the English hymnary it shared with two other Norwegian
 # synods (1913), and the ELS's ELH; the Wisconsin Synod's WELS'12 (its German
-# hymnal), BOH (its first English hymnal, 1920), CW'93, CWS, CW'21 and CW'21's psalter CWP; the CLC's WS'00; TL; the
+# hymnal), BOH (its first English hymnal, 1920), CW'93, CWS, CW'21 and CW'21's psalter CWP; A New
+# Song (ANS), the hymnal of the Protes'tant Conference, which left the Wisconsin Synod in the 1920s; the CLC's WS'00; TL; the
 # AFLC's AH; RCH, the ReClaim Hymnal (ReClaim Resources, 2006; now Sola
 # Publishing's); the hymnals of the bodies that became the LCA, with the General
 # Council's Church Book (CBUELC, 1868) and the Augustana Synod's HCSS (1899) before
@@ -172,6 +173,7 @@ COLUMN_COLOURS = (  # (fill, the columns that have it)
      ("SSB'70#", "SSB'03#", "TLHy#", "ELH#")),
     (("theme", "7", "0.39997558519241921"),  # Accent 4 (purple), lighter 40%
      ("WELS'12#", "BOH#", "CW'93#", "CWS#", "CW'21#", "CWP#")),
+    (("rgb", "FFCC99CC"), ("ANS#",)),  # mauve
     (("theme", "8", "0.59999389629810485"), ("WS'00#",)),  # Accent 5 (aqua), lighter 60%
     (("theme", "5", "0.39997558519241921"), ("TL#",)),  # Accent 2 (red), lighter 40%
     (("theme", "4", "0.59999389629810485"), ("AH#",)),  # Accent 1 (blue), lighter 60%

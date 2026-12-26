@@ -5971,7 +5971,7 @@ rules as the workbook; `hymn_links.py --check` compares them.
 
 ### `hymn_matches` — hymns that are another hymn in another language or spelling
 
-632 rows, `Hymn_Matches.csv` as a table: `hymn`, `same_as`, `confidence` (`certain` or `probable`) and `note`. The rows of
+630 rows, `Hymn_Matches.csv` as a table: `hymn`, `same_as`, `confidence` (`certain` or `probable`) and `note`. The rows of
 `hymn_prescriptions` have it applied already.
 
 ### `hymns` — the lexicon
@@ -6300,9 +6300,9 @@ hymn the English title known for it, not only the hymns of the lexicon.
    line and text, or the same first line with the same author, day or hymnal) or probable (the same first line, where another hymn of it could
    be meant, or a reworked form), and its note says why. A row whose hymn is
    in the lexicon gives the lexicon its title instead (above). The table has
-   952 rows: 82 index rows, 602 posts and 268 from other books, 848 certain and
+   953 rows: 83 index rows, 602 posts and 268 from other books, 849 certain and
    104 probable. A few of the index rows are Swedish hymns in the Augustana Synod's translations,
-   whose originals the index does not record;
+   whose originals the index does not always record;
 3. the hymn's own title, where it is English: the title of an index row that
    an English hymnal prints, or that the index has titled with an English
    translation found elsewhere (Other English Title: the Hymnoglypt
@@ -6319,7 +6319,7 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 5,321 of the workbook's 10,414 hymns, and 46,009 of its 60,083
+So 5,321 of the workbook's 10,413 hymns, and 46,022 of its 60,083
 prescriptions, have an English title: 194 hymns from the lexicon, 940 from
 the table (82 from the index, 590 from *Hymnoglypt*, 268 from other books), 4,070 whose own title
 is English, and 117 by rules 4 and 5.
@@ -6327,7 +6327,7 @@ is English, and 117 by rules 4 and 5.
 ### Hymns that are one hymn in two languages
 
 `hymn_tables/Hymn_Matches.csv` (`hymn`, `same_as`, `confidence`, `note`)
-names 632 hymns that are another hymn of the workbook in another language or
+names 630 hymns that are another hymn of the workbook in another language or
 spelling, and `export_xlsx.load()` counts such a hymn with the other, under
 its name and with its English title: Landstad's *Af Dybsens Nød jeg raabe maa* is
 *Aus tiefer Not schrei ich zu dir*, Heczko's *Kto w ufności i w miłości* is

@@ -45,7 +45,7 @@ def idx():
             if f and len(num[('TLHy',str(n))])==1: K[key(f)].add(h)
     K.pop('',None)
     return db,K
-ORD=['LSB','TLH','ELH','LW','LBW','ELW','CW21','CW93','SBH','TLHy','HS98','WS00','CWS','CWP','ELHB','CBUELC','HCSS','BOH','AH','RCH','CHL','TL','WS69','ACS','WOV','TBW67','TBW07','LH','CL21','SSB03','SSB70','LPC','KELG']
+ORD=['LSB','TLH','ELH','LW','LBW','ELW','CW21','CW93','SBH','TLHy','HS98','WS00','CWS','CWP','ELHB','CBUELC','HCSS','BOH','ANS','AH','RCH','CHL','TL','WS69','ACS','WOV','TBW67','TBW07','LH','CL21','SSB03','SSB70','LPC','KELG']
 _ref={}
 def ref(db,h):
     if h in _ref: return _ref[h]
