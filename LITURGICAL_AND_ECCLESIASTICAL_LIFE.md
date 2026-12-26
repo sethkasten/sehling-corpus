@@ -1459,6 +1459,7 @@
     - [17.7.7 Church, books, buildings and accounts](#s17-7-7)
     - [17.7.8 Findings, recess and report](#s17-7-8)
     - [17.7.9 Board, costs and gifts](#s17-7-9)
+    - [17.7.10 Two visitations from beginning to end](#s17-7-10)
   - [17.8 What was examined](#s17-8)
     - [17.8.1 Doctrine](#s17-8-1)
     - [17.8.2 The minister's work and life](#s17-8-2)
@@ -55117,6 +55118,9 @@ epistle, and after the epistle the Creed is sung. After the Creed the pastor mak
 sermon. After the sermon is held, one of the visitors addresseth the people after this manner
 following.
 
+**Hof 1592.** Hof framed the examination with music. Four songs went before it and two came
+after, the first and the last of them motets by Orlando di Lasso ([§17.7.10](#s17-7-10)).
+
 #### <a id="s13-22-2"></a>13.22.2 Rites treated in other chapters
 
 Some occasional services are treated elsewhere, or only touched on here:
@@ -64440,8 +64444,9 @@ every visitor was sent by the ruler, and few went alone.
 
 **2. How often? Once a year was the usual rule, and practice fell far behind it.**
 - Two visits a year were asked for in Baden and Kurpfalz (1556), Württemberg (1559), Henneberg and
-  Electoral Saxony (1577 and 1580). Mecklenburg took some districts each year, and Brandenburg
-  wanted every place seen once in ten years (§[17.5.1](#s17-5-1)–[17.5.2](#s17-5-2)).
+  Electoral Saxony (1577 and 1580). Mecklenburg took some districts each year. Pomerania (1535)
+  thought every four or five years enough, and Brandenburg wanted every place seen once in ten
+  (§[17.5.1](#s17-5-1)–[17.5.2](#s17-5-2)).
 - General visitations of a whole land came at a turning-point: the first reform, a new ruler, a
   new confession, a new church order ([§17.5.3](#s17-5-3)).
 - In fact the visitations came in bursts, with long gaps. Electoral Saxony kept its two rounds a
@@ -64458,6 +64463,8 @@ Sunday. Several orders add visits without warning ([§17.6](#s17-6)).
 preach, and examined the people in the catechism and the pastor alone. They then asked each estate
 about the others while those spoken of stood outside. They looked at the church, the books and the
 accounts, praised and rebuked, mended what they could, and wrote down the rest ([§17.7.1](#s17-7-1)).
+Schwäbisch Hall (1615) and Hof (1592) describe a whole visitation from beginning to end. Hof's
+order names the music as well, with two motets of Lassus ([§17.7.10](#s17-7-10)).
 
 **5. What was examined? Doctrine first, and after it almost the whole life of the parish.**
 - The questions cover the minister's doctrine, work and household; the people's catechism,
@@ -64479,7 +64486,8 @@ accounts, praised and rebuked, mended what they could, and wrote down the rest (
   time and examined again, the hopeless were removed, and the aged were provided for ([§17.9.3](#s17-9-3)).
 - **Evil life:** admonition alone, then before witnesses, then removal ([§17.9.4](#s17-9-4)).
 - **Departures from the church order:** an order to keep to it, admonition in the synod, and at
-  the last suspension ([§17.9.5](#s17-9-5)).
+  the last suspension. Nassau-Dillenburg (1537) threatened wilful offenders with the loss of
+  office at once ([§17.9.5](#s17-9-5)).
 
 **7. Breaches among the people were met with teaching first, then with exclusion, then with the
 officer.**
@@ -64497,8 +64505,9 @@ people come, sent his officer to sit with the visitors, and punished what they r
   same day; in Oldenburg the bailiff could take a man's horses from the plough or put him in
   prison ([§17.10.3](#s17-10-3), [§17.8.9](#s17-8-9)).
 - The last step was the weak one. Sarcerius says that a visitation without execution is "more
-  hurtful than profitable" ([§17.10.3](#s17-10-3)). Several princes threatened slack officers with loss of
-  office ([§17.10.5](#s17-10-5)).
+  hurtful than profitable" ([§17.10.3](#s17-10-3)). Pomerania (1535) planned four executors for the whole
+  land to supply it ([§17.10.3](#s17-10-3)). Several princes threatened slack officers with loss of office
+  ([§17.10.5](#s17-10-5)).
 - Some towns, noblemen and pastors resisted ([§17.10.6](#s17-10-6)).
 - The exceptions are the plan of Homberg (1526, Moderate Reformed), where the visitors answered to
   the synod, and the churches of Poland, which had no prince of their own ([§17.4.8](#s17-4-8), [§17.11.6](#s17-11-6)).
@@ -64533,7 +64542,9 @@ Further searches went from the questions to the texts: seasons and dates; notice
 without warning; professors and universities; princes in person; midwives; books and libraries;
 costs, board and gifts; absence, refusal and resistance; execution, penalties and officers. The
 registers of the edition were used as well: the chief entry "Visitation" alone has 608 references.
-The passages were then read in context.
+The passages were then read in context. When the chapter had been drafted, every record that held
+such a word and had not yet been used was gone through once more, and each sentence in it that
+lays down a rule about visiting was read.
 
 Five kinds of text were read:
 - church orders with a chapter on visitation;
@@ -64543,7 +64554,7 @@ Five kinds of text were read:
 - what Sehling and the later editors say of visitations in their introductions, in every volume.
 
 **What was not read line by line.** Chapter 1 lists 346 texts of the kind "Visitation". Of these,
-164 stand in database records cited here. Many of the others are recesses for single towns and
+171 stand in database records cited here. Many of the others are recesses for single towns and
 villages, above all in volumes 1 to 5. They were searched, but they are described here as a class,
 with examples.
 
@@ -64731,6 +64742,41 @@ greater diligence, and met their office with yearly visitation, and, as often as
 visited their churches orderly and with earnestness, the poor people had never come into such
 perversion and seduction as, alas, they are fallen into in the papacy.
 
+In Albertine Saxony the old bishops were still in office, and they were asked first. **Albertine
+Saxony, ordinance of Duke Moritz, 21 May 1543** (Sehling 1, p. 290):
+
+<!-- doc 32 -->
+> haben wir die beide bischöfe zu Meissen, und Märseburg, durch etzliche desselben ausschusses,
+> ihres amts treulichen und fleissig erinnern lassen; weil sie aber darzu nicht zu vermügen,
+> werden wir verursachet, etzlichen personen aufzulegen in unsern landen das bischöfliche amt,
+> mit der visitation und sonsten christlich, heiliger göttlicher schrift gemäss, auszurichten
+
+we have caused both the bishops, of Meissen and of Merseburg, to be faithfully and diligently put
+in mind of their office by certain of the same committee [of the estates]; but forasmuch as they
+cannot be brought thereto, we are caused to lay upon certain persons the charge to discharge in
+our lands the bishop's office, with the visitation and otherwise, christianly [and] according to
+the holy divine scripture
+
+Nassau-Dillenburg saw the loss of visiting as the beginning of all the rest. **Nassau-Dillenburg,
+*Kirchenordnung*, 1537** (Sehling 10, pp. 86–87):
+
+<!-- doc 169 -->
+> Unnd wo solichs alles nit fleissig beschicht, ist zuvermuten, das es on misbrauch auch ein
+> kleine zeit nit bestehen muge, man richt es so christlich unnd wol an, als man immer wol. […]
+> Unnd wer kunt auch alles ertzelen, wie nutz und not solich besuchampt der christenhait sey?
+> An schaden aber kan mans wol mircken, darauß komen ist, dan sint der zeit her, das diß ambt
+> gefallen und verkert, ist kein lere noch stant recht oder rein blieben, sonnder eitel
+> mentschenlere unnd treum haben an stat des hailigen evangelions regiert, damit der glaub,
+> dardurch wir doch selig solten werden, verloschen ist.
+
+And where all this is not diligently done, it is to be supposed that it [the order] could not
+stand even a little while without abuse, let men set it up as christianly and as well as ever they
+will. […] And who could also tell all, how profitable and needful such office of visiting is unto
+Christendom? But by the hurt one can well mark what is come thereof. For since the time that this
+office fell and was perverted, no doctrine nor estate hath remained right or pure, but vain
+doctrine of men and dreams have ruled in the stead of the holy gospel, whereby the faith, through
+which yet we should be saved, is quenched.
+
 #### <a id="s17-3-3"></a>17.3.3 Samuel, Josaphat and the apostles
 
 Luther gives the scriptural examples that most later orders repeat. **Ernestine Saxony,
@@ -64884,6 +64930,21 @@ Oldenburg 1573 (Sehling 7/2.1, p. 1124), Zweibrücken 1557 (Sehling 18, p. 158) 
 (Sehling 7/2.2, p. 144) use the same saying. In all three it stands at the head of a visitation
 chapter that goes back to Mecklenburg 1552 ([§17.8](#s17-8)). Uniformity is an aim of its own: ceremonies
 should be kept "as far as may conveniently be, alike" (Ernestine Saxony 1527, Sehling 1, p. 145).
+
+Braunschweig-Wolfenbüttel has a picture of its own. When Duke Julius sent visitors to the
+convents, his theologians told the nuns why. Divine service had fared in the cloisters as a house
+fares that is not kept. **Braunschweig-Wolfenbüttel, *Klosterordnung*, 1569** (Sehling 6/1, p.
+301):
+
+<!-- doc 1978 -->
+> wie es pflegt zu gehen in einem hause, da man nicht alle tage mit vleis auskeret und das
+> ganze haus mit spinnenweb, staub und allerley unrat erfüllet wird.
+
+as it is wont to go in a house, where men sweep not out diligently every day, and the whole house
+is filled with cobwebs, dust and all manner of filth.
+
+The margin draws the moral: the convents "are to be swept out, and not burnt down" (Sehling 6/1,
+p. 301).
 
 In Transylvania the Saxon synod of Mediasch made visitation an article of its confession.
 **Mediasch synod, *Formula pii consensus*, 1572** (Latin; Sehling 24, pp. 354–355):
@@ -65083,6 +65144,32 @@ Mecklenburg (1552) likewise wants nobles and councillors beside the learned (Seh
 Ysenburg (after 1 May 1598, Reformed) adds that the people take admonition from a *politicus*, a
 layman in office, with greater respect (Sehling 10, pp. 679–680).
 
+Schwäbisch Hall gives the fullest reason, one for each estate. **Schwäbisch Hall,
+*Kirchenordnung*, 1543/1615** (Sehling 17/1, p. 186):
+
+<!-- doc 763 -->
+> Geistlichs Standts Personen sollen zur Kirchen Visitation gebraucht werden, damit sie desto
+> besser beydes, an den Pfarrern und Pfarrkindern auff dem Landt, mercken und wahrnemmen
+> können, wo es zu allen Theylen am H. Gottesdienst manglen und fählen wölle, und dann solche
+> Fähl unnd Mängel nach der Regel und Richtschnür Göttlichs Worts corrigieren und verbessern.
+> Weltlichs Standts Personen aber sollen zur Kirchen Visitation gezogen werden, damit sie dem
+> gantzen Werck bey den Underthanen desto ein grössers ansehen machen unnd mit dem Gewalt,
+> welchen sie von Gott und der Obrigkeit empfangen, die eingerissenen ärgernussen abschaffen
+> und was zur Besserung dienet, entweder alßbald anrichten oder doch mit desto mehrerm Ernst
+> und Eyfer befurdern mögen. Sollen also hie die Lehrer und Regenten einander die Händ bieten.
+> Pax sit in choro et foro, zu Teutsch: Frid sey in Geistlichem und Weltlichem Regiment
+
+Persons of the spiritual estate shall be used for the church visitation, that they may the better
+mark and perceive, both in the pastors and in the parishioners in the country, where in all parts
+there be lack and failing in the holy service of God, and may then correct and amend such failings
+and defects after the rule and plumb-line of God's word. But persons of the temporal estate shall
+be drawn to the church visitation, that they may make for the whole work so much the greater
+regard among the subjects, and with the power which they have received from God and from the
+authority may put away the offences which have broken in, and either straightway set up that which
+serveth to amendment, or yet further it with so much the more earnestness and zeal. Here therefore
+shall the teachers and the rulers reach one another the hands. *Pax sit in choro et foro*, in
+German: Peace be in the spiritual and the temporal government
+
 #### <a id="s17-4-2"></a>17.4.2 The superintendent on his circuit
 
 The nearest thing to a local circuit visitor was the superintendent. Hesse gave the first plain
@@ -65111,11 +65198,14 @@ The same duty lies on:
 - the **deans** of Henneberg, each over about ten parishes, on oath (Sehling 2, p. 291), of
   Mansfeld (editor's introduction, Sehling 2, p. 182), and of the Saxons in Transylvania (Sehling
   24, p. 242);
-- the **bishops** of Prussia (Sehling 4, p. 52);
+- the **bishops** of Prussia, "each in his bishopric" (1525, Early Evangelical, Sehling 4, p. 35;
+  1540, Sehling 4, p. 52), and of Brandenburg (1540), who on his visitation was also to examine
+  and confirm the young (Sehling 3, p. 59);
 - the **bishop** of Schleswig and the **provost** of Holstein (1542, below);
 - the single **superintendents** of small lands, such as Zweibrücken, where Pantaleon Candidus had
   the task in 1575 (Sehling 18, p. 349), and the Wild- and Rhinegraviate (1584, Sehling 19/2, p.
-  546).
+  546); the lords of Schönburg shared one, at Glauchau, by their family treaty of 1 May 1556
+  (printed in the editor's introduction, Sehling 2, p. 165).
 
 The Danish king's order for Schleswig and Holstein gave the office to two men. In Schleswig it
 fell to the bishop, who was not bound to go into every village. **Schleswig-Holstein,
@@ -65183,6 +65273,53 @@ And such shall not be done by the superintendent alone, but the lords of the lan
 thereto one of the nobility, or one of the chief of the officers, to avoid all suspicion, and to
 give it with every man a great regard and fear.
 
+East Frisia wanted an officer there for two reasons, to carry things out and to keep the visitors
+safe. **East Frisia, advice of the Lüneburg preachers on the church order, 1535** (Low German;
+Sehling 7/1, p. 392):
+
+<!-- doc 2107 -->
+> Idt schal ock alle jaer dat ganze land durch eine visitacie gescheen, ein huussoekinge van
+> karspelen to karspelen dorch den superattendenten eder sinen mithulperen, de he to sick
+> erwelen word, mit vorwillinge der overicheit, dat dem duivel jo neen ruem gegeven werde und
+> allenthalven den gebreken, so sick errögen moegen, tytlick bejegenet weerden. […] so achten
+> wy idt vor nutte, dat de overicheit einen vam adel eder sust einen van den bevelhebberen
+> desses oertz, daer gevisitiert word, de Gode fruchtet, darby to syn, vorordenen, up dat de
+> noetige saken, so vorhanden, ernstlick exequiert und de visitatores voer gewalt beschuddet
+> werden moegen.
+
+There shall also every year be a visitation of the whole land, a visiting at home from parish to
+parish, by the superintendent or his fellow helper, whom he shall choose unto himself with the
+consent of the authority, that no boast be given to the devil, and that everywhere the defects
+which may stir be met betimes. […] so we hold it profitable, that the authority appoint one of the
+nobility, or else one of the officers of the place where visitation is made, which feareth God, to
+be present thereat, that the needful matters which are found there may be earnestly executed, and
+the visitors be defended from violence.
+
+**What the office held.** Count Philip IV of Waldeck set it down when he appointed a
+superintendent for his part of the land. **Waldeck, commission for Reinhard Hefentreger, 3
+November 1558** (Sehling 9, p. 296):
+
+<!-- doc 2301 -->
+> das er seyn ampt mit examinirnn, Ordinirenn, Confirmirenn, visitirnn, vermanenn, straffen,
+> Bannenn unnd was Ime fernner gedachte unser Ordnung mehr uflegt, trewlich unnd mit Fleyß und
+> zu Ider Zeytt zuverwalttenn unnd außzurichtenn, wollenn gewaltt unnd macht habenn, auch daran
+> durch niemandt verhindert werden soll. […] Gepietenn unnd bevelenn derhalbenn allen unsern
+> Amptleutenn, voegtenn, Bevelhabernn, pastornn, Schulmeysternn, Custernn, Kastenmeysternn,
+> pfarkindernn unnd underthanenn, so mit dieser unser Comissionn ersucht werdenn, ernstlich
+> unnd bey ungnediger straff, ermelttenn unsernn Superintendenten in solchenn seinem Commission
+> unnd Bevolen ampt gleych uns selber, ein Ider vor sich unnd sovil ihm inhalt der ordnung
+> gepurtt, Beystand, hulff unnd gehorsam zu leystenn
+
+that he shall have authority and power faithfully, and with diligence, and at every time, to
+administer and discharge his office with examining, ordaining, confirming, visiting, admonishing,
+punishing, putting under the ban, and whatsoever further our said order layeth upon him, and shall
+therein be hindered by no man. […] We therefore bid and command all our officers, bailiffs,
+commanders, pastors, schoolmasters, sextons, keepers of the chest, parishioners and subjects, unto
+whom this our commission shall come, earnestly and upon pain of our displeasure, to render unto
+our said superintendent, in such his commission and office committed unto him, as unto ourselves,
+every one for himself and so far as is due unto him after the tenor of the order, aid, help and
+obedience
+
 #### <a id="s17-4-3"></a>17.4.3 A visitor by calling
 
 In a few places visiting was a man's whole office:
@@ -65234,6 +65371,9 @@ members went out:
 - In the see of **Verden** (1606) all the assessors of the consistory took part.
 - In **Nördlingen** (1579) a clerical member of the consistory, a town councillor and a scribe
   went with the superintendent (Sehling 12, p. 341).
+- In **Rostock** two of the duke's assessors of the consistory and two men of the council were to
+  visit the town together, under an instruction agreed upon in 1578 (hereditary treaty of duke and
+  town, 1584, Sehling 5, p. 296).
 - In **Hessen-Kassel** (1610, Reformed) the consistory held a yearly "over-visitation", to which
   two of its members, a theologian and a layman, were sent (Sehling 9, p. 117).
 - In the **Wild- and Rhinegraviate** (about 1597) the visitation was held yearly after Easter
@@ -65490,6 +65630,9 @@ The general superintendents were visited by persons whom the elector named from 
 1, p. 398). Other answers to the question:
 - **Hohenlohe** (1582): the ministers of Öhringen, the superintendent among them, were visited
   twice a year by a pastor and a councillor from each of the ruling houses (Sehling 15, p. 489).
+- **Kurpfalz** (1556): twice a year the church councillors, with the general superintendents, went
+  through the visitations that the special superintendents had held, and dealt with whatever was
+  found amiss (Sehling 14, p. 230).
 - **Neumark of Brandenburg** (1551): the visitors asked the parishioners, the council, the guilds
   and the commons about the superintendent himself (Sehling 3, p. 36).
 - **Freiberg** (Saxony): Jacob Schenk, a visitor in 1537, was himself put out of office when
@@ -65506,7 +65649,7 @@ The general superintendents were visited by persons whom the elector named from 
 | Commission of theologians, jurists and noblemen | Saxony from 1527; Wolfenbüttel 1542, 1568; Mecklenburg 1552, 1557; Pomerania 1569; Brandenburg 1573, 1579; Nassau 1570; Halberstadt and Calenberg 1588 ([§17.4.1](#s17-4-1)) |
 | Superintendent, special superintendent, dean, provost or bishop, with an officer or councillor | Hesse 1531 (Moderate Reformed); Ansbach 1565; Württemberg 1559; Kurpfalz 1556; Saxony 1577, 1580; Prussia; Lauenburg 1585; Schleswig-Holstein; Transylvania and most small territories ([§17.4.2](#s17-4-2)) |
 | Standing visitor without a parish | Little Poland 1560 and Kurpfalz 1594–1595 (both Reformed) ([§17.4.3](#s17-4-3)) |
-| Consistory or church council | Wittenberg 1542; Nördlingen 1579; Wild- and Rhinegraviate about 1597; Verden 1606; Oldenburg 1609; Kurpfalz 1594 and Hessen-Kassel 1610 (both Reformed) ([§17.4.4](#s17-4-4)) |
+| Consistory or church council | Wittenberg 1542; Nördlingen 1579; Rostock 1584; Wild- and Rhinegraviate about 1597; Verden 1606; Oldenburg 1609; Kurpfalz 1594 and Hessen-Kassel 1610 (both Reformed) ([§17.4.4](#s17-4-4)) |
 | Professors, as members of a commission or as inspectors | Saxony 1527–1528; Brandenburg 1579; Mecklenburg and Rostock 1572–1578; Bentheim after 1600 (Reformed) ([§17.4.5](#s17-4-5)) |
 | Prince or princess in person | Merseburg 1544; Prussia 1542–1543; Northeim 1543; Sagan 1540; Heidelberg 1590, Auerbach 1596 and Bentheim 1612–1613 (all Reformed) ([§17.4.6](#s17-4-6)) |
 | Town councillors or town judge | Strasbourg 1534 (Moderate Reformed); Reutlingen about 1531; Bremen 1551 and 1601 (Reformed); Kronstadt 1567; Memmingen 1569; Aschersleben 1575 ([§17.4.7](#s17-4-7)) |
@@ -65593,6 +65736,19 @@ Now a whole and general visitation cannot be held every year. Therefore will we 
 ordain, that in each year the churches be visited in certain districts. And the consistory shall
 put [us] in remembrance thereof, and have the registers by it.
 
+Bugenhagen had reckoned with the cost from the beginning. **Pomerania, *Kirchenordnung*, 1535**
+(Low German; Sehling 4, p. 335):
+
+<!-- doc 1856 -->
+> De visitatio wert veele kosten, so men se stadtlick wert anrichten, unde is nicht van nöden
+> alle iar, sunder umme de veer eder viff iar.
+
+The visitation will cost much, if men shall hold it in seemly state, and it is not needful every
+year, but about every four or five years.
+
+Between whiles the superintendents were to watch whether the visitors' orders were kept, and to
+report where they were not (Sehling 4, p. 335).
+
 Hinter-Sponheim's visitors asked for a round every second year. **Hintere Grafschaft Sponheim,
 report of the visitation, 1560** (Sehling 18, p. 636):
 
@@ -65612,7 +65768,8 @@ visitation again straightway after one year
 In Mecklenburg the superintendent was to visit again every half-year between (Sehling 5, p. 223).
 Hesse (1537) asked at least for one visit in two years, and later (1574) for a yearly visitation
 in every town and a visit to every place at least once in three years (Sehling 8, p. 93; Sehling
-8, p. 464).
+8, p. 464). At Lassan in Pomerania (1563) the superintendent came again "about the third year or
+later, as his leisure alloweth" (Sehling 4, p. 516).
 
 #### <a id="s17-5-3"></a>17.5.3 General visitations
 
@@ -65760,9 +65917,13 @@ The table gives what the orders command, not what was done.
 
 | Territory and year | How often | When | Source |
 |---|---|---|---|
+| Prussia, 1525 (Early Evangelical) | yearly or oftener, by the bishop, as "visitation or synod" | – | 4, p. 35 |
 | Hesse, 1526 (Moderate Reformed) | yearly | – | 8, p. 59 |
 | Hesse, 1531 (Moderate Reformed) | yearly | – | 8, p. 72 |
 | Württemberg, 1535 (draft) | yearly | – | 16, p. 136 |
+| Pomerania, 1535 | every four or five years | – | 4, p. 335 |
+| East Frisia, 1535 (advice of the Lüneburg preachers) | yearly | – | 7/1, p. 392 |
+| Nassau-Dillenburg, 1537 | yearly | – | 10, p. 86 |
 | Hesse, 1537 (Moderate Reformed) | at least once in two years | – | 8, p. 93 |
 | Lippe, 1538 | yearly at least | – | 21, p. 332 |
 | Prussia, 1540 | yearly, or every other year at least | – | 4, p. 52 |
@@ -65771,16 +65932,19 @@ The table gives what the orders command, not what was done.
 | Transylvania, 1547 | yearly, by the deans | – | 24, p. 242 |
 | Nassau-Dillenburg, 1550–1552 | yearly | – | 10, p. 94 |
 | Mecklenburg, 1552 | some districts each year | – | 5, p. 195 |
+| Reuss, 1552 | the pastors called in once a year | winter, for the country people | 2, p. 156 |
 | Mansfeld, 1554 | yearly | after Whitsun; after harvest | 2, p. 190 |
 | Waldeck, 1556 | yearly | between Easter and Whitsun | 9, p. 288 |
 | Baden, 1556 | twice | mid-Lent; after Bartholomew | 16, p. 522 |
 | Kurpfalz, 1556 | twice | after mid-Lent; after Bartholomew | 14, p. 231 |
 | Pfalz-Veldenz, 1558 | twice | after mid-Lent; after Bartholomew | 18, p. 452 |
 | Württemberg, 1559 | twice; laymen's visitation once | mid-Lent; after Bartholomew | 16, p. 385 |
-| Pfalz-Neuburg, 1562 and 1576 | yearly | between Easter and Whitsun | 13, p. 163 |
+| Pfalz-Neuburg, 1562 and 1576 | yearly; "not more than once" without pressing need | between Easter and Whitsun | 13, p. 163; 13, p. 236 |
 | Wittgenstein, 1563 | yearly | on a Sunday | 22, p. 98 |
+| Lassan (Pomerania), 1563 | about every third year | – | 4, p. 516 |
 | Nördlingen, 1564 | twice | mid-Lent; after Bartholomew | 12, p. 330 |
 | Brandenburg-Ansbach, 1565 | yearly | in autumn, about Michaelmas | 11, p. 347 |
+| Leiningen-Westerburg, 1566 | twice | – | 19/1, p. 270 |
 | Pomerania, 1569 | yearly or every other year, by the superintendent | – | 4, p. 393 |
 | Kurland, 1570 | yearly, or every other year at least | – | 5, p. 58 |
 | Lippe, 1571 | twice at least | – | 21, p. 440 |
@@ -65794,6 +65958,8 @@ The table gives what the orders command, not what was done.
 | Hoya, 1581 | yearly, or every other year | – | 6/2, p. 1172 |
 | Hohenlohe, 1582 | yearly; Öhringen twice | – | 15, pp. 488–489 |
 | Lauenburg, 1585 | yearly, if not twice | whenever farm work allows | 5, p. 427 |
+| Freudenthal and Goldstein (Troppau), 5 March 1591 | yearly | – | 3, p. 479 |
+| Hof, 1592 | once in one, two or three years | autumn | 11, p. 476 |
 | Marienhafe, 1593 | half-yearly | – | 7/1, p. 699 |
 | Württemberg, 1597 | once | in spring | 16, p. 470 |
 | Wild- and Rhinegraviate, about 1597 | yearly | after Easter | 19/2, p. 558 |
@@ -65868,6 +66034,11 @@ exceptions in the country too. The visitors of Jülich-Cleves began at Wesel on 
 went on until mid-May (editor's introduction, Sehling 21, p. 37), and Hinter-Sponheim was visited
 in 1560 from the end of November to mid-December (editor's introduction, Sehling 18, pp. 624–625).
 
+The Reuss order chose the winter on purpose. Under the heading *Visitatio hiemalis*, "winter
+visitation", all pastors and superintendents were to go to their parishioners in the villages in
+that season, go through the five chief parts with them, and examine the young (1552, Sehling 2, p.
+156).
+
 #### <a id="s17-6-2"></a>17.6.2 The day and the hour
 
 Most visitations were held on a **working day**, in the morning, beginning with a service.
@@ -65916,6 +66087,12 @@ congregation
 
 The Bohemian Brethren had their bishop arrive on the Saturday before noon, so that he could
 question the ministers and elders that day and preach on the next (Sehling 4, pp. 289–290).
+
+Large towns needed more than one day. Hof took a Monday, a Tuesday and a Wednesday ([§17.7.10](#s17-7-10)).
+At Stettin the visitors met on 7 May 1573 to plan theirs. It was to begin on the Monday after
+Trinity, in a room of the town hall. The council, the church officers and all the guilds were to
+be told, and it was to be announced from the pulpits. Two councillors, two merchants and one man
+of every craft were to sit with the visitors (Sehling 4, p. 530).
 
 #### <a id="s17-6-3"></a>17.6.3 Notice given
 
@@ -65982,7 +66159,9 @@ vices, he shall come unawares into the same man's parish, and there hear the min
 The same is commanded in Electoral Saxony (1555, "at times unwarned", Sehling 1, p. 311), in the
 plan for Magdeburg (1580; editor's summary, Sehling 2, p. 414) and in Nassau-Weilburg (1609),
 where the superintendent went "at times also unmarked", without other persons, to spare the cost
-(Sehling 10, p. 306).
+(Sehling 10, p. 306). The Reuss order (1552) puts it most bluntly. The superintendents are to
+"creep after" their pastors "secretly", and search out their doctrine and life (Sehling 2, p.
+156).
 
 Even an announced visitation kept something back. In 1554 the pastors were not to know the
 questions. **Ernestine Saxony, *Instruction* for the visitors, 1554** (Sehling 1, p. 222):
@@ -66157,6 +66336,10 @@ Electoral Saxony has the same rule in 1577 and 1580 (Sehling 1, p. 348; Sehling 
 moved the examination to a separate day before the visitation, so that there should be time for
 it.
 
+In Württemberg the visitors were also the board of examiners for the whole duchy. From 1538 no
+pastor or preacher was to be taken into any post until they, sitting together, had examined him
+and found him fit (Sehling 16, p. 143).
+
 **Study between visits.** Several orders used the visitation to keep pastors at their books:
 - **Lauenburg** (1585): the superintendent set each pastor a book of the Bible, on which he would
   be examined the next time (Sehling 5, p. 428).
@@ -66282,6 +66465,37 @@ nothing taken away.
 - **Accounts** of the church, the poor chest and the hospital were heard, and arrears distrained
   (Sehling 5, p. 224; Sehling 5, p. 420).
 
+**The first visit and the later ones.** Bugenhagen kept the two apart. At the very first
+visitation the deeds, registers and church silver were handed over, the two chests were set up,
+and the number and pay of the preachers were settled (Sehling 4, p. 334). After that the men came
+first. **Pomerania, *Kirchenordnung*, 1535** (Low German; Sehling 4, p. 334):
+
+<!-- doc 1856 -->
+> Da schölen de gelerden under den visitatoren in allen na volgenden visitatien uppet erste
+> vörnemen die predicatoren unde se examineren, wo se geschicket sin to prediken eder wo se
+> sick gebettert hebben , dar na schölen alle visitatoren to sammene dat kaspel ut der stadt
+> eder dörpe fragen, wat se vör tüchen is geven van erem parheren eder predicanten.
+
+There shall the learned among the visitors, in all the visitations following, first of all take in
+hand the preachers and examine them, how they are fit to preach, or how they have bettered
+themselves; thereafter shall all the visitors together ask the parish, out of the town or the
+villages, what witness they give of their pastor or preacher.
+
+Next the pastor was asked what was lacking in his living, and the lack was to be made good. His
+house was to be built up for him once, and well. **Pomerania, *Kirchenordnung*, 1535** (Low
+German; Sehling 4, p. 335):
+
+<!-- doc 1856 -->
+> Ifft överst samptides de parheren men alleene eine ruthe im fenster, eder kachel im aven,
+> loch in der want eder dake te maken hedden, dar van schölen se nenen wunder maken, wenn ehn
+> de waningen ganz upgebuwet vörantwert sind na aller nottroft.
+
+But if at times the pastors should have but one pane to make in the window, or a tile in the
+stove, a hole in the wall or in the roof, thereof shall they make no wonder, when once the
+dwellings have been delivered unto them fully built up for every need.
+
+A whole wall, window or stove was the parish's affair (Sehling 4, p. 335).
+
 #### <a id="s17-7-8"></a>17.7.8 Findings, recess and report
 
 **Before leaving.** The visitors made known what they had found. Small matters were settled on the
@@ -66385,6 +66599,111 @@ Limits were set on the visitors themselves:
   been done" in the Wolfenbüttel visitation of 1568 under Martin Chemnitz and Jakob Andreae
   (Sehling 6/2, p. 888). He reports it as hearsay.
 
+#### <a id="s17-7-10"></a>17.7.10 Two visitations from beginning to end
+
+Two orders tell the whole course of a visitation. One is for the villages of an imperial city, the
+other for a town.
+
+**In the villages: Schwäbisch Hall, 1615.** The church order of 1543, as it was revised in 1614
+and 1615, has a chapter "Of the church visitation in the country" (Sehling 17/1, pp. 186–187).
+Ministers and laymen go out together ([§17.4.1](#s17-4-1)), and the day has six steps:
+1. *Address and catechism.* The village pastor preaches his ordinary sermon. The superintendent
+   then stands before the altar and speaks of the office of a Christian magistrate, after the
+   example of King Josaphat (2 Chronicles 17). He hears the young and unmarried, one group after
+   another, in the catechism, the morning, evening and table prayers, and in part in the Table of
+   Duties and the Psalter.
+2. *Hearing.* The young and the women are sent home with the blessing. The visitors say why they
+   have come and ask for answers "round and clear". Then they hear the pastor, the parishioners,
+   the churchwardens with the *Hauptleute* (the headmen of the village), and the schoolmaster,
+   each by himself and each about the others.
+3. *Council.* The visitors agree among themselves what the whole commune shall be told, who shall
+   be called up apart, and "what men will save up for the report to the authority".
+4. *Public finding.* They go back into the church. If the faults of the last visitation have been
+   mended, the people are praised. If not, each fault is named, and shown out of God's word to be
+   a grievous sin. A diligent pastor is praised before his people.
+5. *Rebuke apart.* Those against whom special complaint was made are brought forward by
+   themselves. They hear the charge, give their answer, and are earnestly admonished.
+6. *Charge.* Pastor, wardens and headmen are told that they now know what is to be mended, and are
+   to see to it.
+
+Those who knew their catechism took something home. **Schwäbisch Hall, *Kirchenordnung*,
+1543/1615** (Sehling 17/1, p. 186):
+
+<!-- doc 763 -->
+> Es soll auch einem jeden, welches den Catechismum auffgesagt unnd gebettet hat, ein Newer
+> Hällischer Pfenning gegeben werden. […] Wann nun das Junge Volck im Examine wolbestehet, soll
+> es offentlich gelobt, in Glaubens Bekandtnuß confirmiert und also fort zufahren vermahnet
+> werden. […] Und diß ist die rechte Evangelische Firmung, die vor Zeiten in der ersten Kirchen
+> üblich gewest ist
+
+Unto every one also, which hath recited and prayed the catechism, shall be given a new Hall penny.
+[…] When now the young people standeth well in the examination, it shall be openly praised,
+confirmed in the confession of the faith, and admonished so to go forward. […] And this is the
+right evangelical confirmation, which of old time was customary in the first church
+
+When every village had been visited, the superintendent wrote a report for the council.
+**Schwäbisch Hall, *Kirchenordnung*, 1543/1615** (Sehling 17/1, p. 187):
+
+<!-- doc 763 -->
+> Solche Relation soll einem Erbarn Rath zu gelegener Zeit fürgelesen und alßdann Schrifftlich
+> ubergeben, auch darauff deliberiert werden, welcher massen auch die uberige Fähl und Mängel,
+> welche die verordnete Visitatores auff sich allein nit nemmen wöllen, mögen verbessert und
+> die Ungehorsamen gebürlich gestrafft, auch was sonsten noch zuverrichten, ins Werck gesetzt
+> werden und also die Execution erfolgen. […] Durch solche Kirchen Visitation werden beydes,
+> Pfarrer und Pfarrkinder, gleichsam als im Zaum gehalten, damit sie zu beyden Theylen ihr Ampt
+> fleißig und trewlich außrichten, als die da wol wissen, daß sie ihres Thuons unnd Lassens
+> Rechenschafft werden geben müssen, Dardurch dann viel Böses vermitten und dargegen vil Guots
+> gestifft wirt.
+
+Such report shall at a convenient time be read before an honourable council, and thereafter be
+delivered in writing; and it shall be deliberated thereupon, in what manner the remaining failings
+and defects also, which the appointed visitors will not take upon themselves alone, may be
+amended, and the disobedient be duly punished, also whatsoever else is yet to be performed be set
+to work, and so the execution follow. […] By such church visitation both pastors and parishioners
+are held as it were in the bridle, that they on both sides may diligently and faithfully discharge
+their office, as they which well know that they shall have to give account of their doing and
+leaving undone; whereby then much evil is avoided, and on the contrary much good is wrought.
+
+Therefore, the chapter ends, no one is to complain of the costs (Sehling 17/1, p. 187).
+
+**In a town: Hof, 1592.** At Hof in Franconia the visitation came once in one, two or three years,
+and "after the old custom" in autumn. It took three days: Monday for the people of the suburb of
+St Lorenz, Tuesday for the council and the schoolmen, and Wednesday for the burghers and the
+country people, in St Michael's church (Sehling 11, p. 476). The order for the Wednesday gives the
+music as well. **Hof, *Ordo ecclesiasticus*, 1592** (Sehling 11, p. 476):
+
+<!-- doc 294 -->
+> Erstlichen, nachdem man zusamgeschlagen und das landvolk, burgerschaft, mans und
+> weibspersonen, jung und alt, auch der ganze coetus scholasticus sowol der meidlein
+> schulmeister mit seinem haufen sich in die kirchen oder an seinen ort versamlet, singet man
+> Veni sancte Spiritus. A 6. Orlandi, darauf Vater unser im himeheich, choraliter, per binos
+> choros scholasticorum et puellarum. Ferner: Wir glauben an einen Gott choraliter, item: Nun
+> bitten wir den Heiligen Geist choraliter. […] Letzflch, wann dises alles geburlich
+> verrichtet, pflegt man zu singen: Sei lob und ehr mit hohem preis etc. und alsbald darauf:
+> Tibi laus, tibi gloria, Orlandi. A 5. Folget dann die gebreuchlichen benediction und
+> collecten, wie bei anderen kirchen actibus, damit also die visitation beschlossen wird.
+
+First, when the bells have been rung together, and the country folk, the burghers, men and women,
+young and old, also the whole company of the scholars, and likewise the schoolmaster of the
+maidens with his band, have assembled in the church or in their place, there is sung *Veni sancte
+Spiritus*, for six voices, by Orlando; thereupon "Our Father, Who from Heaven Above", in
+plainsong, by two choirs of the scholars and of the maidens. Further: "We believe in one God", in
+plainsong; likewise "To God the Holy Spirit Let Us Pray", in plainsong. […] Lastly, when all this
+hath been duly performed, it is the use to sing: *Sei Lob und Ehr mit hohem Preis* etc., and
+straightway thereupon: *Tibi laus, tibi gloria*, by Orlando, for five voices. Then follow the
+accustomed benediction and collects, as at other acts of the church, that so the visitation be
+concluded.
+
+Between the first songs and the last stood the visitation itself. The superintendent, with the
+senior ministers, the chaplains and the country pastors, went and stood before the font. He told
+the people the reason and the profit of the visitation, from the patriarchs, kings and apostles
+down to their own prince, and promised that they would be dealt with "gently and modestly" and
+asked only out of their catechism. The ministers then heard them in Luther's catechism, in several
+places of the church at once and up in the galleries. When that was done, one of the seniors
+examined them on the use of all six chief parts, and another charged them to come diligently to
+the sermon and to the teaching of the catechism, and to hold their children and servants to it
+(Sehling 11, p. 476).
+
 ---
 
 ### <a id="s17-8"></a>17.8 What was examined
@@ -66481,6 +66800,21 @@ commentaries of Luther and Melanchthon. The record adds: "He hath also Bullinger
 he readeth him with judgment" (Sehling 7/2.1, p. 1175). Electoral Saxony (1577) asked the same of
 any suspect book (Sehling 1, p. 349).
 
+**Songs.** What the people sang was doctrine as well. The first order for Ansbach and Nürnberg
+gave the visitors the last word on it. **Brandenburg-Ansbach and Nürnberg, *Kirchenordnung*,
+1528** (Sehling 11, p. 136):
+
+<!-- doc 269 -->
+> Damit aber nit ergerliche und unzimliche teutsche gesang eingemischt werden, soll ein jeder
+> pfarer, wes von teutschen gesangen in seiner pfarr zu singen furgenommen werden, den
+> verordenten visitatorn anzaigen und, wes dieselben derhalb mangel erfinden, endern oder
+> andere christliche teutsche gesang an derselben stat verordnen.
+
+But that offensive and unseemly German songs be not mingled in, every pastor shall shew unto the
+appointed visitors what German songs he purposeth to have sung in his parish; and wherein the same
+shall find defect therein, they shall change it, or appoint other Christian German songs in the
+stead of the same.
+
 #### <a id="s17-8-2"></a>17.8.2 The minister's work and life
 
 The questions about his **work**: Does he preach on the appointed days? Does he hold the
@@ -66500,6 +66834,8 @@ people than Luther's (Sehling 8, p. 462).
 
 - **Church-going and communion.** Who stays away, and why? The visitors in the Meissen district
   (1574/75) set a fine of ten groschen on missing the Sunday sermon (Sehling 1, pp. 354–355).
+  Schwäbisch Hall (1615) had the pastor asked whether his people also sang with him in the church
+  "and so help to uphold the church's song" (Sehling 17/1, p. 186).
 - **Catechism.** In the parish of Hayn (1578) the visitors wrote that "there are not six" who knew
   it with the explanation (Sehling 1, p. 577). In Lauenburg (1582) scarcely a twentieth part could
   say the chief parts (Sehling 5, p. 398). In Heidelberg (1593, Reformed) scarcely a third part
@@ -66515,9 +66851,13 @@ people than Luther's (Sehling 8, p. 462).
 
 Schools stand in almost every list: who teaches, what he teaches, whether he is paid. In
 Wolfenbüttel (1569) the pastor, the officer and the appointed inspectors were to visit the school
-together every quarter of a year and hold an examination (Sehling 6/1, p. 242). The sexton was
-asked about the bells, the church key, the baptismal water, and in the villages about teaching the
-children to read and write (Sehling 5, p. 431).
+together every quarter of a year and hold an examination (Sehling 6/1, p. 242). Towns with large
+schools had visitors for them alone. In Braunschweig (1528) the superintendent and his helper went
+through both schools every half-year, with five councillors and the keepers of the chest (Sehling
+6/1, p. 370). In Buxtehude (1552) the pastor and two councillors did so (Sehling 7/1, p. 90), and
+Schwäbisch Hall (1615) had its *Visitatores Scholarum*, who were to come "oftentimes" (Sehling
+17/1, p. 183). The sexton was asked about the bells, the church key, the baptismal water, and in
+the villages about teaching the children to read and write (Sehling 5, p. 431).
 
 Midwives were examined because they baptized in need and because blessings and charms were feared
 of them. **Brandenburg-Ansbach, visitation articles, 1536** (Sehling 11, p. 321):
@@ -67143,7 +67483,10 @@ sacrament was not to be dropped, but to remain as the elector's church order had
 use it ([§17.8.9](#s17-8-9)).
 
 **Keeping what was to go.** Images and altars that remained from the old worship were removed
-([§17.7.7](#s17-7-7)). Reformed visitors had a longer list of things to be put away ([§17.8.7](#s17-8-7), [§17.11.3](#s17-11-3)).
+([§17.7.7](#s17-7-7)). At Eisfeld (1554) the visitors charged the superintendent to put the "idolatrous
+images" out of the churches, and to have the altars so set that the minister could do his whole
+office facing the people. No pastor was to be suffered to read his sermon out of the book (Sehling
+1, p. 562). Reformed visitors had a longer list of things to be put away ([§17.8.7](#s17-8-7), [§17.11.3](#s17-11-3)).
 
 **Making up one's own.** A pastor who changed the ceremonies after his own mind was spoken to
 before his brethren. **Lauenburg, *Kirchenordnung*, 1585** (Sehling 5, p. 434):
@@ -67172,6 +67515,46 @@ and [it] be laid upon him to live after the church orders.
 - **Hessen-Kassel** ([1610], Reformed): whoever erred in doctrine, in his manner of speaking or in
   ceremonies was to be admonished and instructed with Christian moderation. If he proved
   refractory, suspension or "more earnest means" followed step by step (Sehling 9, p. 133).
+
+**No change without leave.** In 1574 the elector of Saxony had every pastor told to leave things
+as they stood. **Electoral Saxony, instruction for the visitation, 1574** (Sehling 1, p. 353):
+
+<!-- doc 41 -->
+> Von ceremonien, als in verrichtung der predigt, in reichung der tauf und nachtmahls des
+> herren, in festen, gesengen und dergleichen soll der sup. und im zugeordnete visitatores alle
+> und jede pastores auch vleissig befragen, und ihnen untersagen, das sie jedes orts
+> gewohnheit, wie sie itzund ist, unverendert bleiben lassen, und also auch in verenderung der
+> kleidung messgewand und altarliechte und dergleichen ohne vorgehabten rath und bewilligung
+> der superintendenten und consistorii keine neuerung suchen noch vornemen, sondern es bei der
+> agenda herzogen Heinrichen und jüngsten gehaltenen visitation unsers gnedigsten herrn bleiben
+> lassen.
+
+Concerning ceremonies, as in the performing of the sermon, in the ministering of baptism and of
+the Lord's supper, in feasts, songs and the like, shall the superintendent and the visitors joined
+unto him also diligently question all and every pastor, and charge them that they leave the custom
+of every place, as it now is, unchanged, and so also, without the foregoing counsel and consent of
+the superintendents and of the consistory, neither seek nor take in hand any innovation in the
+changing of the clothing, mass vestment and altar lights and the like, but leave it to abide by
+the agenda of Duke Henry and by the last visitation held by our most gracious lord.
+
+Nassau-Dillenburg threatened the wilful with the loss of office at once. **Nassau-Dillenburg,
+*Kirchenordnung*, 1537** (Sehling 10, p. 86):
+
+<!-- doc 169 -->
+> Wo aber sich etlich mutwilliglich darwieder setzen wurden unnd on guten grunth ain
+> sonnderlichs machen, wie man dan zun zeiten etliche wylde kobff findet, die auß lauterer
+> boßheit nit khunnen etwas gemeins oder gleichs mit andern tragen, sonder ungleich- und
+> eigensynnig ist ir hertz und leben, die solten ires ambts entsetzt und andere an ir stat
+> geben werden, dan ungleicheit muß under den kirchendhienern, befurauß under einer obrickait,
+> mitnichten gestat noch ubersehen werden, damit nicht zu zweitracht, secten und rotten ursach
+> geben werde.
+
+But where certain should wantonly set themselves against it, and without good ground make somewhat
+of their own, as at times certain wild heads are found, which out of mere wickedness can bear
+nothing common or alike with others, but their heart and life is unlike and self-willed, these
+should be deprived of their office, and others be given in their stead. For unlikeness among the
+ministers of the church, above all under one authority, must in no wise be suffered nor
+overlooked, that no cause be given for discord, sects and factions.
 
 **Room for difference.** Not every visitation wanted one mould. **Magdeburg, instruction for the
 visitors, 1562** (Sehling 2, p. 408):
@@ -67415,6 +67798,13 @@ The visitors' open letter came from the ruler, and staying away was disobedience
 Those who came had to speak the truth. In Nassau-Dillenburg (1570) whoever knowingly kept it back
 at the visitation was to be punished as a perjurer (Sehling 10, p. 116).
 
+Ministers bound themselves beforehand. In Zweibrücken (1564) each one promised in writing to let
+himself be examined and visited, to amend whatever the visitors laid upon him, and to give them an
+honest and impartial report of his parishioners when he was asked (Sehling 18, p. 321). In
+Albertine Saxony (1540) the people were charged not to speak "offensively nor scornfully of God's
+word and of this visitation", on pain of God's punishment and the prince's displeasure (Sehling 1,
+p. 286).
+
 Württemberg's visitors gave the reason why so much hung upon the magistrate. The common ministers
 were not allowed the ban; the Christian magistrate had it, "with an orderly appointed consistory
 and superintendence, visitation and inquisition". So where weddings were drunken and costly
@@ -67422,7 +67812,9 @@ against the ordinance of the land, there must be "an earnest execution", to begi
 towns (visitation articles, about 1556/57, Sehling 16, p. 324).
 
 The officers owed the visitors their protection too. Electoral Saxony (1580) commanded all of them
-to uphold the visitors against anyone who wronged them (Sehling 1, p. 398).
+to uphold the visitors against anyone who wronged them (Sehling 1, p. 398). East Frisia had asked
+for the same in 1535, and Waldeck in 1558 bade them obey the superintendent as they would the
+count himself ([§17.4.2](#s17-4-2)).
 
 #### <a id="s17-10-3"></a>17.10.3 Execution
 
@@ -67507,6 +67899,25 @@ It is undeniable from experience, that many Christian, well-meant visitations no
 fruitful end, but also are oftentimes by the reckless multitude scornfully drawn and misused unto
 greater security, where due earnestness of the needful execution followeth not.
 
+**An office for it.** Bugenhagen's order for Pomerania did not trust to the ordinary officers
+alone. It wanted four *executores* for the whole land. **Pomerania, *Kirchenordnung*, 1535** (Low
+German; Sehling 4, p. 335):
+
+<!-- doc 1856 -->
+> Executores över im ganze land to Pameren möten ock vörordent werden, welcke sin möten veer
+> stadlike landsaten, der saken des evangelii günstich, de men wet, dat se vlitich und fram
+> sin, der sulvigen amt is, dat se vörschaffen, dat idt so geholden werde, mit gebuweten und
+> utrichtinge der neeringe, wo idt de visitatorn vörordent hebben, unde schölen macht hebben de
+> ungehorsamen to strafen, sus ane dat schölen de rede in den stedten erstlick de executores
+> sin, went de to ringe sind, so sprecke men einen von den genömeden veeren an.
+
+Executors also must be appointed over the whole land of Pomerania, which must be four men of
+standing, dwellers in the land, favourable to the cause of the gospel, of whom it is known that
+they are diligent and upright; whose office is to bring to pass that it be so kept, as touching
+the buildings and the paying of the livings, as the visitors have appointed it; and they shall
+have power to punish the disobedient. Beside that, the councils in the towns shall first be the
+executors; when these be too weak, let men speak to one of the four named.
+
 **Who should execute?** That was disputed. In Mecklenburg two preachers visited in 1535, wholly
 "in the spirit of admonition". For the great visitation of 1541–1542 the duke had temporal
 compulsion in view, and no longer sent clergy alone (editor's introduction, Sehling 5, pp. 128,
@@ -67534,6 +67945,28 @@ delay proceed with the execution against the stiffnecked and wanton, which hithe
 rendered their church dues, and so long adjudge certain household folk to the benefit of the
 churches and of the pastors of the same, until they have fully laid down and paid their remainder
 and arrears
+
+In Mecklenburg the officer of each place was put on the commission for this very end.
+**Mecklenburg, *Constitution*, 1571** (Sehling 5, p. 248):
+
+<!-- doc 1926 -->
+> so wollen wir in die instruction unserer visitatorn, darin dan ohne das neben den theologen
+> und superintendenten etliche aus dem mittel unserer land und hoffrethe verordnet seint, die
+> amptleut eines idern orts mitsetzen und den andern adiungieren, welche hiemit unsern
+> austrucklichen ernsten befelch haben sollen in denen dingen, die gottes wort und unserer
+> ansgegangenen kirchenordnung gemess, auch vor sich selbst unstreitig schlecht und recht
+> seint, auf der visitatorn und ihr selbs ratsames mitgutbedünken schleunige execution und
+> wirkliche volstreckung auch unser unersucht zutun, damit nicht, wie bishero geschehen, aus
+> mangel der execution das gantze werck der visitation ohne frucht abgehe und ersitzen pleib
+
+so will we in the instruction of our visitors, wherein without that, beside the theologians and
+superintendents, certain out of our councillors of the land and of the court are appointed, set
+also the officers of every place, and join them to the others; which hereby shall have our
+express, earnest command, in those things which are agreeable to God's word and to our published
+church order, and are in themselves undisputed, plain and right, upon the visitors' and their own
+good opinion after counsel taken, to do speedy execution and actual performance, even unsought of
+us; that not, as hitherto hath come to pass, for lack of the execution the whole work of the
+visitation go off without fruit and be left sitting
 
 2. *By the lay court, on the same day.* In Nassau-Dillenburg the *Rügegericht*, the lower court
    for open offences, was joined to the visitation. From 1553 the superintendents no longer
@@ -67704,7 +68137,8 @@ keep little
 
 **Others** resisted too:
 - **Nobles** in Hesse would not let the superintendents see the church accounts in their parishes
-  (Sehling 8, p. 359). In Mecklenburg some of them held up the visitation of 1570, until the
+  (Sehling 8, p. 359). In 1578 most of them let their preachers come, but a few still refused
+  (Sehling 8, p. 380). In Mecklenburg some of them held up the visitation of 1570, until the
   visitors were commanded to go on (Sehling 5, p. 140). In Anhalt they had let the superintendent
   Fabricius do little on his first visitation. Twenty-three years later, in 1568, he went again
   only because the prince urged it, and Prince Bernhard himself then settled the defects with the
@@ -67811,8 +68245,12 @@ from church to church.
 - Electoral Saxony's plan of 1580 was undone by its own speed: with two visitations a year, nobody
   could wait to see the first one executed, let alone its effect (editor's introduction, Sehling
   1, p. 116).
+- Elector August of Saxony learned from the visitations of 1574 to 1577 that churches, churchyards
+  and ministers' houses stood unrepaired, though his visitors had commanded the work under a fixed
+  penalty (Sehling 1, p. 357).
 - **Praise.** Strasbourg (1598) found that the yearly visitation kept old and young "as it were in
   the bridle", and moved the ministers themselves to more diligence (Sehling 20/1, p. 694).
+  Schwäbisch Hall (1615) has the same words ([§17.7.10](#s17-7-10)).
 - The visitors of Pfalz-Neuburg judged in 1558 that the greater part of the clergy shewed "that
   the word of God in this principality hath not gone forth this time past without especial fruit"
   (quoted in the editor's introduction, Sehling 13, p. 30).
@@ -68030,24 +68468,31 @@ visitation, in date order. Section numbers refer to this chapter.
 
 | Order | Vol. | Provisions (§) |
 |---|---|---|
+| Prussia, *Artikel der ceremonien*, 1525 (Early Evangelical) | 4 | each bishop, once a year or oftener, by synod or visitation ([17.4.2](#s17-4-2)), ([17.5.5](#s17-5-5)) |
 | Hesse, Homberg church order, 1526 (Moderate Reformed) | 8 | three visitors elected by the synod ([17.4.8](#s17-4-8)), who answer to it ([17.4.9](#s17-4-9)); board at the parish's cost, no gifts ([17.7.9](#s17-7-9)) |
 | Ernestine Saxony, *Instruction und befelch*, 1527 | 1 | commission of four ([17.4.1](#s17-4-1)); lay people in error to sell and leave ([17.9.7](#s17-9-7)) |
 | Ernestine Saxony, *Unterricht der Visitatoren*, 1528 | 1 | a bishop is a visitor ([17.3.2](#s17-3-2)); not strict law ([17.3.4](#s17-3-4)); instruct first, then report ([17.9.2](#s17-9-2)) |
 | Brandenburg-Ansbach, *30 Fragen*, 1528 | 11 | doctrine alone ([17.8.1](#s17-8-1)) |
+| Brandenburg-Ansbach and Nürnberg, *Kirchenordnung*, 1528 | 11 | the visitors decide on the German songs ([17.8.1](#s17-8-1)) |
 | Ernestine Saxony, visitors' order for Leisnig, 1529 | 1 | vestments brought back ([17.9.5](#s17-9-5)) |
 | Hesse, *Kirchendienerordnung*, 1531 (Moderate Reformed) | 8 | the superintendent yearly in every village ([17.4.2](#s17-4-2)) |
 | Ernestine Saxony, *Gemeine verordnung und artikel*, 1533 | 1 | penalties and executors ([17.10.4](#s17-10-4)) |
 | Strasbourg, *Kirchenordnung*, 1534 (Moderate Reformed) | 20/1 | two churchwardens and a preacher yearly ([17.4.7](#s17-4-7)) |
 | Württemberg, draft visitation order, 1535 | 16 | "a living church order" ([17.3.5](#s17-3-5)) |
+| Pomerania, *Kirchenordnung*, 1535 | 4 | first and later visits ([17.7.7](#s17-7-7)); every four or five years ([17.5.2](#s17-5-2)); four executors ([17.10.3](#s17-10-3)) |
+| East Frisia, advice of the Lüneburg preachers, 1535 | 7/1 | an officer for execution and protection ([17.4.2](#s17-4-2)) |
 | Brandenburg-Ansbach, visitation articles, 1536 | 11 | midwives ([17.8.4](#s17-8-4)) |
 | Hesse, *Kirchendienerordnung* and *Visitationsordnung*, 1537 (Moderate Reformed) | 8 | the sermon corrected in private ([17.7.3](#s17-7-3)); two or three answer for the commune ([17.7.5](#s17-7-5)); once in two years ([17.5.2](#s17-5-2)) |
+| Nassau-Dillenburg, *Kirchenordnung*, 1537 | 10 | with the visiting fell the doctrine ([17.3.2](#s17-3-2)); "wild heads" deposed ([17.9.5](#s17-9-5)) |
 | Freiberg, Duke Henry's instruction, 1537 | 1 | commission of a theologian, a doctor and the burgomaster ([17.4.1](#s17-4-1)) |
 | Schleswig-Holstein, *Kirchenordnung*, 1542 | 23 | the bishop yearly in the towns; a provost chosen by the town pastors and paid ([17.4.2](#s17-4-2)) |
 | Electoral Saxony, Wittenberg consistory order, 1542 | 1 | the commissaries of the consistory visit yearly ([17.3.7](#s17-3-7)) |
+| Albertine Saxony, ordinance of Duke Moritz, 1543 | 1 | the bishops asked in vain ([17.3.2](#s17-3-2)) |
 | Merseburg, *Visitation ordnunge*, 1544 | 2 | the prince in person ([17.4.6](#s17-4-6)) |
 | Württemberg, *Visitationsordnung*, 1547 | 16 | inquisition, consultation, execution ([17.10.3](#s17-10-3)) |
 | Mecklenburg, *Kirchenordnung*, 1552 | 5 | twenty questions ([17.8](#s17-8)); some districts each year ([17.5.2](#s17-5-2)); questions read out beforehand ([17.6.4](#s17-6-4)); officers to punish ([17.10.3](#s17-10-3)) |
 | Mecklenburg, *Processus visitationis*, 1552 | 5 | course of a visit ([17.7.2](#s17-7-2)), ([17.7.5](#s17-7-5)), ([17.7.7](#s17-7-7)); those who shun the sacraments kept from sponsorship and marriage ([17.9.6](#s17-9-6)) |
+| Reuss, *Kirchen-Ordnung* of Heinrich IV, 1552 | 2 | in winter ([17.6.1](#s17-6-1)); in secret ([17.6.4](#s17-6-4)) |
 | Nassau-Dillenburg, *Visitationsordnung*, 1553 | 10 | lay court on the same day ([17.10.3](#s17-10-3)) |
 | Ernestine Saxony, *Instruction* and order for the superintendents, 1554 | 1 | commission ([17.4.1](#s17-4-1)); visits unmarked, questions kept secret ([17.6.4](#s17-6-4)) |
 | Mansfeld, Sarcerius, *Form und weise einer visitation*, 1554 | 2 | laymen beside clergy ([17.4.1](#s17-4-1)); season ([17.6.1](#s17-6-1)); sworn men of the *Send* ([17.7.5](#s17-7-5)); execution ([17.10.3](#s17-10-3)); penalties ([17.10.4](#s17-10-4)) |
@@ -68057,6 +68502,7 @@ visitation, in date order. Section numbers refer to this chapter.
 | Pfalz-Zweibrücken, *Kirchenordnung*, 1557 | 18 | Mecklenburg's list ([17.8.8](#s17-8-8)) |
 | Schleswig-Holstein (Gottorf), instruction of Duke Adolf, 1557 | 23 | ministers restored or removed ([17.9.2](#s17-9-2)) |
 | Pfalz-Zweibrücken, *Visitationsordnung*, 1558 | 18 | commission ([17.4.1](#s17-4-1)); the visitors choose the places ([17.7.2](#s17-7-2)) |
+| Waldeck, commission for Reinhard Hefentreger, 1558 | 9 | the powers of the office ([17.4.2](#s17-4-2)) |
 | Rothenburg, *Visitation und superintendenzordnung*, 1558 | 11 | the bishops' neglect ([17.3.2](#s17-3-2)) |
 | Württemberg, *Große Kirchenordnung*, 1559 | 16 | twice a year ([17.4.2](#s17-4-2)); a political visitation by laymen ([17.4.8](#s17-4-8)); written confession ([17.9.2](#s17-9-2)) |
 | Jülich-Cleves, *Visitationsinstruktion*, 1532 and 1559 (Roman Catholic humanist) | 21 | a Catholic humanist visitation ([17.11.5](#s17-11-5)) |
@@ -68070,15 +68516,19 @@ visitation, in date order. Section numbers refer to this chapter.
 | Lippe, *Visitationsinstruktion*, 1566 | 21 | commission ([17.4.1](#s17-4-1)) |
 | Burzenland chapter, *Visitationsordnung*, 1567 | 24 | the town judge rides with craftsmen ([17.4.7](#s17-4-7)) |
 | Ernestine Saxony, instruction of Duke Johann Wilhelm, 1569 | 1 | fourteen days' notice ([17.6.3](#s17-6-3)); nine errors ([17.9.2](#s17-9-2)) |
+| Braunschweig-Wolfenbüttel, *Klosterordnung*, 1569 | 6/1 | "swept out, and not burnt down" ([17.3.5](#s17-3-5)) |
 | Memmingen, *Kirchenordnung*, 1569 | 12 | the council itself yearly ([17.3.5](#s17-3-5)) |
 | Pomerania, *Kirchenordnung*, 1569 | 4 | make-up of the commission ([17.4.1](#s17-4-1)); synod or prison ([17.9.2](#s17-9-2)); appeal ([17.9.9](#s17-9-9)) |
 | Mansfeld, superintendent's plan and notice, 1570 | 2 | one day's plan ([17.7.1](#s17-7-1)); the notice ([17.6.3](#s17-6-3)) |
 | Nassau-Dillenburg, general visitation, 1570 | 10 | commission ([17.4.1](#s17-4-1)); fine for absence, liars as perjurers ([17.10.2](#s17-10-2)) |
 | Hohenlohe, *Visitationsinstruktion*, 1571 | 15 | the fact first ([17.9.1](#s17-9-1)) |
+| Mecklenburg, *Constitution*, 1571 | 5 | the local officer executes at once ([17.10.3](#s17-10-3)) |
 | Mediasch synod, *Formula pii consensus*, 1572 | 24 | visitation an article of the confession ([17.3.5](#s17-3-5)); penalties by the laymen ([17.10.3](#s17-10-3)) |
 | Brandenburg, *Visitations- und Consistorialordnung*, 1573 | 3 | three persons from court ([17.4.1](#s17-4-1)); each place once in ten years ([17.5.2](#s17-5-2)); four weeks' notice ([17.6.3](#s17-6-3)) |
 | Hanau-Lichtenberg, *Kirchenordnung*, 1573 | 20/2 | a whole day in each parish ([17.6.2](#s17-6-2)); the count's address ([17.7.6](#s17-7-6)) |
+| Stettin, plan of the consistory, 7 May 1573 | 4 | day, place and assessors ([17.6.2](#s17-6-2)) |
 | Hesse, *Agende*, 1574 (Philippist) | 8 | every place at least once in three years ([17.5.2](#s17-5-2)) |
+| Electoral Saxony, *Instruktion für die Visitation*, 1574 | 1 | no change in ceremonies without leave ([17.9.5](#s17-9-5)) |
 | Pfalz-Zweibrücken, *Visitationsordnung*, 1575 | 18 | officers warned ([17.10.5](#s17-10-5)) |
 | East Frisia, *Coetus* of Emden, 1576 (Reformed) | 7/1 | lapsed visitations to be revived ([17.4.8](#s17-4-8)) |
 | Electoral Saxony, *Visitations-Instruktion*, 1577 | 1 | twice a year ([17.5.1](#s17-5-1)); officers' church-going ([17.8.6](#s17-8-6)) |
@@ -68096,6 +68546,7 @@ visitation, in date order. Section numbers refer to this chapter.
 | Strasbourg, order for the country parishes, 1588 | 20/1 | no drinking afterwards ([17.7.9](#s17-7-9)) |
 | Hohenlohe, *Visitationsordnung* of Count Wolfgang, 1589 | 15 | elections to the council ([17.8.6](#s17-8-6)) |
 | Oettingen, *Visitationsordnung*, 1591 | 12 | oppression by the officer ([17.8.6](#s17-8-6)); like ceremonies ([17.9.5](#s17-9-5)) |
+| Hof, *Ordo ecclesiasticus*, 1592 | 11 | three days, and the music ([17.7.10](#s17-7-10)) |
 | Heidelberg, *Visitationsabschied*, 1593 (Reformed) | 19/2 | four weeks to learn the catechism ([17.9.6](#s17-9-6)) |
 | Ulm, resolution, 1593 | 17/2 | execution renewed ([17.5.4](#s17-5-4)) |
 | Kurpfalz, *Visitationsbericht*, 1594 (Reformed) | 19/2 | a standing visitor ([17.4.3](#s17-4-3)); two questions to every one ([17.11.3](#s17-11-3)) |
@@ -68113,6 +68564,7 @@ visitation, in date order. Section numbers refer to this chapter.
 | Hanau-Münzenberg, *Konventsordnung*, 1609 (Reformed) | 10 | the *classis* visits ([17.4.8](#s17-4-8)), ([17.11.3](#s17-11-3)) |
 | Mediasch, decree of the diet, 1614 (Multi-confessional) | 24 | every received religion visits its own ([17.11.7](#s17-11-7)) |
 | Schaumburg, *Kirchenordnung*, 1614 | 7/2.2 | Mecklenburg's list ([17.8.8](#s17-8-8)) |
+| Schwäbisch Hall, *Kirchenordnung*, 1543/1615 | 17/1 | why clergy and laymen ([17.4.1](#s17-4-1)); six steps, Hall pennies and report ([17.7.10](#s17-7-10)) |
 | Transylvania, mandate of Prince Gabriel Bethlen, 1615 | 24 | the rights of a bishop belong to the clergy ([17.10.7](#s17-10-7)) |
 | Bohemian Brethren, *Ordo ecclesiasticus*, 1616 (Hussite) | 4 | the bishop with his conseniors ([17.4.8](#s17-4-8)), ([17.11.6](#s17-11-6)) |
 | Hermannstadt, *Visitationsfragen*, 1617 | 24 | the council's articles ([17.10.7](#s17-10-7)) |
@@ -68153,16 +68605,23 @@ introduction" or "editors' notes".
 | Freiberg, *Instruktion* of Duke Henry for the visitation, 26 May 1537 | 1, p. 460 | 47 | [17.4.1](#s17-4-1) |
 | Albertine Saxony, first visitation, 1539 | 1, p. 257 | 27 | [17.4.1](#s17-4-1) |
 | Albertine Saxony, second visitation, 1539 | 1, p. 282 | 31 | [17.9.7](#s17-9-7) |
+| Albertine Saxony, *Gemeiner bericht der visitatorn*, 1540 | 1, p. 286 | 32 | [17.10.2](#s17-10-2) |
+| Albertine Saxony, second ordinance of Duke Moritz, 21 May 1543 | 1, p. 290 | 32 | [17.3.2](#s17-3-2) |
 | Electoral Saxony, instruction for the visitation, 3 March 1555 | 1, pp. 305–306 | 35 | [17.4.1](#s17-4-1), [17.7.7](#s17-7-7) |
 | Electoral Saxony, *Generalia, alle superintendentes belangende*, 1555 | 1, p. 311 | 36 | [17.6.4](#s17-6-4) |
 | Electoral Saxony, order of the visitors in the Meissen circuit, 1574/75 | 1, pp. 354–355 | 42 | [17.8.3](#s17-8-3) |
+| Electoral Saxony, *Instruktion für die Visitation*, 1574 and 1575 | 1, p. 353 | 41 | [17.9.5](#s17-9-5) |
 | Electoral Saxony, *Visitations-Instruktion*, 1577 | 1, pp. 347–350 | 40 | [17.4.2](#s17-4-2), [17.5.1](#s17-5-1), [17.7.2](#s17-7-2), [17.7.4](#s17-7-4), [17.8.1](#s17-8-1), [17.8.3](#s17-8-3), [17.8.6](#s17-8-6), [17.8.10](#s17-8-10) |
+| Electoral Saxony, decree of Elector August on the visitations of 1574, 1575 and 1577, 28 May 1578 | 1, p. 357 | 43 | [17.10.8](#s17-10-8) |
+| Eisfeld, order of the visitors for the superintendent, 1554 | 1, p. 562 | 84 | [17.9.5](#s17-9-5) |
 | Hayn, register of the local visitation, 1578 | 1, p. 577 | 91 | [17.8.3](#s17-8-3) |
 | Electoral Saxony, *Kirchenordnung* of Elector August, 1580 | 1, pp. 362, 365, 389–390, 396–398, 412–418 | 44 | [17.4.2](#s17-4-2), [17.4.5](#s17-4-5), [17.4.9](#s17-4-9), [17.5.1](#s17-5-1), [17.5.3](#s17-5-3), [17.5.5](#s17-5-5), [17.7.4](#s17-7-4), [17.7.7](#s17-7-7), [17.7.8](#s17-7-8), [17.8.1](#s17-8-1), [17.9.1](#s17-9-1), [17.9.2](#s17-9-2), [17.9.4](#s17-9-4), [17.9.5](#s17-9-5), [17.9.7](#s17-9-7), [17.9.9](#s17-9-9), [17.10.2](#s17-10-2), [17.10.7](#s17-10-7) |
 | Merseburg, editors' introduction | 2, p. 4 | 1209 | [17.5.4](#s17-5-4) |
 | Merseburg, *Visitation ordnunge*, 1544 | 2, p. 11 | 1210 | [17.4.6](#s17-4-6), [17.6.3](#s17-6-3) |
 | Merseburg, *Synodalunterricht*, 1544 | 2, p. 24 | 1211 | [17.10.2](#s17-10-2) |
 | Schwarzburg, editors' introduction | 2, p. 125 | 1230 | [17.10.6](#s17-10-6) |
+| Reuss, *Kirchen-Ordnung* of Heinrich IV, 30 August 1552 | 2, p. 156 | 1234 | [17.5.5](#s17-5-5), [17.6.1](#s17-6-1), [17.6.4](#s17-6-4) |
+| Schönburg, family treaty, 1 May 1556 (printed in the editors' introduction) | 2, p. 165 | 1235 | [17.4.2](#s17-4-2) |
 | Mansfeld, editors' introduction | 2, pp. 180–182 | 1238 | [17.4.2](#s17-4-2), [17.5.4](#s17-5-4), [17.6.3](#s17-6-3) |
 | Mansfeld, Erasmus Sarcerius, *Form und weise einer visitation*, 1554 | 2, pp. 190–193 | 1240 | [17.4.1](#s17-4-1), [17.4.6](#s17-4-6), [17.5.5](#s17-5-5), [17.6.1](#s17-6-1), [17.6.3](#s17-6-3), [17.7.5](#s17-7-5), [17.8.3](#s17-8-3), [17.8.10](#s17-8-10), [17.10.3](#s17-10-3), [17.10.4](#s17-10-4) |
 | Mansfeld, plan for Leinungen, 1570 (printed in the editors' introduction) | 2, p. 182 | 1238 | [17.7.1](#s17-7-1) |
@@ -68180,6 +68639,7 @@ introduction" or "editors' notes".
 | Order | Sehling | Doc | § |
 |---|---|---|---|
 | Brandenburg, editors' introduction | 3, pp. 12, 20–21, 24–25 | 1744 | [17.4.5](#s17-4-5), [17.5.4](#s17-5-4), [17.7.9](#s17-7-9), [17.8.5](#s17-8-5), [17.10.6](#s17-10-6) |
+| Brandenburg, *Kirchenordnung* of Joachim II, 1540 | 3, p. 59 | 1746 | [17.4.2](#s17-4-2) |
 | Neumark, *Visitations-Instruktion* of Margrave Johann, 1 November 1551 | 3, p. 36 | 1745 | [17.4.9](#s17-4-9) |
 | Havelberg, recess of the visitors, 1558 | 3, pp. 230, 234 | 1769 | [17.9.8](#s17-9-8) |
 | Brandenburg (Old and New Town), recess of the visitors, 1575 | 3, p. 185 | 1758 | [17.9.5](#s17-9-5) |
@@ -68189,17 +68649,22 @@ introduction" or "editors' notes".
 | Liegnitz and Brieg, editors' introduction | 3, p. 427 | 1809 | [17.4.5](#s17-4-5), [17.9.2](#s17-9-2) |
 | Jägerndorf, editors' introduction | 3, p. 449 | 1810 | [17.4.6](#s17-4-6) |
 | Sagan, editors' introduction | 3, p. 470 | 1819 | [17.4.6](#s17-4-6) |
+| Freudenthal and Goldstein (Troppau), *Kirchenordnung*, 5 March 1591 | 3, p. 479 | 1824 | [17.5.5](#s17-5-5) |
 
 **Prussia, Pomerania, Mecklenburg, Kurland and Schleswig-Holstein**
 
 | Order | Sehling | Doc | § |
 |---|---|---|---|
 | Prussia, editors' introduction | 4, pp. 10, 15, 18, 20 | 1830 | [17.4.6](#s17-4-6), [17.6.2](#s17-6-2), [17.8.5](#s17-8-5), [17.10.8](#s17-10-8) |
+| Prussia, *Artikel der ceremonien*, 1525 (Early Evangelical) | 4, p. 35 | 1832 | [17.4.2](#s17-4-2), [17.5.5](#s17-5-5) |
 | Prussia, *Visitations-Instruktion*, 24 April 1528 | 4, p. 43 | 1833 | [17.10.5](#s17-10-5) |
 | Prussia, *Von erwelung und unterhaltung der pfarrer*, 1540 | 4, p. 52 | 1833 | [17.4.2](#s17-4-2), [17.5.5](#s17-5-5) |
 | Zinten, recess of the visitors, 1575 | 4, pp. 153–154 | 1840 | [17.4.6](#s17-4-6) |
 | Pomerania, editors' introduction | 4, pp. 307, 309, 313–315 | 1853 | [17.7.9](#s17-7-9), [17.8.5](#s17-8-5), [17.10.6](#s17-10-6) |
+| Pomerania, *Kirchenordnung*, 1535 | 4, pp. 334–335 | 1856 | [17.5.2](#s17-5-2), [17.5.5](#s17-5-5), [17.7.7](#s17-7-7), [17.10.3](#s17-10-3) |
 | Pomerania, *Kirchenordnung*, 1569 | 4, pp. 393, 406–407 | 1862 | [17.4.1](#s17-4-1), [17.5.5](#s17-5-5), [17.7.9](#s17-7-9), [17.9.2](#s17-9-2), [17.9.9](#s17-9-9) |
+| Lassan, *Kirchspielordnung*, 1563 | 4, p. 516 | 1878 | [17.5.2](#s17-5-2), [17.5.5](#s17-5-5) |
+| Stettin, plan of the consistory for the visitation, 7 May 1573 | 4, p. 530 | 1882 | [17.6.2](#s17-6-2) |
 | Stargard (Pomerania), editors' introduction | 4, p. 519 | 1879 | [17.10.6](#s17-10-6) |
 | Mecklenburg, editors' introduction (general) | 5, pp. 128, 131 | 1916 | [17.10.3](#s17-10-3) |
 | Mecklenburg, editors' introduction (the visitations) | 5, pp. 138–141 | 1919 | [17.4.5](#s17-4-5), [17.6.2](#s17-6-2), [17.9.7](#s17-9-7), [17.10.6](#s17-10-6) |
@@ -68207,7 +68672,9 @@ introduction" or "editors' notes".
 | Mecklenburg, *Visitations-Instruction*, 12 November 1552 | 5, p. 219 | 1923 | [17.4.1](#s17-4-1) |
 | Mecklenburg, *Processus visitationis*, 1552 | 5, pp. 221–223 | 1924 | [17.5.2](#s17-5-2), [17.7.2](#s17-7-2), [17.7.5](#s17-7-5), [17.7.7](#s17-7-7), [17.9.6](#s17-9-6) |
 | Mecklenburg, *Visitations-Instruction*, 7 March 1557 | 5, pp. 224, 226 | 1925 | [17.7.7](#s17-7-7), [17.10.4](#s17-10-4) |
+| Mecklenburg, *Constitution*, 1571 | 5, p. 248 | 1926 | [17.10.3](#s17-10-3) |
 | Rostock, *Visitationsinstruktion*, 13 October 1578 | 5, p. 291 | 1937 | [17.4.5](#s17-4-5) |
+| Rostock, hereditary treaty with the dukes of Mecklenburg, 1584 | 5, p. 296 | 1938 | [17.4.4](#s17-4-4) |
 | Wismar, editors' introduction | 5, p. 304 | 1941 | [17.10.6](#s17-10-6) |
 | See of Schwerin, editors' introduction | 5, p. 316 | 1946 | [17.5.4](#s17-5-4) |
 | Kurland, *Kirchenreformation*, 1570 | 5, p. 58 | 1904 | [17.5.5](#s17-5-5) |
@@ -68225,6 +68692,8 @@ introduction" or "editors' notes".
 | Wolfenbüttel, *Visitations-Instruktionen*, 1542 | 6/1, pp. 12–13 | 1971 | [17.4.1](#s17-4-1) |
 | Wolfenbüttel, *Kirchenordnung* and school order, 1569 | 6/1, pp. 84, 242 | 1974 | [17.3.3](#s17-3-3), [17.5.3](#s17-5-3), [17.8.4](#s17-8-4) |
 | Wolfenbüttel, editors' introduction | 6/1, p. 84 | 1974 | [17.4.5](#s17-4-5) |
+| Braunschweig-Wolfenbüttel, *Klosterordnung*, 1569 | 6/1, p. 301 | 1978 | [17.3.5](#s17-3-5) |
+| Braunschweig, *Kirchenordnung*, 1528 | 6/1, p. 370 | 1983 | [17.8.4](#s17-8-4) |
 | Lüneburg, *Kirchenordnung*, 1564 | 6/1, pp. 537–538 | 2003 | [17.3.7](#s17-3-7) |
 | Lüneburg, instructions for the visitation, 1565 and 1568 | 6/1, p. 577 | 2006 | [17.9.3](#s17-9-3) |
 | Lüneburg, *Visitationsartikel*, 1583 | 6/1, p. 581 | 2007 | [17.6.2](#s17-6-2) |
@@ -68236,6 +68705,7 @@ introduction" or "editors' notes".
 | Einbeck, editors' introduction | 6/2, p. 1112 | 2059 | [17.10.6](#s17-10-6) |
 | Hoya, *Kirchenordnung*, 1581 | 6/2, pp. 1172–1174 | 2065 | [17.5.5](#s17-5-5), [17.7.8](#s17-7-8), [17.8.4](#s17-8-4), [17.8.10](#s17-8-10) |
 | Archbishopric of Bremen, editors' introduction | 7/1, pp. 12–13 | 2071 | [17.9.2](#s17-9-2) |
+| Buxtehude, *Kirchenordnung*, 1552 | 7/1, p. 90 | 2082 | [17.8.4](#s17-8-4) |
 | Verden, *Kirchenordnung*, 1606 | 7/1, pp. 192, 202 | 2092 | [17.4.4](#s17-4-4), [17.8.10](#s17-8-10) |
 | Steuerwald and Peine, *Kirchenordnung* of Duke Adolf, 1561 | 7/2.1, p. 784 | 2129 | [17.9.6](#s17-9-6) |
 | Goslar, *Visitationsordnung*, 1554 | 7/2.2, p. 305 | 2203 | [17.8.10](#s17-8-10) |
@@ -68249,6 +68719,7 @@ introduction" or "editors' notes".
 | Oldenburg, answers and further orders, 1609 (printed in the editors' notes) | 7/2.1, pp. 1176, 1178–1179, 1181–1183, 1185, 1187–1188, 1191–1193, 1196–1197, 1201 | 2151 | [17.4.5](#s17-4-5), [17.8.9](#s17-8-9) |
 | Schaumburg, editors' introduction | 7/2.2, pp. 36–37 | 2158 | [17.3.7](#s17-3-7), [17.4.1](#s17-4-1), [17.6.2](#s17-6-2), [17.10.6](#s17-10-6) |
 | Schaumburg, *Kirchenordnung*, 1614 | 7/2.2, pp. 144–147 | 2178 | [17.3.5](#s17-3-5), [17.8.8](#s17-8-8) |
+| East Frisia, advice of the Lüneburg preachers on the church order, [1535] | 7/1, p. 392 | 2107 | [17.4.2](#s17-4-2), [17.5.5](#s17-5-5) |
 | East Frisia, *Coetus* of Emden, 1576 (Reformed) | 7/1, p. 438 | 2111 | [17.4.8](#s17-4-8) |
 | Emden, *Summarische beschryvinge der ordnung in der christlicken kercken*, 1594 (Reformed) | 7/1, pp. 496, 506 | 2113 | [17.2](#s17-2) |
 | Marienhafe, *Kirchenordnung*, 1593 | 7/1, p. 699 | 2120 | [17.5.5](#s17-5-5) |
@@ -68278,16 +68749,19 @@ introduction" or "editors' notes".
 | Hesse, *Kirchenordnung*, 1566 (Moderate Reformed) | 8, p. 179 | 2257 | [17.2](#s17-2), [17.10.5](#s17-10-5) |
 | Hesse, recess of the general synod, 1571 (Philippist) | 8, p. 359 | 2263 | [17.10.6](#s17-10-6), [17.11.4](#s17-11-4) |
 | Hesse, sixth general synod at Kassel, 1574 (Philippist) | 8, p. 371 | 2265 | [17.7.9](#s17-7-9) |
+| Hesse, ninth general synod at Marburg, 1578 (Philippist) | 8, p. 380 | 2268 | [17.10.6](#s17-10-6) |
 | Hesse, *Agende*, 1574 (Philippist) | 8, pp. 461–462, 464 | 2272 | [17.5.2](#s17-5-2), [17.5.5](#s17-5-5), [17.8.2](#s17-8-2), [17.8.10](#s17-8-10), [17.11.4](#s17-11-4) |
 | Hessen-Kassel, Christian Zindel's report on the Lower County, 12 February 1600 (Reformed) | 9, pp. 59, 61, 65 | 2287 | [17.11.3](#s17-11-3) |
 | Hessen-Kassel, *Konsistoriumsordnung*, 1610, with the text of 1608 (Reformed) | 9, p. 117 | 2287 | [17.4.4](#s17-4-4) |
 | Hessen-Kassel, *Visitationsinstruktion* for the consistory, [1610] (Reformed) | 9, p. 133 | 2287 | [17.9.5](#s17-9-5) |
 | Waldeck, editors' introduction | 9, p. 166 | 2294 | [17.4.2](#s17-4-2) |
 | Waldeck, *Kirchenordnung*, 1556, with version B | 9, pp. 288–291 | 2300 | [17.3.3](#s17-3-3), [17.5.5](#s17-5-5), [17.6.2](#s17-6-2), [17.8.8](#s17-8-8), [17.10.2](#s17-10-2) |
+| Waldeck, commission for Reinhard Hefentreger, 3 November 1558 | 9, p. 296 | 2301 | [17.4.2](#s17-4-2) |
 | Waldeck, *Visitationsmandat*, 29 April 1569 | 9, p. 298 | 2301 | [17.4.6](#s17-4-6), [17.6.3](#s17-6-3) |
 | Waldeck, *Visitationsmandat*, 1589 | 9, pp. 303–304 | 2302 | [17.4.6](#s17-4-6), [17.7.3](#s17-7-3), [17.10.2](#s17-10-2) |
 | Solms-Braunfels, editors' introduction | 9, p. 310 | 2305 | [17.5.4](#s17-5-4) |
 | Nassau-Dillenburg, editors' introduction | 10, pp. 28, 30 | 166 | [17.5.4](#s17-5-4), [17.10.3](#s17-10-3) |
+| Nassau-Dillenburg, *Kirchenordnung*, 1537 | 10, pp. 86–87 | 169 | [17.3.2](#s17-3-2), [17.5.5](#s17-5-5), [17.9.5](#s17-9-5) |
 | Nassau-Dillenburg, *Visitationsordnung*, 1550 | 10, p. 90 | 171 | [17.7.3](#s17-7-3) |
 | Nassau-Dillenburg, *Synodalabschied*, 1552 | 10, pp. 94–95 | 172 | [17.5.5](#s17-5-5), [17.10.3](#s17-10-3) |
 | Nassau-Dillenburg, *Visitationsordnung*, 1553 | 10, pp. 96–97 | 173 | [17.8.5](#s17-8-5), [17.8.10](#s17-8-10), [17.10.3](#s17-10-3) |
@@ -68307,6 +68781,7 @@ introduction" or "editors' notes".
 | Order | Sehling | Doc | § |
 |---|---|---|---|
 | Kurpfalz, editors' introduction (to 1559) | 14, p. 31 | 468 | [17.4.5](#s17-4-5), [17.9.3](#s17-9-3) |
+| Kurpfalz, *Instruktion der Kirchenräte*, 1556 | 14, p. 230 | 484 | [17.4.9](#s17-4-9) |
 | Kurpfalz, *Instruktion der Spezialsuperintendenten*, 1556 | 14, pp. 231–232 | 485 | [17.4.2](#s17-4-2), [17.5.5](#s17-5-5) |
 | Kurpfalz, Johann Marbach's relation, 2 November 1556 | 14, p. 250 | 488 | [17.9.3](#s17-9-3) |
 | Kurpfalz, mandate, 22 December 1556 | 14, p. 253 | 489 | [17.10.4](#s17-10-4) |
@@ -68328,10 +68803,12 @@ introduction" or "editors' notes".
 | Pfalz-Neuburg, editors' introduction | 13, p. 30 | 384 | [17.7.2](#s17-7-2), [17.9.3](#s17-9-3), [17.10.8](#s17-10-8) |
 | Pfalz-Neuburg, *Visitationsordnung*, 1560, revised 1566 | 13, p. 132 | 399 | [17.9.2](#s17-9-2) |
 | Pfalz-Neuburg, *Visitationsordnung*, 9 April 1576 | 13, p. 163 | 403 | [17.5.5](#s17-5-5) |
+| Pfalz-Neuburg, *Konsistorialordnung*, 7 June 1576 | 13, p. 236 | 405 | [17.5.5](#s17-5-5) |
 | Pfalz-Zweibrücken, editors' introduction | 18, pp. 39, 42 | 962 | [17.9.2](#s17-9-2), [17.11.1](#s17-11-1) |
 | Pfalz-Zweibrücken, *Kirchenordnung*, 1557 | 18, pp. 158–161 | 967 | [17.3.5](#s17-3-5), [17.8.8](#s17-8-8) |
 | Pfalz-Zweibrücken, *Visitationsordnung*, 9 July 1558 | 18, p. 265 | 970 | [17.4.1](#s17-4-1), [17.7.2](#s17-7-2) |
 | Pfalz-Zweibrücken, *Superintendentenordnung*, [1562/65] | 18, p. 299 | 974 | [17.9.2](#s17-9-2) |
+| Pfalz-Zweibrücken, written undertaking of the ministers, 1564 | 18, p. 321 | 982 | [17.10.2](#s17-10-2) |
 | Pfalz-Zweibrücken, *Visitationsordnung*, 1575 | 18, pp. 349–350, 352–355, 358 | 989 | [17.4.2](#s17-4-2), [17.5.5](#s17-5-5), [17.8.8](#s17-8-8), [17.10.5](#s17-10-5) |
 | Pfalz-Zweibrücken, *Visitationsformular*, 1579 | 18, pp. 367–368 | 991 | [17.7.8](#s17-7-8) |
 | Pfalz-Veldenz, *Visitationsordnung*, 1558 | 18, p. 452 | 1007 | [17.5.5](#s17-5-5) |
@@ -68342,6 +68819,7 @@ introduction" or "editors' notes".
 | Wild- and Rhinegraviate, *Visitationsmandat*, 2 November 1584 | 19/2, p. 552 | 1111 | [17.4.8](#s17-4-8) |
 | Wild- and Rhinegraviate, *Visitationsordnung*, [about 1597] | 19/2, pp. 558–559 | 1115 | [17.4.4](#s17-4-4), [17.5.5](#s17-5-5), [17.6.3](#s17-6-3), [17.10.3](#s17-10-3) |
 | Wild- and Rhinegraviate, *Kirchenordnung*, [after 1603] | 19/2, p. 603 | 1121 | [17.3.3](#s17-3-3) |
+| Leiningen-Westerburg, *Kirchenordnung*, 1566 | 19/1, p. 270 | 1074 | [17.5.5](#s17-5-5) |
 | Leiningen-Hardenburg, *Visitationsordnung*, 1 January 1597 | 19/1, pp. 284, 286–296 | 1079 | [17.3.3](#s17-3-3), [17.8.5](#s17-8-5), [17.8.10](#s17-8-10) |
 | Leiningen-Hardenburg, *Visitations- und Täuferordnung*, March 1609 | 19/1, pp. 298–299 | 1080 | [17.4.6](#s17-4-6), [17.10.2](#s17-10-2) |
 
@@ -68351,11 +68829,13 @@ introduction" or "editors' notes".
 |---|---|---|---|
 | Brandenburg-Ansbach and Nürnberg, editors' introduction | 11, pp. 114–115 | 266 | [17.3.1](#s17-3-1) |
 | Brandenburg-Ansbach and Nürnberg, *30 Fragen*, 1528 | 11, pp. 126–127 | 267 | [17.8.1](#s17-8-1), [17.8.10](#s17-8-10) |
+| Brandenburg-Ansbach and Nürnberg, *Kirchenordnung*, 1528 | 11, p. 136 | 269 | [17.8.1](#s17-8-1) |
 | Brandenburg-Ansbach, editors' introduction | 11, p. 290 | 274 | [17.5.4](#s17-5-4) |
 | Uffenheim chapter, petition to the margrave, [after 1536] (printed in the editors' introduction) | 11, p. 296 | 274 | [17.10.8](#s17-10-8) |
 | Brandenburg-Ansbach, visitation articles, 1536 | 11, p. 321 | 277 | [17.8.4](#s17-8-4) |
 | Brandenburg-Ansbach, *Kapitelsordnung*, 1565, revised 1578 | 11, pp. 347–348, 350–351, 353 | 283 | [17.4.2](#s17-4-2), [17.5.5](#s17-5-5), [17.6.1](#s17-6-1), [17.7.4](#s17-7-4), [17.7.9](#s17-7-9), [17.9.1](#s17-9-1) |
 | Brandenburg-Ansbach, *Konsistorialordnung*, 1594 | 11, p. 380 | 291 | [17.10.8](#s17-10-8) |
+| Hof, *Ordo ecclesiasticus*, 1592 | 11, p. 476 | 294 | [17.5.5](#s17-5-5), [17.7.10](#s17-7-10) |
 | Rothenburg, editors' introduction | 11, p. 564 | 300 | [17.4.5](#s17-4-5) |
 | Rothenburg, *Visitation und superintendenzordnung*, 1558 | 11, pp. 606, 609 | 302 | [17.3.2](#s17-3-2), [17.9.2](#s17-9-2) |
 | Memmingen, editors' introduction | 12, p. 232 | 363 | [17.5.4](#s17-5-4) |
@@ -68375,6 +68855,7 @@ introduction" or "editors' notes".
 | Limpurg, *Visitationsordnung*, 1611 | 16, pp. 625–626 | 730 | [17.5.5](#s17-5-5), [17.8.10](#s17-8-10) |
 | Württemberg, editors' introduction | 16, pp. 27–28, 31, 47, 57 | 644 | [17.3.7](#s17-3-7), [17.4.1](#s17-4-1), [17.5.4](#s17-5-4) |
 | Württemberg, draft of a visitation order, 1535 | 16, p. 136 | 653 | [17.3.5](#s17-3-5), [17.5.5](#s17-5-5) |
+| Württemberg, mandate on the examination of ministers, 28 March 1538 | 16, p. 143 | 655 | [17.7.4](#s17-7-4) |
 | Württemberg, *Visitationsordnung*, 1547 | 16, pp. 149–150, 153–154 | 659 | [17.3.6](#s17-3-6), [17.4.4](#s17-4-4), [17.6.3](#s17-6-3), [17.10.3](#s17-10-3) |
 | Württemberg, *Visitationsordnung*, 1553 | 16, pp. 287–288 | 675 | [17.4.4](#s17-4-4) |
 | Württemberg, *Visitationsartikel*, [about 1556/57] | 16, p. 324 | 680 | [17.10.2](#s17-10-2) |
@@ -68385,6 +68866,7 @@ introduction" or "editors' notes".
 | Baden, *Visitationsordnung*, 1556 | 16, p. 522 | 707 | [17.5.5](#s17-5-5) |
 | Baden, *Kirchenzuchtordnung*, 1564 | 16, p. 533 | 710 | [17.10.8](#s17-10-8) |
 | Kinzigtal (Fürstenberg), *Visitationsmandat*, 25 April 1546 | 16, p. 650 | 738 | [17.3.4](#s17-3-4), [17.5.5](#s17-5-5) |
+| Schwäbisch Hall, *Kirchenordnung*, 1543/1615 | 17/1, pp. 183, 186–187 | 763 | [17.4.1](#s17-4-1), [17.7.10](#s17-7-10), [17.8.3](#s17-8-3), [17.8.4](#s17-8-4) |
 | Reutlingen, *Kirchenordnung*, about 1531 | 17/2, p. 44 | 827 | [17.3.3](#s17-3-3), [17.4.7](#s17-4-7) |
 | Ulm, editors' introduction | 17/2, p. 74 | 832 | [17.5.4](#s17-5-4) |
 | Ulm, *Gemain artickel der visitation*, undated (Moderate Reformed) | 17/2, p. 193 | 840 | [17.10.5](#s17-10-5), [17.11.4](#s17-11-4) |
@@ -74906,7 +75388,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 
 <a id="scr-2chr"></a>**2 Chronicles**
 
-- 17 — [17.3.3](#s17-3-3), [17.4.8](#s17-4-8)
+- 17 — [17.3.3](#s17-3-3), [17.4.8](#s17-4-8), [17.7.10](#s17-7-10)
 - 19 — [13.13.1](#s13-13-1)
 
 <a id="scr-job"></a>**Job**
@@ -75319,7 +75801,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Arnold Jost, Count of Bentheim — [17.4.6](#s17-4-6)
 - Assum, Johann — [11.8.3](#s11-8-3), [11.14](#s11-14)
 - Athanasius — [16.9.7](#s16-9-7)
-- August, Elector of Saxony — [1.6.2](#s1-6-2), [1.6.4](#s1-6-4), [2.5](#s2-5), [4.12](#s4-12), [5.6.4](#s5-6-4), [5.8](#s5-8), [5.9](#s5-9), [6.6](#s6-6), [10.5.3](#s10-5-3), [10.14](#s10-14), [11.7.2](#s11-7-2), [11.7.5](#s11-7-5), [11.8.2](#s11-8-2), [11.9.2](#s11-9-2), [11.14](#s11-14), [12.12.3](#s12-12-3), [12.13.6](#s12-13-6), [12.16](#s12-16), [13.3.8](#s13-3-8), [13.6.7](#s13-6-7), [13.8.3](#s13-8-3), [13.9.2](#s13-9-2), [13.11.1](#s13-11-1), [13.15.5](#s13-15-5), [13.17.1](#s13-17-1), [13.24](#s13-24), [13.25](#s13-25), [14.5.7](#s14-5-7), [14.10](#s14-10), [16.3.3](#s16-3-3), [16.5.1](#s16-5-1), [16.7.1](#s16-7-1), [16.11](#s16-11), [17.5.4](#s17-5-4), [17.7.2](#s17-7-2), [17.13](#s17-13), [18.5.3](#s18-5-3), [18.17.1](#s18-17-1), [18.18](#s18-18), [18.19](#s18-19), [19.4.3](#s19-4-3), [19.13](#s19-13), [19.14](#s19-14)
+- August, Elector of Saxony — [1.6.2](#s1-6-2), [1.6.4](#s1-6-4), [2.5](#s2-5), [4.12](#s4-12), [5.6.4](#s5-6-4), [5.8](#s5-8), [5.9](#s5-9), [6.6](#s6-6), [10.5.3](#s10-5-3), [10.14](#s10-14), [11.7.2](#s11-7-2), [11.7.5](#s11-7-5), [11.8.2](#s11-8-2), [11.9.2](#s11-9-2), [11.14](#s11-14), [12.12.3](#s12-12-3), [12.13.6](#s12-13-6), [12.16](#s12-16), [13.3.8](#s13-3-8), [13.6.7](#s13-6-7), [13.8.3](#s13-8-3), [13.9.2](#s13-9-2), [13.11.1](#s13-11-1), [13.15.5](#s13-15-5), [13.17.1](#s13-17-1), [13.24](#s13-24), [13.25](#s13-25), [14.5.7](#s14-5-7), [14.10](#s14-10), [16.3.3](#s16-3-3), [16.5.1](#s16-5-1), [16.7.1](#s16-7-1), [16.11](#s16-11), [17.5.4](#s17-5-4), [17.7.2](#s17-7-2), [17.10.8](#s17-10-8), [17.13](#s17-13), [18.5.3](#s18-5-3), [18.17.1](#s18-17-1), [18.18](#s18-18), [18.19](#s18-19), [19.4.3](#s19-4-3), [19.13](#s19-13), [19.14](#s19-14)
 - Augustine — [3.5.6](#s3-5-6), [9.5.5](#s9-5-5), [12.13.6](#s12-13-6), [13.4.1](#s13-4-1), [13.6.3](#s13-6-3), [13.12.8](#s13-12-8), [15.1](#s15-1), [15.2.1](#s15-2-1), [15.11.6](#s15-11-6), [18.12.4](#s18-12-4)
 
 <a id="per-b"></a>**B**
@@ -75345,7 +75827,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Bucanus, Wilhelm — [15.7.4](#s15-7-4)
 - Bucer, Martin — [Conventions](#conv-traditions), [Chapter 1](#ch1), [1.1](#s1-1), [1.2.5](#s1-2-5), [1.3.3](#s1-3-3), [1.16.1](#s1-16-1), [1.26.2](#s1-26-2), [1.30.1](#s1-30-1), [1.33.1](#s1-33-1), [6.1.4](#s6-1-4), [7.5](#s7-5), [7.5.3](#s7-5-3), [13.6.2](#s13-6-2), [13.6.6](#s13-6-6), [14.4.4](#s14-4-4), [16.6](#s16-6), [16.6.2](#s16-6-2), [18.17.1](#s18-17-1)
 - Buchholtzer, Georg — [1.8.6](#s1-8-6)
-- Bugenhagen, Johannes — [Introduction](#repo-prayers-findings), [1.6.6](#s1-6-6), [1.11.2](#s1-11-2), [2.1](#s2-1), [2.4.2](#s2-4-2), [2.5](#s2-5), [2.6.3](#s2-6-3), [2.8](#s2-8), [2.9.1](#s2-9-1), [2.9.4](#s2-9-4), [2.13.1](#s2-13-1), [2.15.3](#s2-15-3), [Chapter 3](#ch3), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.3](#s3-3-3), [3.4.1](#s3-4-1), [3.4.2](#s3-4-2), [3.4.3](#s3-4-3), [3.4.4](#s3-4-4), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.4](#s3-5-4), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.6.1](#s4-6-1), [4.7.3](#s4-7-3), [4.8.2](#s4-8-2), [4.10.2](#s4-10-2), [6.3](#s6-3), [6.12](#s6-12), [Chapter 7](#ch7), [7.1](#s7-1), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3.6](#s7-3-6), [7.15](#s7-15), [7.15.1](#s7-15-1), [7.15.2](#s7-15-2), [7.15.3](#s7-15-3), [7.15.4](#s7-15-4), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.3.4](#s8-3-4), [8.4.1](#s8-4-1), [8.4.3](#s8-4-3), [8.4.6](#s8-4-6), [8.6.3](#s8-6-3), [8.7.1](#s8-7-1), [8.7.3](#s8-7-3), [8.9.2](#s8-9-2), [8.9.5](#s8-9-5), [8.10.2](#s8-10-2), [8.12](#s8-12), [8.14.3](#s8-14-3), [8.14.4](#s8-14-4), [8.14.6](#s8-14-6), [8.15.1](#s8-15-1), [8.16.3](#s8-16-3), [8.18.2](#s8-18-2), [8.18.7](#s8-18-7), [8.19](#s8-19), [10.1](#s10-1), [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.5.2](#s10-5-2), [10.7.1](#s10-7-1), [10.7.3](#s10-7-3), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.11.1](#s10-11-1), [10.12.2](#s10-12-2), [12.1.1](#s12-1-1), [12.3.3](#s12-3-3), [12.5.4](#s12-5-4), [12.7](#s12-7), [12.8.9](#s12-8-9), [12.9.1](#s12-9-1), [12.11.5](#s12-11-5), [12.12.5](#s12-12-5), [12.16](#s12-16), [13.4.2](#s13-4-2), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.11.4](#s13-11-4), [13.15.3](#s13-15-3), [13.19.1](#s13-19-1), [13.20.1](#s13-20-1), [13.22.4](#s13-22-4), [13.23.4](#s13-23-4), [14.4.1](#s14-4-1), [14.9](#s14-9), [16.1](#s16-1), [16.2](#s16-2), [16.3.3](#s16-3-3), [16.5.2](#s16-5-2), [16.5.4](#s16-5-4), [16.9.4](#s16-9-4), [16.10](#s16-10), [16.11](#s16-11), [17.4.1](#s17-4-1), [19.1.1](#s19-1-1), [19.6.1](#s19-6-1)
+- Bugenhagen, Johannes — [Introduction](#repo-prayers-findings), [1.6.6](#s1-6-6), [1.11.2](#s1-11-2), [2.1](#s2-1), [2.4.2](#s2-4-2), [2.5](#s2-5), [2.6.3](#s2-6-3), [2.8](#s2-8), [2.9.1](#s2-9-1), [2.9.4](#s2-9-4), [2.13.1](#s2-13-1), [2.15.3](#s2-15-3), [Chapter 3](#ch3), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.3](#s3-3-3), [3.4.1](#s3-4-1), [3.4.2](#s3-4-2), [3.4.3](#s3-4-3), [3.4.4](#s3-4-4), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.4](#s3-5-4), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.6.1](#s4-6-1), [4.7.3](#s4-7-3), [4.8.2](#s4-8-2), [4.10.2](#s4-10-2), [6.3](#s6-3), [6.12](#s6-12), [Chapter 7](#ch7), [7.1](#s7-1), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3.6](#s7-3-6), [7.15](#s7-15), [7.15.1](#s7-15-1), [7.15.2](#s7-15-2), [7.15.3](#s7-15-3), [7.15.4](#s7-15-4), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.3.4](#s8-3-4), [8.4.1](#s8-4-1), [8.4.3](#s8-4-3), [8.4.6](#s8-4-6), [8.6.3](#s8-6-3), [8.7.1](#s8-7-1), [8.7.3](#s8-7-3), [8.9.2](#s8-9-2), [8.9.5](#s8-9-5), [8.10.2](#s8-10-2), [8.12](#s8-12), [8.14.3](#s8-14-3), [8.14.4](#s8-14-4), [8.14.6](#s8-14-6), [8.15.1](#s8-15-1), [8.16.3](#s8-16-3), [8.18.2](#s8-18-2), [8.18.7](#s8-18-7), [8.19](#s8-19), [10.1](#s10-1), [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.5.2](#s10-5-2), [10.7.1](#s10-7-1), [10.7.3](#s10-7-3), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.11.1](#s10-11-1), [10.12.2](#s10-12-2), [12.1.1](#s12-1-1), [12.3.3](#s12-3-3), [12.5.4](#s12-5-4), [12.7](#s12-7), [12.8.9](#s12-8-9), [12.9.1](#s12-9-1), [12.11.5](#s12-11-5), [12.12.5](#s12-12-5), [12.16](#s12-16), [13.4.2](#s13-4-2), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.11.4](#s13-11-4), [13.15.3](#s13-15-3), [13.19.1](#s13-19-1), [13.20.1](#s13-20-1), [13.22.4](#s13-22-4), [13.23.4](#s13-23-4), [14.4.1](#s14-4-1), [14.9](#s14-9), [16.1](#s16-1), [16.2](#s16-2), [16.3.3](#s16-3-3), [16.5.2](#s16-5-2), [16.5.4](#s16-5-4), [16.9.4](#s16-9-4), [16.10](#s16-10), [16.11](#s16-11), [17.4.1](#s17-4-1), [17.5.2](#s17-5-2), [17.7.7](#s17-7-7), [17.10.3](#s17-10-3), [19.1.1](#s19-1-1), [19.6.1](#s19-6-1)
 - Burck, Joachim a — [8.16.9](#s8-16-9)
 
 <a id="per-c"></a>**C**
@@ -75447,11 +75929,12 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Hausmann, Nicolaus — [1.3.7](#s1-3-7), [1.7.3](#s1-7-3), [12.4.6](#s12-4-6), [12.5.7](#s12-5-7), [12.6.1](#s12-6-1), [12.8.1](#s12-8-1), [12.8.3](#s12-8-3), [12.8.4](#s12-8-4), [12.16](#s12-16), [13.23.2](#s13-23-2), [13.25](#s13-25), [17.3.1](#s17-3-1)
 - Hedio, Kaspar — [17.4.7](#s17-4-7)
 - Hefentreger, Johann — [1.17.2](#s1-17-2), [17.4.2](#s17-4-2)
+- Hefentreger, Reinhard — [17.4.2](#s17-4-2), [17.12](#s17-12), [17.13](#s17-13)
 - Hegenwalt, Erhart — [8.4.5](#s8-4-5)
 - Heinrich, Archbishop of Bremen — [1.13.1](#s1-13-1)
-- Heinrich, Duke of Saxony — [1.5](#s1-5), [1.6.3](#s1-6-3), [1.6.4](#s1-6-4), [1.6.5](#s1-6-5), [2.4.1](#s2-4-1), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.1](#s2-9-1), [2.10.1](#s2-10-1), [2.10.2](#s2-10-2), [2.11](#s2-11), [2.12.1](#s2-12-1), [2.13.2](#s2-13-2), [4.1](#s4-1), [4.3.3](#s4-3-3), [4.4.2](#s4-4-2), [4.8.1](#s4-8-1), [4.8.4](#s4-8-4), [4.11](#s4-11), [4.12](#s4-12), [5.4.2](#s5-4-2), [5.8](#s5-8), [5.9](#s5-9), [10.14](#s10-14), [12.3.7](#s12-3-7), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.4.4](#s13-4-4), [13.8.3](#s13-8-3), [13.9.2](#s13-9-2), [17.4.6](#s17-4-6), [17.12](#s17-12), [17.13](#s17-13)
+- Heinrich, Duke of Saxony — [1.5](#s1-5), [1.6.3](#s1-6-3), [1.6.4](#s1-6-4), [1.6.5](#s1-6-5), [2.4.1](#s2-4-1), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.1](#s2-9-1), [2.10.1](#s2-10-1), [2.10.2](#s2-10-2), [2.11](#s2-11), [2.12.1](#s2-12-1), [2.13.2](#s2-13-2), [4.1](#s4-1), [4.3.3](#s4-3-3), [4.4.2](#s4-4-2), [4.8.1](#s4-8-1), [4.8.4](#s4-8-4), [4.11](#s4-11), [4.12](#s4-12), [5.4.2](#s5-4-2), [5.8](#s5-8), [5.9](#s5-9), [10.14](#s10-14), [12.3.7](#s12-3-7), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.4.4](#s13-4-4), [13.8.3](#s13-8-3), [13.9.2](#s13-9-2), [17.4.6](#s17-4-6), [17.9.5](#s17-9-5), [17.12](#s17-12), [17.13](#s17-13)
 - Heinrich IV, Count of Sayn — [6.6](#s6-6)
-- Heinrich IV, Lord of Reuss — [1.7.6](#s1-7-6), [5.9](#s5-9), [8.11.1](#s8-11-1), [8.19](#s8-19), [9.5.6](#s9-5-6), [9.7](#s9-7), [19.8.2](#s19-8-2), [19.13](#s19-13), [19.14](#s19-14)
+- Heinrich IV, Lord of Reuss — [1.7.6](#s1-7-6), [5.9](#s5-9), [8.11.1](#s8-11-1), [8.19](#s8-19), [9.5.6](#s9-5-6), [9.7](#s9-7), [17.12](#s17-12), [17.13](#s17-13), [19.8.2](#s19-8-2), [19.13](#s19-13), [19.14](#s19-14)
 - Heinrich Julius, Duke of Brunswick-Wolfenbüttel — [13.19.1](#s13-19-1)
 - Hemmingsen, Niels — [15.11.5](#s15-11-5)
 - Henning, Salomon — [17.4.3](#s17-4-3)
@@ -75479,7 +75962,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 
 - Janken (brother of Paul Hanssen) — [9.4.2](#s9-4-2)
 - Joachim, Prince of Anhalt — [1.7.13](#s1-7-13)
-- Joachim II, Elector of Brandenburg — [1.8.1](#s1-8-1), [4.12](#s4-12), [5.9](#s5-9), [6.16](#s6-16), [Chapter 7](#ch7), [7.12](#s7-12), [10.4.2](#s10-4-2), [10.9.5](#s10-9-5), [10.14](#s10-14), [12.5.7](#s12-5-7), [13.3.2](#s13-3-2), [13.6.4](#s13-6-4), [13.15.2](#s13-15-2), [13.17.3](#s13-17-3), [13.18.2](#s13-18-2), [13.18.4](#s13-18-4), [13.23.3](#s13-23-3), [13.25](#s13-25), [16.4.1](#s16-4-1), [16.11](#s16-11)
+- Joachim II, Elector of Brandenburg — [1.8.1](#s1-8-1), [4.12](#s4-12), [5.9](#s5-9), [6.16](#s6-16), [Chapter 7](#ch7), [7.12](#s7-12), [10.4.2](#s10-4-2), [10.9.5](#s10-9-5), [10.14](#s10-14), [12.5.7](#s12-5-7), [13.3.2](#s13-3-2), [13.6.4](#s13-6-4), [13.15.2](#s13-15-2), [13.17.3](#s13-17-3), [13.18.2](#s13-18-2), [13.18.4](#s13-18-4), [13.23.3](#s13-23-3), [13.25](#s13-25), [16.4.1](#s16-4-1), [16.11](#s16-11), [17.13](#s17-13)
 - Joachim Ernst, Prince of Anhalt — [18.6.6](#s18-6-6)
 - Joachim Friedrich, Duke of Liegnitz and Brieg — [1.8.6](#s1-8-6)
 - Johann, Elector of Saxony — [1.6.3](#s1-6-3), [17.3.1](#s17-3-1), [17.4.1](#s17-4-1), [18.6.1](#s18-6-1)
@@ -75504,7 +75987,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Joris, David — [1.34.1](#s1-34-1)
 - Josquin des Prez — [4.1](#s4-1), [4.10.4](#s4-10-4)
 - Judex, Johannes — [18.10.4](#s18-10-4)
-- Julius, Duke of Brunswick-Wolfenbüttel — [4.12](#s4-12), [4.A.1](#s4-a-1), [6.14](#s6-14), [17.7.9](#s17-7-9), [18.9.1](#s18-9-1), [18.19](#s18-19)
+- Julius, Duke of Brunswick-Wolfenbüttel — [4.12](#s4-12), [4.A.1](#s4-a-1), [6.14](#s6-14), [17.3.5](#s17-3-5), [17.7.9](#s17-7-9), [18.9.1](#s18-9-1), [18.19](#s18-19)
 - Justin Martyr — [6.1.1](#s6-1-1), [6.11](#s6-11)
 
 <a id="per-k"></a>**K**
@@ -75529,7 +76012,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 
 - Lambert, Francis — [16.3.2](#s16-3-2)
 - Lasco, John a — [Introduction](#repo-prayers-findings), [Conventions](#conv-traditions), [Chapter 1](#ch1), [1.3.3](#s1-3-3), [1.3.4](#s1-3-4), [1.13.7](#s1-13-7), [1.13.9](#s1-13-9), [2.15.3](#s2-15-3), [3.4.4](#s3-4-4), [3.5.10](#s3-5-10), [6.3](#s6-3), [6.21](#s6-21), [7.1.1](#s7-1-1), [7.1.3](#s7-1-3), [16.6.2](#s16-6-2)
-- Lassus, Orlande de — [4.1](#s4-1), [4.10.4](#s4-10-4), [4.11](#s4-11), [8.16.9](#s8-16-9), [13.14.3](#s13-14-3)
+- Lassus, Orlande de — [4.1](#s4-1), [4.10.4](#s4-10-4), [4.11](#s4-11), [8.16.9](#s8-16-9), [13.14.3](#s13-14-3), [13.22.1](#s13-22-1), [17.1](#s17-1), [17.7.10](#s17-7-10)
 - Lauterbach, Anton — [1.6.6](#s1-6-6), [8.8.7](#s8-8-7), [8.19](#s8-19), [10.9.5](#s10-9-5), [10.14](#s10-14)
 - Lehmann, Anna (widow of Georg Lehmann) — [16.9.4](#s16-9-4)
 - Leo I, Pope — [18.3.1](#s18-3-1), [18.11.1](#s18-11-1), [18.18](#s18-18)
@@ -75546,7 +76029,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Ludwig IV, Landgrave of Hesse-Marburg — [1.16.2](#s1-16-2)
 - Ludwig VI, Elector Palatine — [Conventions](#conv-traditions), [1.21.2](#s1-21-2), [1.22.1](#s1-22-1), [1.29.4](#s1-29-4), [13.12.4](#s13-12-4), [14.1](#s14-1), [14.6.3](#s14-6-3), [14.7.4](#s14-7-4), [18.12](#s18-12), [18.12.1](#s18-12-1), [19.5.4](#s19-5-4)
 - Ludwig Casimir, Count of Hohenlohe — [1.23.1](#s1-23-1)
-- Luther, Martin — [Introduction](#repo-hymns), [Conventions](#conv-traditions), [1.3.1](#s1-3-1), [1.3.6](#s1-3-6), [1.3.7](#s1-3-7), [1.5](#s1-5), [1.6](#s1-6), [1.6.1](#s1-6-1), [1.6.3](#s1-6-3), [1.7.8](#s1-7-8), [1.8.5](#s1-8-5), [1.15.3](#s1-15-3), [Chapter 2](#ch2), [2.1](#s2-1), [2.3](#s2-3), [2.3.2](#s2-3-2), [2.3.3](#s2-3-3), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.2](#s2-9-2), [2.9.4](#s2-9-4), [2.10.3](#s2-10-3), [2.12.1](#s2-12-1), [2.13.1](#s2-13-1), [2.13.2](#s2-13-2), [2.15.2](#s2-15-2), [2.15.9](#s2-15-9), [2.16](#s2-16), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.6](#s3-3-6), [3.3.7](#s3-3-7), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.3](#s3-5-3), [3.5.4](#s3-5-4), [3.5.6](#s3-5-6), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.6.4](#s3-6-4), [3.6.5](#s3-6-5), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.3.1](#s4-3-1), [4.3.3](#s4-3-3), [4.4.1](#s4-4-1), [4.5.3](#s4-5-3), [4.6.1](#s4-6-1), [4.6.2](#s4-6-2), [4.7.1](#s4-7-1), [4.8.1](#s4-8-1), [4.9.1](#s4-9-1), [4.10.2](#s4-10-2), [4.10.3](#s4-10-3), [4.11](#s4-11), [4.12](#s4-12), [4.A.1](#s4-a-1), [4.A.16](#s4-a-16), [Chapter 5](#ch5), [5.1](#s5-1), [5.3](#s5-3), [5.3.2](#s5-3-2), [5.3.3](#s5-3-3), [5.4.1](#s5-4-1), [5.4.3](#s5-4-3), [5.4.4](#s5-4-4), [5.4.5](#s5-4-5), [5.5.1](#s5-5-1), [5.6.1](#s5-6-1), [5.6.2](#s5-6-2), [5.6.3](#s5-6-3), [5.6.4](#s5-6-4), [5.6.6](#s5-6-6), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3](#s7-3), [7.3.2](#s7-3-2), [7.3.5](#s7-3-5), [7.3.6](#s7-3-6), [7.4](#s7-4), [7.4.3](#s7-4-3), [7.5.1](#s7-5-1), [7.6.11](#s7-6-11), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.10](#s7-10), [7.11](#s7-11), [7.11.2](#s7-11-2), [7.13.1](#s7-13-1), [7.14.3](#s7-14-3), [7.14.7](#s7-14-7), [7.15](#s7-15), [7.15.1](#s7-15-1), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.2.1](#s8-2-1), [8.3.2](#s8-3-2), [8.3.3](#s8-3-3), [8.4.1](#s8-4-1), [8.4.2](#s8-4-2), [8.4.3](#s8-4-3), [8.4.7](#s8-4-7), [8.5](#s8-5), [8.5.2](#s8-5-2), [8.5.4](#s8-5-4), [8.6.1](#s8-6-1), [8.7](#s8-7), [8.7.4](#s8-7-4), [8.8](#s8-8), [8.8.1](#s8-8-1), [8.8.2](#s8-8-2), [8.8.3](#s8-8-3), [8.8.5](#s8-8-5), [8.8.7](#s8-8-7), [8.9](#s8-9), [8.9.1](#s8-9-1), [8.10.1](#s8-10-1), [8.10.3](#s8-10-3), [8.11](#s8-11), [8.12](#s8-12), [8.12.1](#s8-12-1), [8.12.2](#s8-12-2), [8.12.5](#s8-12-5), [8.13](#s8-13), [8.13.1](#s8-13-1), [8.14](#s8-14), [8.14.1](#s8-14-1), [8.15](#s8-15), [8.15.2](#s8-15-2), [8.16.8](#s8-16-8), [8.16.9](#s8-16-9), [8.17.1](#s8-17-1), [8.17.2](#s8-17-2), [8.17.4](#s8-17-4), [8.17.5](#s8-17-5), [8.18.4](#s8-18-4), [8.18.5](#s8-18-5), [8.18.6](#s8-18-6), [8.19](#s8-19), [8.A.2](#s8-a-2), [8.A.4](#s8-a-4), [9.1](#s9-1), [9.3.1](#s9-3-1), [9.5.5](#s9-5-5), [9.6](#s9-6), [9.7](#s9-7), [Chapter 10](#ch10), [10.1](#s10-1), [10.3](#s10-3), [10.3.1](#s10-3-1), [10.3.2](#s10-3-2), [10.3.3](#s10-3-3), [10.4.1](#s10-4-1), [10.5.2](#s10-5-2), [10.6.4](#s10-6-4), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.10.1](#s10-10-1), [10.10.3](#s10-10-3), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5), [10.11.2](#s10-11-2), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.3](#s10-12-3), [10.12.8](#s10-12-8), [10.13](#s10-13), [10.14](#s10-14), [Chapter 11](#ch11), [11.1](#s11-1), [11.3](#s11-3), [11.3.1](#s11-3-1), [11.3.2](#s11-3-2), [11.4.3](#s11-4-3), [11.4.4](#s11-4-4), [11.5.1](#s11-5-1), [11.5.2](#s11-5-2), [11.8.1](#s11-8-1), [11.8.2](#s11-8-2), [11.11.2](#s11-11-2), [11.13](#s11-13), [11.14](#s11-14), [12.1.1](#s12-1-1), [12.3.1](#s12-3-1), [12.4.3](#s12-4-3), [12.4.5](#s12-4-5), [12.7.3](#s12-7-3), [12.8.1](#s12-8-1), [12.8.9](#s12-8-9), [12.10.11](#s12-10-11), [12.12](#s12-12), [12.12.1](#s12-12-1), [12.15](#s12-15), [12.16](#s12-16), [13.1.1](#s13-1-1), [13.1.2](#s13-1-2), [13.3](#s13-3), [13.3.1](#s13-3-1), [13.3.2](#s13-3-2), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.3.5](#s13-3-5), [13.3.9](#s13-3-9), [13.4.1](#s13-4-1), [13.4.4](#s13-4-4), [13.6.1](#s13-6-1), [13.6.5](#s13-6-5), [13.7](#s13-7), [13.7.1](#s13-7-1), [13.7.2](#s13-7-2), [13.7.4](#s13-7-4), [13.7.8](#s13-7-8), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.10.5](#s13-10-5), [13.11.1](#s13-11-1), [13.12.3](#s13-12-3), [13.15.4](#s13-15-4), [13.17.2](#s13-17-2), [13.21](#s13-21), [13.21.2](#s13-21-2), [13.21.3](#s13-21-3), [13.23.1](#s13-23-1), [13.23.4](#s13-23-4), [13.23.7](#s13-23-7), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.3.3](#s14-3-3), [14.4.1](#s14-4-1), [14.6.6](#s14-6-6), [14.9](#s14-9), [15.1](#s15-1), [15.3.2](#s15-3-2), [15.8.2](#s15-8-2), [15.8.3](#s15-8-3), [15.11.5](#s15-11-5), [16.1](#s16-1), [16.4.4](#s16-4-4), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11), [17.3.1](#s17-3-1), [17.3.2](#s17-3-2), [17.3.3](#s17-3-3), [17.3.4](#s17-3-4), [17.4.1](#s17-4-1), [17.4.5](#s17-4-5), [17.7.7](#s17-7-7), [17.8.1](#s17-8-1), [17.8.2](#s17-8-2), [17.8.7](#s17-8-7), [Chapter 18](#ch18), [18.1.1](#s18-1-1), [18.2.1](#s18-2-1), [18.3.2](#s18-3-2), [18.3.4](#s18-3-4), [18.3.5](#s18-3-5), [18.5.1](#s18-5-1), [18.5.3](#s18-5-3), [18.6.1](#s18-6-1), [18.6.2](#s18-6-2), [18.6.3](#s18-6-3), [18.6.4](#s18-6-4), [18.6.5](#s18-6-5), [18.6.6](#s18-6-6), [18.7.1](#s18-7-1), [18.7.2](#s18-7-2), [18.7.3](#s18-7-3), [18.7.4](#s18-7-4), [18.8.1](#s18-8-1), [18.8.3](#s18-8-3), [18.8.4](#s18-8-4), [18.9](#s18-9), [18.9.1](#s18-9-1), [18.9.2](#s18-9-2), [18.9.3](#s18-9-3), [18.9.4](#s18-9-4), [18.9.5](#s18-9-5), [18.10.2](#s18-10-2), [18.10.3](#s18-10-3), [18.10.4](#s18-10-4), [18.10.6](#s18-10-6), [18.10.7](#s18-10-7), [18.11](#s18-11), [18.11.1](#s18-11-1), [18.11.2](#s18-11-2), [18.11.3](#s18-11-3), [18.11.5](#s18-11-5), [18.12](#s18-12), [18.12.1](#s18-12-1), [18.12.3](#s18-12-3), [18.13.2](#s18-13-2), [18.14.1](#s18-14-1), [18.14.3](#s18-14-3), [18.17.5](#s18-17-5), [18.18](#s18-18), [19.1.1](#s19-1-1), [19.5.3](#s19-5-3), [19.7.2](#s19-7-2), [19.12](#s19-12), [19.13](#s19-13)
+- Luther, Martin — [Introduction](#repo-hymns), [Conventions](#conv-traditions), [1.3.1](#s1-3-1), [1.3.6](#s1-3-6), [1.3.7](#s1-3-7), [1.5](#s1-5), [1.6](#s1-6), [1.6.1](#s1-6-1), [1.6.3](#s1-6-3), [1.7.8](#s1-7-8), [1.8.5](#s1-8-5), [1.15.3](#s1-15-3), [Chapter 2](#ch2), [2.1](#s2-1), [2.3](#s2-3), [2.3.2](#s2-3-2), [2.3.3](#s2-3-3), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.2](#s2-9-2), [2.9.4](#s2-9-4), [2.10.3](#s2-10-3), [2.12.1](#s2-12-1), [2.13.1](#s2-13-1), [2.13.2](#s2-13-2), [2.15.2](#s2-15-2), [2.15.9](#s2-15-9), [2.16](#s2-16), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.6](#s3-3-6), [3.3.7](#s3-3-7), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.3](#s3-5-3), [3.5.4](#s3-5-4), [3.5.6](#s3-5-6), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.6.4](#s3-6-4), [3.6.5](#s3-6-5), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.3.1](#s4-3-1), [4.3.3](#s4-3-3), [4.4.1](#s4-4-1), [4.5.3](#s4-5-3), [4.6.1](#s4-6-1), [4.6.2](#s4-6-2), [4.7.1](#s4-7-1), [4.8.1](#s4-8-1), [4.9.1](#s4-9-1), [4.10.2](#s4-10-2), [4.10.3](#s4-10-3), [4.11](#s4-11), [4.12](#s4-12), [4.A.1](#s4-a-1), [4.A.16](#s4-a-16), [Chapter 5](#ch5), [5.1](#s5-1), [5.3](#s5-3), [5.3.2](#s5-3-2), [5.3.3](#s5-3-3), [5.4.1](#s5-4-1), [5.4.3](#s5-4-3), [5.4.4](#s5-4-4), [5.4.5](#s5-4-5), [5.5.1](#s5-5-1), [5.6.1](#s5-6-1), [5.6.2](#s5-6-2), [5.6.3](#s5-6-3), [5.6.4](#s5-6-4), [5.6.6](#s5-6-6), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3](#s7-3), [7.3.2](#s7-3-2), [7.3.5](#s7-3-5), [7.3.6](#s7-3-6), [7.4](#s7-4), [7.4.3](#s7-4-3), [7.5.1](#s7-5-1), [7.6.11](#s7-6-11), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.10](#s7-10), [7.11](#s7-11), [7.11.2](#s7-11-2), [7.13.1](#s7-13-1), [7.14.3](#s7-14-3), [7.14.7](#s7-14-7), [7.15](#s7-15), [7.15.1](#s7-15-1), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.2.1](#s8-2-1), [8.3.2](#s8-3-2), [8.3.3](#s8-3-3), [8.4.1](#s8-4-1), [8.4.2](#s8-4-2), [8.4.3](#s8-4-3), [8.4.7](#s8-4-7), [8.5](#s8-5), [8.5.2](#s8-5-2), [8.5.4](#s8-5-4), [8.6.1](#s8-6-1), [8.7](#s8-7), [8.7.4](#s8-7-4), [8.8](#s8-8), [8.8.1](#s8-8-1), [8.8.2](#s8-8-2), [8.8.3](#s8-8-3), [8.8.5](#s8-8-5), [8.8.7](#s8-8-7), [8.9](#s8-9), [8.9.1](#s8-9-1), [8.10.1](#s8-10-1), [8.10.3](#s8-10-3), [8.11](#s8-11), [8.12](#s8-12), [8.12.1](#s8-12-1), [8.12.2](#s8-12-2), [8.12.5](#s8-12-5), [8.13](#s8-13), [8.13.1](#s8-13-1), [8.14](#s8-14), [8.14.1](#s8-14-1), [8.15](#s8-15), [8.15.2](#s8-15-2), [8.16.8](#s8-16-8), [8.16.9](#s8-16-9), [8.17.1](#s8-17-1), [8.17.2](#s8-17-2), [8.17.4](#s8-17-4), [8.17.5](#s8-17-5), [8.18.4](#s8-18-4), [8.18.5](#s8-18-5), [8.18.6](#s8-18-6), [8.19](#s8-19), [8.A.2](#s8-a-2), [8.A.4](#s8-a-4), [9.1](#s9-1), [9.3.1](#s9-3-1), [9.5.5](#s9-5-5), [9.6](#s9-6), [9.7](#s9-7), [Chapter 10](#ch10), [10.1](#s10-1), [10.3](#s10-3), [10.3.1](#s10-3-1), [10.3.2](#s10-3-2), [10.3.3](#s10-3-3), [10.4.1](#s10-4-1), [10.5.2](#s10-5-2), [10.6.4](#s10-6-4), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.10.1](#s10-10-1), [10.10.3](#s10-10-3), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5), [10.11.2](#s10-11-2), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.3](#s10-12-3), [10.12.8](#s10-12-8), [10.13](#s10-13), [10.14](#s10-14), [Chapter 11](#ch11), [11.1](#s11-1), [11.3](#s11-3), [11.3.1](#s11-3-1), [11.3.2](#s11-3-2), [11.4.3](#s11-4-3), [11.4.4](#s11-4-4), [11.5.1](#s11-5-1), [11.5.2](#s11-5-2), [11.8.1](#s11-8-1), [11.8.2](#s11-8-2), [11.11.2](#s11-11-2), [11.13](#s11-13), [11.14](#s11-14), [12.1.1](#s12-1-1), [12.3.1](#s12-3-1), [12.4.3](#s12-4-3), [12.4.5](#s12-4-5), [12.7.3](#s12-7-3), [12.8.1](#s12-8-1), [12.8.9](#s12-8-9), [12.10.11](#s12-10-11), [12.12](#s12-12), [12.12.1](#s12-12-1), [12.15](#s12-15), [12.16](#s12-16), [13.1.1](#s13-1-1), [13.1.2](#s13-1-2), [13.3](#s13-3), [13.3.1](#s13-3-1), [13.3.2](#s13-3-2), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.3.5](#s13-3-5), [13.3.9](#s13-3-9), [13.4.1](#s13-4-1), [13.4.4](#s13-4-4), [13.6.1](#s13-6-1), [13.6.5](#s13-6-5), [13.7](#s13-7), [13.7.1](#s13-7-1), [13.7.2](#s13-7-2), [13.7.4](#s13-7-4), [13.7.8](#s13-7-8), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.10.5](#s13-10-5), [13.11.1](#s13-11-1), [13.12.3](#s13-12-3), [13.15.4](#s13-15-4), [13.17.2](#s13-17-2), [13.21](#s13-21), [13.21.2](#s13-21-2), [13.21.3](#s13-21-3), [13.23.1](#s13-23-1), [13.23.4](#s13-23-4), [13.23.7](#s13-23-7), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.3.3](#s14-3-3), [14.4.1](#s14-4-1), [14.6.6](#s14-6-6), [14.9](#s14-9), [15.1](#s15-1), [15.3.2](#s15-3-2), [15.8.2](#s15-8-2), [15.8.3](#s15-8-3), [15.11.5](#s15-11-5), [16.1](#s16-1), [16.4.4](#s16-4-4), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11), [17.3.1](#s17-3-1), [17.3.2](#s17-3-2), [17.3.3](#s17-3-3), [17.3.4](#s17-3-4), [17.4.1](#s17-4-1), [17.4.5](#s17-4-5), [17.7.7](#s17-7-7), [17.7.10](#s17-7-10), [17.8.1](#s17-8-1), [17.8.2](#s17-8-2), [17.8.7](#s17-8-7), [Chapter 18](#ch18), [18.1.1](#s18-1-1), [18.2.1](#s18-2-1), [18.3.2](#s18-3-2), [18.3.4](#s18-3-4), [18.3.5](#s18-3-5), [18.5.1](#s18-5-1), [18.5.3](#s18-5-3), [18.6.1](#s18-6-1), [18.6.2](#s18-6-2), [18.6.3](#s18-6-3), [18.6.4](#s18-6-4), [18.6.5](#s18-6-5), [18.6.6](#s18-6-6), [18.7.1](#s18-7-1), [18.7.2](#s18-7-2), [18.7.3](#s18-7-3), [18.7.4](#s18-7-4), [18.8.1](#s18-8-1), [18.8.3](#s18-8-3), [18.8.4](#s18-8-4), [18.9](#s18-9), [18.9.1](#s18-9-1), [18.9.2](#s18-9-2), [18.9.3](#s18-9-3), [18.9.4](#s18-9-4), [18.9.5](#s18-9-5), [18.10.2](#s18-10-2), [18.10.3](#s18-10-3), [18.10.4](#s18-10-4), [18.10.6](#s18-10-6), [18.10.7](#s18-10-7), [18.11](#s18-11), [18.11.1](#s18-11-1), [18.11.2](#s18-11-2), [18.11.3](#s18-11-3), [18.11.5](#s18-11-5), [18.12](#s18-12), [18.12.1](#s18-12-1), [18.12.3](#s18-12-3), [18.13.2](#s18-13-2), [18.14.1](#s18-14-1), [18.14.3](#s18-14-3), [18.17.5](#s18-17-5), [18.18](#s18-18), [19.1.1](#s19-1-1), [19.5.3](#s19-5-3), [19.7.2](#s19-7-2), [19.12](#s19-12), [19.13](#s19-13)
 
 <a id="per-m"></a>**M**
 
@@ -75572,7 +76055,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Mirus, Martin — [17.4.1](#s17-4-1)
 - Mögner, Veit — [8.18.5](#s8-18-5)
 - Moller, Martin — [8.A.2](#s8-a-2)
-- Moritz, Elector of Saxony — [1.6.4](#s1-6-4), [1.6.6](#s1-6-6), [1.7.1](#s1-7-1)
+- Moritz, Elector of Saxony — [1.6.4](#s1-6-4), [1.6.6](#s1-6-6), [1.7.1](#s1-7-1), [17.3.2](#s17-3-2), [17.4.6](#s17-4-6), [17.12](#s17-12), [17.13](#s17-13)
 - Moritz, Landgrave of Hesse-Kassel — [1.17.1](#s1-17-1), [17.11.3](#s17-11-3)
 - Mörlin, Joachim — [1.11.2](#s1-11-2), [18.9](#s18-9), [19.7.3](#s19-7-3)
 - Muhammad (Mahomet) — [6.13.I.1](#s6-13-i-1)
@@ -75614,6 +76097,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Philipp II, Landgrave of Hesse-Rheinfels — [1.16.2](#s1-16-2)
 - Philipp II, Margrave of Baden — [1.22.1](#s1-22-1)
 - Philipp IV, Count of Hanau-Lichtenberg — [6.7](#s6-7)
+- Philipp IV, Count of Waldeck — [17.4.2](#s17-4-2)
 - Pistorius, Johannes — [1.34.1](#s1-34-1)
 - Planitz, Hans von der — [17.3.1](#s17-3-1), [17.4.1](#s17-4-1)
 - Plateanus, Petrus — [16.9.9](#s16-9-9)
