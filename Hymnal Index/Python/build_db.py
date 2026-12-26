@@ -332,7 +332,7 @@ HYMNALS = {
     "HCSS#": ("HCSS", "Hymnal for Churches and Sunday-schools of the Augustana Synod", 1899),
     "RCH#": ("RCH", "ReClaim Hymnal for Church and Home", 2006),
     "BOH#": ("BOH", "Book of Hymns for the Evangelical Lutheran Joint Synod of Wisconsin and Other States", 1920),
-    "ANS#": ("ANS", "A New Song (the Protes'tant Conference)", None),  # its photographs give no year
+    "ANS#": ("ANS", "A New Song (the Protes'tant Conference)", 1975),
     # from Hymnary.org's table
     "CBUELC#": ("CBUELC", "Church Book, for the Use of Evangelical Lutheran Congregations (with music)", 1872),
     # from Jesse Krusemark's index of it
