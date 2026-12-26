@@ -16,7 +16,8 @@ A hymn's English title in the workbook is, in this order:
      (lexicon.CARVER), so that it reaches hymns.db and the book as the other Carver titles do;
    - else the first line of an English translation that another book names (source), mostly those
      that John Julian's Dictionary of Hymnology (1907) lists under the hymn's first line, the one
-     in common use before the others;
+     in common use before the others, and else those of the database Tunes and Texts (John Hutchins,
+     tunesandtexts.github.io);
 3. the hymn's own title, where it is English: the title of a row of the index that an English hymnal
    prints, or the title an English-language witness gives it;
 4. where an English-language witness names the hymn by its original (an Anglican hymnal's Latin
@@ -28,8 +29,8 @@ A hymn with none of these keeps no English title: the literal gloss is in All pr
 
 Hymn_Matches.csv names the hymns that are another hymn of the workbook in another language or
 spelling (hymn, same_as): a Danish, Swedish, Polish, Latvian or other version of a German, Latin or
-English hymn, or a second spelling of one line. export_xlsx.load() gives such a row the other hymn's
-name, and with it its English title.
+English hymn, a second spelling of one line, or a second English translation of one hymn. export_xlsx.load() gives such a row the other hymn's
+name, and with it its English title; hymn_links.py writes both into hymns.db.
 
 The tables give only certain and probable identifications: "certain", the same first line and the
 same text; "probable", the same first line where another hymn of it could be meant, or a reworked

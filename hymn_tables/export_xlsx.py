@@ -987,7 +987,7 @@ def main():
         ('The by-day sheets and All prescriptions give each hymn the English title that is known for it: the title of its '
          'row in the Lutheran Hymn Index, matched by the original the index records; else the title of Matthew Carver\'s '
          'translation on his blog Hymnoglypt (matthaeusglyptes.blogspot.com), the first line of the translation; else the first line of a '
-         'translation that another book names, mostly John Julian\'s Dictionary of Hymnology (1907); else '
+         'translation that another book names, mostly John Julian\'s Dictionary of Hymnology (1907), or the database Tunes and Texts (tunesandtexts.github.io); else '
          'the hymn\'s own title where it is English, or the first line that an English hymnal prints for a hymn it names '
          'by the Latin or other original. hymn_tables/English_Titles.csv lists the index rows, the posts and the books. A Danish, Swedish, '
          'Polish, Latvian or other version of a German, Latin or English hymn is counted with that hymn and has its title, where '

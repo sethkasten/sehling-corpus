@@ -87,7 +87,7 @@ For the general prayers (Prayers of the Church) and `general_prayers.db` see
 |---|---|---|
 | `sehling/` | The compiled corpus — every segmented church order, OCR'd | (scraped; see `CORPUS_GUIDE.md`) |
 | `eko.db` | Full-text search over the corpus + Sehling's own registers | `build_database.py` |
-| `hymns.db` | Chief-hymn prescriptions by Sunday and feast, with English titles; `Anglican_Hymn_Lists.xlsx` has the Anglican lists alone | `hymn_tables/build_hymn_db.py` and the merges (`HYMN_GUIDE.md`); the transcriptions of many lists are in `tools/registers/` |
+| `hymns.db` | Chief-hymn prescriptions by Sunday and feast, with English titles and one name for each hymn in all its languages; `Anglican_Hymn_Lists.xlsx` has the Anglican lists alone | `hymn_tables/build_hymn_db.py` and the merges (`HYMN_GUIDE.md`); links between languages also from *Tunes and Texts* (John Hutchins, <https://tunesandtexts.github.io/>); the transcriptions of many lists are in `tools/registers/` |
 | `Hymnal Index/hymnal.db` | The Lutheran Hymn Index: every hymn of 34 English Lutheran hymnals and supplements, with its titles and numbers | `Hymnal Index/Python/build_db.py` |
 | `general_prayers.db` | The general prayer of the Sunday service in 57 orders, petition by petition: original + Jacobean English, bid/rubric, standard category | `general_prayers/build_gp_db.py` |
 

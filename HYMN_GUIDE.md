@@ -16,7 +16,7 @@ chief hymn of each Sunday and feast. The workbook `hymns.xlsx` gives the hymns o
 py hymn_tables/build_hymn_db.py
 ```
 
-**`hymns.db` is committed** (1.9 MB), so you can query it straight away
+**`hymns.db` is committed** (about 35 MB), so you can query it straight away
 without building anything. Rebuild only if you change a parser or a
 source.
 
@@ -51,7 +51,8 @@ py hymn_tables/merge_hymnals.py
 py hymn_tables/merge_anglican.py
 py hymn_tables/day_labels.py         # one label to each day, after the merges
 py hymn_tables/traditions.py         # flags the lists that are not Lutheran
-py hymn_tables/chief_hymns.py        # marks the chief hymns; run it last
+py hymn_tables/chief_hymns.py        # marks the chief hymns
+py hymn_tables/hymn_links.py         # names each row's hymn, in whatever language; run it last
 ```
 
 The workbook and the book's table follow from the database. Both scripts
@@ -118,7 +119,7 @@ below).
 
 Not every row is a chief hymn (*Hauptlied*), the hymn of the day. Many lists offer several hymns for a day, and some name a
 song for every place in the service. The columns `chief_hymn` (1 or 0) and `chief_basis` (the reason) of
-`hymn_prescriptions` tell them apart. `chief_hymns.py` fills them, last of all the steps, by these rules:
+`hymn_prescriptions` tell them apart. `chief_hymns.py` fills them, after all the merges, by these rules:
 
 | Rule | A row is a chief hymn when | Rows |
 |---|---|---:|
@@ -4300,7 +4301,7 @@ German first lines or over the songs. Each row's note gives the German line.
 
 | Hymnal | By the lexicon | By the Lutheran Hymn Index | As another witness names it | By the original's first line |
 |---|---:|---:|---:|---:|
-| Reval 1706 | 47 | 67 | 125 | 162 |
+| Reval 1706 | 46 | 68 | 125 | 162 |
 | Tallinn 1721 | 209 | 78 | 26 | 5 |
 | Riga 1764 | 387 | 171 | 150 | 34 |
 | Tartu 1783 | 295 | 330 | 158 | 25 |
@@ -5888,7 +5889,7 @@ another text, has its own name again. Hymns with one opening and two texts are k
 seven lists' are: "Arm of the Lord, awake" is Shrubsole's (TBW07 269) in Mercer's no. 478 and Wesley's in his 457,
 "Behold the Lamb of God" is three hymns, and "Jerusalem! Jerusalem!" is Heber's, not "Jerusalem, my happy home".
 
-**What they show.** The workbook of the Anglican lists now has 6,156 entries and 2,576 hymns, 1,749 of them in one
+**What they show.** The workbook of the Anglican lists now has 6,156 entries and 2,570 hymns, 1,744 of them in one
 list only. The great days gather round a few hymns: "Hark! the herald angels sing" is Christmas's in 23 of the 39
 lists, "Jesus Christ is risen to-day" Easter's in 21, *Veni creator Spiritus* Whitsunday's and "Holy, holy, holy" Trinity
 Sunday's in 16 each, "Hail the day that sees him rise" Ascension's in 15, and "Ride on, ride on in majesty" Palm Sunday's
@@ -5896,7 +5897,7 @@ in 13. An ordinary Sunday rarely comes near that: the most is eleven lists, for 
 need" on Lent II, then ten, for "Hark the glad sound" on Advent I, and eight, for "The angel comes, he comes to reap" on
 Epiphany 5; after Trinity Sunday no Sunday has a hymn that more than seven lists share ("Soldiers of Christ, arise" on
 Trinity 21). The Introit that Alford sets in 1867 is on 30 of its 90 days a hymn
-he gave the day in 1844, and on 26 one that Green prints there. The Toronto book is the least its own (7 of the 87
+he gave the day in 1844, and on 26 one that Green prints there. The Toronto book is the least its own (6 of the 87
 hymns of its mornings are in no other list), and Darling the most (55 of his 82).
 
 **Three lists of 1908–2021.** Added in December 2026, two hymnals' tables of the early 20th century and a web index of today.
@@ -5961,6 +5962,17 @@ One row per (occasion, hymn) pair, in liturgical order.
 | `source` | Sehling volume, order and page range |
 | `chief_hymn` | 1 where the row gives the occasion its chief hymn, 0 where it does not (*Chief hymns*, above) |
 | `chief_basis` | why: the rule (`A: after the Epistle`, `B: the list gives most days one hymn (median 1, mode 1, mean 1.28)`, `C: the only hymn of the occasion`, `D: Wednesday sermon, after the sermon`), or `another place: …`, or `one of 4 hymns of the occasion` |
+| `hymn` | The hymn's name, the same for all its versions in German, Latin, Danish, Swedish, Polish, English and so on: the workbook's *Hymn (comparable)* (*Hymns that are one hymn in two languages*, below) |
+| `english_title` | The English title that the workbook gives the hymn (*English titles in the workbook*, below); `NULL` where none is known |
+
+`common_english` is what the row's own source or the index gives for it, and `english_title` the one title of the hymn, on
+every row of it. Group by `hymn` to follow a hymn through all the lists. `hymn_links.py` writes both columns, from the same
+rules as the workbook; `hymn_links.py --check` compares them.
+
+### `hymn_matches` — hymns that are another hymn in another language or spelling
+
+632 rows, `Hymn_Matches.csv` as a table: `hymn`, `same_as`, `confidence` (`certain` or `probable`) and `note`. The rows of
+`hymn_prescriptions` have it applied already.
 
 ### `hymns` — the lexicon
 
@@ -6244,9 +6256,9 @@ Lutheran lists, the Anglican lists and both together:
 
 | | Lutheran | Anglican | Both |
 |---|---:|---:|---:|
-| **Chief**: the chief hymns alone | 4,335 | 1,529 | 5,817 |
-| **Chief + no part**: these and the hymns assigned to the day without a part of the service | 25,383 | 5,367 | 30,310 |
-| **All**: every hymn assigned to the day | 26,806 | 6,819 | 33,094 |
+| **Chief**: the chief hymns alone | 4,304 | 1,527 | 5,781 |
+| **Chief + no part**: these and the hymns assigned to the day without a part of the service | 25,007 | 5,360 | 29,914 |
+| **All**: every hymn assigned to the day | 26,413 | 6,810 | 32,676 |
 
 The figures are the sheets' rows. A hymn that both traditions give on a day is one row in the sheet of both.
 
@@ -6278,17 +6290,18 @@ hymn the English title known for it, not only the hymns of the lexicon.
    - a post of *Hymnoglypt* (`url`): the first line of Carver's
      translation, in title case; or
    - another book (`source`): the first line of a translation it gives or
-     names, in title case. Nearly all are from John Julian's *Dictionary of
+     names, in title case. 185 are from John Julian's *Dictionary of
      Hymnology* (1907), which lists the translations of a hymn under its
-     first line; the first in common use is taken. A few of these translate
+     first line; the first in common use is taken. 77 are from the database
+     *Tunes and Texts* ([below](#links-from-tunes-and-texts)), with the translator where it names one. A few of these translate
      another stanza or a cento of the hymn.
 
    Each row says whether the identification is certain (the same first
    line and text, or the same first line with the same author, day or hymnal) or probable (the same first line, where another hymn of it could
    be meant, or a reworked form), and its note says why. A row whose hymn is
    in the lexicon gives the lexicon its title instead (above). The table has
-   861 rows: 108 index rows, 570 posts and 183 from other books, 797 certain and
-   64 probable. Seven of the index rows are Swedish hymns in the Augustana Synod's translations,
+   952 rows: 82 index rows, 602 posts and 268 from other books, 848 certain and
+   104 probable. A few of the index rows are Swedish hymns in the Augustana Synod's translations,
    whose originals the index does not record;
 3. the hymn's own title, where it is English: the title of an index row that
    an English hymnal prints, or that the index has titled with an English
@@ -6306,27 +6319,29 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 5,282 of the workbook's 10,834 hymns, and 44,629 of its 60,083
-prescriptions, have an English title: 194 hymns from the lexicon, 849 from
-the table (108 from the index, 558 from *Hymnoglypt*, 183 from other books), 4,122 whose own title
+So 5,321 of the workbook's 10,414 hymns, and 46,009 of its 60,083
+prescriptions, have an English title: 194 hymns from the lexicon, 940 from
+the table (82 from the index, 590 from *Hymnoglypt*, 268 from other books), 4,070 whose own title
 is English, and 117 by rules 4 and 5.
 
 ### Hymns that are one hymn in two languages
 
 `hymn_tables/Hymn_Matches.csv` (`hymn`, `same_as`, `confidence`, `note`)
-names 212 hymns that are another hymn of the workbook in another language or
+names 632 hymns that are another hymn of the workbook in another language or
 spelling, and `export_xlsx.load()` counts such a hymn with the other, under
 its name and with its English title: Landstad's *Af Dybsens Nød jeg raabe maa* is
 *Aus tiefer Not schrei ich zu dir*, Heczko's *Kto w ufności i w miłości* is
 *Who Trusts in God, a Strong Abode*, the Swedish *Ljus af ljus, o
-morgonstjerna!* is Opitz's *O Licht, geboren aus dem Lichte*. The rest are
-second spellings of one line. The grounds are the author and
+morgonstjerna!* is Opitz's *O Licht, geboren aus dem Lichte*. Others are
+second spellings of one line, or second English translations of one hymn: *Give to the Winds Thy Fears*
+is Gerhardt's *Befiehl du deine Wege*, and is counted with it under *Entrust Your Days and Burdens*. The grounds are the author and
 original that the hymnal itself names (Heczko, Landstad, the Swedish
 printing of 1885), the author register of *Den svenska psalmboken* of 1937
-(runeberg.org), the originals of the Lutheran Hymn Index, and the text;
-"probable" marks the rest. The table is
-applied after the lexicon and before the English titles. `hymns.db` keeps
-each hymn as its list prints it, and Appendix 8.A does not change by it.
+(runeberg.org), the originals of the Lutheran Hymn Index, the links of *Tunes and Texts* ([below](#links-from-tunes-and-texts)), and the text;
+"probable" marks the rest. Of two names the lexicon's is kept, else the one that is an English title of the
+index, else the original's. Two hymns of the lexicon, a Latin song and its German version, stay two hymns. The table is
+applied after the lexicon and before the English titles. In `hymns.db` the
+column `hymn` has the joined name and `original_title` the line as its list prints it. Appendix 8.A does not change by it.
 
 **How the probable ones were checked.** A like opening is weak evidence, so
 the 58 matches and titles first marked "probable" were compared by whole
@@ -6389,13 +6404,56 @@ Icelandic and Baltic songs, most of them native to their language (Kingo, Brorso
 Grundtvig, Spegel and Wallin, the Hungarian psalm songs, the Icelandic
 Gospel songs), for which no English version was found.
 
-The English title does not change a hymn's identity. Guldberg's *O Haupt
-voll Blut und Wunden* stays a hymn of its own in the by-day sheets, apart from
-the *O Sacred Head, Now Wounded* of the other lists, though it shows the
-same English title. And one name can stand for more than one hymn: *Also hat Gott die
+The English title alone does not make two hymns one: only a row of
+`Hymn_Matches.csv` does. And one name can stand for more than one hymn: *Also hat Gott die
 Welt geliebt* is Gerhardt's hymn in the Elberfeld hymnal, a German hymn of
 1586 in the Finnish book of 2021 and an unnamed one in Fiedler's, so it has
-no English title.
+no English title. The Swedish *Så högt haar Gudh oß til stoor frögd* (61 rows) comes, by *Tunes and
+Texts*, from a German hymn that opens with the same line, but it is not joined to a name that several hymns share.
+
+### Links from *Tunes and Texts*
+
+*Tunes and Texts* (compiled by John Hutchins, release 1.0, <https://tunesandtexts.github.io/>, DOI
+10.5281/zenodo.25663175) is a database of hymn tunes and texts in German, English and the Scandinavian and other languages. It
+records which text translates which, and cites its source for each. Its files were read in December 2026: 14,537 texts in other languages than
+English, of which 8,106 are German, 3,948 Danish, Norwegian, Swedish or Icelandic, 1,200 Finnish and 556 Polish or Czech.
+
+They were compared with every hymn of the workbook by the first line, in modern spelling. That gave 626 likely pairs for the hymns
+without an English title. Each was read beside the lines and days of our lists, and 374 were first accepted. The same links then
+joined hymns that already had an English title but stood under two names. An English line was taken from *Hymnoglypt* or from Julian where
+they have one, and looked up there; from *Tunes and Texts* itself only where neither does.
+
+| The hymn's language in our lists | Joined to another hymn | Given an English title |
+|---|---:|---:|
+| German | 164 | 126 |
+| Danish and Norwegian | 126 | 38 |
+| Swedish | 22 | 3 |
+| Icelandic | 3 | – |
+| Finnish | 13 | 4 |
+| Polish | 31 | 9 |
+| Czech | 10 | – |
+| English | 51 | – |
+| **All** | **420** | **180** |
+
+Of the 420 joins 338 are certain, and of the 180 titles 137. The others rest on the first line alone, or on a link that the database itself marks as unsure. 1,399
+prescriptions have an English title now that had none.
+
+**What was not taken.** A pair was refused for one of these reasons:
+
+- *The line is cut short, and several hymns open with it:* *Ich weiß, daß mein Erlöser lebt*, *Meinen Jesum laß ich nicht*, *Sollt ich meinem Gott*,
+  *Wir danken dir, Herr Jesu Christ*, *Schaff in mir, Gott*.
+- *The hymn is younger than the list.* *Ich glaube, darum rede ich* (Mitau, 1771) cannot be Spitta's hymn of 1833, nor *Was lobes soll man*
+  (Lüneburg, 1694) Neumeister's of 1710.
+- *The text shows another hymn.* Ringwaldt's *DEr HERr ist mein getrewer Hirt* opens with the lines of Meuslin's psalm and goes its own way from the fifth.
+- *The link is only a guess.* The Swedish *Jesu! du min fröjd och fromma* (46 rows) may be *Jesu, meine Freude*, but nothing shows it.
+
+**Titles corrected.** The comparison showed five wrong titles or names from the rounds before. "Now Unite to Render Praises" translates Koitsch's *Lasset uns den Herren preisen und
+vermehren*, not Rist's *Lasset uns den Herren preisen*, which has no English title now. "In Glory Bright, O God, Thou Dwellest" belongs to Schmolck's
+*Mein Gott, du wohnst in einem Lichte*; the hymn *Mein Gott, du wohnest in der Höhe* is "My God, Thou Dwell'st on High in Glory". *Sonne der
+Gerechtigkeit* (2018) is "Sun of Righteousness, Arise". "Word by God the Father Spoken" is of Schmolck's *Theures Wort aus Gottes Munde*, so
+*Wort aus Gottes Munde* has no title. And the *JEsus ist gar ein süsser Nahm* of Reval (1706) is Förtsch's hymn (HCSS 33), not the older *Jesus ist ein süßer Nam*.
+
+The links and decisions of *Tunes and Texts* are free to use (CC0); the first lines and credits it quotes belong to its sources.
 
 ## What this database does NOT do
 
@@ -6486,6 +6544,12 @@ ORDER BY id;
 **Which hymn is prescribed most often** — already done for you as a view:
 ```sql
 SELECT * FROM hymn_prescriptions_by_hymn LIMIT 10;
+```
+
+**One hymn in all its languages** — every list that gives it, with the line it prints:
+```sql
+SELECT source, occasion, original_title FROM hymn_prescriptions
+WHERE hymn = 'Aus tiefer Not schrei ich zu dir';
 ```
 
 **Compare what different orders assign to the same Sunday:**

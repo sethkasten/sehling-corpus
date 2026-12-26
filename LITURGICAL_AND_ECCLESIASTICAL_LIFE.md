@@ -2129,10 +2129,11 @@ English name of a canticle or creed. 35 hymns have no English title at all. Wher
 rival English titles, the index's title is taken, and the others are kept in the database.
 The workbook gives an English title to every hymn that has one known, not only to the hymns of
 the lexicon: the title of the index's row for its original, else of Carver's translation on
-*Hymnoglypt*, else of a translation named in John Julian's *Dictionary of Hymnology* (1907), else
+*Hymnoglypt*, else of a translation named in John Julian's *Dictionary of Hymnology* (1907) or in the
+database *Tunes and Texts* (tunesandtexts.github.io), else
 the hymn's own English title or the first line of an English hymnal that sings it. A Danish,
 Swedish, Polish or other version of a German, Latin or English hymn is counted with that hymn
-where it is known to be one. 5,282 of its 10,834 hymns have an English title; the rest are mostly
+where it is known to be one. 5,321 of its 10,414 hymns have an English title; the rest are mostly
 songs native to other languages or whose original is not known, the new songs of Laurenti's book of 1700, the Wernigerode book of 1755
 and the Mitau hymnal of 1771, and later German hymns of the Hermannstadt hymnal of 1770 and the
 Lauban hymnal of 1795 that the index lacks
