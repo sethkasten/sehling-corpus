@@ -252,7 +252,8 @@ string dates it 1555–1569.
 come in with a day spelled otherwise: *Easter 5 (Rogate/Vocem jucunditatis)*
 in 34 lists beside *Easter 5 (Rogate)* in 89, *Quinquagesima (Esto mihi)*
 beside *(Estomihi)*, *Ss* beside *SS Philip and James*. The workbook then gave
-the day two rows and divided its witnesses between them. `day_labels.py`, run
+the day two rows and divided its witnesses between them. The modern lists' *Christmas 1* and *Christmas 2*
+are likewise `Sunday after Christmas` and `Sunday after New Year`. `day_labels.py`, run
 after the merges, gives each day one label, and stops the build if two labels
 differ only in case or points. A season, a service of a day, two days under one
 heading, and the saint whose day falls on the second, third or fourth day of
@@ -720,7 +721,7 @@ sides 1–3 playing first and 4–6 after, and the sleeve prints sides 4, 5 and
 6 from right to left under sides 3, 2 and 1. Read so, its seasons hold one
 hymn to a day:
 
-- Advent 1–4; Christmas, the Sunday after Christmas and `Christmas 2`;
+- Advent 1–4; Christmas, the Sunday after Christmas and the second (`Sunday after New Year`);
 - the Epiphany, Epiphany 1–4 and the `Transfiguration`, which the SBH keeps
   on the last Sunday after the Epiphany;
 - the three 'Gesima Sundays, Lent 1–5, Palm Sunday and Good Friday;
@@ -1134,7 +1135,7 @@ hymn of Schmolck's of 1720, a hymn of Heermann's of 1630, one of Hiller's of 176
 
 **Days.** The 1st Sunday after the Epiphany is kept as the Baptism of the Lord
 (`Baptism of Christ (Octave of Epiphany)`), and the 2nd Sunday after Christmas
-is `Christmas 2`. The last three Sundays of the church year take the old
+is `Sunday after New Year`. The last three Sundays of the church year take the old
 series' days by their Gospels: the third from the end (Matthew 24:15-27) is
 `Trinity 25`, the second-last (Matthew 25:1-13) `Trinity 27`, and the last,
 Judgment Sunday (Matthew 25:31-46), `Trinity 26`.
@@ -5405,7 +5406,7 @@ JOIN witness_traditions t ON p.source LIKE t.witness || ' (via%' GROUP BY t.trad
   Index" (pp. 211–218, read from the page images) gives each Sunday and festival three psalms of the New
   Version and one hymn, three on Christmas Day and two at Easter and Whitsun; the hymns are loaded, 57
   hymns, 64 rows on 60 days (`Quebec_1834_Psalms_and_Hymns.csv`), the psalms not. The "2d Sunday (also
-  Circumcision)" is loaded on `Christmas 2` and `New Year (Circumcision)`. Its revision for the dioceses of
+  Circumcision)" is loaded on `Sunday after New Year` and `New Year (Circumcision)`. Its revision for the dioceses of
   Quebec and Toronto, *A Selection of Psalms, Hymns and Anthems* (1842; cihm_42387), gives every day the
   same hymn, by the same number, and is not a witness of its own.
 - ***The New Mitre Hymnal*** (1875): "An arrangement of hymns for every Sunday throughout the year,

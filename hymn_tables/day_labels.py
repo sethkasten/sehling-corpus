@@ -13,6 +13,8 @@ import os, re, sqlite3
 SPELLINGS = {
     'St Laurence (10 Aug)': 'St Lawrence (10 Aug)',
     'Christmas Day': 'Christmas',
+    'Christmas 1': 'Sunday after Christmas',        # the modern lists' names for the two Sundays
+    'Christmas 2': 'Sunday after New Year',
     "New Year's Eve": "New Year's Eve (31 Dec)",
     'Holy Innocents': 'Holy Innocents (28 Dec)',
     'Quinquagesima': 'Quinquagesima (Estomihi)',
