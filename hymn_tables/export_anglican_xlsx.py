@@ -241,8 +241,7 @@ DAYS = ([(f'Advent {i}', f'The {ORDINAL[i - 1]} Sunday in Advent') for i in rang
  ('Sunday after Christmas', 'The Sunday after Christmas Day'),
  ("New Year's Eve (31 Dec)", "New Year's Eve (31 Dec)"),
  ('New Year (Circumcision)', 'The Circumcision of Christ (1 Jan)'),
- ('Sunday after New Year', "The Sunday after New Year's Day"),
- ('Christmas 2', 'The Second Sunday after Christmas'),
+ ('Sunday after New Year', "The Second Sunday after Christmas (after New Year's Day)"),
  ('Epiphany', 'The Epiphany (6 Jan)'),
  ('Baptism of Christ (Octave of Epiphany)', 'The Baptism of Christ (the Octave of the Epiphany)')]
  + [(f'Epiphany {i}', f'The {ORDINAL[i - 1]} Sunday after the Epiphany') for i in range(1, 7)] + [
