@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Mark the chief hymns of hymns.db: which of the prescriptions give a day its chief hymn, the hymn of the day, and which
-give it another song. Run it last, after traditions.py; it adds two columns to hymn_prescriptions and can be run again.
+give it another song. Run it after traditions.py, before hymn_links.py; it adds two columns to hymn_prescriptions and can be run again.
 
     chief_hymn    1 or 0
     chief_basis   the rule that decided, and on what

@@ -39,7 +39,8 @@ er wir uns auch auff auf dass daß wie wenn oder aber als alle allen sein seyn w
 haben gott gottes herrn sich durch denn doch nach noch vnd unnd jm im am zum zur bey bei vom aus auß
 unde dat van wy schal scholen ock se ere eren kerken et est ad cum quod qui quae non ut sed per pro
 nobis domine deus sunt esse ac atque vel aut enim autem quam sicut omnes omnia eius tuum tua nos vos
-ab ex dei domini christi ecclesia ecclesiae quoque etiam hoc haec sit fiat tibi te'''.split())
+ab ex dei domini christi ecclesia ecclesiae quoque etiam hoc haec sit fiat tibi te
+az nemcsak hogy'''.split())
 
 
 def english(text):
