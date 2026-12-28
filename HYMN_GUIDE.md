@@ -1044,6 +1044,14 @@ the lexicon names must be the lexicon's hymn of its index row, if
 und seid froh* (no. 43) is the German form of *In dulci jubilo*. The notes
 give these and the other doubtful cases.
 
+**Two hymns, "So wahr ich leb(e)".** Nikolaus Herman's *So wahr ich leb, spricht Gott der Herr* and Johann
+Heermann's *So wahr ich lebe, spricht dein Gott* (1630) open almost alike. Registers often cut the line short, and
+the lexicon once took both for the first. Its pattern now leaves Heermann's out. A line with "dein" is his
+(`Yea, as I Live, Thy Maker Saith`, KELG 229). For the short ones the hymn itself was read in the book: it is
+Heermann's in Crüger 1662 (no. 56), Lüneburg 1694 (no. 862), Nördlingen 1746 (p. 323), Brieg 1763 (p. 279), Greiz
+1766 (p. 301) and Lauban 1795 (no. 660), and the older hymn in Hildburghausen 1761 (no. 380). Löhe's on Ash
+Wednesday, "So wahr ich lebe" and no more, is `probable`: his other rows spell the older hymn "So wahr ich leb".
+
 **Days.** New to the database are `Christmas (Second Day, 26 Dec)` and
 `Christmas (Third Day, 27 Dec)`: the book keeps them with readings of
 Christmas (Titus 3 and Luke 2:15–20; Hebrews 1 and John 1), not as the
@@ -2602,10 +2610,10 @@ as "Liebster JEsu, wir sind hier, deinem Worte nachzul." ("GOtt Vater, Sohn u. H
 first line, and the note says so.
 
 **Names.** The register's 627 numbers are named in five ways:
-- 195 by the Lutheran Hymn Index's row, among them Rist's *Hilf, Herr Jesu, laß gelingen*, Schirmer's *O heilger Geist,
+- 196 by the Lutheran Hymn Index's row, among them Rist's *Hilf, Herr Jesu, laß gelingen*, Schirmer's *O heilger Geist,
   kehr bei uns ein*, Gerhardt's Psalm 1, *Wohl dem Menschen, der nicht wandelt*, and Neumeister's *Jesus nimmt die Sünder
   an*;
-- 70 by the lexicon;
+- 69 by the lexicon;
 - 46 by another list's spelling (`same_as`), most of them the Elberfeld, Hermannstadt and Leipzig (1767) hymnals',
   Leipzig's "Mein Gott sey hoch gepr." on the same day, the Visitation, and Herman's own spelling of his Ascension
   song, "ALs viertzig tag nach Ostern warn" (no. 246, "Als vierzig Tag nach Ost.");
@@ -3149,7 +3157,7 @@ note of the day's rows.
 `Lüneburg hymnal (1694)`, with sources such as `Lüneburg hymnal (1694) (via its first register, of hymns for the Sundays
 and feasts; item 1, p. 81, PDF p. 1276)`.
 
-**Names.** Its short incipits are named where their words and page allow: 195 rows by the lexicon, 70 by the
+**Names.** Its short incipits are named where their words and page allow: 193 rows by the lexicon, 72 by the
 Lutheran Hymn Index's row, 27 by another list's spelling and 20 by the fuller form of the first line that the register
 gives for the same page on another day (`original`, noted). 228 keep their own first lines. Some are named by hand:
 "Es sind die heilgen" at p. 1098, where the register gives "Es sind die zeichen" on its other days, is that song
@@ -3213,7 +3221,7 @@ EEVA, text 1096, images 31362-31370) has the same register again: from Advent to
 were compared, its songs and their order are the same, with one more in Advent. It is not loaded. It prints whole the
 head of the Christmas songs, which is torn away in the scan of 1673.
 
-**Names.** 283 rows are named by the lexicon, 14 by the Lutheran Hymn Index's row, 13 by another list's spelling and
+**Names.** 281 rows are named by the lexicon, 16 by the Lutheran Hymn Index's row, 13 by another list's spelling and
 two by the original's title; 26 keep their own first lines. "Herr Gott dich loben wir" on St Michael's day is *Herr
 Gott, dich loben alle wir*, as the German register names p. 242 (the Te Deum is p. 383); "Christ ist erstanden/von des
 Todes" (p. 205) is Weisse's *Christus ist erstanden, von des Todes Banden*, as the Strassburg hymnal's; "Wo Gott der
@@ -3245,7 +3253,7 @@ Sunday after Trinity, 209 for 109, and "Nicht so traurig" on the 15th, 448 for 4
 `Crüger, Erneuertes Gesangbüchlein (1662)`, with sources such as `Crüger, Erneuertes Gesangbüchlein (1662) (via its
 register of hymns on the Gospels of the feasts and Sundays; item 1, p. 113, PDF p. 30)`.
 
-**Names.** 145 rows are named by the lexicon, 44 by the Lutheran Hymn Index's row, 18 by another list's spelling and
+**Names.** 144 rows are named by the lexicon, 45 by the Lutheran Hymn Index's row, 18 by another list's spelling and
 six by a fuller form of the first line; 19 keep their own first lines. "Lob sey dem allerhöchsten" is *Lob sei dem
 allmächtigen Gott*, as the Hermannstadt hymnal names it, and "Gott Vater in dem Himmelreich" the German Litany in
 rhyme, which the register names after "Die Litania".
@@ -3575,7 +3583,7 @@ laßt uns" is the book's "Kommt, und laßt euch JEsum lehren" (p. 445; noted).
 hymnal (1746)`, with sources such as `Nördlingen hymnal (1746) (via its register of the songs that agree with the
 Gospels and Epistles of the Sundays, feasts and holy days; item 1, Gospel, p. 1, PDF p. 12)`.
 
-**Names.** 354 rows are named by the lexicon, 305 by the Lutheran Hymn Index's row, 87 by another list's spelling, 35 by
+**Names.** 353 rows are named by the lexicon, 306 by the Lutheran Hymn Index's row, 87 by another list's spelling, 35 by
 a fuller form of the first line, and 129 keep their own first line, with a literal English gloss.
 
 **What it shows.** Its 910 rows give 247 hymns, 209 of them another witness's. On 586 of its 875 hymn-and-day pairs
@@ -3816,7 +3824,7 @@ misprints, corrected (noted): it gives *O Herre Gott, dein göttlich Wort* p. 33
 `Freylinghausen hymnal (1705)`, with sources such as `Freylinghausen hymnal (1705) (via its second register, of the
 songs that agree with the Gospels and Epistles of the Sundays and feasts; item 1, Gospel, p. 798, PDF p. 1220)`.
 
-**Names.** 361 rows are named by the lexicon, 319 by the Lutheran Hymn Index's row, 125 by another list's spelling, 25
+**Names.** 359 rows are named by the lexicon, 321 by the Lutheran Hymn Index's row, 125 by another list's spelling, 25
 by a fuller form of the first line, and 268 keep their own first line, with a literal English gloss. Two names were
 corrected when the Magdeburg hymnal of 1817, which prints the songs in full, was read: *Hilff GOtt, wie gehts doch jetzo
 zu* is not *Hilf Gott, wie geht das immer zu*, and *Du bist ja, JEsu, meine freude* is not *Jesu, meine Freude*.
@@ -3852,7 +3860,7 @@ For the pulpit song of Pentecost it prints no page; the song is on p. 230 (noted
 (1763)`, with sources such as `Coburg hymnal (1763) (via its register of the songs and psalms that agree with the
 Gospels and Epistles of the Sundays and feasts; item 1, Gospel, p. 494, PDF p. 15)`.
 
-**Names.** 414 rows are named by the lexicon, 214 by the Lutheran Hymn Index's row, 89 by another list's spelling, 21 by
+**Names.** 410 rows are named by the lexicon, 218 by the Lutheran Hymn Index's row, 89 by another list's spelling, 21 by
 a fuller form of the first line, and 180 keep their own first line, with a literal English gloss.
 
 **What it shows.** Its 918 rows give 298 hymns, 242 of them another witness's. On 543 of its 865 hymn-and-day pairs
@@ -3885,7 +3893,7 @@ the song in the column is meant (noted).
 hymnal (1760)`, with sources such as `Altenburg hymnal (1760) (via its register of the songs on the Epistles and Gospels
 of the Sundays and feasts; item 1, col. 4, PDF p. 28)`.
 
-**Names.** 377 rows are named by the lexicon, 307 by the Lutheran Hymn Index's row, 128 by another list's spelling, 224
+**Names.** 376 rows are named by the lexicon, 308 by the Lutheran Hymn Index's row, 128 by another list's spelling, 224
 by a fuller form of the first line, which the register cuts short, and 122 keep their own first line, with a literal
 English gloss.
 
@@ -3948,7 +3956,7 @@ zum" p. 259, where "Aus tieffer noth schrey ich zu dir" begins, for 249.
 (1763)`, with sources such as `Brieg hymnal (1763) (via its second register, on the Sundays and feasts; item 1, p. 51,
 PDF p. 728)`.
 
-**Names.** 404 rows are named by the lexicon, 293 by the Lutheran Hymn Index's row, 154 by another list's spelling, 7 by
+**Names.** 401 rows are named by the lexicon, 296 by the Lutheran Hymn Index's row, 154 by another list's spelling, 7 by
 a fuller form of the first line, and 78 keep their own first line, with a literal English gloss.
 
 **What it shows.** Its 936 rows give 338 hymns, 288 of them another witness's. On 766 of its 931 hymn-and-day pairs
@@ -3980,7 +3988,7 @@ their own first line.
 (1787)`, with sources such as `Silesian hymnal (1787) (via its register of the songs on the Gospels and Epistles of the
 Sundays and feasts; item 1, Gospel, p. 721, PDF p. 1200)`.
 
-**Names.** 417 rows are named by the lexicon, 261 by the Lutheran Hymn Index's row, 144 by another list's spelling, 14 by
+**Names.** 415 rows are named by the lexicon, 263 by the Lutheran Hymn Index's row, 144 by another list's spelling, 14 by
 a fuller form of the first line, and 43 keep their own first line, with a literal English gloss.
 
 **What it shows.** Its 879 rows give 266 hymns, 234 of them another witness's. On 668 of its 869 hymn-and-day pairs
@@ -4303,9 +4311,9 @@ German first lines or over the songs. Each row's note gives the German line.
 | Hymnal | By the lexicon | By the Lutheran Hymn Index | As another witness names it | By the original's first line |
 |---|---:|---:|---:|---:|
 | Reval 1706 | 46 | 68 | 125 | 162 |
-| Tallinn 1721 | 209 | 78 | 26 | 5 |
+| Tallinn 1721 | 208 | 79 | 26 | 5 |
 | Riga 1764 | 387 | 171 | 150 | 34 |
-| Tartu 1783 | 295 | 330 | 158 | 25 |
+| Tartu 1783 | 291 | 334 | 158 | 25 |
 | Courland 1796 | 320 | 186 | 104 | 85 |
 
 Some songs have no German original. Eight in the Courland hymnal and six in Riga's, five of them the same, are Latvian
@@ -5105,7 +5113,7 @@ hymn under a name of its own, the row takes that name, so that the lists group t
 | Henkel 1812 | 8 | 27 | 23 | 38 |
 | Henkel 1838 | 0 | 59 | 8 | 225 |
 | Danish 1855 | 5 | 11 | 43 | 8 |
-| Löhe 1861 | 487 | 42 | 12 | 8 |
+| Löhe 1861 | 486 | 43 | 12 | 8 |
 | Ohio 1870 | 86 | 214 | 93 | 63 |
 | Altenhausen, c. 1870 | 32 | 41 | 9 | 0 |
 | Kern 1885 | 116 | 320 | 71 | 73 |

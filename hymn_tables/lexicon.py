@@ -488,7 +488,8 @@ L += [
   'Unto us a little child is born', None, None),
  ('O Traurigkeit, o Herzeleid', [r'o traurigkeit'],
   'O sadness, O heartache', 'O Darkest Woe', None),
- ('So wahr ich leb, spricht Gott der Herr', [r'^so wah?r ich leb'],
+ ('So wahr ich leb, spricht Gott der Herr', # not Heermann's "So wahr ich lebe, spricht dein Gott"
+  [r'^so wah?r ich leb(?:\W*$|e?\W+spricht\W*(?:gott\b|$))'],
   'As truly as I live, saith God the Lord', 'As Surely as I Live, God Said', None),
  ('Kehr um, kehr um, du junger Sohn', [r'^kehr (um|[uv]mb)'],
   'Turn back, turn back, thou young son', None, None),
