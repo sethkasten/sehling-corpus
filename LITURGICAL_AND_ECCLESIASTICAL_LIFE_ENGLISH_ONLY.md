@@ -306,7 +306,8 @@
     - [2.15.7 Turning: toward the altar, toward the people](#s2-15-7)
     - [2.15.8 Places at the altar](#s2-15-8)
     - [2.15.9 The Peace, the kiss and incense](#s2-15-9)
-    - [2.15.10 Summary](#s2-15-10)
+    - [2.15.10 Receiving: in the hand or in the mouth](#s2-15-10)
+    - [2.15.11 Summary](#s2-15-11)
   - [2.16 Concordance of the orders quoted](#s2-16)
 - [Chapter 3. Mass Preliminaries](#ch3)
   - [3.1 Summary of findings](#s3-1)
@@ -7488,7 +7489,7 @@ Mass one by one. This chapter puts them back together. It asks:
   collect and Pax ([§2.8](#s2-8)), Creed ([§2.9](#s2-9)), Preface and Sanctus ([§2.10](#s2-10)), the Lord's Prayer and the Words
   of Institution ([§2.11](#s2-11)), Agnus Dei ([§2.12](#s2-12)), and the dismissal and blessing ([§2.13](#s2-13)).
 - [§2.14](#s2-14) deals with the Sunday service when nobody communicated.
-- [§2.15](#s2-15) gathers the ceremonial: the sign of the cross, kneeling, bowing, hats, hands, turning,
+- [§2.15](#s2-15) gathers the ceremonial: the sign of the cross, kneeling, bowing, hats, hands, receiving, turning,
   places at the altar, the kiss of peace and incense.
 - [§2.16](#s2-16) is a concordance of the orders quoted.
 
@@ -7640,6 +7641,9 @@ service for its schoolboys, with the Kyrie, Sanctus and Agnus of the season and 
   - Bows survive only in the Latin canons (Brandenburg 1540).
     - Men are bareheaded and women covered (Hesse 1566, Moderate Reformed).
   - Nothing is said of the celebrant's hands beyond what they hold.
+  - Few orders say how the communicant receives ([§2.15.10](#s2-15-10)). Wittenberg 1525 (Early
+    Evangelical) and Augsburg 1548 (Moderate Reformed) left hand or mouth free. The Lutheran orders
+    that show it kept the mouth, and the Reformed required the hand.
   - The minister turns to the altar to pray and to the people to read, greet and exhort. Döber
     (1525, Early Evangelical) said everything toward the people.
 - **Not found.** No epistle or gospel horn, no turn over the right shoulder, no *orans* or
@@ -9269,7 +9273,139 @@ rinses his fingers over the chalice and gives the ablution to the sick person
 (Sehling 3, p. 80; 13, p. 88). The Latin ablution prayers of the Mass are in
 [Chapter 7](#ch7), [§7.12.8](#s7-12-8).
 
-#### <a id="s2-15-10"></a>2.15.10 Summary
+#### <a id="s2-15-10"></a>2.15.10 Receiving: in the hand or in the mouth
+
+**Two manners.** The sacrament can be laid in the communicant's hand or put into the mouth. The
+orders speak of the mouth; none that was found speaks of the tongue. Most say only that the
+sacrament is given and leave the manner unsaid. Those that name it fall into three groups:
+- an early freedom to take it in the hand (Wittenberg 1525, Strasbourg 1542, Augsburg 1548);
+- the mouth, in the Lutheran orders that show the manner (Waldeck 1556, Saxony 1580,
+  Hohenlohe 1592);
+- the hand, as a rule of the Reformed (Markirch 1561, Ysenburg-Birstein 1598, Hanau 1599).
+
+**Wittenberg: whoever will.** The report of 1525 on the ceremonies at Wittenberg leaves it to the
+communicant. **Wittenberg, *Wie es einer zeit mit den ceremonien der messe gehalten*, 1525**
+(Early Evangelical; Sehling 1, p. 698):
+
+<!-- doc 147 -->
+
+Item, such communicants as will may take hold of the sacrament themselves and put it into the
+mouth.
+
+A second text of the report, on the same page, says that the communicants take the consecrated
+hosts in the hand and put them into the mouth themselves, "likewise also the cup, and drink therefrom".
+
+**Strasbourg: into the hands, but not without dispute.** The draft order of 1542 has bread and cup
+given into the hands. **Strasbourg, *Gottesdienstordnung*, 1542** (Moderate Reformed; Sehling 20/1,
+p. 330):
+
+<!-- doc 1311 -->
+
+Lastly let him distribute the Supper itself, reaching the bread and the cup into the hands of each,
+that they may themselves put it to the mouth.
+
+The same paper lists the manner among the points still open. **Strasbourg, *Gottesdienstordnung*,
+1542** (Moderate Reformed; Sehling 20/1, p. 331):
+
+<!-- doc 1311 -->
+
+Whether the symbols ought to be given into the hands or into the mouth. For some would be free here
+also, although it was before determined that they should be given into the hands.
+
+**Augsburg: both at one table.** A report of the Supper in the Franciscan church in 1548 describes
+both manners side by side. **Augsburg, report of a celebration of the Supper, 1548** (Moderate
+Reformed; Sehling 12, p. 94):
+
+<!-- doc 340 -->
+
+It is free also to persons of both sexes, whether any will put the bread to his mouth from the hands
+of the priests or from his own; and the same also of the cup.
+
+The editor takes the first for the medieval and Wittenberg custom, and the second for Zwingli's.
+
+**Lutheran orders: into the mouth.** The rubric of Waldeck takes the custom for granted.
+**Waldeck, *Kirchenordnung*, 1556** (Sehling 9, p. 248):
+
+<!-- doc 2300 -->
+
+Now when the priest giveth the communicants the body of the Lord Christ into the mouth: let him also
+stedfastly believe these words that he heareth; he abideth in Christ, and Christ in him, and liveth
+for ever.
+
+Electoral Saxony asks for veils and caps out of the way and the mouth open. Its concern here is above
+all the cup. **Electoral Saxony, *Kirchenordnung*, 1580** (Sehling 1, p. 430):
+
+<!-- doc 44 -->
+
+Likewise the women also [are to put] the veils from the mouth, and the caps from the eyes, and in
+like manner open the mouth, that the sacrament may be given them into the mouth, and that the
+communicants do not, as hath sometimes happened, drink nothing at all from the cup.
+
+**Hohenlohe: veils and stolen hosts.** In August 1592 the chancery at Weikersheim wrote to the
+pastors that women lately executed for witchcraft at Ingelfingen had confessed to letting the host
+fall from the mouth into the veil and carrying it to the devil. The women were to be told to clear
+the mouth. **Hohenlohe, order against veiling at the Supper, 1592** (Sehling 15, p. 627):
+
+<!-- doc 625 -->
+
+[…] that henceforth, at the times when they receive the most worthy Supper, they shall by all means
+put away the veils or coverings from before the mouth.
+
+Many women, the order adds, wore the veil so that the ministers had almost to reach them the host
+through it.
+
+**The Reformed: into the hand.** For the Reformed the mouth was one of the abuses to be put away,
+along with the unbroken host. Arnaud Banc wrote so for the French congregation at Markirch.
+**Rappoltstein, Arnaud Banc's report on the doctrine of the French congregation, 1561** (Reformed;
+Sehling 20/2, p. 141):
+
+<!-- doc 1371 -->
+
+So it is impossible for us to use the round bread whereon are images, and to give it into the mouth,
+and without breaking.
+
+**Ysenburg-Birstein, *Kirchenordnung*, 1598** (Reformed; Sehling 10, p. 645):
+
+<!-- doc 231 -->
+
+And the ministers of the church shall not use the papistical abuses with the hosts, the thrusting of
+them into the mouth of the communicants, chalices, patens and altars consecrated in a superstitious
+and idolatrous manner, but, as was said, after Christ's institution, natural table bread, break it,
+and give it into the hands of the communicants, that they may take and eat it.
+
+They are to reach the cup into the communicants' hands likewise. In Hanau the visitors were to ask
+whether the change had been made. **Hanau-Münzenberg, draft of visitation questions, 1599**
+(Reformed; Sehling 10, p. 433):
+
+<!-- doc 208 -->
+
+That the sacred symbols be no more put into the mouth of the communicants, but that instead the bread
+be broken by the minister and given to the communicants.
+
+The Latin instruction of the same year asks it in fewer words ([§17.8.7](#s17-8-7)).
+
+**What does not settle the question.** The common Lutheran prayer after communion gives thanks "as we
+have received this holy sacrament with the mouth". It speaks of bodily eating, against those who
+taught a spiritual eating only, and not of the way the host was given.
+
+**Calvör's account.** Caspar Calvör, Lutheran general superintendent, treated the
+question at length in 1705, a century after the orders (*Rituale ecclesiasticum*, Part One, Book II,
+Section 2, ch. 66; pp. 567–571 of the English translation in the repository):
+- **The early church** received in the hand. He cites Basil, the council in Trullo (canon 101) and
+  Cyril of Jerusalem: "make your left hand a kind of throne for the right". Women received in a
+  linen cloth (also ch. 77).
+- **The change** to the mouth he traces through early bans on touching holy things to the Council of
+  Rouen, which forbade the hand to the laity. He thinks the older custom died out wholly only when
+  transubstantiation and the preeminence of the priestly order gained ground.
+- **The Lutheran reformers** kept the mouth, he says, for greater reverence, to leave no room "for
+  fraud or dishonor", and to avoid scandal to those used to it.
+- **His judgment** follows Johann Gerhard. That the sacrament is given is essential; whether to the
+  hand or to the mouth is "left to Christian liberty", since the words of institution command
+  neither.
+- **The Reformed**, he says, mostly hold the hand to be necessary, though he quotes Calvin that such
+  things are "indifferent".
+
+#### <a id="s2-15-11"></a>2.15.11 Summary
 
 | Gesture | Prescribed | Rejected or absent |
 |---|---|---|
@@ -9281,6 +9417,7 @@ rinses his fingers over the chalice and gives the ablution to the sick person
 | Hands | raise the hand at the bread (Allstedt, Radical Reformation); the chalice with both hands (Brandenburg); bread and cup held in turn (Transylvania) | no *orans*, joined hands or extended hands |
 | Turning | to the altar for collects and creed, to the people for readings, salutation, Pax and exhortation (Wittenberg 1533 and most); everything toward the people (Döber 1525, Early Evangelical) | no direction of turn, no right shoulder |
 | Places | men right, women left; bread and cup at two sides or ends | no epistle or gospel horn |
+| Receiving | free, by hand or mouth (Wittenberg 1525, Early Evangelical; Augsburg 1548, Moderate Reformed); into the hands (Strasbourg 1542, Moderate Reformed; Ysenburg-Birstein 1598, Reformed); into the mouth (Waldeck 1556, Saxony 1580) | the mouth, as a papistical abuse (Ysenburg-Birstein 1598, Hanau 1599, both Reformed); no order names the tongue |
 | Kiss | a text on reconciliation in its place (Strasbourg 1542, Moderate Reformed) | no kiss of altar, book or deacon; no pax-board |
 | Incense | free at the gospel (*Formula missae*) | "censing" let go (Hannover 1536); prescribed nowhere |
 
@@ -9301,6 +9438,7 @@ where it is quoted. Orders cited only in the text and tables can be found throug
 | Worms, *Deutsche Messe*, 1524 (Early Evangelical) | 19/1, p. 129 | 1066 | [2.13.2](#s2-13-2) |
 | Nürnberg, *Deutsche Messe* of Andreas Döber, 1525 (Early Evangelical) | 11, p. 51 | 249 | [2.15.7](#s2-15-7) |
 | Prussia, *Artikel der ceremonien und anderer kirchen ordnung*, 1525 (Early Evangelical) | 4, pp. 32, 37–38 | 1832, 1833 | [2.4.4](#s2-4-4), [2.6.3](#s2-6-3), [2.12.1](#s2-12-1), [2.13.2](#s2-13-2) |
+| Wittenberg, *Wie es einer zeit mit den ceremonien der messe gehalten*, 1525 (Early Evangelical) | 1, p. 698 | 147 | [2.15.10](#s2-15-10) |
 | Wittenberg, Luther, *Deutsche Messe und ordnung gottis diensts*, 1526 | 1, p. 14 | 3 | [2.3.3](#s2-3-3) |
 | Schwäbisch Hall, *Kirchenordnung*, 1527 | 17/1, p. 49 | 755 | [2.15.3](#s2-15-3) |
 | Brandenburg-Nürnberg, *Kirchenordnung*, 1533 | 11, pp. 196–197, 198 | 270 | [2.4.3](#s2-4-3), [2.13.2](#s2-13-2) |
@@ -9309,20 +9447,27 @@ where it is quoted. Orders cited only in the text and tables can be found throug
 | Schwäbisch Hall, draft order of service, 1535 | 17/1, p. 102 | 760 | [2.15.3](#s2-15-3) |
 | Pomerania, *Kirchenordnung*, 1542 | 4, p. 356 | 1859 | [2.6.2](#s2-6-2) |
 | Regensburg, *Wahrhaftiger Bericht*, 1542 | 13, p. 393 | 432 | [2.13.2](#s2-13-2) |
-| Strasbourg, *Gottesdienstordnung*, 1542 (Moderate Reformed) | 20/1, p. 330 | 1311 | [2.15.9](#s2-15-9) |
+| Strasbourg, *Gottesdienstordnung*, 1542 (Moderate Reformed) | 20/1, pp. 330, 331 | 1311 | [2.15.9](#s2-15-9), [2.15.10](#s2-15-10) |
 | Braunschweig-Wolfenbüttel, *Christlike kerken-ordeninge*, 1543 | 6/1, pp. 54, 55 | 1972 | [2.6.1](#s2-6-1), [2.7.2](#s2-7-2) |
 | Albertine Saxony, *Die Cellischen Ordnungen*, 1545 | 1, p. 301 | 33 | [2.12.1](#s2-12-1) |
 | Palatinate, *Gemaine maß, die kirchen- und gottesdinst anzurichten*, 1546 | 14, pp. 96–97 | 472 | [2.4.5](#s2-4-5) |
 | Transylvania, *Kirchenordnung* (German), 1547 | 24, p. 244 | 1669 | [2.14](#s2-14) |
+| Augsburg, report of a celebration of the Supper, 1548 (Moderate Reformed) | 12, p. 94 | 340 | [2.15.10](#s2-15-10) |
 | Mecklenburg, *Kirchenordnung*, 1552 | 5, p. 199 | 1922 | [2.10.1](#s2-10-1) |
+| Waldeck, *Kirchenordnung*, 1556 | 9, p. 248 | 2300 | [2.15.10](#s2-15-10) |
 | Danzig, first order of the Sunday Mass, 1557 | 4, p. 168 | 1844 | [2.15.2](#s2-15-2) |
+| Rappoltstein, Arnaud Banc's report, 1561 (Reformed) | 20/2, p. 141 | 1371 | [2.15.10](#s2-15-10) |
 | Palatinate, *Kirchenordnung*, 1563 (Reformed) | 14, p. 386 | 504 | [2.4.7](#s2-4-7) |
 | Hesse, *Kirchenordnung*, 1566 (Moderate Reformed) | 8, pp. 231, 242–243 | 2257 | [2.9.2](#s2-9-2), [2.15.5](#s2-15-5) |
 | Hesse, *Agende*, 1574 (Philippist) | 8, p. 411 | 2272 | [2.9.4](#s2-9-4) |
 | Nassau-Dillenburg, *Agende*, 1575 (Philippist) | 10, p. 151 | 182 | [2.15.3](#s2-15-3) |
 | Synod of Petrikau, 1–3 June 1578 (Sandomierz consensus) | 4, p. 263 | 1846 | [2.15.3](#s2-15-3) |
+| Electoral Saxony, *Kirchenordnung*, 1580 | 1, p. 430 | 44 | [2.15.10](#s2-15-10) |
+| Hohenlohe, order against veiling at the Supper, 1592 | 15, p. 627 | 625 | [2.15.10](#s2-15-10) |
 | Hof, *Ordo ecclesiasticus*, 1592 | 11, p. 472 | 294 | [2.6.2](#s2-6-2) |
+| Ysenburg-Birstein, *Kirchenordnung*, 1598 (Reformed) | 10, p. 645 | 231 | [2.15.10](#s2-15-10) |
 | Strasbourg, *Kirchenordnung*, 1598 | 20/1, p. 613 | 1344 | [2.13.2](#s2-13-2) |
+| Hanau-Münzenberg, draft of visitation questions, 1599 (Reformed) | 10, p. 433 | 208 | [2.15.10](#s2-15-10) |
 | Rothenberg, *Christliche vereinigung* of the ministers, 1618 | 13, p. 548 | 460 | [2.9.4](#s2-9-4) |
 
 <div style="page-break-before: always;"></div>
@@ -61252,7 +61397,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 
 - Babst, Valentin — [10.11.3](#s10-11-3)
 - Bader, Johannes — [1.28.1](#s1-28-1)
-- Banc, Arnaud — [1.31.3](#s1-31-3), [15.11.6](#s15-11-6), [15.13](#s15-13), [19.11.4](#s19-11-4)
+- Banc, Arnaud — [1.31.3](#s1-31-3), [2.15.10](#s2-15-10), [2.16](#s2-16), [15.11.6](#s15-11-6), [15.13](#s15-13), [19.11.4](#s19-11-4)
 - Barnim IX, Duke of Pomerania — [1.9.4](#s1-9-4)
 - Bernhard, Prince of Anhalt — [1.7.13](#s1-7-13), [12.4.5](#s12-4-5), [12.7.1](#s12-7-1), [12.10.6](#s12-10-6), [12.16](#s12-16), [14.7.4](#s14-7-4), [14.9](#s14-9), [14.10](#s14-10), [17.10.6](#s17-10-6)
 - Beust, Joachim von — [15.11.5](#s15-11-5)
@@ -61276,7 +61421,8 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 
 <a id="per-c"></a>**C**
 
-- Calvin, John — [Introduction](#repo-prayers-findings), [6.3](#s6-3), [6.20](#s6-20), [18.7.3](#s18-7-3), [19.1.2](#s19-1-2), [19.7.3](#s19-7-3), [19.12](#s19-12), [19.13](#s19-13)
+- Calvin, John — [Introduction](#repo-prayers-findings), [2.15.10](#s2-15-10), [6.3](#s6-3), [6.20](#s6-20), [18.7.3](#s18-7-3), [19.1.2](#s19-1-2), [19.7.3](#s19-7-3), [19.12](#s19-12), [19.13](#s19-13)
+- Calvör, Caspar — [2.15.10](#s2-15-10)
 - Candidus, Pantaleon — [17.4.2](#s17-4-2), [17.9.2](#s17-9-2)
 - Capito, Wolfgang — [1.3.3](#s1-3-3), [1.30.1](#s1-30-1), [3.5.13](#s3-5-13), [7.5](#s7-5), [19.1.1](#s19-1-1), [19.6.1](#s19-6-1), [19.12](#s19-12), [19.13](#s19-13), [19.14](#s19-14)
 - Casimir, Margrave of Brandenburg-Kulmbach — [1.19.2](#s1-19-2)
@@ -61300,7 +61446,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Dentatus, Martin — [17.11.3](#s17-11-3)
 - Dietrich, Heinrich — [19.7.1](#s19-7-1)
 - Dietrich, Veit — [Introduction](#repo-prayers-scope), [1.19.5](#s1-19-5), [3.3.2](#s3-3-2), [3.3.8](#s3-3-8), [3.4.4](#s3-4-4), [3.5.2](#s3-5-2), [3.5.5](#s3-5-5), [3.7](#s3-7), [3.8](#s3-8), [4.3.1](#s4-3-1), [4.11](#s4-11), [4.12](#s4-12), [5.1](#s5-1), [5.4.4](#s5-4-4), [5.7](#s5-7), [5.8](#s5-8), [6.4](#s6-4), [6.8](#s6-8), [8.10.3](#s8-10-3), [8.14.6](#s8-14-6), [8.19](#s8-19), [10.1](#s10-1), [10.7.1](#s10-7-1), [10.8.2](#s10-8-2), [10.9.1](#s10-9-1), [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.14](#s10-14), [12.6.4](#s12-6-4), [12.8.3](#s12-8-3), [12.16](#s12-16), [13.1.2](#s13-1-2), [13.4.1](#s13-4-1), [13.8.3](#s13-8-3), [13.8.4](#s13-8-4), [13.8.6](#s13-8-6), [13.9.1](#s13-9-1), [13.17.1](#s13-17-1), [13.18.4](#s13-18-4), [13.21.2](#s13-21-2), [13.22.5](#s13-22-5), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.4.5](#s14-4-5), [14.9](#s14-9), [14.10](#s14-10), [16.7.1](#s16-7-1), [16.9.2](#s16-9-2), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11)
-- Döber, Andreas — [1.19.1](#s1-19-1), [2.1](#s2-1), [2.4.8](#s2-4-8), [2.10.3](#s2-10-3), [2.13.2](#s2-13-2), [2.15.7](#s2-15-7), [2.15.10](#s2-15-10), [2.16](#s2-16), [Chapter 3](#ch3), [3.1](#s3-1), [3.2](#s3-2), [3.3.1](#s3-3-1), [3.3.2](#s3-3-2), [3.3.4](#s3-3-4), [3.3.5](#s3-3-5), [3.3.7](#s3-3-7), [3.4.1](#s3-4-1), [3.4.2](#s3-4-2), [3.4.3](#s3-4-3), [3.4.4](#s3-4-4), [3.4.5](#s3-4-5), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.4](#s3-5-4), [3.5.5](#s3-5-5), [3.7](#s3-7), [3.8](#s3-8), [4.2](#s4-2), [4.A](#s4-a), [4.A.16](#s4-a-16), [5.1](#s5-1), [5.5.2](#s5-5-2), [5.6.4](#s5-6-4), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.3.2](#s7-3-2), [7.5](#s7-5), [7.5.1](#s7-5-1), [7.7](#s7-7), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.8.7](#s7-8-7), [7.8.11](#s7-8-11), [7.11](#s7-11), [7.11.3](#s7-11-3), [7.15.4](#s7-15-4), [8.5.3](#s8-5-3), [8.19](#s8-19)
+- Döber, Andreas — [1.19.1](#s1-19-1), [2.1](#s2-1), [2.4.8](#s2-4-8), [2.10.3](#s2-10-3), [2.13.2](#s2-13-2), [2.15.7](#s2-15-7), [2.15.11](#s2-15-11), [2.16](#s2-16), [Chapter 3](#ch3), [3.1](#s3-1), [3.2](#s3-2), [3.3.1](#s3-3-1), [3.3.2](#s3-3-2), [3.3.4](#s3-3-4), [3.3.5](#s3-3-5), [3.3.7](#s3-3-7), [3.4.1](#s3-4-1), [3.4.2](#s3-4-2), [3.4.3](#s3-4-3), [3.4.4](#s3-4-4), [3.4.5](#s3-4-5), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.4](#s3-5-4), [3.5.5](#s3-5-5), [3.7](#s3-7), [3.8](#s3-8), [4.2](#s4-2), [4.A](#s4-a), [4.A.16](#s4-a-16), [5.1](#s5-1), [5.5.2](#s5-5-2), [5.6.4](#s5-6-4), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.3.2](#s7-3-2), [7.5](#s7-5), [7.5.1](#s7-5-1), [7.7](#s7-7), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.8.7](#s7-8-7), [7.8.11](#s7-8-11), [7.11](#s7-11), [7.11.3](#s7-11-3), [7.15.4](#s7-15-4), [8.5.3](#s8-5-3), [8.19](#s8-19)
 - Döberlein, Wolfgang — [13.14.3](#s13-14-3)
 - Dressler, Gallus — [4.10.4](#s4-10-4), [13.14.3](#s13-14-3)
 
@@ -61351,6 +61497,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Georg Ernst, Count of Henneberg — [1.7.9](#s1-7-9), [3.5.3](#s3-5-3), [3.8](#s3-8), [5.4.2](#s5-4-2), [5.9](#s5-9), [6.8](#s6-8), [10.12.7](#s10-12-7), [10.14](#s10-14), [11.14](#s11-14), [12.2.3](#s12-2-3), [12.6.3](#s12-6-3), [13.2.3](#s13-2-3), [13.4.3](#s13-4-3), [13.25](#s13-25), [18.6.2](#s18-6-2), [18.18](#s18-18), [18.19](#s18-19), [19.5.2](#s19-5-2), [19.13](#s19-13), [19.14](#s19-14)
 - Georg Friedrich, Count of Hohenlohe — [13.14.2](#s13-14-2)
 - Georg Johann, Count Palatine of Veldenz — [6.5](#s6-5), [6.6](#s6-6)
+- Gerhard, Johann — [2.15.10](#s2-15-10)
 - Gernand, Johannes — [17.5.4](#s17-5-4)
 - Geschmus, Augustin — [10.9.3](#s10-9-3), [10.9.7](#s10-9-7)
 - Gesius, Bartholomäus — [8.A.1](#s8-a-1)
@@ -61671,7 +61818,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Zindel, Christian — [1.17.1](#s1-17-1), [17.11.3](#s17-11-3), [17.13](#s17-13)
 - Zuleger, Wenzel — [1.22.1](#s1-22-1), [15.2.1](#s15-2-1), [15.7.5](#s15-7-5), [15.13](#s15-13)
 - Zwick, Johannes — [1.3.3](#s1-3-3), [1.25.3](#s1-25-3)
-- Zwingli, Huldrych — [1.3.7](#s1-3-7), [18.7.3](#s18-7-3)
+- Zwingli, Huldrych — [1.3.7](#s1-3-7), [2.15.10](#s2-15-10), [18.7.3](#s18-7-3)
 <!-- Index of persons end -->
 
 <div style="page-break-before: always;"></div>

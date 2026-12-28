@@ -65,6 +65,8 @@ PERSONS = [
     ('Micron, Marten', [r'Micron', r'Marten Micron', r'Martin Micron']),
     ('Lasco, John a', [r'John a Lasco', r'Johannes a Lasco', r'a Lasco', r'Lasco']),
     ('Calvin, John', [r'Calvin(?!ist|ism)']),
+    ('Calvör, Caspar', [r'(?:Caspar )?Calvör']),
+    ('Gerhard, Johann', [r'Johann Gerhard']),
     ('Zwingli, Huldrych', [r'Zwingli(?!an)']),
     ('Knox, John', [r'John Knox', r'Knox']),
     ('Hus, John', [r'John Hus', r'Hus', r'Huß', r'Huss', r'Hussen', r'Hussens', r'Johann Hussen?',
