@@ -33,11 +33,13 @@ CODES = {'WH': 'KELG'}
 # Apostles' Creed (1668), "Wir glauben all an einen Gott, Vater", whose German the index records
 # only as far as it opens like Luther's creed hymn, "Wir gläuben all' an einen Gott" (TLH 251); "Christ the Lord
 # Is Risen Again" (TLH 190, TLHy 334) is Michael Weisse's Easter hymn of the Bohemian Brethren (1531), "Christus ist
-# erstanden, von des Todes Banden", in Catherine Winkworth's version, not the Easter Leise, "Christ ist erstanden"
+# erstanden, von des Todes Banden", in Catherine Winkworth's version, not the Easter Leise, "Christ ist erstanden"; "Creator
+# Spirit, by Whose Aid" (LSB 500, TLH 236) is Dryden's paraphrase, whose Latin the TLH Handbook records
 NOT_ITS_ORIGINAL = {
  'TLH 200': "Medley's English hymn, not a translation",
  'TLH 252': "Clausnitzer's hymn on the Apostles' Creed, which opens as Luther's creed hymn does",
  'TLH 190': "Weisse's Christus ist erstanden (1531), which opens as the Easter Leise does",
+ 'LSB 500': "Dryden's Creator Spirit, by whose aid, a free paraphrase of the Veni creator Spiritus, kept as a hymn of its own",
  'LSB 630': "Thomas Aquinas's hymn of the Body of Christ, which opens as Fortunatus's Pange lingua gloriosi does",
 }
 _not_its_original = None

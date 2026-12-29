@@ -51,7 +51,7 @@ NAMED = ('certain', 'probable')
 ENGLISH_LUTHERAN = {
  'Augustana Service Book and Hymnal, Supplement (2022)', 'Church Book (1868)', 'Common Service Book (1918)',
  'ELH chief hymns (Bethany Lutheran College)', 'Eckardt, The Lutheran Propers', 'Gehrke',
- 'Henkel, Church Hymn Book (1838)', 'Hymn of the Week (SBH, 1965)', 'Judisch', 'Krusemark, Even Year', 'Krusemark, Every Year',
+ 'Handbook to The Lutheran Hymnal (1942)', 'Henkel, Church Hymn Book (1838)', 'Hymn of the Week (SBH, 1965)', 'Judisch', 'Krusemark, Even Year', 'Krusemark, Every Year',
  'Krusemark, Odd Year', 'Krusemark, Year A', 'Krusemark, Year B', 'Krusemark, Year C',
  'LCMS Synod selections (2016-17)', 'LCMS hymn suggestions (2024-25)', 'LSB Hymnal Committee', 'Lutheran Book of Worship (1978)',
  'Lutheran Service Book (2006)', 'Lutheran Worship (1982)', 'MC (private scheme)',

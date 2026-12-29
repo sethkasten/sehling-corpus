@@ -867,9 +867,14 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   - LCMS Worship's hymn suggestions for the one-year lectionary, 2024-25, by their places in the service.
   - the two hymns of the week of each Sunday and holy day in the Evangelical Church in Germany's "Ordnung gottesdienstlicher
     Texte und Lieder" (2018), from the Amtsblatt der VELKD, pp. 570-578.
-  hymns.db has all their rows, hymns.xlsx those of WORKBOOK_PARTS. New to the database: the three-year lectionary's
+  hymns.db has all their rows. New to the database: the three-year lectionary's
   Propers, the days of St Joseph, St Timothy and St James of Jerusalem, 'Christian Education', and Germany's two days of
   remembrance (27 Jan and 9 Nov).
+- "The Handbook to The Lutheran Hymnal" (W. G. Polack; St. Louis: Concordia, first published in 1942), pp. 612-614, its
+  "Table of Hymns for the Feasts, Festivals, and Sundays of the Church-Year": for the Epistle and for the Gospel of each
+  day (reading; the text itself is in the column lesson) two to nine hymns of The Lutheran Hymnal, by number, in
+  ascending order. Read from the photographs Hymnal Index/Hymnary Tables and PDFs/TLH/HOTD1-3.webp; first lines from the
+  hymnal's index. For Trinity 17's Epistle it prints "251-2", taken as 251 and 252.
 
 Each row gives the first line, a literal English gloss and, where the text shows it, the hymn it
 translates or is: 'certain' (word for word, or line for line in the same metre) or 'probable' (it
@@ -1066,6 +1071,8 @@ LISTS = [
      'its lists of hymns for the Epistles and Gospels', set()),
     ('Common Service Book (1918)', 'Common_Service_Book_1918_Table.csv',
      'its table of hymns for the Sundays and festivals', set()),
+    ('Handbook to The Lutheran Hymnal (1942)', 'TLH_Handbook_Table_of_Hymns.csv',
+     'its table of hymns for the feasts, festivals and Sundays', {'Holy Monday', 'Holy Tuesday', 'Holy Wednesday'}),
     ('Swedish Gospel book (1921)', 'Swedish_1921_Evangeliebok.csv', 'its hymns after the High Mass texts',
      {'Day of Repentance (Bußtag)', 'Missions'}),
     ('Swedish handbook proposal (1938)', 'Swedish_1938_Handbook_Proposal.csv',
@@ -1205,6 +1212,7 @@ SWEDISH_1819 = 'Swedish Psalmbok (1819)'
 # eight lists of the twentieth and twenty-first centuries
 OHIO_1908 = 'Ohio Synod Evangelical Lutheran Hymnal (1908)'
 COMMON_SERVICE = 'Common Service Book (1918)'
+TLH_HANDBOOK = 'Handbook to The Lutheran Hymnal (1942)'
 SWEDISH_1921 = 'Swedish Gospel book (1921)'
 SWEDISH_1938 = 'Swedish handbook proposal (1938)'
 ELH = 'ELH chief hymns (Bethany Lutheran College)'
@@ -1219,6 +1227,7 @@ NOERDLINGEN_1579 = 'Sehling 12, VIII.7 (Nördlingen, Kirchenordnung, 1579), pp. 
 HOHENLOHE = 'Sehling 15, Nr. 54 (Hohenlohe, Schul- und Gesangsordnung, 1596), pp. 641-660'
 NO_SCAN = {MANCELIUS, HOF, ZWEIBRUECKEN, HEILBRONN, NOERDLINGEN_1579, HOHENLOHE} # read in a transcription without page images, or cited by Sehling's pages: the book's page alone
 WEB = {ELH, SWEDISH_1921}  # read as text on the web: the hymn's number, and the web edition's page where it has pages
+PHOTOS = {TLH_HANDBOOK}    # read from photographs of the pages: the hymn's number and the book's page
 # the places in the service of the lists whose CSV has more than is loaded: of the Dresden court chapel's chorales,
 # for now only the one after the Epistle, the de tempore hymn of the Saxon order (its other places may come later)
 PARTS = {DRESDEN: ('after the Epistle',), KINGO: ('after the Epistle',)}
@@ -1256,7 +1265,7 @@ def source(witness, via, e):
         page = f'page missing from the scan; 1899 printing, PDF p. {e["pdf_page_1899"]}'
     elif witness in NO_SCAN:
         return f'{witness} (via {via}; item {e["seq"]}, {series}p. {e["page"]})'
-    elif witness in WEB:
+    elif witness in WEB | PHOTOS:
         return f'{witness} (via {via}; item {e["seq"]}, {series}no. {e["number"]}{", p. " + e["page"] if e["page"] else ""})'
     else:
         page = 'page missing from the scan'

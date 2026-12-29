@@ -120,24 +120,6 @@ LISTS = [
     ('The 1662 Book of Common Prayer: International Edition (2021)', 'BCP_1662_International_Index.csv',
      'its liturgical index of hymns, the Epistles and Gospels', set()),
 ]
-# of the lists that name several places in the service, the uses that the workbooks take (export_xlsx.load);
-# hymns.db has them all
-SERMON = 'Morning, before the sermon'
-MORNING = ('Morning, first hymn', 'Morning, second hymn', 'Morning, third hymn')
-WORKBOOK_USES = {
-    'Horne, A Manual of Parochial Psalmody (1829)': (SERMON,),
-    'Rorison, Hymns Adapted to the Church Services (1860)': (SERMON,),
-    'Romaine, An Essay on Psalmody (1775)': ('Morning, first psalm', 'Morning, second psalm'),
-    'Woodford, Hymns, arranged for the Sundays and Holy-days (1855)': MORNING + ('',),        # '': its hymn for Ember Week
-    'Darling, Hymns for the Church of England (1860)': ('First hymn',),
-    'Carlyle, A Manual of Psalmody (1861)': MORNING + ('',),                                  # '': its holy days' hymns
-    'A Church Hymn Book, Toronto (1863)': MORNING,
-    'Mercer, The Church Psalter and Hymn Book (1864)': MORNING,
-    'Green, A Book of Church Hymns (1865)': ('Morning', ''),            # Advent's three are marked morning, any time, evening
-    'Alford, The Year of Praise (1867)': ('First hymn, the Introit', ''),               # '': the days with one hymn
-    'Book of Common Praise (1908)': ('',),                              # not those for solos or anthems of small choirs
-    'Living Church Annual, Table of Hymns (1914)': MORNING + ('Morning, fourth hymn',),
-}
 WITNESSES = {w for w, _c, _v, _n in LISTS}
 NAMED = ('certain', 'probable')
 
@@ -180,11 +162,6 @@ def name(src):
     if e['original'] and e['confidence'] in NAMED:
         return e['original']
     return e.get('named_as') or None
-
-def in_workbooks(src):
-    """whether export_xlsx.py takes the row: of a list with several places in the service, only some"""
-    uses = WORKBOOK_USES.get(src.split(' (via')[0])
-    return uses is None or _entry(src)['use'] in uses
 
 def check(witness, es, known, new_days):
     if traditions.tradition(witness) != 'Anglican':
