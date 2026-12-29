@@ -73,7 +73,7 @@ def load(everything=False, whole=False):
     -- or merely under a different capitalisation -- collapses to one row. everything: every
     row of hymns.db, before chief_hymns.py has marked them. whole: every row, marked, for the sheets of hymns.xlsx;
     without it the rows of the lists that name several places in the service are those of the chief hymn's place, or
-    the nearest to it, which Appendix 8.A (appendix_8a.py) and the Anglican workbook take."""
+    the nearest to it, which Appendix 8.A (appendix_8a.py) takes."""
     db = sqlite3.connect(DB)
     canon = {}
     for printed, c, src in db.execute('SELECT printed_title, canonical_title, source FROM attestations'):
@@ -97,8 +97,6 @@ def load(everything=False, whole=False):
             continue                        # of the postil's songs, only the day's
         elif wit in merge_hymnals.WORKBOOK_PARTS and merge_hymnals._entry(src)['part'] not in merge_hymnals.WORKBOOK_PARTS[wit]:
             continue                        # of the places in the service, only the chief hymn's
-        elif wit in merge_anglican.WORKBOOK_USES and not merge_anglican.in_workbooks(src):
-            continue                        # of the places in the service, only the morning's before the sermon
         ident = canon.get((norm(orig), src))
         # Te Laudamus, LBW, the SBH's Hymn of the Week and Krusemark name their hymns by number, and the
         # Augustana Service Book and Hymnal's Supplement by the number of the same text in another hymnal:
@@ -897,6 +895,10 @@ def main():
          'book and is read as 493, the hymn on the healing of the deaf man). The Common Service Book\'s Table IX gives many '
          'hymns, and ranges of the book, to each of 68 Sundays and festivals (1,579 rows, the ranges hymn by hymn), in '
          'groups whose meaning it does not explain.', BODY),
+        ('Handbook to The Lutheran Hymnal (1942): W. G. Polack\'s handbook (pp. 612-614), its "Table of Hymns for the Feasts, '
+         'Festivals, and Sundays of the Church-Year", one witness: two to nine hymns for the Epistle and as many for the Gospel '
+         'of each of 73 days, 765 rows, each keyed Epistle or Gospel; by number in The Lutheran Hymnal (1941) in ascending order, so '
+         'that none is first or called the chief hymn; first lines from the hymnal\'s index; named by the index\'s rows.', BODY),
         ('Swedish Gospel book (1921), Swedish handbook proposal (1938): two Swedish witnesses. The Gospel book, "Evangelier '
          'och epistlar", read in the hymnal\'s printing of 1932, sets a hymn after each text of the High Mass, the old Gospel '
          'and two series of new texts: 273 rows on 74 days, 103 of them for the old Gospel, all chief hymns, since each text has one. The handbook committee\'s proposal (SOU 1938:2) gives each of 74 days an entrance hymn and a gradual hymn: '

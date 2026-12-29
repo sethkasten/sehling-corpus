@@ -449,7 +449,7 @@ def plan(con, layout, merge_kelg=()):
                 and all(t in elgbs_lines for t in title.split(" / "))):
             updates[hymn_id][layout.original] = None
             updates[hymn_id][layout.language] = None
-    filled = set()  # rows given an original here, by TLHy before TL
+    filled = set()  # rows given an original here, by TLH before TLHy before TL
 
     def originals_of(code, table):
         """{number: (original title or None if not trusted, language)} for translations."""
@@ -464,7 +464,7 @@ def plan(con, layout, merge_kelg=()):
     def fill_originals(code, originals):
         row_numbers = defaultdict(set)
         for hymn_id, n, suffix in con.execute(
-            "SELECT hymn_id, number, suffix FROM hymn_numbers WHERE hymnal_code = ?", (code,)
+            "SELECT hymn_id, number, suffix FROM hymn_numbers WHERE hymnal_code = ? AND is_page = 0", (code,)
         ):
             row_numbers[hymn_id].add(link_number(n, suffix) if code in LETTERED_HYMNALS else n)
         for hymn_id, n in con.execute(
@@ -495,6 +495,7 @@ def plan(con, layout, merge_kelg=()):
                 row[layout.original] = titles
         return row
 
+    fill_originals("TLH", originals_of("TLH", "tlh_originals"))
     tlhy_originals = originals_of("TLHy", "tlhy_originals")
     fill_originals("TLHy", tlhy_originals)
     for n, first_line in con.execute(

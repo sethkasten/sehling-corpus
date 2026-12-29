@@ -1795,7 +1795,7 @@ where a church order, a hymnal or a later list assigns a hymn to a particular Su
 occasion. [Chapter 8](#ch8) treats where and how hymns were sung. The database holds the tables
 of hymns by day, and [Appendix 8.A](#s8-a) condenses the German ones that were made before 1623.
 
-The database holds 60,083 prescriptions from 201 witnesses, in two layers that must be kept apart.
+The database holds 60,848 prescriptions from 202 witnesses, in two layers that must be kept apart.
 Thirty-nine of the witnesses are Anglican lists, loaded for comparison and flagged so; the rest are Lutheran.
 Many lists offer several hymns for a day, or name a song for every place in the service, so a column marks
 the 9,424 prescriptions that give a day its chief hymn. A hymn is so marked where its list says so, by its place in the service or
@@ -1811,7 +1811,7 @@ sung with the Wednesday or Friday sermon at Hof, in Pfalz-Zweibrücken or in Hoh
   Heilbronn are given by their places too. Naumburg and Weissenfels
   come nearest to the later table of one hymn for each Sunday. The word *Hauptlied* does not
   occur in the corpus. It is later terminology.
-- **The hymnals and compilations.** 58,064 prescriptions come from other books and lists:
+- **The hymnals and compilations.** 58,829 prescriptions come from other books and lists:
   - Liliencron's concordance of fifteen hymnals of 1545–1694, Sunday by Sunday;
   - Ludecus's *Ordo cantionum Germanicarum* (1589);
   - the church order of Riga in its seventh edition (Riga, 1592), Briesmann's order of 1530 with the
@@ -2061,6 +2061,8 @@ sung with the Wednesday or Friday sermon at Hof, in Pfalz-Zweibrücken or in Hoh
     Service Book* (2006), in the one-year and the three-year lectionary; the hymns that the Missouri Synod suggests for the
     one-year lectionary of 2024–25, by their places in the service; and the two hymns of the week that the Evangelical Church
     in Germany has given each Sunday and holy day since Advent 2018;
+  - the table of hymns for the Epistle and the Gospel of each Sunday and feast in W. G. Polack's *The Handbook to The Lutheran
+    Hymnal* (St. Louis, first published in 1942);
   - for comparison, thirty-nine Anglican lists, flagged as such: George Wither's songs for the feasts,
     the saints' days, Rogation and the Ember weeks (*The Hymnes and Songs of the Church*, 1623), the psalms
     of the Old Version that *The Parish-Clerk's Guide* (1709) finds suited to the feasts and fasts, Thomas Ken's poems for the Sundays and

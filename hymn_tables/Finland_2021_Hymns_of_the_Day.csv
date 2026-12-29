@@ -11,7 +11,7 @@ seq,day_printed,number,stanzas,pdf_page,first_line,author,literal_english,origin
 10,3. adventtisunnuntai,259,,35,"Kiitetty Herra, joka kansallensa",Lars Stenbäck 1866,"Praised be the Lord, who to his people","Välsignad Gud, som Israel förlossat",Swedish,certain,Advent 3,,,,
 11,4. adventtisunnuntai,53,,43,Nuori neitsyt Maria,Eero Veneskoski 1969,The young virgin Mary,,,,Advent 4,,,,
 12,4. adventtisunnuntai,256,,43,"Kristus, Jumalan Poika, turvamme toivottu",Elisabeth Cruciger 1524,"Christ, Son of God, our longed-for refuge","Herr Christ, der einig Gotts Sohn",German,certain,Advent 4,"Herr Christ, der einig Gotts Sohn",,,
-13,4. adventtisunnuntai,260,,43,Niin suuresti on Jumala,Saksalainen 1586,So greatly has God,Also hat Gott die Welt geliebt,German,certain,Advent 4,,,,
+13,4. adventtisunnuntai,260,,43,Niin suuresti on Jumala,Saksalainen 1586,So greatly has God,Also hat Gott die Welt geliebt,German,certain,Advent 4,,LPC 45,God Loved the World So Heartily,"The German of 1586, ""daß er Christum hat geben"", to ""Ich ruf zu dir"" (LPC 45), not Paul Gerhardt's of the same opening."
 14,Jouluyö,21,,58,Enkeli taivaan lausui näin,Martti Luther 1535,The angel of heaven spoke thus,Vom Himmel hoch da komm ich her,German,certain,Christmas (Midnight),Vom Himmel hoch da komm ich her,,,
 15,Jouluyö,24,,58,"Kas, yöllä paimenille",Hemminki Maskulainen virsikirjaan 1605,"Behold, by night to the shepherds",,,,Christmas (Midnight),,,,
 16,Jouluyö,33,,58,Kun kansa yössä vaeltaa,Niilo Rauhala 1979,When the people walk in the night,,,,Christmas (Midnight),,,,
@@ -24,7 +24,7 @@ seq,day_printed,number,stanzas,pdf_page,first_line,author,literal_english,origin
 23,Tapaninpäivä (2. joulupäivä),141,,76,Ne jotka täällä uskossa,Säk. 1–4 Hemminki Maskulainen virsikirjaan 1605,Those who here in faith,,,,St Stephen (26 Dec),,,,
 24,Tapaninpäivä (2. joulupäivä),447,,76,"Kristus, valo maailman",Frederick Pratt Green 1969,"Christ, light of the world",Christ is the world's light,English,certain,St Stephen (26 Dec),,CW21 515,Christ Is the World's Light,
 25,Tapaninpäivä (2. joulupäivä),600,,76,Hyvyyden voiman ihmeelliseen suojaan,Dietrich Bonhoeffer 1944,Into the wondrous protection of the power of goodness,Von guten Mächten treu und still umgeben,German,certain,St Stephen (26 Dec),,ELW 626,By Gracious Pow'rs So Wonderfully Sheltered,
-26,Apostoli Johanneksen päivä (3. joulupäivä),260,,85,Niin suuresti on Jumala,Saksalainen 1586,So greatly has God,Also hat Gott die Welt geliebt,German,certain,St John the Evangelist (27 Dec),,,,
+26,Apostoli Johanneksen päivä (3. joulupäivä),260,,85,Niin suuresti on Jumala,Saksalainen 1586,So greatly has God,Also hat Gott die Welt geliebt,German,certain,St John the Evangelist (27 Dec),,LPC 45,God Loved the World So Heartily,"The German of 1586, ""daß er Christum hat geben"", to ""Ich ruf zu dir"" (LPC 45), not Paul Gerhardt's of the same opening."
 27,Apostoli Johanneksen päivä (3. joulupäivä),261,,85,"Oi iloitkaa, te kristityt",Martti Luther 1523,"O rejoice, you Christians","Nun freut euch, lieben Christen gmein",German,certain,St John the Evangelist (27 Dec),"Nun freut euch, lieben Christen gmein",,,
 28,Viattomien lasten päivä (4. joulupäivä),181,,90,Jumala täysi turva on,Sebald Heyden n. 1537,God is a full refuge,"Gott, unser Sterck und Zuversicht",German,certain,Holy Innocents (28 Dec),,,,
 29,Viattomien lasten päivä (4. joulupäivä),491,,90,"Oi Jumala, et hylkää pientä lasta",Jesper Swedberg 1694,"O God, you do not forsake a little child",,,,Holy Innocents (28 Dec),,,,

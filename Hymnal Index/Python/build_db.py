@@ -15,6 +15,9 @@ Sources
   tlhy_index.csv                         TLHy's index of first lines (TLHy.pdf pp. 670-679)
   tlh_1941.csv                           TLH titles, authors, translators and original first
                                          lines (Project Wittenberg), made by extract_tlh.py
+  tlh_originals.csv                      what TLH's translated hymns were translated from (the TLH
+                                         Handbook's Index of First Lines of Original Hymns, pp.
+                                         615-617), laid out like tlhy_originals.csv
   tlhy_originals.csv                     what TLHy's translated hymns were translated from
                                          (researched; see its source and note columns)
   kelg_english.csv                       English translations found for KELG hymns that WH
@@ -128,6 +131,8 @@ Schema
   elhb_hymns    ELHB index: number, title
   tlhy_index    TLHy index of first lines: number, first line, translator
                 ('alternate' marks a second index entry for the same hymn)
+  tlh_originals  tlh_originals.csv: each translated TLH hymn's original, laid out like
+                tlhy_originals
   tlhy_originals  tlhy_originals.csv: each researched TLHy hymn's original language,
                 first line and author, with confidence and source
   tlhy_status   view: each TLHy hymn with the master-index rows it was matched to,
@@ -220,6 +225,7 @@ WELS12_CSV = HERE / "WELS12" / "WELS12_index.csv"
 WELS12_TEXTS_CSV = HERE / "WELS12" / "WELS12_texts.csv"  # its hymn pages, made by fetch_wels12_texts.py
 WELS12_DECISIONS_CSV = HERE / "wels12_decisions.csv"  # which rows a WELS12 hymn is, decided by hand
 TITLE_CSVS = {code: HERE / code / f"{code}_index.csv" for code in ("TLH", "LW", "HS98")}
+TLH_ORIGINALS_CSV = HERE / "tlh_originals.csv"  # TLH's originals, from the TLH Handbook's index of them
 TLHY_ORIGINALS_CSV = HERE / "tlhy_originals.csv"  # researched originals of TLHy's translations
 KELG_ENGLISH_CSV = HERE / "kelg_english.csv"  # English versions of KELG hymns WH lacks
 OTHER_ENGLISH_CSV = HERE / "other_english.csv"  # English versions of hymns only WELS12 or the SSBs have
@@ -644,6 +650,17 @@ CREATE TABLE tlhy_index (            -- The Lutheran Hymnary (1913), index of fi
     alternate   INTEGER NOT NULL DEFAULT 0,  -- 1: a second index entry for the same hymn
     index_page  INTEGER,              -- printed page of the index
     note        TEXT
+);
+
+CREATE TABLE tlh_originals (         -- tlh_originals.csv, laid out like tlhy_originals
+    number         INTEGER PRIMARY KEY,  -- TLH number
+    language       TEXT,
+    original_title TEXT,
+    author         TEXT,
+    confidence     TEXT NOT NULL,
+    same_as        TEXT,
+    source         TEXT,
+    note           TEXT
 );
 
 CREATE TABLE tlhy_originals (        -- tlhy_originals.csv
@@ -1086,6 +1103,17 @@ def load_tlh_extra(con):
     for r in read_csv(TLH_EXTRA_CSV):
         con.execute("INSERT OR IGNORE INTO tlh_hymns (number, title) VALUES (?,?)",
                     (int(r["number"]), r["title"]))
+
+
+def load_tlh_originals(con):
+    """The originals of TLH's translations by the TLH Handbook's index; tlh_hymns takes
+    those tlh_1941.csv lacks."""
+    for r in read_csv(TLH_ORIGINALS_CSV):
+        con.execute("INSERT INTO tlh_originals VALUES (?,?,?,?,?,?,?,?)",
+                    (int(r["number"]), r["language"], r["original_title"], r["original_author"],
+                     r["confidence"], r["same_as"], r["source"], r["note"]))
+        con.execute("UPDATE tlh_hymns SET original_title = ? WHERE number = ? AND original_title IS NULL",
+                    (r["original_title"], int(r["number"])))
 
 
 def load_lsb(con):
@@ -2605,6 +2633,7 @@ def build():
     load_tlhy(con)
     load_tlh(con)
     load_tlh_extra(con)
+    load_tlh_originals(con)
     load_lsb(con)
     load_first_lines(con)
     load_wels12(con)
