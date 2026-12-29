@@ -3982,8 +3982,8 @@ Herr Jesu Christ" (p. 855)").
 **Reading.** Read from the scan's OCR, its misreadings put right, and checked on the page images. Every page is checked
 against the book's register of its songs, and where they disagree against its body and the register's image; 17 pages
 are the register's misprints, corrected (noted): on Easter 5 it gives "Kein größrer Trost kan seyn" p. 472 for 471. Two
-songs begin "Also hat Gott die Welt geliebt", nos. 756 and 757 on pp. 447 and 448; the three rows that give p. 448 keep
-their own first line.
+songs begin "Also hat Gott die Welt geliebt", nos. 756 and 757 on pp. 447 and 448; the three rows that give p. 448
+are named by the index's row for the second (*God Loved the World So Heartily*, LPC 45).
 
 `merge_hymnals.py` loads 879 rows on 87 days (`hymn_tables/Silesia_1787_Register.csv`), as the witness `Silesian hymnal
 (1787)`, with sources such as `Silesian hymnal (1787) (via its register of the songs on the Gospels and Epistles of the
@@ -5395,7 +5395,7 @@ feasts, festivals and Sundays; item 1, Epistle, no. 60, p. 612)`.
 - **A range.** The Epistle of Trinity 17 prints "251-2", taken as 251 and 252.
 - **Names.** The first lines are the hymnal's own. All the hymns are named by their number's row in the Lutheran Hymn Index, 123 rows by the
   lexicon's hymn on it.
-- **What it shows.** It has 399 hymns, 359 of them known from another Lutheran witness. Of its 761 hymn-and-day pairs 343 are in
+- **What it shows.** It has 399 hymns, 363 of them known from another Lutheran witness. Of its 761 hymn-and-day pairs 346 are in
   another list: the *Common Service Book* (97), the *Church Book* (76), the Ohio Synod's hymnal of 1908 (63) and *The Lutheran Hymnary* (54)
   come nearest. Only three days have one hymn for both readings: Holy Saturday (*O Traurigkeit*), Trinity 26 ("And will the
   Judge descend") and Trinity 27 (*Wachet auf*). It offers ELH's suggested chief hymn on 13 of the 63 days that both cover.
@@ -5986,7 +5986,7 @@ rules as the workbook; `hymn_links.py --check` compares them.
 
 ### `hymn_matches` — hymns that are another hymn in another language or spelling
 
-630 rows, `Hymn_Matches.csv` as a table: `hymn`, `same_as`, `confidence` (`certain` or `probable`) and `note`. The rows of
+643 rows, `Hymn_Matches.csv` as a table: `hymn`, `same_as`, `confidence` (`certain` or `probable`) and `note`. The rows of
 `hymn_prescriptions` have it applied already.
 
 ### `hymns` — the lexicon
@@ -6271,9 +6271,9 @@ Lutheran lists, the Anglican lists and both together:
 
 | | Lutheran | Anglican | Both |
 |---|---:|---:|---:|
-| **Chief**: the chief hymns alone | 4,301 | 1,525 | 5,776 |
-| **Chief + no part**: these and the hymns assigned to the day without a part of the service | 25,417 | 5,355 | 30,306 |
-| **All**: every hymn assigned to the day | 26,821 | 6,804 | 33,062 |
+| **Chief**: the chief hymns alone | 4,300 | 1,525 | 5,775 |
+| **Chief + no part**: these and the hymns assigned to the day without a part of the service | 25,406 | 5,353 | 30,292 |
+| **All**: every hymn assigned to the day | 26,809 | 6,802 | 33,047 |
 
 The figures are the sheets' rows. A hymn that both traditions give on a day is one row in the sheet of both.
 
@@ -6334,15 +6334,15 @@ hymn the English title known for it, not only the hymns of the lexicon.
    Herre Gott, begnade mich* "O Lord God, Be Gracious unto Me". This is all
    that a hymn of the lexicon without a title of its own takes.
 
-So 5,352 of the workbook's 10,444 hymns, and 46,787 of its 60,848
-prescriptions, have an English title: 194 hymns from the lexicon, 940 from
-the table (82 from the index, 590 from *Hymnoglypt*, 268 from other books), 4,101 whose own title
-is English, and 117 by rules 4 and 5.
+So 5,345 of the workbook's 10,431 hymns, and 46,858 of its 60,848
+prescriptions, have an English title: 194 hymns from the lexicon, 935 from
+the table (80 from the index, 587 from *Hymnoglypt*, 268 from other books), 4,100 whose own title
+is English, and 116 by rules 4 and 5.
 
 ### Hymns that are one hymn in two languages
 
 `hymn_tables/Hymn_Matches.csv` (`hymn`, `same_as`, `confidence`, `note`)
-names 630 hymns that are another hymn of the workbook in another language or
+names 643 hymns that are another hymn of the workbook in another language or
 spelling, and `export_xlsx.load()` counts such a hymn with the other, under
 its name and with its English title: Landstad's *Af Dybsens Nød jeg raabe maa* is
 *Aus tiefer Not schrei ich zu dir*, Heczko's *Kto w ufności i w miłości* is
@@ -6420,11 +6420,34 @@ Grundtvig, Spegel and Wallin, the Hungarian psalm songs, the Icelandic
 Gospel songs), for which no English version was found.
 
 The English title alone does not make two hymns one: only a row of
-`Hymn_Matches.csv` does. And one name can stand for more than one hymn: *Also hat Gott die
-Welt geliebt* is Gerhardt's hymn in the Elberfeld hymnal, a German hymn of
-1586 in the Finnish book of 2021 and an unnamed one in Fiedler's, so it has
-no English title. The Swedish *Så högt haar Gudh oß til stoor frögd* (61 rows) comes, by *Tunes and
-Texts*, from a German hymn that opens with the same line, but it is not joined to a name that several hymns share.
+`Hymn_Matches.csv` does. And one name can stand for more than one hymn. *Also hat Gott die
+Welt geliebt* opens three. Gerhardt's (*das merke, wer es höret*) is the one in the Elberfeld hymnal and, its stanzas compared, in
+Fiedler's (*Tak Pan Bóg świat umiłował, dziwuj*). An older hymn, *daß er Christum hat geben*, sung to *Ich ruf zu dir, Herr Jesu
+Christ*, is *God Loved the World So Heartily* (LPC 45); it is the one in the Silesian and Marburg hymnals and the Finnish book of
+2021, and the Swedish *Så högt haar Gudh oß til stoor frögd* (61 rows) translates it. The third (*daß er uns seinen Sohn hergibt*) is
+*God Loved the World So That He Gave* (TLH 245). Lauban's and Dresden's lists print too little of the line to tell, and
+stay apart.
+
+**Originals from the TLH Handbook.** Its Index of First Lines of Original Hymns gave the Lutheran Hymn Index 347 originals
+(`Hymnal Index/README.md`, step 26). They were compared, in December 2026, with every hymn name and printed line of the workbook,
+in modern spelling, and the likely pairs read beside the texts. Eight hymns stood under two names and are joined:
+
+| In the lists | Is the hymn |
+|---|---|
+| *Narodził się Chrystus Pan* (Heczko) | *Let Our Gladness Have No End* (TLH 86) |
+| *Czas radości, wesołości* (Heczko) | *Let Our Gladness Banish Sadness* (TLH 82) |
+| *Jezu Chryste, Panie miły* (Heczko, Ingria) | *Jesus Christ, Our Lord Most Holy* (TLH 169) |
+| *Wěřjme w wšemohaucýho Otce* (*Cithara Sanctorum*) | *In One True God We All Believe* (TLH 253) |
+| *O Lue fra Guds Kierlighed!* (Guldberg, the Norwegian Synod) | *Holy Spirit, God of Love* (TLH 230) |
+| *Felix dies* (Stretton) | *O Blessed Day When First Was Poured* (TLH 115) |
+| *Höret, ihr eltern, Christus spricht* (Gotha, Meiningen) | *Ye Parents, Hear What Jesus Taught* (TLH 630) |
+| *Christ the Lord Is Risen Today; Alleluia* | *Victimae paschali laudes* (TLH 191) |
+
+The same search found three hymns that stood twice under one English title, and joined them: Franzén's *Bereden väg för Herran!* (*Prepare
+the Royal Highway*), Neumeister's *Also hat Gott die Welt geliebet* (*God Loved the World So That He Gave It*) and Runge's *Der Herr
+hat alles wohl gemacht*, which the Magdeburg hymnal begins at its second stanza (*The Lord Our God Does All Things Well*).
+Lines that open like an original of the Handbook but go on otherwise stay apart: *Es ist vollbracht* in Lauban's and Kern's lists is a Good
+Friday hymn, not the burial hymn of TLH 599.
 
 ### Links from *Tunes and Texts*
 

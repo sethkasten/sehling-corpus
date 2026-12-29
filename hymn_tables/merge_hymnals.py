@@ -617,8 +617,8 @@ transcribed in the CSVs of LISTS. Run it after merge_ingemann.py.
   reading) it names the parts of the book, which are in the note of the day's rows, songs by first line and page, and
   single stanzas ("Aus dem Liede: ... v. 9"), which are named as the hymn they belong to (noted). Every page is checked
   against the book's register of its songs, and where they disagree against its body; 17 misprints are corrected
-  (noted). Two songs on pp. 447 and 448 begin "Also hat Gott die Welt geliebt", and the rows of p. 448 keep their own
-  first line. Read from the scan's OCR and checked on the page images; named as the Dresden hymnal's songs are.
+  (noted). Two songs on pp. 447 and 448 begin "Also hat Gott die Welt geliebt", and the rows of p. 448 are named by
+  the index's row for the second (LPC 45). Read from the scan's OCR and checked on the page images; named as the Dresden hymnal's songs are.
 - The Cithara Sanctorum of 1737, Juraj Tranovský's Czech hymnal (Leipzig, 1737; Franckesche Stiftungen, Halle, VD18
   10750436-001; "PDF p." of these rows is the page's place in the Stiftungen's scan of the whole book): its first
   register ("I. Regstřjk ... podle Ewangelium, Epištoly a Katechysmu", PDF pp. 1535-1549). For the Gospel and the
