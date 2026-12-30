@@ -979,6 +979,19 @@
     - [10.10.5 The catechism in the morning service](#s10-10-5)
     - [10.10.6 The Reformed catechism service](#s10-10-6)
     - [10.10.7 The ordo compared](#s10-10-7)
+    - [10.10.8 The catechism through the year](#s10-10-8)
+      - [10.10.8.1 The ordinary course, and how long it took](#s10-10-8-1)
+      - [10.10.8.2 Four seasons of two weeks: Bugenhagen's plan](#s10-10-8-2)
+      - [10.10.8.3 At the Ember seasons and the quarter days](#s10-10-8-3)
+      - [10.10.8.4 One week, a part a day](#s10-10-8-4)
+      - [10.10.8.5 Three or four weeks, sermon by sermon](#s10-10-8-5)
+      - [10.10.8.6 Once or twice a year](#s10-10-8-6)
+      - [10.10.8.7 One course spread over a season or the year](#s10-10-8-7)
+      - [10.10.8.8 Mansfeld's hymns for the catechism](#s10-10-8-8)
+      - [10.10.8.9 Lent and the yearly examination](#s10-10-8-9)
+      - [10.10.8.10 The Palatinate's ten Sundays (Reformed)](#s10-10-8-10)
+      - [10.10.8.11 The catechism in the calendar](#s10-10-8-11)
+      - [10.10.8.12 What the schemes show](#s10-10-8-12)
   - [10.11 The music](#s10-11)
     - [10.11.1 The old chant kept](#s10-11-1)
     - [10.11.2 The new chant books: Spangenberg and Lossius](#s10-11-2)
@@ -29851,7 +29864,8 @@ The chapter asks:
 - [§10.9](#s10-9) follows the Office of the Dead, the vigil sung for the departed: what it was,
   why and how it was abolished, and what of it survived at funerals.
 - [§10.10](#s10-10) describes the catechism service: its origins, hour and length, and its order in the
-  Lutheran and Reformed churches, with a comparative table.
+  Lutheran and Reformed churches, with a comparative table. Every scheme that fixes the parts of the
+  catechism to weeks, days or seasons of the year is printed whole ([§10.10.8](#s10-10-8)).
 - [§10.11](#s10-11) deals with the music.
 - [§10.12](#s10-12) gathers the ceremonial of the offices and the catechism service: kneeling, the Litany
   before the altar, the two choirs, the place of the lesson, the children set in order, and the
@@ -29992,6 +30006,10 @@ the vigil, an office of Vespers, Matins and Lauds for the departed, endowed and 
   said by the pastor or recited by boys; one part expounded in course; the children examined by
   question and answer; a prayer, often for the children; hymn and blessing (Neckarbischofsheim
   1560; Hesse 1566, Moderate Reformed; Lippe 1571).
+- **Through the year** ([§10.10.8](#s10-10-8)). The Sunday course went on part by part, and was begun
+  again whenever it was ended. "Four times a year" meant something else: the whole catechism preached
+  through in one or two weeks, in four fixed seasons (Braunschweig 1528, Wittenberg 1533) or at the
+  Ember days (Torgau 1529, Pomerania 1569).
 - **The Reformed form.** The Heidelberg Catechism was divided into Sundays; the youth recited
   the portion and the minister expounded the next, preaching it through yearly (Palatinate
   1563). Hanau (1609, Reformed) examined the young in five classes, and kept the adults back
@@ -31604,7 +31622,8 @@ Mondays, Wednesdays, Fridays and Saturdays, therefore, they shall sing at the da
 psalms following.
 
 Nördlingen took over the scheme and its themes, and added a fifth psalm to most of the seasons
-(Sehling 12, pp. 327–328).
+(Sehling 12, pp. 327–328). Its order of ceremonies for St George's was drawn up by Kaspar Löner in
+1544 and revised in 1555; the tables printed here are those of the revision (Sehling 12, p. 317).
 
 | Season | Theme | Naumburg, 1537/38 | Nördlingen, 1555 |
 |---|---|---|---|
@@ -32789,8 +32808,9 @@ that nearly every order prescribes. It took three forms:
 
 The Reformed orders built a fourth form on the same plan: the catechism divided into Sundays,
 the youth reciting a fixed portion, and the minister expounding it ([§10.10.6](#s10-10-6)). How often the
-catechism was taught, and what had to be known before first communion, are treated in
-[Chapter 15](#ch15), [§15.11](#s15-11); the catechism sermon as
+catechism was gone through in the year, and which part fell on which week or day, is set out in
+[§10.10.8](#s10-10-8). How often it was taught in the week, and what had to be known before first
+communion, are treated in [Chapter 15](#ch15), [§15.11](#s15-11); the catechism sermon as
 a sermon in [Chapter 11](#ch11), [§11.4.3](#s11-4-3).
 
 #### <a id="s10-10-1"></a>10.10.1 Origins: Luther and Wittenberg
@@ -32847,7 +32867,8 @@ only "from Whitsun until Michaelmas", with a weekday hour through the whole year
 (Sehling 10, p. 148). At Obermaßfeld (Henneberg, 1563) the pastor took the Passion history
 instead of the catechism in Lent, and gave the children questions on the Passion
 (Sehling 2, p. 343). Limpurg (1610) let the catechism sermon and the children's recitation fall
-on Easter, Whitsun and a Christmas falling on Sunday (Sehling 16, p. 616).
+on Easter, Whitsun and a Christmas falling on Sunday (Sehling 16, p. 616). The other courses tied to
+a season are in [§10.10.8](#s10-10-8).
 
 #### <a id="s10-10-3"></a>10.10.3 The order of the Lutheran catechism service
 
@@ -33206,6 +33227,728 @@ prayer; B = blessing; V = set within Vespers.
 | Palatinate, 1601 (Reformed) | 14, p. 558 | Sunday afternoon; villages at the 2nd bell | H, P, T, X, E, P, B | X ½ hour |
 | Solms-Laubach, 1576–1580 | 9, p. 357 | Saturday Vespers (V) | psalm, R, *Magnificat*, P, *Benedicamus* | — |
 | Hanau, 1609 (Reformed) | 10, pp. 487, 491 | Sunday, villages | P, H, T, X, E in five classes, P; adults kept back | — |
+
+#### <a id="s10-10-8"></a>10.10.8 The catechism through the year
+
+Some orders fix not only the hour of the catechism but its place in the year: when a course begins,
+how long it takes, and which part comes on which week or day. This section prints every such scheme
+found in the orders, the partial ones as well as the full.
+
+**What "four times a year" means.** It does not mean one slow course that begins with the Ten
+Commandments in Advent and reaches the Supper by the next. In nearly all the orders that say it, it
+means the *whole* catechism, from the Commandments to the Supper, preached through in one or two
+weeks, four times over. These short courses stood beside the ordinary Sunday course, which went on
+part by part at its own pace and was begun again whenever it was ended, whatever the season.
+Bugenhagen sets the two side by side. **Braunschweig-Wolfenbüttel, *Christlike kerken-ordeninge*,
+1543** (Sehling 6/1, p. 61):
+
+<!-- doc 1972 -->
+
+When the catechism is out, one shall begin it again anew, and ever steadily end one part of the
+catechism in every sermon. Besides this the catechism sermon shall have four seasons in the year, to
+be preached in the afternoon on certain working days: the first two weeks in Advent, the first two
+weeks in Lent, two weeks at Rogationtide and two weeks in the autumn, before the hops are taken
+down, only on Monday, Tuesday, Thursday and Friday.
+
+Strasbourg in 1577 is the exception: there the quarterly sermons took only half the catechism at a
+time ([§10.10.8.7](#s10-10-8-7)).
+
+##### <a id="s10-10-8-1"></a>10.10.8.1 The ordinary course, and how long it took
+
+**Begun again when it is ended.** This is the commonest rule of all. It fixes the order of the parts
+and leaves the calendar open. **Steuerwald and Peine, *Kirchenordnung*, 1561** (Sehling 7/2.1, p.
+783) sets a pace of two or three commandments a Sunday:
+
+<!-- doc 2129 -->
+
+When this is done, the pastor shall come forth and on this Sunday explain two or three commandments
+with Luther's exposition in the Small Catechism, and say them before the people often and much; on
+the next Sunday two or three again, and so forth until he be through the Ten Commandments. Then
+shall he go on and explain one article of the Creed after another with Luther's exposition, and at
+the last the Our Father, Baptism and the Supper of Christ […] and when the catechism is once out,
+begin the same again.
+
+The same rule stands at Wittenberg in 1533 ([§10.10.1](#s10-10-1)), in Reuss 1552 (Sehling 2, p.
+156), Lüneburg 1564 (Sehling 6/1, p. 542), Memmingen 1569 (Sehling 12, p. 258),
+Braunschweig-Wolfenbüttel 1569 (Sehling 6/1, p. 150), Oldenburg 1573 (Sehling 7/2.1, p. 1088) and
+Pfalz-Zweibrücken 1557 (Sehling 18, p. 210).
+
+**The pace.** Where an order says how long one course took, the answers run from six weeks to two
+years:
+
+| Order | Vol., p. | Service | One course |
+|---|---|---|---|
+| Thorn, 1575 | 4, p. 236 | public examination, Monday at three | six weeks: "one Monday through the Ten Commandments, the next Monday through the articles of the Creed, the third through prayer, and so forth" |
+| Frankfurt, *Agende*, 1589 | 9, pp. 556–557 | Sunday examination of the young | six Sundays: the five chief parts, then the Table of Duties; on the seventh, begin again |
+| Palatinate, 1563 (Reformed) | 14, p. 342 | the text read before the Sunday and holy-day sermon | nine Sundays, with the Bible sayings on every man's calling on the tenth ([§10.10.8.10](#s10-10-8-10)) |
+| Soest, 1609 | 22, p. 488 | early Sunday sermon, St Peter's and St Mary's *zur Wiese* | three quarters of a year at the longest; the Table of Duties in the fourth quarter |
+| Schlieben, 1529 | 1, p. 659 | Thursday sermon | one year ([§11.4.2](#s11-4-2)) |
+| Nassau-Dillenburg, *Visitationsordnung*, 1550 | 10, p. 91 | — | one year |
+| Wittgenstein, 1563 | 22, pp. 104, 111 | Vespers | one year, half an hour at a time |
+| Palatinate, 1563 (Reformed) | 14, p. 342 | Sunday afternoon sermon | one year at the longest, by the Sunday divisions of the Heidelberg Catechism |
+| Penig, 1575 | 1, p. 634 | Sunday Vespers | one year, ending at Advent |
+| Schneeberg, 1575 | 1, p. 667 | Sunday midday | one year |
+| Zwickau, 1580 | 1, p. 727 | Sunday midday | one year, the four deacons taking turns |
+| Soest, the villages, 1609 | 22, p. 498 | Sunday afternoon | one year |
+| Oldenburg, visitation at Wardenburg, 1611 | 7/2.1, p. 1197 | the first Friday of every month | one year, a part each month |
+| Hesse, *Agende*, 1574 (Philippist) | 8, p. 415 | Vespers sermon | "every year once or twice" |
+| Nassau-Weilburg, 1576 | 10, p. 232 | Vespers sermon | "every year or two years once" |
+| Corvey, 1603 | 21, p. 247 | Vespers sermon | the same |
+| Naumburg, St Wenzel, 1537 | 2, p. 72 | Sunday Vespers | every second year, by turns with the epistles ([§10.10.4](#s10-10-4)) |
+| Gardelegen, 1590 | 3, p. 222 | the deacon's sermon | every second year, by turns with the epistles |
+
+Frankfurt's rule is the plainest of the short ones. **Frankfurt, *Agende*, 1589** (Sehling 9, p.
+557):
+
+<!-- doc 2332 -->
+
+When now all five chief parts of the catechism have been brought out in five Sundays, as is said,
+then on the sixth Sunday they say the Table of Duties, and what else they have learned of psalms and
+other sayings of Scripture; and when it is Christmas, Easter and Whitsun, they say sayings that
+agree thereto. On the seventh Sunday one beginneth the catechism again from the front.
+
+**One part a month: Oldenburg, 1609–1611.** The Oldenburg visitors joined the catechism to the
+monthly Litany. At Struckhausen in 1609 it was to be preached on the first Friday of every month, at
+Zwischenahn in 1610 so in the summer also, and at Wardenburg on 11 October 1611 the end was named.
+**Oldenburg, visitation recess for Wardenburg, 1611** (Sehling 7/2.1, p. 1197):
+
+<!-- doc 2151 -->
+
+We ordain also hereby that the pastor appoint a sermon every first Friday in the new month, and take
+in hand to explain therein a part of the catechism, so that in the year the catechism be ended. And
+after such sermon is ended, let him sing the Litany with the congregation.
+
+##### <a id="s10-10-8-2"></a>10.10.8.2 Four seasons of two weeks: Bugenhagen's plan
+
+**The plan.** Four seasons a year, two weeks each, four days a week: eight sermons, and the whole
+catechism in the eight. **Braunschweig, *Kirchenordnung*, 1528** (Sehling 6/1, p. 378):
+
+<!-- doc 1983 -->
+
+In Advent two weeks, on Monday, Tuesday, Thursday and Friday. In the first two full weeks of Lent
+likewise. In Rogation week with the week following likewise, except the Lord's Ascension Day. Two
+weeks after the harvest, before the hops are taken down, likewise. Therefore must the two preachers
+frame the catechism briefly and understandably for the simple, that it can be preached out in the
+eight sermons. Meanwhile the other preachers shall hold still and rest with their lessons or weekday
+sermons; only on Wednesday shall they preach in all parishes in the weeks of the catechism.
+
+On the Sunday before, the other preachers announced it from the pulpit and warned the people "that
+they are bound to send their children and servants to such sermon". A bell was rung a quarter of an
+hour before. One of the two preachers was to choose a morning hour, the other an evening hour.
+
+**The orders that took it over.** The four seasons are the same in all six:
+
+| Order | Vol., p. | Preacher | Hour and place |
+|---|---|---|---|
+| Braunschweig, 1528 | 6/1, p. 378 | the superintendent and his adjutor | one in the morning, one in the evening; the Grey Friars' and the Black Friars' (*Paulerkloster*) |
+| Hamburg, 1529 | 5, pp. 491, 505 | the superintendent | at eight; St John's cloister |
+| Lübeck, 1531 | 5, pp. 351–352 | the superintendent; if there is none, the pastors, two days each | at seven, in Advent at eight; St Catherine's cloister |
+| Soest, 1532 | 22, p. 420 | the superintendent; his adjutor | at one in the minster; at three in the Old Church |
+| Wittenberg, 1533 | 1, p. 701 | the pastor once, the three priests the other three times | after noon, in Vespers |
+| Braunschweig-Wolfenbüttel, 1543 | 6/1, p. 61 | the preachers of each place | in the afternoon |
+
+**Wittenberg: the service.** Wittenberg fixes the day on which the harvest course began, the Sunday
+before St Bartholomew (24 August), and gives the office into which the sermon was set. **Wittenberg,
+*Kirchenordnung*, 1533** (Sehling 1, p. 701):
+
+<!-- doc 148 -->
+
+Moreover the catechism shall be preached especially four times in the year, once by the pastor and
+the other three times by the three priests. Thereto shall the pastor on the Sunday before admonish
+the people, namely that they be bound and obliged to send their children and servants thereto: first
+in the first two weeks of Advent; secondly in the first two weeks of Lent; thirdly in Rogation week
+and the week following; fourthly in the next two weeks after the harvest, before the hops are taken
+down, as on the Sunday before St Bartholomew with the two weeks following; each time to preach eight
+days, namely on Monday, Tuesday, Thursday and Friday in both weeks, after noon at a convenient hour,
+within Vespers. Vespers is then divided. Before the sermon goeth a psalm, antiphon, four lessons, as
+is customary. Thereafter the boys go with the hymn "These Are the Holy Ten Commands" into the
+scholars' stalls to the sermon, as they are wont to do on Wednesday and Saturday. After the sermon
+is sung "Wilt Thou, O Man, Live Happily", and with the last verse they go into the choir. Thereupon
+followeth the *Magnificat*, Latin antiphon, versicle, collect and *Benedicamus Domino* (Let us bless the Lord).
+
+**Lübeck: the service.** Lübeck held it as a preaching service of its own. **Lübeck,
+*Kirchenordnung*, 1531** (Sehling 5, p. 352):
+
+<!-- doc 1949 -->
+
+When one beginneth, the Ten Commandments shall be sung, long or short, since two songs have been
+made thereon. After the sermon of the catechism shall always be sung "In the Very Midst of Life"
+etc.; then also shall all the scholars in the choir read the German Litany, and the people that
+remain there in the church shall help to answer. After the Litany let a German versicle and collect
+be read, and thereafter the Sunday *Benedicamus*.
+
+##### <a id="s10-10-8-3"></a>10.10.8.3 At the Ember seasons and the quarter days
+
+**The Ember weeks.** A second group hangs the four courses on the Ember seasons
+([§12.12.7](#s12-12-7)). The Ember weeks fell after the first Sunday in Lent, after Whitsunday,
+after Holy Cross (14 September) and after St Lucy (13 December), so only the one in Lent falls
+together with Bugenhagen's.
+
+| Order | Vol., p. | When | How long, and by whom |
+|---|---|---|---|
+| Torgau, 1529 | 1, p. 676 | the four Ember seasons | two or three weeks, the other sermons resting ([§12.12.7](#s12-12-7)) |
+| Belzig, 1529 | 1, p. 527 | four times a year | at the least fourteen days together ([§15.11.1](#s15-11-1)) |
+| Brück, 1530 | 1, p. 535 | before the high feasts | "fourteen days, less or more, the long catechism every day" |
+| Reutlingen, c. 1531 | 17/2, p. 42 | four times a year | the preachers in the town; in the villages the pastors, on holy days after the morning meal ([§11.4.2](#s11-4-2)) |
+| Ulm, 1531 (Moderate Reformed) | 17/2, p. 134 | "four chief catechisms and children's reports in the year" | every parish |
+| Pomerania, 1535 | 4, p. 329 | "at the four times or Ember seasons" | besides the Sunday catechism |
+| Strasbourg, 1537 (Moderate Reformed) | 20/1, p. 278 | four times a year | morning and afternoon in every parish: the Creed, the Commandments, the Our Father, the sacraments |
+| Berlin, 1540 | 3, p. 156 | once every quarter, in both churches | "on certain days" |
+| Pomerania, 1569 | 4, p. 385 | at the Ember seasons, in the towns | a sermon every day, ended within fourteen days |
+| Braunschweig-Wolfenbüttel, 1569 | 6/1, p. 154 | every Ember season, in the towns | fourteen days together, in place of the other sermons |
+| Torgau, 1575 | 1, p. 683 | every quarter | fourteen days together, by the four deacons ([§11.4.3](#s11-4-3)) |
+
+Zahna joined the two rhythms, so that the weekly course ended with the quarter: the catechism on
+Saturdays, "and always conclude the same at the four Ember seasons with certain Christian hymns
+before and after the sermon" (1528, Sehling 1, p. 711).
+
+**Pomerania: a sermon a day, then the examination.** **Pomerania, *Kerckenordeninge*, 1569** (Low
+German; Sehling 4, p. 385):
+
+<!-- doc 1862 -->
+
+In towns the catechism shall be repeated every quarter of the year, at the Ember seasons, a sermon
+every day at a convenient hour, and ended within fourteen days. At the same time the children, boys
+and maidens, that have not yet been to the sacrament shall be examined in the catechism by the
+preachers in the church, after the sermon or at another convenient hour. Where there are more parish
+churches, the preachers shall repeat the catechism by turns, as the superintendent ordereth it among
+them.
+
+The *Agenda* of the same year gives two of the dates. The Advent course came in the third week of
+Advent, "so that it come to an end in eight or ten days" (Sehling 4, p. 471). In Lent the towns had
+to "repeat the catechism" also, and for that reason the Passion sermons could be begun eight or
+fourteen days before Septuagesima, that they might be ended before Judica (Sehling 4, p. 473).
+
+**From church to church.** In the large Pomeranian towns the course went round the parish churches,
+one church to a quarter. **Greifswald, treaty of the duke with the town, 1553** (Sehling 4, p. 513):
+
+<!-- doc 1877 -->
+
+When the catechism is to be preached at the four seasons in the year, according to the Treptow land
+ordinance, the superintendent shall preach it in the first quarter in the grey cloister or
+elsewhere; in the second quarter the first preacher of St Nicholas in St Nicholas's church; in the
+third the first preacher at St Mary's in St Mary's church; in the fourth the preacher of St James in
+St James's church.
+
+**Stralsund, visitation recess and *Kirchenordnung*, 1535** (Sehling 4, p. 550) names three churches
+and four dates. Its quarterly "repetition" stood beside Sunday sermons that took a single
+commandment at a time:
+
+<!-- doc 1888 -->
+
+Moreover the dear noble catechism shall be briefly repeated every quarter of the year in the parish
+churches by turns, by the pastor or him to whom he will commit it: now at the beginning at St
+Nicholas's; before Christmas next in St Mary's church; thereafter in Lent at St James's; and
+following, at St John's Day, again at St Nicholas's, and so forth. And at the same time when it is
+repeated shall the young folk also, both boys and maidens, be heard.
+
+##### <a id="s10-10-8-4"></a>10.10.8.4 One week, a part a day
+
+**Lindau: a whole week, four times.** **Lindau, *Kirchenordnung*, 1573** (Sehling 12, p. 211):
+
+<!-- doc 360 -->
+
+So are the six parts of the Christian religion expounded in the simplest wise four times every year,
+in a whole week taken for it. And first, on Sunday, after a short explanation of the Sunday gospel,
+all six parts are expounded as they also are explained in the catechism, in the manner of a summary,
+yet clearly and in the simplest wise, for the sake of the country folk, who are a great part of our
+church […] Thereafter on Monday the Ten Commandments are expounded in one sermon, on Tuesday the
+Creed, on Wednesday the Our Father, on Thursday the words of holy Baptism, on Friday the words of
+institution of the holy Supper, on Saturday the words of holy absolution or the office of the keys,
+etc.
+
+**Pirna: four sermons, three times.** The pastor of Pirna reported that the catechism had formerly
+been preached only on Sunday afternoons, and that he had added three short courses. **Pirna,
+*Kirchen-Ordnung*, 1578** (Sehling 1, p. 645):
+
+<!-- doc 120 -->
+
+But by my appointment it is preached besides three times in the year, at the quarter of Invocavit,
+at Trinity and in the week before Michaelmas, thus: on Sunday afternoon the Ten Commandments, on
+Monday the Apostles' Creed, on Wednesday the prayer, on Friday of the holy, most worthy sacrament,
+with the exposition of Luther's Small Catechism.
+
+The people, the report adds, were very slack, "especially to hear the quarterly catechism".
+
+**The parts by the day of the week.** Two other orders gave each part its weekday all the year
+round, not for sermons but for recitation: the boys at daily Vespers in Naumburg, and the girls
+every morning in their school at Torgau.
+
+| Day | Lindau, 1573: sermon, four weeks a year | Pirna, 1578: sermon, three weeks a year | Naumburg, St Wenzel, 1537: a boy at Vespers, with Luther's exposition | Torgau, girls' school, 1575: by heart, with the exposition |
+|---|---|---|---|---|
+| Sunday | all six parts in summary | the Ten Commandments | — | — |
+| Monday | the Ten Commandments | the Creed | the Ten Commandments | the Ten Commandments; after noon, the Table of Duties |
+| Tuesday | the Creed | — | the Creed | the Creed |
+| Wednesday | the Our Father | the Our Father | the Our Father | the Our Father |
+| Thursday | Baptism | — | the words of both sacraments | Baptism |
+| Friday | the Supper | the Supper | the prayers at table | confession |
+| Saturday | absolution, or the keys | — | the morning and evening prayers | the Supper |
+| Vol., p. | 12, p. 211 | 1, p. 645 | 2, p. 73 | 1, p. 685 |
+
+**Strasbourg: a catechism Sunday and its week.** **Strasbourg, *Kirchenordnung*, 1598** (Sehling
+20/1, p. 590):
+
+<!-- doc 1344 -->
+
+Every quarter of the year, that is, on the next Sunday after New Year, the next Sunday after Easter,
+likewise after St John the Baptist and after Michaelmas, a part of the catechism is expounded and
+explained in the early prayers and chief sermons in place of the customary gospel. The like is also
+done in the midday and evening sermons on the same Sundays.
+
+In the week that followed, "the helpers explain the six chief parts of the catechism in the early
+sermons" (Sehling 20/1, p. 592). So here the week did give the whole catechism, one part to a
+morning.
+
+##### <a id="s10-10-8-5"></a>10.10.8.5 Three or four weeks, sermon by sermon
+
+**Stade: sixteen sermons named.** Stade has the one full table in the orders of what each catechism
+sermon is to contain. The pastors were to finish the catechism between St Bartholomew (24 August)
+and Michaelmas (29 September), once a year. **Stade, *Kirchenordnung*, about 1620/22** (Sehling 7/1,
+p. 58):
+
+<!-- doc 2079 -->
+
+Luther's catechism shall be wholly explained and ended by the pastors from St Bartholomew until
+Michaelmas.
+
+| Week | Monday | Tuesday | Thursday | Friday |
+|---|---|---|---|---|
+| First | what the catechism is, and the first commandment | the second and third commandments | the fourth, fifth and sixth commandments | the seventh, eighth, ninth and tenth commandments, with the conclusion |
+| Second | the first article of the Creed | the second article, to "He descended into hell" | from "He ascended into heaven" to the end of the article | the third article |
+| Third | of prayer in general, and the first petition | the second and third petitions | the fourth and fifth petitions | the sixth and seventh petitions |
+| Fourth | of the sacraments in general | of Baptism | of repentance | of the Supper |
+
+**Halle: a week to each part, twice a year.** Halle thought a fortnight at each Ember season too
+short, and proposed two longer courses. **Halle, *Kirchen-Ordnung der christlichen Gemein*, 1543**
+(Sehling 2, p. 435):
+
+<!-- doc 1257 -->
+
+We consider that according to the occasion of this place and town it should be done twice in the
+year, namely eight days before Michaelmas, and at Reminiscere in Lent (for to use fourteen days at
+an Ember season is very short). Therefore should a month's space or three weeks be taken for it each
+half-year, and four days in every week. So would the catechism be handled with diligence twice in
+the year, in all five parts of Christian doctrine. At the same time when the catechism is preached,
+the Creed of Athanasius should be sung in place of the psalms, divided into three parts, on the
+first day the first part, on the second the second, on the third day the third part […] After the
+creed shall be recited the five chief parts of the catechism out of Doctor Martin's little book, or
+Master Spangenberg's questions, with their expositions: the first week the Ten Commandments, the
+second week the Creed with its three parts, the third the Our Father, the fourth of Baptism and of
+the sacrament of the body and blood of our Lord Jesus Christ.
+
+After the recitation came the hymn of the week:
+
+| Week | Recited and preached | Hymn |
+|---|---|---|
+| First | the Ten Commandments | *Dis sind die heilig zehen gebot* ("These Are the Holy Ten Commands") |
+| Second | the Creed | *Wir glauben all an einen gott* ("We All Believe in One True God") |
+| Third | the Our Father | *Doctoris Martini Vaterunser* ("Our Father, Who from Heaven Above") |
+| Fourth | Baptism and the Supper | Luther's hymn of Baptism ("To Jordan Came the Christ, Our Lord"); *Jesus Christus unser heiland* ("Jesus Christ, Our Blessed Savior") |
+
+The order of about 1573 says that the plan had "now been put into practice", and moves the dates a
+little: the first course began in the week after Invocavit and ended before Judica, the second began
+in the week of Holy Cross in September. Each took four weeks, on Monday, Tuesday, Thursday and
+Friday, in Our Lady's church, and the pastors of the three parishes took a half-year each in turn
+(Sehling 2, p. 439).
+
+**Hamburg: three weeks, twice a year, the parts moving round the churches.** The Hamburg order of
+1556 dropped Bugenhagen's four seasons. The pastors now preached the whole catechism twice, for
+three weeks, from the Sunday after St Martin (11 November) and from Misericordias Domini, the second
+Sunday after Easter. The superintendent opened the course after Vespers in the cathedral, and each
+pastor then preached his own part in his own church on two working days of the week: St Peter's on
+Tuesday at eight and Thursday at six, St Nicholas's on Wednesday and Friday at seven, St Catherine's
+on Thursday at eight and Tuesday at six, St James's on Friday at eight and Wednesday at six.
+**Hamburg, *Kirchenordnung*, 1556** (Sehling 5, p. 544):
+
+<!-- doc 1962 -->
+
+That all the parts of the catechism may be wholly preached in all the parish churches, and one man
+not always handle one part, the superintendent in the cathedral shall first begin the Ten
+Commandments, the pastor at St Peter's the Creed, at St Nicholas's the *Pater noster*, at St
+Catherine's of the sacrament of Baptism and *de potestate clavium*, at St James's of the sacrament
+of the body and blood of Jesus Christ the Lord. But when the time cometh again to preach the
+catechism, the superintendent shall begin again with the part next following his former sermon, as
+with the Creed, and so shall the pastors all follow, after the order of the parts of the catechism
+aforesaid.
+
+So each church had one part in a course, and heard all five in two and a half years. The first row
+below is the order's own; the others follow from its rule:
+
+| Course | Cathedral | St Peter | St Nicholas | St Catherine | St James |
+|---|---|---|---|---|---|
+| First | Commandments | Creed | Our Father | Baptism and the keys | Supper |
+| Second | Creed | Our Father | Baptism and the keys | Supper | Commandments |
+| Third | Our Father | Baptism and the keys | Supper | Commandments | Creed |
+| Fourth | Baptism and the keys | Supper | Commandments | Creed | Our Father |
+| Fifth | Supper | Commandments | Creed | Our Father | Baptism and the keys |
+
+A parish that wanted the whole catechism in one year had it from the chaplains on Saturday mornings
+([§10.10.8.7](#s10-10-8-7)).
+
+**Twenty-two printed sermons.** The *Kinderpredigten* printed with the Brandenburg-Nürnberg order of
+1533 divide the catechism more finely still: nine sermons on the Commandments, the ninth and tenth
+together; three on the Creed; seven on the petitions; and one each on Baptism, the keys and the
+Supper (Sehling 11, pp. 206–279). They name no dates, but a pastor who read one every Sunday came to
+the end in twenty-two weeks.
+
+##### <a id="s10-10-8-6"></a>10.10.8.6 Once or twice a year
+
+| Order | Vol., p. | When | How long |
+|---|---|---|---|
+| Buxtehude, 1552 | 7/1, pp. 70–71, 78 | once, from the week after Michaelmas | six weeks, on Wednesday, and a second day if need be; the German Litany sung after each sermon |
+| Dorpat, order of the council, 1554 | 5, p. 29 | "at the least twice": from the first week of Lent, and from about a fortnight before Michaelmas | fourteen days each |
+| Suhl (Henneberg), 1562 | 2, p. 350 | twice: in Lent and in the autumn | four weeks together, every morning but Sunday |
+| Mühlhausen, 1569 | 2, p. 385 | twice, in the Franciscans' church | "with summary repetition and explanation of the whole catechism"; fourteen days, as a writer of 1710 says of his own time |
+| Mansfeld, 1580 | 2, pp. 235–236 | once, "in Lent, or at another convenient time" | a month, or five or six weeks, a sermon every day about Vespers time |
+| Soest, 1609 | 22, p. 488 | once, before Christmas | eight sermons: the last four Tuesdays, from two to three, and Thursdays, in the morning sermon |
+
+Suhl gives the reason. **Suhl (Henneberg), *Ordnung des predigamts und lektionen*, 1562** (Sehling
+2, p. 350): the pastor preached the catechism daily in Lent and autumn "because with the Sunday
+sermon it is drawn out very long, ere the catechism come once to an end".
+
+Soest calls its Christmas course the custom of the Lower Saxon towns. **Soest, *Kirchenordnung*,
+1609** (Sehling 22, p. 488):
+
+<!-- doc 1538 -->
+
+And after the custom of the Lower Saxon towns the catechism shall be handled every year but once in
+eight sermons before our inspector, which shall be done on the four Thursdays and Tuesdays that go
+before holy Christmas Day, on Thursday in the morning sermon, but on Tuesday between two and three
+o'clock in the afternoon; and all pastors shall earnestly admonish their hearers, young and old, to
+come to the same sermons, on all four Sundays that go next before these days; and all the bells in
+the Old Church shall be rung thereto.
+
+Eight sermons are still Bugenhagen's number, and still Tuesdays and Thursdays in Advent. The other
+three seasons have gone.
+
+##### <a id="s10-10-8-7"></a>10.10.8.7 One course spread over a season or the year
+
+**Hamburg: three parts to Lent, the rest to the autumn.** The chaplains' Saturday course, in every
+parish at six in the morning, gave three sermons to each part and split the catechism between two
+seasons. **Hamburg, *Kirchenordnung*, 1556** (Sehling 5, p. 545):
+
+<!-- doc 1963 -->
+
+Yet shall the chaplains on Saturday, at the appointed time every year, in every parish at six
+o'clock in the early sermon, preach the whole catechism once wholly after its order, and shall end
+every part of the catechism in three sermons. The Ten Commandments and the Creed they shall preach
+in Lent, and begin on the first Saturday in Lent and end in six sermons. The Our Father, of Baptism,
+of the sacrament of the body and blood of our Lord Jesus Christ they shall preach in the autumn, and
+end in six sermons, and begin on the next Saturday after St Bartholomew.
+
+| Season | From | Sermons | Parts |
+|---|---|---|---|
+| Lent | the first Saturday in Lent | six | the Ten Commandments (three), the Creed (three) |
+| Autumn | the Saturday after 24 August | six | the Our Father, Baptism and the Supper |
+
+At three sermons to a part the three autumn parts would need nine Saturdays, not six. The order does
+not say how the six were shared.
+
+**Albrechtshain: the parts and the feasts.** This Saxon village fitted its afternoon catechism to
+the church year more fully than any other place in the orders. The course ran through the year from
+Septuagesima, and on certain days gave way to matter proper to the season. **Albrechtshain,
+*Verzeichnis wie es mit dem predigen und dem heiligen catechismo gehalten wird*, 1574/75** (Sehling
+1, p. 519):
+
+<!-- doc 58 -->
+
+It is begun on Septuagesima Sunday, whereto the old folk also gather diligently; save only that at
+Christmas the history of Christ's birth etc. is read, on the Sundays after Epiphany the Table of
+Duties, at Easter of the resurrection of the Lord Christ and of ours, out of the evangelists and the
+15th chapter of the first epistle to the Corinthians, at Ascension and Whitsun the first and second
+chapters of Acts, on Trinity the Creed of Athanasius.
+
+| Time | Sunday afternoon, by the pastor |
+|---|---|
+| Septuagesima | the catechism begun |
+| Easter | the resurrection of Christ and of Christians, from the Gospels and 1 Cor 15 |
+| Ascension and Whitsun | Acts 1 and 2 |
+| Trinity Sunday | the Athanasian Creed |
+| the Sundays between, and on through the year | the catechism in course |
+| Christmas | the history of the birth of Christ |
+| the Sundays after Epiphany | the Table of Duties |
+
+On weekdays the catechism was preached "from autumn until about Whitsun", every Wednesday in the
+parish church and every Thursday in the daughter church, except in Lent, when the Passion was
+expounded.
+
+**Neuenrade: from Trinity to Advent.** **Neuenrade, *Kirchenordnung*, 1564** (Sehling 22, pp.
+520–521):
+
+<!-- doc 1544 -->
+
+On the first Sunday after Trinity shall the catechism be begun at Vespers, and so parted that it be
+out on the last after Trinity, that is, the Sunday before Advent. And all and every part shall be
+read out often and diligently, that the youth and the unknowing people may learn it by custom and
+know it when they come to confession or to absolution.
+
+**Penig: from Advent to Advent.** Penig comes nearest to a single slow course through the church
+year: at Sunday Vespers one part after another was explained "until the same is thus every year with
+Advent once brought out and closed" (1575, Sehling 1, p. 634). It went round once in the year, not
+four times.
+
+**Strasbourg: half the catechism to a quarter.** Here alone the four quarterly sermons were divided
+among the parts. On one Sunday in each quarter three parts were preached, morning, midday and
+evening, and the next quarter went on from there. The six parts so took two quarters, and were heard
+twice in the year. **Strasbourg, *Gottesdienstordnung*, 1577** (Sehling 20/1, p. 516):
+
+<!-- doc 1336 -->
+
+The exposition of the catechism is held four times a year. For every quarter of the year on one
+Sunday are always three parts of the catechism explained, as in the chief sermon one, in the midday
+sermon the second, in the evening sermon the third, etc., and consequently in the quarters
+following. And when the catechism is out, one always beginneth again from the front.
+
+| Quarter | Chief sermon | Midday sermon | Evening sermon |
+|---|---|---|---|
+| First and third | first part | second part | third part |
+| Second and fourth | fourth part | fifth part | sixth part |
+
+The table is worked out from the rule, and from the six chief parts of the order of 1598. By then
+Strasbourg had gone over to the other plan, a catechism Sunday with a full week after it
+([§10.10.8.4](#s10-10-8-4)).
+
+**Niederwildungen: winter lessons, summer repetition.** The Waldeck town of Niederwildungen gave a
+different measure of catechism to each season. The course began every year on Michaelmas Eve at four
+in the afternoon. The children sat in three companies: beginners, those who could answer questions,
+and the catechumens. **Waldeck, Niederwildungen, *Katechismusordnung*, 1533** (Sehling 9, p. 191):
+
+<!-- doc 2300 -->
+
+With the catechism it is held thus, that every year it is begun on Michaelmas Eve at four in the
+evening, and one readeth before the children one or two of the Ten Commandments, likewise of the
+Creed and Our Father, as the order bringeth each; and what hath now been taught, the same is
+repeated on the following Saturday […] And this order is held until St Walburga's Day. But from then
+through the summer, since the people, and above all the servants, may not come to the catechism by
+reason of work, it is laid upon the holy day after the second sermon, so that it be only repeated
+and kept in use until winter again […] In Advent the catechism is held three days in the week,
+namely on Tuesday, Thursday and Saturday […] From the Sunday Estomihi until Wednesday in Holy Week
+the catechism is held daily.
+
+| Season | Days | What was done |
+|---|---|---|
+| Michaelmas Eve to St Walburga's Day (1 May) | Saturday, at four | one or two commandments, or a piece of the Creed or Our Father, taught and repeated the next Saturday; four catechumens question each other; a hymn of praise "according to the time" |
+| Advent | Tuesday, Thursday, Saturday | the same; boys and girls heard on alternate days |
+| Estomihi to Wednesday in Holy Week | every day | Monday, Wednesday and Friday, two pairs question each other; Saturday, three pairs, on the Commandments, the Creed and the Our Father; every evening one or two of the twenty-four chapters of the Table of Duties read to the old |
+| St Walburga's Day to Michaelmas | holy days, after the second sermon | repetition only: the Commandments one time, the Creed or what follows another |
+| The whole year | holy days, after Vespers | the old people's own catechism, "on many needful and profitable questions, for the comfort of troubled consciences" |
+
+**Other courses with a beginning in the year:**
+- **Hof 1592**: the Friday *Kinderlehre* (children's teaching) at two in the cloister church began again every year "the
+  next Friday after Easter", having been left off in the winter. Until Whitsun it prepared those who
+  had not yet communed, on the six chief parts and Andreas Pancratius's questions on the Supper,
+  that they might receive it on the last Whitsun holy day. From then until winter the young learned
+  Luther's catechism in common (Sehling 11, pp. 473–474).
+- **Regensburg**: in 1567 the public exercise in the New Parish church was held "in summer only,
+  from Easter until after Michaelmas, as long as the cold suffereth it", and in winter by each
+  schoolmaster at home (Sehling 13, p. 460). In 1572 the exposition was to be "begun every year
+  straightway after Easter, and pursued through the summer weekly on Wednesday" (Sehling 13, p.
+  509).
+- **Großdalzig 1574**: weekday sermons were held on Thursdays "from Michaelmas, when the people have
+  brought in the harvest, until Whitsun". If the Vespers sermon of the Sunday had been on the
+  epistle, the weekday sermon took the catechism, and the other way about. In Lent both gave way to
+  the Passion (Sehling 1, p. 576).
+- **Brandis 1574**: weekly all the year, but at two different times. From Michaelmas until the
+  weekday sermon ceased, about St John's Day, it was held on Tuesday afternoon at two; from St
+  John's Day to Michaelmas, when the field work was on, on Thursday at noon (Sehling 1, p. 534).
+- **Summer only**: Nassau-Dillenburg held the examinations from Quasimodogeniti to Michaelmas in
+  1570 (Sehling 10, p. 109) and from Whitsun to Michaelmas in 1575 ([§10.10.2](#s10-10-2)); Sayn
+  held the *Kinderlehre* from St Walburga's Day to Michaelmas in 1582 (Sehling 19/1, p. 373).
+- **Pomerania 1569**, in the villages: the Sunday catechism sermon stood still from Septuagesima to
+  Easter for the Passion, but could be moved to Friday (Sehling 4, p. 474).
+
+##### <a id="s10-10-8-8"></a>10.10.8.8 Mansfeld's hymns for the catechism
+
+Mansfeld is the one order with a table of hymns for the catechism, by season and by part. It treated
+the catechism in two ways: a daily or weekly exercise with the children through the whole year, and
+once a year a course of sermons for a month or longer. The exercise always began with a hymn "which
+belongeth to the same season"; the sermons had the hymn of the part. **Mansfeld, *Kirchen-agenda*,
+1580** (Sehling 2, pp. 235–236):
+
+<!-- doc 1241 -->
+
+Secondly, the catechism is practised with us, especially in the towns, in this wise, that once in
+the year, in Lent or at another convenient time, the whole catechism is preached right through, and
+a month, or 5 or 6 weeks, is taken for it, so that every day a sermon is made, and that commonly
+about Vespers time […] And moreover, when in the towns where there are schools Vespers is held
+before the sermon of the catechism, the other Latin songs shall be cut off, and no more than one
+psalm, and thereupon the *Magnificat* or the *Nunc dimittis*, be sung; and thereafter shall that
+same part of the catechism always be sung whereof the sermon shall be.
+
+**Key.** The order's own openings are in italics. English titles are those of the hymnals where
+there is one; those in square brackets are literal. An asterisk is the order's own mark. Songs on
+one line are alternatives.
+
+| Part preached | Hymns |
+|---|---|
+| The Ten Commandments | *Das sind die heiligen zehen gebot* ("These Are the Holy Ten Commands"); *Mensch wiltu leben seliglich* ("Wilt Thou, O Man, Live Happily") |
+| The Creed | *Wir gleuben alle an einen gott* ("We All Believe in One True God"); *Es ist das heil uns komen her* ("Salvation unto Us Has Come"); \**In gott gleub ich, das er hat aus nichts* ("In One True God I Trust Alone") |
+| The Our Father | *Vater unser im himmelreich* ("Our Father, Who from Heaven Above"); after the sermon, \**Sei lob und ehr mit hohem preis* [Be praise and honour with high laud] |
+| Confession | \**Ich ruf zu dir herr Jesu Christ* ("Lord, Hear the Voice of My Complaint"); *Aus tiefer not, ruf ich zu dir* ("From Depths of Woe I Cry to Thee"); the penitential psalm *Erbarm dich mein o herre gott* ("Have Mercy on Me, O Lord God"); \**O herre gott begnade mich* [O Lord God, show me grace]; \**O gott vater du hast gewalt* [O God the Father, thou hast power]; \**Allein zu dir herr Jesu Christ* ("In Thee Alone, O Christ, My Lord"); out of Luke 15, \**Ker umb, ker umb du junger son* ("Return, Return, Thou Youthful Son") |
+| Baptism | *Christ unser herr zum Jordan kam* ("To Jordan Came the Christ, Our Lord"); \**Durch Adams fall ist ganz verderbt* ("All Mankind Fell in Adam's Fall") |
+| The Supper | *Jesus Christus unser heiland* ("Jesus Christ, Our Blessed Savior"); Ps 111, *Ich dank dem herrn von ganzem herzen* [I thank the Lord with all my heart]; Ps 103, \**Nu lobe mein seel den herrn* ("My Soul, Now Praise Your Maker"); Ps 117, *Frölich wollen wir alleluia singen* [Joyfully will we sing alleluia]; \**Mein zunge erklingt, und frölich singt* [My tongue resoundeth and joyfully singeth]; *Gott sei gelobet und gebenedeiet* ("O Lord, We Praise Thee"); \**O lamb gottes unschuldig* ("Lamb of God, Pure and Holy") |
+
+The last two were also sung at the communion.
+
+| Season | Hymns at the start of the weekly or daily exercise |
+|---|---|
+| Advent | *Nu kom der heiden heiland* ("Savior of the Nations, Come"); *Christum wir sollen loben schon* ("From East to West, from Shore to Shore"); \**Gott durch deine güte* [God, through thy goodness] |
+| Christmas to the Purification | *Gelobet seistu Jesus Christ* ("We Praise You, Jesus, at Your Birth"); *Von himel hoch da kome ich her* ("From Heaven Above to Earth I Come"); *Von himel kam der engel schar* ("To Shepherds as They Watched by Night"); *Der tag der ist so freuden reich* ("Now Hail the Day So Rich in Cheer"); *In dulci jubilo* ("Now Sing We, Now Rejoice"); *Ein kind geborn zu Betlehem* ("A Boy Is Born in Bethlehem"); *Dank sagen wir alle* ("We All Give Thanks to God") |
+| The Purification | *Mit fried und freud ich fahr dahin* ("In Peace and Joy I Now Depart") |
+| Lent | *Christe der du bist tag und licht* ("Christ, Everlasting Source of Light"); \**Sei gegrüst Jesu, du einiger trost* ("O Christ, Our Only Comfort, Hail") |
+| Holy Week | \**Ehre sei dir Christe, der du leidest not* ("Christ, to Thee Be Glory") |
+| About and after Easter | *Christ ist erstanden* ("Christ Is Arisen"); *Christ lag in todes banden* ("Christ Jesus Lay in Death's Strong Bands"); *Jesus Christus unser heiland* ("Jesus Christ, Who Came, Us to Save"); *Also heilig ist der tag* ("This Is Such a Holy Day") |
+| About and after Whitsun | *Kom gott schöpfer heiliger geist* ("Come, God, Creator, Holy Ghost"); *Kom heiliger geist* ("Come, Holy Ghost, God and Lord"); *Nun bitten wir den heiligen geist* ("To God the Holy Spirit Let Us Pray") |
+| Trinity | *Gott der vater wohne uns bei* ("Triune God, Be Thou Our Stay"); *Der du bist drei in einigkeit* ("O Blessed Light, O Trinity"); \**All ehr, und lob sol gottes sein* ("All Glory Be to God Alone") |
+| After Trinity, to the end of the year | the hymns of each week, in the next table |
+
+The weeks after Trinity have the hymns of their Sundays. The openings are given as printed, from the
+order's list for the church services (Sehling 2, pp. 238–239):
+
+| Week after Trinity | Hymns |
+|---|---|
+| 1 | *Gott der vater wohne uns bei*; *Ach gott von himel sich darein*; \**Es war einmal ein reicher man* |
+| 2 | *Es ist das heil uns komen her*; *Herr Christ der einig gottes son*; *Nu freuet euch lieben christen gemein* |
+| 3 | *Erbarm dich mein o herre gott*; \**O herre gott begnade mich*; \**Kompt her zu mir spricht gottes son*; \**Ker umb, ker umb du junger son* |
+| 4 | *Frölich wollen wir alleluia singen*; *Mensch wiltu leben seliglich*; *Das sind die heiligen zehen gebot* |
+| 5 | \**Wo gott zum haus nicht gibt sein gunst*; *Vater unser im himmelreich*; *Allein zu dir herr Jesu Christ* |
+| 6 | *Das sind die heiligen zehen gebot*; *Es spricht der unweisen mund wol*; \**Es ist das heil uns komen her* |
+| 7 | *Vater unser im himmelreich*; *Es wolt uns gott gnedig sein*; the Litany |
+| 8 | *Ach gott vom himel sich darein*; *Es spricht der unweisen mund wol*; *Eine feste burg ist unser gott* |
+| 9 | \**Ich ruf zu dir herr Jesu Christ*; from the Our Father hymn, the verse *Führ uns herr in versuchung nicht*; *Dis sind die heiligen zehen gebot* |
+| 10 | \**An wasserflüssen Babylon*; *O herre gott, dein göttlich wort*; *Nim von uns, herr gott* |
+| 11 | *Vater unser im himmel reich*; *Erbarm dich mein o herre gott*; *O herr gott begnade mich*; *Aus tiefer not, schrei ich zu dir* |
+| 12 | *Es wolt uns gott genedig sein*; \**O gott verleihe mir deine gnad*; \**Durch Adams fall ist ganz verderbt* |
+| 13 | The Ten Commandments, long and short; \**Durch Adams fal ist ganz verderbt*; *Es ist das heil uns komen her* |
+| 14 | \**O herre gott dein göttlich wort*; *Ach gott von himmel sich darein*; *Ich ruf zu dir herr Jesu Christ* |
+| 15 | *Wo gott zum haus nicht gibt*; *Ich ruf zu dir herr Jesu Christ*; \**Weltliche ehr und zeitlich gut*; *Vater unser im himmel reich* |
+| 16 | *Allein zu dir herr Jesu Christ*; *Mitten wir im leben sind* |
+| 17 | *Hilf gott wie gehet das immer zu?*; *Es spricht der unweisen mund wol* |
+| 18 | *Das sind die heiligen zehen gebot*; *Ich ruf zu dir herr Jesu Christ*; *Ein feste burg ist unser gott*; *Es ist das heil uns komen her* |
+| 19 | *Aus tiefer not schrei ich zu dir*; \**Mag ich unglück nicht widerstahn* |
+| 20 | *Es ist das heil uns komen her*; *Herr Christ der einig gottes son* |
+| 21 | *Kompt her zu mir spricht gottes son*; *Ach gott von himmel sihe darein*; *Ich ruf zu dir herr Jesu Christ* |
+| 22 | *Erbarm dich mein o herre gott*; *Nim von uns herr gott*; *Allein zu dir herr Jesu Christ* |
+| 23 | *Hilf gott wie gehet das immer zu?*; *Wo gott der herr nicht bei uns helt* |
+| 24 | *Mitten wir im leben sind*; *Aus tiefer not* |
+| 25 | *Were gott nicht mit uns diese zeit*; *Allein zu dir herr Jesu Christ*; the Litany |
+| 26 | *An Wasserflüssen Babylon*; \**Es wird schier der letzte tag herkomen*; \**Ir lieben christen freuet euch nu* |
+
+##### <a id="s10-10-8-9"></a>10.10.8.9 Lent and the yearly examination
+
+**Every day in Lent.** Several towns turned the old daily *Salve* of Lent into a catechism hour.
+**Gotha, *Artikel der Visitatoren*, 1555** (Sehling 1, p. 569):
+
+<!-- doc 88 -->
+
+All days in Lent, beginning straightway on the first Sunday, when in the papacy the idolatrous
+*Salve regina* was sung, the catechism is held with the children every day until Palm Sunday. A
+psalm is sung, as the 8th, 16th, 22nd, 69th, 110th etc., which make mention of the Passion of
+Christ, beside the part of the catechism that is to be handled. Thereafter a lesson is read, out of
+Sirach, the Proverbs of Solomon, or what lesson else is appointed by the pastor. The catechism is
+recited, and again a Christian hymn is sung, and it is concluded with the collect.
+
+- **Zittau 1564**: "in Lent every day in the week, at the time of the *Salve*, the catechism is
+  preached". On the other Fridays of the year a deacon treated it for a quarter of an hour, when the
+  alms were given out (Sehling 3, p. 379).
+- **Calenberg-Göttingen 1542**: the catechism on convenient days the whole year through, "and
+  especially in Lent", every day for a quarter of an hour, in place of the *Salve regina*, after one
+  or two German psalms or *Salve rex Christe*, and followed by *Verleihe uns fried gnediglich*
+  ("Grant Peace, We Pray, in Mercy, Lord") (Sehling 6/2, p. 804).
+- **Regensburg 1572**: because the young came to the sacrament in great numbers towards Easter, the
+  midday sermons on Sundays and holy days in Lent were to give only the sum of the gospel, and then
+  a part of the catechism (Sehling 13, p. 509).
+- **Herwigsdorf near Zittau 1595**: the Vespers sermon on the catechism began in Lent, "when it
+  groweth somewhat warm", and went on until the harvest (Sehling 3, p. 379).
+
+**The examination.** An examination was held at a fixed season even where the preaching was not:
+
+| Order | Vol., p. | When | Who |
+|---|---|---|---|
+| Allstedt, 1533 | 1, p. 511 | three times a year: in Advent, in Lent, after the harvest | the children, by the pastor, "fatherly and friendly" |
+| Württemberg, 1553 | 16, p. 247 | every summer, on several Sundays together | whole households, children, servants and maids, by a list |
+| Feuchtwangen, 1563 | 11, p. 400 | between Easter and Whitsun, on working days from one to two | children and youth, in the Small Catechism |
+| Emden, 1565 (Reformed) | 7/1, p. 605 | twice a year: the first Sunday of March and of September | the little children, in the small catechism ([§10.10.6](#s10-10-6)) |
+| Pfalz-Neuburg, 1576 | 13, p. 177 | in Lent, before the visitation | whole households ([§15.11.1](#s15-11-1)) |
+| Albertine Saxony, 1580 | 1, p. 424 | in Lent | the young servants ([§15.11.1](#s15-11-1)) |
+| Sponheim, *Generalartikel*, 1608 | 18, p. 681 | in Lent | whole households, one after another |
+
+##### <a id="s10-10-8-10"></a>10.10.8.10 The Palatinate's ten Sundays (Reformed)
+
+The Heidelberg Catechism was used at two speeds. The afternoon sermon went through it once in the
+year by its fifty-two Sundays ([§10.10.6](#s10-10-6)). Before every sermon on Sundays and holy days,
+in village and town, it was also read aloud, so that the old people, who had grown up "without
+catechism in the papacy", heard the whole in nine Sundays. **Palatinate, *Kirchenordnung*, 1563**
+(Reformed; Sehling 14, p. 342):
+
+<!-- doc 499 -->
+
+The first Sunday unto the second part; the second unto the article of God the Son; the third unto
+the question of the ascension of Christ; the fourth unto the question, *What doth it help thee when
+thou believest all this?*; the fifth unto the holy Supper; the sixth unto the third part of the
+catechism; the seventh unto the question, *What will God have in the fifth commandment?*; the eighth
+unto the prayer; the ninth unto the end of the prayer. On the tenth Sunday shall the pastor before
+the sermon read the sayings wherein every man is put in mind of his calling, as they are set at the
+end of the catechism.
+
+| Sunday | Read | Questions, by the modern numbering |
+|---|---|---|
+| 1 | man's misery | 1–11 |
+| 2 | redemption, faith, God the Father | 12–28 |
+| 3 | God the Son, to the resurrection | 29–45 |
+| 4 | the ascension, the Holy Ghost, the Church, the life everlasting | 46–58 |
+| 5 | justification, the sacraments, Baptism | 59–74 |
+| 6 | the Supper and the keys | 75–85 |
+| 7 | thankfulness, and the first four commandments | 86–103 |
+| 8 | the fifth to the tenth commandment | 104–115 |
+| 9 | prayer | 116–129 |
+| 10 | the Bible sayings on every man's calling | — |
+
+The rule was not always kept. A mandate of 1 February 1599 had to remind the inspectors of it
+(Reformed; Sehling 19/2, pp. 890–891).
+
+##### <a id="s10-10-8-11"></a>10.10.8.11 The catechism in the calendar
+
+The table sets the courses of the preceding sections at the point of the year where they began.
+
+| Time | Courses beginning there |
+|---|---|
+| Advent, first two weeks | Braunschweig 1528, Hamburg 1529, Lübeck 1531, Soest 1532, Wittenberg 1533, Braunschweig-Wolfenbüttel 1543 |
+| Advent, third week (Ember) | Pomerania 1569; the other Ember orders |
+| Late Advent | Soest 1609 (the four weeks before Christmas); Stralsund 1535 (St Mary's) |
+| New Year | Strasbourg 1598 |
+| Septuagesima | Albrechtshain 1574/75 (the whole year's course) |
+| Lent | Braunschweig 1528 and its followers (first two weeks); Pomerania 1569; Niederwildungen 1533 (daily from Estomihi); Dorpat 1554, Gotha 1555, Pirna 1578 (from Invocavit); Halle 1543 (Reminiscere) and c. 1573 (after Invocavit); Hamburg 1556 (the chaplains, Saturdays); Suhl 1562, Zittau 1564, Mansfeld 1580; Stralsund 1535 (St James's); the Ember orders |
+| After Easter | Hof 1592, Regensburg 1572, Strasbourg 1598; Hamburg 1556 (Misericordias Domini) |
+| Rogation week | Braunschweig 1528 and its followers |
+| Whitsun and Trinity | Pirna 1578; Neuenrade 1564 (first Sunday after Trinity); the Ember orders |
+| St John the Baptist (24 June) | Strasbourg 1598; Stralsund 1535 (St Nicholas's) |
+| After the harvest, St Bartholomew (24 August) to Michaelmas | Braunschweig 1528 and its followers; Stade c. 1620/22; Hamburg 1556 (the chaplains); Halle 1543 and c. 1573; Dorpat 1554; Pirna 1578; the Ember orders |
+| Michaelmas (29 September) and the autumn | Niederwildungen 1533, Buxtehude 1552, Suhl 1562, Strasbourg 1598 |
+| St Martin (11 November) | Hamburg 1556 |
+
+##### <a id="s10-10-8-12"></a>10.10.8.12 What the schemes show
+
+- **The short course was always whole.** Whether it took a week (Lindau), a fortnight (Bugenhagen),
+  a month (Halle, Stade) or six weeks (Buxtehude, Mansfeld), it covered every part, as a rule from
+  the Commandments to the Supper. No order gives the Commandments to Advent, the Creed to Lent and
+  so on. Hamburg's chaplains and Strasbourg in 1577 are the only ones that divide the parts between
+  seasons.
+- **The parts kept their order.** Commandments, Creed, Our Father, Baptism and Supper stand in that
+  order nearly everywhere. What moves is the sixth part: absolution or the keys after the Supper
+  (Lindau), confession before Baptism (Mansfeld) or before the Supper (Torgau's girls' school),
+  repentance before the Supper (Stade), or the keys joined to Baptism (Hamburg). In Frankfurt, Soest
+  and the Palatinate the Table of Duties, or the sayings on a man's calling, closed the course.
+- **The season was chosen for the people's leisure.** Bugenhagen's autumn weeks fell between the
+  corn and the hops. Niederwildungen only repeated in the summer, "by reason of work". Hof and
+  Regensburg stopped in the winter, Regensburg because of the cold.
+- **The matter seldom followed the feast.** Albrechtshain worked the feasts into the course itself.
+  Frankfurt added sayings for Christmas, Easter and Whitsun, and Mansfeld changed the opening hymn.
+  Elsewhere, if the Passion or a feast needed the hour, the catechism stood still and was taken up
+  again where it had been left.
+- **The four seasons shrank.** Hamburg went from four courses a year in 1529 to two, with a third by
+  the chaplains, in 1556. Soest went from four in 1532 to one in 1609. Torgau kept its four from
+  1529 to 1575, and Strasbourg from 1537 to 1598.
 
 ---
 
@@ -33758,24 +34501,29 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Wittenberg, *Wie es einer zeit mit den ceremonien der kirchen gehalten wirt*, 1525 (Early Evangelical) | 1, pp. 698–699 | 147 | [10.4.1](#s10-4-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.11.4](#s10-11-4) |
 | Ernestine Saxony, *Unterricht der visitatoren an die pfarrherrn*, 1528 | 1, pp. 164, 167–168 | 9 | [10.3.4](#s10-3-4), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
 | Nimbschen, *Verordnung der Visitatoren für das Kloster*, 1529 | 1, p. 617 | 110 | [10.4.4](#s10-4-4), [10.7.6](#s10-7-6) |
-| Torgau, *Ordnung der Visitatoren*, 1529 | 1, p. 677 | 139 | [10.5.3](#s10-5-3) |
-| Belzig, *Ordnung der Stadt Belzig*, 1529 | 1, p. 527 | 63 | [10.7.5](#s10-7-5) |
+| Torgau, *Ordnung der Visitatoren*, 1529 | 1, pp. 676–677 | 139 | [10.5.3](#s10-5-3), [10.10.8](#s10-10-8) |
+| Belzig, *Ordnung der Stadt Belzig*, 1529 | 1, p. 527 | 63 | [10.7.5](#s10-7-5), [10.10.8](#s10-10-8) |
+| Zahna, recess of the visitors, 16 November 1528 | 1, p. 711 | 149 | [10.10.8](#s10-10-8) |
+| Schlieben, *Kirchen-Ordnung für die Stadt Schlieben*, 1529 | 1, p. 659 | 129 | [10.10.8](#s10-10-8) |
+| Brück, visitation order, 1530 | 1, p. 535 | 68 | [10.10.8](#s10-10-8) |
+| Allstedt, *Ordnung der Visitatoren*, 1533 | 1, p. 511 | 53 | [10.10.8](#s10-10-8) |
 | Eilenburg, visitation order, 1529 | 1, p. 560 | 82 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Niemegk, *Verordnung der Visitatoren*, 1529 | 1, p. 616 | 110 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Plauen, *Ordnung der Ceremonien*, 1529 | 2, p. 111 | 1227 | [10.7.6](#s10-7-6) |
 | Dessau, order of Nicolaus Hausmann, 1532 | 2, p. 540 | 1262 | [10.7.6](#s10-7-6) |
 | Kloster Remse, *Ein kurze christliche ordnung in das junkfrau closter*, 1533 | 1, p. 652 | 125 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.2](#s10-8-2) |
 | Altenburg, *Verordnung … fur den stift aufm schloss*, 1533 | 1, p. 515 | 56 | [10.4.2](#s10-4-2), [10.7.5](#s10-7-5) |
-| Wittenberg, *Kirchen-Ordnung für die Stadt Wittenberg*, 1533 | 1, pp. 700–705 | 148 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.10.1](#s10-10-1), [10.10.7](#s10-10-7), [10.11.1](#s10-11-1), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.5](#s10-12-5), [10.12.6](#s10-12-6) |
+| Wittenberg, *Kirchen-Ordnung für die Stadt Wittenberg*, 1533 | 1, pp. 700–705 | 148 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.10.1](#s10-10-1), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8), [10.11.1](#s10-11-1), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.5](#s10-12-5), [10.12.6](#s10-12-6) |
 | Meissen and the Vogtland, *Gemeine verordnung und artikel der visitation*, 1533 | 1, p. 192 | 14 | [10.7.6](#s10-7-6) |
 | Harzgerode, *Kirchenordnunge*, 1534 (?) | 2, p. 586 | 1263 | [10.7.6](#s10-7-6) |
-| Naumburg, *Kirchen-Ordnung für die St. Wenzelskirche*, 1537 | 2, pp. 71–76 | 1219 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Naumburg, *Kirchen-Ordnung für die St. Wenzelskirche*, 1537 | 2, pp. 71–76 | 1219 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8) |
 | Freiberg, *Visitationsartikel des Dr. Jacob Schenk*, 1537 | 1, p. 466 | 48 | [10.9.2](#s10-9-2) |
 | Leipzig, *Visitations-Artikel für die Klöster*; *Gemeines Fürhalten*, 1539 | 1, pp. 589–590 | 97, 98 | [10.4.4](#s10-4-4) |
 | Albertine Saxony, *Kirchenordnunge zum anfang* (Duke Henry), 1539 | 1, p. 564 | 85 | [10.5.2](#s10-5-2) |
 | Albertine Saxony, *Kirchenordnunge zum anfang* (Duke Henry), 1539 | 1, pp. 270–271 | 30 | [10.7.6](#s10-7-6) |
 | Wurzen, *Gemeine Artikel*, 1542 | 2, p. 98 | 1223 | [10.9.2](#s10-9-2) |
 | Naumburg, *Gottesdienst-Ordnung in der Domkirche*, 1543 (1541?) | 2, p. 596 | 1265 | [10.4.2](#s10-4-2), [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1) |
+| Halle, *Kirchen-Ordnung der christlichen Gemein*, 1543, and the revised order of about 1573 | 2, pp. 435, 439–440 | 1257 | [10.10.8](#s10-10-8) |
 | Merseburg, synodal decree, 1544 | 2, p. 13 | 1211 | [10.6.5](#s10-6-5) |
 | Zwickau, *Ordenung der pfarren und kirchen*, 1545 | 1, p. 725 | 154 | [10.5.1](#s10-5-1) |
 | Schönburg lordships, church order of Johann Pfeffinger, 1542 | 2, pp. 170–171, 174 | 1235 | [10.5.3](#s10-5-3), [10.7.6](#s10-7-6), [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
@@ -33786,9 +34534,12 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Schwarzburg and Stolberg, *Ordenunge der religion*, 1549 | 2, pp. 129–130 | 1230 | [10.7.6](#s10-7-6) |
 | Senftenberg, *Kirchen-Ordnung für die Stadt Senftenberg*, 1555 | 1, pp. 671–672 | 136 | [10.5.2](#s10-5-2), [10.7.1](#s10-7-1), [10.7.6](#s10-7-6) |
 | Sangerhausen, *Verordnung der Visitatoren*, 1555 | 1, p. 658 | 128 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Reuss, *Kirchen-Ordnung* of Heinrich IV, 1552 | 2, p. 156 | 1234 | [10.10.8](#s10-10-8) |
+| Gotha, *Artikel der Visitatoren*, 1555 | 1, p. 569 | 88 | [10.10.8](#s10-10-8) |
 | Pirna, *Kirchenordnung* of Anton Lauterbach, between 1555 and 1569 | 1, pp. 642, 644 | 119 | [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
 | Zerbst, agreement of the ministers, 1558 | 2, p. 592 | 1263 | [10.7.6](#s10-7-6) |
-| Suhl (Henneberg), *Ordnung des predigamts und lektionen*, 1562 | 2, pp. 351–352 | 1250 | [10.7.6](#s10-7-6) |
+| Suhl (Henneberg), *Ordnung des predigamts und lektionen*, 1562 | 2, pp. 350–352 | 1250 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
+| Mühlhausen, the superintendent's order of 1569 (Sehling's introduction) | 2, p. 385 | 1253 | [10.10.8](#s10-10-8) |
 | Obermaßfeld (Henneberg), the pastor's account of his services, 1563 | 2, p. 343 | 1249 | [10.10.2](#s10-10-2) |
 | Ermsleben, *Kirchen-Ordnung der Stadt Ermsleben*, 1564 | 2, p. 486 | 1260 | [10.9.5](#s10-9-5) |
 | Sulzfeld and Klein-Bardorf (Henneberg), *Kirchen-Ordnung*, 1566 | 2, p. 353 | 1250 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
@@ -33798,14 +34549,20 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Anhalt, *Kirchen-Ordnung* of Prince Bernhard, 1568 | 2, pp. 568–569 | 1262 | [10.7.6](#s10-7-6) |
 | Kapellendorf, *Kirchen-Ordnung*, 1569 | 1, p. 582 | 94 | [10.7.6](#s10-7-6) |
 | Dresden, *Gottesdienst-Ordnung der Kreuzkirche*, 1574 | 1, pp. 555–556 | 78, 79 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
-| Brandis, *Gottesdienst-Ordnung*, 1574 | 1, p. 534 | 67 | [10.10.2](#s10-10-2) |
+| Brandis, *Gottesdienst-Ordnung*, 1574 | 1, p. 534 | 67 | [10.10.2](#s10-10-2), [10.10.8](#s10-10-8) |
+| Großdalzig, *Ordnung der Predigten*, 1574 | 1, p. 576 | 90 | [10.10.8](#s10-10-8) |
+| Albrechtshain, order of the sermons and the catechism, 1574/75 | 1, pp. 518–519 | 58 | [10.10.8](#s10-10-8) |
 | Schwarzburg, *Kirchenordnung*, 1574 | 2, p. 134 | 1230 | [10.12.3](#s10-12-3) |
-| Penig, *Kirchenordnung*, 1575 | 1, p. 634 | 116 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
-| Torgau, visitation order, 1575: the girls' school | 1, p. 685 | 141 | [10.12.7](#s10-12-7) |
+| Penig, *Kirchenordnung*, 1575 | 1, p. 634 | 116 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8) |
+| Torgau, visitation order, 1575: the girls' school | 1, pp. 683, 685 | 141 | [10.10.8](#s10-10-8), [10.12.7](#s10-12-7) |
+| Schneeberg, church order, 1575 | 1, p. 667 | 134 | [10.10.8](#s10-10-8) |
+| Pirna, *Kirchen-Ordnung*, 1578 | 1, p. 645 | 120 | [10.10.8](#s10-10-8) |
 | Aschersleben, *Kirchen agenda* of the council and ministry, 1575 | 2, pp. 477–479 | 1260 | [10.7.6](#s10-7-6) |
 | Weissenfels, *Ordnung der geseng*, 1578 | 1, p. 693 | 145 | [10.7.6](#s10-7-6) |
 | Dohna, *Gottesdienst-Ordnung*, 1578 | 1, p. 550 | 76 | [10.7.6](#s10-7-6) |
-| Albertine Saxony, *Ordnung* of Duke August, 1580 | 1, pp. 368, 369, 370, 393, 422 | 44 | [10.5.2](#s10-5-2), [10.5.3](#s10-5-3), [10.6.5](#s10-6-5), [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5) |
+| Albertine Saxony, *Ordnung* of Duke August, 1580 | 1, pp. 368, 369, 370, 393, 422, 424 | 44 | [10.5.2](#s10-5-2), [10.5.3](#s10-5-3), [10.6.5](#s10-6-5), [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5), [10.10.8](#s10-10-8) |
+| Mansfeld, *Kirchen-agenda*, 1580 | 2, pp. 235–239 | 1241 | [10.10.8](#s10-10-8) |
+| Zwickau, church order, 1580 | 1, p. 727 | 156 | [10.10.8](#s10-10-8) |
 | Henneberg, *Kirchenordnung* of Count Georg Ernst, 1582 | 2, p. 311 | 1247 | [10.12.7](#s10-12-7) |
 | Croppenstedt, *Kirchen-Ordnung*, 1589 | 2, p. 484 | 1260 | [10.7.6](#s10-7-6) |
 
@@ -33823,10 +34580,13 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Heilbronn, the council's measures of 1529 (Sehling's introduction) | 17/1, pp. 225–226 | 765 | [10.9.3](#s10-9-3) |
 | Heilbronn, *Confessio Heilbronnensis* and *Kirchenordnung*, 1530 | 17/1, pp. 278–279 | 770 | [10.9.1](#s10-9-1), [10.9.2](#s10-9-2) |
 | Brandenburg-Ansbach-Kulmbach, *Gottesdienstmandat*, 1531 | 11, pp. 311–312 | 275 | [10.4.2](#s10-4-2) |
+| Reutlingen, *Kirchenordnung*, c. 1531 | 17/2, p. 42 | 827 | [10.10.8](#s10-10-8) |
+| Ulm, *Kirchenordnung*, 1531 (Moderate Reformed) | 17/2, p. 134 | 837 | [10.10.8](#s10-10-8) |
 | Heilbronn, draft *Gottesdienstordnung*, 1532 | 17/1, pp. 300, 302 | 778 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Brandenburg-Ansbach-Kulmbach, *Ordnung singens und lesens bei den Stiften*, 1533 | 11, pp. 313–316 | 276 | [10.4.2](#s10-4-2), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7) |
-| Brandenburg-Nürnberg, *Kirchenordnung*, 1533 | 11, pp. 171, 203, 206 | 270 | [10.3.4](#s10-3-4), [10.9.5](#s10-9-5), [10.10.5](#s10-10-5) |
+| Brandenburg-Nürnberg, *Kirchenordnung*, 1533 | 11, pp. 171, 203, 206–279 | 270 | [10.3.4](#s10-3-4), [10.9.5](#s10-9-5), [10.10.5](#s10-10-5), [10.10.8](#s10-10-8) |
 | Württemberg, *Kastenordnung*, 1536 | 16, p. 96 | 650 | [10.9.4](#s10-9-4) |
+| Strasbourg, *Agende*, 1537 (Moderate Reformed) | 20/1, p. 278 | 1302 | [10.10.8](#s10-10-8) |
 | Nördlingen, *Reformation und kirchenordnung*, 1538 | 12, p. 308 | 371 | [10.7.6](#s10-7-6) |
 | Strasbourg, *Gottesdienstordnung*, 1542 (Moderate Reformed) | 20/1, p. 326 | 1311 | [10.9.5](#s10-9-5) |
 | Pfalz-Neuburg, *Kirchenordnung*, 1543 | 13, pp. 77–78, 90, 95 | 386 | [10.4.2](#s10-4-2), [10.7.2](#s10-7-2), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.8.2](#s10-8-2), [10.8.3](#s10-8-3), [10.9.5](#s10-9-5), [10.11.1](#s10-11-1) |
@@ -33835,7 +34595,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Schweinfurt, *Kirchenordnung*, 1543 | 11, pp. 631–639, 642 | 304 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.12.6](#s10-12-6), [10.12.7](#s10-12-7) |
 | Heilbronn, *Ordnung des Kirchengesangs*, 1543 | 17/1, pp. 320–322 | 782 | [10.7.7](#s10-7-7) |
 | Regensburg, Noppus, *Ordnung des Abendmahls und der Vesper*, 1543 | 13, p. 412 | 436 | [10.7.6](#s10-7-6) |
-| Nördlingen, *Ordnung der ceremonien in der pfarkirchen zu Sant Georgen*, 1544 | 12, pp. 319–321, 326–329 | 373 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Nördlingen, *Ordnung der ceremonien in der pfarkirchen zu Sant Georgen*, 1544, revised 1555 | 12, pp. 319–321, 326–329 | 373 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
 | Nördlingen, *Kirchenordnung* of Kaspar Löner, 1544 | 12, p. 313 | 372 | [10.7.6](#s10-7-6) |
 | Nürnberg, *Agendbüchlein* of Veit Dietrich, 1545 | 11, pp. 504, 528 | 297 | [10.7.6](#s10-7-6), [10.9.1](#s10-9-1), [10.10.2](#s10-10-2), [10.10.5](#s10-10-5) |
 | Donauwörth, *Kirchenordnung*, 1545 | 12, p. 160 | 351 | [10.9.1](#s10-9-1), [10.9.4](#s10-9-4) |
@@ -33845,7 +34605,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Brandenburg-Ansbach, *Auctuarium*, 1548 (Interim) | 11, p. 327 | 278 | [10.7.6](#s10-7-6) |
 | Regensburg, *Kirchenordnung* under Justus Jonas, 1553 | 13, pp. 419, 421–425 | 440 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.4](#s10-10-4) |
 | Württemberg, *Ordnung für Männerklöster*, 9 January 1556 | 16, pp. 300–301 | 677 | [10.7.7](#s10-7-7) |
-| Württemberg, *Kirchenordnung*, 1553 | 16, pp. 243, 246, 268–269 | 671 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Württemberg, *Kirchenordnung*, 1553 | 16, pp. 243, 246–247, 268–269 | 671 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8) |
 | Hohenlohe, *Kirchenordnung*, 1553 | 15, pp. 68, 80 | 539 | [10.9.1](#s10-9-1), [10.9.2](#s10-9-2), [10.9.6](#s10-9-6) |
 | Kempten, *Kirchenordnung* of Primus Truber, 1553 | 12, p. 176 | 354 | [10.7.6](#s10-7-6) |
 | Amberg, *Kirchenordnung*, 1555/1557 | 13, pp. 288–289 | 411, 412 | [10.7.6](#s10-7-6) |
@@ -33853,36 +34613,41 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Öhringen, *Reformation und Ordnung des Öhringer Stifts*, 1556 | 15, p. 102 | 545 | [10.4.2](#s10-4-2) |
 | Kurpfalz, *Kirchenordnung*, 1556 | 14, pp. 141, 164 | 480 | [10.7.6](#s10-7-6), [10.12.8](#s10-12-8) |
 | Kurpfalz, *Reformationsmandat an die Amtleute* of Ottheinrich, 16 April 1556 | 14, p. 112 | 475 | [10.9.2](#s10-9-2) |
-| Pfalz-Zweibrücken, *Kirchenordnung*, 1557 | 18, pp. 179, 208–209 | 967 | [10.7.6](#s10-7-6), [10.12.8](#s10-12-8) |
+| Pfalz-Zweibrücken, *Kirchenordnung*, 1557 | 18, pp. 179, 208–210 | 967 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8), [10.12.8](#s10-12-8) |
 | Hohenlohe, *Visitations- und Kirchenordnung*, 1558 | 15, p. 125 | 549 | [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
 | Rothenburg ob der Tauber, *Kirchenordnung*, 1559 | 11, pp. 591–592 | 301 | [10.3.4](#s10-3-4), [10.7.6](#s10-7-6) |
 | Württemberg, *Ordnung der deutschen Schulen*, 1559 (supplement to vol. 16) | 17/1, p. 584 | 813 | [10.12.7](#s10-12-7) |
 | Württemberg, *Hofkirchenordnung*, 1560 | 16, p. 427 | 686 | [10.7.6](#s10-7-6) |
 | Thüngen, *Kirchenordnung*, 1564 | 11, p. 735 | 326 | [10.7.6](#s10-7-6) |
-| Regensburg, *Kirchenordnung*, 1567 | 13, pp. 460–461, 464, 475–478 | 450 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
+| Regensburg, *Kirchenordnung*, 1567 | 13, pp. 460–461, 464, 475–478 | 450 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.8](#s10-10-8), [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
 | Schillingsfürst, *Kirchenordnung* in use until 1578 | 15, p. 227 | 567 | [10.12.7](#s10-12-7) |
 | Württemberg, *Ordnung der Klosterschulen*, 1559 (with the 1582 variants) | 16, pp. 365–367 | 683 | [10.6.6](#s10-6-6), [10.7.6](#s10-7-6), [10.11.4](#s10-11-4) |
 | Tübingen, *Ordnung des Tübinger Stipendiums*, 1559, statutes (supplement to vol. 16) | 17/1, p. 562 | 813 | [10.6.6](#s10-6-6) |
 | Neckarbischofsheim, *Kirchenordnung*, 1560 | 16, pp. 672–673 | 742 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
-| Feuchtwangen, chapter order, 1563 | 11, pp. 401–403 | 293 | [10.5.3](#s10-5-3), [10.7.1](#s10-7-1), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7) |
+| Feuchtwangen, chapter order, 1563 | 11, pp. 400–403 | 293 | [10.5.3](#s10-5-3), [10.7.1](#s10-7-1), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.8](#s10-10-8) |
 | Zweibrücken, *Ordnung der Kirchengesänge*, 1565 | 18, pp. 337–341 | 985 | [10.7.7](#s10-7-7) |
-| Palatinate, *Kirchenordnung*, 1563 (Reformed) | 14, pp. 342, 396–397 | 499, 504 | [10.10.5](#s10-10-5), [10.10.6](#s10-10-6), [10.10.7](#s10-10-7), [10.12.2](#s10-12-2) |
+| Palatinate, *Kirchenordnung*, 1563 (Reformed) | 14, pp. 342, 396–397 | 499, 504 | [10.10.5](#s10-10-5), [10.10.6](#s10-10-6), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8), [10.12.2](#s10-12-2) |
+| Memmingen, *Kirchenordnung*, 1569 | 12, p. 258 | 366 | [10.10.8](#s10-10-8) |
+| Regensburg, *Kirchenregimentsordnung*, 1572/1588 | 13, p. 509 | 452 | [10.10.8](#s10-10-8) |
+| Lindau, *Kirchenordnung*, 1573 | 12, p. 211 | 360 | [10.10.8](#s10-10-8) |
 | Pfalz-Veldenz, *Kirchenordnung*, 1574 | 18, pp. 521–523 | 1011 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
 | Wolfstein, *Christliche Instructio des Thomas Stieber*, 1574 | 13, p. 586 | 463 | [10.9.2](#s10-9-2) |
-| Pfalz-Neuburg, *Generalartikel*, 1576 | 13, p. 178 | 404 | [10.6.5](#s10-6-5) |
+| Pfalz-Neuburg, *Generalartikel*, 1576 | 13, pp. 177–178 | 404 | [10.6.5](#s10-6-5), [10.10.8](#s10-10-8) |
+| Strasbourg, *Gottesdienstordnung*, 1577 | 20/1, p. 516 | 1336 | [10.10.8](#s10-10-8) |
 | Hohenlohe, *Kirchenordnung*, 1578 | 15, pp. 283–284 | 574 | [10.7.6](#s10-7-6) |
 | Nördlingen, *Kirchenordnung*, 1579 | 12, pp. 357, 373–381 | 375 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.5](#s10-10-5), [10.12.8](#s10-12-8) |
 | Thüngen (Burgsinn), *Lectiones sacrae*, 1587 | 11, pp. 743–744 | 327 | [10.7.7](#s10-7-7) |
 | Rieneck, *Vesperordnung zu Lohr*, 1588 | 11, p. 699 | 318 | [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.11.2](#s10-11-2) |
 | Hohenlohe, Weikersheim orders on the daily prayer, 1588 | 15, pp. 538–550 | 604, 605 | [10.6.5](#s10-6-5) |
-| Hof, *Ordo ecclesiasticus*, 1592 | 11, pp. 407, 411–424, 429, 450, 471–473 | 294 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
+| Hof, *Ordo ecclesiasticus*, 1592 | 11, pp. 407, 411–424, 429, 450, 471–474 | 294 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.8](#s10-10-8), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
 | Mülhausen, instructions for the schoolmaster and chaplains, 1524 (and Sehling's introduction) (Early Evangelical) | 20/2, pp. 161, 163, 197 | 1374, 1378 | [10.5.3](#s10-5-3), [10.9.1](#s10-9-1), [10.9.3](#s10-9-3) |
 | Mülhausen, opinion of the people's priest and the three preachers on the services, 1528 (Reformed) | 20/2, pp. 209–210 | 1381 | [10.9.1](#s10-9-1), [10.9.3](#s10-9-3) |
 | Hohenlohe, *Schul- und Gesangsordnung* of Count Wolfgang, 1596 | 15, p. 663 | 629 | [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.10.7](#s10-10-7), [10.12.7](#s10-12-7) |
-| Strasbourg, *Kirchenordnung*, 1598 | 20/1, p. 692 | 1344 | [10.12.7](#s10-12-7) |
+| Strasbourg, *Kirchenordnung*, 1598 | 20/1, pp. 590, 592, 692 | 1344 | [10.10.8](#s10-10-8), [10.12.7](#s10-12-7) |
+| Kurpfalz, *Mandat zum Katechismusunterricht*, 1 February 1599 (Reformed) | 19/2, pp. 890–891 | 1175 | [10.10.8](#s10-10-8) |
 | Isny, *Agende*, c. 1600 | 17/1, p. 468 | 800 | [10.12.3](#s10-12-3) |
 | Palatinate, *Kirchenordnung*, 1601 (Reformed) | 14, pp. 558, 572 | 515 | [10.10.2](#s10-10-2), [10.10.6](#s10-10-6), [10.10.7](#s10-10-7), [10.12.2](#s10-12-2) |
-| Sponheim, *Generalartikel*, 1608 | 18, p. 681 | 1021 | [10.7.6](#s10-7-6) |
+| Sponheim, *Generalartikel*, 1608 | 18, p. 681 | 1021 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
 | Limpurg, *Kirchenordnung*, 1610 | 16, p. 616 | 729 | [10.10.2](#s10-10-2) |
 | Rothenberg, *Christliche vereinigung* of the ministers, 1618 | 13, p. 548 | 460 | [10.12.7](#s10-12-7) |
 
@@ -33892,11 +34657,13 @@ Every order quoted or cited in this chapter is listed below by region. The table
 |---|---|---|---|
 | Pomesania, *Themata episcopi Risenburgensis*, 1524 (Early Evangelical) | 4, p. 29 | 1831 | [10.9.2](#s10-9-2) |
 | Prussia, *Artikel der ceremonien*, 1525 (Early Evangelical) | 4, pp. 30–31 | 1832 | [10.7.6](#s10-7-6) |
-| Pomerania, *Kirchenordnung*, 1535 | 4, pp. 340–342 | 1856 | [10.5.2](#s10-5-2), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4) |
+| Pomerania, *Kirchenordnung*, 1535 | 4, pp. 329, 340–342 | 1856 | [10.5.2](#s10-5-2), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.10.8](#s10-10-8) |
 | Pomerania, *Pia ordinatio caeremoniarum*, 1535 | 4, pp. 345–350 | 1857 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.9.1](#s10-9-1), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.11.1](#s10-11-1) |
+| Stralsund, visitation recess and *Kirchenordnung*, 1535 | 4, p. 550 | 1888 | [10.10.8](#s10-10-8) |
 | Brandenburg, *Kirchen-ordnung* of Joachim II, 1540 | 3, pp. 71–72, 81 | 1746 | [10.4.2](#s10-4-2), [10.9.5](#s10-9-5), [10.11.1](#s10-11-1) |
 | Cölln on the Spree, order of 1540 | 3, p. 156 | 1755 | [10.6.2](#s10-6-2) |
 | Stendal, *Verordnung für die übrigen Kirchen*, 1540 | 3, p. 310 | 1784 | [10.6.2](#s10-6-2) |
+| Berlin, visitation recess, 1540 | 3, pp. 156–157 | 1755 | [10.10.8](#s10-10-8) |
 | Spandau, *Verordnung für das Kloster*, 1541 | 3, p. 305 | 1783 | [10.4.4](#s10-4-4), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Salzwedel-Altstadt, *Ordnung und Abschied*, 1541 | 3, p. 267 | 1778 | [10.6.2](#s10-6-2) |
 | Crevese nunnery, recess, 1541 | 3, p. 203 | 1762 | [10.7.5](#s10-7-5) |
@@ -33905,17 +34672,21 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Mecklenburg, *Verordnung der Visitatoren*, 1542 | 5, p. 149 | 1921 | [10.12.3](#s10-12-3) |
 | Prussia, *Ordnung vom Gottesdienst*, 1544 | 4, pp. 66–67 | 1833 | [10.7.6](#s10-7-6) |
 | Mecklenburg, *Kirchenordnung*, 1552 | 5, pp. 196–197, 200 | 1922 | [10.5.1](#s10-5-1), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Greifswald, treaty of the duke with the town, 1553 | 4, p. 513 | 1877 | [10.10.8](#s10-10-8) |
+| Dorpat, order of the council, 1554 | 5, p. 29 | 1898 | [10.10.8](#s10-10-8) |
 | Danzig, *Kirchenordnung*, 1557 | 4, p. 181 | 1844 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Breslau, report on the order of the churches, 1557 | 3, pp. 404–405 | 1807 | [10.4.4](#s10-4-4), [10.7.6](#s10-7-6) |
 | Prenzlau, *Abschied*, 1557 | 3, p. 261 | 1776 | [10.9.5](#s10-9-5) |
 | Neubrandenburg, *Kirchenordnung* of the visitors, 1559 | 5, p. 269 | 1929 | [10.9.5](#s10-9-5), [10.9.6](#s10-9-6) |
 | Mecklenburg, *Conformitas ceremoniarum*, c. 1560 | 5, pp. 288–290 | 1936 | [10.7.6](#s10-7-6), [10.9.5](#s10-9-5), [10.10.2](#s10-10-2), [10.10.7](#s10-10-7), [10.11.2](#s10-11-2) |
-| Pomerania, *Kerckenordeninge*, 1569 | 4, pp. 384–385 | 1862 | [10.10.2](#s10-10-2), [10.10.5](#s10-10-5) |
+| Pomerania, *Kerckenordeninge*, 1569 | 4, pp. 384–385 | 1862 | [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.10.8](#s10-10-8) |
 | Mecklenburg, *Klosterordnung*, 1572 | 5, pp. 253–254, 257–259 | 1926 | [10.5.1](#s10-5-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.8.2](#s10-8-2), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.12.5](#s10-12-5) |
 | Prussia, *Kirchenordnung und Ceremonien*, 1568 | 4, pp. 74–75 | 1833 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.11.1](#s10-11-1), [10.11.4](#s10-11-4) |
-| Pomerania, *Agenda*, 1569 | 4, pp. 435–437, 439 | 1865 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.11.4](#s10-11-4), [10.12.2](#s10-12-2) |
+| Zittau 1564 and Herwigsdorf 1595, church orders | 3, pp. 378–379 | 1798 | [10.10.8](#s10-10-8) |
+| Pomerania, *Agenda*, 1569 | 4, pp. 435–437, 439, 471, 473–474 | 1865 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.10.8](#s10-10-8), [10.11.4](#s10-11-4), [10.12.2](#s10-12-2) |
 | Kurland, *Kirchenordnung*, 1570 | 5, pp. 83, 87, 91 | 1907 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.12.8](#s10-12-8) |
-| Thorn, *Kirchenordnung*, 1575 | 4, pp. 236–239 | 1844 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Thorn, *Kirchenordnung*, 1575 | 4, pp. 236–239 | 1844 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8) |
+| Gardelegen, order of service, 1590 | 3, p. 222 | 1767 | [10.10.8](#s10-10-8) |
 | Salzwedel (Altstadt), visitation recess, 1579 | 3, p. 272 | 1779 | [10.7.5](#s10-7-5) |
 | Marggrabowa, *Gottesdienstordnung*, 1581 | 4, p. 149 | 1837 | [10.12.3](#s10-12-3) |
 | Teschen, *Kirchenordnung*, 1584 | 3, pp. 462–463 | 1815 | [10.9.2](#s10-9-2) |
@@ -33930,12 +34701,14 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Goslar, the commons' grievances, 1525 (Sehling's introduction) | 7/2.2, p. 184 | 2183 | [10.9.1](#s10-9-1) |
 | Hesse, *Reformatio ecclesiarum Hassiae* (Homberg), 1526 (Moderate Reformed) | 8, p. 47 | 2248 | [10.7.6](#s10-7-6) |
 | Lüneburg, *Artikelbuch*, 1527 | 6/1, p. 515 | 1998 | [10.9.2](#s10-9-2) |
-| Braunschweig, *Kirchenordnung*, 1528 | 6/1, pp. 399–403 | 1983 | [10.5.2](#s10-5-2), [10.7.3](#s10-7-3), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.11.1](#s10-11-1) |
+| Braunschweig, *Kirchenordnung*, 1528 | 6/1, pp. 378, 399–403 | 1983 | [10.5.2](#s10-5-2), [10.7.3](#s10-7-3), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.10.8](#s10-10-8), [10.11.1](#s10-11-1) |
 | Goslar, *Vom teglichen gots dinst* (Nikolaus von Amsdorf), 1528 | 7/2.2, pp. 236–237 | 2187 | [10.7.6](#s10-7-6) |
 | Goslar, *Kyrchenordenung*, 1528/29 | 7/2.2, p. 241 | 2189 | [10.7.6](#s10-7-6) |
-| Hamburg, *Kirchenordnung*, 1529 | 5, pp. 493, 520, 522–524, 533 | 1958, 1960 | [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4) |
+| Hamburg, *Kirchenordnung*, 1529 | 5, pp. 491, 493, 505, 520, 522–524, 533 | 1958, 1960 | [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.10.8](#s10-10-8) |
 | Minden, *Kirchenordnung*, 1530 | 21, pp. 133, 144 | 1434 | [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
-| Lübeck, *Kirchenordnung*, 1531 | 5, pp. 347–348 | 1949 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Lübeck, *Kirchenordnung*, 1531 | 5, pp. 347–348, 351–352 | 1949 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
+| Soest, *Kirchenordnung*, 1532 | 22, p. 420 | 1527 | [10.10.8](#s10-10-8) |
+| Waldeck, Niederwildungen, *Katechismusordnung*, 1533 | 9, pp. 191–192 | 2300 | [10.10.8](#s10-10-8) |
 | Herford, *Kirchenordnung*, 1532 | 21, pp. 170, 177 | 1442 | [10.5.1](#s10-5-1), [10.7.6](#s10-7-6) |
 | Goslar, *Ordnung für das Stundengebet am Stift St. Simon und Judas*, 1534 (and Sehling's introduction) | 7/2.2, pp. 199, 262–264 | 2183, 2194 | [10.4.2](#s10-4-2), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.9.4](#s10-9-4) |
 | Bremen, *Kirchenordnung*, 1534 | 7/2.2, pp. 458, 463 | 2217 | [10.7.5](#s10-7-5), [10.12.2](#s10-12-2) |
@@ -33944,47 +34717,53 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Lippe, *Kirchenordnung*, 1538 | 21, pp. 312, 318, 343 | 1459 | [10.5.1](#s10-5-1), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
 | Grubenhagen, *Kirchenordnung*, 1538 | 6/2, pp. 1029–1030 | 2055 | [10.7.6](#s10-7-6) |
 | Northeim, *Kirchenordnung*, 1539 | 6/2, pp. 924, 932 | 2047 | [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
-| Calenberg-Göttingen, *Kirchenordnung*, 1542 | 6/2, pp. 760, 789–792 | 2033, 2036 | [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
+| Calenberg-Göttingen, *Kirchenordnung*, 1542 | 6/2, pp. 760, 789–792, 804 | 2033, 2036 | [10.7.6](#s10-7-6), [10.9.2](#s10-9-2), [10.10.8](#s10-10-8) |
 | Calenberg-Göttingen, *Klosterordnung* and the instruction for the visitors, 1542 | 6/2, pp. 851–852, 858 | 2037 | [10.4.4](#s10-4-4), [10.9.4](#s10-9-4) |
 | Frankenberg at Goslar, *Ordnung für das Frauenkloster*, 1542 | 7/2.2, pp. 275, 277 | 2198 | [10.4.4](#s10-4-4), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.9.4](#s10-9-4) |
 | Schleswig-Holstein, *Kirchenordnung*, 1542 | 23, pp. 87–88, 131, 142, 144 | 1576 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
 | Lippe, order of Antonius Corvinus, 1542 | 21, p. 351 | 1460 | [10.7.6](#s10-7-6) |
-| Braunschweig-Wolfenbüttel, *Christlike kerken-ordeninge*, 1543 | 6/1, pp. 49–53, 67–68, 81 | 1972 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
+| Braunschweig-Wolfenbüttel, *Christlike kerken-ordeninge*, 1543 | 6/1, pp. 49–53, 61, 67–68, 81 | 1972 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.5](#s10-9-5), [10.10.8](#s10-10-8) |
 | Stift Osnabrück, *Ordinatio Magistri Hermanni Bonni* (Quakenbrück), 1543 | 7/1, pp. 229–231 | 2097 | [10.4.2](#s10-4-2), [10.6.2](#s10-6-2), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.4](#s10-9-4) |
 | Osnabrück (city), *Kirchenordnung*, 1543 | 7/1, pp. 252, 256 | 2099 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Soest, order for the convent of St Walburgis, 1543 | 22, pp. 468–470 | 1530 | [10.7.6](#s10-7-6) |
 | Hildesheim (city), *Kirchenordnung*, 1544 | 7/2.1, pp. 849–851, 866 | 2136, 2137 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
 | Cologne and Paderborn, *Buß-, Fasten-, Bet- und Danktagsordnung*, 1546 (Moderate Reformed) | 22, p. 45 | 1484 | [10.12.3](#s10-12-3) |
 | Stolberg-Königstein, order of the services, 1552 | 9, p. 468 | 2320 | [10.7.6](#s10-7-6), [10.12.2](#s10-12-2) |
-| Buxtehude, *Kirchenordnung* of Johannes Aepinus, 1552 | 7/1, pp. 76–78 | 2082 | [10.7.6](#s10-7-6) |
+| Buxtehude, *Kirchenordnung* of Johannes Aepinus, 1552 | 7/1, pp. 70–71, 76–78 | 2082 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
 | Lüneburg, *Reformatio coenobiorum ducatus Luneburgensis*, 1555 | 6/1, pp. 611–612 | 2009 | [10.4.4](#s10-4-4) |
+| Nassau-Dillenburg, *Visitationsordnung*, 1550 | 10, p. 91 | 171 | [10.10.8](#s10-10-8) |
 | Lüneburg, *Emendatio Breviarii virginum ordinis Sancti Benedicti*, 1555 | 6/1, p. 624 | 2011 | [10.4.4](#s10-4-4) |
 | Wittgenstein, *Kirchenordnung*, 1555 | 22, p. 87 | 1491 | [10.9.6](#s10-9-6) |
-| Hamburg, *Kirchenordnung*, 1556 | 5, pp. 551–553 | 1963 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Steuerwald and Peine, *Kirchenordnung*, 1561 | 7/2.1, p. 783 | 2129 | [10.10.8](#s10-10-8) |
+| Hamburg, *Kirchenordnung*, 1556 | 5, pp. 543–545, 551–553 | 1963 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
 | Waldeck, *Kirchenordnung*, 1556 | 9, pp. 272–273, 275, 277 | 2300 | [10.7.6](#s10-7-6), [10.12.3](#s10-12-3) |
 | Goslar, SS Simon and Jude, reform of the services, 1560 | 7/2.2, pp. 319–320 | 2204 | [10.7.6](#s10-7-6) |
 | Bremen, *Kirchenordnung*, 1561 | 7/2.2, p. 513 | 2221 | [10.7.6](#s10-7-6) |
 | Schaumburg, *Weisung an die Konvente in Fischbeck und Obernkirchen*, 1562 (and Sehling's introduction) | 7/2.2, pp. 35, 60 | 2158, 2162 | [10.9.4](#s10-9-4) |
-| Wittgenstein, *Kirchenordnung*, 1563 | 22, pp. 101–102, 104 | 1493 | [10.7.6](#s10-7-6) |
-| Lüneburg, *Kirchenordnung*, 1564 | 6/1, pp. 541–542 | 2003 | [10.7.6](#s10-7-6) |
-| Neuenrade, *Kirchenordnung*, 1564 | 22, p. 520 | 1544 | [10.7.6](#s10-7-6) |
-| Braunschweig-Wolfenbüttel, *Kirchenordnung* of Duke Julius, 1569 | 6/1, pp. 141–142 | 1974 | [10.7.6](#s10-7-6) |
+| Wittgenstein, *Kirchenordnung*, 1563 | 22, pp. 101–102, 104, 111 | 1493 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
+| Lüneburg, *Kirchenordnung*, 1564 | 6/1, pp. 541–542 | 2003 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
+| Neuenrade, *Kirchenordnung*, 1564 | 22, pp. 520–521 | 1544 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
+| Braunschweig-Wolfenbüttel, *Kirchenordnung* of Duke Julius, 1569 | 6/1, pp. 141–142, 150, 154 | 1974 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
 | Nassau-Dillenburg, *Ordnung für das Kloster Keppel*, 1570 (and Sehling's introduction) | 10, pp. 31, 133–134 | 166, 181 | [10.7.6](#s10-7-6), [10.8.2](#s10-8-2), [10.11.3](#s10-11-3) |
-| Emden, Micron's *Ordinancien*, German edition, 1565 (Reformed) | 7/1, p. 606 | 2116 | [10.10.2](#s10-10-2), [10.10.6](#s10-10-6), [10.10.7](#s10-10-7) |
+| Nassau-Dillenburg, *Visitationsabschied*, 1570 | 10, p. 109 | 180 | [10.10.8](#s10-10-8) |
+| Emden, Micron's *Ordinancien*, German edition, 1565 (Reformed) | 7/1, pp. 605–606 | 2116 | [10.10.2](#s10-10-2), [10.10.6](#s10-10-6), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8) |
 | Hesse, *Kirchenordnung*, 1566 (Moderate Reformed) | 8, pp. 251–253, 255 | 2257 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
 | Braunschweig-Wolfenbüttel, *Christlicher und gründlicher bericht* on the convents, 1569 (and the editors' note) | 6/1, pp. 312, 321–322, 334 | 1978 | [10.7.6](#s10-7-6), [10.9.1](#s10-9-1), [10.9.4](#s10-9-4) |
 | Lippe, *Kirchenordnung*, 1571 | 21, pp. 376–377, 386–387, 395–397 | 1462 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.8.2](#s10-8-2), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
-| Oldenburg, *Kirchenordnung*, 1573 | 7/2.1, pp. 1085, 1087, 1095, 1110–1111, 1113 | 2149, 2150, 2151 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
+| Oldenburg, *Kirchenordnung*, 1573 | 7/2.1, pp. 1085, 1087, 1095, 1110–1111, 1113 | 2149, 2150, 2151 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.8](#s10-10-8), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
+| Hesse, *Agende*, 1574 (Philippist) | 8, p. 415 | 2272 | [10.10.8](#s10-10-8) |
 | Harlingerland, *Kirchenordnung*, 1573/74 (the editors' note quoting Luther) | 7/1, p. 741 | 2122 | [10.9.2](#s10-9-2) |
 | Lüneburg, *Klosterordnung* of Duke Wilhelm the Younger, 1574 | 6/1, pp. 620–621 | 2010 | [10.7.1](#s10-7-1), [10.7.6](#s10-7-6), [10.8.3](#s10-8-3) |
-| Nassau-Weilburg, *Kirchenordnung*, 1574/1576 | 10, p. 231 | 198 | [10.7.6](#s10-7-6) |
+| Nassau-Weilburg, *Kirchenordnung*, 1574/1576 | 10, pp. 231–232 | 198 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8) |
 | Lüneburg, *Kirchenordnung der Stadt Lüneburg*, 1575 | 6/1, p. 658 | 2017 | [10.7.6](#s10-7-6), [10.11.2](#s10-11-2) |
 | Nassau-Dillenburg, *Agende*, 1575 (Philippist) | 10, p. 148 | 182 | [10.10.2](#s10-10-2) |
 | Hoya, *Kirchenordnung*, 1581 | 6/2, p. 1150 | 2065 | [10.7.4](#s10-7-4), [10.7.6](#s10-7-6), [10.11.4](#s10-11-4) |
 | Nassau-Dillenburg, *Kirchenordnung*, 1582 (Reformed) | 10, p. 163 | 184 | [10.9.5](#s10-9-5) |
-| Sayn, *Kirchenzuchtordnung*, 1582 | 19/1, p. 373 | 1090 | [10.9.5](#s10-9-5) |
+| Sayn, *Kirchenzuchtordnung*, 1582 | 19/1, p. 373 | 1090 | [10.9.5](#s10-9-5), [10.10.8](#s10-10-8) |
 | Leeden (Tecklenburg), *Ordnung für das Zisterzienserinnenkloster*, 1585 | 22, p. 247 | 1506 | [10.6.3](#s10-6-3) |
 | Ysenburg-Birstein, *Kirchenordnung*, 1588 | 10, p. 627 | 228 | [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Frankfurt, *Agende*, 1589 | 9, pp. 556–557 | 2332 | [10.10.8](#s10-10-8) |
+| Corvey, *Kirchenordnung für das Stiftsdorf Bruchhausen*, 1603 | 21, p. 247 | 1455 | [10.10.8](#s10-10-8) |
 | Marienhafe (East Frisia), *Kirchenordnung*, 1593 (the editors' note) | 7/1, p. 722 | 2122 | [10.9.1](#s10-9-1) |
 | Solms-Laubach, *Kirchenordnung*, 1576–1580 | 9, p. 357 | 2311 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
 | Erbach, *Kirchenordnung*, 1602 (variants to the order of 1560) | 9, p. 444 | 2316 | [10.7.6](#s10-7-6) |
@@ -33993,6 +34772,9 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Buxtehude, *Agende*, 1565 (Sehling's introduction) | 7/1, p. 67 | 2080 | [10.11.2](#s10-11-2) |
 | Lütetsburg, *Kirchenordnung*, 1606 (Sehling's note) (Reformed) | 7/1, p. 541 | 2115 | [10.12.2](#s10-12-2) |
 | Hanau-Münzenberg, *Ordnung der Katechisation*, 1609 (Reformed) | 10, pp. 487, 491 | 211 | [10.10.6](#s10-10-6), [10.10.7](#s10-10-7) |
+| Oldenburg, visitation recesses, 1609–1611 | 7/2.1, p. 1197 | 2151 | [10.10.8](#s10-10-8) |
+| Soest, *Kirchenordnung*, 1609 | 22, pp. 488, 498 | 1538, 1539 | [10.10.8](#s10-10-8) |
+| Stade, *Kirchenordnung*, about 1620/22 | 7/1, p. 58 | 2079 | [10.10.8](#s10-10-8) |
 
 **Transylvania**
 
@@ -34356,6 +35138,7 @@ others required at least one person from each house to be present ([§11.12.1](#
 **Every Sunday afternoon, and in series.** The catechism sermon (*Katechismuspredigt*) is
 normally the Sunday afternoon sermon ([§11.4.1](#s11-4-1)). Many orders add a series in which the whole
 catechism is preached through in a few weeks. Reutlingen has it "four times in the year" ([§11.4.2](#s11-4-2)).
+All the series, with their dates and parts, are in [§10.10.8](#s10-10-8).
 At Torgau the four deacons preached the Small Catechism every quarter, for a fortnight on end.
 **Torgau, *Verordnung der Visitatoren von 1575*** (Sehling 1, p. 683):
 
@@ -38678,7 +39461,8 @@ preachers must frame the catechism briefly and understandably for the simple, th
 preached through in the eight sermons.
 
 Hamburg 1529 and Lübeck 1531 repeat the plan (Sehling 5, pp. 505, 352). The four catechism
-seasons stand where the Ember weeks had stood ([§12.12.7](#s12-12-7)).
+seasons stand where the Ember weeks had stood ([§12.12.7](#s12-12-7)). The other orders that took them
+over, and the other yearly courses, are in [§10.10.8](#s10-10-8).
 
 #### <a id="s12-12-6"></a>12.12.6 Closed seasons: no weddings in Advent and Lent
 
@@ -45875,7 +46659,7 @@ Trinity Sunday:
 - **Regensburg [1567]** reads it at Trinity Vespers, after Isaiah 6 at the vigil and Genesis 18
   and Matthew 3 in the morning.
 - **Thüngen 1587** reads it at the vigil and on the feast (Sehling 11, p. 744).
-- **Albrechtshain 1554** takes it as the text of the afternoon catechism sermon on Trinity
+- **Albrechtshain 1574/75** takes it as the text of the afternoon catechism sermon on Trinity
   (Sehling 1, p. 519).
 - **Pomerania 1569** has it preached in German on Trinity afternoon in town and village. The
   Pomeranian hymn list and the Kolberg convent statutes of 1586 set it, in German, among the
@@ -45994,7 +46778,7 @@ numbers refer to this chapter.
 | Naumburg 1537, Nördlingen 1555, Hof 1592 | Christmas Matins lessons with *Liber generationis*; *Gloria, laus* on Palm Sunday; Tenebrae as an evening office (21.2–21.4) | — |
 | Schweinfurt 1543, Mülhausen 1528 (Reformed), Waldeck 1556 | Good Friday Matins and Passion; solemn prayers in German ([13.23.4](#s13-23-4)) | Easter candle, fire-blessing, font procession (Mülhausen, 21.5) |
 | Luther *Formula missae* 1523, Hildesheim 1544 | Alleluia as "the perpetual voice of the church" ([13.23.7](#s13-23-7)) | penitential rites peculiar to Lent and Holy Week ([13.23.7](#s13-23-7)) |
-| Regensburg [1567], Thüngen 1587, Albrechtshain 1554, Pomerania 1569, Kolberg 1586 | Athanasian Creed read, sung or preached on Trinity Sunday ([13.23.7](#s13-23-7)) | — |
+| Regensburg [1567], Thüngen 1587, Albrechtshain 1574/75, Pomerania 1569, Kolberg 1586 | Athanasian Creed read, sung or preached on Trinity Sunday ([13.23.7](#s13-23-7)) | — |
 | Niemegk 1529, Pfalz-Neuburg 1543, Grubenhagen 1544, Mecklenburg 1552, Lüneburg 1564 | Litany in place of the Supper when no one communes ([13.21.1](#s13-21-1)) | — |
 | Transylvanian Saxons 1547 | Creed with suffrages for the king, for sins and for peace in the service without communion ([13.21.1](#s13-21-1)) | — |
 | Hof 1592 | weekday *Tagmeß* (day Mass) with the Litany divided over four days ([13.21.1](#s13-21-1)) | Litany left out at a baptism ([13.21.1](#s13-21-1)) |
@@ -49415,7 +50199,8 @@ days one after another, whither we bind all householders to send their children 
 pain of punishment by the district office and the council.
 
 At Brück (1530) the pastor preached "the long catechism every day" for a fortnight before each
-of the high feasts (Sehling 1, p. 535).
+of the high feasts (Sehling 1, p. 535). All the quarterly, half-yearly and yearly series are set out
+in [Chapter 10](#ch10), [§10.10.8](#s10-10-8).
 - **A yearly examination in Lent.** Saxony (1580) prescribed a "yearly examination of the
   catechism, which shall be held in Lent with the young servants" (Sehling 1, p. 424). Gotha
   (1555) taught the catechism daily in Lent from Invocavit to Palm Sunday (Sehling 1, p. 569).
@@ -62156,15 +62941,15 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 5 — [10.7.7.10](#s10-7-7-10)
 - 5:8 — [10.9.1](#s10-9-1)
 - 6 — [10.7.7.6](#s10-7-7-6)
-- 8 — [10.7.7.6](#s10-7-7-6), [12.12.3](#s12-12-3)
+- 8 — [10.7.7.6](#s10-7-7-6), [10.10.8.9](#s10-10-8-9), [12.12.3](#s12-12-3)
 - 12 — [4.4.4](#s4-4-4), [8.1.1](#s8-1-1), [8.1.2](#s8-1-2), [8.5.2](#s8-5-2), [10.7.7.7](#s10-7-7-7)
 - 13 — [10.7.7.7](#s10-7-7-7)
 - 14 — [4.4.4](#s4-4-4), [8.1.1](#s8-1-1), [8.5.2](#s8-5-2), [10.7.7.7](#s10-7-7-7)
 - 15 — [10.7.7.1](#s10-7-7-1), [10.7.7.7](#s10-7-7-7)
-- 16 — [10.7.7.1](#s10-7-7-1), [10.7.7.6](#s10-7-7-6), [12.12.3](#s12-12-3)
+- 16 — [10.7.7.1](#s10-7-7-1), [10.7.7.6](#s10-7-7-6), [10.10.8.9](#s10-10-8-9), [12.12.3](#s12-12-3)
 - 19 — [10.7.7.1](#s10-7-7-1), [10.7.7.9](#s10-7-7-9), [13.17.1](#s13-17-1)
 - 20 — [8.16.7](#s8-16-7)
-- 22 — [10.7.7.1](#s10-7-7-1), [10.7.7.5](#s10-7-7-5), [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9), [12.12.3](#s12-12-3)
+- 22 — [10.7.7.1](#s10-7-7-1), [10.7.7.5](#s10-7-7-5), [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9), [10.10.8.9](#s10-10-8-9), [12.12.3](#s12-12-3)
 - 23 — [8.14.6](#s8-14-6), [10.7.7.7](#s10-7-7-7), [13.12.1](#s13-12-1)
 - 24 — [10.7.7.3](#s10-7-7-3)
 - 25 — [10.7.7.9](#s10-7-7-9)
@@ -62199,7 +62984,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 67 — [2.1](#s2-1), [2.3.2](#s2-3-2), [2.3.4](#s2-3-4), [2.13.2](#s2-13-2), [4.4.4](#s4-4-4), [7.3.5](#s7-3-5), [8.1.1](#s8-1-1), [8.1.2](#s8-1-2), [8.5.2](#s8-5-2), [8.5.7](#s8-5-7), [8.11.3](#s8-11-3), [8.15.6](#s8-15-6), [8.17.5](#s8-17-5), [8.19](#s8-19), [10.7.7.7](#s10-7-7-7), [13.16.3](#s13-16-3)
 - 67:1 — [7.14.8](#s7-14-8)
 - 68 — [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9)
-- 69 — [10.7.7.1](#s10-7-7-1), [10.7.7.5](#s10-7-7-5), [10.7.7.6](#s10-7-7-6), [12.12.3](#s12-12-3)
+- 69 — [10.7.7.1](#s10-7-7-1), [10.7.7.5](#s10-7-7-5), [10.7.7.6](#s10-7-7-6), [10.10.8.9](#s10-10-8-9), [12.12.3](#s12-12-3)
 - 70 — [10.7.7.1](#s10-7-7-1)
 - 71 — [10.7.7.1](#s10-7-7-1), [10.7.7.10](#s10-7-7-10)
 - 72 — [10.7.7.6](#s10-7-7-6)
@@ -62222,14 +63007,14 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 100 — [8.11.5](#s8-11-5), [10.7.6](#s10-7-6), [10.7.7.9](#s10-7-7-9), [10.7.7.10](#s10-7-7-10)
 - 101 — [13.16.7](#s13-16-7)
 - 102 — [10.7.7.6](#s10-7-7-6)
-- 103 — [2.4.7](#s2-4-7), [2.5](#s2-5), [8.14.6](#s8-14-6), [10.7.7.3](#s10-7-7-3)
+- 103 — [2.4.7](#s2-4-7), [2.5](#s2-5), [8.14.6](#s8-14-6), [10.7.7.3](#s10-7-7-3), [10.10.8.8](#s10-10-8-8)
 - 103:10 — [3.3.3](#s3-3-3), [7.15.1](#s7-15-1), [13.21.6](#s13-21-6)
 - 104 — [10.7.7.9](#s10-7-7-9)
 - 104:30 — [3.3.1](#s3-3-1)
 - 106:6 — [7.12.2](#s7-12-2), [13.21.6](#s13-21-6)
 - 109 — [10.7.7.6](#s10-7-7-6), [10.7.7.10](#s10-7-7-10)
-- 110 — [10.7.7.3](#s10-7-7-3), [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9), [10.7.7.10](#s10-7-7-10), [10.7.7.11](#s10-7-7-11), [12.12.3](#s12-12-3)
-- 111 — [2.4.1](#s2-4-1), [2.4.2](#s2-4-2), [2.5](#s2-5), [4.8.1](#s4-8-1), [8.1.1](#s8-1-1), [8.1.2](#s8-1-2), [8.3.4](#s8-3-4), [8.14](#s8-14), [8.14.1](#s8-14-1), [8.14.2](#s8-14-2), [8.14.6](#s8-14-6), [8.14.8](#s8-14-8), [8.15.1](#s8-15-1), [10.7.7.2](#s10-7-7-2), [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9), [13.8.3](#s13-8-3)
+- 110 — [10.7.7.3](#s10-7-7-3), [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9), [10.7.7.10](#s10-7-7-10), [10.7.7.11](#s10-7-7-11), [10.10.8.9](#s10-10-8-9), [12.12.3](#s12-12-3)
+- 111 — [2.4.1](#s2-4-1), [2.4.2](#s2-4-2), [2.5](#s2-5), [4.8.1](#s4-8-1), [8.1.1](#s8-1-1), [8.1.2](#s8-1-2), [8.3.4](#s8-3-4), [8.14](#s8-14), [8.14.1](#s8-14-1), [8.14.2](#s8-14-2), [8.14.6](#s8-14-6), [8.14.8](#s8-14-8), [8.15.1](#s8-15-1), [10.7.7.2](#s10-7-7-2), [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9), [10.10.8.8](#s10-10-8-8), [13.8.3](#s13-8-3)
 - 112 — [10.7.7.9](#s10-7-7-9)
 - 113 — [3.5.12](#s3-5-12), [3.5.13](#s3-5-13), [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9)
 - 114 — [10.7.7.7](#s10-7-7-7), [10.7.7.9](#s10-7-7-9)
@@ -62237,7 +63022,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 116 — [3.6.1](#s3-6-1), [13.14.3](#s13-14-3)
 - 116:9 — [10.9.1](#s10-9-1)
 - 116:13 — [7.1.1](#s7-1-1), [7.2.6](#s7-2-6), [7.6.12](#s7-6-12), [7.7.2](#s7-7-2)
-- 117 — [8.11.5](#s8-11-5), [13.8.3](#s13-8-3)
+- 117 — [8.11.5](#s8-11-5), [10.10.8.8](#s10-10-8-8), [13.8.3](#s13-8-3)
 - 118 — [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9)
 - 118:1 — [3.3.1](#s3-3-1)
 - 118:25 — [7.2.3](#s7-2-3)
@@ -62448,6 +63233,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 10:5 — [13.20.2](#s13-20-2)
 - 11:1 — [7.8.5](#s7-8-5)
 - 11:10 — [13.21.6](#s13-21-6)
+- 15 — [10.10.8.8](#s10-10-8-8)
 - 17 — [7.4.3](#s7-4-3)
 - 22 — [7.14.7](#s7-14-7)
 - 22:17 — [7.2.6](#s7-2-6), [7.6.12](#s7-6-12), [13.22.5](#s13-22-5)
@@ -62513,9 +63299,10 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 
 <a id="scr-acts"></a>**Acts**
 
-- 1 — [10.7.7.5](#s10-7-7-5)
+- 1 — [10.7.7.5](#s10-7-7-5), [10.10.8.7](#s10-10-8-7)
 - 1:1–8 — [10.7.7.5](#s10-7-7-5)
 - 1:9–14 — [10.7.7.5](#s10-7-7-5)
+- 2 — [10.10.8.7](#s10-10-8-7)
 - 2:1–13 — [10.7.7.5](#s10-7-7-5), [10.7.7.6](#s10-7-7-6)
 - 2:1–21 — [10.7.7.6](#s10-7-7-6)
 - 2:14–17 — [10.7.7.9](#s10-7-7-9)
@@ -62609,7 +63396,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 12:28 — [16.6.3](#s16-6-3)
 - 14 — [8.18.7](#s8-18-7), [9.3.7](#s9-3-7), [12.11.1](#s12-11-1), [16.9.2](#s16-9-2), [16.10](#s16-10)
 - 14:34 — [16.1](#s16-1), [16.9.1](#s16-9-1), [16.9.2](#s16-9-2)
-- 15 — [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9), [10.9.5](#s10-9-5)
+- 15 — [10.7.7.6](#s10-7-7-6), [10.7.7.9](#s10-7-7-9), [10.9.5](#s10-9-5), [10.10.8.7](#s10-10-8-7)
 - 15:1–20 — [10.7.7.5](#s10-7-7-5)
 
 <a id="scr-2cor"></a>**2 Corinthians**
@@ -62807,7 +63594,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Bucanus, Wilhelm — [15.7.4](#s15-7-4)
 - Bucer, Martin — [Conventions](#conv-traditions), [Chapter 1](#ch1), [1.1](#s1-1), [1.2.5](#s1-2-5), [1.3.3](#s1-3-3), [1.16.1](#s1-16-1), [1.26.2](#s1-26-2), [1.30.1](#s1-30-1), [1.33.1](#s1-33-1), [6.1.4](#s6-1-4), [7.5](#s7-5), [7.5.3](#s7-5-3), [13.6.2](#s13-6-2), [13.6.6](#s13-6-6), [14.4.4](#s14-4-4), [16.6](#s16-6), [16.6.2](#s16-6-2), [18.17.1](#s18-17-1)
 - Buchholtzer, Georg — [1.8.6](#s1-8-6)
-- Bugenhagen, Johannes — [Introduction](#repo-prayers-findings), [1.6.6](#s1-6-6), [1.11.2](#s1-11-2), [2.1](#s2-1), [2.4.2](#s2-4-2), [2.5](#s2-5), [2.6.3](#s2-6-3), [2.8](#s2-8), [2.9.1](#s2-9-1), [2.9.4](#s2-9-4), [2.13.1](#s2-13-1), [2.15.3](#s2-15-3), [Chapter 3](#ch3), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.3](#s3-3-3), [3.4.1](#s3-4-1), [3.4.2](#s3-4-2), [3.4.3](#s3-4-3), [3.4.4](#s3-4-4), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.4](#s3-5-4), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.6.1](#s4-6-1), [4.7.3](#s4-7-3), [4.8.2](#s4-8-2), [4.10.2](#s4-10-2), [6.3](#s6-3), [6.12](#s6-12), [Chapter 7](#ch7), [7.1](#s7-1), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3.6](#s7-3-6), [7.15](#s7-15), [7.15.1](#s7-15-1), [7.15.2](#s7-15-2), [7.15.3](#s7-15-3), [7.15.4](#s7-15-4), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.3.4](#s8-3-4), [8.4.1](#s8-4-1), [8.4.3](#s8-4-3), [8.4.6](#s8-4-6), [8.6.3](#s8-6-3), [8.7.1](#s8-7-1), [8.7.3](#s8-7-3), [8.9.2](#s8-9-2), [8.9.5](#s8-9-5), [8.10.2](#s8-10-2), [8.12](#s8-12), [8.14.3](#s8-14-3), [8.14.4](#s8-14-4), [8.14.6](#s8-14-6), [8.15.1](#s8-15-1), [8.16.3](#s8-16-3), [8.18.2](#s8-18-2), [8.18.7](#s8-18-7), [8.19](#s8-19), [10.1](#s10-1), [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.5.2](#s10-5-2), [10.7.1](#s10-7-1), [10.7.3](#s10-7-3), [10.7.5](#s10-7-5), [10.7.7.6](#s10-7-7-6), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.11.1](#s10-11-1), [10.12.2](#s10-12-2), [12.1.1](#s12-1-1), [12.3.3](#s12-3-3), [12.5.4](#s12-5-4), [12.7](#s12-7), [12.8.9](#s12-8-9), [12.9.1](#s12-9-1), [12.11.5](#s12-11-5), [12.12.5](#s12-12-5), [12.16](#s12-16), [13.4.2](#s13-4-2), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.11.4](#s13-11-4), [13.15.3](#s13-15-3), [13.19.1](#s13-19-1), [13.20.1](#s13-20-1), [13.22.4](#s13-22-4), [13.23.4](#s13-23-4), [14.4.1](#s14-4-1), [14.9](#s14-9), [16.1](#s16-1), [16.2](#s16-2), [16.3.3](#s16-3-3), [16.5.2](#s16-5-2), [16.5.4](#s16-5-4), [16.9.4](#s16-9-4), [16.10](#s16-10), [16.11](#s16-11), [17.4.1](#s17-4-1), [17.5.2](#s17-5-2), [17.7.7](#s17-7-7), [17.10.3](#s17-10-3), [19.1.1](#s19-1-1), [19.6.1](#s19-6-1)
+- Bugenhagen, Johannes — [Introduction](#repo-prayers-findings), [1.6.6](#s1-6-6), [1.11.2](#s1-11-2), [2.1](#s2-1), [2.4.2](#s2-4-2), [2.5](#s2-5), [2.6.3](#s2-6-3), [2.8](#s2-8), [2.9.1](#s2-9-1), [2.9.4](#s2-9-4), [2.13.1](#s2-13-1), [2.15.3](#s2-15-3), [Chapter 3](#ch3), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.3](#s3-3-3), [3.4.1](#s3-4-1), [3.4.2](#s3-4-2), [3.4.3](#s3-4-3), [3.4.4](#s3-4-4), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.4](#s3-5-4), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.6.1](#s4-6-1), [4.7.3](#s4-7-3), [4.8.2](#s4-8-2), [4.10.2](#s4-10-2), [6.3](#s6-3), [6.12](#s6-12), [Chapter 7](#ch7), [7.1](#s7-1), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3.6](#s7-3-6), [7.15](#s7-15), [7.15.1](#s7-15-1), [7.15.2](#s7-15-2), [7.15.3](#s7-15-3), [7.15.4](#s7-15-4), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.3.4](#s8-3-4), [8.4.1](#s8-4-1), [8.4.3](#s8-4-3), [8.4.6](#s8-4-6), [8.6.3](#s8-6-3), [8.7.1](#s8-7-1), [8.7.3](#s8-7-3), [8.9.2](#s8-9-2), [8.9.5](#s8-9-5), [8.10.2](#s8-10-2), [8.12](#s8-12), [8.14.3](#s8-14-3), [8.14.4](#s8-14-4), [8.14.6](#s8-14-6), [8.15.1](#s8-15-1), [8.16.3](#s8-16-3), [8.18.2](#s8-18-2), [8.18.7](#s8-18-7), [8.19](#s8-19), [10.1](#s10-1), [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.5.2](#s10-5-2), [10.7.1](#s10-7-1), [10.7.3](#s10-7-3), [10.7.5](#s10-7-5), [10.7.7.6](#s10-7-7-6), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.10.8](#s10-10-8), [10.10.8.2](#s10-10-8-2), [10.10.8.3](#s10-10-8-3), [10.10.8.5](#s10-10-8-5), [10.10.8.6](#s10-10-8-6), [10.10.8.12](#s10-10-8-12), [10.11.1](#s10-11-1), [10.12.2](#s10-12-2), [12.1.1](#s12-1-1), [12.3.3](#s12-3-3), [12.5.4](#s12-5-4), [12.7](#s12-7), [12.8.9](#s12-8-9), [12.9.1](#s12-9-1), [12.11.5](#s12-11-5), [12.12.5](#s12-12-5), [12.16](#s12-16), [13.4.2](#s13-4-2), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.11.4](#s13-11-4), [13.15.3](#s13-15-3), [13.19.1](#s13-19-1), [13.20.1](#s13-20-1), [13.22.4](#s13-22-4), [13.23.4](#s13-23-4), [14.4.1](#s14-4-1), [14.9](#s14-9), [16.1](#s16-1), [16.2](#s16-2), [16.3.3](#s16-3-3), [16.5.2](#s16-5-2), [16.5.4](#s16-5-4), [16.9.4](#s16-9-4), [16.10](#s16-10), [16.11](#s16-11), [17.4.1](#s17-4-1), [17.5.2](#s17-5-2), [17.7.7](#s17-7-7), [17.10.3](#s17-10-3), [19.1.1](#s19-1-1), [19.6.1](#s19-6-1)
 - Burck, Joachim a — [8.16.9](#s8-16-9)
 
 <a id="per-c"></a>**C**
@@ -62916,7 +63703,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Heinrich, Archbishop of Bremen — [1.13.1](#s1-13-1)
 - Heinrich, Duke of Saxony — [1.5](#s1-5), [1.6.3](#s1-6-3), [1.6.4](#s1-6-4), [1.6.5](#s1-6-5), [2.4.1](#s2-4-1), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.1](#s2-9-1), [2.10.1](#s2-10-1), [2.10.2](#s2-10-2), [2.11](#s2-11), [2.12.1](#s2-12-1), [2.13.2](#s2-13-2), [4.1](#s4-1), [4.3.3](#s4-3-3), [4.4.2](#s4-4-2), [4.8.1](#s4-8-1), [4.8.4](#s4-8-4), [4.11](#s4-11), [4.12](#s4-12), [5.4.2](#s5-4-2), [5.8](#s5-8), [5.9](#s5-9), [10.7.6](#s10-7-6), [10.14](#s10-14), [12.3.7](#s12-3-7), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.4.4](#s13-4-4), [13.8.3](#s13-8-3), [13.9.2](#s13-9-2), [17.4.6](#s17-4-6), [17.9.5](#s17-9-5), [17.12](#s17-12), [17.13](#s17-13)
 - Heinrich IV, Count of Sayn — [6.6](#s6-6)
-- Heinrich IV, Lord of Reuss — [1.7.6](#s1-7-6), [5.9](#s5-9), [8.11.1](#s8-11-1), [8.19](#s8-19), [9.5.6](#s9-5-6), [9.7](#s9-7), [17.12](#s17-12), [17.13](#s17-13), [19.8.2](#s19-8-2), [19.13](#s19-13), [19.14](#s19-14)
+- Heinrich IV, Lord of Reuss — [1.7.6](#s1-7-6), [5.9](#s5-9), [8.11.1](#s8-11-1), [8.19](#s8-19), [9.5.6](#s9-5-6), [9.7](#s9-7), [10.14](#s10-14), [17.12](#s17-12), [17.13](#s17-13), [19.8.2](#s19-8-2), [19.13](#s19-13), [19.14](#s19-14)
 - Heinrich Julius, Duke of Brunswick-Wolfenbüttel — [13.19.1](#s13-19-1)
 - Hemmingsen, Niels — [15.11.5](#s15-11-5)
 - Henning, Salomon — [17.4.3](#s17-4-3)
@@ -63003,7 +63790,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Leyser, Polycarp — [13.4.1](#s13-4-1)
 - Linck, Wenzel — [3.4.4](#s3-4-4)
 - Lobwasser, Ambrosius — [8.1.3](#s8-1-3), [8.10.4](#s8-10-4), [8.11.5](#s8-11-5), [8.14.6](#s8-14-6), [8.16.7](#s8-16-7), [8.19](#s8-19)
-- Löner, Kaspar — [1.20.7](#s1-20-7), [3.3.2](#s3-3-2), [3.5.8](#s3-5-8), [3.8](#s3-8), [8.4.1](#s8-4-1), [8.7.4](#s8-7-4), [8.10.1](#s8-10-1), [8.11.4](#s8-11-4), [8.19](#s8-19), [9.3.3](#s9-3-3), [10.7.6](#s10-7-6), [10.14](#s10-14), [11.10.2](#s11-10-2), [13.12.6](#s13-12-6), [13.25](#s13-25), [14.5.6](#s14-5-6), [14.9](#s14-9), [14.10](#s14-10), [16.7.3](#s16-7-3), [16.10](#s16-10), [16.11](#s16-11)
+- Löner, Kaspar — [1.20.7](#s1-20-7), [3.3.2](#s3-3-2), [3.5.8](#s3-5-8), [3.8](#s3-8), [8.4.1](#s8-4-1), [8.7.4](#s8-7-4), [8.10.1](#s8-10-1), [8.11.4](#s8-11-4), [8.19](#s8-19), [9.3.3](#s9-3-3), [10.7.6](#s10-7-6), [10.7.7.3](#s10-7-7-3), [10.14](#s10-14), [11.10.2](#s11-10-2), [13.12.6](#s13-12-6), [13.25](#s13-25), [14.5.6](#s14-5-6), [14.9](#s14-9), [14.10](#s14-10), [16.7.3](#s16-7-3), [16.10](#s16-10), [16.11](#s16-11)
 - Lorenz (schoolmaster at Frankfurt) — [16.5.2](#s16-5-2)
 - Lossius, Lucas — [2.10.1](#s2-10-1), [4.1](#s4-1), [4.8.4](#s4-8-4), [4.10.1](#s4-10-1), [4.11](#s4-11), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.6](#s8-6), [8.6.4.7](#s8-6-4-7), [8.7.5](#s8-7-5), [8.8.6](#s8-8-6), [8.16.1](#s8-16-1), [8.16.8](#s8-16-8), [8.18.6](#s8-18-6), [8.19](#s8-19), [10.1](#s10-1), [10.2](#s10-2), [10.7.7.1](#s10-7-7-1), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4), [10.13](#s10-13), [12.4.2](#s12-4-2), [12.4.6](#s12-4-6)
 - Ludecus, Matthäus — [Introduction](#repo-hymns), [8.A.1](#s8-a-1), [8.A.2](#s8-a-2), [8.A.4](#s8-a-4)
@@ -63011,7 +63798,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Ludwig IV, Landgrave of Hesse-Marburg — [1.16.2](#s1-16-2)
 - Ludwig VI, Elector Palatine — [Conventions](#conv-traditions), [1.21.2](#s1-21-2), [1.22.1](#s1-22-1), [1.29.4](#s1-29-4), [13.12.4](#s13-12-4), [14.1](#s14-1), [14.6.3](#s14-6-3), [14.7.4](#s14-7-4), [18.12](#s18-12), [18.12.1](#s18-12-1), [19.5.4](#s19-5-4)
 - Ludwig Casimir, Count of Hohenlohe — [1.23.1](#s1-23-1)
-- Luther, Martin — [Introduction](#repo-hymns), [Conventions](#conv-traditions), [1.3.1](#s1-3-1), [1.3.6](#s1-3-6), [1.3.7](#s1-3-7), [1.5](#s1-5), [1.6](#s1-6), [1.6.1](#s1-6-1), [1.6.3](#s1-6-3), [1.7.8](#s1-7-8), [1.8.5](#s1-8-5), [1.15.3](#s1-15-3), [Chapter 2](#ch2), [2.1](#s2-1), [2.3](#s2-3), [2.3.2](#s2-3-2), [2.3.3](#s2-3-3), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.2](#s2-9-2), [2.9.4](#s2-9-4), [2.10.3](#s2-10-3), [2.12.1](#s2-12-1), [2.13.1](#s2-13-1), [2.13.2](#s2-13-2), [2.15.2](#s2-15-2), [2.15.9](#s2-15-9), [2.16](#s2-16), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.6](#s3-3-6), [3.3.7](#s3-3-7), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.3](#s3-5-3), [3.5.4](#s3-5-4), [3.5.6](#s3-5-6), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.6.4](#s3-6-4), [3.6.5](#s3-6-5), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.3.1](#s4-3-1), [4.3.3](#s4-3-3), [4.4.1](#s4-4-1), [4.5.3](#s4-5-3), [4.6.1](#s4-6-1), [4.6.2](#s4-6-2), [4.7.1](#s4-7-1), [4.8.1](#s4-8-1), [4.9.1](#s4-9-1), [4.10.2](#s4-10-2), [4.10.3](#s4-10-3), [4.11](#s4-11), [4.12](#s4-12), [4.A.1](#s4-a-1), [4.A.16](#s4-a-16), [Chapter 5](#ch5), [5.1](#s5-1), [5.3](#s5-3), [5.3.2](#s5-3-2), [5.3.3](#s5-3-3), [5.4.1](#s5-4-1), [5.4.3](#s5-4-3), [5.4.4](#s5-4-4), [5.4.5](#s5-4-5), [5.5.1](#s5-5-1), [5.6.1](#s5-6-1), [5.6.2](#s5-6-2), [5.6.3](#s5-6-3), [5.6.4](#s5-6-4), [5.6.6](#s5-6-6), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3](#s7-3), [7.3.2](#s7-3-2), [7.3.5](#s7-3-5), [7.3.6](#s7-3-6), [7.4](#s7-4), [7.4.3](#s7-4-3), [7.5.1](#s7-5-1), [7.6.11](#s7-6-11), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.10](#s7-10), [7.11](#s7-11), [7.11.2](#s7-11-2), [7.13.1](#s7-13-1), [7.14.3](#s7-14-3), [7.14.7](#s7-14-7), [7.15](#s7-15), [7.15.1](#s7-15-1), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.2.1](#s8-2-1), [8.3.2](#s8-3-2), [8.3.3](#s8-3-3), [8.4.1](#s8-4-1), [8.4.2](#s8-4-2), [8.4.3](#s8-4-3), [8.4.7](#s8-4-7), [8.5](#s8-5), [8.5.2](#s8-5-2), [8.5.4](#s8-5-4), [8.6.1](#s8-6-1), [8.7](#s8-7), [8.7.4](#s8-7-4), [8.8](#s8-8), [8.8.1](#s8-8-1), [8.8.2](#s8-8-2), [8.8.3](#s8-8-3), [8.8.5](#s8-8-5), [8.8.7](#s8-8-7), [8.9](#s8-9), [8.9.1](#s8-9-1), [8.10.1](#s8-10-1), [8.10.3](#s8-10-3), [8.11](#s8-11), [8.12](#s8-12), [8.12.1](#s8-12-1), [8.12.2](#s8-12-2), [8.12.5](#s8-12-5), [8.13](#s8-13), [8.13.1](#s8-13-1), [8.14](#s8-14), [8.14.1](#s8-14-1), [8.15](#s8-15), [8.15.2](#s8-15-2), [8.16.8](#s8-16-8), [8.16.9](#s8-16-9), [8.17.1](#s8-17-1), [8.17.2](#s8-17-2), [8.17.4](#s8-17-4), [8.17.5](#s8-17-5), [8.18.4](#s8-18-4), [8.18.5](#s8-18-5), [8.18.6](#s8-18-6), [8.19](#s8-19), [8.A.2](#s8-a-2), [8.A.4](#s8-a-4), [9.1](#s9-1), [9.3.1](#s9-3-1), [9.5.5](#s9-5-5), [9.6](#s9-6), [9.7](#s9-7), [Chapter 10](#ch10), [10.1](#s10-1), [10.3](#s10-3), [10.3.1](#s10-3-1), [10.3.2](#s10-3-2), [10.3.3](#s10-3-3), [10.4.1](#s10-4-1), [10.5.2](#s10-5-2), [10.6.4](#s10-6-4), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.7.7.1](#s10-7-7-1), [10.7.7.6](#s10-7-7-6), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.10.1](#s10-10-1), [10.10.3](#s10-10-3), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5), [10.11.2](#s10-11-2), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.3](#s10-12-3), [10.12.8](#s10-12-8), [10.13](#s10-13), [10.14](#s10-14), [Chapter 11](#ch11), [11.1](#s11-1), [11.3](#s11-3), [11.3.1](#s11-3-1), [11.3.2](#s11-3-2), [11.4.3](#s11-4-3), [11.4.4](#s11-4-4), [11.5.1](#s11-5-1), [11.5.2](#s11-5-2), [11.8.1](#s11-8-1), [11.8.2](#s11-8-2), [11.11.2](#s11-11-2), [11.13](#s11-13), [11.14](#s11-14), [12.1.1](#s12-1-1), [12.3.1](#s12-3-1), [12.4.3](#s12-4-3), [12.4.5](#s12-4-5), [12.7.3](#s12-7-3), [12.8.1](#s12-8-1), [12.8.9](#s12-8-9), [12.10.11](#s12-10-11), [12.12](#s12-12), [12.12.1](#s12-12-1), [12.15](#s12-15), [12.16](#s12-16), [13.1.1](#s13-1-1), [13.1.2](#s13-1-2), [13.3](#s13-3), [13.3.1](#s13-3-1), [13.3.2](#s13-3-2), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.3.5](#s13-3-5), [13.3.9](#s13-3-9), [13.4.1](#s13-4-1), [13.4.4](#s13-4-4), [13.6.1](#s13-6-1), [13.6.5](#s13-6-5), [13.7](#s13-7), [13.7.1](#s13-7-1), [13.7.2](#s13-7-2), [13.7.4](#s13-7-4), [13.7.8](#s13-7-8), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.10.5](#s13-10-5), [13.11.1](#s13-11-1), [13.12.3](#s13-12-3), [13.15.4](#s13-15-4), [13.17.2](#s13-17-2), [13.21](#s13-21), [13.21.2](#s13-21-2), [13.21.3](#s13-21-3), [13.23.1](#s13-23-1), [13.23.4](#s13-23-4), [13.23.7](#s13-23-7), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.3.3](#s14-3-3), [14.4.1](#s14-4-1), [14.6.6](#s14-6-6), [14.9](#s14-9), [15.1](#s15-1), [15.3.2](#s15-3-2), [15.8.2](#s15-8-2), [15.8.3](#s15-8-3), [15.11.5](#s15-11-5), [16.1](#s16-1), [16.4.4](#s16-4-4), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11), [17.3.1](#s17-3-1), [17.3.2](#s17-3-2), [17.3.3](#s17-3-3), [17.3.4](#s17-3-4), [17.4.1](#s17-4-1), [17.4.5](#s17-4-5), [17.7.7](#s17-7-7), [17.7.10](#s17-7-10), [17.8.1](#s17-8-1), [17.8.2](#s17-8-2), [17.8.7](#s17-8-7), [Chapter 18](#ch18), [18.1.1](#s18-1-1), [18.2.1](#s18-2-1), [18.3.2](#s18-3-2), [18.3.4](#s18-3-4), [18.3.5](#s18-3-5), [18.5.1](#s18-5-1), [18.5.3](#s18-5-3), [18.6.1](#s18-6-1), [18.6.2](#s18-6-2), [18.6.3](#s18-6-3), [18.6.4](#s18-6-4), [18.6.5](#s18-6-5), [18.6.6](#s18-6-6), [18.7.1](#s18-7-1), [18.7.2](#s18-7-2), [18.7.3](#s18-7-3), [18.7.4](#s18-7-4), [18.8.1](#s18-8-1), [18.8.3](#s18-8-3), [18.8.4](#s18-8-4), [18.9](#s18-9), [18.9.1](#s18-9-1), [18.9.2](#s18-9-2), [18.9.3](#s18-9-3), [18.9.4](#s18-9-4), [18.9.5](#s18-9-5), [18.10.2](#s18-10-2), [18.10.3](#s18-10-3), [18.10.4](#s18-10-4), [18.10.6](#s18-10-6), [18.10.7](#s18-10-7), [18.11](#s18-11), [18.11.1](#s18-11-1), [18.11.2](#s18-11-2), [18.11.3](#s18-11-3), [18.11.5](#s18-11-5), [18.12](#s18-12), [18.12.1](#s18-12-1), [18.12.3](#s18-12-3), [18.13.2](#s18-13-2), [18.14.1](#s18-14-1), [18.14.3](#s18-14-3), [18.17.5](#s18-17-5), [18.18](#s18-18), [19.1.1](#s19-1-1), [19.5.3](#s19-5-3), [19.7.2](#s19-7-2), [19.12](#s19-12), [19.13](#s19-13)
+- Luther, Martin — [Introduction](#repo-hymns), [Conventions](#conv-traditions), [1.3.1](#s1-3-1), [1.3.6](#s1-3-6), [1.3.7](#s1-3-7), [1.5](#s1-5), [1.6](#s1-6), [1.6.1](#s1-6-1), [1.6.3](#s1-6-3), [1.7.8](#s1-7-8), [1.8.5](#s1-8-5), [1.15.3](#s1-15-3), [Chapter 2](#ch2), [2.1](#s2-1), [2.3](#s2-3), [2.3.2](#s2-3-2), [2.3.3](#s2-3-3), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.2](#s2-9-2), [2.9.4](#s2-9-4), [2.10.3](#s2-10-3), [2.12.1](#s2-12-1), [2.13.1](#s2-13-1), [2.13.2](#s2-13-2), [2.15.2](#s2-15-2), [2.15.9](#s2-15-9), [2.16](#s2-16), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.6](#s3-3-6), [3.3.7](#s3-3-7), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.3](#s3-5-3), [3.5.4](#s3-5-4), [3.5.6](#s3-5-6), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.6.4](#s3-6-4), [3.6.5](#s3-6-5), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.3.1](#s4-3-1), [4.3.3](#s4-3-3), [4.4.1](#s4-4-1), [4.5.3](#s4-5-3), [4.6.1](#s4-6-1), [4.6.2](#s4-6-2), [4.7.1](#s4-7-1), [4.8.1](#s4-8-1), [4.9.1](#s4-9-1), [4.10.2](#s4-10-2), [4.10.3](#s4-10-3), [4.11](#s4-11), [4.12](#s4-12), [4.A.1](#s4-a-1), [4.A.16](#s4-a-16), [Chapter 5](#ch5), [5.1](#s5-1), [5.3](#s5-3), [5.3.2](#s5-3-2), [5.3.3](#s5-3-3), [5.4.1](#s5-4-1), [5.4.3](#s5-4-3), [5.4.4](#s5-4-4), [5.4.5](#s5-4-5), [5.5.1](#s5-5-1), [5.6.1](#s5-6-1), [5.6.2](#s5-6-2), [5.6.3](#s5-6-3), [5.6.4](#s5-6-4), [5.6.6](#s5-6-6), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3](#s7-3), [7.3.2](#s7-3-2), [7.3.5](#s7-3-5), [7.3.6](#s7-3-6), [7.4](#s7-4), [7.4.3](#s7-4-3), [7.5.1](#s7-5-1), [7.6.11](#s7-6-11), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.10](#s7-10), [7.11](#s7-11), [7.11.2](#s7-11-2), [7.13.1](#s7-13-1), [7.14.3](#s7-14-3), [7.14.7](#s7-14-7), [7.15](#s7-15), [7.15.1](#s7-15-1), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.2.1](#s8-2-1), [8.3.2](#s8-3-2), [8.3.3](#s8-3-3), [8.4.1](#s8-4-1), [8.4.2](#s8-4-2), [8.4.3](#s8-4-3), [8.4.7](#s8-4-7), [8.5](#s8-5), [8.5.2](#s8-5-2), [8.5.4](#s8-5-4), [8.6.1](#s8-6-1), [8.7](#s8-7), [8.7.4](#s8-7-4), [8.8](#s8-8), [8.8.1](#s8-8-1), [8.8.2](#s8-8-2), [8.8.3](#s8-8-3), [8.8.5](#s8-8-5), [8.8.7](#s8-8-7), [8.9](#s8-9), [8.9.1](#s8-9-1), [8.10.1](#s8-10-1), [8.10.3](#s8-10-3), [8.11](#s8-11), [8.12](#s8-12), [8.12.1](#s8-12-1), [8.12.2](#s8-12-2), [8.12.5](#s8-12-5), [8.13](#s8-13), [8.13.1](#s8-13-1), [8.14](#s8-14), [8.14.1](#s8-14-1), [8.15](#s8-15), [8.15.2](#s8-15-2), [8.16.8](#s8-16-8), [8.16.9](#s8-16-9), [8.17.1](#s8-17-1), [8.17.2](#s8-17-2), [8.17.4](#s8-17-4), [8.17.5](#s8-17-5), [8.18.4](#s8-18-4), [8.18.5](#s8-18-5), [8.18.6](#s8-18-6), [8.19](#s8-19), [8.A.2](#s8-a-2), [8.A.4](#s8-a-4), [9.1](#s9-1), [9.3.1](#s9-3-1), [9.5.5](#s9-5-5), [9.6](#s9-6), [9.7](#s9-7), [Chapter 10](#ch10), [10.1](#s10-1), [10.3](#s10-3), [10.3.1](#s10-3-1), [10.3.2](#s10-3-2), [10.3.3](#s10-3-3), [10.4.1](#s10-4-1), [10.5.2](#s10-5-2), [10.6.4](#s10-6-4), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.7.7.1](#s10-7-7-1), [10.7.7.6](#s10-7-7-6), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.10.1](#s10-10-1), [10.10.3](#s10-10-3), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5), [10.10.8.1](#s10-10-8-1), [10.10.8.4](#s10-10-8-4), [10.10.8.5](#s10-10-8-5), [10.10.8.7](#s10-10-8-7), [10.11.2](#s10-11-2), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.3](#s10-12-3), [10.12.8](#s10-12-8), [10.13](#s10-13), [10.14](#s10-14), [Chapter 11](#ch11), [11.1](#s11-1), [11.3](#s11-3), [11.3.1](#s11-3-1), [11.3.2](#s11-3-2), [11.4.3](#s11-4-3), [11.4.4](#s11-4-4), [11.5.1](#s11-5-1), [11.5.2](#s11-5-2), [11.8.1](#s11-8-1), [11.8.2](#s11-8-2), [11.11.2](#s11-11-2), [11.13](#s11-13), [11.14](#s11-14), [12.1.1](#s12-1-1), [12.3.1](#s12-3-1), [12.4.3](#s12-4-3), [12.4.5](#s12-4-5), [12.7.3](#s12-7-3), [12.8.1](#s12-8-1), [12.8.9](#s12-8-9), [12.10.11](#s12-10-11), [12.12](#s12-12), [12.12.1](#s12-12-1), [12.15](#s12-15), [12.16](#s12-16), [13.1.1](#s13-1-1), [13.1.2](#s13-1-2), [13.3](#s13-3), [13.3.1](#s13-3-1), [13.3.2](#s13-3-2), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.3.5](#s13-3-5), [13.3.9](#s13-3-9), [13.4.1](#s13-4-1), [13.4.4](#s13-4-4), [13.6.1](#s13-6-1), [13.6.5](#s13-6-5), [13.7](#s13-7), [13.7.1](#s13-7-1), [13.7.2](#s13-7-2), [13.7.4](#s13-7-4), [13.7.8](#s13-7-8), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.10.5](#s13-10-5), [13.11.1](#s13-11-1), [13.12.3](#s13-12-3), [13.15.4](#s13-15-4), [13.17.2](#s13-17-2), [13.21](#s13-21), [13.21.2](#s13-21-2), [13.21.3](#s13-21-3), [13.23.1](#s13-23-1), [13.23.4](#s13-23-4), [13.23.7](#s13-23-7), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.3.3](#s14-3-3), [14.4.1](#s14-4-1), [14.6.6](#s14-6-6), [14.9](#s14-9), [15.1](#s15-1), [15.3.2](#s15-3-2), [15.8.2](#s15-8-2), [15.8.3](#s15-8-3), [15.11.5](#s15-11-5), [16.1](#s16-1), [16.4.4](#s16-4-4), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11), [17.3.1](#s17-3-1), [17.3.2](#s17-3-2), [17.3.3](#s17-3-3), [17.3.4](#s17-3-4), [17.4.1](#s17-4-1), [17.4.5](#s17-4-5), [17.7.7](#s17-7-7), [17.7.10](#s17-7-10), [17.8.1](#s17-8-1), [17.8.2](#s17-8-2), [17.8.7](#s17-8-7), [Chapter 18](#ch18), [18.1.1](#s18-1-1), [18.2.1](#s18-2-1), [18.3.2](#s18-3-2), [18.3.4](#s18-3-4), [18.3.5](#s18-3-5), [18.5.1](#s18-5-1), [18.5.3](#s18-5-3), [18.6.1](#s18-6-1), [18.6.2](#s18-6-2), [18.6.3](#s18-6-3), [18.6.4](#s18-6-4), [18.6.5](#s18-6-5), [18.6.6](#s18-6-6), [18.7.1](#s18-7-1), [18.7.2](#s18-7-2), [18.7.3](#s18-7-3), [18.7.4](#s18-7-4), [18.8.1](#s18-8-1), [18.8.3](#s18-8-3), [18.8.4](#s18-8-4), [18.9](#s18-9), [18.9.1](#s18-9-1), [18.9.2](#s18-9-2), [18.9.3](#s18-9-3), [18.9.4](#s18-9-4), [18.9.5](#s18-9-5), [18.10.2](#s18-10-2), [18.10.3](#s18-10-3), [18.10.4](#s18-10-4), [18.10.6](#s18-10-6), [18.10.7](#s18-10-7), [18.11](#s18-11), [18.11.1](#s18-11-1), [18.11.2](#s18-11-2), [18.11.3](#s18-11-3), [18.11.5](#s18-11-5), [18.12](#s18-12), [18.12.1](#s18-12-1), [18.12.3](#s18-12-3), [18.13.2](#s18-13-2), [18.14.1](#s18-14-1), [18.14.3](#s18-14-3), [18.17.5](#s18-17-5), [18.18](#s18-18), [19.1.1](#s19-1-1), [19.5.3](#s19-5-3), [19.7.2](#s19-7-2), [19.12](#s19-12), [19.13](#s19-13)
 
 <a id="per-m"></a>**M**
 
@@ -63143,7 +63930,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Soetefleisch, Johannes — [17.4.5](#s17-4-5)
 - Spalatin, Georg — [17.4.1](#s17-4-1), [17.4.9](#s17-4-9)
 - Spangenberg, Cyriacus — [2.15.3](#s2-15-3)
-- Spangenberg, Johann — [4.10.1](#s4-10-1), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.6](#s8-6), [8.6.4.3](#s8-6-4-3), [8.6.4.4](#s8-6-4-4), [8.16.8](#s8-16-8), [8.18.6](#s8-18-6), [8.19](#s8-19), [8.A.1](#s8-a-1), [10.1](#s10-1), [10.2](#s10-2), [10.9.6](#s10-9-6), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4), [10.13](#s10-13), [11.4.6](#s11-4-6), [11.8.2](#s11-8-2), [11.13](#s11-13)
+- Spangenberg, Johann — [4.10.1](#s4-10-1), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.6](#s8-6), [8.6.4.3](#s8-6-4-3), [8.6.4.4](#s8-6-4-4), [8.16.8](#s8-16-8), [8.18.6](#s8-18-6), [8.19](#s8-19), [8.A.1](#s8-a-1), [10.1](#s10-1), [10.2](#s10-2), [10.9.6](#s10-9-6), [10.10.8.5](#s10-10-8-5), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4), [10.13](#s10-13), [11.4.6](#s11-4-6), [11.8.2](#s11-8-2), [11.13](#s11-13)
 - Spengler, Lazarus — [8.18.5](#s8-18-5)
 - Speratus, Paul — [8.11.2](#s8-11-2), [8.16.6](#s8-16-6), [8.18.5](#s8-18-5)
 - Stancarus, Francesco — [18.14.1](#s18-14-1)
