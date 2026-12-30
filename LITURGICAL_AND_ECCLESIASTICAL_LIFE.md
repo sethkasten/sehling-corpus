@@ -943,6 +943,7 @@
     - [10.7.3 A complete morning office: Braunschweig, 1528](#s10-7-3)
     - [10.7.4 Sunday Vespers in a Lutheran town, 1581](#s10-7-4)
     - [10.7.5 The *preces*, the suffrages and the Litany](#s10-7-5)
+    - [10.7.6 The ordos compared: Matins and Vespers](#s10-7-6)
   - [10.8 Latin, German, or both](#s10-8)
     - [10.8.1 Latin: chapters, schools, and the towns](#s10-8-1)
     - [10.8.2 German: convents and villages](#s10-8-2)
@@ -9238,8 +9239,9 @@ Other orders kneel the congregation at these points:
 - at the thanksgiving: Heilbronn (1543): "Knieend nieder und hebt ewere hertzen zu gott"
   (Sehling 17/1, p. 316); Lützelstein (1605): "Kniet und thut die Dancksagung"
   (Sehling 18, p. 606);
-- at the prayers: in the penitential service of Wittgenstein (1555) the ministers kneel and bid
-  the people "also sit upon their knees" (Sehling 22, p. 139); Ulm (1556): the preachers asked
+- at the prayers: in the penitential service of the Homburg lordship of Wittgenstein (1605,
+  Reformed) the ministers kneel and bid the people "also sit upon their knees" (Sehling 22,
+  p. 139); Ulm (1556): the preachers asked
   that the people, who sat through the common prayer "out of the convenience of the pews", be
   taught to kneel, "as is customary in other churches" (Sehling 17/2, p. 213);
 - in the place of the offertory: Celle (1545) and Anhalt (1548)
@@ -14285,7 +14287,7 @@ meant ***de tempore*, not *de sanctis*** ([§4.3.1](#s4-3-1), [§4.6.2](#s4-6-2)
 - **Fallbacks.** Where boys could not learn every Sunday's introit, they repeated *Benedicta sit
   sancta Trinitas* or *Spiritus Domini* (Hatzkerode, Heilbronn, Kurpfalz, Hamburg 1556).
 - **German introits.** These appear in Müntzer (Radical Reformation), Erfurt (1525, Early
-  Evangelical) and Hof 1592. Wittgenstein 1555 allows the festal introits to be sung in German
+  Evangelical) and Hof 1592. Wittgenstein 1563 allows the festal introits to be sung in German
   in the villages.
 - **Organ and polyphony.** By the later century the introit was often played by the organ in
   alternation with the choir, or sung *figuraliter* (Nördlingen 1579, Hof 1592).
@@ -14556,7 +14558,7 @@ heading for the reader: "Introitus – Das nennet man anfang oder eingang", "tha
 beginning or entrance" (p. 135). Its successors drop the Preface ([§4.8.1](#s4-8-1)).
 
 **Later German prose propers.** These are fewer:
-- Wittgenstein 1555 lets the festal introits be "learned and sung in German in the villages"
+- Wittgenstein 1563 lets the festal introits be "learned and sung in German in the villages"
   ([§4.4.4](#s4-4-4)).
 - Hof 1592 has German prose introits for ordinary Sundays ([§4.4.4](#s4-4-4)).
 - The German Prefaces of Lippe 1571, Kurland 1570 and Grubenhagen 1581 are given in [Appendix 4.A](#s4-a).
@@ -14736,9 +14738,9 @@ Introit: Unto us a child is born, and unto us a son is given, whose government i
 shoulder; and his name shall be called the angel of great counsel. Sing unto God the Lord a new
 song, for he hath done marvellous things. Glory be to the Father and to the, etc.
 
-**Wittgenstein 1555.** Wittgenstein keeps the Latin festal introits, *Puer natus*, *Resurrexi*
+**Wittgenstein 1563.** Wittgenstein keeps the Latin festal introits, *Puer natus*, *Resurrexi*
 and *Spiritus Domini*. It adds that these "may also be learned and sung in German in the
-villages", or else replaced by the festal hymn. **Wittgenstein, *Kirchenordnung*, 1555**
+villages", or else replaced by the festal hymn. **Wittgenstein, *Kirchenordnung*, 1563**
 (Sehling 22, p. 102):
 
 <!-- doc 1493 -->
@@ -15594,8 +15596,8 @@ by side in the same order.
 | Amberg, 1550/1555 | 13 | L | Customary tone | ? | L *de tempore* | L or G on feasts, "customary notes" | ? | — |
 | Regensburg, 1553 | 13 | L / organ | G | L or Latin text from the gradual | — | — | Organ with hymns | Organ |
 | Dortmund, 1554 | 21 | ? | Read or sung, "after old custom" | H | H | Full Roman set in Low German | ? | — |
-| Wittgenstein, 1555 | 22 | L festal / G in villages | ? | ? | ? | ? | ? | — |
 | Hamburg, 1556 | 5 | L on feasts; Trinity or Holy Ghost on Sundays | L read by scholars, then G | ? | ? | L, may be shortened by agreement with the cantor | ? | — |
+| Wittgenstein, 1563 | 22 | L festal / G in villages | ? | ? | ? | ? | ? | — |
 | Lüneburg, 1564 | 6/1 | ? | ? | ? | ? | L set (7) on high feasts, in towns | ? | Notated |
 | Wolfenbüttel, 1569 | 6/1 | ? | ? | ? | ? | L set (7) | ? | Notated |
 | Kurland, 1570 | 5 | ? | ? | ? | ? | G "customary noted" daily; G festal (3) | ? | Notated |
@@ -15688,7 +15690,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Lippe, *Kirchenordnung* of Antonius Corvinus, 1542 | 21, p. 345 | 1460 | [4.8.3](#s4-8-3) |
 | Lippe, *Kirchenordnung*, 1571 | 21, pp. 410–411 | 1462 | [4.8.2](#s4-8-2), [4.8.3](#s4-8-3), [4.8.4](#s4-8-4), [4.A.1](#s4-a-1), [4.A.2](#s4-a-2), [4.A.6](#s4-a-6), [4.A.8](#s4-a-8), [4.A.13](#s4-a-13) |
 | Lippe, *Deutsche Messe*, [1525–1538] | 22, p. 568 | 1549 | [4.7.3](#s4-7-3), [4.A.9](#s4-a-9) |
-| Wittgenstein, *Kirchenordnung*, 1555 | 22, p. 102 | 1493 | [4.3.2](#s4-3-2), [4.4.4](#s4-4-4) |
+| Wittgenstein, *Kirchenordnung*, 1563 | 22, p. 102 | 1493 | [4.3.2](#s4-3-2), [4.4.4](#s4-4-4) |
 | Schleswig-Holstein, *Kirchenordnung*, 1542 | 23, p. 90 | 1576 | [4.6.1](#s4-6-1) |
 | Kiel, Low German Mass, [after 1526] | 23, p. 56 | 1576 | [4.A.6](#s4-a-6) |
 
@@ -37304,7 +37306,8 @@ The chapter asks:
 - [§10.5](#s10-5) shows where the system was cut down to morning and evening, and why.
 - [§10.6](#s10-6) asks who prayed the offices, and what obligations were laid on whom.
 - [§10.7](#s10-7) describes the shape of the reformed offices, with the *preces*, suffrages and Litany
-  ([§10.7.5](#s10-7-5)).
+  ([§10.7.5](#s10-7-5)). Two tables compare the ordos of Matins and Vespers order by order
+  ([§10.7.6](#s10-7-6)).
 - [§10.8](#s10-8) deals with language.
 - [§10.9](#s10-9) follows the Office of the Dead, the vigil sung for the departed: what it was,
   why and how it was abolished, and what of it survived at funerals.
@@ -37380,7 +37383,8 @@ The chapter asks:
   or five, a morning office and an evening office daily. The Tübingen stipendiaries pray the
   psalter in course morning and evening.
 
-**5. The shape of the offices** ([§10.7](#s10-7)). The orders lay the liturgy out in detail.
+**5. The shape of the offices** ([§10.7](#s10-7)). The orders lay the liturgy out in detail, and
+[§10.7.6](#s10-7-6) compares the sequence order by order.
 - **Kept**: psalms with antiphons, lessons with responsories, pure hymns, the gospel canticles,
   *Te Deum*, *Quicunque*, Kyrie, Our Father, collect, *Benedicamus*.
 - **Cut**: saints' suffrages, homilies and legends, the *preces*, the blessings before the
@@ -38689,6 +38693,334 @@ or the three intercessions for peace, sins and the ruler. The Mass and the weekd
 services, where the Litany was most at home, are treated in
 [Chapter 13](#ch13), [§13.21](#s13-21).
 
+#### <a id="s10-7-6"></a>10.7.6 The ordos compared: Matins and Vespers
+
+The two tables below set the orders side by side in order of date, first for Matins and then for
+Vespers. They take in the orders found in this corpus that give the parts of the office in
+sequence. Orders that keep the offices but describe no sequence, such as Brandenburg-Nürnberg
+1533 and Brandenburg 1540, have no line.
+
+Where an order has different forms for Sundays, eves, weekdays or villages, each form has its own
+line, and "the same" marks a further line of the order above it. Later orders that repeat an ordo
+stand in round brackets after the first. Each line follows the order's own sequence, and nothing
+has been supplied where an order is silent. A short line may therefore mean a short office or only
+a short description.
+
+**Key.** Ps = psalm or psalms, with the number where the order gives one; A = antiphon, and +A =
+with its antiphon; D = the opening versicle *Deus in adjutorium*, or the minister's opening "in the
+usual way"; I = invitatory with Psalm 95; L = lesson; R = responsory; H = office hymn; S = German
+song or psalm; X = sermon or exposition; T = catechism text recited; E = examination of the
+children; K = Kyrie and Our Father, with versicles such as *Ostende nobis*; V = versicle;
+C = collect; BD = *Benedicamus*; DP = *Da pacem* or *Verleih uns Frieden*; B = blessing;
+OT and NT = Old and New Testament; Lat. and Ger. = in Latin and in German. Round brackets mark
+what is optional or belongs to some days only. The letters differ in part from those of
+[§10.10.7](#s10-10-7).
+
+**Matins**
+
+| Order | Vol., p. | When and where | Ordo |
+|---|---|---|---|
+| Luther, *Von ordenung gottis diensts*, 1523 | 1, pp. 2–3 | daily, 4 or 5 a.m., 1 hour | L OT and X (½ hour or more), then Ps, R, A in common |
+| Luther, *Formula missae*, 1523 | 1, p. 9 | daily, the boys | 3 Ps, 3 L, 1–2 R |
+| Allstedt, Müntzer, *Deutzsch kirchen ampt*, 1523 (Radical Reformation) | 1, pp. 472–475 | Advent; all Ger. | *Adjutorium nostrum*, *Domine labia*, D, I, 3 Ps+A, V, 3 L each with R; Lauds: D, 5 Ps+A, H, V, *Benedictus*+A, BD |
+| Wittenberg castle church, 1525 (Early Evangelical) | 1, p. 699 | daily, the chapter | (H), 3 Ps+A, Our Father, 3 L Romans each with R, *Te Deum*; Lauds: *Laudate* psalms+A (weekdays an OT canticle), *Benedictus*+A, K, V, C, BD |
+| Prussia, 1525 (Early Evangelical) | 4, pp. 30–31 | daily | *Domine labia* (no I, no A), 2–3 Ps, L OT Ger. with short X, R from the same book, V, C Ger., B |
+| Luther, *Deutsche Messe*, 1526 | 1, p. 14 | daily, schools | Ps Lat., L NT Lat. by 2–3 boys, the same Ger., A, L Ger. with X, S, Our Father in silence, C, BD |
+| Homberg, 1526 (Moderate Reformed) | 8, p. 47 | daily | I, 1–3 Ps Lat., 1 Ps in metre, L OT with short X, *Benedictus*, Our Father, C, BD |
+| Ernestine Saxony, *Unterricht der visitatoren*, 1528 | 1, p. 168 | daily, schools | 3 Ps Lat. or Ger., L NT on days without sermon, Our Father for the common need, S, C |
+| Braunschweig, 1528 (Hamburg 1529; Lübeck 1531) | 6/1, pp. 399–401 (5, pp. 522–523; 5, pp. 347–348) | weekdays, schools, ½ hour | A, 2–3 Ps with a part of Ps 119, A, L NT (3 Lat., then the same Ger.), *Benedictus*+A, K kneeling, V, C, BD |
+| — *the same* | 6/1, pp. 402–403 (5, pp. 523–524; 5, p. 348) | Sunday, after the early sermon | T Lat. (two choirs), 1 Ps with 1–2 parts of Ps 119+A, L, R, *Te Deum* Lat. (organ), K, C, BD |
+| Goslar, Amsdorf, 1528 | 7/2.2, pp. 236–237 | Sunday 5 or 6 a.m. | 2 Ps Lat., 2 L, A or R, *Te Deum* or *Benedictus* (alternate Sundays), C, BD, X catechism |
+| — *the same* | 7/2.2, pp. 236–237 | weekdays 5–7 a.m. | 1–3 Ps, 2 L, Nicene Creed or *Et in terra* (alternate days), X |
+| Goslar, *Kyrchenordenung*, 1528/29 | 7/2.2, p. 241 | Sunday 5 a.m. | 2–3 Ps, R, A, L NT or OT, *Te Deum*, *Benedictus*+A Lat. (organ), BD, X |
+| Niemegk, 1529 | 1, p. 616 | Sundays and feasts | Ps, V, C, all Lat., with 2–3 L by the boys |
+| Nimbschen convent, 1529 | 1, p. 617 | weekdays | 3 Ps, L NT, V, C |
+| Plauen, 1529 | 2, p. 111 | Sunday; all Ger. | I, 1 Ps+A, L OT, *Te Deum*, (*Benedictus*+A), C |
+| — *the same* | 2, p. 111 | weekdays | H, A, 1 Ps, L NT, prayer, S |
+| Minden, 1530 | 21, p. 133 | Sunday | 3 Ps Lat.+A, Our Father, L Lat. or Ger., R Lat., *Te Deum* Ger. (with organ), C Ger., BD |
+| Herford, 1532 | 21, p. 177 | daily, ½ hour | A, 3 Ps Lat., 1 L Lat. and 2 Ger., *Te Deum* Lat. or Ger., *Benedictus* Ger. |
+| Dessau, Hausmann, 1532 | 2, p. 540 | daily | Ps, L Ger., R Lat. or S, *Benedictus* Ger., A, T or Litany, C, B; three days a week X |
+| Wittenberg town, 1533 | 1, pp. 703–704 | Sundays and feasts | T Lat., 2–3 Ps+A, L NT (3 Lat., 1 Ger.), S, X, S, *Te Deum* Lat. or *Quicunque*+A (alternate Sundays), V, C, BD |
+| — *the same* | 1, pp. 704–705 | weekdays | 2–3 Ps+A, L NT (3 Lat., 1 Ger.), *Benedictus*+A, K, V, C, BD, X |
+| Ansbach, *Ordnung bei den Stiften*, 1533 | 11, p. 313 | chapters; Sunday and weekday | Ps, one OT chapter read as 3 L, *Te Deum* (Sundays); Lauds: Ps 93, 100, 63, *Benedicite*, 149 (weekdays 2 Ps, OT canticle, 149)+A, *Benedictus* |
+| Kloster Remse, 1533 | 1, p. 652 | daily, nuns; all Ger. | 3 Ps, L Gospels, *Benedictus*, (Litany Wednesday and Friday), C |
+| Goslar, chapter of SS Simon and Jude, 1534 | 7/2.2, pp. 262–263 | daily, canons | I (without Ps 95), 3 Ps+A, 3 L OT each with R, OT canticle+A, *Benedictus*+A, K, V, C, BD; Sundays *Te Deum* after the 3rd R |
+| Pomerania, *Kirchenordnung*, 1535 | 4, p. 341 | weekdays, 8 a.m. | Ps Lat., L, *Benedictus*+A, C, BD |
+| Pomerania, *Pia ordinatio*, 1535 | 4, p. 349 | chapters and monasteries | Creed, Our Father, A, 3 Ps, A, 3 L each with R, *Te Deum*, OT canticle+A, *Benedictus*+A, K, V, C, BD |
+| East Frisia, 1535 | 7/1, p. 380 | where there are schools | *Domine labia*, D, I, 3–4 Ps+A, 3 L with R, *Te Deum*, (X), *Benedictus*+A, BD or Ps Ger. |
+| Hamburg articles of the Hanse towns, 1535 | 5, p. 543 | Sunday | T Lat., 2–3 Ps Lat.+A, R, L Lat. and Ger., *Te Deum* Lat., (*Benedictus*) |
+| Naumburg, St Wenzel, 1537 | 2, pp. 71–73 | Sunday | S, X catechism, *Te Deum* or *Benedictus* Ger., C, BD |
+| — *the same* | 2, pp. 71–73 | feasts | Ps Lat.+A, R (Christmas 3 L with 3 R), X, *Te Deum* Ger., C, BD |
+| — *the same* | 2, pp. 71–73 | weekdays without sermon | 1 Ps+A, L Gospels or Acts (Lat. and Ger. by two boys), then by the day *Benedictus*, *Quicunque*, Nicene Creed or *Te Deum* |
+| Lippe, 1538 | 21, p. 318 | Sunday | L Exodus 20, Epistle and Gospel, *Te Deum* |
+| Grubenhagen, 1538 | 6/2, p. 1029 | daily, chapters, 4 or 5 a.m. | 4–5 Ps, 3 L (OT and NT on alternate days), *Te Deum*, Ps, *Benedictus*+A, C |
+| Albertine Saxony (Duke Henry), 1539 (Electoral Saxony 1580) | 1, pp. 270–271 (1, p. 368) | Sunday, towns | 1–3 Ps+A, L OT, *Benedictus*+A or *Te Deum* Ger. by the people, C |
+| Northeim, 1539 | 6/2, p. 924 | Sunday 5–6 a.m. | 3 Ps, L, R, *Te Deum* Ger. (choir and people), L NT Ger., *Benedictus*, C |
+| Spandau convent, 1541 | 3, p. 305 | daily, nuns | 3 Ps, one chapter OT or NT as 3 L each with R, *Te Deum*; Lauds |
+| Naumburg cathedral, 1543 (1541?) | 2, p. 596 | daily, canons | 3 Ps, 3 L each with R, *Te Deum*; Lauds: Ps, *Benedictus*, C; then L Ger. with summary, prayer, S, C |
+| Schönburg, 1542 | 2, p. 170 | castle, priests of the hours | D, I, 2–4 Ps Ger., R Lat., L OT (Lat. and Ger.), *Te Deum* Ger. (weekdays *Te Deum* Lat., *Benedictus* or *Quicunque*), DP and *preces* kneeling, V, C, BD |
+| — *the same* | 2, p. 171 | parish, weekdays | 1 Ps Lat.+A, R or H, L NT (Lat. and Ger.), (Our Father paraphrased), *Benedictus*, V, C, BD |
+| Schleswig-Holstein, 1542 | 23, pp. 87–88 | weekdays, 8 or 9 a.m. | A, 3 Ps, a part of Ps 119, (*Quicunque* in towns), A, 1–3 L NT (the last Ger.), S or *Benedictus*+A, K kneeling, V, C, BD; Sundays 3 Ps, 2 parts of Ps 119+A, T |
+| Calenberg-Göttingen, 1542 | 6/2, pp. 791–792 | Sunday, towns | D, I, 3 Ps+A, 1 L with R (or 3 with 3), *Te Deum* Ger. (choir and people), L NT with summary, *Benedictus*+A, C, BD, DP |
+| Pomerania, 1542 | 4, pp. 355–356 | Sunday 6 a.m. | 1–3 Ps+A, L OT Lat. (2 boys), R, L Ger., *Te Deum* Lat. (organ), C, BD; then the people's S, L Ger., *Te Deum* Ger., *Benedictus* Ger. |
+| — *the same* | 4, pp. 355–356 | weekdays, ¼ hour | 1–2 Ps+A, L Lat. and Ger., *Benedictus*+A, BD |
+| Frankenberg convent, Goslar, 1542 | 7/2.2, p. 277 | daily, nuns | I or Ps 95, 3 Ps+A, 3 L OT each with R, *Te Deum*, *Benedictus*+A, Our Father, V, C, BD |
+| Braunschweig-Wolfenbüttel, 1543 | 6/1, pp. 49–50 | weekdays, 8 or 9 a.m. | A, 3 Ps, a part of Ps 119, A, L NT (3 Lat., 1 Ger.), *Benedictus*+A, K kneeling, V, C, BD |
+| — *the same* | 6/1, p. 52 | Sunday | T Lat., 1 Ps Lat.+A, L (3 Lat., 1 Ger.), R, S, X catechism, *Te Deum* or *Quicunque* (alternate Sundays), C, BD |
+| Quakenbrück, Bonnus, 1543 | 7/1, pp. 229–230 | daily, canons and school | A (no D), 3–4 Ps, 3 L (2 OT, 1 NT), R, *Te Deum*, *Benedictus*+A, K, Creed, C, BD |
+| Osnabrück, 1543 | 7/1, p. 256 | Sunday, after the early sermon | A, 2–3 Ps Lat., L Epistle and Gospel Lat., Gospel Ger., R, *Te Deum* Lat. |
+| — *the same* | 7/1, p. 256 | weekdays, 9 a.m. | A, 2–3 Ps Lat., 3 L OT (the 3rd Ger.), *Benedictus*, C, BD, DP |
+| St Walburgis, Soest, 1543 | 22, pp. 468–469 | daily, nuns | Creed, Our Father, *Veni sancte* kneeling, 2–3 Ps, S, 2–3 L Ger., (R), *Te Deum* Ger., V, C, BD |
+| Pfalz-Neuburg, 1543 | 13, p. 77 | chapters and convents, daily | as before, with 9 L (3 histories, 3 prophets, 2 Epistles and 1 Gospel) or 3 L (one of each), no homilies |
+| Schweinfurt, 1543 | 11, pp. 631–632 | Sunday | D, (I on feasts), A, 3 Ps Lat., 3 L NT (Gospel, Epistle, sermon text) with 2 R, X, *Te Deum* (Lat. and Ger. in turn), C Lat., BD, S |
+| Kronstadt, Honterus, 1543 | 24, p. 184 | feasts, at dawn | S and Litany, Ps, L, R, *Quicunque*, *Te Deum* Ger., *Veni sancte*, X |
+| Hildesheim, 1544 | 7/2.1, pp. 849–851 | weekdays | as Braunschweig-Wolfenbüttel 1543 |
+| — *the same* | 7/2.1, pp. 849–851 | Sundays and feasts | 3 Ps, 2 parts of Ps 119+A, T Lat., L, R, *Te Deum*, C, BD; the 3 Ps before the sermon |
+| Prussia, 1544 | 4, pp. 66–67 | daily, Königsberg | 2–3 Ps, L OT Ger. with summary, R Lat., V, C Ger., B; Sundays in the cathedral Ps and S Ger. by all, exhortation to the Sacrament, *Te Deum* Ger., S, X |
+| Nördlingen, 1544 (1579) | 12, pp. 320–321, 326 (12, pp. 374, 376–377) | feasts | I, 1 Ps Lat.+A, L with R (Christmas 3), X, *Te Deum* (with organ), V, C, S or BD (1579: S, X, S, V, C, B) |
+| — *the same* | 12, pp. 320–321, 326 (12, pp. 374, 376–377) | weekdays | Ps Lat.+A, L Ger. with summary, then by the day *Quicunque* in halves, *Benedictus*, Nicene Creed or *Te Deum* |
+| Celle, 1545 | 1, p. 300 | Sunday 5 a.m. | as Albertine Saxony 1539, then *Quicunque* |
+| Transylvania, 1547 | 24, p. 222 | feasts, at dawn, towns | Litany Ger., D, 3 Ps+A, V, L with R, *Quicunque*, *Te Deum* Ger., *Veni sancte* and X, or C and BD |
+| Anhalt (Zerbst), 1548 | 2, p. 554 | Sunday | *Domine labia*, D, I, Ps, R, *Te Deum*, C, T, X |
+| Schwarzburg and Stolberg, 1549 | 2, p. 129 | Sunday, towns | 3 Ps, L, R, *Te Deum* or *Quicunque*, *Benedictus*+A, C |
+| Mecklenburg, 1552 | 5, p. 197 | Sunday | 1–3 Ps+A, L OT (Lat. and Ger.), *Benedictus* (or *Te Deum*)+A, C |
+| Stolberg-Königstein, 1552 | 9, p. 468 | weekdays, 7–8 a.m. | D, 3 Ps Lat., S, L NT with summary, 2–3 Ps Ger., 3 C Ger. kneeling |
+| Buxtehude, 1552 | 7/1, pp. 76–77 | Sundays and feasts | A, 1–2 parts of Ps 119 (feasts their own Ps), L Gospel (2 Lat., 1 Ger.) with R, *Te Deum* Lat. or Ger., K, V, C, BD; weekdays T first, before the sermon |
+| Senftenberg, 1555 | 1, p. 671 | Sunday | I, Ps, L Gospel, R Ger., BD |
+| — *the same* | 1, p. 671 | weekdays, 7 a.m. | Ps, L OT Ger., *Benedictus*, C, BD |
+| Amberg, 1555 | 13, p. 289 | daily | A, 1–3 Ps, A, L OT or NT with summary and common prayer, *Benedictus*, *Te Deum* or a creed, C, B; Sundays T, confession and Gospel in place of L |
+| Waldeck, 1556 | 9, p. 273 | Sunday, villages; all Ger. | S *Veni sancte*, 1–2 Ps, L with summary, *Te Deum* or *Benedictus*, C |
+| Hamburg, Aepinus, 1556 | 5, p. 552 | Sunday, after the early sermon | A, 2–3 Ps, L Gospel (2 Lat., 1 Ger.) with R between, *Te Deum* Lat. or Ger., K, BD |
+| Danzig, 1557 | 4, p. 181 | Sundays and feasts | D, I or H, Ps+A, S, X catechism ½ hour, S, V, *Benedictus*+A or *Te Deum*, C, BD |
+| — *the same* | 4, p. 181 | Monday and Friday | D, Ps+A, L OT with summary, S, V, H or R, *Nunc dimittis*+A, C, BD |
+| Zerbst, St Nikolai, 1558 | 2, p. 592 | holy days, 5 a.m. | *Domine labia*, Ps+A, *Te Deum* (no organ), 2 C, S, X |
+| Württemberg cloister schools, 1559 | 16, p. 366 | weekdays, 8 or 9 a.m. | 2–3 Ps+A, L OT, *Benedictus* or *Quicunque* (in turn)+A, C |
+| Goslar, chapter of SS Simon and Jude, 1560 | 7/2.2, pp. 319–320 | Sunday | *Benedictus* Ger., *Quicunque* Lat.+A, R, L Epistle, Litany (two choirs), L Gospel, Nicene Creed Lat., S, X (≤ ¾ hour), *Te Deum*, DP, C, BD |
+| — *the same* | 7/2.2, pp. 319–320 | weekdays, 8 a.m. | *Benedictus* Ger., 3 Ps Lat.+A, R, L Ger., *Te Deum* (Ger. and Lat. on alternate days), C, DP three times, C, BD |
+| Feuchtwangen, 1563 | 11, p. 402 | daily, chapter, 6.30 a.m., ¾–1 hour | 3 Ps, 3 L with 3 R, 3 Ps of Lauds, *Benedictus*, C |
+| Wittgenstein, 1563 | 22, p. 102 | Sunday, Laasphe and Berleburg, 5 or 6 a.m. | *Veni sancte*, *Te Deum* Ger. or Lat., L from the books of Wisdom with short X, Litany spoken, C, DP or *Erhalt uns* |
+| Lüneburg, 1564 (Braunschweig-Wolfenbüttel 1569; Oldenburg 1573) | 6/1, p. 542 (6/1, p. 142; 7/2.1, p. 1087) | Sunday, from 5 a.m. | 1–3 Ps+A (Oldenburg 1–2), L Epistle, *Te Deum* Lat. or Ger., *Benedictus*, C (Oldenburg adds S, X) |
+| Zerbst, 1568 | 2, pp. 568–569 | Sunday | *Domine labia*, D, Ps, R, *Te Deum*, BD, C, S, X, S for peace |
+| — *the same* | 2, pp. 568–569 | weekdays | *Domine labia*, D, Ps Lat.+A, *Benedictus*+A, BD, C, S, X, S |
+| Pomerania, *Agenda*, 1569 | 4, pp. 436–437 | Sundays and feasts | *Veni sancte*, (I on feasts), 2–3 Ps+A, 2 or more L Lat. (Sundays 1) with R, L Ger., *Te Deum* (Lat. on feasts; Sundays Lat. and Ger. in turn), C, BD |
+| Braunschweig-Wolfenbüttel convents, 1569 | 6/1, pp. 321–322 | daily, 5 or 6 a.m., nuns and monks; Ger. | prayer, D, A, 2 Ps, L OT, *Benedictus* or S, C, BD or thanksgiving |
+| Kloster Keppel, 1570 | 10, pp. 133–134 | daily, nuns; Ger. | *Veni sancte* as A with V and C, I, 3 Ps each with summary, H or S, L OT with summary, *Te Deum*, *Benedictus*, V, C (then *Gloria*, DP) |
+| Kurland, 1570 | 5, p. 87 | Sunday, 6.30 a.m. | A *Veni sancte*, parts of Ps 119 or Ps 1–3 Ger., L OT or NT, *Te Deum* Ger.; country churches A, 1 Ps, L or T, *Te Deum* Ger. or Lettish |
+| Lippe, 1571 | 21, pp. 386–387 | Sunday, early | 1–2 Ps+A, L OT (high feasts the story of the feast), S, L NT, S, X catechism, common prayer, *Te Deum* or a psalm Ger., C, BD |
+| Mecklenburg convents, 1572 | 5, pp. 257–259 | daily, nuns; Ger. | Our Father, D, prayers, Ps 95, Ps by calendar, L OT, *Te Deum* (Lent *Benedicite*), L NT, *Benedictus* (high feasts also *Quicunque*), K, Creed, *preces*, C, BD |
+| Dresden, Kreuzkirche, 1574 | 1, p. 555 | Sunday | *Domine labia*, D, I, Ps+A, L (or Gospel), R, X catechism, S, *Te Deum*, *Benedictus* or *Quicunque*, C, BD |
+| — *the same* | 1, p. 556 | weekdays, 7 a.m. | D, H *Jam lucis*, Ps+A, L (Lat. and Ger.), *Benedictus*+A, C, BD |
+| Lüneburg convents, 1574 | 6/1, p. 620 | daily, 4 or 5 a.m., nuns | 3 Ps Lat. and 1 Ger., 2 L (1 NT Ger.), C; feasts 4 Ps Lat. and 2 Ger., 3 L |
+| Penig, 1575 | 1, p. 634 | Sunday 5 a.m.; Ger. | S, L Gospel with summary, T by question, S, Our Father, C, B |
+| Aschersleben, 1575 | 2, p. 477 | Sunday 6 a.m. | *Veni sancte* kneeling, 1 Ps+A, L Epistle and Gospel (Lat. and Ger.), R, A with *Benedictus*, *Te Deum* or *Quicunque* (by turns), C, BD |
+| — *the same* | 2, p. 479 | high feasts, 5 a.m. | I, 3 Ps+A with L Epistle and Gospel Lat. between, both Ger., R, *Te Deum*, C, BD |
+| Thorn, 1575 | 4, p. 238 | Monday, Thursday, Saturday; Ger. | S, Ps+A, L OT, S and prayer in silence, T with one part explained, S, prayer, C |
+| Lüneburg town, 1575 | 6/1, p. 658 | feasts, 6 a.m. | I, Ps, *Te Deum* |
+| Solms-Laubach, 1576–1580 | 9, p. 357 | 5 or 6 a.m.; Ger. | Ps 95, L with summary, *Benedictus*, prayer |
+| Weissenfels, 1578 | 1, p. 693 | Sunday 5 a.m. | 1 Ps+A, R, L Gospel Ger. and prayer, *Benedictus*+A, BD, C, DP, S |
+| Kolberg convent, 1586 | 4, pp. 504–506 | daily, nuns; Ger. | S, 3 Ps, T with explanation, H, *Te Deum* or *Benedictus*, morning blessing and 3 prayers, S |
+| Croppenstedt, 1589 | 2, p. 484 | Sunday 5 a.m. | D, Ps+A, R (organ), *Te Deum*, L with summary, BD |
+| Brieg, 1592 | 3, p. 445 | high feasts | I, 2 Ps, R (organ), V, X, S |
+| Obernkirchen convent, 1603 | 7/2.2, p. 88 | daily, nuns | *Veni sancte*, Ps read Ger., S, L OT, *Benedictus*, C, BD |
+| Verden cathedral, 1606 | 7/1, p. 153 | Sunday | Ps+A, L, *Te Deum*; Lauds, *Benedictus*, C |
+
+**Vespers**
+
+| Order | Vol., p. | When and where | Ordo |
+|---|---|---|---|
+| Luther, *Von ordenung gottis diensts*, 1523 | 1, p. 3 | daily, 5 or 6 p.m., 1 hour | as at Matins, with L Prophets or NT |
+| Allstedt, Müntzer, *Deutzsch kirchen ampt*, 1523 (Radical Reformation) | 1, pp. 475–476 | Advent; all Ger. | D, Ps+A, R, H, V, *Magnificat*+A |
+| Coburg, 1524 (Early Evangelical) | 1, p. 543 | eves and feasts | D, Ps+A, L OT Ger. from the pulpit or altar, R, V, *Magnificat*+A, C, BD |
+| Nürnberg, 1524 (Early Evangelical) | 11, p. 50 | parish churches | D, A, 5 Ps, A, L Genesis, R, V, *Magnificat*+A, C, BD; no Compline |
+| Strasbourg, *Teutsch Kirchenampt*, 1524/25 (Early Evangelical) | 20/1, pp. 140–141 | all Ger., in metre | Ps, A, further Ps, L OT or NT with short X, *Magnificat*, V, C |
+| Wittenberg castle church, 1525 (Early Evangelical) | 1, pp. 698–699 | daily, the chapter | A, 3 Ps, A, L OT, H Lat. or Ger., *Magnificat*+A, K, V, C, BD; then Ps 91, *Nunc dimittis*, Creed and Our Father kneeling |
+| Prussia, 1525 (Early Evangelical) | 4, p. 31 | daily | D, 1–3 Ps (no A), L OT with short X, *Magnificat* Ger., V, C, B |
+| Luther, *Deutsche Messe*, 1526 | 1, p. 14 | daily, schools | Ps Lat.+A, H, L OT Lat., the same Ger., *Magnificat* Lat.+A or S, Our Father in silence, C, BD |
+| Homberg, 1526 (Moderate Reformed) | 8, p. 47 | daily | 1–3 Ps Lat., 1 Ps in metre, L NT with short X, *Magnificat* or *Nunc dimittis* (Sundays both), Our Father, C, BD |
+| Schwäbisch Hall, 1527 | 17/1, p. 52 | Sunday | D, 1 Ps Lat. (and Ger.)+A, X ½ hour, H, *Magnificat* or S, C, B |
+| Ernestine Saxony, *Unterricht der visitatoren*, 1528 | 1, p. 168 | daily, schools | 3 Ps Lat., A, H, R, L OT Ger., Our Father, *Magnificat*, *Te Deum*, *Benedictus*, *Quicunque* or *preces*, S, C |
+| Braunschweig, 1528 (Hamburg 1529; Lübeck 1531) | 6/1, pp. 401–402 (5, p. 523; 5, p. 348) | weekdays, schools | A, Ps (no part of Ps 119), A, L OT (3 Lat., 1 Ger.), H, *Magnificat*+A, K, V, C, BD |
+| — *the same* | 6/1, pp. 401–402 (5, p. 523; 5, p. 348) | eves, Sundays and feasts | as weekdays, with R after L (in Lübeck Ps+A, R, H, L); after BD *Nunc dimittis* spoken, H *Jesu redemptor* |
+| Goslar, Amsdorf, 1528 | 7/2.2, p. 236 | Sunday 1 p.m. | 2 Ps Lat., 1 Ps Ger., H, *Magnificat*, C, BD, X Epistle |
+| Goslar, *Kyrchenordenung*, 1528/29 | 7/2.2, p. 241 | Saturday and eves, 2 p.m. | 3–4 Ps Lat., A, R, H, *Magnificat*, C, BD |
+| Weißenburg, 1528 | 11, p. 660 | Sunday | 1–2 Ps, A, X catechism ½ hour, *Magnificat*+A, prayer, BD, B |
+| Eilenburg, 1529 | 1, p. 560 | Sunday | H, L, X, *Magnificat*, V, C |
+| Niemegk, 1529 | 1, p. 616 | Sunday | Ps, X catechism, *Magnificat*, V, C |
+| Nimbschen convent, 1529 | 1, p. 617 | Sunday | 3 Ps, L, X Epistles (1 hour), *Magnificat*, C |
+| — *the same* | 1, p. 617 | weekdays | 3 Ps, H, *Magnificat*, V, C |
+| Heilbronn, draft, 1532 | 17/1, p. 300 | Saturday 3 p.m. | D, A, 2–4 Ps Lat., A, L Lat., X (¼–½ hour), *Magnificat*, *Nunc dimittis* or *Benedictus* Ger., C Ger., B |
+| Wittenberg town, 1533 | 1, p. 703 | Saturday | 2–3 Ps+A, L OT (3 Lat., 1 Ger.), H, X, Litany Lat., V, C, BD; eves of feasts *Magnificat* Ger. for the Litany |
+| — *the same* | 1, p. 705 | Sunday | 2–3 Ps+A, L OT (3 Lat., 1 Ger.), H, *Te Deum* Ger. with the people, X, *Magnificat* Ger.+A, *Nunc dimittis* Ger. |
+| — *the same* | 1, p. 705 | weekdays | 2–3 Ps+A, H, L OT (3 Lat., 1 Ger.), *Magnificat*+A, K, V, C, BD, *Nunc dimittis* |
+| Meissen and the Vogtland, 1533 | 1, p. 192 | Sunday | 1 Ps, L OT (Lat. and Ger.), H, *Magnificat*, C; the sermon before *Magnificat* |
+| Kloster Remse, 1533 | 1, p. 652 | daily, nuns; all Ger. | 3 Ps, L Epistles of Paul, *Magnificat*, C |
+| Harzgerode, 1534 (?) | 2, p. 586 | Saturday and eves | Ps Lat.+A, R or H, L Ger., *Magnificat*+A, C, BD, DP Lat. three times, DP Ger., V, C Ger. |
+| Goslar, chapter of SS Simon and Jude, 1534 | 7/2.2, p. 264 | daily, canons | Ps+A, L NT, (R on feasts), H, *Magnificat*+A, K, V, C, BD; Compline |
+| Pomerania, *Kirchenordnung*, 1535 | 4, p. 340 | Saturday and eves | Ps+A, (R), H, L (3 Lat., 1 Ger.), Litany Lat. (eves of feasts *Magnificat* Lat.+A), C, BD |
+| — *the same* | 4, p. 341 | Sunday | as Saturday with *Magnificat*; or Ps, H, *Te Deum* Ger. by choir and people, X, *Magnificat* Ger.+A, *Nunc dimittis* Ger., C Ger., BD |
+| — *the same* | 4, p. 341 | weekdays | 1–2 Ps, L (4 short), H, *Magnificat*, C, BD |
+| Pomerania, *Pia ordinatio*, 1535 | 4, p. 350 | chapters and monasteries | A, 3 Ps, A, L OT or NT, H, A+*Magnificat*, K, V, C, BD; Compline joined on: Ps 91, *Nunc dimittis*, K, Creed, Our Father, *In manus tuas* |
+| East Frisia, 1535 | 7/1, p. 380 | where there are schools | D, 4–5 Ps Lat., L OT or NT Lat. or Ger., *Magnificat*+A, C, BD or Ps Ger. |
+| Hamburg articles of the Hanse towns, 1535 | 5, p. 543 | Saturday and Sunday | 2–3 Ps+A, R, H, *Magnificat*, C |
+| Naumburg, St Wenzel, 1537 | 2, pp. 72–73 | Sunday | *Te Deum*, L Epistle, R, H, X (alternate years), *Magnificat*, C, BD |
+| — *the same* | 2, pp. 72–73 | weekdays | 1 Ps+A, R or H, L Epistle (Lat. and Ger.), T by a boy, V, *Magnificat*+A, C, DP |
+| Lippe, 1538 | 21, p. 318 | Sunday | 3 Ps, *Magnificat*, C, S |
+| Nördlingen, 1538 | 12, p. 308 | Sunday | 3 Ps, *Magnificat*, A, C; then X on a psalm, prayer for peace |
+| Grubenhagen, 1538 | 6/2, p. 1030 | daily, chapters | 5 Ps+A, H, *Magnificat*+A, C; Compline |
+| Albertine Saxony (Duke Henry), 1539 (Electoral Saxony 1580) | 1, p. 271 (1, p. 368) | Saturday and eves, towns | 1–3 Ps+A, R or H, L NT, *Magnificat*+A, C, BD; then confession |
+| Northeim, 1539 | 6/2, p. 924 | Sunday | Ps, A, H, *Magnificat*, T (¼ hour) |
+| Schönburg, 1542 | 2, p. 170 | castle, priests of the hours | D, H Lat., 2–3 Ps Ger., R, L NT (Lat. and Ger.), *Magnificat* Ger. (Sundays) or Lat.+A, V, C, B |
+| — *the same* | 2, p. 171 | parish, weekdays | 2 Ps+A, R or H Lat., L OT (Lat. and Ger.), *Magnificat*, *Benedictus* or DP, V, C, BD |
+| Schleswig-Holstein, 1542 | 23, p. 88 | weekdays | 3 Ps+A, L OT, H, S or *Magnificat*+A, K kneeling, V, C, BD; eves and feasts R after L, H, *Magnificat*+A, *Nunc dimittis* spoken |
+| Calenberg-Göttingen, 1542 | 6/2, pp. 789–791 | Saturday and eves, towns | D, 3 Ps+A, H, V, *Magnificat*+A, L NT Ger. with summary, C, BD |
+| — *the same* | 6/2, pp. 789–791 | villages, 3 or 4 p.m. | 1–3 Ps Ger., X catechism (¼ hour), DP |
+| Pomerania, 1542 | 4, pp. 354, 357 | Saturday | A, 1–3 Ps, R, H, L NT or T by the boys, *Magnificat*+A (Advent and Lent Litany Lat.), C, BD, DP (Lat. and Ger.) |
+| — *the same* | 4, pp. 354, 357 | Sunday | A, 1–3 Ps, R, H, X ½ hour, *Magnificat* Ger.+A, BD, (*Nunc dimittis* Ger.) |
+| — *the same* | 4, pp. 354, 357 | weekdays | 1 Ps, L NT (Lat. and Ger.), (H), *Magnificat*+A, BD |
+| Frankenberg convent, Goslar, 1542 | 7/2.2, p. 277 | daily, nuns | 5 Ps+A, L NT, *Magnificat*+A, Our Father, C, BD |
+| Lippe, Corvinus, 1542 | 21, p. 351 | Saturday | Ps, A, H, *Magnificat*, C, BD |
+| Braunschweig-Wolfenbüttel, 1543 (Hildesheim 1544) | 6/1, pp. 50–53 (7/2.1, pp. 850–851) | weekdays, 2 or 3 p.m. | 3 Ps+A, L OT, H, *Magnificat*+A, K kneeling, V, C, BD |
+| — *the same* | 6/1, pp. 50–53 (7/2.1, pp. 850–851) | Saturday and eves | 3 Ps+A, L OT, R, H, Litany Lat., C, BD |
+| — *the same* | 6/1, pp. 50–53 (7/2.1, pp. 850–851) | Sundays and feasts | as Saturday without the Litany; *Te Deum* Ger. in turn with the choir (not in Hildesheim), X, *Magnificat* Ger., *Nunc dimittis* Ger., C, BD |
+| Quakenbrück, Bonnus, 1543 | 7/1, pp. 230–231 | daily, 2–3 p.m., canons and school | A, 2–3 Ps, R, H, *Magnificat*+A, DP, *Nunc dimittis*, C, BD; Sundays *Te Deum* Ger. by the whole church and X before *Magnificat* |
+| Osnabrück, 1543 | 7/1, p. 252 | Sunday, St Mary's | Ps ("half Vespers"), *Te Deum* Ger., X, DP Ger., *Magnificat* Ger., *Nunc dimittis* Ger., *Magnificat* Lat. by the choir, C, BD |
+| — *the same* | 7/1, p. 256 | weekdays, 4 p.m. | 2–3 Ps Lat., L NT (2 Lat., 1 Ger.), *Magnificat* Lat.+A, DP, C, BD |
+| St Walburgis, Soest, 1543 | 22, p. 470 | daily, nuns | S, 3 Ps, L, H, *Magnificat*, Ps Ger., C, BD; Compline |
+| Schwäbisch Hall, 1543 | 17/1, p. 161 | Saturday and eves | D, 3–4 Ps+A, R or H, L Sunday Gospel, *Magnificat*, *Benedictus* or *Nunc dimittis*+A, C, BD |
+| Schweinfurt, 1543 | 11, pp. 631–632 | Saturday and Sunday | D, A, 3 Ps Lat., H, L OT (Lat. and Ger.) with summary, R, *Magnificat*+A, C, BD |
+| Pfalz-Neuburg, 1543 | 13, p. 78 | parish churches | as before, with L a whole NT chapter Ger. for the *capitulum*, C Ger. |
+| Regensburg, Noppus, 1543 | 13, p. 412 | eves of Communion | D, 1 Ps, A, L OT Ger. with summary, *Deo gratias*, H Lat., *Magnificat* Lat. or Ger., A, C Ger., BD, S, exhortation to confession (no Communion: T) |
+| Prussia, 1544 | 4, pp. 66–67 | daily | D Ger., 1–3 Ps Ger. or Lat., L OT with summary, *Magnificat* Ger., V, C, B |
+| Nördlingen, Löner, 1544 | 12, p. 313 | Sunday 3 p.m.; Ger. | sung as far as *Magnificat*; T taught before *Magnificat* |
+| Nördlingen, *Ordnung der ceremonien*, 1544 (*Kirchenordnung* 1579) | 12, pp. 321, 326 (12, pp. 373–374, 377) | feasts | D, 1 Ps+A, H, X, *Magnificat*, S (1579, eve of the feast: D, Ps, H or R by the organ, L with summary, *Magnificat*, C, B) |
+| — *the same* | 12, pp. 321, 326 (12, pp. 373–374, 377) | weekdays, 3 p.m. | Ps+A, R or H, L with summary, V, *Magnificat*+A, C, BD |
+| Celle, 1545 | 1, pp. 300–301 | Saturday | 5 Ps Lat., L NT Lat. (a boy) and Ger. (the deacon), H, R, *Magnificat* Lat.+A, C, BD |
+| — *the same* | 1, pp. 300–301 | Sunday | 3 Ps Ger., *Quicunque* Ger., A, H, R, *Magnificat*, X, prayer, C, BD |
+| Nürnberg, Dietrich, *Agendbüchlein*, 1545 | 11, p. 504 | feasts, villages | S, L OT, X or T, (*Magnificat* or *Nunc dimittis* Ger.), C, B |
+| Palatinate, 1546 | 14, p. 99 | Sunday | D, Ps Lat., L Gospel of the morning (Lat. and Ger.), R, H, X catechism, *Magnificat*, C, BD |
+| Transylvania, 1547 | 24, p. 224 | feasts, towns | A, 5 Ps (the 5th Ger.), (R), H, V, *Magnificat*+A, C, BD |
+| Anhalt (Zerbst), 1548 | 2, p. 554 | Saturday and eves | D, Ps, L (Lat. and Ger.), R, H or S, *Magnificat*+A, C, BD |
+| Brandenburg-Ansbach, *Auctuarium*, 1548 (Interim) | 11, p. 327 | — | D, Ps, A, R, *Magnificat*, C, BD |
+| Schwarzburg and Stolberg, 1549 | 2, p. 130 | Sunday, towns | Ps, H, L Epistle or other Ger., V, *Magnificat*+A, C |
+| Mecklenburg, 1552 | 5, pp. 197, 200 | Saturday and eves | 1–3 Ps+A, R or H, L NT (Lat. and Ger.), *Magnificat*+A, C, BD or *Erhalt uns* and DP |
+| — *the same* | 5, pp. 197, 200 | Sunday 1 p.m. | H, E, *Magnificat*, T, X, *Nunc dimittis*, C, BD |
+| Stolberg-Königstein, 1552 | 9, p. 468 | Sunday 3 p.m. | Ps, R, H, *Magnificat*, A as of old (no sequence given), with 2 Ps Ger. |
+| Buxtehude, 1552 | 7/1, pp. 77–78 | Sundays, feasts and eves, 1 p.m. | 3 Ps+A, L Epistle (2 Lat., 1 Ger.), R, H, *Magnificat*, (*Nunc dimittis*+A), K, C |
+| — *the same* | 7/1, pp. 77–78 | weekdays | 2 Ps Lat., H, *Magnificat* or *Nunc dimittis*+A, K, BD |
+| Kempten, 1553 | 12, p. 176 | Sunday | 1 Ps Ger. or Lat., L OT with summary, T with X, *Magnificat* or S, prayer, B |
+| Regensburg, 1553 (1567) | 13, p. 419 (13, pp. 460–461) | Saturday 2.15 p.m. | D, A, 1 Ps, A, L Gospels (1567 Acts and Epistles) Ger. with summary, *Deo gratias*, H, *Magnificat* Lat.+A, C Ger., BD, S, exhortation to the communicants |
+| Württemberg, 1553 (Palatinate 1556) | 16, pp. 268–269 (14, p. 164) | Saturday, towns | Ps Lat.+A, L OT or NT Ger. with summary, *Magnificat* Ger. or S, prayer, B |
+| — *the same* | 16, pp. 268–269 (14, p. 164) | Saturday, villages | S, L, S, prayer, B |
+| Pirna, between 1555 and 1569 | 1, p. 642 | Sunday | Ps, H or R, L (Lat. and Ger.), *Te Deum*, *Quicunque* or S by turns, X catechism, *Magnificat*, E |
+| Sangerhausen, 1555 | 1, p. 658 | Sunday 1 p.m. | 1 Ps Lat.+A, R or H, S, L Ger., S or *Magnificat* Ger., X catechism, S, E, DP, C |
+| Senftenberg, 1555 | 1, pp. 671–672 | weekdays, 2 p.m. | Ps, L NT, R or H, *Magnificat*, C, BD |
+| Amberg, 1555 | 13, pp. 288–289 | daily | D, A, 1–3 Ps, A, R or H, V, L with summary, prayer and evening blessing, *Magnificat* Lat. or Ger.+A, C, BD or *Erhalt uns* and DP; Sundays and feasts T by two boys after L |
+| Wertheim, 1555 | 11, p. 716 | Sunday, under 1 hour | Ps Lat.+A, X, *Magnificat* Lat.+A, C, BD, S |
+| Waldeck, 1556 | 9, pp. 272–273, 275 | Saturday 2 p.m., villages; Ger. | S *Veni sancte*, 1–2 Ps, H, *Magnificat*, C |
+| — *the same* | 9, pp. 272–273, 275 | towns | S *Veni sancte*, 1–3 Ps+A, R, H, V, *Magnificat*, C, BD |
+| Hamburg, Aepinus, 1556 | 5, pp. 551–552 | Saturday and eves, 2 p.m. | A, 3–5 Ps, 2–3 L OT Lat., (R on feasts), H, *Magnificat*, (*Nunc dimittis*+A), K, V, C, BD |
+| — *the same* | 5, p. 553 | Sundays and feasts | A, 3–5 Ps, L Epistle (2 Lat., 1 Ger.), (R), (S), H Lat. or Ger., *Magnificat*, *Nunc dimittis* Lat. or Ger., K, C, BD |
+| Breslau, 1557 | 3, p. 405 | Sunday, after the sermon | 5 Ps, R, H, *Magnificat*, short L, C, BD, prayer against the Turk, DP |
+| Danzig, 1557 | 4, p. 181 | Sunday | D, Ps+A, S, X Epistle, S, V, R, H, *Magnificat*+A, C, BD |
+| — *the same* | 4, p. 181 | Monday and Friday | D, Ps+A, L NT with summary, *Magnificat*+A, C, BD |
+| Pfalz-Zweibrücken, 1557 | 18, pp. 208–209 | eve of Communion | Ps, S, *Magnificat* Ger., X, C, BD or *Erhalt uns* and DP |
+| — *the same* | 18, pp. 208–209 | Saturday, no Communion | Ps Lat.+A or H, L OT or NT with summary, *Magnificat* or S, prayer |
+| Hohenlohe, 1558 | 15, p. 125 | Saturday | S, L with summary, *Magnificat* Ger. or S, prayer, B |
+| Rothenburg, 1559 | 11, p. 592 | Sunday | D, Ps Ger. by two choirs, T, E of the children, *Magnificat* Ger., C Ger., *Erhalt uns*, V, C for peace, BD, B |
+| Württemberg cloister schools, 1559 | 16, p. 366 | weekdays, 4 p.m. | 1–2 Ps+A, L NT, *Magnificat* or *Nunc dimittis* (in turn)+A, C; Saturdays and eves also H or R |
+| Neckarbischofsheim, 1560 | 16, pp. 672–673 | Sunday | Ps Ger., X Epistle ½ hour, prayer, *Magnificat* Ger., the *Salve* turned to Christ, V, C |
+| Württemberg court, 1560 | 16, p. 427 | Saturday and eves | D, 1–2 Ps, H or R, L, S |
+| Rostock, *Conformitas*, c. 1560 | 5, p. 289 | Sunday, 1 or 2 p.m., the choir an hour before the sermon | *Veni sancte*, Ps+A, L Epistle Lat., R, L Epistle Ger., H, A, *Magnificat* Ger. or Lat. (with organ), S, X Epistle, prayer, S, *Nunc dimittis* Ger., BD |
+| Goslar, chapter of SS Simon and Jude, 1560 | 7/2.2, p. 320 | Sunday 1 p.m. | 3 Ps, R, H, *Magnificat*+A, *Nunc dimittis*, S, X catechism (feasts X Epistle), DP, C |
+| — *the same* | 7/2.2, p. 320 | weekdays, 1.45 p.m., ½ hour | 3 Ps, R, H, *Magnificat*, *Nunc dimittis*, C; then Ps read Ger. with short X (not Saturday) |
+| Bremen, 1561 | 7/2.2, p. 513 | eves of feasts, 2 p.m., Our Lady's | 1–2 Ps Lat., R, H, *Magnificat* (Ger. in the other churches) |
+| Suhl, 1562 | 2, pp. 351–352 | Sunday | S, Ps Ger., S, H Ger., L OT with summary, S, X catechism, *Magnificat* Ger.+A, C, T, E, DP, C |
+| — *the same* | 2, pp. 351–352 | Saturday; Lat. | D, 1 Ps, H, L Ger. with summary, R, *Magnificat*+A, C, BD, T, DP |
+| Wittgenstein, 1563 | 22, pp. 101, 104 | Saturday 2 p.m., with schools | *Veni sancte* Ger., 1 Ps Lat.+A, H, *Magnificat*, exhortation to the communicants |
+| — *the same* | 22, pp. 101, 104 | Sunday | as Saturday, H Ger. (or *Magnificat*), (*Nunc dimittis*), T, X catechism (≤ ½ hour), E |
+| Feuchtwangen, 1563 | 11, pp. 402–403 | Sunday 4 p.m. (winter 3), about 1 hour | 5 Ps, R, H, *Magnificat* (choir and organ), C, BD; Compline 4 Ps, H *Te lucis*, *Nunc dimittis*, C, BD, *Media vita*, C |
+| Thüngen, 1564 | 11, p. 735 | Saturday, villages | Ps, C; high feasts S, L, S, C |
+| Neuenrade, 1564 | 22, p. 520 | Sunday 3 p.m.; all Ger. | 1–2 Ps, Isaiah 12, H, *Magnificat*, X Epistle |
+| Meiningen, 1566 | 2, p. 340 | feasts, 2 p.m. | Ps, H, L, S, X, L, *Magnificat*, DP, C |
+| — *the same* | 2, p. 340 | daily, 3 p.m. | 1–2 Ps, A, H, L OT with summary, *Magnificat* Lat., DP Ger., C for peace |
+| Sulzfeld, 1566 | 2, p. 353 | Sunday | Ps Ger., H Ger., T with explanation by two boys, *Te Deum* Ger. or S, X catechism with E, *Magnificat* Ger., V, C, BD |
+| Hesse, 1566 (Moderate Reformed) | 8, p. 255 | weekdays, some places, ≤ ½ hour | 1–2 Ps, L with short X, thanksgiving, Ps or S, B |
+| Gottleuba, 1567 | 1, pp. 567–568 | Saturday 2 p.m. | 2–3 Ps, A, R, H, L Epistle (Lat. and Ger., two boys), *Magnificat*, DP, C, BD |
+| — *the same* | 1, pp. 567–568 | Sundays and feasts | D, 2–3 Ps Lat., A, R, H, L OT or NT, T by two boys, *Magnificat* Ger. or Lat. (in turn), X, S, C, B, BD |
+| Prussia, 1568 | 4, pp. 74–75 | Saturday and eves | D, A, 1–2 Ps Lat., R, H, X on repentance and the Supper (≤ ½ hour), *Magnificat*+A, C, BD |
+| — *the same* | 4, pp. 74–75 | Sunday | D, A, Ps, R, H, X Epistle, T by two boys, *Magnificat* Ger.+A, *Nunc dimittis* Ger., V, C, BD |
+| — *the same* | 4, pp. 74–75 | weekdays | A, 1 Ps, L (Lat. and Ger., two boys), *Magnificat* Lat.+A, C, BD |
+| Zerbst, 1568 | 2, p. 568 | daily | D, Ps, L, S, (X on Sundays), R, H, *Magnificat*+A, C, BD |
+| Kapellendorf, 1569 | 1, p. 582 | Sunday | H Ger., *Magnificat*, T |
+| Pomerania, *Agenda*, 1569 | 4, pp. 435–436 | Saturday and eves | *Veni sancte* or a seasonal song kneeling, 2–3 Ps+A, 1–2 L Lat. OT, NT or T, R, H, L Ger., V, *Magnificat*+A (monthly *Magnificat* Ger. or Litany), C, BD, DP kneeling |
+| — *the same* | 4, p. 439 | Sunday | as Saturday, then S, X Epistle, prayer, *Magnificat* Ger., *Nunc dimittis* Ger. |
+| Braunschweig-Wolfenbüttel, 1569 (Lüneburg 1564) | 6/1, pp. 141–142 (6/1, pp. 541–542) | Saturday and eves | 1–3 Ps+A, L NT or T Lat. or Ger., R or H, *Magnificat* Lat. or Ger. (organ), C, BD |
+| Braunschweig-Wolfenbüttel convents, 1569 | 6/1, p. 322 | daily, nuns and monks | as at Matins, 2 Ps, L NT, H, *Magnificat* Ger. or Lat.+A, C, BD or thanksgiving |
+| Kloster Keppel, 1570 | 10, p. 134 | daily, nuns; Ger. | 3 Ps each with summary, H, L Prophets with summary, *Magnificat*, DP or BD; Compline |
+| Lippe, 1571 | 21, pp. 376–377 | Saturday | 1–2 Ps Lat.+A, H, *Magnificat*+A, C, BD |
+| Mecklenburg convents, 1572 | 5, p. 259 | daily, 2–3 p.m., nuns; Ger. | Our Father, D, Ps by calendar, L OT, *Magnificat*, L NT, *Nunc dimittis*, K, Creed, Ten Commandments, Our Father, *preces*, 3 C, BD |
+| Oldenburg, 1573 | 7/2.1, p. 1110 | Saturday 2 p.m., villages; Ger. | 1 Ps, A, H, (L), *Magnificat*, C, BD, *Erhalt uns*, DP |
+| Dresden, Kreuzkirche, 1574 | 1, p. 555 | Saturday | D, Ps+A, L (Lat. and Ger.), R, H, *Magnificat*+A, DP Lat. and Ger., C Lat., C Ger. for peace, BD |
+| — *the same* | 1, p. 556 | weekdays | D, Ps+A, L (Lat. and Ger.), R, H, *Magnificat*+A, C, BD |
+| Lüneburg convents, 1574 | 6/1, p. 621 | daily, nuns | 3 Ps, H, *Magnificat*, C, BD; Compline |
+| Pfalz-Veldenz, 1574 | 18, pp. 521–522 | Saturday 4 p.m. | S, L with summary, prayer, B, S |
+| Penig, 1575 | 1, p. 634 | Sunday | S, H, S, L Epistle by a pupil, *Magnificat* Ger., T by question, X catechism, recitation by the children, S, C, B |
+| Aschersleben, 1575 | 2, p. 477 | Saturday 2 p.m. | *Veni sancte* kneeling, Ps+A, L (Lat. and Ger.), R (organ), H, *Magnificat* (organ), C, BD |
+| — *the same* | 2, p. 478 | Sunday, after the sermon | 1 Ps+A, L (Lat. and Ger.), *Magnificat* Ger., C, BD |
+| — *the same* | 2, p. 478 | eves of high feasts, 1 p.m. | A, Ps, L (Lat. and Ger.), H, X on the feast, S, *Magnificat*+A, C, BD |
+| Thorn, 1575 | 4, pp. 238–239 | Sunday; Lat. | sung office with X catechism (½ hour) between H and *Magnificat*, C |
+| — *the same* | 4, pp. 238–239 | Tuesday, 2 or 3 p.m.; Ger. | A, Ps, L NT, H, T with one part explained, S for peace, weather or health, Our Father paraphrased, C |
+| Lüneburg town, 1575 | 6/1, p. 658 | Saturday 2–3 p.m. | 1–3 Ps+A, L Gospel Lat., R or H, *Magnificat* (organ), motet, BD |
+| Nassau-Weilburg, 1576 | 10, p. 231 | Sunday (Vespers or children's sermon) | Ps Lat. or Ger., *Magnificat*, X catechism with E, S *Erhalt uns* |
+| — *the same* | 10, p. 231 | eves of Communion | Ps Ger. or Lat., *Magnificat* Ger. or Lat., exhortation to the communicants |
+| Solms-Laubach, 1576–1580 | 9, p. 357 | Saturday and eves of high feasts | 1 Ps Lat. or Ger., T by a boy, *Magnificat* Lat. or Ger., prayer, BD |
+| Weissenfels, 1578 | 1, p. 693 | Saturday 2 p.m., 1 hour | 1 Ps+A, H, L Sunday Gospel (Lat. and Ger., two boys), A, *Magnificat*, C Lat., BD, DP, C Ger. for peace |
+| Dohna, 1578 | 1, p. 550 | Sunday | H, L (the deacon), *Magnificat*, T, X catechism |
+| Hohenlohe, 1578 | 15, pp. 283–284 | Saturday, towns | 1 Ps Lat.+A, H, *Magnificat*+A, S, L OT with summary (or X on the Supper), S, C, B |
+| — *the same* | 15, pp. 283–284 | Saturday, villages | S, L, S, C, B |
+| Hoya, 1581 | 6/2, p. 1150 | Sunday 1 p.m. | 3 Ps+A, L NT (Lat. and Ger.), H (organ), S, X, S, *Magnificat*, C, BD |
+| Kolberg convent, 1586 | 4, p. 506 | daily, 4 p.m. (winter 3), nuns; Ger. | S *Nun bitten wir*, 3 Ps, T with explanation, H, evening blessing and 3 prayers, *Magnificat*, C, *Nunc dimittis*, S |
+| Lohr, 1588 | 11, p. 699 | eves, 3 p.m.; Lat. | Ps, R, H, *Magnificat*, C, V, BD |
+| — *the same* | 11, p. 699 | Sundays and feasts | 1 Ps Lat., 1 Ps Ger., X catechism, T by the pupils, E, *Magnificat*, DP Ger., V, BD, C, B |
+| Croppenstedt, 1589 | 2, p. 484 | Saturday and eves | A, Ps, A, H (organ), L Epistle Ger., *Magnificat* Lat.+A (organ), BD, C |
+| Hof, 1592 | 11, pp. 407, 411–415 | eves | A, Ps, R, H, V, *Magnificat*+A, BD; on Sundays once also *Nun bitten wir*, L Epistle, X and T by two boys |
+| Brieg, 1592 | 3, pp. 445–446 | high feasts | 1 Ps, R, H, X, *Magnificat*, BD |
+| — *the same* | 3, pp. 445–446 | Sunday | 1 Ps Lat., H, *Te Deum* Ger., X, *Magnificat* Ger., *Nunc dimittis* Ger., C, BD; alternate Sundays Ps and H in parts, X, *Magnificat*, C, BD |
+| Erbach, 1602 | 9, p. 444 | Saturday, with schools | Ps Lat., H, *Magnificat*, A; then one Ps Ger. with summary |
+| Obernkirchen convent, 1603 | 7/2.2, pp. 88–89 | daily, nuns | 2 Ps read Ger., L Prophets, *Magnificat* or *Nunc dimittis* Ger., C for peace, Our Father, BD |
+| Verden cathedral, 1606 | 7/1, p. 153 | Saturday 2 p.m. | A, Ps, R, H, *Magnificat*+A, BD or Compline, C |
+| Sponheim, 1608 | 18, p. 681 | Saturday | L with summary, C, *Magnificat* or S |
+
+**What the tables show.**
+- **The frame of Vespers is common ground.** It runs from the psalms through lesson, responsory or
+  hymn to the *Magnificat*, collect and *Benedicamus*. The *Magnificat* is named in 150 of the 162
+  lines. In several villages German songs around a lesson or a sermon take its place
+  (Calenberg-Göttingen 1542, Württemberg 1553, Thüngen 1564, Hohenlohe 1578), and on Saturdays the
+  Latin Litany may do so (Pomerania 1535, Braunschweig-Wolfenbüttel 1543; [§10.7.5](#s10-7-5)).
+- **Matins leads to the *Te Deum* or the *Benedictus*.** One or both are named in 84 of the 103
+  lines. On Sundays and feasts it is mostly the *Te Deum* (42 of 48 lines, against 19 for the
+  *Benedictus*). On weekdays and in daily use it is more often the *Benedictus* (33 of 50 lines,
+  against 18 for the *Te Deum*).
+- **Two plans for the lessons.** Luther's *Deutsche Messe* (1526), Wittenberg 1533, Braunschweig
+  1528 with Hamburg and Lübeck, Schleswig-Holstein 1542 and Braunschweig-Wolfenbüttel 1543 read
+  the New Testament at Matins and the Old at Vespers. Homberg 1526, the Goslar chapter 1534,
+  Albertine Saxony 1539, Mecklenburg 1552 and the Württemberg cloister schools 1559 do the
+  reverse.
+- **The hymn has no fixed place at Vespers.** In the 75 lines that have both, it comes before the
+  lesson about as often as after it.
+- **The sermon belongs to Sunday afternoon.** A sermon or exposition stands in 38 of the 52 lines
+  for Sunday Vespers, and in only 7 of the 50 for Saturdays and eves. It usually comes before the
+  *Magnificat*, so that the canticle answers it.
+- **Compline is folded in.** The *Nunc dimittis*, once the canticle of Compline, stands in 32
+  Vespers lines. In most of them it follows the *Magnificat*; in some it is an alternative to it
+  (Homberg 1526, Württemberg cloister schools 1559).
+- **Families of orders.** The Braunschweig ordo of 1528 passes to Hamburg and Lübeck, and with
+  small changes to Schleswig-Holstein 1542, Braunschweig-Wolfenbüttel 1543 and Hildesheim 1544.
+  That of Albertine Saxony 1539 returns in Celle 1545 and Electoral Saxony 1580, and closely in
+  Mecklenburg 1552, Lüneburg 1564, Braunschweig-Wolfenbüttel 1569 and Oldenburg 1573. The short
+  Saturday Vespers of Württemberg 1553 is taken over by the Palatinate in 1556, and
+  Pfalz-Zweibrücken 1557 and Hohenlohe 1558 stand near it.
+
 ---
 
 ### <a id="s10-8"></a>10.8 Latin, German, or both
@@ -39886,7 +40218,7 @@ First a Latin psalm is sung with the boys, together with an antiphon out of the 
   part with Luther's exposition (Sehling 1, p. 634).
 - **Albertine Saxony 1580**: "when Vespers is ended, let a piece of the catechism be taken in
   hand and expounded to the people in the simplest wise" (Sehling 1, p. 369).
-- **Solms-Laubach 1603**: at Saturday and feast-eve Vespers "a boy recites a chief part of the
+- **Solms-Laubach 1576–1580**: at Saturday and feast-eve Vespers "a boy recites a chief part of the
   catechism", before the *Magnificat* (Sehling 9, p. 357).
 
 **Thorn, 1575: the catechism through the week.** The Prussian city of Thorn put the catechism
@@ -40077,7 +40409,7 @@ prayer; B = blessing; V = set within Vespers.
 | Ysenburg-Birstein, 1588 | 10, p. 627 | Sunday afternoon | H, catechism hymn, T, X, P, E, H, P, B | — |
 | Hohenlohe, 1596 | 15, p. 663 | Sunday | H, P, T, X read, E, summary, H, P, B | whole ≤ 1 hour |
 | Palatinate, 1601 (Reformed) | 14, p. 558 | Sunday afternoon; villages at the 2nd bell | H, P, T, X, E, P, B | X ½ hour |
-| Solms-Laubach, 1603 | 9, p. 357 | Saturday Vespers (V) | psalm, R, *Magnificat*, P, *Benedicamus* | — |
+| Solms-Laubach, 1576–1580 | 9, p. 357 | Saturday Vespers (V) | psalm, R, *Magnificat*, P, *Benedicamus* | — |
 | Hanau, 1609 (Reformed) | 10, pp. 487, 491 | Sunday, villages | P, H, T, X, E in five classes, P; adults kept back | — |
 
 ---
@@ -40707,102 +41039,135 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Order | Sehling | Doc | § |
 |---|---|---|---|
 | Wittenberg, *Kirchen-Ordnung*, 1522 (Early Evangelical) | 1, p. 697 | 146 | [10.9.1](#s10-9-1), [10.9.3](#s10-9-3), [10.9.4](#s10-9-4) |
-| Luther, *Von ordenung gottis diensts in der gemeine*, 1523 | 1, pp. 2–3 | 2 | [10.3.1](#s10-3-1), [10.6.4](#s10-6-4) |
-| Luther, *Formula missae et communionis*, 1523 | 1, p. 9 | 2 | [10.3.2](#s10-3-2) |
-| Coburg, *Gottesdienst-Ordnung* (proposal), 1524 (Early Evangelical) | 1, p. 543 | 73 | [10.9.3](#s10-9-3) |
-| Luther, *Deutsche Messe und ordnung gottis diensts*, 1526 | 1, pp. 13–14 | 3 | [10.3.3](#s10-3-3), [10.8.1](#s10-8-1), [10.10.1](#s10-10-1) |
+| Luther, *Von ordenung gottis diensts in der gemeine*, 1523 | 1, pp. 2–3 | 2 | [10.3.1](#s10-3-1), [10.6.4](#s10-6-4), [10.7.6](#s10-7-6) |
+| Luther, *Formula missae et communionis*, 1523 | 1, p. 9 | 2 | [10.3.2](#s10-3-2), [10.7.6](#s10-7-6) |
+| Allstedt, Thomas Müntzer, *Deutzsch kirchen ampt*, 1523 (Radical Reformation) | 1, pp. 472–476 | 50 | [10.7.6](#s10-7-6) |
+| Coburg, *Gottesdienst-Ordnung* (proposal), 1524 (Early Evangelical) | 1, p. 543 | 73 | [10.7.6](#s10-7-6), [10.9.3](#s10-9-3) |
+| Luther, *Deutsche Messe und ordnung gottis diensts*, 1526 | 1, pp. 13–14 | 3 | [10.3.3](#s10-3-3), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.10.1](#s10-10-1) |
 | Ernestine Saxony, deliberations for the visitation (Sehling's introduction) | 1, p. 38 | 6 | [10.4.1](#s10-4-1) |
-| Wittenberg, *Wie es einer zeit mit den ceremonien der kirchen gehalten wirt*, 1525 (Early Evangelical) | 1, pp. 698–699 | 147 | [10.4.1](#s10-4-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.11.4](#s10-11-4) |
-| Ernestine Saxony, *Unterricht der visitatoren an die pfarrherrn*, 1528 | 1, pp. 164, 167 | 9 | [10.3.4](#s10-3-4), [10.9.2](#s10-9-2) |
-| Nimbschen, *Verordnung der Visitatoren für das Kloster*, 1529 | 1, p. 617 | 110 | [10.4.4](#s10-4-4) |
+| Wittenberg, *Wie es einer zeit mit den ceremonien der kirchen gehalten wirt*, 1525 (Early Evangelical) | 1, pp. 698–699 | 147 | [10.4.1](#s10-4-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.11.4](#s10-11-4) |
+| Ernestine Saxony, *Unterricht der visitatoren an die pfarrherrn*, 1528 | 1, pp. 164, 167–168 | 9 | [10.3.4](#s10-3-4), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
+| Nimbschen, *Verordnung der Visitatoren für das Kloster*, 1529 | 1, p. 617 | 110 | [10.4.4](#s10-4-4), [10.7.6](#s10-7-6) |
 | Torgau, *Ordnung der Visitatoren*, 1529 | 1, p. 677 | 139 | [10.5.3](#s10-5-3) |
 | Belzig, *Ordnung der Stadt Belzig*, 1529 | 1, p. 527 | 63 | [10.7.5](#s10-7-5) |
-| Eilenburg, visitation order, 1529 | 1, p. 560 | 82 | [10.7.5](#s10-7-5) |
-| Niemegk, *Verordnung der Visitatoren*, 1529 | 1, p. 616 | 110 | [10.7.5](#s10-7-5) |
-| Kloster Remse, *Ein kurze christliche ordnung in das junkfrau closter*, 1533 | 1, p. 652 | 125 | [10.7.5](#s10-7-5), [10.8.2](#s10-8-2) |
+| Eilenburg, visitation order, 1529 | 1, p. 560 | 82 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Niemegk, *Verordnung der Visitatoren*, 1529 | 1, p. 616 | 110 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Plauen, *Ordnung der Ceremonien*, 1529 | 2, p. 111 | 1227 | [10.7.6](#s10-7-6) |
+| Dessau, order of Nicolaus Hausmann, 1532 | 2, p. 540 | 1262 | [10.7.6](#s10-7-6) |
+| Kloster Remse, *Ein kurze christliche ordnung in das junkfrau closter*, 1533 | 1, p. 652 | 125 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.2](#s10-8-2) |
 | Altenburg, *Verordnung … fur den stift aufm schloss*, 1533 | 1, p. 515 | 56 | [10.4.2](#s10-4-2), [10.7.5](#s10-7-5) |
-| Wittenberg, *Kirchen-Ordnung für die Stadt Wittenberg*, 1533 | 1, pp. 700–705 | 148 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.10.1](#s10-10-1), [10.10.7](#s10-10-7), [10.11.1](#s10-11-1), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.5](#s10-12-5), [10.12.6](#s10-12-6) |
-| Naumburg, *Kirchen-Ordnung für die St. Wenzelskirche*, 1537 | 2, p. 72 | 1219 | [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Wittenberg, *Kirchen-Ordnung für die Stadt Wittenberg*, 1533 | 1, pp. 700–705 | 148 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.10.1](#s10-10-1), [10.10.7](#s10-10-7), [10.11.1](#s10-11-1), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.5](#s10-12-5), [10.12.6](#s10-12-6) |
+| Meissen and the Vogtland, *Gemeine verordnung und artikel der visitation*, 1533 | 1, p. 192 | 14 | [10.7.6](#s10-7-6) |
+| Harzgerode, *Kirchenordnunge*, 1534 (?) | 2, p. 586 | 1263 | [10.7.6](#s10-7-6) |
+| Naumburg, *Kirchen-Ordnung für die St. Wenzelskirche*, 1537 | 2, pp. 71–73 | 1219 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
 | Freiberg, *Visitationsartikel des Dr. Jacob Schenk*, 1537 | 1, p. 466 | 48 | [10.9.2](#s10-9-2) |
 | Leipzig, *Visitations-Artikel für die Klöster*; *Gemeines Fürhalten*, 1539 | 1, pp. 589–590 | 97, 98 | [10.4.4](#s10-4-4) |
 | Albertine Saxony, *Kirchenordnunge zum anfang* (Duke Henry), 1539 | 1, p. 564 | 85 | [10.5.2](#s10-5-2) |
+| Albertine Saxony, *Kirchenordnunge zum anfang* (Duke Henry), 1539 | 1, pp. 270–271 | 30 | [10.7.6](#s10-7-6) |
 | Wurzen, *Gemeine Artikel*, 1542 | 2, p. 98 | 1223 | [10.9.2](#s10-9-2) |
-| Naumburg, *Gottesdienst-Ordnung in der Domkirche*, 1543 (1541?) | 2, p. 596 | 1265 | [10.4.2](#s10-4-2), [10.6.4](#s10-6-4), [10.8.1](#s10-8-1) |
+| Naumburg, *Gottesdienst-Ordnung in der Domkirche*, 1543 (1541?) | 2, p. 596 | 1265 | [10.4.2](#s10-4-2), [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1) |
 | Merseburg, synodal decree, 1544 | 2, p. 13 | 1211 | [10.6.5](#s10-6-5) |
 | Zwickau, *Ordenung der pfarren und kirchen*, 1545 | 1, p. 725 | 154 | [10.5.1](#s10-5-1) |
-| Schönburg lordships, church order of Johann Pfeffinger, 1542 | 2, pp. 170, 174 | 1235 | [10.5.3](#s10-5-3), [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
+| Schönburg lordships, church order of Johann Pfeffinger, 1542 | 2, pp. 170–171, 174 | 1235 | [10.5.3](#s10-5-3), [10.7.6](#s10-7-6), [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
 | Coburg, *Verordnung und bestellung des kirchendiensts*, 1545 | 1, p. 543 | 73 | [10.7.5](#s10-7-5), [10.12.6](#s10-12-6) |
-| Senftenberg, *Kirchen-Ordnung für die Stadt Senftenberg*, 1555 | 1, pp. 671–672 | 136 | [10.5.2](#s10-5-2), [10.7.1](#s10-7-1) |
-| Sangerhausen, *Verordnung der Visitatoren*, 1555 | 1, p. 658 | 128 | [10.10.2](#s10-10-2), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
-| Pirna, *Kirchenordnung* of Anton Lauterbach, between 1555 and 1569 | 1, p. 644 | 119 | [10.9.5](#s10-9-5) |
+| Albertine Saxony, *Die Cellischen Ordnungen*, 1545 | 1, pp. 300–301 | 33 | [10.7.6](#s10-7-6) |
+| Anhalt, *Kirchen-Ordnung* of Princes Johann and Georg, 1548 | 2, p. 554 | 1262 | [10.7.6](#s10-7-6) |
+| Schwarzburg and Stolberg, *Ordenunge der religion*, 1549 | 2, pp. 129–130 | 1230 | [10.7.6](#s10-7-6) |
+| Senftenberg, *Kirchen-Ordnung für die Stadt Senftenberg*, 1555 | 1, pp. 671–672 | 136 | [10.5.2](#s10-5-2), [10.7.1](#s10-7-1), [10.7.6](#s10-7-6) |
+| Sangerhausen, *Verordnung der Visitatoren*, 1555 | 1, p. 658 | 128 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Pirna, *Kirchenordnung* of Anton Lauterbach, between 1555 and 1569 | 1, pp. 642, 644 | 119 | [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
+| Zerbst, agreement of the ministers, 1558 | 2, p. 592 | 1263 | [10.7.6](#s10-7-6) |
+| Suhl (Henneberg), *Ordnung des predigamts und lektionen*, 1562 | 2, pp. 351–352 | 1250 | [10.7.6](#s10-7-6) |
 | Obermaßfeld (Henneberg), the pastor's account of his services, 1563 | 2, p. 343 | 1249 | [10.10.2](#s10-10-2) |
 | Ermsleben, *Kirchen-Ordnung der Stadt Ermsleben*, 1564 | 2, p. 486 | 1260 | [10.9.5](#s10-9-5) |
-| Sulzfeld and Klein-Bardorf (Henneberg), *Kirchen-Ordnung*, 1566 | 2, p. 353 | 1250 | [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Sulzfeld and Klein-Bardorf (Henneberg), *Kirchen-Ordnung*, 1566 | 2, p. 353 | 1250 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
 | Herpf (Henneberg), *Kirchen-Ordnung*, 1566 | 2, p. 334 | 1248 | [10.12.6](#s10-12-6) |
-| Gottleuba, *Verzeichnus der kirchenordnung*, 1567 | 1, p. 568 | 87 | [10.10.4](#s10-10-4) |
-| Dresden, *Gottesdienst-Ordnung der Kreuzkirche*, 1574 | 1, p. 555 | 78 | [10.7.5](#s10-7-5) |
+| Meiningen (Henneberg), *Gottesdienst-Ordnung*, 1566 | 2, p. 340 | 1248 | [10.7.6](#s10-7-6) |
+| Gottleuba, *Verzeichnus der kirchenordnung*, 1567 | 1, pp. 567–568 | 87 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4) |
+| Anhalt, *Kirchen-Ordnung* of Prince Bernhard, 1568 | 2, pp. 568–569 | 1262 | [10.7.6](#s10-7-6) |
+| Kapellendorf, *Kirchen-Ordnung*, 1569 | 1, p. 582 | 94 | [10.7.6](#s10-7-6) |
+| Dresden, *Gottesdienst-Ordnung der Kreuzkirche*, 1574 | 1, pp. 555–556 | 78, 79 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Brandis, *Gottesdienst-Ordnung*, 1574 | 1, p. 534 | 67 | [10.10.2](#s10-10-2) |
 | Schwarzburg, *Kirchenordnung*, 1574 | 2, p. 134 | 1230 | [10.12.3](#s10-12-3) |
-| Penig, *Kirchenordnung*, 1575 | 1, p. 634 | 116 | [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Penig, *Kirchenordnung*, 1575 | 1, p. 634 | 116 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
 | Torgau, visitation order, 1575: the girls' school | 1, p. 685 | 141 | [10.12.7](#s10-12-7) |
-| Albertine Saxony, *Ordnung* of Duke August, 1580 | 1, pp. 368, 369, 370, 393, 422 | 44 | [10.5.2](#s10-5-2), [10.5.3](#s10-5-3), [10.6.5](#s10-6-5), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5) |
+| Aschersleben, *Kirchen agenda* of the council and ministry, 1575 | 2, pp. 477–479 | 1260 | [10.7.6](#s10-7-6) |
+| Weissenfels, *Ordnung der geseng*, 1578 | 1, p. 693 | 145 | [10.7.6](#s10-7-6) |
+| Dohna, *Gottesdienst-Ordnung*, 1578 | 1, p. 550 | 76 | [10.7.6](#s10-7-6) |
+| Albertine Saxony, *Ordnung* of Duke August, 1580 | 1, pp. 368, 369, 370, 393, 422 | 44 | [10.5.2](#s10-5-2), [10.5.3](#s10-5-3), [10.6.5](#s10-6-5), [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5) |
 | Henneberg, *Kirchenordnung* of Count Georg Ernst, 1582 | 2, p. 311 | 1247 | [10.12.7](#s10-12-7) |
+| Croppenstedt, *Kirchen-Ordnung*, 1589 | 2, p. 484 | 1260 | [10.7.6](#s10-7-6) |
 
 **Franconia, Swabia and the Palatinate**
 
 | Order | Sehling | Doc | § |
 |---|---|---|---|
+| Nürnberg, *Gottesdienstordnung* of the parish churches, 1524 (Early Evangelical) | 11, p. 50 | 249 | [10.7.6](#s10-7-6) |
+| Strasbourg, *Teutsch Kirchenampt*, 1524/1525 (Early Evangelical) | 20/1, pp. 140–141 | 1279 | [10.7.6](#s10-7-6) |
 | Nördlingen, *Renovatio Ecclesiae Nordlingiacensis*, 1525 (Early Evangelical; with the editors' note) | 12, pp. 298, 305 | 370 | [10.9.1](#s10-9-1), [10.9.2](#s10-9-2) |
 | Strasbourg, the council's measures of 1525 (Sehling's introduction) (Early Evangelical) | 20/1, p. 45 | 1275 | [10.9.2](#s10-9-2) |
 | Brandenburg-Ansbach-Kulmbach, *Landtagsabschied*, 1526 (and the editors' note) | 11, p. 94 | 259 | [10.9.1](#s10-9-1), [10.9.3](#s10-9-3) |
-| Schwäbisch Hall, *Kirchenordnung*, 1527 | 17/1, p. 60 | 755 | [10.9.1](#s10-9-1), [10.9.6](#s10-9-6) |
+| Schwäbisch Hall, *Kirchenordnung*, 1527 | 17/1, pp. 52, 60 | 755 | [10.7.6](#s10-7-6), [10.9.1](#s10-9-1), [10.9.6](#s10-9-6) |
+| Weißenburg, *Kirchenordnung*, 1528 | 11, p. 660 | 308 | [10.7.6](#s10-7-6) |
 | Heilbronn, the council's measures of 1529 (Sehling's introduction) | 17/1, pp. 225–226 | 765 | [10.9.3](#s10-9-3) |
 | Heilbronn, *Confessio Heilbronnensis* and *Kirchenordnung*, 1530 | 17/1, pp. 278–279 | 770 | [10.9.1](#s10-9-1), [10.9.2](#s10-9-2) |
 | Brandenburg-Ansbach-Kulmbach, *Gottesdienstmandat*, 1531 | 11, pp. 311–312 | 275 | [10.4.2](#s10-4-2) |
-| Heilbronn, draft *Gottesdienstordnung*, 1532 | 17/1, p. 302 | 778 | [10.7.5](#s10-7-5) |
-| Brandenburg-Ansbach-Kulmbach, *Ordnung singens und lesens bei den Stiften*, 1533 | 11, pp. 313–316 | 276 | [10.4.2](#s10-4-2), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5) |
+| Heilbronn, draft *Gottesdienstordnung*, 1532 | 17/1, pp. 300, 302 | 778 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Brandenburg-Ansbach-Kulmbach, *Ordnung singens und lesens bei den Stiften*, 1533 | 11, pp. 313–316 | 276 | [10.4.2](#s10-4-2), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Brandenburg-Nürnberg, *Kirchenordnung*, 1533 | 11, pp. 171, 203, 206 | 270 | [10.3.4](#s10-3-4), [10.9.5](#s10-9-5), [10.10.5](#s10-10-5) |
 | Württemberg, *Kastenordnung*, 1536 | 16, p. 96 | 650 | [10.9.4](#s10-9-4) |
+| Nördlingen, *Reformation und kirchenordnung*, 1538 | 12, p. 308 | 371 | [10.7.6](#s10-7-6) |
 | Strasbourg, *Gottesdienstordnung*, 1542 (Moderate Reformed) | 20/1, p. 326 | 1311 | [10.9.5](#s10-9-5) |
-| Pfalz-Neuburg, *Kirchenordnung*, 1543 | 13, pp. 77–78, 90 | 386 | [10.4.2](#s10-4-2), [10.7.2](#s10-7-2), [10.8.2](#s10-8-2), [10.8.3](#s10-8-3), [10.9.5](#s10-9-5), [10.11.1](#s10-11-1) |
-| Schwäbisch Hall, *Kirchenordnung*, 1543 | 17/1, pp. 162–163, 170 | 762 | [10.6.4](#s10-6-4), [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.10.7](#s10-10-7), [10.12.7](#s10-12-7) |
+| Pfalz-Neuburg, *Kirchenordnung*, 1543 | 13, pp. 77–78, 90 | 386 | [10.4.2](#s10-4-2), [10.7.2](#s10-7-2), [10.7.6](#s10-7-6), [10.8.2](#s10-8-2), [10.8.3](#s10-8-3), [10.9.5](#s10-9-5), [10.11.1](#s10-11-1) |
+| Schwäbisch Hall, *Kirchenordnung*, 1543 | 17/1, pp. 161–163, 170 | 762 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.10.7](#s10-10-7), [10.12.7](#s10-12-7) |
 | Heilbronn, *Kirchenordnung*, 1543 | 17/1, p. 315 | 781 | [10.12.7](#s10-12-7) |
-| Schweinfurt, *Kirchenordnung*, 1543 | 11, pp. 631, 642 | 304 | [10.12.6](#s10-12-6), [10.12.7](#s10-12-7) |
-| Nördlingen, *Ordnung der ceremonien in der pfarkirchen zu Sant Georgen*, 1544 | 12, p. 319 | 373 | [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
-| Nürnberg, *Agendbüchlein* of Veit Dietrich, 1545 | 11, pp. 504, 528 | 297 | [10.9.1](#s10-9-1), [10.10.2](#s10-10-2), [10.10.5](#s10-10-5) |
+| Schweinfurt, *Kirchenordnung*, 1543 | 11, pp. 631–632, 642 | 304 | [10.7.6](#s10-7-6), [10.12.6](#s10-12-6), [10.12.7](#s10-12-7) |
+| Regensburg, Noppus, *Ordnung des Abendmahls und der Vesper*, 1543 | 13, p. 412 | 436 | [10.7.6](#s10-7-6) |
+| Nördlingen, *Ordnung der ceremonien in der pfarkirchen zu Sant Georgen*, 1544 | 12, pp. 319–321, 326 | 373 | [10.7.6](#s10-7-6), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Nördlingen, *Kirchenordnung* of Kaspar Löner, 1544 | 12, p. 313 | 372 | [10.7.6](#s10-7-6) |
+| Nürnberg, *Agendbüchlein* of Veit Dietrich, 1545 | 11, pp. 504, 528 | 297 | [10.7.6](#s10-7-6), [10.9.1](#s10-9-1), [10.10.2](#s10-10-2), [10.10.5](#s10-10-5) |
 | Donauwörth, *Kirchenordnung*, 1545 | 12, p. 160 | 351 | [10.9.1](#s10-9-1), [10.9.4](#s10-9-4) |
 | Kurpfalz, *Bedenken zur Reformation der Stiftskirchen*, 1546 | 14, pp. 91–92 | 470 | [10.4.2](#s10-4-2), [10.9.3](#s10-9-3), [10.9.4](#s10-9-4) |
+| Palatinate, *Gemaine maß*, 1546 | 14, p. 99 | 472 | [10.7.6](#s10-7-6) |
 | Strasbourg, *Übereinkunft der Geistlichen zu Lehre, Zensur und Gottesdienstgestaltung*, 1548 (Moderate Reformed; on the Interim) | 20/1, p. 355 | 1316 | [10.10.5](#s10-10-5) |
-| Regensburg, *Kirchenordnung* under Justus Jonas, 1553 | 13, p. 421 | 440 | [10.10.4](#s10-10-4) |
-| Württemberg, *Kirchenordnung*, 1553 | 16, pp. 243, 246 | 671 | [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Brandenburg-Ansbach, *Auctuarium*, 1548 (Interim) | 11, p. 327 | 278 | [10.7.6](#s10-7-6) |
+| Regensburg, *Kirchenordnung* under Justus Jonas, 1553 | 13, pp. 419, 421 | 440 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4) |
+| Württemberg, *Kirchenordnung*, 1553 | 16, pp. 243, 246, 268–269 | 671 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
 | Hohenlohe, *Kirchenordnung*, 1553 | 15, pp. 68, 80 | 539 | [10.9.1](#s10-9-1), [10.9.2](#s10-9-2), [10.9.6](#s10-9-6) |
+| Kempten, *Kirchenordnung* of Primus Truber, 1553 | 12, p. 176 | 354 | [10.7.6](#s10-7-6) |
+| Amberg, *Kirchenordnung*, 1555/1557 | 13, pp. 288–289 | 411, 412 | [10.7.6](#s10-7-6) |
+| Wertheim, *Kirchenordnung*, c. 1555 | 11, p. 716 | 323 | [10.7.6](#s10-7-6) |
 | Öhringen, *Reformation und Ordnung des Öhringer Stifts*, 1556 | 15, p. 102 | 545 | [10.4.2](#s10-4-2) |
-| Kurpfalz, *Kirchenordnung*, 1556 | 14, p. 141 | 480 | [10.12.8](#s10-12-8) |
+| Kurpfalz, *Kirchenordnung*, 1556 | 14, pp. 141, 164 | 480 | [10.7.6](#s10-7-6), [10.12.8](#s10-12-8) |
 | Kurpfalz, *Reformationsmandat an die Amtleute* of Ottheinrich, 16 April 1556 | 14, p. 112 | 475 | [10.9.2](#s10-9-2) |
-| Pfalz-Zweibrücken, *Kirchenordnung*, 1557 | 18, p. 179 | 967 | [10.12.8](#s10-12-8) |
-| Hohenlohe, *Visitations- und Kirchenordnung*, 1558 | 15, p. 125 | 549 | [10.9.5](#s10-9-5) |
-| Rothenburg ob der Tauber, *Kirchenordnung*, 1559 | 11, p. 591 | 301 | [10.3.4](#s10-3-4) |
+| Pfalz-Zweibrücken, *Kirchenordnung*, 1557 | 18, pp. 179, 208–209 | 967 | [10.7.6](#s10-7-6), [10.12.8](#s10-12-8) |
+| Hohenlohe, *Visitations- und Kirchenordnung*, 1558 | 15, p. 125 | 549 | [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
+| Rothenburg ob der Tauber, *Kirchenordnung*, 1559 | 11, pp. 591–592 | 301 | [10.3.4](#s10-3-4), [10.7.6](#s10-7-6) |
 | Württemberg, *Ordnung der deutschen Schulen*, 1559 (supplement to vol. 16) | 17/1, p. 584 | 813 | [10.12.7](#s10-12-7) |
-| Regensburg, *Kirchenordnung*, 1567 | 13, pp. 461, 464 | 450 | [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
+| Württemberg, *Hofkirchenordnung*, 1560 | 16, p. 427 | 686 | [10.7.6](#s10-7-6) |
+| Thüngen, *Kirchenordnung*, 1564 | 11, p. 735 | 326 | [10.7.6](#s10-7-6) |
+| Regensburg, *Kirchenordnung*, 1567 | 13, pp. 460–461, 464 | 450 | [10.7.6](#s10-7-6), [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
 | Schillingsfürst, *Kirchenordnung* in use until 1578 | 15, p. 227 | 567 | [10.12.7](#s10-12-7) |
-| Württemberg, *Ordnung der Klosterschulen*, 1559 (with the 1582 variants) | 16, pp. 365–367 | 683 | [10.6.6](#s10-6-6), [10.11.4](#s10-11-4) |
+| Württemberg, *Ordnung der Klosterschulen*, 1559 (with the 1582 variants) | 16, pp. 365–367 | 683 | [10.6.6](#s10-6-6), [10.7.6](#s10-7-6), [10.11.4](#s10-11-4) |
 | Tübingen, *Ordnung des Tübinger Stipendiums*, 1559, statutes (supplement to vol. 16) | 17/1, p. 562 | 813 | [10.6.6](#s10-6-6) |
-| Neckarbischofsheim, *Kirchenordnung*, 1560 | 16, p. 672 | 742 | [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
-| Feuchtwangen, chapter order, 1563 | 11, p. 402 | 293 | [10.5.3](#s10-5-3), [10.7.1](#s10-7-1) |
+| Neckarbischofsheim, *Kirchenordnung*, 1560 | 16, pp. 672–673 | 742 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Feuchtwangen, chapter order, 1563 | 11, pp. 402–403 | 293 | [10.5.3](#s10-5-3), [10.7.1](#s10-7-1), [10.7.6](#s10-7-6) |
 | Palatinate, *Kirchenordnung*, 1563 (Reformed) | 14, pp. 342, 396–397 | 499, 504 | [10.10.5](#s10-10-5), [10.10.6](#s10-10-6), [10.10.7](#s10-10-7), [10.12.2](#s10-12-2) |
-| Pfalz-Veldenz, *Kirchenordnung*, 1574 | 18, p. 523 | 1011 | [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Pfalz-Veldenz, *Kirchenordnung*, 1574 | 18, pp. 521–523 | 1011 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
 | Wolfstein, *Christliche Instructio des Thomas Stieber*, 1574 | 13, p. 586 | 463 | [10.9.2](#s10-9-2) |
 | Pfalz-Neuburg, *Generalartikel*, 1576 | 13, p. 178 | 404 | [10.6.5](#s10-6-5) |
-| Nördlingen, *Kirchenordnung*, 1579 | 12, pp. 357, 375 | 375 | [10.10.5](#s10-10-5), [10.12.8](#s10-12-8) |
-| Rieneck, *Vesperordnung zu Lohr*, 1588 | 11, p. 699 | 318 | [10.8.1](#s10-8-1), [10.11.2](#s10-11-2) |
+| Hohenlohe, *Kirchenordnung*, 1578 | 15, pp. 283–284 | 574 | [10.7.6](#s10-7-6) |
+| Nördlingen, *Kirchenordnung*, 1579 | 12, pp. 357, 373–377 | 375 | [10.7.6](#s10-7-6), [10.10.5](#s10-10-5), [10.12.8](#s10-12-8) |
+| Rieneck, *Vesperordnung zu Lohr*, 1588 | 11, p. 699 | 318 | [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.11.2](#s10-11-2) |
 | Hohenlohe, Weikersheim orders on the daily prayer, 1588 | 15, pp. 538–550 | 604, 605 | [10.6.5](#s10-6-5) |
-| Hof, *Ordo ecclesiasticus*, 1592 | 11, pp. 422, 429, 450 | 294 | [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
+| Hof, *Ordo ecclesiasticus*, 1592 | 11, pp. 407, 411–415, 422, 429, 450 | 294 | [10.7.6](#s10-7-6), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
 | Mülhausen, instructions for the schoolmaster and chaplains, 1524 (and Sehling's introduction) (Early Evangelical) | 20/2, pp. 161, 163, 197 | 1374, 1378 | [10.5.3](#s10-5-3), [10.9.1](#s10-9-1), [10.9.3](#s10-9-3) |
 | Mülhausen, opinion of the people's priest and the three preachers on the services, 1528 (Reformed) | 20/2, pp. 209–210 | 1381 | [10.9.1](#s10-9-1), [10.9.3](#s10-9-3) |
 | Hohenlohe, *Schul- und Gesangsordnung* of Count Wolfgang, 1596 | 15, p. 663 | 629 | [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.10.7](#s10-10-7), [10.12.7](#s10-12-7) |
 | Strasbourg, *Kirchenordnung*, 1598 | 20/1, p. 692 | 1344 | [10.12.7](#s10-12-7) |
 | Isny, *Agende*, c. 1600 | 17/1, p. 468 | 800 | [10.12.3](#s10-12-3) |
 | Palatinate, *Kirchenordnung*, 1601 (Reformed) | 14, pp. 558, 572 | 515 | [10.10.2](#s10-10-2), [10.10.6](#s10-10-6), [10.10.7](#s10-10-7), [10.12.2](#s10-12-2) |
+| Sponheim, *Generalartikel*, 1608 | 18, p. 681 | 1021 | [10.7.6](#s10-7-6) |
 | Limpurg, *Kirchenordnung*, 1610 | 16, p. 616 | 729 | [10.10.2](#s10-10-2) |
 | Rothenberg, *Christliche vereinigung* of the ministers, 1618 | 13, p. 548 | 460 | [10.12.7](#s10-12-7) |
 
@@ -40811,83 +41176,105 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Order | Sehling | Doc | § |
 |---|---|---|---|
 | Pomesania, *Themata episcopi Risenburgensis*, 1524 (Early Evangelical) | 4, p. 29 | 1831 | [10.9.2](#s10-9-2) |
-| Pomerania, *Kirchenordnung*, 1535 | 4, pp. 340, 342 | 1856 | [10.5.2](#s10-5-2), [10.7.5](#s10-7-5), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4) |
-| Pomerania, *Pia ordinatio caeremoniarum*, 1535 | 4, pp. 345–350 | 1857 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.9.1](#s10-9-1), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.11.1](#s10-11-1) |
+| Prussia, *Artikel der ceremonien*, 1525 (Early Evangelical) | 4, pp. 30–31 | 1832 | [10.7.6](#s10-7-6) |
+| Pomerania, *Kirchenordnung*, 1535 | 4, pp. 340–342 | 1856 | [10.5.2](#s10-5-2), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4) |
+| Pomerania, *Pia ordinatio caeremoniarum*, 1535 | 4, pp. 345–350 | 1857 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.1](#s10-9-1), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.11.1](#s10-11-1) |
 | Brandenburg, *Kirchen-ordnung* of Joachim II, 1540 | 3, pp. 71–72, 81 | 1746 | [10.4.2](#s10-4-2), [10.9.5](#s10-9-5), [10.11.1](#s10-11-1) |
 | Cölln on the Spree, order of 1540 | 3, p. 156 | 1755 | [10.6.2](#s10-6-2) |
 | Stendal, *Verordnung für die übrigen Kirchen*, 1540 | 3, p. 310 | 1784 | [10.6.2](#s10-6-2) |
-| Spandau, *Verordnung für das Kloster*, 1541 | 3, p. 305 | 1783 | [10.4.4](#s10-4-4), [10.7.5](#s10-7-5) |
+| Spandau, *Verordnung für das Kloster*, 1541 | 3, p. 305 | 1783 | [10.4.4](#s10-4-4), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Salzwedel-Altstadt, *Ordnung und Abschied*, 1541 | 3, p. 267 | 1778 | [10.6.2](#s10-6-2) |
 | Crevese nunnery, recess, 1541 | 3, p. 203 | 1762 | [10.7.5](#s10-7-5) |
-| Pomerania, *Karcken ordening*, 1542 | 4, p. 354 | 1858 | [10.7.5](#s10-7-5) |
+| Pomerania, *Karcken ordening*, 1542 | 4, pp. 354–357 | 1858, 1859 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Perleberg, *Visitationsordnung*, 1542 | 3, p. 245 | 1774 | [10.9.4](#s10-9-4) |
 | Mecklenburg, *Verordnung der Visitatoren*, 1542 | 5, p. 149 | 1921 | [10.12.3](#s10-12-3) |
-| Mecklenburg, *Kirchenordnung*, 1552 | 5, pp. 196, 200 | 1922 | [10.5.1](#s10-5-1), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
-| Danzig, *Kirchenordnung*, 1557 | 4, p. 181 | 1844 | [10.7.5](#s10-7-5) |
-| Breslau, report on the order of the churches, 1557 | 3, pp. 404–405 | 1807 | [10.4.4](#s10-4-4) |
+| Prussia, *Ordnung vom Gottesdienst*, 1544 | 4, pp. 66–67 | 1833 | [10.7.6](#s10-7-6) |
+| Mecklenburg, *Kirchenordnung*, 1552 | 5, pp. 196–197, 200 | 1922 | [10.5.1](#s10-5-1), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Danzig, *Kirchenordnung*, 1557 | 4, p. 181 | 1844 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Breslau, report on the order of the churches, 1557 | 3, pp. 404–405 | 1807 | [10.4.4](#s10-4-4), [10.7.6](#s10-7-6) |
 | Prenzlau, *Abschied*, 1557 | 3, p. 261 | 1776 | [10.9.5](#s10-9-5) |
 | Neubrandenburg, *Kirchenordnung* of the visitors, 1559 | 5, p. 269 | 1929 | [10.9.5](#s10-9-5), [10.9.6](#s10-9-6) |
-| Mecklenburg, *Conformitas ceremoniarum*, c. 1560 | 5, pp. 288–290 | 1936 | [10.9.5](#s10-9-5), [10.10.2](#s10-10-2), [10.10.7](#s10-10-7), [10.11.2](#s10-11-2) |
+| Mecklenburg, *Conformitas ceremoniarum*, c. 1560 | 5, pp. 288–290 | 1936 | [10.7.6](#s10-7-6), [10.9.5](#s10-9-5), [10.10.2](#s10-10-2), [10.10.7](#s10-10-7), [10.11.2](#s10-11-2) |
 | Pomerania, *Kerckenordeninge*, 1569 | 4, pp. 384–385 | 1862 | [10.10.2](#s10-10-2), [10.10.5](#s10-10-5) |
-| Mecklenburg, *Klosterordnung*, 1572 | 5, pp. 253–254, 257–259 | 1926 | [10.5.1](#s10-5-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.8.2](#s10-8-2), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.12.5](#s10-12-5) |
-| Prussia, *Kirchenordnung und Ceremonien*, 1568 | 4, pp. 74–75 | 1833 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.6.4](#s10-6-4), [10.11.1](#s10-11-1), [10.11.4](#s10-11-4) |
-| Pomerania, *Agenda*, 1569 | 4, p. 435 | 1865 | [10.7.5](#s10-7-5), [10.11.4](#s10-11-4), [10.12.2](#s10-12-2) |
-| Kurland, *Kirchenordnung*, 1570 | 5, pp. 83, 91 | 1907 | [10.6.4](#s10-6-4), [10.12.8](#s10-12-8) |
-| Thorn, *Kirchenordnung*, 1575 | 4, pp. 236–239 | 1844 | [10.7.5](#s10-7-5), [10.10.2](#s10-10-2), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Mecklenburg, *Klosterordnung*, 1572 | 5, pp. 253–254, 257–259 | 1926 | [10.5.1](#s10-5-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.2](#s10-8-2), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.12.5](#s10-12-5) |
+| Prussia, *Kirchenordnung und Ceremonien*, 1568 | 4, pp. 74–75 | 1833 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.11.1](#s10-11-1), [10.11.4](#s10-11-4) |
+| Pomerania, *Agenda*, 1569 | 4, pp. 435–437, 439 | 1865 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.11.4](#s10-11-4), [10.12.2](#s10-12-2) |
+| Kurland, *Kirchenordnung*, 1570 | 5, pp. 83, 87, 91 | 1907 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.12.8](#s10-12-8) |
+| Thorn, *Kirchenordnung*, 1575 | 4, pp. 236–239 | 1844 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
 | Salzwedel (Altstadt), visitation recess, 1579 | 3, p. 272 | 1779 | [10.7.5](#s10-7-5) |
 | Marggrabowa, *Gottesdienstordnung*, 1581 | 4, p. 149 | 1837 | [10.12.3](#s10-12-3) |
 | Teschen, *Kirchenordnung*, 1584 | 3, pp. 462–463 | 1815 | [10.9.2](#s10-9-2) |
 | Breslau, notice of the council concerning the plague, 1585 | 3, p. 405 | 1807 | [10.12.4](#s10-12-4) |
+| Kolberg, statutes for the *Jungfrauenkloster*, 1586 | 4, pp. 504–506 | 1874 | [10.7.6](#s10-7-6) |
+| Liegnitz and Brieg, *Kirchenordnung* of Duke Joachim Friedrich, 1592 | 3, pp. 445–446 | 1809 | [10.7.6](#s10-7-6) |
 
 **Lower Saxony, Westphalia, Hesse-Nassau and the North**
 
 | Order | Sehling | Doc | § |
 |---|---|---|---|
 | Goslar, the commons' grievances, 1525 (Sehling's introduction) | 7/2.2, p. 184 | 2183 | [10.9.1](#s10-9-1) |
+| Hesse, *Reformatio ecclesiarum Hassiae* (Homberg), 1526 (Moderate Reformed) | 8, p. 47 | 2248 | [10.7.6](#s10-7-6) |
 | Lüneburg, *Artikelbuch*, 1527 | 6/1, p. 515 | 1998 | [10.9.2](#s10-9-2) |
-| Braunschweig, *Kirchenordnung*, 1528 | 6/1, pp. 399–401 | 1983 | [10.5.2](#s10-5-2), [10.7.3](#s10-7-3), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.11.1](#s10-11-1) |
-| Hamburg, *Kirchenordnung*, 1529 | 5, pp. 493, 520, 523, 533 | 1958, 1960 | [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4) |
-| Minden, *Kirchenordnung*, 1530 | 21, p. 144 | 1434 | [10.9.2](#s10-9-2) |
-| Lübeck, *Kirchenordnung*, 1531 | 5, p. 348 | 1949 | [10.7.5](#s10-7-5) |
-| Herford, *Kirchenordnung*, 1532 | 21, p. 170 | 1442 | [10.5.1](#s10-5-1) |
-| Goslar, *Ordnung für das Stundengebet am Stift St. Simon und Judas*, 1534 (and Sehling's introduction) | 7/2.2, pp. 199, 263–264 | 2183, 2194 | [10.4.2](#s10-4-2), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.9.4](#s10-9-4) |
+| Braunschweig, *Kirchenordnung*, 1528 | 6/1, pp. 399–403 | 1983 | [10.5.2](#s10-5-2), [10.7.3](#s10-7-3), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.11.1](#s10-11-1) |
+| Goslar, *Vom teglichen gots dinst* (Nikolaus von Amsdorf), 1528 | 7/2.2, pp. 236–237 | 2187 | [10.7.6](#s10-7-6) |
+| Goslar, *Kyrchenordenung*, 1528/29 | 7/2.2, p. 241 | 2189 | [10.7.6](#s10-7-6) |
+| Hamburg, *Kirchenordnung*, 1529 | 5, pp. 493, 520, 522–524, 533 | 1958, 1960 | [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4) |
+| Minden, *Kirchenordnung*, 1530 | 21, pp. 133, 144 | 1434 | [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
+| Lübeck, *Kirchenordnung*, 1531 | 5, pp. 347–348 | 1949 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Herford, *Kirchenordnung*, 1532 | 21, pp. 170, 177 | 1442 | [10.5.1](#s10-5-1), [10.7.6](#s10-7-6) |
+| Goslar, *Ordnung für das Stundengebet am Stift St. Simon und Judas*, 1534 (and Sehling's introduction) | 7/2.2, pp. 199, 262–264 | 2183, 2194 | [10.4.2](#s10-4-2), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.9.4](#s10-9-4) |
 | Bremen, *Kirchenordnung*, 1534 | 7/2.2, pp. 458, 463 | 2217 | [10.7.5](#s10-7-5), [10.12.2](#s10-12-2) |
-| Lippe, *Kirchenordnung*, 1538 | 21, pp. 312, 343 | 1459 | [10.5.1](#s10-5-1), [10.9.2](#s10-9-2) |
-| Northeim, *Kirchenordnung*, 1539 | 6/2, p. 932 | 2047 | [10.9.2](#s10-9-2) |
-| Calenberg-Göttingen, *Kirchenordnung*, 1542 | 6/2, p. 760 | 2033 | [10.9.2](#s10-9-2) |
+| East Frisia, *Karckenordenynge vor dem pastoren*, 1535 | 7/1, p. 380 | 2107 | [10.7.6](#s10-7-6) |
+| Hamburg, articles of the Hanse towns, 1535 | 5, p. 543 | 1962 | [10.7.6](#s10-7-6) |
+| Lippe, *Kirchenordnung*, 1538 | 21, pp. 312, 318, 343 | 1459 | [10.5.1](#s10-5-1), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
+| Grubenhagen, *Kirchenordnung*, 1538 | 6/2, pp. 1029–1030 | 2055 | [10.7.6](#s10-7-6) |
+| Northeim, *Kirchenordnung*, 1539 | 6/2, pp. 924, 932 | 2047 | [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
+| Calenberg-Göttingen, *Kirchenordnung*, 1542 | 6/2, pp. 760, 789–792 | 2033, 2036 | [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
 | Calenberg-Göttingen, *Klosterordnung* and the instruction for the visitors, 1542 | 6/2, pp. 851–852, 858 | 2037 | [10.4.4](#s10-4-4), [10.9.4](#s10-9-4) |
-| Frankenberg at Goslar, *Ordnung für das Frauenkloster*, 1542 | 7/2.2, pp. 275, 277 | 2198 | [10.4.4](#s10-4-4), [10.7.5](#s10-7-5), [10.9.4](#s10-9-4) |
-| Schleswig-Holstein, *Kirchenordnung*, 1542 | 23, pp. 131, 142, 144 | 1576 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.9.2](#s10-9-2) |
-| Braunschweig-Wolfenbüttel, *Christlike kerken-ordeninge*, 1543 | 6/1, pp. 49–53, 67–68, 81 | 1972 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.9.5](#s10-9-5) |
-| Stift Osnabrück, *Ordinatio Magistri Hermanni Bonni* (Quakenbrück), 1543 | 7/1, p. 229 | 2097 | [10.4.2](#s10-4-2), [10.6.2](#s10-6-2), [10.7.5](#s10-7-5), [10.9.4](#s10-9-4) |
-| Osnabrück (city), *Kirchenordnung*, 1543 | 7/1, p. 256 | 2099 | [10.7.5](#s10-7-5) |
-| Hildesheim (city), *Kirchenordnung*, 1544 | 7/2.1, pp. 849–851, 866 | 2136, 2137 | [10.7.5](#s10-7-5), [10.9.5](#s10-9-5) |
+| Frankenberg at Goslar, *Ordnung für das Frauenkloster*, 1542 | 7/2.2, pp. 275, 277 | 2198 | [10.4.4](#s10-4-4), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.4](#s10-9-4) |
+| Schleswig-Holstein, *Kirchenordnung*, 1542 | 23, pp. 87–88, 131, 142, 144 | 1576 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.2](#s10-9-2) |
+| Lippe, order of Antonius Corvinus, 1542 | 21, p. 351 | 1460 | [10.7.6](#s10-7-6) |
+| Braunschweig-Wolfenbüttel, *Christlike kerken-ordeninge*, 1543 | 6/1, pp. 49–53, 67–68, 81 | 1972 | [10.4.3](#s10-4-3), [10.5.1](#s10-5-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
+| Stift Osnabrück, *Ordinatio Magistri Hermanni Bonni* (Quakenbrück), 1543 | 7/1, pp. 229–231 | 2097 | [10.4.2](#s10-4-2), [10.6.2](#s10-6-2), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.4](#s10-9-4) |
+| Osnabrück (city), *Kirchenordnung*, 1543 | 7/1, pp. 252, 256 | 2099 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Soest, order for the convent of St Walburgis, 1543 | 22, pp. 468–470 | 1530 | [10.7.6](#s10-7-6) |
+| Hildesheim (city), *Kirchenordnung*, 1544 | 7/2.1, pp. 849–851, 866 | 2136, 2137 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
 | Cologne and Paderborn, *Buß-, Fasten-, Bet- und Danktagsordnung*, 1546 (Moderate Reformed) | 22, p. 45 | 1484 | [10.12.3](#s10-12-3) |
-| Stolberg-Königstein, order of the services, 1552 | 9, p. 468 | 2320 | [10.12.2](#s10-12-2) |
+| Stolberg-Königstein, order of the services, 1552 | 9, p. 468 | 2320 | [10.7.6](#s10-7-6), [10.12.2](#s10-12-2) |
+| Buxtehude, *Kirchenordnung* of Johannes Aepinus, 1552 | 7/1, pp. 76–78 | 2082 | [10.7.6](#s10-7-6) |
 | Lüneburg, *Reformatio coenobiorum ducatus Luneburgensis*, 1555 | 6/1, pp. 611–612 | 2009 | [10.4.4](#s10-4-4) |
 | Lüneburg, *Emendatio Breviarii virginum ordinis Sancti Benedicti*, 1555 | 6/1, p. 624 | 2011 | [10.4.4](#s10-4-4) |
 | Wittgenstein, *Kirchenordnung*, 1555 | 22, p. 87 | 1491 | [10.9.6](#s10-9-6) |
-| Hamburg, *Kirchenordnung*, 1556 | 5, p. 553 | 1963 | [10.7.5](#s10-7-5) |
-| Waldeck, *Kirchenordnung*, 1556 | 9, p. 277 | 2300 | [10.12.3](#s10-12-3) |
+| Hamburg, *Kirchenordnung*, 1556 | 5, pp. 551–553 | 1963 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
+| Waldeck, *Kirchenordnung*, 1556 | 9, pp. 272–273, 275, 277 | 2300 | [10.7.6](#s10-7-6), [10.12.3](#s10-12-3) |
+| Goslar, SS Simon and Jude, reform of the services, 1560 | 7/2.2, pp. 319–320 | 2204 | [10.7.6](#s10-7-6) |
+| Bremen, *Kirchenordnung*, 1561 | 7/2.2, p. 513 | 2221 | [10.7.6](#s10-7-6) |
 | Schaumburg, *Weisung an die Konvente in Fischbeck und Obernkirchen*, 1562 (and Sehling's introduction) | 7/2.2, pp. 35, 60 | 2158, 2162 | [10.9.4](#s10-9-4) |
-| Nassau-Dillenburg, *Ordnung für das Kloster Keppel*, 1570 (and Sehling's introduction) | 10, pp. 31, 133–134 | 166, 181 | [10.8.2](#s10-8-2), [10.11.3](#s10-11-3) |
+| Wittgenstein, *Kirchenordnung*, 1563 | 22, pp. 101–102, 104 | 1493 | [10.7.6](#s10-7-6) |
+| Lüneburg, *Kirchenordnung*, 1564 | 6/1, pp. 541–542 | 2003 | [10.7.6](#s10-7-6) |
+| Neuenrade, *Kirchenordnung*, 1564 | 22, p. 520 | 1544 | [10.7.6](#s10-7-6) |
+| Braunschweig-Wolfenbüttel, *Kirchenordnung* of Duke Julius, 1569 | 6/1, pp. 141–142 | 1974 | [10.7.6](#s10-7-6) |
+| Nassau-Dillenburg, *Ordnung für das Kloster Keppel*, 1570 (and Sehling's introduction) | 10, pp. 31, 133–134 | 166, 181 | [10.7.6](#s10-7-6), [10.8.2](#s10-8-2), [10.11.3](#s10-11-3) |
 | Emden, Micron's *Ordinancien*, German edition, 1565 (Reformed) | 7/1, p. 606 | 2116 | [10.10.2](#s10-10-2), [10.10.6](#s10-10-6), [10.10.7](#s10-10-7) |
-| Hesse, *Kirchenordnung*, 1566 (Moderate Reformed) | 8, pp. 251–253 | 2257 | [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
-| Braunschweig-Wolfenbüttel, *Christlicher und gründlicher bericht* on the convents, 1569 (and the editors' note) | 6/1, pp. 312, 334 | 1978 | [10.9.1](#s10-9-1), [10.9.4](#s10-9-4) |
-| Lippe, *Kirchenordnung*, 1571 | 21, pp. 395–397 | 1462 | [10.6.4](#s10-6-4), [10.8.2](#s10-8-2), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
-| Oldenburg, *Kirchenordnung*, 1573 | 7/2.1, pp. 1085, 1095, 1111, 1113 | 2149, 2150, 2151 | [10.6.4](#s10-6-4), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
+| Hesse, *Kirchenordnung*, 1566 (Moderate Reformed) | 8, pp. 251–253, 255 | 2257 | [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Braunschweig-Wolfenbüttel, *Christlicher und gründlicher bericht* on the convents, 1569 (and the editors' note) | 6/1, pp. 312, 321–322, 334 | 1978 | [10.7.6](#s10-7-6), [10.9.1](#s10-9-1), [10.9.4](#s10-9-4) |
+| Lippe, *Kirchenordnung*, 1571 | 21, pp. 376–377, 386–387, 395–397 | 1462 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.8.2](#s10-8-2), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
+| Oldenburg, *Kirchenordnung*, 1573 | 7/2.1, pp. 1085, 1087, 1095, 1110–1111, 1113 | 2149, 2150, 2151 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.10.2](#s10-10-2), [10.10.3](#s10-10-3), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
 | Harlingerland, *Kirchenordnung*, 1573/74 (the editors' note quoting Luther) | 7/1, p. 741 | 2122 | [10.9.2](#s10-9-2) |
-| Lüneburg, *Klosterordnung* of Duke Wilhelm the Younger, 1574 | 6/1, pp. 620–621 | 2010 | [10.7.1](#s10-7-1), [10.8.3](#s10-8-3) |
-| Lüneburg, *Kirchenordnung der Stadt Lüneburg*, 1575 | 6/1, p. 658 | 2017 | [10.11.2](#s10-11-2) |
+| Lüneburg, *Klosterordnung* of Duke Wilhelm the Younger, 1574 | 6/1, pp. 620–621 | 2010 | [10.7.1](#s10-7-1), [10.7.6](#s10-7-6), [10.8.3](#s10-8-3) |
+| Nassau-Weilburg, *Kirchenordnung*, 1574/1576 | 10, p. 231 | 198 | [10.7.6](#s10-7-6) |
+| Lüneburg, *Kirchenordnung der Stadt Lüneburg*, 1575 | 6/1, p. 658 | 2017 | [10.7.6](#s10-7-6), [10.11.2](#s10-11-2) |
 | Nassau-Dillenburg, *Agende*, 1575 (Philippist) | 10, p. 148 | 182 | [10.10.2](#s10-10-2) |
-| Hoya, *Kirchenordnung*, 1581 | 6/2, p. 1150 | 2065 | [10.7.4](#s10-7-4), [10.11.4](#s10-11-4) |
+| Hoya, *Kirchenordnung*, 1581 | 6/2, p. 1150 | 2065 | [10.7.4](#s10-7-4), [10.7.6](#s10-7-6), [10.11.4](#s10-11-4) |
 | Nassau-Dillenburg, *Kirchenordnung*, 1582 (Reformed) | 10, p. 163 | 184 | [10.9.5](#s10-9-5) |
 | Sayn, *Kirchenzuchtordnung*, 1582 | 19/1, p. 373 | 1090 | [10.9.5](#s10-9-5) |
 | Leeden (Tecklenburg), *Ordnung für das Zisterzienserinnenkloster*, 1585 | 22, p. 247 | 1506 | [10.6.3](#s10-6-3) |
 | Ysenburg-Birstein, *Kirchenordnung*, 1588 | 10, p. 627 | 228 | [10.10.3](#s10-10-3), [10.10.7](#s10-10-7) |
 | Marienhafe (East Frisia), *Kirchenordnung*, 1593 (the editors' note) | 7/1, p. 722 | 2122 | [10.9.1](#s10-9-1) |
-| Solms-Laubach, *Kirchenzuchtordnung*, 1603 | 9, p. 357 | 2311 | [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
-| Verden, *Kirchenordnung*, 1606 | 7/1, p. 153 | 2089 | [10.4.2](#s10-4-2), [10.11.1](#s10-11-1) |
+| Solms-Laubach, *Kirchenordnung*, 1576–1580 | 9, p. 357 | 2311 | [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7) |
+| Erbach, *Kirchenordnung*, 1602 (variants to the order of 1560) | 9, p. 444 | 2316 | [10.7.6](#s10-7-6) |
+| Obernkirchen, *Ordnung für das Stift*, 1603 | 7/2.2, pp. 88–89 | 2174 | [10.7.6](#s10-7-6) |
+| Verden, *Kirchenordnung*, 1606 | 7/1, p. 153 | 2089 | [10.4.2](#s10-4-2), [10.7.6](#s10-7-6), [10.11.1](#s10-11-1) |
 | Buxtehude, *Agende*, 1565 (Sehling's introduction) | 7/1, p. 67 | 2080 | [10.11.2](#s10-11-2) |
 | Lütetsburg, *Kirchenordnung*, 1606 (Sehling's note) (Reformed) | 7/1, p. 541 | 2115 | [10.12.2](#s10-12-2) |
 | Hanau-Münzenberg, *Ordnung der Katechisation*, 1609 (Reformed) | 10, pp. 487, 491 | 211 | [10.10.6](#s10-10-6), [10.10.7](#s10-10-7) |
@@ -40896,7 +41283,8 @@ Every order quoted or cited in this chapter is listed below by region. The table
 
 | Order | Sehling | Doc | § |
 |---|---|---|---|
-| Transylvanian Saxons, *Kirchenordnung*, 1547 | 24, p. 223 | 1669 | [10.7.5](#s10-7-5) |
+| Kronstadt, Honterus, *Reformationsbüchlein*, 1543 | 24, p. 184 | 1666 | [10.7.6](#s10-7-6) |
+| Transylvanian Saxons, *Kirchenordnung*, 1547 | 24, pp. 222–224 | 1669 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Transylvania, *Articuli de ceremoniis*, 1607 | 24, p. 494 | 1726 | [10.9.5](#s10-9-5) |
 
 <div style="page-break-before: always;"></div>
@@ -75521,6 +75909,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 <a id="scr-exod"></a>**Exodus**
 
 - 18 — [13.13.1](#s13-13-1)
+- 20 — [10.7.6](#s10-7-6)
 - 34:6–7 — [13.21.6](#s13-21-6)
 
 <a id="scr-lev"></a>**Leviticus**
@@ -75569,6 +75958,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 
 <a id="scr-ps"></a>**Psalms**
 
+- 1–3 — [10.7.6](#s10-7-6)
 - 2 — [8.8.6](#s8-8-6)
 - 3 — [8.17.6](#s8-17-6)
 - 5:8 — [10.9.1](#s10-9-1)
@@ -75593,6 +75983,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 51:9 — [13.21.6](#s13-21-6)
 - 51:17 — [7.5.2](#s7-5-2)
 - 61 — [8.16.7](#s8-16-7)
+- 63 — [10.7.6](#s10-7-6)
 - 67 — [2.1](#s2-1), [2.3.2](#s2-3-2), [2.3.4](#s2-3-4), [2.13.2](#s2-13-2), [4.4.4](#s4-4-4), [7.3.5](#s7-3-5), [8.1.1](#s8-1-1), [8.1.2](#s8-1-2), [8.5.2](#s8-5-2), [8.5.7](#s8-5-7), [8.11.3](#s8-11-3), [8.15.6](#s8-15-6), [8.17.5](#s8-17-5), [8.19](#s8-19), [13.16.3](#s13-16-3)
 - 67:1 — [7.14.8](#s7-14-8)
 - 69 — [12.12.3](#s12-12-3)
@@ -75604,9 +75995,10 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 85 — [3.6.1](#s3-6-1)
 - 86 — [3.6.1](#s3-6-1)
 - 90 — [10.9.5](#s10-9-5), [13.9.3](#s13-9-3)
-- 91 — [13.8.3](#s13-8-3)
-- 93 — [8.11.5](#s8-11-5)
-- 100 — [8.11.5](#s8-11-5)
+- 91 — [10.7.6](#s10-7-6), [13.8.3](#s13-8-3)
+- 93 — [8.11.5](#s8-11-5), [10.7.6](#s10-7-6)
+- 95 — [10.7.6](#s10-7-6)
+- 100 — [8.11.5](#s8-11-5), [10.7.6](#s10-7-6)
 - 101 — [13.16.7](#s13-16-7)
 - 103 — [2.4.7](#s2-4-7), [2.5](#s2-5), [8.14.6](#s8-14-6)
 - 103:10 — [3.3.3](#s3-3-3), [7.15.1](#s7-15-1), [13.21.6](#s13-21-6)
@@ -75622,7 +76014,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 117 — [8.11.5](#s8-11-5), [13.8.3](#s13-8-3)
 - 118:1 — [3.3.1](#s3-3-1)
 - 118:25 — [7.2.3](#s7-2-3)
-- 119 — [10.7.3](#s10-7-3), [10.13](#s10-13)
+- 119 — [10.7.3](#s10-7-3), [10.7.6](#s10-7-6), [10.13](#s10-13)
 - 121 — [8.11.5](#s8-11-5)
 - 121:8 — [13.3.3](#s13-3-3), [13.3.5](#s13-3-5)
 - 124 — [4.4.4](#s4-4-4), [8.1.1](#s8-1-1), [8.1.2](#s8-1-2), [8.5.2](#s8-5-2), [8.17](#s8-17), [8.17.6](#s8-17-6)
@@ -75646,6 +76038,7 @@ such as the Magnificat or the Aaronic blessing, are not indexed unless a chapter
 - 6 — [2.10.3](#s2-10-3), [8.12](#s8-12), [13.23.7](#s13-23-7)
 - 8:19 — [13.20.2](#s13-20-2)
 - 9 — [13.23.2](#s13-23-2)
+- 12 — [10.7.6](#s10-7-6)
 - 25:7 — [13.21.6](#s13-21-6)
 - 28 — [8.18.7](#s8-18-7)
 - 29:13 — [13.21.6](#s13-21-6)
@@ -75958,11 +76351,11 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Abel, Konrad — [1.20.2](#s1-20-2)
 - Adolf, Count of Neuenahr and Moers — [1.33.3](#s1-33-3), [6.18](#s6-18)
 - Adolf I, Duke of Holstein-Gottorp — [1.34.1](#s1-34-1), [17.9.2](#s17-9-2), [17.9.6](#s17-9-6), [17.12](#s17-12), [17.13](#s17-13)
-- Aepinus, Johannes — [3.3.2](#s3-3-2)
+- Aepinus, Johannes — [3.3.2](#s3-3-2), [10.7.6](#s10-7-6), [10.14](#s10-14)
 - Albrecht, Duke in Prussia — [1.10.3](#s1-10-3), [14.7.4](#s14-7-4), [17.4.6](#s17-4-6), [19.1.1](#s19-1-1), [19.11.2](#s19-11-2)
 - Albrecht Alcibiades, Margrave of Brandenburg-Kulmbach — [13.14.3](#s13-14-3)
 - Ambrose — [9.5.5](#s9-5-5), [10.7.3](#s10-7-3), [16.6.1](#s16-6-1), [16.6.2](#s16-6-2), [18.12.4](#s18-12-4)
-- Amsdorf, Nikolaus von — [8.17.4](#s8-17-4), [8.19](#s8-19), [17.4.1](#s17-4-1)
+- Amsdorf, Nikolaus von — [8.17.4](#s8-17-4), [8.19](#s8-19), [10.7.6](#s10-7-6), [10.14](#s10-14), [17.4.1](#s17-4-1)
 - Andreae, Jakob — [1.31.7](#s1-31-7), [6.14](#s6-14), [13.4.4](#s13-4-4), [13.19.1](#s13-19-1), [17.4.5](#s17-4-5), [17.7.9](#s17-7-9), [18.13](#s18-13), [18.13.3](#s18-13-3), [19.4.3](#s19-4-3), [19.13](#s19-13)
 - Anger, Melchior — [17.4.3](#s17-4-3)
 - Anna, Countess of East Frisia — [1.1](#s1-1), [1.3.3](#s1-3-3), [1.13.7](#s1-13-7)
@@ -75981,7 +76374,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Bader, Johannes — [1.28.1](#s1-28-1)
 - Banc, Arnaud — [1.31.3](#s1-31-3), [2.15.10](#s2-15-10), [2.16](#s2-16), [15.11.6](#s15-11-6), [15.13](#s15-13), [19.11.4](#s19-11-4)
 - Barnim IX, Duke of Pomerania — [1.9.4](#s1-9-4)
-- Bernhard, Prince of Anhalt — [1.7.13](#s1-7-13), [12.4.5](#s12-4-5), [12.7.1](#s12-7-1), [12.10.6](#s12-10-6), [12.16](#s12-16), [14.7.4](#s14-7-4), [14.9](#s14-9), [14.10](#s14-10), [17.10.6](#s17-10-6)
+- Bernhard, Prince of Anhalt — [1.7.13](#s1-7-13), [10.14](#s10-14), [12.4.5](#s12-4-5), [12.7.1](#s12-7-1), [12.10.6](#s12-10-6), [12.16](#s12-16), [14.7.4](#s14-7-4), [14.9](#s14-9), [14.10](#s14-10), [17.10.6](#s17-10-6)
 - Beust, Joachim von — [15.11.5](#s15-11-5)
 - Beza, Theodore — [16.1](#s16-1), [16.6.3](#s16-6-3), [19.1.1](#s19-1-1), [19.5.4](#s19-5-4), [19.12](#s19-12), [19.13](#s19-13)
 - Bidembach, Felix — [15.11.5](#s15-11-5), [19.4.3](#s19-4-3), [19.5.3](#s19-5-3)
@@ -75990,7 +76383,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Bieberstein, Johann von — [1.8.5](#s1-8-5)
 - Blarer, Ambrosius — [1.3.3](#s1-3-3), [1.25.3](#s1-25-3), [1.26.2](#s1-26-2), [1.26.3](#s1-26-3), [17.4.1](#s17-4-1)
 - Bode, Michael — [16.5.2](#s16-5-2)
-- Bonnus, Hermann — [1.13.5](#s1-13-5), [6.12](#s6-12), [10.1](#s10-1), [10.4.2](#s10-4-2), [10.6.2](#s10-6-2), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.9.4](#s10-9-4), [10.9.7](#s10-9-7), [10.13](#s10-13), [10.14](#s10-14)
+- Bonnus, Hermann — [1.13.5](#s1-13-5), [6.12](#s6-12), [10.1](#s10-1), [10.4.2](#s10-4-2), [10.6.2](#s10-6-2), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.9.4](#s10-9-4), [10.9.7](#s10-9-7), [10.13](#s10-13), [10.14](#s10-14)
 - Bora, Katharina von — [10.4.4](#s10-4-4)
 - Boye, Jürgen — [17.4.2](#s17-4-2)
 - Brandenburg, Achatius von — [17.4.5](#s17-4-5)
@@ -76017,7 +76410,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Clemens non Papa, Jacobus — [4.1](#s4-1), [4.9.2](#s4-9-2), [4.10.4](#s4-10-4), [4.11](#s4-11)
 - Codomann, Laurentius — [13.14.3](#s13-14-3)
 - Coelius, Michael — [5.1](#s5-1), [5.4.4](#s5-4-4), [5.8](#s5-8)
-- Corvinus, Antonius — [1.12.3](#s1-12-3), [1.32.6](#s1-32-6), [4.8.3](#s4-8-3), [4.12](#s4-12), [5.4.4](#s5-4-4), [5.9](#s5-9), [6.16](#s6-16), [7.1.3](#s7-1-3), [7.13](#s7-13), [7.15.1](#s7-15-1), [7.15.2](#s7-15-2), [8.11.3](#s8-11-3), [8.19](#s8-19), [11.1](#s11-1), [11.8.1](#s11-8-1), [11.13](#s11-13), [17.4.1](#s17-4-1)
+- Corvinus, Antonius — [1.12.3](#s1-12-3), [1.32.6](#s1-32-6), [4.8.3](#s4-8-3), [4.12](#s4-12), [5.4.4](#s5-4-4), [5.9](#s5-9), [6.16](#s6-16), [7.1.3](#s7-1-3), [7.13](#s7-13), [7.15.1](#s7-15-1), [7.15.2](#s7-15-2), [8.11.3](#s8-11-3), [8.19](#s8-19), [10.7.6](#s10-7-6), [10.14](#s10-14), [11.1](#s11-1), [11.8.1](#s11-8-1), [11.13](#s11-13), [17.4.1](#s17-4-1)
 - Cox, Richard — [1.3.4](#s1-3-4)
 - Cyprian — [15.1](#s15-1), [15.2.1](#s15-2-1), [15.11.6](#s15-11-6)
 
@@ -76027,7 +76420,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Decius, Nikolaus — [2.7.2](#s2-7-2), [7.1.2](#s7-1-2), [7.13.3](#s7-13-3), [8.1.1](#s8-1-1), [8.7](#s8-7), [8.7.4](#s8-7-4), [8.12](#s8-12), [8.12.2](#s8-12-2), [8.15](#s8-15)
 - Dentatus, Martin — [17.11.3](#s17-11-3)
 - Dietrich, Heinrich — [19.7.1](#s19-7-1)
-- Dietrich, Veit — [Introduction](#repo-prayers-scope), [1.19.5](#s1-19-5), [3.3.2](#s3-3-2), [3.3.8](#s3-3-8), [3.4.4](#s3-4-4), [3.5.2](#s3-5-2), [3.5.5](#s3-5-5), [3.7](#s3-7), [3.8](#s3-8), [4.3.1](#s4-3-1), [4.11](#s4-11), [4.12](#s4-12), [5.1](#s5-1), [5.4.4](#s5-4-4), [5.7](#s5-7), [5.8](#s5-8), [6.4](#s6-4), [6.8](#s6-8), [8.10.3](#s8-10-3), [8.14.6](#s8-14-6), [8.19](#s8-19), [10.1](#s10-1), [10.7.1](#s10-7-1), [10.8.2](#s10-8-2), [10.9.1](#s10-9-1), [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.14](#s10-14), [12.6.4](#s12-6-4), [12.8.3](#s12-8-3), [12.16](#s12-16), [13.1.2](#s13-1-2), [13.4.1](#s13-4-1), [13.8.3](#s13-8-3), [13.8.4](#s13-8-4), [13.8.6](#s13-8-6), [13.9.1](#s13-9-1), [13.17.1](#s13-17-1), [13.18.4](#s13-18-4), [13.21.2](#s13-21-2), [13.22.5](#s13-22-5), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.4.5](#s14-4-5), [14.9](#s14-9), [14.10](#s14-10), [16.7.1](#s16-7-1), [16.9.2](#s16-9-2), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11)
+- Dietrich, Veit — [Introduction](#repo-prayers-scope), [1.19.5](#s1-19-5), [3.3.2](#s3-3-2), [3.3.8](#s3-3-8), [3.4.4](#s3-4-4), [3.5.2](#s3-5-2), [3.5.5](#s3-5-5), [3.7](#s3-7), [3.8](#s3-8), [4.3.1](#s4-3-1), [4.11](#s4-11), [4.12](#s4-12), [5.1](#s5-1), [5.4.4](#s5-4-4), [5.7](#s5-7), [5.8](#s5-8), [6.4](#s6-4), [6.8](#s6-8), [8.10.3](#s8-10-3), [8.14.6](#s8-14-6), [8.19](#s8-19), [10.1](#s10-1), [10.7.1](#s10-7-1), [10.7.6](#s10-7-6), [10.8.2](#s10-8-2), [10.9.1](#s10-9-1), [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.14](#s10-14), [12.6.4](#s12-6-4), [12.8.3](#s12-8-3), [12.16](#s12-16), [13.1.2](#s13-1-2), [13.4.1](#s13-4-1), [13.8.3](#s13-8-3), [13.8.4](#s13-8-4), [13.8.6](#s13-8-6), [13.9.1](#s13-9-1), [13.17.1](#s13-17-1), [13.18.4](#s13-18-4), [13.21.2](#s13-21-2), [13.22.5](#s13-22-5), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.4.5](#s14-4-5), [14.9](#s14-9), [14.10](#s14-10), [16.7.1](#s16-7-1), [16.9.2](#s16-9-2), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11)
 - Döber, Andreas — [1.19.1](#s1-19-1), [2.1](#s2-1), [2.4.8](#s2-4-8), [2.10.3](#s2-10-3), [2.13.2](#s2-13-2), [2.15.7](#s2-15-7), [2.15.11](#s2-15-11), [2.16](#s2-16), [Chapter 3](#ch3), [3.1](#s3-1), [3.2](#s3-2), [3.3.1](#s3-3-1), [3.3.2](#s3-3-2), [3.3.4](#s3-3-4), [3.3.5](#s3-3-5), [3.3.7](#s3-3-7), [3.4.1](#s3-4-1), [3.4.2](#s3-4-2), [3.4.3](#s3-4-3), [3.4.4](#s3-4-4), [3.4.5](#s3-4-5), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.4](#s3-5-4), [3.5.5](#s3-5-5), [3.7](#s3-7), [3.8](#s3-8), [4.2](#s4-2), [4.A](#s4-a), [4.A.16](#s4-a-16), [5.1](#s5-1), [5.5.2](#s5-5-2), [5.6.4](#s5-6-4), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.3.2](#s7-3-2), [7.5](#s7-5), [7.5.1](#s7-5-1), [7.7](#s7-7), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.8.7](#s7-8-7), [7.8.11](#s7-8-11), [7.11](#s7-11), [7.11.3](#s7-11-3), [7.15.4](#s7-15-4), [8.5.3](#s8-5-3), [8.19](#s8-19)
 - Döberlein, Wolfgang — [13.14.3](#s13-14-3)
 - Dressler, Gallus — [4.10.4](#s4-10-4), [13.14.3](#s13-14-3)
@@ -76075,7 +76468,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Georg, Margrave of Brandenburg-Ansbach — [1.19.2](#s1-19-2), [9.4.1](#s9-4-1), [17.4.6](#s17-4-6), [18.14.1](#s18-14-1)
 - Georg I, Landgrave of Hesse-Darmstadt — [1.16.2](#s1-16-2)
 - Georg II, Duke of Brieg — [1.8.6](#s1-8-6)
-- Georg III, Prince of Anhalt — [1.7.13](#s1-7-13), [8.11.4](#s8-11-4), [13.10.3](#s13-10-3), [13.11.4](#s13-11-4), [13.25](#s13-25), [17.4.6](#s17-4-6), [17.5.4](#s17-5-4)
+- Georg III, Prince of Anhalt — [1.7.13](#s1-7-13), [8.11.4](#s8-11-4), [10.14](#s10-14), [13.10.3](#s13-10-3), [13.11.4](#s13-11-4), [13.25](#s13-25), [17.4.6](#s17-4-6), [17.5.4](#s17-5-4)
 - Georg Ernst, Count of Henneberg — [1.7.9](#s1-7-9), [3.5.3](#s3-5-3), [3.8](#s3-8), [5.4.2](#s5-4-2), [5.9](#s5-9), [6.8](#s6-8), [10.12.7](#s10-12-7), [10.14](#s10-14), [11.14](#s11-14), [12.2.3](#s12-2-3), [12.6.3](#s12-6-3), [13.2.3](#s13-2-3), [13.4.3](#s13-4-3), [13.25](#s13-25), [18.6.2](#s18-6-2), [18.18](#s18-18), [18.19](#s18-19), [19.5.2](#s19-5-2), [19.13](#s19-13), [19.14](#s19-14)
 - Georg Friedrich, Count of Hohenlohe — [13.14.2](#s13-14-2)
 - Georg Johann, Count Palatine of Veldenz — [6.5](#s6-5), [6.6](#s6-6)
@@ -76099,13 +76492,13 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Hanssen, Paul — [1.13.9](#s1-13-9), [9.4.2](#s9-4-2)
 - Hardenberg, Albert — [1.3.3](#s1-3-3), [1.15.3](#s1-15-3)
 - Haubitz, Asmus von — [17.3.1](#s17-3-1), [17.4.1](#s17-4-1)
-- Hausmann, Nicolaus — [1.3.7](#s1-3-7), [1.7.3](#s1-7-3), [12.4.6](#s12-4-6), [12.5.7](#s12-5-7), [12.6.1](#s12-6-1), [12.8.1](#s12-8-1), [12.8.3](#s12-8-3), [12.8.4](#s12-8-4), [12.16](#s12-16), [13.23.2](#s13-23-2), [13.25](#s13-25), [17.3.1](#s17-3-1)
+- Hausmann, Nicolaus — [1.3.7](#s1-3-7), [1.7.3](#s1-7-3), [10.7.6](#s10-7-6), [10.14](#s10-14), [12.4.6](#s12-4-6), [12.5.7](#s12-5-7), [12.6.1](#s12-6-1), [12.8.1](#s12-8-1), [12.8.3](#s12-8-3), [12.8.4](#s12-8-4), [12.16](#s12-16), [13.23.2](#s13-23-2), [13.25](#s13-25), [17.3.1](#s17-3-1)
 - Hedio, Kaspar — [17.4.7](#s17-4-7)
 - Hefentreger, Johann — [1.17.2](#s1-17-2), [17.4.2](#s17-4-2)
 - Hefentreger, Reinhard — [17.4.2](#s17-4-2), [17.12](#s17-12), [17.13](#s17-13)
 - Hegenwalt, Erhart — [8.4.5](#s8-4-5)
 - Heinrich, Archbishop of Bremen — [1.13.1](#s1-13-1)
-- Heinrich, Duke of Saxony — [1.5](#s1-5), [1.6.3](#s1-6-3), [1.6.4](#s1-6-4), [1.6.5](#s1-6-5), [2.4.1](#s2-4-1), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.1](#s2-9-1), [2.10.1](#s2-10-1), [2.10.2](#s2-10-2), [2.11](#s2-11), [2.12.1](#s2-12-1), [2.13.2](#s2-13-2), [4.1](#s4-1), [4.3.3](#s4-3-3), [4.4.2](#s4-4-2), [4.8.1](#s4-8-1), [4.8.4](#s4-8-4), [4.11](#s4-11), [4.12](#s4-12), [5.4.2](#s5-4-2), [5.8](#s5-8), [5.9](#s5-9), [10.14](#s10-14), [12.3.7](#s12-3-7), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.4.4](#s13-4-4), [13.8.3](#s13-8-3), [13.9.2](#s13-9-2), [17.4.6](#s17-4-6), [17.9.5](#s17-9-5), [17.12](#s17-12), [17.13](#s17-13)
+- Heinrich, Duke of Saxony — [1.5](#s1-5), [1.6.3](#s1-6-3), [1.6.4](#s1-6-4), [1.6.5](#s1-6-5), [2.4.1](#s2-4-1), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.1](#s2-9-1), [2.10.1](#s2-10-1), [2.10.2](#s2-10-2), [2.11](#s2-11), [2.12.1](#s2-12-1), [2.13.2](#s2-13-2), [4.1](#s4-1), [4.3.3](#s4-3-3), [4.4.2](#s4-4-2), [4.8.1](#s4-8-1), [4.8.4](#s4-8-4), [4.11](#s4-11), [4.12](#s4-12), [5.4.2](#s5-4-2), [5.8](#s5-8), [5.9](#s5-9), [10.7.6](#s10-7-6), [10.14](#s10-14), [12.3.7](#s12-3-7), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.4.4](#s13-4-4), [13.8.3](#s13-8-3), [13.9.2](#s13-9-2), [17.4.6](#s17-4-6), [17.9.5](#s17-9-5), [17.12](#s17-12), [17.13](#s17-13)
 - Heinrich IV, Count of Sayn — [6.6](#s6-6)
 - Heinrich IV, Lord of Reuss — [1.7.6](#s1-7-6), [5.9](#s5-9), [8.11.1](#s8-11-1), [8.19](#s8-19), [9.5.6](#s9-5-6), [9.7](#s9-7), [17.12](#s17-12), [17.13](#s17-13), [19.8.2](#s19-8-2), [19.13](#s19-13), [19.14](#s19-14)
 - Heinrich Julius, Duke of Brunswick-Wolfenbüttel — [13.19.1](#s13-19-1)
@@ -76121,7 +76514,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Hofmann, Johann — [3.5.14.5](#s3-5-14-5), [13.14.2](#s13-14-2)
 - Hollande, Johannes de — [13.14.3](#s13-14-3)
 - Homer — [12.3.4](#s12-3-4)
-- Honterus, Johannes — [7.1.3](#s7-1-3), [8.8.1](#s8-8-1), [8.19](#s8-19), [12.3.7](#s12-3-7), [12.16](#s12-16), [16.9.1](#s16-9-1), [16.9.5](#s16-9-5), [16.10](#s16-10), [16.11](#s16-11), [19.1.1](#s19-1-1), [19.4.1](#s19-4-1), [19.4.2](#s19-4-2), [19.13](#s19-13), [19.14](#s19-14)
+- Honterus, Johannes — [7.1.3](#s7-1-3), [8.8.1](#s8-8-1), [8.19](#s8-19), [10.7.6](#s10-7-6), [10.14](#s10-14), [12.3.7](#s12-3-7), [12.16](#s12-16), [16.9.1](#s16-9-1), [16.9.5](#s16-9-5), [16.10](#s16-10), [16.11](#s16-11), [19.1.1](#s19-1-1), [19.4.1](#s19-4-1), [19.4.2](#s19-4-2), [19.13](#s19-13), [19.14](#s19-14)
 - Huberinus, Caspar — [1.23.1](#s1-23-1), [3.7](#s3-7), [6.3](#s6-3), [6.13](#s6-13)
 - Hügel, Andreas — [19.7.2](#s19-7-2), [19.13](#s19-13)
 - Hunnius, Ägidius — [17.4.5](#s17-4-5), [17.9.2](#s17-9-2)
@@ -76142,7 +76535,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Johann, Margrave of Brandenburg-Küstrin — [1.8.1](#s1-8-1), [12.9.3](#s12-9-3), [17.13](#s17-13)
 - Johann I, Count Palatine of Zweibrücken — [18.12.4](#s18-12-4)
 - Johann III, Duke of Jülich-Cleves-Berg — [1.3.6](#s1-3-6), [17.11.5](#s17-11-5)
-- Johann IV, Prince of Anhalt — [1.7.13](#s1-7-13), [8.11.4](#s8-11-4)
+- Johann IV, Prince of Anhalt — [1.7.13](#s1-7-13), [8.11.4](#s8-11-4), [10.14](#s10-14)
 - Johann VI, Count of Nassau-Dillenburg — [1.18.1](#s1-18-1), [13.12.7](#s13-12-7), [13.20.6](#s13-20-6)
 - Johann Adolf, Duke of Holstein-Gottorp — [11.9.3](#s11-9-3), [17.13](#s17-13), [18.8.4](#s18-8-4)
 - Johann Albrecht, Count of Solms-Braunfels — [16.6.3](#s16-6-3)
@@ -76160,7 +76553,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Joris, David — [1.34.1](#s1-34-1)
 - Josquin des Prez — [4.1](#s4-1), [4.10.4](#s4-10-4)
 - Judex, Johannes — [18.10.4](#s18-10-4)
-- Julius, Duke of Brunswick-Wolfenbüttel — [4.12](#s4-12), [4.A.1](#s4-a-1), [6.14](#s6-14), [17.3.5](#s17-3-5), [17.7.9](#s17-7-9), [18.9.1](#s18-9-1), [18.19](#s18-19)
+- Julius, Duke of Brunswick-Wolfenbüttel — [4.12](#s4-12), [4.A.1](#s4-a-1), [6.14](#s6-14), [10.14](#s10-14), [17.3.5](#s17-3-5), [17.7.9](#s17-7-9), [18.9.1](#s18-9-1), [18.19](#s18-19)
 - Justin Martyr — [6.1.1](#s6-1-1), [6.11](#s6-11)
 
 <a id="per-k"></a>**K**
@@ -76194,7 +76587,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Leyser, Polycarp — [13.4.1](#s13-4-1)
 - Linck, Wenzel — [3.4.4](#s3-4-4)
 - Lobwasser, Ambrosius — [8.1.3](#s8-1-3), [8.10.4](#s8-10-4), [8.11.5](#s8-11-5), [8.14.6](#s8-14-6), [8.16.7](#s8-16-7), [8.19](#s8-19)
-- Löner, Kaspar — [1.20.7](#s1-20-7), [3.3.2](#s3-3-2), [3.5.8](#s3-5-8), [3.8](#s3-8), [8.4.1](#s8-4-1), [8.7.4](#s8-7-4), [8.10.1](#s8-10-1), [8.11.4](#s8-11-4), [8.19](#s8-19), [9.3.3](#s9-3-3), [11.10.2](#s11-10-2), [13.12.6](#s13-12-6), [13.25](#s13-25), [14.5.6](#s14-5-6), [14.9](#s14-9), [14.10](#s14-10), [16.7.3](#s16-7-3), [16.10](#s16-10), [16.11](#s16-11)
+- Löner, Kaspar — [1.20.7](#s1-20-7), [3.3.2](#s3-3-2), [3.5.8](#s3-5-8), [3.8](#s3-8), [8.4.1](#s8-4-1), [8.7.4](#s8-7-4), [8.10.1](#s8-10-1), [8.11.4](#s8-11-4), [8.19](#s8-19), [9.3.3](#s9-3-3), [10.7.6](#s10-7-6), [10.14](#s10-14), [11.10.2](#s11-10-2), [13.12.6](#s13-12-6), [13.25](#s13-25), [14.5.6](#s14-5-6), [14.9](#s14-9), [14.10](#s14-10), [16.7.3](#s16-7-3), [16.10](#s16-10), [16.11](#s16-11)
 - Lorenz (schoolmaster at Frankfurt) — [16.5.2](#s16-5-2)
 - Lossius, Lucas — [2.10.1](#s2-10-1), [4.1](#s4-1), [4.8.4](#s4-8-4), [4.10.1](#s4-10-1), [4.11](#s4-11), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.6](#s8-6), [8.6.4.7](#s8-6-4-7), [8.7.5](#s8-7-5), [8.8.6](#s8-8-6), [8.16.1](#s8-16-1), [8.16.8](#s8-16-8), [8.18.6](#s8-18-6), [8.19](#s8-19), [10.1](#s10-1), [10.2](#s10-2), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4), [10.13](#s10-13), [12.4.2](#s12-4-2), [12.4.6](#s12-4-6)
 - Ludecus, Matthäus — [Introduction](#repo-hymns), [8.A.1](#s8-a-1), [8.A.2](#s8-a-2), [8.A.4](#s8-a-4)
@@ -76202,7 +76595,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Ludwig IV, Landgrave of Hesse-Marburg — [1.16.2](#s1-16-2)
 - Ludwig VI, Elector Palatine — [Conventions](#conv-traditions), [1.21.2](#s1-21-2), [1.22.1](#s1-22-1), [1.29.4](#s1-29-4), [13.12.4](#s13-12-4), [14.1](#s14-1), [14.6.3](#s14-6-3), [14.7.4](#s14-7-4), [18.12](#s18-12), [18.12.1](#s18-12-1), [19.5.4](#s19-5-4)
 - Ludwig Casimir, Count of Hohenlohe — [1.23.1](#s1-23-1)
-- Luther, Martin — [Introduction](#repo-hymns), [Conventions](#conv-traditions), [1.3.1](#s1-3-1), [1.3.6](#s1-3-6), [1.3.7](#s1-3-7), [1.5](#s1-5), [1.6](#s1-6), [1.6.1](#s1-6-1), [1.6.3](#s1-6-3), [1.7.8](#s1-7-8), [1.8.5](#s1-8-5), [1.15.3](#s1-15-3), [Chapter 2](#ch2), [2.1](#s2-1), [2.3](#s2-3), [2.3.2](#s2-3-2), [2.3.3](#s2-3-3), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.2](#s2-9-2), [2.9.4](#s2-9-4), [2.10.3](#s2-10-3), [2.12.1](#s2-12-1), [2.13.1](#s2-13-1), [2.13.2](#s2-13-2), [2.15.2](#s2-15-2), [2.15.9](#s2-15-9), [2.16](#s2-16), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.6](#s3-3-6), [3.3.7](#s3-3-7), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.3](#s3-5-3), [3.5.4](#s3-5-4), [3.5.6](#s3-5-6), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.6.4](#s3-6-4), [3.6.5](#s3-6-5), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.3.1](#s4-3-1), [4.3.3](#s4-3-3), [4.4.1](#s4-4-1), [4.5.3](#s4-5-3), [4.6.1](#s4-6-1), [4.6.2](#s4-6-2), [4.7.1](#s4-7-1), [4.8.1](#s4-8-1), [4.9.1](#s4-9-1), [4.10.2](#s4-10-2), [4.10.3](#s4-10-3), [4.11](#s4-11), [4.12](#s4-12), [4.A.1](#s4-a-1), [4.A.16](#s4-a-16), [Chapter 5](#ch5), [5.1](#s5-1), [5.3](#s5-3), [5.3.2](#s5-3-2), [5.3.3](#s5-3-3), [5.4.1](#s5-4-1), [5.4.3](#s5-4-3), [5.4.4](#s5-4-4), [5.4.5](#s5-4-5), [5.5.1](#s5-5-1), [5.6.1](#s5-6-1), [5.6.2](#s5-6-2), [5.6.3](#s5-6-3), [5.6.4](#s5-6-4), [5.6.6](#s5-6-6), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3](#s7-3), [7.3.2](#s7-3-2), [7.3.5](#s7-3-5), [7.3.6](#s7-3-6), [7.4](#s7-4), [7.4.3](#s7-4-3), [7.5.1](#s7-5-1), [7.6.11](#s7-6-11), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.10](#s7-10), [7.11](#s7-11), [7.11.2](#s7-11-2), [7.13.1](#s7-13-1), [7.14.3](#s7-14-3), [7.14.7](#s7-14-7), [7.15](#s7-15), [7.15.1](#s7-15-1), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.2.1](#s8-2-1), [8.3.2](#s8-3-2), [8.3.3](#s8-3-3), [8.4.1](#s8-4-1), [8.4.2](#s8-4-2), [8.4.3](#s8-4-3), [8.4.7](#s8-4-7), [8.5](#s8-5), [8.5.2](#s8-5-2), [8.5.4](#s8-5-4), [8.6.1](#s8-6-1), [8.7](#s8-7), [8.7.4](#s8-7-4), [8.8](#s8-8), [8.8.1](#s8-8-1), [8.8.2](#s8-8-2), [8.8.3](#s8-8-3), [8.8.5](#s8-8-5), [8.8.7](#s8-8-7), [8.9](#s8-9), [8.9.1](#s8-9-1), [8.10.1](#s8-10-1), [8.10.3](#s8-10-3), [8.11](#s8-11), [8.12](#s8-12), [8.12.1](#s8-12-1), [8.12.2](#s8-12-2), [8.12.5](#s8-12-5), [8.13](#s8-13), [8.13.1](#s8-13-1), [8.14](#s8-14), [8.14.1](#s8-14-1), [8.15](#s8-15), [8.15.2](#s8-15-2), [8.16.8](#s8-16-8), [8.16.9](#s8-16-9), [8.17.1](#s8-17-1), [8.17.2](#s8-17-2), [8.17.4](#s8-17-4), [8.17.5](#s8-17-5), [8.18.4](#s8-18-4), [8.18.5](#s8-18-5), [8.18.6](#s8-18-6), [8.19](#s8-19), [8.A.2](#s8-a-2), [8.A.4](#s8-a-4), [9.1](#s9-1), [9.3.1](#s9-3-1), [9.5.5](#s9-5-5), [9.6](#s9-6), [9.7](#s9-7), [Chapter 10](#ch10), [10.1](#s10-1), [10.3](#s10-3), [10.3.1](#s10-3-1), [10.3.2](#s10-3-2), [10.3.3](#s10-3-3), [10.4.1](#s10-4-1), [10.5.2](#s10-5-2), [10.6.4](#s10-6-4), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.10.1](#s10-10-1), [10.10.3](#s10-10-3), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5), [10.11.2](#s10-11-2), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.3](#s10-12-3), [10.12.8](#s10-12-8), [10.13](#s10-13), [10.14](#s10-14), [Chapter 11](#ch11), [11.1](#s11-1), [11.3](#s11-3), [11.3.1](#s11-3-1), [11.3.2](#s11-3-2), [11.4.3](#s11-4-3), [11.4.4](#s11-4-4), [11.5.1](#s11-5-1), [11.5.2](#s11-5-2), [11.8.1](#s11-8-1), [11.8.2](#s11-8-2), [11.11.2](#s11-11-2), [11.13](#s11-13), [11.14](#s11-14), [12.1.1](#s12-1-1), [12.3.1](#s12-3-1), [12.4.3](#s12-4-3), [12.4.5](#s12-4-5), [12.7.3](#s12-7-3), [12.8.1](#s12-8-1), [12.8.9](#s12-8-9), [12.10.11](#s12-10-11), [12.12](#s12-12), [12.12.1](#s12-12-1), [12.15](#s12-15), [12.16](#s12-16), [13.1.1](#s13-1-1), [13.1.2](#s13-1-2), [13.3](#s13-3), [13.3.1](#s13-3-1), [13.3.2](#s13-3-2), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.3.5](#s13-3-5), [13.3.9](#s13-3-9), [13.4.1](#s13-4-1), [13.4.4](#s13-4-4), [13.6.1](#s13-6-1), [13.6.5](#s13-6-5), [13.7](#s13-7), [13.7.1](#s13-7-1), [13.7.2](#s13-7-2), [13.7.4](#s13-7-4), [13.7.8](#s13-7-8), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.10.5](#s13-10-5), [13.11.1](#s13-11-1), [13.12.3](#s13-12-3), [13.15.4](#s13-15-4), [13.17.2](#s13-17-2), [13.21](#s13-21), [13.21.2](#s13-21-2), [13.21.3](#s13-21-3), [13.23.1](#s13-23-1), [13.23.4](#s13-23-4), [13.23.7](#s13-23-7), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.3.3](#s14-3-3), [14.4.1](#s14-4-1), [14.6.6](#s14-6-6), [14.9](#s14-9), [15.1](#s15-1), [15.3.2](#s15-3-2), [15.8.2](#s15-8-2), [15.8.3](#s15-8-3), [15.11.5](#s15-11-5), [16.1](#s16-1), [16.4.4](#s16-4-4), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11), [17.3.1](#s17-3-1), [17.3.2](#s17-3-2), [17.3.3](#s17-3-3), [17.3.4](#s17-3-4), [17.4.1](#s17-4-1), [17.4.5](#s17-4-5), [17.7.7](#s17-7-7), [17.7.10](#s17-7-10), [17.8.1](#s17-8-1), [17.8.2](#s17-8-2), [17.8.7](#s17-8-7), [Chapter 18](#ch18), [18.1.1](#s18-1-1), [18.2.1](#s18-2-1), [18.3.2](#s18-3-2), [18.3.4](#s18-3-4), [18.3.5](#s18-3-5), [18.5.1](#s18-5-1), [18.5.3](#s18-5-3), [18.6.1](#s18-6-1), [18.6.2](#s18-6-2), [18.6.3](#s18-6-3), [18.6.4](#s18-6-4), [18.6.5](#s18-6-5), [18.6.6](#s18-6-6), [18.7.1](#s18-7-1), [18.7.2](#s18-7-2), [18.7.3](#s18-7-3), [18.7.4](#s18-7-4), [18.8.1](#s18-8-1), [18.8.3](#s18-8-3), [18.8.4](#s18-8-4), [18.9](#s18-9), [18.9.1](#s18-9-1), [18.9.2](#s18-9-2), [18.9.3](#s18-9-3), [18.9.4](#s18-9-4), [18.9.5](#s18-9-5), [18.10.2](#s18-10-2), [18.10.3](#s18-10-3), [18.10.4](#s18-10-4), [18.10.6](#s18-10-6), [18.10.7](#s18-10-7), [18.11](#s18-11), [18.11.1](#s18-11-1), [18.11.2](#s18-11-2), [18.11.3](#s18-11-3), [18.11.5](#s18-11-5), [18.12](#s18-12), [18.12.1](#s18-12-1), [18.12.3](#s18-12-3), [18.13.2](#s18-13-2), [18.14.1](#s18-14-1), [18.14.3](#s18-14-3), [18.17.5](#s18-17-5), [18.18](#s18-18), [19.1.1](#s19-1-1), [19.5.3](#s19-5-3), [19.7.2](#s19-7-2), [19.12](#s19-12), [19.13](#s19-13)
+- Luther, Martin — [Introduction](#repo-hymns), [Conventions](#conv-traditions), [1.3.1](#s1-3-1), [1.3.6](#s1-3-6), [1.3.7](#s1-3-7), [1.5](#s1-5), [1.6](#s1-6), [1.6.1](#s1-6-1), [1.6.3](#s1-6-3), [1.7.8](#s1-7-8), [1.8.5](#s1-8-5), [1.15.3](#s1-15-3), [Chapter 2](#ch2), [2.1](#s2-1), [2.3](#s2-3), [2.3.2](#s2-3-2), [2.3.3](#s2-3-3), [2.5](#s2-5), [2.6.1](#s2-6-1), [2.9.2](#s2-9-2), [2.9.4](#s2-9-4), [2.10.3](#s2-10-3), [2.12.1](#s2-12-1), [2.13.1](#s2-13-1), [2.13.2](#s2-13-2), [2.15.2](#s2-15-2), [2.15.9](#s2-15-9), [2.16](#s2-16), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.6](#s3-3-6), [3.3.7](#s3-3-7), [3.5.1](#s3-5-1), [3.5.2](#s3-5-2), [3.5.3](#s3-5-3), [3.5.4](#s3-5-4), [3.5.6](#s3-5-6), [3.5.7](#s3-5-7), [3.5.14.5](#s3-5-14-5), [3.6.2](#s3-6-2), [3.6.3](#s3-6-3), [3.6.4](#s3-6-4), [3.6.5](#s3-6-5), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.3.1](#s4-3-1), [4.3.3](#s4-3-3), [4.4.1](#s4-4-1), [4.5.3](#s4-5-3), [4.6.1](#s4-6-1), [4.6.2](#s4-6-2), [4.7.1](#s4-7-1), [4.8.1](#s4-8-1), [4.9.1](#s4-9-1), [4.10.2](#s4-10-2), [4.10.3](#s4-10-3), [4.11](#s4-11), [4.12](#s4-12), [4.A.1](#s4-a-1), [4.A.16](#s4-a-16), [Chapter 5](#ch5), [5.1](#s5-1), [5.3](#s5-3), [5.3.2](#s5-3-2), [5.3.3](#s5-3-3), [5.4.1](#s5-4-1), [5.4.3](#s5-4-3), [5.4.4](#s5-4-4), [5.4.5](#s5-4-5), [5.5.1](#s5-5-1), [5.6.1](#s5-6-1), [5.6.2](#s5-6-2), [5.6.3](#s5-6-3), [5.6.4](#s5-6-4), [5.6.6](#s5-6-6), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.1.3](#s7-1-3), [7.3](#s7-3), [7.3.2](#s7-3-2), [7.3.5](#s7-3-5), [7.3.6](#s7-3-6), [7.4](#s7-4), [7.4.3](#s7-4-3), [7.5.1](#s7-5-1), [7.6.11](#s7-6-11), [7.7.1](#s7-7-1), [7.7.2](#s7-7-2), [7.8](#s7-8), [7.8.2](#s7-8-2), [7.10](#s7-10), [7.11](#s7-11), [7.11.2](#s7-11-2), [7.13.1](#s7-13-1), [7.14.3](#s7-14-3), [7.14.7](#s7-14-7), [7.15](#s7-15), [7.15.1](#s7-15-1), [8.1.1](#s8-1-1), [8.1.3](#s8-1-3), [8.2.1](#s8-2-1), [8.3.2](#s8-3-2), [8.3.3](#s8-3-3), [8.4.1](#s8-4-1), [8.4.2](#s8-4-2), [8.4.3](#s8-4-3), [8.4.7](#s8-4-7), [8.5](#s8-5), [8.5.2](#s8-5-2), [8.5.4](#s8-5-4), [8.6.1](#s8-6-1), [8.7](#s8-7), [8.7.4](#s8-7-4), [8.8](#s8-8), [8.8.1](#s8-8-1), [8.8.2](#s8-8-2), [8.8.3](#s8-8-3), [8.8.5](#s8-8-5), [8.8.7](#s8-8-7), [8.9](#s8-9), [8.9.1](#s8-9-1), [8.10.1](#s8-10-1), [8.10.3](#s8-10-3), [8.11](#s8-11), [8.12](#s8-12), [8.12.1](#s8-12-1), [8.12.2](#s8-12-2), [8.12.5](#s8-12-5), [8.13](#s8-13), [8.13.1](#s8-13-1), [8.14](#s8-14), [8.14.1](#s8-14-1), [8.15](#s8-15), [8.15.2](#s8-15-2), [8.16.8](#s8-16-8), [8.16.9](#s8-16-9), [8.17.1](#s8-17-1), [8.17.2](#s8-17-2), [8.17.4](#s8-17-4), [8.17.5](#s8-17-5), [8.18.4](#s8-18-4), [8.18.5](#s8-18-5), [8.18.6](#s8-18-6), [8.19](#s8-19), [8.A.2](#s8-a-2), [8.A.4](#s8-a-4), [9.1](#s9-1), [9.3.1](#s9-3-1), [9.5.5](#s9-5-5), [9.6](#s9-6), [9.7](#s9-7), [Chapter 10](#ch10), [10.1](#s10-1), [10.3](#s10-3), [10.3.1](#s10-3-1), [10.3.2](#s10-3-2), [10.3.3](#s10-3-3), [10.4.1](#s10-4-1), [10.5.2](#s10-5-2), [10.6.4](#s10-6-4), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.8.3](#s10-8-3), [10.9.2](#s10-9-2), [10.10.1](#s10-10-1), [10.10.3](#s10-10-3), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5), [10.11.2](#s10-11-2), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.3](#s10-12-3), [10.12.8](#s10-12-8), [10.13](#s10-13), [10.14](#s10-14), [Chapter 11](#ch11), [11.1](#s11-1), [11.3](#s11-3), [11.3.1](#s11-3-1), [11.3.2](#s11-3-2), [11.4.3](#s11-4-3), [11.4.4](#s11-4-4), [11.5.1](#s11-5-1), [11.5.2](#s11-5-2), [11.8.1](#s11-8-1), [11.8.2](#s11-8-2), [11.11.2](#s11-11-2), [11.13](#s11-13), [11.14](#s11-14), [12.1.1](#s12-1-1), [12.3.1](#s12-3-1), [12.4.3](#s12-4-3), [12.4.5](#s12-4-5), [12.7.3](#s12-7-3), [12.8.1](#s12-8-1), [12.8.9](#s12-8-9), [12.10.11](#s12-10-11), [12.12](#s12-12), [12.12.1](#s12-12-1), [12.15](#s12-15), [12.16](#s12-16), [13.1.1](#s13-1-1), [13.1.2](#s13-1-2), [13.3](#s13-3), [13.3.1](#s13-3-1), [13.3.2](#s13-3-2), [13.3.3](#s13-3-3), [13.3.4](#s13-3-4), [13.3.5](#s13-3-5), [13.3.9](#s13-3-9), [13.4.1](#s13-4-1), [13.4.4](#s13-4-4), [13.6.1](#s13-6-1), [13.6.5](#s13-6-5), [13.7](#s13-7), [13.7.1](#s13-7-1), [13.7.2](#s13-7-2), [13.7.4](#s13-7-4), [13.7.8](#s13-7-8), [13.10.2](#s13-10-2), [13.10.3](#s13-10-3), [13.10.5](#s13-10-5), [13.11.1](#s13-11-1), [13.12.3](#s13-12-3), [13.15.4](#s13-15-4), [13.17.2](#s13-17-2), [13.21](#s13-21), [13.21.2](#s13-21-2), [13.21.3](#s13-21-3), [13.23.1](#s13-23-1), [13.23.4](#s13-23-4), [13.23.7](#s13-23-7), [13.24](#s13-24), [13.25](#s13-25), [14.1](#s14-1), [14.3.3](#s14-3-3), [14.4.1](#s14-4-1), [14.6.6](#s14-6-6), [14.9](#s14-9), [15.1](#s15-1), [15.3.2](#s15-3-2), [15.8.2](#s15-8-2), [15.8.3](#s15-8-3), [15.11.5](#s15-11-5), [16.1](#s16-1), [16.4.4](#s16-4-4), [16.9.9](#s16-9-9), [16.10](#s16-10), [16.11](#s16-11), [17.3.1](#s17-3-1), [17.3.2](#s17-3-2), [17.3.3](#s17-3-3), [17.3.4](#s17-3-4), [17.4.1](#s17-4-1), [17.4.5](#s17-4-5), [17.7.7](#s17-7-7), [17.7.10](#s17-7-10), [17.8.1](#s17-8-1), [17.8.2](#s17-8-2), [17.8.7](#s17-8-7), [Chapter 18](#ch18), [18.1.1](#s18-1-1), [18.2.1](#s18-2-1), [18.3.2](#s18-3-2), [18.3.4](#s18-3-4), [18.3.5](#s18-3-5), [18.5.1](#s18-5-1), [18.5.3](#s18-5-3), [18.6.1](#s18-6-1), [18.6.2](#s18-6-2), [18.6.3](#s18-6-3), [18.6.4](#s18-6-4), [18.6.5](#s18-6-5), [18.6.6](#s18-6-6), [18.7.1](#s18-7-1), [18.7.2](#s18-7-2), [18.7.3](#s18-7-3), [18.7.4](#s18-7-4), [18.8.1](#s18-8-1), [18.8.3](#s18-8-3), [18.8.4](#s18-8-4), [18.9](#s18-9), [18.9.1](#s18-9-1), [18.9.2](#s18-9-2), [18.9.3](#s18-9-3), [18.9.4](#s18-9-4), [18.9.5](#s18-9-5), [18.10.2](#s18-10-2), [18.10.3](#s18-10-3), [18.10.4](#s18-10-4), [18.10.6](#s18-10-6), [18.10.7](#s18-10-7), [18.11](#s18-11), [18.11.1](#s18-11-1), [18.11.2](#s18-11-2), [18.11.3](#s18-11-3), [18.11.5](#s18-11-5), [18.12](#s18-12), [18.12.1](#s18-12-1), [18.12.3](#s18-12-3), [18.13.2](#s18-13-2), [18.14.1](#s18-14-1), [18.14.3](#s18-14-3), [18.17.5](#s18-17-5), [18.18](#s18-18), [19.1.1](#s19-1-1), [19.5.3](#s19-5-3), [19.7.2](#s19-7-2), [19.12](#s19-12), [19.13](#s19-13)
 
 <a id="per-m"></a>**M**
 
@@ -76232,7 +76625,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Moritz, Landgrave of Hesse-Kassel — [1.17.1](#s1-17-1), [17.11.3](#s17-11-3)
 - Mörlin, Joachim — [1.11.2](#s1-11-2), [18.9](#s18-9), [19.7.3](#s19-7-3)
 - Muhammad (Mahomet) — [6.13.I.1](#s6-13-i-1)
-- Müntzer, Thomas — [Conventions](#conv-traditions), [Chapter 1](#ch1), [1.1](#s1-1), [1.3.1](#s1-3-1), [1.3.6](#s1-3-6), [1.3.7](#s1-3-7), [1.6.6](#s1-6-6), [2.1](#s2-1), [2.4.8](#s2-4-8), [2.6.1](#s2-6-1), [2.12.1](#s2-12-1), [2.13.1](#s2-13-1), [2.15.2](#s2-15-2), [2.15.4](#s2-15-4), [2.15.6](#s2-15-6), [2.15.7](#s2-15-7), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.8](#s3-3-8), [3.4.1](#s3-4-1), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.2](#s4-2), [4.3.2](#s4-3-2), [4.4.4](#s4-4-4), [4.5.2](#s4-5-2), [4.6.3](#s4-6-3), [4.7.2](#s4-7-2), [4.8.2](#s4-8-2), [4.8.3](#s4-8-3), [4.9.1](#s4-9-1), [4.10.2](#s4-10-2), [4.10.3](#s4-10-3), [4.11](#s4-11), [4.12](#s4-12), [4.A.2](#s4-a-2), [4.A.5](#s4-a-5), [4.A.6](#s4-a-6), [4.A.8](#s4-a-8), [4.A.10](#s4-a-10), [4.A.16](#s4-a-16), [5.1](#s5-1), [5.5.2](#s5-5-2), [5.6.2](#s5-6-2), [5.6.6](#s5-6-6), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.3.3](#s7-3-3), [7.4](#s7-4), [7.4.1](#s7-4-1), [7.4.3](#s7-4-3), [7.4.4](#s7-4-4), [7.10](#s7-10), [7.11](#s7-11), [7.11.2](#s7-11-2), [7.11.4](#s7-11-4), [7.13](#s7-13), [7.13.1](#s7-13-1), [7.13.4](#s7-13-4), [8.16.8](#s8-16-8), [8.19](#s8-19), [9.5.2](#s9-5-2), [9.5.3](#s9-5-3), [13.2.3](#s13-2-3), [13.9.1](#s13-9-1), [14.1](#s14-1), [14.5.2](#s14-5-2), [14.7.1](#s14-7-1), [17.11.8](#s17-11-8)
+- Müntzer, Thomas — [Conventions](#conv-traditions), [Chapter 1](#ch1), [1.1](#s1-1), [1.3.1](#s1-3-1), [1.3.6](#s1-3-6), [1.3.7](#s1-3-7), [1.6.6](#s1-6-6), [2.1](#s2-1), [2.4.8](#s2-4-8), [2.6.1](#s2-6-1), [2.12.1](#s2-12-1), [2.13.1](#s2-13-1), [2.15.2](#s2-15-2), [2.15.4](#s2-15-4), [2.15.6](#s2-15-6), [2.15.7](#s2-15-7), [3.1](#s3-1), [3.3.1](#s3-3-1), [3.3.8](#s3-3-8), [3.4.1](#s3-4-1), [3.7](#s3-7), [3.8](#s3-8), [4.1](#s4-1), [4.2](#s4-2), [4.3.2](#s4-3-2), [4.4.4](#s4-4-4), [4.5.2](#s4-5-2), [4.6.3](#s4-6-3), [4.7.2](#s4-7-2), [4.8.2](#s4-8-2), [4.8.3](#s4-8-3), [4.9.1](#s4-9-1), [4.10.2](#s4-10-2), [4.10.3](#s4-10-3), [4.11](#s4-11), [4.12](#s4-12), [4.A.2](#s4-a-2), [4.A.5](#s4-a-5), [4.A.6](#s4-a-6), [4.A.8](#s4-a-8), [4.A.10](#s4-a-10), [4.A.16](#s4-a-16), [5.1](#s5-1), [5.5.2](#s5-5-2), [5.6.2](#s5-6-2), [5.6.6](#s5-6-6), [5.7](#s5-7), [5.8](#s5-8), [5.9](#s5-9), [5.A](#s5-a), [Chapter 7](#ch7), [7.1.1](#s7-1-1), [7.1.2](#s7-1-2), [7.3.3](#s7-3-3), [7.4](#s7-4), [7.4.1](#s7-4-1), [7.4.3](#s7-4-3), [7.4.4](#s7-4-4), [7.10](#s7-10), [7.11](#s7-11), [7.11.2](#s7-11-2), [7.11.4](#s7-11-4), [7.13](#s7-13), [7.13.1](#s7-13-1), [7.13.4](#s7-13-4), [8.16.8](#s8-16-8), [8.19](#s8-19), [9.5.2](#s9-5-2), [9.5.3](#s9-5-3), [10.7.6](#s10-7-6), [10.14](#s10-14), [13.2.3](#s13-2-3), [13.9.1](#s13-9-1), [14.1](#s14-1), [14.5.2](#s14-5-2), [14.7.1](#s14-7-1), [17.11.8](#s17-11-8)
 - Musculus, Andreas — [16.9.4](#s16-9-4), [17.4.5](#s17-4-5)
 - Myconius (Mecum), Friedrich — [17.3.1](#s17-3-1), [17.13](#s17-13)
 
@@ -76243,7 +76636,7 @@ heading, whatever form of the name the text uses: "Doctor Martinus" is listed un
 - Nervius, Johannes — [1.31.8](#s1-31-8)
 - Nieden, Arnd van — [16.5.2](#s16-5-2)
 - Nimwegen, Rudolf von — [7.11](#s7-11)
-- Noppus, Hieronymus — [1.21.3](#s1-21-3), [8.16.7](#s8-16-7), [8.17.3](#s8-17-3), [8.19](#s8-19), [16.7.3](#s16-7-3), [16.10](#s16-10), [16.11](#s16-11)
+- Noppus, Hieronymus — [1.21.3](#s1-21-3), [8.16.7](#s8-16-7), [8.17.3](#s8-17-3), [8.19](#s8-19), [10.7.6](#s10-7-6), [10.14](#s10-14), [16.7.3](#s16-7-3), [16.10](#s16-10), [16.11](#s16-11)
 
 <a id="per-o"></a>**O**
 
