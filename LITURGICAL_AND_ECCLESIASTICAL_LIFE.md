@@ -38631,6 +38631,89 @@ The suffrage for peace survived most widely as the *Da pacem* in Latin and Germa
 collect *pro pace*, after the *Magnificat* (Dresden, Kreuzkirche 1574, Sehling 1, p. 555;
 Pomerania 1542, Sehling 4, p. 354).
 
+**The versicle before the collect.** The collect was commonly led in by a versicle, sung by the
+minister or the boys and answered by the choir. The editor of the Hof order traces the wide use of
+this to Luther, who put versicles with the collects into the Wittenberg hymnals from 1529 (Sehling
+11, p. 428, n. 54). Prussia prints them by season under the heading "Versicles, which are sung
+before the collects, at Matins and Vespers": "Prepare ye the way for the Lord" in Advent, "Unto us a
+child is born" at Christmas, and so on, with "Shew us, Lord, thy mercy" for common days (1568,
+Sehling 4, pp. 104–105).
+
+**One versicle, or one for each collect.** When more than one collect was said, the orders do one of
+two things. Collects said one after another have one versicle, at the beginning. A collect added
+with a song of its own, as the *Da pacem*, has as a rule a versicle of its own. No order has been
+found that sets the versicle only before the last collect. Nor does any state a general rule: the
+practice has to be read from the way the services are laid out.
+
+**One versicle, then the collects.** Schönburg is the plainest. Matins closes with prayers against
+the heathen and the Turks, the *Da pacem* and prayers for fair weather and for rain, and then one
+versicle, though there may be two collects. **Schönburg, *Kirchenordnung*, 1542** (Sehling 2, p.
+170):
+
+<!-- doc 1235 -->
+> darauf einen versic. mit collect, de tempore oder de festo die rein sein; man mag auch zuweilen 2
+> collecten halten, doch sub una conclusione etc., benedicamus domino.
+
+Thereupon a versicle with a collect, of the season or of the feast, such as are pure. One may also
+at times hold two collects, yet *sub una conclusione* [under one ending] etc.; *Benedicamus Domino*.
+
+The Mecklenburg convents had three collects at both offices (above). The whole chain of versicles
+comes first, then at Matins "The Lord be with you" and "Let us pray", and then the three collects
+with nothing between them. The third collect at Vespers was "of God's grace and protection" (Sehling
+5, p. 259). Unlike Schönburg's, each collect that is printed keeps its own ending. Hof let the
+deacon choose between a versicle and the salutation. **Hof, *Ordo ecclesiasticus*, 1592** (Sehling
+11, p. 429), at Vespers:
+
+<!-- doc 294 -->
+> Collectam incipit diaconus populum spectando, vel per aliquem versiculum, cui respondet chorus,
+> vel per communem: Der Herr sei mit euch! Chorus respondet: Und mit deinem geist! Mox collectam de
+> tempore vel etiam pro pluvia et serenitate canit. Chorus: Amen.
+
+The deacon beginneth the collect, looking upon the people, either with some versicle, whereto the
+choir answereth, or with the common one: The Lord be with you. The choir answereth: And with thy
+spirit. Straightway he singeth the collect of the season, or also for rain and fair weather. The
+choir: Amen.
+
+Hof does not say whether the collect for the weather was sung beside the collect of the season or
+instead of it.
+
+**A versicle for each collect.** At Rothenburg the collect of Vespers followed the salutation, and
+the collect for peace had its own hymn and versicle. **Rothenburg, *Kirchenordnung*, 1559** (Sehling
+11, p. 592):
+
+<!-- doc 301 -->
+> Darauf folget das Magnificat teutsch, darnach Dominus vobiscum sampt der collecten teutsch und
+> dann das gesang Erhalt uns etc. mit dem versikel und collecten pro pace und werde mit dem
+> Benedicamus und segen uber das volk beschlossen.
+
+Thereupon followeth the *Magnificat* in German, thereafter *Dominus vobiscum* with the collect in
+German, and then the hymn "Lord, Keep Us Steadfast in Your Word" etc. with the versicle and collect
+*pro pace*; and let it be closed with the *Benedicamus* and the blessing over the people.
+
+Harzgerode put the second collect after the *Benedicamus*. **Harzgerode, *Kirchenordnunge*, 1534
+(?)** (Sehling 2, p. 586):
+
+<!-- doc 1263 -->
+> Darauf das magnificat mit der antiphon und collect de festo oder de tempore; volgend sollen die
+> knaben singen das Benedicamus und darauf da pacem domine drei mal, und darnach Vorleihe uns friden
+> gnediglich mit dem versicul und deuzsche collecta
+
+Thereupon the *Magnificat* with the antiphon and the collect of the feast or of the season. After
+that shall the boys sing the *Benedicamus*, and thereupon *Da pacem, Domine* three times, and then
+"Grant Peace, We Pray, in Mercy, Lord" with the versicle and a German collect.
+
+In Wittenberg in 1533, on the eve of a feast, the choir might sing the whole office with the
+*Magnificat* in figured music before the sermon. The *Da pacem* in Latin and German then followed
+the sermon, "with a versicle, collect and *Benedicamus*" of its own (Sehling 1, p. 703). The three
+suffrages of the Transylvanian Saxons (above) came each with its versicle and collect.
+
+**What the printed collections do not show.** Nördlingen 1579 (Sehling 12, p. 381) and Henneberg
+1582 (Sehling 2, p. 317) print a versicle with every collect. These are lists for the seasons and
+occasions, from which one was taken. Hof's early service shows the use: each day of the week has
+its own versicle and its own collect (Sehling 11, pp. 452–453). Some orders name no versicle at all:
+Brandenburg-Nürnberg 1533 sets three German collects at the morning office, for the pure word of
+God, for good government, and one at the minister's choice (Sehling 11, p. 199).
+
 **The Litany at Vespers.** The Litany most often took the place of the *Magnificat* or followed
 it, and the Saturday and feast-eve Vespers were its usual hour. Bugenhagen's Pomeranian order
 has the boys read Luther's Latin Litany after the Saturday Vespers lessons, but not on the eve
@@ -38750,7 +38833,7 @@ children; K = Kyrie and Our Father, with versicles such as *Ostende nobis*; V = 
 C = collect; BD = *Benedicamus*; DP = *Da pacem* or *Verleih uns Frieden*; B = blessing;
 OT and NT = Old and New Testament; Lat. and Ger. = in Latin and in German. Round brackets mark
 what is optional or belongs to some days only. The letters differ in part from those of
-[§10.10.7](#s10-10-7).
+[§10.10.7](#s10-10-7). How one versicle serves several collects is set out in [§10.7.5](#s10-7-5).
 
 **Matins**
 
@@ -42727,7 +42810,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Altenburg, *Verordnung … fur den stift aufm schloss*, 1533 | 1, p. 515 | 56 | [10.4.2](#s10-4-2), [10.7.5](#s10-7-5) |
 | Wittenberg, *Kirchen-Ordnung für die Stadt Wittenberg*, 1533 | 1, pp. 700–705 | 148 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.10.1](#s10-10-1), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8), [10.11.1](#s10-11-1), [10.11.3](#s10-11-3), [10.11.4](#s10-11-4), [10.12.5](#s10-12-5), [10.12.6](#s10-12-6) |
 | Meissen and the Vogtland, *Gemeine verordnung und artikel der visitation*, 1533 | 1, p. 192 | 14 | [10.7.6](#s10-7-6) |
-| Harzgerode, *Kirchenordnunge*, 1534 (?) | 2, p. 586 | 1263 | [10.7.6](#s10-7-6) |
+| Harzgerode, *Kirchenordnunge*, 1534 (?) | 2, p. 586 | 1263 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Naumburg, *Kirchen-Ordnung für die St. Wenzelskirche*, 1537 | 2, pp. 71–76 | 1219 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.4](#s10-10-4), [10.10.7](#s10-10-7), [10.10.8](#s10-10-8) |
 | Freiberg, *Visitationsartikel des Dr. Jacob Schenk*, 1537 | 1, p. 466 | 48 | [10.9.2](#s10-9-2) |
 | Leipzig, *Visitations-Artikel für die Klöster*; *Gemeines Fürhalten*, 1539 | 1, pp. 589–590 | 97, 98 | [10.4.4](#s10-4-4) |
@@ -42738,7 +42821,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Halle, *Kirchen-Ordnung der christlichen Gemein*, 1543, and the revised order of about 1573 | 2, pp. 435, 439–440 | 1257 | [10.10.8](#s10-10-8) |
 | Merseburg, synodal decree, 1544 | 2, p. 13 | 1211 | [10.6.5](#s10-6-5) |
 | Zwickau, *Ordenung der pfarren und kirchen*, 1545 | 1, p. 725 | 154 | [10.5.1](#s10-5-1) |
-| Schönburg lordships, church order of Johann Pfeffinger, 1542 | 2, pp. 170–171, 174 | 1235 | [10.5.3](#s10-5-3), [10.7.6](#s10-7-6), [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
+| Schönburg lordships, church order of Johann Pfeffinger, 1542 | 2, pp. 170–171, 174 | 1235 | [10.5.3](#s10-5-3), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.12.2](#s10-12-2), [10.12.7](#s10-12-7) |
 | Coburg, *Verordnung und bestellung des kirchendiensts*, 1545 | 1, p. 543 | 73 | [10.7.5](#s10-7-5), [10.12.6](#s10-12-6) |
 | Albertine Saxony, *Die Cellischen Ordnungen*, 1545 | 1, pp. 300–301 | 33 | [10.7.6](#s10-7-6) |
 | Anhalt, *Kirchen-Ordnung* of Princes Johann and Georg, 1548 | 2, p. 554 | 1262 | [10.7.6](#s10-7-6) |
@@ -42775,7 +42858,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Albertine Saxony, *Ordnung* of Duke August, 1580 | 1, pp. 368, 369, 370, 393, 422, 424 | 44 | [10.5.2](#s10-5-2), [10.5.3](#s10-5-3), [10.6.5](#s10-6-5), [10.7.6](#s10-7-6), [10.10.4](#s10-10-4), [10.10.5](#s10-10-5), [10.10.8](#s10-10-8) |
 | Mansfeld, *Kirchen-agenda*, 1580 | 2, pp. 235–239 | 1241 | [10.10.8](#s10-10-8) |
 | Zwickau, church order, 1580 | 1, p. 727 | 156 | [10.10.8](#s10-10-8) |
-| Henneberg, *Kirchenordnung* of Count Georg Ernst, 1582 | 2, p. 311 | 1247 | [10.12.7](#s10-12-7) |
+| Henneberg, *Kirchenordnung* of Count Georg Ernst, 1582 | 2, pp. 311, 317 | 1247 | [10.7.5](#s10-7-5), [10.12.7](#s10-12-7) |
 | Croppenstedt, *Kirchen-Ordnung*, 1589 | 2, p. 484 | 1260 | [10.7.6](#s10-7-6) |
 
 **Franconia, Swabia and the Palatinate**
@@ -42796,7 +42879,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Ulm, *Kirchenordnung*, 1531 (Moderate Reformed) | 17/2, p. 134 | 837 | [10.10.8](#s10-10-8) |
 | Heilbronn, draft *Gottesdienstordnung*, 1532 | 17/1, pp. 300, 302 | 778 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Brandenburg-Ansbach-Kulmbach, *Ordnung singens und lesens bei den Stiften*, 1533 | 11, pp. 313–316 | 276 | [10.4.2](#s10-4-2), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7) |
-| Brandenburg-Nürnberg, *Kirchenordnung*, 1533 | 11, pp. 171, 203, 206–279 | 270 | [10.3.4](#s10-3-4), [10.9.5](#s10-9-5), [10.10.5](#s10-10-5), [10.10.8](#s10-10-8) |
+| Brandenburg-Nürnberg, *Kirchenordnung*, 1533 | 11, pp. 171, 199, 203, 206–279 | 270 | [10.3.4](#s10-3-4), [10.7.5](#s10-7-5), [10.9.5](#s10-9-5), [10.10.5](#s10-10-5), [10.10.8](#s10-10-8) |
 | Württemberg, *Kastenordnung*, 1536 | 16, p. 96 | 650 | [10.9.4](#s10-9-4) |
 | Strasbourg, *Agende*, 1537 (Moderate Reformed) | 20/1, p. 278 | 1302 | [10.10.8](#s10-10-8) |
 | Nördlingen, *Reformation und kirchenordnung*, 1538 | 12, p. 308 | 371 | [10.7.6](#s10-7-6) |
@@ -42827,7 +42910,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Kurpfalz, *Reformationsmandat an die Amtleute* of Ottheinrich, 16 April 1556 | 14, p. 112 | 475 | [10.9.2](#s10-9-2) |
 | Pfalz-Zweibrücken, *Kirchenordnung*, 1557 | 18, pp. 179, 208–210 | 967 | [10.7.6](#s10-7-6), [10.10.8](#s10-10-8), [10.12.8](#s10-12-8) |
 | Hohenlohe, *Visitations- und Kirchenordnung*, 1558 | 15, p. 125 | 549 | [10.7.6](#s10-7-6), [10.9.5](#s10-9-5) |
-| Rothenburg ob der Tauber, *Kirchenordnung*, 1559 | 11, pp. 591–592 | 301 | [10.3.4](#s10-3-4), [10.7.6](#s10-7-6) |
+| Rothenburg ob der Tauber, *Kirchenordnung*, 1559 | 11, pp. 591–592 | 301 | [10.3.4](#s10-3-4), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6) |
 | Württemberg, *Ordnung der deutschen Schulen*, 1559 (supplement to vol. 16) | 17/1, p. 584 | 813 | [10.12.7](#s10-12-7) |
 | Württemberg, *Hofkirchenordnung*, 1560 | 16, p. 427 | 686 | [10.7.6](#s10-7-6) |
 | Thüngen, *Kirchenordnung*, 1564 | 11, p. 735 | 326 | [10.7.6](#s10-7-6) |
@@ -42847,11 +42930,11 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Pfalz-Neuburg, *Generalartikel*, 1576 | 13, pp. 177–178 | 404 | [10.6.5](#s10-6-5), [10.10.8](#s10-10-8) |
 | Strasbourg, *Gottesdienstordnung*, 1577 | 20/1, p. 516 | 1336 | [10.10.8](#s10-10-8) |
 | Hohenlohe, *Kirchenordnung*, 1578 | 15, pp. 283–284 | 574 | [10.7.6](#s10-7-6) |
-| Nördlingen, *Kirchenordnung*, 1579 | 12, pp. 357, 373–381 | 375 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.5](#s10-10-5), [10.12.8](#s10-12-8) |
+| Nördlingen, *Kirchenordnung*, 1579 | 12, pp. 357, 373–381 | 375 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.5](#s10-10-5), [10.12.8](#s10-12-8) |
 | Thüngen (Burgsinn), *Lectiones sacrae*, 1587 | 11, pp. 743–744 | 327 | [10.7.7](#s10-7-7) |
 | Rieneck, *Vesperordnung zu Lohr*, 1588 | 11, p. 699 | 318 | [10.7.6](#s10-7-6), [10.8.1](#s10-8-1), [10.11.2](#s10-11-2) |
 | Hohenlohe, Weikersheim orders on the daily prayer, 1588 | 15, pp. 538–550 | 604, 605 | [10.6.5](#s10-6-5) |
-| Hof, *Ordo ecclesiasticus*, 1592 | 11, pp. 407, 411–424, 429, 450, 471–474 | 294 | [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.8](#s10-10-8), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
+| Hof, *Ordo ecclesiasticus*, 1592 | 11, pp. 407, 411–424, 428–430, 450, 452–453, 471–474 | 294 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.10.8](#s10-10-8), [10.11.2](#s10-11-2), [10.11.4](#s10-11-4) |
 | Mülhausen, instructions for the schoolmaster and chaplains, 1524 (and Sehling's introduction) (Early Evangelical) | 20/2, pp. 161, 163, 197 | 1374, 1378 | [10.5.3](#s10-5-3), [10.9.1](#s10-9-1), [10.9.3](#s10-9-3) |
 | Mülhausen, opinion of the people's priest and the three preachers on the services, 1528 (Reformed) | 20/2, pp. 209–210 | 1381 | [10.9.1](#s10-9-1), [10.9.3](#s10-9-3) |
 | Hohenlohe, *Schul- und Gesangsordnung* of Count Wolfgang, 1596 | 15, p. 663 | 629 | [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.10.7](#s10-10-7), [10.12.7](#s10-12-7) |
@@ -42893,7 +42976,7 @@ Every order quoted or cited in this chapter is listed below by region. The table
 | Mecklenburg, *Conformitas ceremoniarum*, c. 1560 | 5, pp. 288–290 | 1936 | [10.7.6](#s10-7-6), [10.9.5](#s10-9-5), [10.10.2](#s10-10-2), [10.10.7](#s10-10-7), [10.11.2](#s10-11-2) |
 | Pomerania, *Kerckenordeninge*, 1569 | 4, pp. 384–385 | 1862 | [10.10.2](#s10-10-2), [10.10.5](#s10-10-5), [10.10.8](#s10-10-8) |
 | Mecklenburg, *Klosterordnung*, 1572 | 5, pp. 253–254, 257–259 | 1926 | [10.5.1](#s10-5-1), [10.7.1](#s10-7-1), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.7.7](#s10-7-7), [10.8.2](#s10-8-2), [10.9.2](#s10-9-2), [10.9.4](#s10-9-4), [10.12.5](#s10-12-5) |
-| Prussia, *Kirchenordnung und Ceremonien*, 1568 | 4, pp. 74–75 | 1833 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.11.1](#s10-11-1), [10.11.4](#s10-11-4) |
+| Prussia, *Kirchenordnung und Ceremonien*, 1568 | 4, pp. 74–75, 104–105 | 1833 | [10.5.2](#s10-5-2), [10.6.1](#s10-6-1), [10.6.4](#s10-6-4), [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.11.1](#s10-11-1), [10.11.4](#s10-11-4) |
 | Zittau 1564 and Herwigsdorf 1595, church orders | 3, pp. 378–379 | 1798 | [10.10.8](#s10-10-8) |
 | Pomerania, *Agenda*, 1569 | 4, pp. 435–437, 439, 471, 473–474 | 1865 | [10.7.5](#s10-7-5), [10.7.6](#s10-7-6), [10.10.8](#s10-10-8), [10.11.4](#s10-11-4), [10.12.2](#s10-12-2) |
 | Kurland, *Kirchenordnung*, 1570 | 5, pp. 83, 87, 91 | 1907 | [10.6.4](#s10-6-4), [10.7.6](#s10-7-6), [10.12.8](#s10-12-8) |
