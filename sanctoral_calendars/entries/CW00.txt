@@ -1,0 +1,99 @@
+01-02|Seraphim, Monk of Sarov, Spiritual Guide, 1833
+01-02|Vedanayagam Samuel Azariah, Bishop in South India, Evangelist, 1945
+01-10|William Laud, Archbishop of Canterbury, 1645
+01-11|Mary Slessor, Missionary in West Africa, 1915
+01-13|George Fox, Founder of the Society of Friends (the Quakers), 1691
+01-17|Charles Gore, Bishop, Founder of the Community of the Resurrection, 1932
+01-18|Amy Carmichael, Founder of the Dohnavur Fellowship, Spiritual Writer, 1951
+01-24|Francis de Sales, Bishop of Geneva, Teacher of the Faith, 1622||rank: Lesser Festival
+01-30|Charles, King and Martyr, 1649||rank: Lesser Festival
+01-31|John Bosco, Priest, Founder of the Salesian Teaching Order, 1888
+02-06|The Martyrs of Japan, 1597
+02-15|Twenty-one Martyrs of Libya, 2015
+02-15|Thomas Bray, Priest, Founder of the SPCK and the SPG, 1730
+02-17|Janani Luwum, Archbishop of Uganda, Martyr, 1977||rank: Lesser Festival
+02-27|George Herbert, Priest, Poet, 1633||rank: Lesser Festival
+03-08|Edward King, Bishop of Lincoln, 1910*
+03-08|Geoffrey Studdert Kennedy, Priest, Poet, 1929
+03-21|Thomas Cranmer, Archbishop of Canterbury, Reformation Martyr, 1556||rank: Lesser Festival
+03-24|Paul Couturier, Priest, Ecumenist, 1953
+03-24|Óscar Romero, Archbishop of San Salvador, Martyr, 1980
+03-26|Harriet Monsell, Founder of the Community of St John the Baptist, 1883
+03-31|John Donne, Priest, Poet, 1631
+04-01|Frederick Denison Maurice, Priest, Teacher of the Faith, 1872
+04-09|Dietrich Bonhoeffer, Lutheran Pastor, Martyr, 1945
+04-10|William Law, Priest, Spiritual Writer, 1761||rank: Lesser Festival
+04-11|George Selwyn, first Bishop of New Zealand, 1878
+04-16|Isabella Gilmore, Deaconess, 1923
+04-24|The Seven Martyrs of the Melanesian Brotherhood, Solomon Islands, 2003
+04-27|Christina Rossetti, Poet, 1894
+04-28|Peter Chanel, Missionary in the South Pacific, Martyr, 1841
+04-30|Pandita Mary Ramabai, Translator of the Scriptures, 1922
+05-04|English Saints and Martyrs of the Reformation Era|event|rank: Lesser Festival
+05-12|Gregory Dix, Priest, Monk, Scholar, 1952
+05-16|Caroline Chisholm, Social Reformer, 1877
+05-24|John and Charles Wesley, Evangelists, Hymn Writers, 1791 and 1788||rank: Lesser Festival
+05-26|John Calvin, Reformer, 1564
+05-26|Philip Neri, Founder of the Oratorians, Spiritual Guide, 1595
+05-30|Josephine Butler, Social Reformer, 1906||rank: Lesser Festival
+05-30|Apolo Kivebulaya, Priest, Evangelist in Central Africa, 1933
+06-03|The Martyrs of Uganda, 1885–7 and 1977
+06-06|Ini Kopuria, Founder of the Melanesian Brotherhood, 1945
+06-08|Thomas Ken, Bishop of Bath and Wells, Nonjuror, Hymn Writer, 1711||rank: Lesser Festival
+06-14|Richard Baxter, Puritan Divine, 1691
+06-15|Evelyn Underhill, Spiritual Writer, 1941
+06-16|Joseph Butler, Bishop of Durham, Philosopher, 1752
+06-17|Samuel and Henrietta Barnett, Social Reformers, 1913 and 1936
+06-18|Bernard Mizeki, Apostle of the MaShona, Martyr, 1896
+06-19|Sundar Singh of India, Sadhu (holy man), Evangelist, Teacher of the Faith, 1929
+07-01|Henry, John, and Henry Venn the younger, Priests, Evangelical Divines, 1797, 1813 and 1873
+07-06|Thomas More, Scholar, and John Fisher, Bishop of Rochester, Reformation Martyrs, 1535
+07-14|John Keble, Priest, Tractarian, Poet, 1866||rank: Lesser Festival
+07-18|Elizabeth Ferard, first Deaconess of the Church of England, Founder of the Community of St Andrew, 1883
+07-20|Bartolomé de las Casas, Apostle to the Indies, 1566
+07-27|Brooke Foss Westcott, Bishop of Durham, Teacher of the Faith, 1901
+07-30|William Wilberforce, Social Reformer, Olaudah Equiano and Thomas Clarkson, Anti-Slavery Campaigners, 1833, 1797 and 1846||rank: Lesser Festival
+07-31|Ignatius of Loyola, Founder of the Society of Jesus, 1556
+08-04|Jean-Baptiste Vianney, Curé d' Ars, Spiritual Guide, 1859
+08-07|John Mason Neale, Priest, Hymn Writer, 1866
+08-09|Mary Sumner, Founder of the Mothers' Union, 1921||rank: Lesser Festival
+08-11|John Henry Newman, Priest, Tractarian, 1890
+08-13|Jeremy Taylor, Bishop of Down and Connor, Teacher of the Faith, 1667||rank: Lesser Festival
+08-13|Florence Nightingale, Nurse, Social Reformer, 1910
+08-13|Octavia Hill, Social Reformer, 1912
+08-14|Maximilian Kolbe, Friar, Martyr, 1941
+08-20|William and Catherine Booth, Founders of the Salvation Army, 1912 and 1890
+08-30|John Bunyan, Spiritual Writer, 1688||rank: Lesser Festival
+09-02|The Martyrs of Papua New Guinea, 1901 and 1942
+09-06|Allen Gardiner, Missionary, Founder of the South American Mission Society, 1851
+09-09|Charles Fuge Lowder, Priest, 1880
+09-16|Edward Bouverie Pusey, Priest, Tractarian, 1882
+09-20|John Coleridge Patteson, First Bishop of Melanesia, and his Companions, Martyrs, 1871||rank: Lesser Festival
+09-25|Lancelot Andrewes, Bishop of Winchester, Spiritual Writer, 1626||rank: Lesser Festival
+09-26|Wilson Carlile, Founder of the Church Army, 1942
+09-27|Vincent de Paul, Founder of the Congregation of the Mission (Lazarists), 1660||rank: Lesser Festival
+10-01|Anthony Ashley Cooper, Earl of Shaftesbury, Social Reformer, 1885
+10-03|George Bell, Bishop of Chichester, Ecumenist, Peacemaker, 1958
+10-06|William Tyndale, Translator of the Scriptures, Reformation Martyr, 1536||rank: Lesser Festival
+10-10|Thomas Traherne, Poet, Spiritual Writer, 1674
+10-12|Elizabeth Fry, Prison Reformer, 1845
+10-12|Edith Cavell, Nurse, 1915
+10-15|Teresa of Avila, Teacher of the Faith, 1582||rank: Lesser Festival
+10-16|Nicholas Ridley, Bishop of London, and Hugh Latimer, Bishop of Worcester, Reformation Martyrs, 1555
+10-19|Henry Martyn, Translator of the Scriptures, Missionary in India and Persia, 1812||rank: Lesser Festival
+10-29|James Hannington, Bishop of Eastern Equatorial Africa, Martyr in Uganda, 1885||rank: Lesser Festival
+10-31|Martin Luther, Reformer, 1546
+11-03|Richard Hooker, Priest, Anglican Apologist, Teacher of the Faith, 1600||rank: Lesser Festival
+11-03|Martin of Porres, Friar, 1639
+11-06|William Temple, Archbishop of Canterbury, Teacher of the Faith, 1944
+11-13|Charles Simeon, Priest, Evangelical Divine, 1836||rank: Lesser Festival
+11-14|Samuel Seabury, first Anglican Bishop in North America, 1796|event
+11-20|Priscilla Lydia Sellon, a Restorer of the Religious Life in the Church of England, 1876
+11-25|Isaac Watts, Hymn Writer, 1748
+12-01|Charles de Foucauld, Hermit in the Sahara, 1916
+12-03|Francis Xavier, Jesuit Missionary, Apostle of the Indies, 1552
+12-04|Nicholas Ferrar, Deacon, Founder of the Little Gidding community, 1637
+12-13|Samuel Johnson, Moralist, 1784||rank: Lesser Festival
+12-14|John of the Cross, Poet, Teacher of the Faith, 1591||rank: Lesser Festival
+12-17|Eglantine Jebb, Social Reformer, Founder of ' Save The Children ', 1928
+12-31|John Wyclif, Reformer, 1384

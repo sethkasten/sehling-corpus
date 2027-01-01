@@ -1,0 +1,149 @@
+12-03|Nikolaus von Amsdorf
+12-08|Martin Rinckart
+12-10|Luther burns papal bull, 1520|event
+12-11|Johann Brenz
+12-12|Caspar Aquila
+12-13|Paul Speratus
+12-20|Katharina von Bora Luther
+12-28|Johann von Staupitz
+12-31|John Wycliffe
+01-02|J. K. Wilhelm Löhe
+01-03|Luther Excommunicated|event
+01-07|Jakob Andreae
+01-08|Albrecht, Margrave of Brandenburg
+01-09|K. Georg Stöckhardt
+01-11|Duke Ernst the Confessor
+01-14|Traugott Hahn
+01-16|George Spalatin
+01-17|George Spalatin
+01-17|Frederick the Wise
+01-19|Hans Sachs
+01-20|J. Adam Ernst
+01-28|Diet of Worms|event
+01-29|Katharina von Bora
+01-31|Hans Sachs
+01-31|Hans Egede
+02-01|Claus Harms
+02-08|George Carpentarius
+02-11|Elector August of Saxony
+02-14|Friedrich Lochner
+02-15|Smalcald Articles|event
+02-16|Philip Melanchthon
+02-18|Martin Luther
+02-21|J. K. Wilhelm Löhe
+02-23|George Fr. Handel
+02-25|Abraham Calov
+02-26|David Chytraeus
+02-27|Johann Heermann
+03-03|Matthias Flacius
+03-06|Michelangelo
+03-09|Luther receives B.D.|event
+03-11|Matthias Flacius
+03-12|Wenzeslaus Link
+03-12|Paul Gerhardt
+03-14|John Huss Excommunicated|event
+03-20|Hieronymus Weller von Molsdorf
+03-21|Johann Seb. Bach
+03-21|Thomas Cranmer
+03-25|Johann Walter
+03-25|Jakob Andreae
+03-26|Luther cited to the Diet of Worms, 1521|event
+03-31|Ernst the Confessor
+04-06|Albrecht Dürer
+04-07|Friedrich Myconius
+04-08|Martin Chemnitz
+04-12|Nikolaus Hunnius
+04-14|George Fr. Handel
+04-18|Luther's Stand at the Diet of Worms, 1521|event
+04-19|Philip Melanchthon
+04-19|Olavus Petri
+04-20|Johannes Bugenhagen
+04-21|Ulrich von Hutten
+04-24|Johann Walther
+04-26|Missouri Synod organized, 1847|event
+05-03|Friedrich A. Crämer
+05-04|Friedrich Wyneken
+05-05|Friedrich the Wise, Elector of Saxony
+05-07|C. F. W. Walther
+05-10|Printing of Luther's German N.T. 1522|event
+05-11|Johann Arndt
+05-11|Erasmus Alber
+05-13|Friedrich Wyneken
+05-14|Nikolaus von Amsdorf
+05-16|Luther's Small Catechism, 1529|event
+05-21|Albrecht Dürer
+05-22|J. A. Quenstedt
+05-24|Nikolaus Selnecker
+05-25|Claus Harms
+05-27|Paul Gerhardt
+05-29|Formula of Concord completed & signed by its authors, 1577|event
+06-03|Franz A. O. Pieper
+06-05|Justus Jonas
+06-07|Paul Gerhardt
+06-13|Martin Luther weds Katharina von Bora|event
+06-15|David Henkel
+06-22|David Chytraeus
+06-23|Augsburg Confession subscribed|event
+06-25|Presentation of the Augsburg Confession|event
+06-26|Duke Ernst the Confessor
+06-27|Leipzig Debate, 1519|event
+07-01|H. Voes and J. Van Esschen
+07-02|Thomas Cranmer
+07-03|Hans Egede arrives in Greenland, 1721|event
+07-04|Leipzig Debate, 1519|event
+07-06|John Huss burned in Constance in 1415
+07-08|Karl F. A. Gützlaff
+07-11|Nikolaus Hunnius
+07-17|Luther enters the Augustinian Black Cloister, 1505|event
+07-17|Isaac Watts
+07-28|Johann Seb. Bach
+07-31|Elector August of Saxony
+08-04|E. G. W. Keyl
+08-07|Luther cited to Rome by Staupitz|event
+08-09|K. F. A. Gützlaff
+08-10|P. Nicolai
+08-12|Paul Speratus
+08-13|J. A. Quenstedt
+08-17|Johann Gerhard
+08-19|G. H. Loeber
+08-20|Johann Gerhard
+08-21|Formula of Concord signed at Gotha 1577|event
+08-22|Luther's disputation with Carlstadt, 1532|event|printed 1532; the disputation at Jena was in 1524
+08-23|Ulrich von Hutten
+08-29|Apology of the Augsburg Confession|event
+09-06|Henry Melchior Mühlenberg
+09-09|G. E. C. Fer. Sievers
+09-11|Johann Brenz
+09-14|Johann Brenz
+09-20|Magdalene Luther
+09-25|Religious Peace of Augsburg, 1555|event
+10-01|Wyneken to German American Mission|event
+10-01|Marburg Colloquy begins, 1529|event
+10-04|Coverdale Bible|event
+10-05|Justus Jonas
+10-06|William Tyndale
+10-07|Henry Melchior Mühlenberg
+10-08|Johann Mathesius
+10-09|Justus Jonas
+10-10|Justus Jonas
+10-10|Johann Heerman
+10-14|Heinrich Schütz
+10-17|Johann Gerhard
+10-19|Luther receives Th.D.|event
+10-24|Peace of Westphalia ends 30 Years' War|event
+10-25|C. F. W. Walther
+10-26|Laurentius Petri
+10-27|W. Sihler
+10-29|Luther Liturgy tried in Wittenberg, 1525|event
+10-31|Reformation|event
+11-05|Hans Egede
+11-05|Hans Sachs
+11-08|Johann von Staupitz
+11-09|Martin Chemnitz
+11-10|Martin Luther
+11-12|Caspar Aquila
+11-13|Luther's Formula Missae published|event
+11-16|Caspar Cruciger
+11-22|Justus Falckner
+11-27|Paul Henkel
+11-29|Ursula von Cotta

@@ -1,0 +1,10 @@
+09-07|Queen Elizabeth, birth||in the calendar itself
+11-17|Queen Elizabeth, accession|event|in the calendar itself
+02-16|Philipp Melanchthon, birth||historical note under the month
+02-18|Martin Luther, death||historical note under the month
+02-22|Martin Luther, burial|event|historical note under the month
+07-06|Edward the sixt, King of England, dyed, 1553||historical note under the month
+07-08|John Hus was burnt||historical note under the month
+10-11|Ulrich Zwingli, death||historical note under the month
+10-31|Martin Luther gaue his propositions in the Uniuersitie of Wittenberg|event|historical note under the month
+11-10|Martin Luther was borne, 1483||historical note under the month

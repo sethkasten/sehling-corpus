@@ -1,0 +1,35 @@
+# Status|label|source|note
+Read, no such figure|Lutheran|Church Book (General Council), 1868|
+Read, no such figure|Lutheran|Common Service, 1888|only the Reformation
+Read, no such figure|Lutheran|Common Service Book, 1918|
+Read, no such figure|Lutheran|General Synod almanac, 1870|
+Read, no such figure|Lutheran|Norwegian Lutheran Almanac, 1919 (https://archive.org/details/lutheranalmanac00amergoog)|only 31 October
+Read, no such figure|Lutheran|Swedish hymnal calendar, 1637|read in images
+Read, no such figure|Lutheran|Mehl, Evangelisches Brevier, 1930–31|
+Read, no such figure|Lutheran|Latvia, 2006|
+Read, no such figure|Lutheran|Finland, 2021|St Henry only
+Read, no such figure|Union|Germany, lectionary of 2018|25 June and 31 October only
+Read, no such figure|Lutheran|Lutheran Church of Australia, minor festivals|25 June and 31 October only
+Read, no such figure|Anglican|Wither, Hymnes and Songs of the Church, 1623|
+Read, no such figure|Anglican|Proposed Book of Common Prayer, 1928 (http://justus.anglican.org/resources/bcp/CofE1928/front_matter.htm)|
+Read, no such figure|Hussite|British Moravian Liturgy and Canticles, 1914 (https://archive.org/details/theliturgyandcan00unknuoft)|
+Read, no such figure|Hussite|Brüdergeschichtliche Gedenktage 2014 (https://www.ebu.de/fileadmin/media/veranstaltungen/2014/Bruedergeschichtliche_Gedenktage_2014.pdf)|a list of anniversaries for one year, not a calendar
+Hymnal scan without a calendar|Lutheran|Jesperssøn 1573; Hólar 1594 and 1607; Vopelius 1682; Skálholt 1691; Ulm 1739; Þórhallason 1776|front matter looked at
+Hymnal scan without a calendar|Anglican|The Book of Common Praise, 1938|
+Hymnal scan not opened for a calendar|Lutheran|Zittau 1729 (front matter); Olearius; Ringwaldt; Riga church order; Bornemisza|
+Hymnal scan not opened for a calendar|Anglican|Woodd; Sarum Hymnal|
+Not seen|Lutheran|Goltwurm, Kirchen Calender, 1559; Hondorff, Calendarium sanctorum, 1573/75; Beuther, Calendarium historicum, 1557|the likeliest 16th-century books still to add
+Not seen|Lutheran|Lutheran Book of Worship, 1978, the book itself|entered from Stuckwisch's comparison table of December 2000
+Not seen|Lutheran|Pfatteicher, Festivals and Commemorations (1980) and New Book of Festivals and Commemorations (2008)|
+Not seen|Lutheran|Evangelical Lutheran Hymnary, 1996, the book itself|its calendar is followed by the Evangelical Lutheran Breviary
+Not seen|Lutheran|Christian Worship (WELS), 1993 and 2021; North American Lutheran Church|sites refuse access
+Not seen|Lutheran|Official calendars of Norway, Estonia, Hungary and Slovakia|
+Not seen|Anglican|Alternative Service Book, 1980|a description says it added nineteen men and one woman from after the Reformation; the names were not found
+Not seen|Anglican|Book of Common Prayer (Ireland), 2004, the whole list|site refuses access; two names entered
+Not seen|Anglican|Southern Africa, 1989; Melanesia; For All the Saints (Canada); the Anglican Communion liturgical calendar|Holeton says that the Canadian book has Hus
+Not seen|Hussite|Veleslavín, Kalendář historický, edition of 1590|
+Not seen|Hussite|Calendar of the Czechoslovak Hussite Church|needs a Charles University login
+Not seen|Hussite|Calendar of the Evangelical Church of Czech Brethren; the modern Moravian Daily Texts|
+Found online, not read|Lutheran|General Synod almanacs of 1908, 1909 and 1912; Lutheran Almanac, 1875; Lutheran Church Year Book, 1918–22; Lutheran World Almanac, 1921–37|same kind of almanac as those entered
+Found online, not read|Lutheran|Piper, Evangelischer Kalender, 1850, 1860 and 1865–70|other years of the book entered for 1856
+Found online, not read|Hussite|Moravian Memorial Days, 1822|events only

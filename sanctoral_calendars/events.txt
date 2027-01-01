@@ -1,0 +1,59 @@
+# Event or group day|regular expression for the printed forms. The first match counts; the first three are tried last.
+Reformation Day (the Ninety-five Theses, 1517)|^(?!.*(bern|schwed|scottish|english|saints|confess|harris)).*(reformation|reformaci|theses|propositions in the uniuersitie|anfang der reform|reformationsf)
+Presentation of the Augsburg Confession (1530)|augs.*conf|confess.*augsb|augsb.*konf|uebergabe der augsburg|^ @06-25
+Book of Concord (1580)|b'k conc|konkordienbuch
+Formula of Concord (1577)|formula of concord|konk\.-formel|konkordienformel|k\.-f\.
+Apology of the Augsburg Confession (1530)|apol
+Steps towards the Augsburg Confession (1530): drafts, signing, Luther's approval|subscribed|unterschrieben, 1530|verabf|billigt|schwabacher
+Confutation of the Augsburg Confession (1530)|konfutation
+Smalcald Articles (1537)|smalcald art|schmalkald\w* artikel|schmalkald\. artikel|tag zu schmalk
+Smalcald League (1529–31)|schmalkald\w* bund|bund zu schmalk|stande zu schm|schmalkaldischer bund
+Peace of Augsburg (1555)|peace of augsburg|religionsfr.*1555
+Peace of Nuremberg (1532)|nurnberger relig|peace, nuremb
+Treaty of Passau (1552)|passau
+Peace of Westphalia (1648)|westphalia|westfal|west\. ?fr
+Marburg Colloquy (1529)|marburg
+Wittenberg Concord (1536)|wittenberger konkord
+Interim (1548)|interim
+Diets and talks of 1526–46 (Speyer, Regensburg, Augsburg)|speyer|speier|regensb|reichstages
+Luther at Worms (1521)|worms|hier stehe ich
+Luther excommunicated (1521)|exkommuniz|^luther excomm|bull of exc
+The bull against Luther (1520)|bannbulle|excommunicated, 1520|burnt, cologne|writings burnt|under ban
+Luther burns the papal bull (1520)|pope's bull|papal bull|papst\w*\.? bulle|banbulle
+Luther at the Wartburg (1521–22)|wartburg|wrtb
+Luther's marriage (1525)|heirat 1525|wedding|ehestand|weds
+Luther's burial (1546)|burial|leiche|leichenrede|beisetzung
+Luther's last sermon (1546)|letzte predigt|last ser
+Luther enters the monastery (1505)|cloister|kloster
+Luther ordained priest (1507)|priest, 1507|priester gew
+Luther's degrees (1509, 1512)|b\. ?d|th\. ?d|dr\. theology|doktor der heil
+Luther's Small Catechism (1529)|catechism|katechismus
+Luther's German New Testament (1522)|n\. ?t|new test|neuen test
+German Mass at Wittenberg (1525)|ger\. serv|ger\. com|deutscher gottesd|dtsch\. gottes|liturgy tried
+Leipzig Debate (1519)|leipzig\w* (deb|disp)|luther and eck|disputiert mit eck
+Heidelberg Disputation (1518)|heidelberg
+Luther and Cajetan, Augsburg (1518)|cajetan|luther at augsburg|cited to rome|zitation nach rom|appeals to a council
+Luther and Karlstadt (1524)|carlstadt|karlstadt
+Massacre of St Bartholomew's Day (1572)|bartholomew|bluthochzeit
+Revocation of the Edict of Nantes (1685)|nantes
+Salzburg exiles (1731–34)|salzburg|ebenezer
+Hus excommunicated|huss? exc|johann hus verh|huss excomm
+Gunpowder Plot (5 November)|gunpowder
+Birth and Return of Charles II (29 May)|charles (ii|the second)|king's restoration
+The First Book of Common Prayer (1549)|first book of common prayer
+Group day: Saints and Martyrs of the Reformation Era (England, Wales, Scotland)|english saints|english reformers|catholic and protestant saints|scottish saints
+Group day: Saints and Martyrs of the Anglican Communion, and of our time|anglican communion$|of our time|saints, martyrs, missionaries and teachers
+First Anglican Eucharist in Canada (1578)|in canada
+Founding of the Unity of Brethren (1457)|1457|bohm\. bruderk|ancient unitas|unitas fratrum as a distinct|^organization of the unitas|church founded at lititz|organization of the unitas fratrum, in boh
+Founding of Herrnhut (1722)|1722(?!.1727)|herrnhut.*mahren
+Brotherly Agreement at Herrnhut (12 May 1727)|brotherly agreement|einverstandn|first statutes|church renewed at herrnhut|herrnhuter brudg
+Hall of the congregation at Herrnhut begun (12 May 1724)|betsaal|first public building
+Herrnhut: 13 August 1727|august 13|gnadenheims|spiritual baptism|unity of the spirit|outpouring
+Herrnhut: hourly intercession (27 August 1727)|stundengebet
+First Moravian mission, St Thomas (21 August 1732)|first mission|erste mission|ev\. ?bruderun|missionary? .*heathen
+Moravian mission to Greenland (19 January 1733)|heiden in gronl
+Christ as Chief Elder (16 September and 13 November 1741)|aeltesten|headship|chief elder|november 13|ministers of the (unitas|moravian)|diener der gemeine|ordained ministers
+Consensus of Sendomir (14 April 1570)|sendomir
+Hans Egede in Greenland (1721)|egede
+Mühlenberg comes to America (1742)|muh?l
+Founding of a synod|synode? (organ|gegr|founder)|general council org

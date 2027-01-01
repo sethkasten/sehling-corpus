@@ -1,0 +1,71 @@
+01-02|Seraphim of Sarov, Mystic, Russia, 1833||
+01-03|Gladys Aylward, Missionary, China, 1970||
+01-30|King Charles of England, 1649||
+02-05|The Martyrs of Japan, 1597||
+02-17|Janani Luwum, Archbishop, Martyr of Uganda, 1977||
+02-18|Martin Luther, 1546, and other Reformers of the Church||
+02-27|George Herbert, 1633, and all saintly Parish Priests||
+03-02|Carl Sylvius Völkner, Priest and Mokomoko, Rangatira, Ōpōtiki, 1865, symbols for reconciliation||
+03-03|John Wesley, Preacher, 1791, and Charles Wesley, Poet, 1788||
+03-12|Kereopa and Manihera of Taranaki, Martyrs at Turangi, 1847||
+03-21|Thomas Cranmer, Archbishop of Canterbury, Liturgist and Martyr, 1556||
+03-22|Thomas Ken, Bishop of Bath and Wells, Poet, 1711||
+03-29|John Keble of Oxford, Priest and Poet, 1866||
+04-01|Frederick Denison Maurice, Priest, Theologian, 1872||
+04-04|Martin Luther King, Prophet, 1968||
+04-09|Dietrich Bonhoeffer, Pastor, Theologian, Germany, 1945||
+04-10|William Law, Priest, Mystic, 1761||
+04-11|George Augustus Selwyn, Bishop of New Zealand, 1878||
+04-24|Toyohiko Kagawa, Teacher, Evangelist, Japan, 1960||
+04-24|The Seven Martyrs of the Melanesian Brotherhood, 2003||
+04-29|Hēni Te Kirikaramu of Gate Pa, 1864||
+05-12|Samuel Marsden, Priest and Missionary, the Apostle of New Zealand, 1838||
+05-22|Rota Waitoa, Te mātāmua o ngā minita Māori. The first Māori ordained in New Zealand, 1853||
+05-23|Frederick Augustus Bennett, Te mātāmua o ngā pihopa Māori. The first Māori Bishop, 1950||
+05-24|Mother Edith, Founder of the Community of the Sacred Name, Christchurch, 1922||
+05-30|Apolo Kivebulaya of Uganda, Priest and Missionary, 1933||
+06-03|The Martyrs of Uganda, 1886||
+06-06|Ini Kopuria, Founder of the Melanesian Brotherhood, 1945||
+06-15|Evelyn Underhill, Mystic, 1941||
+06-19|Sadhu Sundar Singh, Teacher, Evangelist, India, 1929||
+06-21|Hēnare Wiremu Taratoa of Te Ranga, 1864||
+06-23|Wiremu Tamihana, Prophet, Kingmaker, 1866||
+07-04|Samuel Azariah, Bishop, Ecumenist, 1945||
+07-06|Thomas More, Scholar, 1535||
+07-16|Henry Williams, Missionary, 1867||
+07-29|William Wilberforce, 1833, and All Social Reformers||
+08-04|John Baptist Vianney, Curé d’Ars, Priest, 1859||
+08-08|Mary MacKillop, Teacher, 1909||
+08-09|Mary Summer [Sumner], Founder of the Mothers’ Union, 1921||
+08-13|Florence Nightingale, Nurse, Social Reformer, 1910||
+08-14|Maximilian Kolbe, Priest, Martyr, Auschwitz, 1941||
+08-16|Brother Roger of Taizé, Encourager of Youth, 2005||
+08-23|Rose of Lima, Mystic, 1617||
+09-02|The Martyrs of Papua New Guinea, 1942||
+09-04|Albert Schweitzer, Medical Missionary, Theologian, 1965||
+09-05|Mother Teresa of Calcutta, Missionary of Charity, 1997||
+09-06|Charles Fox, Scholar, Missionary, 1977||
+09-20|John Coleridge Patteson, first Bishop of Melanesia, Martyr, 1871||
+09-23|Churchill Julius, Bishop, first Archbishop of New Zealand, 1938||
+09-26|Lancelot Andrewes, Bishop of Winchester, 1626||
+09-27|The Martyrs of Melanesia||
+10-01|Suzanne Aubert, Religious, Social Reformer, 1926||
+10-07|William Tyndale, Translator of the Scriptures, Martyr, 1536||
+10-12|Elizabeth Fry, Prison Reformer, England, 1845||
+10-15|Teresa of Avila, Teacher of the Faith, 1582||
+10-16|The English Reformers and Martyrs, 1555|event|
+10-19|Tarore of Waharoa, 1836||
+10-20|Henry Martyn, Missionary, 1812||
+11-03|Martin of Porres, Monk, Peru, 1639||
+11-04|Richard Hooker, Priest, Theologian, 1600||
+11-06|Te Whiti o Rongomai, Prophet, 1907||
+11-08|The Saints and Martyrs of the Anglican Communion|event|
+11-12|Charles Simeon of Cambridge, Priest, 1836||
+11-22|C.S. Lewis, Apologist, 1964||printed 1964; died 1963
+12-03|Francis Xavier, Missionary, 1552||
+12-08|Richard Baxter, Priest, Theologian, 1691||
+12-10|Thomas Merton, Spiritual Writer, 1968||
+12-11|Octavius Hadfield, Bishop, 1904||
+12-16|Marianne Williams, Missionary, 1879||
+12-30|Josephine Butler, Worker among Women, 1905||
+12-31|John Wycliffe, Theologian and Reformer, 1384||

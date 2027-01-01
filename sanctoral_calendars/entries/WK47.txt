@@ -1,0 +1,248 @@
+01-02|Wilhelm Löhe † 1872
+01-03|Luther exkommuniziert 1521|event
+01-04|J. N. Kildahl * 1857
+01-05|Emil Frommel * 1828
+01-07|Jak. Andreä † 1590
+01-08|Ludw. Petri † 1873
+01-09|Sebastian Schmidt † 1696
+01-11|Ernst d. Bekenner † 1546
+01-12|J. H. Pestalozzi * 1746
+01-13|Ph. J. Spener * 1635
+01-14|Karl v. Gerok † 1890
+01-15|Karl H. Rieger † 1791
+01-16|G. Spalatin † 1545
+01-17|G. Spalatin * 1484
+01-19|C. V. Sheatsley † 1943
+01-20|Chr. K. L. v. Pfeil * 1712
+01-21|Matthias Claudius † 1815
+01-22|Anf. d. Reform. in Bern 1528|event
+01-23|Bodelschwingh n. Bethel 1872
+01-24|Gottfr. Thomasius † 1875
+01-25|Luk. Cranach d. Jüng. † 1586
+01-29|Katharine v. Bora * 1499
+01-31|Ch. H. Spurgeon † 1892
+02-01|Klaus Harms † 1855
+02-02|Palestrina † 1594
+02-04|H. L. Martensen † 1884
+02-05|D. L. Moody * 1837
+02-07|Adolf Stöcker † 1909
+02-08|Alex. Mackay † 1890
+02-09|Miss.-Insp. Josenhans * 1812
+02-12|Fr. Schleiermacher † 1834
+02-13|Miss. Chr. F. Schwartz † 1798
+02-14|Luthers letzte Predigt 1546|event
+02-16|Ph. Melanchthon * 1497
+02-17|J. H. Pestalozzi † 1827
+02-18|Martin Luther † 1546
+02-21|Wilh. Löhe * 1808
+02-23|G. F. Händel * 1685
+02-24|Joh. Mentzer † 1734
+02-26|M. Loy † 1915
+02-27|Joh. Heermann † 1647
+03-01|Anf. böhm. Brüderkirche 1467|event
+03-02|John Wesley † 1791
+03-03|Luther verl. d. Wartburg 1522|event
+03-04|Joh. Friedr. Ahlfeld † 1884
+03-06|Salomo Frank * 1659
+03-08|J. A. A. Grabau * 1804
+03-09|Otto Funcke * 1836
+03-10|Marie Nathusius * 1817
+03-11|H. Drummond † 1897
+03-12|Paul Gerhardt * 1607
+03-13|Mich. Müller † 1704
+03-14|Friedr. Gottl. Klopstock † 1803
+03-15|Samuel Keller * 1856
+03-17|F. W. Stellhorn † 1919
+03-18|Ebenezer gegründet 1734|event
+03-19|D. Livingstone * 1813
+03-21|Joh. Seb. Bach * 1685
+03-22|Aug. Herm. Francke * 1663
+03-23|E. G. Bengel † 1826
+03-24|H. Nielsen Hauge † 1824
+03-25|Jak. Andreä * 1528
+03-26|W. Hey * 1789
+03-28|Joh. Amos Comenius * 1595|||printed 1595; he was born in 1592
+03-29|Bund zu Schmalkalden 1531|event
+03-30|Prof. A. Tholuck * 1799
+04-01|Amalie Sieveking † 1589|||printed 1589; she died in 1859
+04-02|Fr. v. Bodelschwingh † 1910
+04-05|Chr. Scriver * 1693|||printed as born 1693, the year he died
+04-08|Martin Chemnitz † 1586
+04-10|William Booth * 1829
+04-11|David Zeisberger * 1721
+04-14|G. F. Händel † 1759
+04-15|Simon Dach † 1659
+04-16|Wilh. v. Oranien * 1533
+04-18|"Hier stehe ich!" 1521|event
+04-19|Ph. Melanchthon † 1560
+04-20|Joh. Bugenhagen † 1558
+04-22|Luther zu Coburg 1530|event
+04-23|Martin Rinkart * 1586
+04-24|Johann Olearius † 1684
+04-25|Oliver Cromwell * 1599
+04-26|Sigm. Fritschel † 1900
+04-27|Joh. Fr. Cotta * 1701
+04-28|G. v. Polentz † 1550
+04-29|Chr. G. Blumhardt * 1779
+04-30|C. C. Hein † 1937
+05-01|David Livingstone † 1873
+05-03|Hans Egede nach Grönland 1721|event
+05-04|Luther auf d. Wrtb. gebracht 1521|event
+05-05|Sören Kierkegaard * 1813
+05-07|Franz von Sickingen † 1523
+05-10|Märtyrer auf Borneo † 1859
+05-12|Grdg. d. Herrnhuter Brüdg.|event
+05-13|Baron v. Kottwitz † 1843
+05-16|Luthers Kl. Katechismus 1529|event
+05-17|Julius Köstlin * 1826
+05-18|Hermann v. Bezzel * 1861
+05-19|Dtsch. Gottesdnst. Wittenbg. 1525|event
+05-20|J. M. Sailer † 1832
+05-21|Albrecht Dürer * 1471
+05-24|Schnorr v. Carolsfeld † 1872
+05-27|Joh. Calvin † 1564
+05-28|Konk.-Formel vollendet 1577|event
+06-01|J. F. Oberlin † 1826
+06-02|W. Carey † 1834
+06-03|Joh. Wiklif * 1324
+06-05|Justus Jonas * 1493
+06-07|Paul Gerhardt † 1676
+06-08|August H. Francke † 1727
+06-10|Fritz Fliedner * 1845
+06-11|Ernst d. Bekenner † 1546|||printed 11 June; he died on 11 January 1546 (also entered there)
+06-12|Dr. Friedr. Fabri * 1824
+06-13|H. M. Mühlenberg nach Am. 1742|event
+06-14|B. Ziegenbalg * 1683
+06-15|K. H. v. Bogatzky † 1774
+06-16|K. H. Rieger * 1726
+06-17|Dr. C. H. L. Schütte * 1842
+06-18|Luise Henr. v. Brandbg. † 1667
+06-20|Ph. Wackernagel † 1877
+06-24|J. Brenz * 1499
+06-25|Uebergabe d. Augsb. Konf. 1530|event
+06-27|Ernst der Bekenner * 1497
+07-01|Vös u. Esch, Märtyrer † 1523
+07-02|F. G. Klopstock * 1724
+07-05|Friedr. d. Weise † 1525|||printed 5 July; he died on 5 May 1525
+07-06|Joh. Hus verbrannt † 1415
+07-08|Missionar C. Gützlaff * 1803
+07-10|Wilh. v. Oranien † 1584
+07-11|Salomo Franck † 1725
+07-12|Gustav F. Knak * 1806
+07-13|F. A. Krummacher * 1767
+07-14|J. A. W. Neander † 1850
+07-15|Rembrandt * 1607
+07-16|Andr. Gryphius † 1664
+07-17|J. Fr. Starck † 1756
+07-18|Zach. Ursinus * 1534
+07-19|George Fox * 1624
+07-20|Prof. v. Zezschwitz † 1886
+07-21|Ad. Monod * 1802
+07-22|Bräuninger ermordet 1860
+07-23|Nürnberger Religionsfriede 1532|event
+07-25|Amalie Sieveking * 1794
+07-26|G. Thomasius * 1802
+07-28|Joh. Deindoerfer * 1828
+07-30|A. F. Chr. Vilmar † 1868
+07-31|Ignaz von Loyola † 1556
+08-01|Ph. Spitta * 1801
+08-03|Josua Stegmann * 1632|||printed as born 1632, the year he died
+08-04|Frhr. v. Canstein * 1667
+08-05|Treuschwur der Salzburger 1731|event
+08-07|Kaspar Aquila * 1488
+08-09|Dr. H. Ernst † 1929
+08-10|Wilh. Hofacker † 1848
+08-12|Paul Speratus † 1551
+08-13|N. Zinzendorf † 1760|||printed 13 August; he died on 9 May 1760
+08-15|Matth. Claudius * 1740
+08-16|Ad. Schlatter * 1852
+08-17|Joh. Gerhard † 1637
+08-18|Erdm. Neumeister † 1756
+08-19|Blaise Pascal † 1662
+08-23|A. Fritsch, Liederd. † 1701
+08-25|J. G. Herder * 1744
+08-27|J. G. Hamann * 1730
+08-28|Hugo Grotius † 1645
+08-29|Apol. d. Augsb. Konf. 1530|event
+08-31|Sam. Urlsperger * 1685
+09-02|N. F. Grundtvig † 1872
+09-03|Oliver Cromwell † 1658
+09-05|Chr. Riggenbach † 1890
+09-10|T. Schmalenbach * 1831
+09-13|Theod. Beza † 1605
+09-16|Rudolf Schäfer * 1878
+09-18|A. G. Spangenberg † 1792
+09-19|Elias Schrenk * 1831
+09-20|Magdalene Luther † 1524|||printed 1524; she died in 1542
+09-21|Savonarola * 1452
+09-22|Joh. Pet. Hebel † 1826
+09-23|K. Aug. Dächsel † 1901
+09-24|Mich. Franck † 1667
+09-27|Geo. Müller, Bristol * 1805
+09-28|Ph. Spitta † 1859
+09-29|Gustav Wasa † 1560
+09-30|Joh. Jak. Moser † 1785
+10-01|Marburger Religionsgespr. 1529|event
+10-03|Joh. Fr. Flattich * 1713
+10-04|Coverdale Bibel 1535|event
+10-05|George Fritschel † 1941
+10-06|Wm. Proehl † 1903
+10-08|J. Mathesius † 1565
+10-09|Justus Jonas † 1555
+10-10|Theod. Zahn * 1838
+10-11|J. Heermann * 1585
+10-12|Prof. K. Hilty † 1909
+10-14|Dr. M. Reu † 1943
+10-16|Cranach † 1553
+10-17|Andr. Osiander † 1552
+10-18|G. Großmann * 1823
+10-19|Sam. Rodigast * 1649
+10-20|E. W. Hengstenberg * 1802
+10-21|Joh. Wigand † 1587
+10-23|Edikt v. Nantes aufgehoben 1685|event
+10-24|O. v. Gerlach † 1849
+10-26|Joach. Lange * 1670
+10-27|Servet in Genf verbrannt 1553
+10-28|Joh. Falk, Waisenvater * 1768
+10-30|Margarethe Lenk † 1917
+10-31|Beginn der Reformation 1517|event
+11-02|Joh. Albr. Bengel * 1752|||printed as born 1752, the year he died
+11-03|Joh. Scheffler * 1624
+11-05|Hans Egede † 1758
+11-06|Gustav Adolf † bei Lützen 1632
+11-08|John Milton † 1674
+11-09|Joh. Matth. Meyfart * 1590
+11-10|Martin Luther * 1483
+11-12|Richard Baxter * 1615
+11-14|Ludw. Harms † 1865
+11-17|Jakob Böhme † 1624
+11-18|Ludwig Hofacker † 1828
+11-20|R. F. Weidner * 1851
+11-21|Fr. Schleiermacher * 1768
+11-22|Joh. Oekolampad † 1531
+11-23|K. F. Nachtenhöfer † 1685
+11-24|John Knox † 1572
+11-25|Gerh. Tersteegen * 1697
+11-27|Luise Hen. v. Brandenburg * 1627
+11-29|Konf. luth. Stände zu Schm. 1529|event
+11-30|O. Willkomm * 1847
+12-01|W. F. Lehmann † 1880
+12-02|Hans Holbein * 1497
+12-05|Sam. Liscow † 1689
+12-06|N. Selnecker * 1530
+12-07|Thorner Blutbat 1724
+12-08|C. F. Spittler † 1867
+12-09|Gustav Adolf * 1594
+12-10|Luther verbr. d. Banbulle 1520|event
+12-11|Ad. Stöcker * 1835
+12-13|Paul Speratus * 1484
+12-15|Abt Uhlhorn † 1901
+12-17|Beata Sturm * 1682
+12-18|J. G. Herder † 1803
+12-19|Gottfr. Fritschel * 1836
+12-20|Katharina Luther † 1552
+12-22|Mathilda Wrede † 1928
+12-23|Martin Opitz * 1597
+12-27|Johann Arndt * 1555
+12-28|Joh. v. Staupitz † 1524
+12-29|V. E. Löscher * 1673

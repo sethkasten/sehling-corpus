@@ -1,0 +1,4 @@
+01-30|King Charles the Martyr||a hymn for the day
+05-29|The King's Restoration (Charles II)|event|a hymn for the day
+10-25|The Accession of King George III|event|a hymn for the day
+11-05|Gunpowder Plot|event|a hymn for the day

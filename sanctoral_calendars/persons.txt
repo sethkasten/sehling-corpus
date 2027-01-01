@@ -1,0 +1,684 @@
+# Name|died|own church|role|regular expression for the printed forms. The order matters: the first match takes its part of the text.
+# "A+B" = one printed entry for several persons. An expression beginning xxnone only supplies the data of a person named in such an entry.
+Katharina von Bora Luther|1552|L|layperson|(katharina|catharine|katharine|kath\.|catherine|c\.) ?(von |v\. |de )?(bora|bara)( luther)?( escapes.*)?|katharina,? luthers gattin|katharina luther|katharina, luthers gattin
+Magdalena Luther|1542|L|layperson|magdalen[ae] luther|luther'?s (d't'r|tochterlein) magdalen[ae]
+Martin Luther King Jr.|1968|B|social reformer|martin luther king,?( jr\.?)?
+Hans Luther (Luther's father)|1530|L|layperson|luther'?s father(?! conf)|luthers vater
+Margarethe Luther (Luther's mother)|1531|L|layperson|luther'?s mother|luthers mutter
+Martin Luther|1546|L|reformer|(mar?tyn|martin|mart\.|morten|nativity of martin|sel\.) luther(i|us)?(?!')|(?<!bora )(?<!bora-)\bluther\b(?!')|sel\. lutheri
+Jan Hus|1415|H|martyr|(jan|johannes|john|iohn|johann|joh\.|jana|mistr jan|majstra jana) hu(s|ss|sa|ssens?|ssen's)\b|\bhuss?\b
+Jerome of Prague|1416|H|martyr|(hieronymus|hieronym\.|hierom|jerome)( of| von| v\.) prage?
+John Wyclif|1384|K|forerunner|w[iy](c|k|ck)k?l[iy](f|ff|ffe|ef|eff|fe)\b.*?(?= †|,|$)|(john|joh\.|j\.) w[iy]c?k?l[iey]+ff?e?( of oxford)?
+Peter Waldo|c. 1205|W|forerunner|(petrus )?wald(o|us)\b
+Girolamo Savonarola|1498|C|forerunner|(hieronymus |hieron\. |girolamo )?sav[oa]narola
+John Oldcastle, Lord Cobham|1417|K|martyr|old ?castle( l\. cobh\.?)?|ould castell,? lord cobham
+William Thorpe|d. after 1407|K|confessor|(wilhelm|william) thorpe?
+Johann von Goch|1475|C|forerunner|(john|joh\.) v\. goch
+Johann Wessel Gansfort|1489|C|forerunner|(joh\.|johann|j\.) wessel\b|doctor weselus
+Johann Ruchrat von Wesel|1481|C|forerunner|john weselianus
+Jan Žižka|1424|H|soldier|zisca
+Heinrich Voes+Johann Esch|1523|L|martyr|(ss )?(heinrich |h\. |henry )?vo(es|s|z)( and|,? u\.| &) ?(j\. |johann |john )?(van )?es(ch|schen)|esch & voes( burn'd at stake)?|jan van essen and hendrik vos
+Heinrich Voes|1523|L|martyr|(heinrich voes|henry voz|hendrick devoes)
+Johann Esch|1523|L|martyr|(jan van esch(en)?|jan van esschen|john esch|jan van es\w+)
+Heinrich von Zütphen|1524|L|martyr|(heinrich|heinr\.|henry) (von |v\. )?zutphen|henry sudphen
+Leonhard Kaiser|1527|L|martyr|(leonhard|leonh\.|leonard) k[ae][yi]?ser
+Georg Wagner (Carpentarius)|1527|L|martyr|(george|georg|g\.) wagner( martyred)?( carpentarius)?|(george )?carpentarius|george carpenter
+Adolf Clarenbach+Peter Flysteden|1529|L|martyr|klorenbach u\. flysteden|pet\. flyst\. u\. ?a\. ?clar\.?|cologne martyrs
+Adolf Clarenbach|1529|L|martyr|adolf clarenbach|adolphus clabachus
+Peter Flysteden|1529|L|martyr|petrus flestedius
+Matthias Waibel|1525|L|martyr|(matthias )?w[ae]ibel( von den papisten ermordet)?
+Jean Chastellain|1525|L|martyr|joh\. chastellain|jhon castellane
+Kaspar Tauber|1524|L|martyr|(kaspar|kasp\.) tauber
+Johann Hüglin (Heuglin)|1527|L|martyr|johann (huglin|heuglin)
+Louis de Berquin|1529|R|martyr|(ludwig von|ludw\. v\.|louis v\.) ?berquin
+Patrick Hamilton|1528|E|martyr|(patrick|patricke|patricius) ham(il|mel)ton
+George Wishart|1546|E|martyr|(george )?wishart|george wyzarde
+Robert Barnes|1540|L|martyr|robert barnes
+William Jerome (Hierome)|1540|E|martyr|william hierome
+Thomas Garrard|1540|E|martyr|thomas garrard
+John Frith|1533|E|martyr|john frith
+Thomas Bilney|1531|E|martyr|(tho\.|thomas) bilney
+John Lambert|1538|E|martyr|john lambert
+Anne Askew|1546|E|martyr|ann[ae] askewe?
+William Tyndale|1536|E|translator|(william |wm\. |wyllyam )?t[iy]nd(al|ale|all)\b( martyred)?
+Miles Coverdale|1569|A|translator|miles coverdale
+Hugh Latimer|1555|A|martyr|(hugh )?latimer
+Nicholas Ridley|1555|A|martyr|((nicholas|nic\.) )?ridley
+Thomas Cranmer|1556|A|martyr|(martyrdom of )?(thomas )?cranmer
+John Hooper|1555|A|martyr|((john|johann|i\.|bishop) )?hooper\b( martyred)?
+Robert Ferrar|1555|A|martyr|robert f[ae]rr[ae]r
+John Rogers|1555|A|martyr|john rogers
+John Bradford|1555|A|martyr|(tho\.|john) bradford
+Lawrence Saunders|1555|A|martyr|lawrence saunders
+Rowland Taylor|1555|A|martyr|rowland taylou?r
+John Philpot|1555|A|martyr|john philpot
+Edward VI|1553|A|ruler|edward the sixt|kyng edwarde the sixt
+Elizabeth I|1603|A|ruler|queen elizabeth
+Jane Grey|1554|A|ruler|johanna grey
+Thomas More+John Fisher|1535|C|martyr|john fisher and thomas more
+Thomas More|1535|C|martyr|(martyrdom of )?(sir )?thomas more
+Erasmus of Rotterdam|1536|C|scholar|erasmus (of |von )?rot\w+|^erasmus(?=, d)
+Johann Reuchlin|1522|C|scholar|(j\.|johann|johannes) reuchlin
+Giovanni Pico della Mirandola|1494|C|scholar|picus mirandula
+Martin Bucer|1551|R|reformer|((martin|mar\.) )?bu(tz|c)er('s body burned)?\b|gebeine bucers
+Paul Fagius|1549|E|scholar|pau\. phagius
+Peter Martyr Vermigli|1562|R|reformer|vermigli|peter martir
+Friedrich Myconius|1546|L|reformer|(friedrich |friedr\. |frederick |fr\. |f\. )?m[yi]conius
+Georg Spalatin|1545|L|reformer|(georg |george |g\. )?spalatin
+Johannes von Staupitz|1524|C|forerunner|(johannes |johann |joh\. |abbot j\. |abt |john )?(von |v\. )?staupitz
+Philipp Melanchthon|1560|L|reformer|(philipp |philip |phil\. |ph\. )?melan(ch|c)th?on\b(?! beginnt)
+Argula von Grumbach|c. 1554|L|writer|argula (von|v\.) ?grumbach
+Johannes Bugenhagen|1558|L|reformer|(johannes |johann |joh\. |john )?bugenhagen
+Justus Jonas|1555|L|reformer|(justus |justas |j\. |dr\. |d\. )?jonas\b(?! bronck)
+Caspar Cruciger|1548|L|reformer|(caspar|kaspar|casp\.|c\.) (cruciger|creuziger)|(?<!elisabeth )\bcruciger\b
+Elisabeth Cruciger|1535|L|hymn writer|elisabeth cruciger
+Nikolaus von Amsdorf|1565|L|reformer|(nikolaus |nic\. |nik\. |n\. )?(von |v\. )?amsdorf
+Johannes Brenz|1570|L|reformer|(johannes |johann |joh\. |john |j\. )?brenz( of wurtt'mb'g)?
+Johannes Agricola|1566|L|reformer|(johannes|johann|joh\.|john) agricola
+Mikael Agricola|1557|L|reformer|(mikael|michael) agricola
+Caspar Aquila|1560|L|reformer|(kaspar |caspar |casper |j\. ?c\. |c\. )?aquila
+Paul Speratus|1551|L|hymn writer|(paul )?speratus
+Lazarus Spengler|1534|L|hymn writer|(lazarus |laz\. |l\. )?spengler
+Urbanus Rhegius|1541|L|reformer|(urbanus|urban|u\.) rh?egius
+Veit Dietrich|1549|L|reformer|(veit|v\.|val\.) dietrich
+Erasmus Alber|1553|L|hymn writer|erasmus alber
+Matthäus Alber|1570|L|reformer|\balber\b.*suddeutschl.*|matth\. alber
+Johannes Mathesius|1565|L|preacher|(johannes |johann |joh\. |john |j\. )?matt?hesius
+Joachim Mörlin|1571|L|theologian|(joach\. |joachim )?morlin
+Erhard Schnepf|1558|L|reformer|(erh\.|erhard) schnepf
+Ambrosius Blarer|1564|E|reformer|(ambrosius|ambros) bl(au|a|aa)rer
+Margarethe Blarer|1541|E|layperson|marg(ar|aretha|arethe)?\.? ?bl(aa|a|au)rer
+Katharina Zell|1562|E|writer|(katharina|catharina) zell
+Matthäus Zell|1548|E|reformer|(matth\. |matthaus )?zell(?= †|,|$)
+Johannes Oekolampad|1531|R|reformer|(johannes |joh\. )?o[e]?[ck]olampad(ius)?
+Ulrich Zwingli|1531|R|reformer|(ulrich )?zwingli
+John Calvin|1564|R|reformer|(john |johannes |joh\. |j\. )?calvin\b
+Theodor Beza|1605|R|reformer|(theodor |theod\. )?beza
+Heinrich Bullinger|1575|R|reformer|(heinrich )?bullinger
+Guillaume Farel|1565|R|reformer|(wilhelm |guillaume )?farel
+John Knox|c. 1572|R|reformer|(john )?knox
+Jan Łaski (Johannes a Lasco)|1560|R|reformer|johann (von )?laski
+Caspar Olevianus|1587|R|theologian|(kaspar |casp\. |c\. )olevianus
+Zacharias Ursinus|1583|R|theologian|(zach\. |zacharias )ursinus
+Leo Jud|1542|R|reformer|leo jud
+Wolfgang Capito|1541|R|reformer|wolfgang capito
+Berthold Haller|1536|R|reformer|(berthold )haller
+Johannes Zwick|1542|R|hymn writer|johannes zwick
+François Lambert of Avignon|1530|E|reformer|f\. ?lamb\. ?v\. ?avignon|franz lambert.*
+Johannes Freder|1562|L|hymn writer|johann freder
+Johannes Heß|1547|L|reformer|(johann|joh\.) hess\b
+Johannes Gramann (Poliander)|1541|L|hymn writer|(johann|john|j\.) gra(u)?mann
+Johann Walter|1570|L|composer|(johann|joh\.|johannes) walte?h?er\b
+Hans Sachs|1576|L|hymn writer|hans sachs
+Albrecht Dürer|1528|L|artist|((albrecht|albert|a\.) )?durer
+Lucas Cranach the Younger|1586|L|artist|luk\. cranach d\. jung\.?
+Lucas Cranach the Elder|1553|L|artist|((lucas|lukas|l\.|luk\.) )?[ck]ran(ach|ch)( the elder)?
+Matthias Grünewald|1528|C|artist|matthias grunewald|mathis gothad nithart
+Michelangelo Buonarroti|1564|C|artist|michelangelo( buonarroti)?
+Hans Holbein the Younger|1543|X|artist|hans holbein
+Tilman Riemenschneider|1531|C|artist|tilman riemenschneider
+Frederick the Wise|1525|L|ruler|(frederick|friedrich|friedr\.|friedrch|f\.)( the| der| d\.) ?we?i(s|z)e( von sachsen)?
+John the Steadfast|1532|L|ruler|(john|johann|joh\.)( the| der| d\.) ?(steadfast|constant|bestandige)|elec\. john of saxony
+John Frederick the Magnanimous|1554|L|ruler|(joh\.|johann) friedrich,? ?(der|d\.) grossmutige|joh\. friedrich(?= †| \(|,|$)
+Philip of Hesse|1567|L|ruler|philipp?( von| the| of) ?(hessen|magnan\w*|hesse)
+Ernst the Confessor, Duke of Brunswick-Lüneburg|1546|L|ruler|(ernst|herz\. ernst)( the| der| d\.) ?(confessor|bekenner)( von braunschw\.?)?
+Wolfgang of Anhalt|1566|L|ruler|wolfgang( v\.| zu| von|, furst zu)? anhalt|^(furst )?wolfgang$|wolfgang, furst zu anhalt
+George III of Anhalt|1553|L|ruler|georg (v\.|von) anhalt
+Albert, Duke of Prussia|1568|L|ruler|albrecht (von|v\.) (preussen|brandenburg)(?!-)|albrecht, margrave of brandenburg
+August, Elector of Saxony|1586|L|ruler|augustus, elector of saxony|august of saxony
+Anna of Saxony|1585|L|ruler|anna(, kurfurstin von sachsen| v\. s\.)
+Gustav I Vasa|1560|L|ruler|gustav(us)? [vw]asa|gustav i of sweden
+Christian III of Denmark|1559|L|ruler|christian iii.*denmark
+Christoph, Duke of Württemberg|1568|L|ruler|christ\. ?v\. ?wurttemb\.?
+Frederick III, Elector Palatine|1576|R|ruler|friedr\. ?iii\. ?v\. ?d\. ?pfalz
+Renée of France, Duchess of Ferrara|1575|R|ruler|renata (von|v\.) ?ferrara
+Jakob Sturm|1553|E|ruler|(jacob|jak\.|jakob) sturm
+Franz von Sickingen|1523|E|knight|franz von sickingen
+Ulrich von Hutten|1523|E|knight|ulrich von hutten
+William of Orange|1584|R|ruler|(wilhelm von|wilh\. ?v\.|william of) ?orani?e[n]?|william the silent|wilh\. v\. oranien
+Gaspard de Coligny|1572|R|martyr|(gaspard de )?coligny( murdered)?
+Anne du Bourg|1559|R|martyr|ann[ae] du ?bourg
+Hans Tausen|1561|L|reformer|hans tausen
+Olaus Petri+Laurentius Petri|1552|L|reformer|olavus (&|and) laurentius petri
+Olaus Petri|1552|L|reformer|(olaus|olavus|olaf|ol\.) pet(ri|erson)
+Laurentius Petri|1573|L|reformer|(laurentius|lorenz|laurentis) petri
+Claus Petersen|1523|L|reformer|cl's petersen
+Primus Truber|1586|L|reformer|(pr\.|primus) truber
+Johannes Honterus|1549|L|reformer|johannes honter(us)?
+Pier Paolo Vergerio|1565|L|reformer|vergerius
+Martin Chemnitz|1586|L|theologian|(martin |m\. |mart\. )?chemnitz(?! w\. doktor)
+Johann Valentin Andreae|1654|L|theologian|(joh\.|johann) ?(val\.|valentin) ?andrea
+Maria Andreae|1632|L|layperson|maria andrea
+Jakob Andreae|1590|L|theologian|(jakob |jak\. |j\. )andr(eae|ea|ae|a)\b|andreae(?=, of formula)
+David Chytraeus|1600|L|theologian|(david |dav\. )?chytra(e)?us
+Nikolaus Selnecker|1592|L|theologian|(nikolaus |nik\. |nic\. |n\. ?k\. |n\. )?selnecker
+Christoph Körner|1594|L|theologian|(c\.|christoph) korner
+Wolfgang Musculus|1563|R|theologian|w\. musculus
+Andreas Musculus|1581|L|theologian|andreas musculus
+Matthias Flacius|1575|L|theologian|(matthias |matth\. |matt\. |m\. )?flacius
+Tilemann Heshusius|1588|L|theologian|(til\.|t\.|tilemann) hesshus(ius)?
+Simon Musaeus|1576|L|theologian|simon musaus
+Johannes Wigand|1587|L|theologian|(joh\.|johannes) wigand
+Andreas Osiander|1552|L|reformer|(andreas|andrew|andr\.|a\.) osiander
+Lukas Osiander|1604|L|theologian|(lukas|lucas|l\.) osiander
+Georg Major|1574|L|theologian|g\. mayor|georg major
+Hieronymus Weller|1572|L|theologian|hieronymus weller( von molsdorf)?|h\. weller
+Johann Marbach|1581|L|theologian|joh\. marbach
+Jakob Heerbrand|1600|L|theologian|j\. heerbrand
+Cyriakus Spangenberg|1604|L|theologian|(cyr\.|cyriakus) spangenberg
+Wenzeslaus Linck|1547|L|reformer|wen[zc]eslaus lin(c)?k( in nurnberg)?
+Georg Rörer|1557|L|reformer|g\. rorer
+Nikolaus Hausmann|1538|L|reformer|n\. hausmann
+Georg von Polentz|1550|L|bishop|g\. v\. polent?z
+Antonius Corvinus|1553|L|reformer|(ant\. )?corvin(us|o)
+Hermann von Wied|1552|L|bishop|hermann von wied
+Johannes Aurifaber|1575|L|theologian|j\. aurifaber
+Erasmus Sarcerius|1559|L|theologian|er\. sarcerius
+Paul Eber|1569|L|hymn writer|(paul )?\beber\b
+Michael Weiße|1534|M|hymn writer|michael weisse
+Nikolaus Herman|1561|L|hymn writer|(nikolaus|nicolas|nik\.|n\.) hermann?
+Adam Reusner|c. 1575|E|hymn writer|adam reusner
+Konrad Hubert|1577|E|hymn writer|konrad hubert
+Luis and others: Spanish Lutherans burned|1559|L|martyr|spanish lutherans burned|luth\. burnt in spain
+Augustino Cazalla|1559|E|martyr|aug(\.|ustin) ?cazalla
+Petrus Carnesecchi|1567|E|martyr|(petrus|pietro) carnesecchi
+Aonio Paleario|1570|E|martyr|(aonio |a\. )?paleario
+Gian Luigi Pascale|1560|W|martyr|(luigi pasquali|ludw\. ?paschali|l\. paschali|pascale martyred)
+Jean Vallière|1523|E|martyr|jean valliere
+Peter Brully|1545|R|martyr|peter brull(y|ius)
+John Fisher|1535|C|martyr|john fisher
+Ernst Moritz Arndt|1860|L|hymn writer|(ernst moritz|e\. ?m\.) arndt
+E. L. Arndt|1929|L|missionary|e\. ?l\. arndt
+Johann Arndt|1621|L|writer|(johann |joh\. ?|john |j\. )?arndt?\b
+Jakob Böhme|1624|L|writer|(jakob|jacob) b(oe|o)hme
+Philipp Nicolai|1608|L|hymn writer|(philipp |philip |phil\. |p\. )?ni(c|k|ck)olai(?! freder)(?! grundt)(?! severin)
+Johann Heermann|1647|L|hymn writer|(johann|joh\. ?|john|j\.) ?heermann?\b
+Paul Gerhardt|1676|L|hymn writer|(paul|p\.|paulus) gerhardt?
+Johann Gerhard|1637|L|theologian|(johann |joh\. |jno\. |john |j\. |joh )?gerhard\b(?! uhl)(?! ters)
+Martin Rinckart|1649|L|hymn writer|(martin |m\. )?rin(c)?k(h)?art
+Valerius Herberger|1627|L|preacher|(valerius |val\. ?|v\. )herberger
+Heinrich Schütz|1672|L|composer|(heinrich|h\.) schutz
+Johann Hermann Schein|1630|L|composer|(j\. ?j\.|joh\. herm\.) schein
+Johann Crüger|1662|L|composer|(johann|j\.) cru(e)?ger|johann kruger
+Johannes Eccard|1611|L|composer|johann(es)? eccar[td]
+Leonhard Lechner|1606|L|composer|leonhard lechner
+Johann Steurlein|1613|L|composer|j\. steuerlein
+Georg Neumark|1681|L|hymn writer|(georg|george|g\.) neumark
+Johann Rist|1667|L|hymn writer|(johann|john|j\.) rist\b
+Simon Dach|1659|L|hymn writer|(simon|sim\.) dach
+Heinrich Albert|1651|L|composer|(heinrich|heinr\.|h\.) al?bert
+Paul Fleming|1640|L|hymn writer|(paul )?flemm?ing(?!, rev)
+Josua Stegmann|1632|L|hymn writer|(josua|joshua) stegmann
+Matthäus Apelles von Löwenstern|1648|L|hymn writer|(matthaus )?(apelles )?(von |a\. )l(oe|o|oe)wenstern
+Michael Schirmer|1673|L|hymn writer|michael schirmer
+Johann Matthäus Meyfart|1642|L|hymn writer|(johann matthaus|joh\. matth\.|j\. ?m\.) m[ea]yfart
+Andreas Gryphius|1664|L|hymn writer|andr\. gryphius
+Martin Opitz|1639|X|writer|(martin )?opitz
+Johann Scheffler (Angelus Silesius)|1677|C|hymn writer|joh\. scheffler
+Ernst Christoph Homburg|1681|L|hymn writer|ernst c\. homburg
+Georg Weissel|1635|L|hymn writer|georg weissel
+Johann Franck|1677|L|hymn writer|johann franck
+Salomo Franck|1725|L|hymn writer|(salomo|sal\.) franc?k
+Michael Franck|1667|L|hymn writer|(michael|mich\.) franc?k
+Martin Schalling|1608|L|hymn writer|martin sch[ae]lling
+Martin Moller|1606|L|hymn writer|martin moller
+Ludwig Helmbold|1598|L|hymn writer|l\. hemboldt
+Cyriakus Schneegaß|1597|L|hymn writer|cyriacus schneegass
+Luise Henriette of Brandenburg|1667|R|hymn writer|(electress )?(luise|louise) (henriett[ae]|henr\.|hen\.)( v\. brand(en)?b(ur)?g\.?)?
+Aemilie Juliane of Schwarzburg-Rudolstadt|1706|L|hymn writer|(amilie|a\.) juliane( von schwarzburg-rudolstadt)?
+Christian Scriver|1693|L|preacher|(christian |chr\. )?scriver
+Heinrich Müller|1675|L|preacher|(heinrich|h\.) muller\b
+Joachim Lütkemann|1655|L|preacher|joach\. lutkemann
+Johann Michael Dilherr|1669|L|theologian|j\. ?m\. dill?herr
+Johann Conrad Dannhauer|1666|L|theologian|(j\. ?c\.|konr\.) dannhauer
+Balthasar Schupp|1661|L|preacher|joh\. balth\. schuppius
+Johann Quirsfeld|1686|L|preacher|joh\. quirsfeld
+Johann Saubert|1646|L|preacher|joh\. saubert
+Georg Calixt|1656|L|theologian|georg calixt
+Salomon Glassius|1656|L|theologian|(sal\. )?glassius
+Nikolaus Hunnius|1643|L|theologian|(nikolaus|nik\.|n\.) hunnius
+Aegidius Hunnius|1603|L|theologian|(agidius|a\.) hunnius
+Leonhard Hutter|1616|L|theologian|(leonh\.|l\.) hutter
+Polykarp Leyser|1610|L|theologian|polykarp leyser
+Matthias Hafenreffer|1619|L|theologian|hafenreffer
+Matthias Hoë von Hoënegg|1645|L|theologian|hoe (v\.|von) hoenegg
+Balthasar Meisner|1626|L|theologian|balth\. meisner
+Balthasar Mentzer|1627|L|theologian|balth\. mentzer
+Johann Hülsemann|1661|L|theologian|joh\. hulsemann
+Johannes Tarnow|1629|L|theologian|joh\. tarnov
+Abraham Calov|1686|L|theologian|(abraham|ab\.) calo[vw]
+Johannes Andreas Quenstedt|1688|L|theologian|(johannes andreas |j\. ?a\. |a\. )?quenstedt
+Johann Wilhelm Baier|1695|L|theologian|j\. ?w\. baier
+David Hollaz|1713|L|theologian|david hollatz
+Sebastian Schmidt|1696|L|theologian|sebastian schmidt
+Johann Benedikt Carpzov|1699|L|theologian|joh\. ben\. carpzov
+Johann Gottlob Carpzov|1767|L|theologian|j\. ?g\. carpzov
+Kaspar Sagittarius|1694|L|theologian|(kasp\. )?sagittarius
+Veit Ludwig von Seckendorff|1692|L|scholar|(v\. ?l\.|veit l\. ?)( von| v\.)? ?seckendorf
+Ahasverus Fritsch|1701|L|hymn writer|a\. fritsch
+Michael Walther|1662|L|theologian|(michael|mich\.) walther
+Ernst the Pious, Duke of Saxe-Gotha|1675|L|ruler|(herz\. )?(ernst|e\.)( der| d\.) fromme
+Gustavus Adolphus|1632|L|ruler|(gustavus|gust\.|gustav)( ii\.)? ad(olphus|olph|olf|l\.)( at lutzen| bei lutzen)?|^gustav(us)?$
+Axel Oxenstierna|1654|L|ruler|oxenstierna
+Oliver Cromwell|1658|R|ruler|(oliver )?cromwell
+Johannes Kepler|1630|L|scholar|(johannes |john )?kepler
+Nicolaus Copernicus|1543|C|scholar|(nicolaus )?copernicus
+Hugo Grotius|1645|R|scholar|hugo grotius
+Johann Amos Comenius|1670|M|bishop|((joh(ann|\.)?|j\.|john) )?amos comenius
+Joachim Neander|1680|R|hymn writer|joachim neander
+August Neander|1850|L|scholar|(joh\. a\. w\.|j\. ?a\. ?w\.) neander
+Michael Neander|1595|L|scholar|mich\. neander
+Gerhard Tersteegen|1769|R|hymn writer|(gerhard |gerh\. |g\. )?tersteegen
+Philipp Jakob Spener|1705|L|theologian|(philipp jakob |phil\. ?j\. |ph\. ?j\. ?|j\. )?spener\b(?! ord)
+Kaspar Schade|1698|L|hymn writer|caspar schade
+August Hermann Francke|1727|L|theologian|(august hermann |aug\. ?herm\. |augustus h\. |august h\. |a\. ?h\. ?)franc?ke[s]?
+Carl Hildebrand von Canstein|1719|L|layperson|(baron |frhr\. v\. |h\. von |karl h\. von )[ck]anstein
+Johann Anastasius Freylinghausen|1739|L|hymn writer|(j\. ?a\. |anastasius )?freylinghausen
+Karl Heinrich von Bogatzky|1774|L|hymn writer|(k\. ?)?h\. v\. bogatzky
+Christian Friedrich Richter|1711|L|hymn writer|chr\. fr\. richter
+Johann Jakob Rambach|1735|L|hymn writer|(joh\. ?j\.|j\. jak\.) rambach
+Gottfried Arnold|1714|L|hymn writer|(gottfried|gottfr\.) ?arnold
+Samuel Rodigast|1708|L|hymn writer|(samuel|sam\.) rodigast
+Christian Weise|1708|L|hymn writer|chr\. weise
+Friedrich Christoph Oetinger|1782|L|theologian|(friedrich christoph|friedr\. ?ch\.) ?oetinger
+Philipp Friedrich Hiller|1769|L|hymn writer|(philipp friedrich|phil\. ?friedr\.) ?hiller
+Ernst Gottlieb Bengel|1826|L|theologian|e\. ?g\. bengel
+Johann Albrecht Bengel|1752|L|theologian|(johann albrecht |joh\. albr\. |j\. ?a\. |joh\. )?bengel
+Johann Jakob Moser|1785|L|hymn writer|joh\. ?ja[ck]\. ?moser
+Georg Konrad Rieger|1743|L|preacher|g\. ?k\. rieger
+Karl Heinrich Rieger|1791|L|preacher|karl h\. rieger|h\. rieger( d\. jungere zu stuttgart)?
+Johann Friedrich Flattich|1797|L|preacher|(johann friedrich|joh\. fr\.|j\. fr\.) flattich
+Christoph Karl Ludwig von Pfeil|1784|L|hymn writer|chr\. ?k\. ?l\. v\. pfeil
+Valentin Ernst Löscher|1749|L|theologian|(valentin ernst|val\. ernst|val\. e\.|v\. ?e\.) loscher
+Ernst Salomon Cyprian|1745|L|theologian|(ernst sal\.|e\. ?s\.) cyprian
+Erdmann Neumeister|1756|L|hymn writer|(erdmann|erdm\.|e\.) neumeister
+Benjamin Schmolck|1737|L|hymn writer|(benjamin |b\. )?schmolck
+Johann Andreas Rothe|1758|L|hymn writer|johann andreas rothe
+Johann Friedrich Starck|1756|L|writer|j\. fr\. starck
+Johann Sebastian Bach|1750|L|composer|(johann sebastian|johann seb\.|joh\. sebastian|joh\. seb\.|j\. ?s\.|j\. seb\.) ?bach\b
+George Frideric Handel|1759|L|composer|(george? (frideric |frederick? |fr\. |f\. )|geo\. ?f\. |g\. ?f\. )h[ae]ndel
+Joseph Schaitberger|1733|L|confessor|(jos\.|j\.) schaitberger
+The Salzburg exiles|1731–34|L|group|(die )?evang(\.|elischen) ?salzburger
+Samuel Urlsperger|1772|L|pastor|sam\. urlsperger
+Johann Martin Boltzius|1765|L|pastor|j\. ?m\. boltzius
+Bartholomäus Ziegenbalg|1719|L|missionary|(bartholomaeus |bartholomaus |bartolomaus |barth\. ?|b\. )?ziegenbalg
+Christian Friedrich Schwartz|1798|L|missionary|(christian friedrich |christian frederick |chr\. ?fr\. ?|chr\. ?f\. |c\. ?f\. |rev\. |f\. ?c\. )schwart?z\b( landet in indien)?
+Hans Egede|1758|L|missionary|hans egede
+Thomas von Westen|1727|L|missionary|(thomas|th\.|t\.) (von|v\.) westen
+Rasmus Jensen|1620|L|missionary|rasmus jensen
+Johannes Campanius|1683|L|missionary|(joh\.|j\.) campanius
+Reorus Torkillus|1643|L|pastor|torkillus
+Justus Falckner|1723|L|pastor|(justus )?falckner
+Erik Björk|1740|L|pastor|(erik|e\.) bjork
+Heinrich Melchior Mühlenberg|1787|L|pastor|(henry melchior|heinrich melchior|heinr\. melch\.|h\. ?m\.|h\.? m) m(u|ue)hlenberg
+Mrs. Anna Maria Mühlenberg|1802|L|layperson|mrs\. h\. ?m\. muhlenberg
+Heinrich Ernst Mühlenberg|1815|L|pastor|h\. ?e\. muhlenberg
+William Augustus Muhlenberg|1877|A|priest|william augustus muhlenberg
+Peter Brunnholz|1757|L|pastor|brunnholtz
+Wilhelm Christoph Berkenmeyer|1751|L|pastor|w\. ?c\. berc?ken?meyer
+Nikolaus Ludwig von Zinzendorf|1760|M|bishop|(nikolaus von|nicolaus ludwig von|(count )?n\. ?l\.( von)?|nicholas lewis,?( count)?|n\.|graf(en)?) zinzendorf|\bzinzendorf\b
+August Gottlieb Spangenberg|1792|M|bishop|(august gottlieb|gottlieb august|a\. ?g\.) ?spangenberg|\bspangenberg\b
+Peter Böhler|1775|M|bishop|(petrus|peter) bohler
+David Nitschmann|1772|M|bishop|david nitschmann
+David Zeisberger|1808|M|missionary|david zeisberger
+Luke of Prague|1528|M|bishop|luke of prague
+Georg Israel|1588|M|bishop|georg israel
+Petrus Herbert|1571|M|hymn writer|petrus herbert
+Johann Georg Hamann|1788|L|writer|(johann georg|j\. ?g\.) hamann
+Matthias Claudius|1815|L|writer|(matthias|matthew|matth\.) ?claudius|klaudius, der wandsbecker bote|klaudius
+Friedrich Gottlieb Klopstock|1803|L|hymn writer|(friedrich gottlieb|friedr\. gottl\.|f\. ?g\.) klopstock
+Christian Fürchtegott Gellert|1769|L|hymn writer|(christian furchtegott|c\. ?f\.) gellert
+Johann Gottfried Herder|1803|L|writer|j\. ?g\. herder
+Johann Kaspar Lavater|1801|R|pastor|j\. ?c\. lavater
+Ehrenfried Liebich|1780|L|hymn writer|(ehrenfried|e\.) liebich
+Ernst Gottlieb Woltersdorf|1761|L|hymn writer|(e\. ?g\.|ernst ?g\.) woltersdorf
+Karl Bernhard Garve|1841|M|hymn writer|garve
+Johann Friedrich Oberlin|1826|L|pastor|((johann friedrich|friedrich|j\. ?f\.) ?)?oberlin\b(?! zieht)
+Johann Heinrich Pestalozzi|1827|R|educator|(j\. ?h\. )?pestalozzi
+Hans Nielsen Hauge|1824|L|layperson|(hans nielsen|h\. nielsen) hauge
+Johannes Daniel Falk|1826|L|layperson|(johannes daniel|joh\.) falk
+Christoph von Schmid|1854|C|writer|christ\. ?schmid
+Johann Michael Sailer|1832|C|bishop|j\. ?m\. sailer
+Martin Boos|1825|C|priest|(martin )?boos
+Johannes Goßner|1858|L|missionary|(johannes evangelista |john |j\. ?e\. )?gossner
+Claus Harms|1855|L|pastor|(claus|klaus|k\.) harms
+Ludwig Harms|1865|L|pastor|(ludwig|ludw\.|l\.) harms|\bharms\b
+Baron Hans Ernst von Kottwitz|1843|L|layperson|hans ernst von kottwitz|baron v\. kottwitz
+Friedrich Schleiermacher|1834|R|theologian|(friedrich |fr\. )?schleiermacher
+Friedrich August Tholuck|1877|L|theologian|(friedrich august|f\. ?a\. ?g\.|a\.) tholuck
+Ernst Wilhelm Hengstenberg|1869|L|theologian|(e\. ?w\. )?hengstenberg
+Ludwig Hofacker|1828|L|preacher|(ludwig|l\.) hofacker
+Wilhelm Hofacker|1848|L|preacher|(wilhelm|wilh\.) hofacker
+Albert Knapp|1864|L|hymn writer|albert knapp
+Philipp Spitta|1859|L|hymn writer|(ph\. )?spitta
+Karl Gerok|1890|L|hymn writer|karl( v\.)? gerok
+Gustav Knak|1878|L|hymn writer|(gustav|g\.|gustav f\.) knak
+Johann Christoph Blumhardt|1880|L|pastor|johann christoph blumhardt
+Christoph Blumhardt|1919|L|pastor|(?<!johann )christoph blumhardt
+Christian Gottlieb Blumhardt|1838|L|pastor|chr\. ?g\. blumhardt
+Wilhelm Löhe|1872|L|pastor|((johann|j\.) ?(konrad|k\.|k)?,? ?(wilhelm)?|j k wilhelm|wilhelm|wilh\.|w\.) ?l(oe|o)he
+Johannes Deindörfer|1907|L|pastor|(joh\.|j\.) deind(oe|o)rfer
+August Vilmar|1868|L|theologian|(august|a\. ?f\. chr\.) vilmar
+Johann Hinrich Wichern|1881|L|social reformer|johann hinrich wichern|joh\. hin\w*\.? wichern
+Theodor Fliedner|1864|L|social reformer|(theodor|theo\.) fliedner
+Friedrich von Bodelschwingh the Elder|1910|L|social reformer|friedrich von bodelschwingh|(?<!fritz )\bv\. bodelschwingh
+Friedrich von Bodelschwingh the Younger|1946|L|social reformer|fritz von bodelschwingh
+Amalie Sieveking|1859|L|social reformer|amalie sieveking
+Emil Frommel|1896|L|preacher|emil frommel
+Max Frommel|1890|L|preacher|max frommel
+Adolf Stöcker|1909|L|preacher|(adolf|ad\.) stocker
+Ludwig Ihmels|1933|L|bishop|ludwig ihmels
+Gerhard Uhlhorn|1901|L|theologian|(gerhard |abt )?uhlhorn
+Ludwig Nommensen|1918|L|missionary|(ludwig|l\.) nommensen
+Karl Gützlaff|1851|L|missionary|(karl f\. ?a\. |f\. ?a\. |c\. )?gu(e)?tzlaff
+Karl Graul|1864|L|missionary|karl graul
+John Christian Frederick Heyer|1873|L|missionary|(john christian frederick |c\. ?f\. |j\. )?heyer(?!s)\b
+Lars Olsen Skrefsrud|1910|L|missionary|lars olsen skrefsrud
+Onesimos Nesib|1931|L|missionary|onesimos nesib
+Nikolai Frederik Severin Grundtvig|1872|L|hymn writer|(nikolai frederik severin|nikolai|n\. ?f\.( s\.)?) grundtvig
+Søren Kierkegaard|1855|L|writer|soren( aabye)? kierkegaard
+Johan Olof Wallin|1839|L|hymn writer|johan olof wallin
+Jiří Třanovský|1637|L|hymn writer|(jiri|georg|juraj) tranovs[kc][yi]us?|jiri tranovsky
+Nathan Söderblom|1931|L|bishop|nathan soderblom
+Eivind Berggrav|1959|L|bishop|eivind berggrav
+Kaj Munk|1944|L|martyr|kaj munk
+Dag Hammarskjöld|1961|L|layperson|dag hammarskjold
+Albert Schweitzer|1965|L|missionary|albert schweitzer
+Elizabeth Fedde|1921|L|social reformer|elizabeth fedde
+Clara Maass|1901|L|layperson|clara maass
+Dietrich Bonhoeffer|1945|L|martyr|dietrich bonhoeffer
+Traugott Hahn|1919|L|martyr|traugott hahn
+Mathilda Wrede|1928|L|social reformer|math?ilda wrede
+Paul Schneider|1939|R|martyr|paul schneider
+Bo Giertz|1998|L|bishop|bo giertz
+Hermann Sasse|1976|L|theologian|hermann sasse
+Hermann Bezzel|1917|L|theologian|hermann (v\. )?bezzel
+Ludwig Richter|1884|X|artist|ludwig richter
+Rembrandt|1669|R|artist|rembrandt( van rijn)?
+John Coleridge Patteson|1871|A|martyr|(martyrdom of )?(john )?coleridge patteson( and his companions)?|patteson
+Martyrs of Uganda (Charles Lwanga and companions)+Janani Luwum|1885–87|A|martyr|(the )?martyrs of uganda and janani luwum
+Janani Luwum|1977|A|martyr|janani( jakaliya)? luwum
+Martyrs of Uganda (Charles Lwanga and companions)|1885–87|C|martyr|(the )?martyrs of uganda|charles lwanga and his companions
+Martyrs of Japan|1597|C|martyr|(the )?martyrs of japan|paul miki
+Martyrs of Papua New Guinea|1942–45|A|martyr|(the )?martyrs of (papua )?new guinea|lucian tapiedi
+Martyrs of the Melanesian Brotherhood|2003|A|martyr|(the )?(seven )?martyrs of (the )?melanesian? ?(brotherhood)?
+Martyrs of Korea|1801–66|C|martyr|martyrs of korea
+James Hannington|1885|A|martyr|(martyrdom of )?(james )?hannington( and his companions)?
+Bernard Mizeki|1896|A|martyr|bernard( mizeki|, mizeki)
+Manche Masemola|1928|A|martyr|manche masemola
+Lancelot Andrewes|1626|A|bishop|lancelot andrewes
+George Herbert|1633|A|hymn writer|george herbert
+John Donne|1631|A|writer|(john )?donne
+Nicholas Ferrar|1637|A|monastic|nicholas ferrar
+Richard Hooker|1600|A|theologian|(richard )?hooker
+William Laud|1645|A|bishop|(martyrdom of )?(william )?laud
+Charles I|1649|A|martyr|(king )?charles (i|stuart|martyr|of england|the martyr)\b.*|king charles( the)? martyr|charles,? (king and martyr|king martyr|king|martyr)\b.*
+Jeremy Taylor|1667|A|bishop|(jeremy|jer\.) taylor
+Thomas Ken|1711|A|bishop|(thomas )?\bken\b
+John Cosin|1672|A|bishop|john cosin
+Thomas Traherne|1674|A|writer|thomas traherne
+Henry Vaughan|1695|A|writer|henry vaughan
+John Bunyan|1688|B|writer|john bunyan
+George Fox|1691|Q|preacher|george fox
+William Penn|1718|Q|ruler|(wilhelm|william) penn
+Richard Baxter|1691|R|theologian|richard baxter
+John Milton|1674|R|writer|john milton
+Thomas Bray|1730|A|missionary|thomas bray
+Joseph Butler|1752|A|bishop|joseph butler
+William Law|1761|A|writer|william law
+Samuel Johnson|1784|A|writer|samuel johnson
+Samuel Johnson, Timothy Cutler and Thomas Bradbury Chandler|1772/1765/1790|A|priest|samuel johnson(, priest)?,? (and )?timothy cutler.*
+John Wesley+Charles Wesley|1791|A|preacher|john( wesley)?,? (and|&|und) charles(,| wesley).*?(wesley)?|charles wesley.*and john wesley
+John Wesley|1791|A|preacher|john wesley|^wesley$
+Charles Wesley|1788|A|hymn writer|(charles|chas\.) wesley
+Susanna Wesley|1742|A|layperson|susann?ah? wesley
+Jonathan Edwards|1758|R|theologian|jonathan edwards
+David Brainerd|1747|R|missionary|david brainerd
+John Eliot|1690|R|missionary|john eliot
+Isaac Watts|1748|R|hymn writer|isaac watts
+Samuel Seabury|1796|A|bishop|samuel seabury
+William White|1836|A|bishop|william white
+Charles Simeon|1836|A|priest|charles simeon( of cambridge)?
+Henry Venn|1797|A|priest|henry venn(?! the younger)(?= ?[.,(] ?1797|$)
+Henry Venn+John Venn+Henry Venn the younger|1797|A|priest|henry, john,? and henry venn the younger
+Henry Martyn|1812|A|missionary|henry martyn
+William Wilberforce|1833|A|social reformer|(william |w\. )?wilberforce
+Anthony Ashley Cooper, Lord Shaftesbury|1885|A|social reformer|anthony ashley[- ]cooper
+Hannah More|1833|A|writer|hannah more
+Reginald Heber|1826|A|hymn writer|reginald heber
+John Keble|1866|A|priest|john keble( of oxford)?
+Edward Bouverie Pusey|1882|A|priest|(edward bouverie |e\. ?b\. )?pusey
+John Henry Newman|1890|C|theologian|john henry newman
+John Mason Neale|1866|A|hymn writer|john mason neale
+Catherine Winkworth|1878|A|hymn writer|catherine winkworth
+James DeKoven|1879|A|priest|james de ?koven
+Phillips Brooks|1893|A|bishop|phillips brooks
+George Augustus Selwyn|1878|A|bishop|george( augustus)? selwyn
+Jackson Kemper|1870|A|bishop|jackson kemper
+John Henry Hobart|1830|A|bishop|john henry hobart
+Philander Chase|1852|A|bishop|philander chase
+James Lloyd Breck|1876|A|priest|james lloyd breck
+Absalom Jones|1818|A|priest|absalom jones
+Alexander Crummell|1898|A|priest|alexander crummell
+Enmegahbowh|1902|A|priest|enmegahbowh
+David Pendleton Oakerhater|1931|A|deacon|david pendleton oakerhater
+Samuel Isaac Joseph Schereschewsky|1906|A|bishop|samuel isa\w+ joseph schereschewsky
+Channing Moore Williams|1910|A|bishop|channing moore williams
+Frederick Denison Maurice|1872|A|theologian|frederick denison maurice
+William Reed Huntington|1909|A|priest|william reed huntington
+James Otis Sargent Huntington|1935|A|monastic|james otis sargent huntington
+Constance and her Companions (Martyrs of Memphis)|1878|A|martyr|constance(, (thecla|nun|sister)| and her).*
+Richard Meux Benson|1915|A|monastic|richard meux benson
+Edward King|1910|A|bishop|edward king
+Josephine Butler|1906|A|social reformer|josephine butler
+Octavia Hill|1912|A|social reformer|octavia hill
+Mary Sumner|1921|A|social reformer|mary (summer )?sumner
+Florence Nightingale|1910|A|social reformer|florence nightingale
+Elizabeth Fry|1845|Q|social reformer|eli[sz]abeth fry
+Edith Cavell|1915|A|layperson|edith cavell
+Evelyn Underhill|1941|A|writer|evelyn underhill
+William Temple|1944|A|bishop|william temple
+Charles Henry Brent|1929|A|bishop|charles henry brent
+Clive Staples Lewis|1963|A|writer|(clive staples|c\. ?s\.) lewis
+Geoffrey Studdert Kennedy|1929|A|priest|geoffrey studdert kennedy
+Vedanayagam Samuel Azariah|1945|A|bishop|(vedanayagam )?samuel azariah
+Apolo Kivebulaya|1933|A|missionary|apolo kivebulaya( of uganda)?
+Ini Kopuria|1945|A|monastic|ini kopuria
+Florence Li Tim-Oi|1992|A|priest|florence li tim[- ]oi
+Thomas Gallaudet and Henry Winter Syle|1902/1890|A|priest|thomas gallaudet.*henry winter syle
+Kamehameha and Emma of Hawaii|1863/1885|A|ruler|kamehameha and emma.*
+Charles Inglis|1816|A|bishop|charles inglis
+Robert McDonald|1913|A|missionary|robert mcdonald
+Henry Budd|1875|A|missionary|henry budd
+John Horden|1893|A|bishop|john horden
+Edmund James Peck|1924|A|missionary|edmund james peck
+Robert Machray|1904|A|bishop|robert machray
+William Grant Broughton|1853|A|bishop|william grant broughton
+Samuel Marsden|1838|A|missionary|samuel marsden
+Jonathan Myrick Daniels|1965|A|martyr|jonathan myrick daniels
+Hiram Kano|1988|A|priest|hiram hisanori kano
+Ignatius of Loyola|1556|C|monastic|(ignatius of |ignatius |ignaz von )loyola|^ignatius(?=\. 1556)
+Francis Xavier|1552|C|missionary|francis xavier
+Teresa of Ávila|1582|C|monastic|teresa( of avila|, teacher.*|$)
+John of the Cross|1591|C|monastic|john of the cross
+Francis de Sales+Jane Frances de Chantal|1622|C|bishop|francis de sales.*jane.*chantal
+Francis de Sales|1622|C|bishop|(francis|franz) (de|of|von) sales
+Vincent de Paul+Louise de Marillac|1660|C|priest|vincent de paul.*marillac
+Vincent de Paul|1660|C|priest|(vincent de|vinzenz von) paul
+Martin of Porres|1639|C|monastic|martin (de|of) porres
+Bartolomé de las Casas|1566|C|bishop|(bartolome (de )?)?las casas
+Philip Neri|1595|C|priest|philip neri
+Peter Claver|1654|C|priest|peter claver
+Blaise Pascal|1662|C|writer|blaise pascal
+Juana Inés de la Cruz|1695|C|monastic|juana ines de la cruz
+Kateri Tekakwitha|1680|C|layperson|kateri tekakwitha
+Jean de Brébeuf and companions|1649|C|martyr|jean de brebeuf.*(?=, missionaries|$)
+Elizabeth Ann Seton|1821|C|monastic|elizabeth ann seton
+John Vianney|1859|C|priest|(jean-baptiste|jean|johannes maria|john baptist|john) vianney
+John Bosco|1888|C|priest|john bosco
+Thérèse of Lisieux|1897|C|monastic|therese of lisieux
+Charles de Foucauld|1916|C|monastic|charles de foucauld
+Miguel Agustín Pro|1927|C|martyr|miguel agustin pro
+Maximilian Kolbe|1941|C|martyr|maximili(an|en) kolbe
+Edith Stein|1942|C|martyr|edith stein
+Óscar Romero|1980|C|martyr|oscar( arnulfo)? romero(, .*companions.*)?
+Teresa of Calcutta|1997|C|monastic|teresa of calcutta
+Josephine Bakhita|1947|C|monastic|(josephine margaret )?bakhita
+Damien and Marianne Cope of Hawaii|1889/1918|C|missionary|damien.*marianne.*
+Paul Couturier|1953|C|priest|paul couturier
+Tikhon|1925|O|bishop|tikhon
+Seraphim of Sarov|1833|O|monastic|seraphim(,.*sarov| of sarov).*
+Herman of Alaska|1837|O|missionary|herman( of alaska|, .*alas).*
+Innocent of Alaska|1879|O|missionary|innocent of alaska
+Maria Skobtsova|1945|O|martyr|maria skobtsova
+Toyohiko Kagawa|1960|R|social reformer|toyohiko kagawa|kagawa toyohiko
+Sadhu Sundar Singh|1929|A|missionary|(sadhu )?sundar singh
+Pandita Ramabai|1922|A|social reformer|pandita (mary )?ramabai
+David Livingstone|1873|R|missionary|(david )?livingstone
+William Carey|1834|B|missionary|(william|w\.) carey
+William Booth+Catherine Booth|1912|Me|preacher|william and catherine booth
+William Booth|1912|Me|preacher|william booth
+Harriet Tubman|1913|Me|social reformer|harriet( ross)? tubman
+Sojourner Truth|1883|Me|social reformer|sojourner truth
+Elizabeth Cady Stanton|1902|X|social reformer|elizabeth cady stanton
+Seattle|1866|C|layperson|seattle
+Howell Harris|1773|A|preacher|howell harris
+Griffith Jones|1761|A|priest|griffith jones
+Thomas Burgess|1837|A|bishop|thomas burgess
+Ann Griffiths|1805|Me|hymn writer|ann griffiths
+William Williams (Pantycelyn)|1791|Me|hymn writer|william williams
+Allen Gardiner|1851|A|missionary|all?[ae]n gardiner
+Alexander Penrose Forbes|1875|A|bishop|alexander penrose forbes
+Patrick Forbes and the Aberdeen Doctors|1635|A|bishop|patrick forbes.*
+Robert Leighton|1684|A|bishop|robert leighton
+John Skinner and John Skinner|1807/1816|A|priest|john skinner.*john skinner.*
+John Williams|1839|R|missionary|john williams
+Adoniram Judson|1850|B|missionary|(adoniram|a\.) judson
+Robert Moffat|1883|R|missionary|robert moffat
+Alexander Mackay|1890|A|missionary|alex\. mackay
+Charles Haddon Spurgeon|1892|B|preacher|(charles haddon|ch\. ?h\.) spurgeon
+James Montgomery|1854|M|hymn writer|(james|jas\.) montgomery
+William Cowper|1800|A|hymn writer|(william|wm\.) cowper
+Joseph Addison|1719|A|hymn writer|(joseph|jos\.) addison
+Augustus Toplady|1778|A|hymn writer|a\. ?m\. toplady
+Henry Francis Lyte|1847|A|hymn writer|h\. fr\. lyte
+Robert Raikes|1811|A|layperson|robert raikes
+Dwight Lyman Moody|1899|R|preacher|(dwight liman|l\.) moody
+William Passavant|1894|L|social reformer|(william|w\. ?a\.) passavant
+Carl Ferdinand Wilhelm Walther|1887|L|pastor|(c\.?|carl) ?f\.? ?w\.? walther
+Otto Hermann Walther|1841|L|pastor|o\. ?h\. walther
+Friedrich Wyneken|1876|L|pastor|(friedrich|f\. ?c\. ?d\.) wynec?ken
+Friedrich August Crämer|1891|L|pastor|(friedrich a\.|august|friedrich august) cramer
+Wilhelm Sihler|1885|L|pastor|(wm\.|w\.) sihler
+Ernst Gerhard Wilhelm Keyl|1872|L|pastor|e\. ?g\. ?w\. keyl
+Gotthold Heinrich Löber|1849|L|pastor|g\. ?h\. l(oe|o)ber
+Johann Friedrich Bünger|1882|L|pastor|j\. ?f\. bunger
+Ottomar Fürbringer|1892|L|pastor|(ottomar|o\.) furbringer
+Theodor Brohm|1881|L|pastor|j\. th(eo)?\. brohm
+Georg Stöckhardt|1913|L|theologian|(k\. )?(georg|geo\.) stockhardt
+Franz Pieper|1931|L|theologian|franz( a\. ?o\.)? pieper
+Reinhold Pieper|1920|L|theologian|r\. pieper
+Friedrich Lochner|1902|L|pastor|(friedrich|f\.) lochner
+Johannes Andreas August Grabau|1879|L|pastor|j\. ?a\. ?a\. grabau
+Johann Adam Ernst|1895|L|pastor|j\. adam ernst
+Ferdinand Sievers|1893|L|pastor|(ferdinand|g\. ?e\. ?c\. fer\.) sievers
+Martin Stephan|1846|L|pastor|martin stephan
+Adolf Hoenecke|1908|L|theologian|adolf ho(e)?necke
+Ulrik Vilhelm Koren|1910|L|pastor|(u\. ?v\.|ulrik vilhelm) koren
+Herman Amberg Preus|1894|L|pastor|h\. ?a\. preus
+Jakob Aall Ottesen|1904|L|pastor|j\. ?a\. ottesen
+Matthias Loy|1915|L|theologian|(matthias |matth\. )?loy
+Paul Henkel|1825|L|pastor|paul henkel
+David Henkel|1831|L|pastor|david henkel
+Charles Porterfield Krauth|1883|L|theologian|(charles porterfield|c\. ?p\.) krauth(?!,? sr)
+Revere Franklin Weidner|1915|L|theologian|(revere franklin|r\. ?f\.) weidner
+Henry Eyster Jacobs|1932|L|theologian|(henry eyster |h\. ?e\. )jacobs
+Gottfried Fritschel|1889|L|theologian|(gottfr\.|g\.|gottfried) fritschel
+Sigmund Fritschel|1900|L|theologian|(sigm\.|s\.) fritschel
+Tuve Nilsson Hasselquist|1891|L|pastor|t\. ?n\. hasselquist
+Lars Paul Esbjörn|1870|L|pastor|l\. ?p\. esbjorn
+Joseph Augustus Seiss|1904|L|pastor|j\. ?a\. seiss
+Beale Melanchthon Schmucker|1888|L|pastor|b\. ?m\. schmucker
+Justus Heinrich Christian Helmuth|1825|L|pastor|j\. ?h\. ?c\. helmuth
+Johann Friedrich Handschuh|1764|L|pastor|j\. ?f\. handschuh
+Johann Christoph Kunze|1807|L|pastor|john chr\. kunze
+Ernst Ludwig Hazelius|1853|L|theologian|hazelius
+Jehu Jones|1852|L|pastor|jehu jones
+Carl Heinrich Ludwig Schütte|1926|L|pastor|c\. ?h\. ?l\. schutte
+Moritz Bräuninger|1860|L|martyr|(indianermiss\. )?(m\. )?brauninger( ermordet|, miss\.?.*)?
+Selim Jalmari Laurikkala|1947|L|pastor|selim jalmari laurikkala
+Julius Köstlin|1902|L|theologian|(julius|jul\.) kostlin
+Gottfried Thomasius|1875|L|theologian|(g\.|gottfr\.|gottfried) thomasius
+Christoph Ernst Luthardt|1902|L|theologian|(chr\. ernst|c\. ?e\.) luthardt
+Gottfried Wilhelm Leibniz|1716|L|scholar|(gottfried wilhelm )?leibni[tz]z?
+Leonhard Euler|1783|R|scholar|leonhard euler
+Emanuel Swedenborg|1772|X|writer|emanuel swedenborg
+Johann Peter Hebel|1826|L|writer|(johann peter|joh\. pet\.) hebel
+Isaac Le Febvre|1702|R|martyr|isaa[ck] le febv?re
+Matthias Désubas|1746|R|martyr|(matthias|matth\.) ?desubas
+Alexandre Roussel|1728|R|martyr|(alexander|a\.) roussel( martyred)?
+Paul Rabaut|1794|R|pastor|paul rabaut|p\. ?rabaut/a\. ?rel\. ?fr\.?
+James Guthrie|1661|R|martyr|jacob guthrie
+Hugh M'Kail|1666|R|martyr|hugh m'kail
+The Five Martyrs of Lyon (1553)|1553|R|martyr|die funf martyrer von lyon|5 mart\. ?von laus\.?
+The Five Martyrs of Geneva (1555)|1555|R|martyr|5 mart\. ?v\. ?genf
+The 27 executed at Prague|1621|H|martyr|27 mart\. ?in prag|twenty-seven prominent patriots.*|prager blutgericht|execution of 27.*
+The martyrs of Thorn (Toruń)|1724|L|martyr|(blutzeugen des )?thorner blut(bad|bat|gerichts?)
+Dorothy L. Sayers|1957|A|writer|dorothy l\. sayers
+John Newton|1807|A|hymn writer|john newton
+Christina Rossetti|1894|A|hymn writer|christina rossetti
+Gottfried von Hamelle (Godefroy de Hamelle)|1552|R|martyr|gottfried v\. ?hamelle
+Jacob van Loo (Jacob vom Loh)|1561|R|martyr|jacob vom loh
+Richard Le Fèvre|1554|R|martyr|richard le feure
+Jane Frances de Chantal|1641|C|monastic|jane( frances)? de chantal
+Louise de Marillac|1660|C|monastic|louise de marillac
+Catherine Booth|1890|Me|preacher|catherine booth
+John Venn|1813|A|priest|xxnone1
+Henry Venn the younger|1873|A|priest|xxnone2
+Charles Philip Krauth|1867|L|pastor|c\. ?p\. krauth,? sr\.?
+Michael Jacobs|1871|L|theologian|m\. jacobs
+John XXIII|1963|C|bishop|john xxiii
+Charles Gore|1932|A|bishop|charles gore
+Margaret Ward+Margaret Clitherow+Anne Line|1588|C|martyr|margaret ward, margaret clitherow,? and anne line
+Margaret Ward|1588|C|martyr|margaret ward
+Margaret Clitherow|1586|C|martyr|margaret clitherow
+Anne Line|1601|C|martyr|anne line
+Agnes Tsao Kou Ying+Agatha Lin Zhao+Lucy Yi Zhenmei|1856|C|martyr|agnes tsao kou ying, agatha lin zhao,? and lucy yi zhenmei
+Agnes Tsao Kou Ying|1856|C|martyr|xxnone3
+Agatha Lin Zhao|1858|C|martyr|xxnone4
+Lucy Yi Zhenmei|1862|C|martyr|xxnone5
+Amelia Bloomer|1894|A|social reformer|amelia bloomer
+Peter Williams Cassey and Anna Besant Cassey|1917/1875|A|priest|peter williams cassey.*anna besant cassey
+Olaudah Equiano|1797|A|writer|olaudah equiano
+Thomas Clarkson|1846|A|social reformer|thomas clarkson
+Samuel and Henrietta Barnett|1913/1936|A|social reformer|samuel and henrietta barnett
+Martyrs of El Salvador|1980|C|martyr|(the )?martyrs of el salvador
+Martyrs of Kutná Hora|1419–21|H|martyr|martyrs of kutna hora
+Justus Gesenius|1673|L|hymn writer|(justus |j\. )?gesenius
+Ursula Cotta|1511|L|layperson|ursula( v\.| von)? cotta
+Lindel Tsen|1954|A|bishop|(philip )?lindel tsen
+Paul Sasaki|1946|A|bishop|paul( shinji)? sasaki
+Salomo Liscow|1689|L|hymn writer|(salomo|sam\.) liscow
+Roger Schutz (Brother Roger of Taizé)|2005|R|monastic|roger schutz|(brother )?roger of taize
+Gustav Warneck|1910|L|missionary|g\.( a\.)? warneck
+Luise Scheppler|1837|L|layperson|(luise|l\.) scheppler
+Ludwig Schneller|1953|L|missionary|(ludwig|l\.) schneller
+Christian Heinrich Zeller|1860|L|educator|(christian heinrich|c\. ?h\.) zeller
+Elias Schrenk|1913|L|preacher|elias schrenk
+Friedrich Ahlfeld|1884|L|preacher|(f\.|joh\. friedr\.) ahlfeld
+Johann Olearius|1684|L|hymn writer|(joh\.|j\.|johann) olearius( ii\.?)?
+Johann Gottfried Olearius|1711|L|hymn writer|johann gottfried olearius
+Georg Großmann|1897|L|theologian|g\. grossmann
+Samuel Simon Schmucker|1873|L|theologian|s\. ?s\. schmucker
+Friedrich Nachtenhöfer|1685|L|hymn writer|(k\. ?)?f\. nachtenhofer
+Otto Willkomm|1933|L|pastor|o\. willkomm
+Wilhelm Pröhl|1924|L|pastor|(wm\.|wilh\.) proe?hl
+Hēni Te Kirikaramu|1933|A|layperson|heni te kirikaramu.*
+Hēnare Wiremu Taratoa|1864|A|layperson|henare wiremu taratoa.*
+William Porcher DuBose|1918|A|theologian|william porcher dubose
+John West|1845|A|missionary|john west
+George Bell|1958|A|bishop|george bell
+Wilson Carlile|1942|A|preacher|wilson carlile
+Harriet Monsell|1883|A|monastic|harriet monsell
+Charles Kingsley|1875|A|writer|charles kingsley
+Martyrs of the Reformation Era (group day)||X|group|(the )?martyrs of the reformation era
