@@ -1,0 +1,10 @@
+# Own church of persons who stand in no other table: code: names
+C: Augustine Baker; Benedict the African; Chico Mendes; Dorothy Kazel; Dorothy Stang; Dulce de Souza Lopes Pontes; Hélder Câmara; Ita Ford; Jean Donovan; Maura Clarke; J. R. R. Tolkien; G. K. Chesterton; John of God; Marguerite Bourgeoys; Marie of the Incarnation; Mary MacKillop; Peter Chanel; Rose of Lima; Sepé Tiaraju; Suzanne Aubert; Thomas Merton; Thomas Tallis; William Byrd; António Vieira; Ignatius
+O: Elizabeth of Russia; Feofan; Starez Leonid; Twenty-one Martyrs of Libya
+R: Esther John; Eric Liddell; Henry Dunant; Lesslie Newbigin; Mary Slessor; Jane Haining; Hermann Friedrich Kohlbrügge; Antoine Court; Claude Brousson; Johann Marteilhe; Philippina Graveron; Dionysius Peloquin; Carl Heinrich Rappard; Jeremias Gotthelf; Adolf Schlatter; Karolina Utriainen
+B: William "Billy" Graham; Menno Simons; Edward Mote
+Me: Daniel Payne; Frederick Douglass; John Raleigh Mott; Adam Clark
+X: Te Whiti o Rongomai; Crown Prince Sohyeon; Thomas John Barnardo; Hudson Taylor; Martyrs of the Sudan; The Martyrs of the Sudan; Dulce
+L: Friedrich Justus Perels; Paul Blau; Aloys Henhöfer; Samuel Hebich; Friedrich Weißler; Gustav Werner; August Hermann Werner; August Schreiber; Christian Gottlob Barth; Franz Härter; Johann Heinrich Volkening; Johann Michael Hahn; Karl Friedrich Stellbrink; Lars Levi Læstadius; Ludwig Steil; Ludwig Zimmermann; Karoline Fliedner; Martin Kähler; Theophil Wurm; Georg Daniel Teutsch; Werner Sylten; Paul Richter; Eva von Tiele-Winckler; Elsa Brändström; Sixt Karl Kapff; Reinhard Hedinger; Walther Paucker; Marie Schlieps; Marion von Klot; Karl Schlau; Xaver Marnitz; Ewald Ovir; Karl Segebrock; Erich Sack; Georg Maus; Heinrich Schröder; Wilhelm Schmidt; Paavo Ruotsalainen; Karl Mez
+E: Angelus Merula; Antonio Herrezuelo; Jan van Woerden; Georg Balthasar; Georg von Ghese; Giovanni Mollio; Leonor de Cisnere; Maria de Bohorques; Matthäus Ulicky; Otto Catelin; Pierre Leclerc; Wilhelm Hoseus; Johann Malleus; The Princes of the Schmalkaldic League
+A: Charlotte Elliott; Cecil Frances Alexander

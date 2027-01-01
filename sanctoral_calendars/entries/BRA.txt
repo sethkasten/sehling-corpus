@@ -1,0 +1,20 @@
+01-24|Francis of Sales||
+01-31|John Bosco||
+02-07|Sepé Tiaraju||
+02-12|Dorothy Stang||
+03-13|Dulce de Souza Lopes Pontes||
+03-24|Óscar Romero||
+06-04|John XXIII||
+07-18|António Vieira||
+07-20|Bartolomé de las Casas||
+07-31|Ignatius of Loyola||
+08-04|John Vianney||
+08-27|Hélder Câmara||
+09-05|Mother Teresa||
+09-27|Vincent de Paul||
+10-15|Teresa of Ávila||
+11-03|Martin de Porres||
+11-20|Zumbi||
+12-03|Francis Xavier||
+12-14|John of the Cross||
+12-22|Chico Mendes||

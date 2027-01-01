@@ -1,0 +1,185 @@
+01-02|Abr. Reck, b. 1790|H
+01-03|Bull of Exc. ag. Luther, 1521|event H
+01-07|J. Andrea, d. 1590|H
+01-09|M. Zell, d. 1548|H
+01-12|Pestalozzi, b. 1746|H
+01-16|G. Spalatin, d. 1545|H
+01-17|Luther's last ser. Witt. 1548|event H|printed 1548; the sermon was in 1546
+01-19|Hans Sachs, d. 1576|H
+01-20|J. J. Schein, b. 1586|H|printed "J. J. Schein"; Johann Hermann Schein
+01-21|Theo. Fliedner, b. 1800|H
+01-23|Luther leaves Witt. 1546|event H
+01-24|G. Thomasius, d. 1875|H
+01-28|Diet at Worms, 1521|event H
+01-31|Hans Egede, b. 1686|H
+02-05|P. J. Spener, d. 1705|H
+02-06|Dr. Wm. M. Baum, d. 1902|H
+02-07|Prof. Frank, d. 1894|H
+02-08|G. Wagner, mart'd, 1527|H
+02-09|W. Walther, d. 1662|H|printed "W."; Michael Walther
+02-10|John Eck, d. 1543|H
+02-13|C. F. Schwartz, d. 1798|H
+02-15|Smalcald Art. ag. Rome 1537|event H
+02-16|P. Melanchthon, b. 1497|H
+02-17|Campanius lands, 1643|H
+02-18|Luther, d. 1546|H
+02-19|Copernicus, b. 1473|H
+02-20|Hazelius, d. 1853|H
+02-21|Diet at Speyer, 1529|event H
+02-23|Ziegenbalg, d. 1719|H
+02-25|Ab. Calow, d. 1686|H
+03-02|John Wesley, d. 1791|H
+03-03|Matt. Flacius, b. 1520|H
+03-04|F. Ahlfeld, d. 1884|H
+03-05|G. Warneck, b. 1834|H
+03-06|Dr. Luth. E. Albert, d. 1908|H
+03-09|K. Sagittarius, d. 1694|H
+03-11|Salzburgers arrive, 1734|event H
+03-13|Dr. A. H. Francke, b. 1663|H
+03-14|Ex. of John Huss, 1415|H|printed on 14 March; he was burned on 6 July 1415
+03-16|George Neumark, b. 1621|H
+03-19|D. Livingstone, b. 1813|H
+03-20|H. Weller, d. 1572|H
+03-21|J. S. Bach, b. 1685|H
+03-23|Thorwalden, d. 1844|H
+03-24|Val. Dietrich, d. 1549|H|printed "Val."; Veit Dietrich
+03-25|Peace of Augsburg, 1555|event H
+03-28|T. Stork, d. 1874|H
+03-29|C. H. Zeller, b. 1779|H
+04-02|P. Fleming, d. 1640|H
+04-03|Kath. von Bora escapes, 1523|H
+04-04|A. Hunnius, d. 1603|H
+04-05|Chr. Scriver, d. 1693|H
+04-06|Albert Dürer, d. 1528|H
+04-08|M. Chemnitz, d. 1586|H
+04-09|J. Crueger, b. 1598|H
+04-14|J. Olearius, d. 1684|H
+04-18|Luther at Worms, 1521|event H
+04-19|Prot. at Speyer, 1529|event H
+04-22|H. M. Muhlenberg Mar. 1745|H
+04-25|G. Mayor, b. 1502|H
+04-26|Conf. at Heidelberg, 1518|event H
+04-27|Conf. at Regensburg, 1541|event H
+04-28|G. V. Polenz, d. 1550|H
+04-29|J. Gramann, d. 1641|H|printed 1641; he died in 1541
+05-02|Luther Or. Priest, 1507|event H
+05-03|N. Hermann, d. 1651|H|printed 1651; he died in 1561
+05-04|Luther at Wartburg, 1521|event H
+05-05|L. Harms, b. 1808|H
+05-07|J. Lange, d. 1744|H
+05-11|J. Arndt, d. 1621|H
+05-12|Luther's writings burnt, 1521|event H
+05-14|N. Amsdorf, d. 1565|H
+05-15|Augs. Interim pub. 1548|event H
+05-18|V. Herberger, d. 1627|H
+05-19|First Ger. Com. Serv., 1525|event H
+05-21|Luth. burnt in Spain, 1559|H
+05-22|A. Quenstedt, d. 1688|H
+05-23|Savonarola, d. 1498|H
+05-24|W. C. Berkemeyer, or. 1725|H
+05-25|J. Calvin, d. 1564|H|printed on 25 May; he died on 27 May
+05-27|Urban Rhegius, d. 1541|H
+05-29|Luther's father, d. 1530|H
+05-31|Joachim Neander, d. 1680|H
+06-03|Erasmus, d. 1536|H
+06-06|J. E. Goetwasser at N. Y. 1657|H
+06-07|Gossner, Miss. founded, 1842|H
+06-08|Dr. A. H. Francke, d. 1727|H
+06-13|H. M. Muhlenberg lands, 1742|event H
+06-17|Cyr. Spangenberg, b. 1528|H
+06-18|Albert Knapp, d. 1864|H
+06-24|J. A. Bengel, b. 1687|H
+06-25|Augs. Confession, 1530|event H
+06-30|Luther's mother, d. 1531|H
+07-01|H. Voes & J. Esch, burnt, 1523|H
+07-03|A. Paleario, burnt, 1570|H
+07-05|Frederick the Wise, d. 1525|H|printed 5 July; he died on 5 May 1525
+07-06|J. Gesenius, b. 1601|H
+07-08|C. Guetzlaff, b. 1803|H
+07-09|Ziegenbalg ar. in India, 1706|H
+07-10|William the Silent, d. 1584|H
+07-11|N. Hunnius, d. 1643|H
+07-17|Luther enters Cloister, 1505|event H
+07-18|Father Heyer, b. 1793|H
+07-23|Relig. Peace, Nuremb., 1532|event H
+07-26|Dr. S. S. Schmucker, d. 1873|H
+07-27|S. Glassius, d. 1658|H|printed 1658; he died in 1656
+07-28|J. S. Bach, d. 1750|H
+07-29|W. Wilberforce, d. 1833|H
+07-30|J. Wessel, d. 1489|H
+08-02|Treaty of Passau, 1552|event H
+08-05|Baron Canstein, b. 1667|H
+08-07|C. Aquila, b. 1486|H|printed 1486; he was born in 1488
+08-09|A. Judson, b. 1788|H
+08-12|P. Speratus, d. 1551|H
+08-13|Jer. Taylor, d. 1657|H|printed 1657; he died in 1667
+08-16|Elec. John of Saxony, d. 1532|H
+08-18|E. Neumeister, d. 1756|H
+08-21|P. E. Bjork, d. 1740|H
+08-22|Adam Clark, d. 1832|H
+08-24|Mas. St. Bartholomew, 1572|event H
+08-28|Oxenstierna, d. 1654|H
+08-30|Wm. Paley, b. 1743|H
+08-31|John Bunyan, d. 1688|H
+09-06|H. M. Muhlenberg, b. 1711|H
+09-07|Hannah More, d. 1833|H
+09-10|G. Koenig, d. 1654|H
+09-13|C. Ziegler, b. 1621|H
+09-17|J. Campanius, d. 1683|H
+09-21|Luther's N. T. Pub. 1521|event H
+09-22|J. C. Kunze ar. in N. Y. 1770|H
+09-24|H. M. Muhlenb'g ar. S. C. 1742|H
+09-25|Peace of Augsburg, 1555|event H
+09-26|J. G. Carpzov, b. 1670|H|printed 1670; he was born in 1679
+09-28|Cologne Martyrs, 1529|H|Clarenbach and Fliesteden
+09-29|Gustav Vasa, d. 1560|H
+10-01|Marburg Conf. 1529|event H
+10-05|Paul Fleming, b. 1609|H
+10-06|H. Abert, d. 1651|H|printed "Abert"; Heinrich Albert
+10-07|Luther at Augsburg, 1518|event H
+10-09|Justus Jonas, d. 1555|H
+10-11|Zwingli, d. 1531|H
+10-12|Luther before Cajetan, 1518|event H
+10-14|Father Heyer for India, 1841|H
+10-16|L. Kranach, d. 1553|H
+10-17|J. Gerhard, b. 1582|H
+10-20|Prof. Hengstenberg, b. 1802|H
+10-23|L. Hutter, d. 1616|H
+10-26|C. F. Schwartz, b. 1726|H
+10-27|P. Nickolai, d. 1608|H
+10-28|Eliot with Indians, 1641|H
+10-31|Reformation Day|event
+11-01|Ex. Luth. fr. Salzburg, 1731|event H
+11-02|J. A. Bengel, d. 1752|H
+11-03|N. Hausmann, d. 1538|H
+11-04|Jas. Montgomery, b. 1771|H
+11-05|Hans Egede, d. 1758|H
+11-06|Gust. Adolphus, d. 1632|H
+11-09|M. Chemnitz, b. 1522|H
+11-10|Martin Luther, b. 1483|H
+11-11|Martin Luther bap., 1483|event H
+11-12|J. C. Aquila, d. 1560|H
+11-13|Philip the Magnan., b. 1504|H
+11-14|Ludwig Harms, d. 1865|H
+11-16|J. C. Lavater, b. 1741|H
+11-17|J. Boehm, d. 1625|H|printed 1625; he died in 1624
+11-21|A. Harless, b. 1806|H
+11-24|Justus Falckner, or. 1703|H
+11-25|Isaac Watts, d. 1748|H
+11-26|Wm. Cowper, b. 1731|H
+11-27|C. K. J. von Bunsen, d. 1860|H
+11-28|Muhlenberg arr. Phila., 1742|H
+11-29|Ursula Cotta, d. 1511|H
+12-02|Freylinghausen, b. 1670|H
+12-06|N. K. Selnecker, b. 1530|H
+12-09|Gust. Adolphus, b. 1594|H
+12-10|Pope's Bull burnt, 1520|event H
+12-12|W. D. Roedel, d. 1865|H
+12-14|J. E. Gossner, b. 1773|H
+12-15|E. Rietschel, b. 1804|H
+12-17|Dr. C. A. Stork, d. 1883|H
+12-21|B. Schmolck, d. 1672|H|printed "d. 1672", which is the year of his birth
+12-23|E. Liebich, d. 1646|H|printed 1646; he died in 1780
+12-26|Spener ord., 1663|H
+12-27|John Arndt, b. 1555|H
+12-28|J. Reuchlin, b. 1455|H

@@ -1,0 +1,343 @@
+01-02|John Wicklief, Preacher, martyr, 1387||red letter
+01-03|John Aston, Confes., 1382
+01-04|William Sawtrey, Priest, martyr, 1400
+01-05|Swinderby a Priest, martyr
+01-07|Syr Roger Acton, Knyghte, martyr, 1401||red letter
+01-08|John Brown, Gentleman, martyr, 1413
+01-09|John Beuerley, Preacher, martyr, 1413
+01-10|Richarde Silbecke, martyr, 1413
+01-11|Jhon Castellane, Doctour, martyr, 1521
+01-12|Thomas Whyttell, minister, martyr, 1525||printed 1525; he was burned in 1556
+01-13|Bartlet Grene, Gentleman, martyr, 1556
+01-14|John Tudson, mar. 1556
+01-15|Thom. Went, martyr, 1556
+01-16|Thomas Browne, martyr, 1556
+01-17|Isabel Foster, mar. 1556
+01-18|Joane Warne, alias Lashford, martyr, 1556
+01-19|John Lomas, mar. 1556
+01-20|Anne Albright, alias Champnes, martyr, 1556
+01-21|Joane Catmer, martyr, 1556
+01-22|Agnes Snothe, martyr, 1556
+01-23|Joane Sole, mar. 1556
+01-24|William Waterer, martyr, 1556
+01-25|Steuen Kemp, mar. 1557
+01-26|William Hay, martyr, 1557
+01-27|Thomas Hudson, martyr, 1557
+01-28|William Lowicke, martyr, 1557
+01-29|Will. Prowting, martir, 1557
+01-30|Nicholas Final; Math. Bradbrige, mar. 1557
+01-31|John Philpot; Thomas Steuens, mar. 1557
+02-01|William Thorpe, Priest, Confessor, 1407
+02-03|John Claydon, martyr, 1413
+02-04|Richard Turmine, martyr, 1413
+02-05|Zisca, a Confessour, 1416
+02-06|Syr Iohn Ould Castell, Lord Cobham, Martyr, 1418||red letter
+02-07|Richarde Houeden, martyr, 1430
+02-08|Thomas Bageley, Priest, martyr, 1431
+02-09|Paule Craws, martyr, 1431
+02-10|Thomas Rhedon, martyr, 1436
+02-11|Raynolde Pecocke, Bis. Confessour, 1457
+02-12|Sir Roger Onley, Knight, Martyr, 1441||red letter
+02-13|Elenor Cobham, Gentlewoman, Confessor
+02-14|Mother of the Lady Yong, martyr, 1490
+02-15|Thomas Norvice, martyr, 1507
+02-16|Thomas of Eckles, martyr, 1510
+02-17|Thomas Bungaye, martyr, 1511
+02-18|D. Martyn Luther, Confessor, 1546||red letter
+02-19|Pope of Eay, martyr, 1512
+02-20|Peake, martyr, 1512
+02-21|George Carpenter, martir, 1527
+02-22|John Rogers, Preacher, martyr, 1555
+02-23|Lawrence Saunders, Preacher, martyr, 1555
+02-24|I. Hooper, Bys. Mar. 1555||red letter
+02-25|Rowland Taylour, Doctour, martyr, 1555
+02-26|Robert Farrar, Bys. Martyr, 1555||red letter
+02-27|Agnes Potten, mar. 1556
+02-28|Tronchfields wife, martyr, 1557
+03-01|William Tailoure, martir, 1422
+03-02|John Weselianus, a Doctoure, martir, 1479
+03-03|Doctor Weselus, alias Basilius, Confes. 1490
+03-04|Henry Sudphen, mar. 1524
+03-05|John Hougley, mar. 1526||Johann Hüglin
+03-06|Petrus Flestedius, mar. 1528
+03-07|Adolphus Clabachus, mar. 1528
+03-08|Patricke Hammelton, mar. 1528
+03-09|Tho. Hitten, mar. 1530
+03-10|Tho. Bilney, Mar. 1531||red letter
+03-11|Davy Foster, mar. 1531
+03-12|Edward Frese, Confes. 1531
+03-13|Valentyne Frese; the wyfe of Valentyne Frese, mar. 1531
+03-14|Father Bate, Confes. 1531
+03-15|Rawlin White, mar. 1555
+03-16|Thomas Tomkins, mar. 1555
+03-17|Thomas Higbed, Gentleman, mar. 1555
+03-18|Thomas Cawson, Gentleman, mar. 1555
+03-19|Wylliam Hunter, mar. 1555
+03-20|William Pigot, mar. 1555
+03-21|Stephen Knyght, mar. 1555
+03-22|John Lawrence, Minister, mar. 1555
+03-23|Thomas Cranmer, Archebyshop, Mar. 1556||red letter
+03-24|Rob. Spicer, mar. 1556
+03-26|William Coberley, mar. 1556
+03-27|Maundrell, mar. 1556
+03-28|Richard Crashfield, mar. 1557
+03-29|Cuthbert Simpson, mar. 1558
+03-30|Hugh Fox, mar. 1558
+03-31|John Devennish, mar. 1558
+04-01|Rob. Hatches; Archer; Hawkins, mar. 1519
+04-02|Thomas Bounde, mar. 1519
+04-03|Wrigsham, mar. 1519
+04-04|Lansdale, mar. 1519
+04-05|Mistres Smith, Widow, mar. 1519
+04-06|James Baynham, Gentleman, mar. 1532
+04-07|Jo. Awcocke, Confes. 1555
+04-08|George Marshe, Preacher, mar. 1555
+04-09|William Flower, Minister, mar. 1555
+04-10|Robert Drakes, Minister, martyr, 1556
+04-11|Thomas Tymmes, mar. 1556
+04-12|Rich. Spurge; Tho. Spurge, mar. 1556
+04-13|John Cavell, mar. 1556
+04-14|George Ambrose, mar. 1556
+04-15|John Harpole; Jone Bech, mar. 1556
+04-16|John Hullier, Minister, mar. 1556
+04-17|Christopher Lister, Minister, mar. 1556
+04-18|John Mace, mar. 1556
+04-19|John Spenser, mar. 1556
+04-20|Simond Joyne, mar.
+04-21|Richarde Nichol, mar. 1556
+04-22|John Hamonde, mar. 1556
+04-24|Thomas Loseby, mar. 1556
+04-26|Henry Ramsey, mar. 1557
+04-27|Thomas Thyrtle, mar. 1577||printed 1577 for 1557
+04-28|Margaret Hyde, mar. 1557
+04-29|Agnes Stanley, mar. 1557
+04-30|William Nichol, mar. 1558
+05-02|Iohn Hus, Martyr, 1415||red letter
+05-03|Hieronymus Savanarola, Martyr, 1499
+05-04|Dominick, mar. 1499||Fra Domenico, burned with Savonarola
+05-05|Siluester, mar. 1499||Fra Silvestro, burned with Savonarola
+05-06|Fryer Roy, mar. 1531
+05-07|Robert Kyng, mar. 1532
+05-08|Robert Debnam, mar. 1532
+05-09|Nicholas Marshe, mar. 1532
+05-10|John Cardmaker, alias Taylour, Preacher, mar. 1555
+05-11|John Warne, mar. 1555
+05-12|Margaret Ellis, Confes. 1556
+05-13|Hugh Lauerocke, mar. 1556
+05-14|John Apprice, mar. 1556
+05-15|Katharin Hut, Wydowe, mar. 1556
+05-16|Elizabeth Thackwell, mar. 1556
+05-17|Jone Hornes, mar. 1556
+05-18|A blinde Boye, and another with hym, mar. 1556
+05-19|Thomas Spycer, mar. 1556
+05-20|John Denny, mar. 1556
+05-21|William Pole, mar. 1556
+05-22|John Slesh, Confes. 1556
+05-23|Wylliam Norant, mar. 1557
+05-24|Steuen Gratwick, mar. 1557
+05-25|John Thurstone, Confes. 1557
+05-26|William Seaman, mar. 1558
+05-27|Thomas Carman, mar. 1558
+05-28|Thomas Hudson, mar. 1558
+05-29|Wylliam Harries, mar. 1558
+05-30|Richard Day, mar. 1558
+05-31|Christian George, mar. 1558
+06-01|Hierom of Prage, mar. 1416
+06-02|Anne Askewe; Jo. Lassells, gentle.; Jo. Adams; Nico. Bellman; Tho. Hawks, m. 1546
+06-03|Tho. Wattes; John Simpson; John Ardeley, m. 1555
+06-04|Nic. Chamberlayn, mar. 1555
+06-05|Tho. Hosmond; W. Bramforde, mar. 1555
+06-06|Tho. Hurland; Jho. Osward; Thom. Reade; Th. Abington, mars. 1556
+06-07|T. Wood, mi.; Tho. Milles, mar. 1556
+06-07|W. Adherall, minister, conf. 1556
+06-08|John Clement, Confess. 1556
+06-08|A Marchants Servant, mar. 1556
+06-09|H. Adlington; Lau. Pernam; Henry Wyte; W. Hallywell, mar. 1556
+06-10|Th. Bowyer; George Serle, mar. 1556
+06-11|Edmund Hurst; Lion Cawche, mar. 1556
+06-12|Rafe Jackson; Jhon Derifall, mar. 1556
+06-13|John Roth; Eliza Pepper; Agnes George, mars. 1556
+06-13|Thomas Parret, confess.; Hunt; Ambrose, conf. 1556
+06-14|John Moryce, confess.
+06-15|Rog. Bernard; Adam Foster; Rob. Lawson, mars. 1557
+06-16|Walter Apelby; Petronill hys wife; Edmund Allen; Katheryn hys wyfe, mars. 1557
+06-18|Jo. Bradbrige; J. Manning; Elizabeth a blynde mayde, m. 1557
+06-19|Thomas More, mar.||a Protestant martyr at Leicester in 1556, not the Lord Chancellor
+06-20|Nico. Whight; Nico. Pardue; J. Fishcocke; Barbara Final, mars. 1557
+06-22|Bradbriges widow; Bendens wife; Wilsons wyfe, mar. 1557
+06-23|Ric. Woodman; G. Stephens; W. Maynard; Alexanders Hosmons man, ms. 1557
+06-25|Thomasina Woods mayde, 1557
+06-26|Margerye Morice; James Morice, son, 1557
+06-27|Denis Burges; Asdowns wife; Groues wyfe, mars. 1557
+06-28|Henry Ponde; R. Eastlande; Ro. Southam; Mat. Ricarby, mars. 1558
+06-29|John Lloyd; John Holyday; Roger Holland, mars. 1558||printed across 29 and 30 June
+07-01|Henry Voz, mar. 1522; John Esch, mar. 1522
+07-02|John Frith, mar. 1533||red letter
+07-02|Andrew Hewet, mar. 1533
+07-03|Antony Person; Robert Testwood; Hen. Finnemore, mar. 1543
+07-04|Tho. Bradford, preacher, mar. 1555||red letter; printed "Tho."; John Bradford
+07-04|John Leafe, mar. 1555
+07-05|Jone Polley, mar. 1555
+07-06|Wylliam Myng, minister, mar. 1555
+07-07|Richard Hoke, mar. 1555
+07-08|John Blande, preacher; Jhon Franke, mar. 1555
+07-09|Humfrey Middleton, mar. 1555
+07-10|Nich. Shetterden, mar. 1555
+07-11|William Dighel, mar. 1555; Diricke Caruer, mar. 1555
+07-12|John Launder, mar. 1555
+07-13|Thomas Iueson, mar. 1555
+07-14|Nicolas Haule, mar. 1555
+07-15|John Aleworth, confes. 1555
+07-16|John Careles, conf. 1556
+07-17|John Gwyn; Julius Palmer, a Scholemaister; Askine, mar. 1556
+07-18|Ka. Cawches; Paratine Massye; her Child not one hower olde; Guyllemyne Gilbert, mar. 1556||printed across 18-20 July
+07-21|Tho. Dungate; Jhon Foreman; Anne Tree; Simon Miller; Eliza Coper, mar. 1556
+07-23|Richard Yeoman, minister, mar. 1558
+07-24|William Pikes, mar. 1558
+07-26|Stephen Cotton, mar. 1558
+07-27|John Slade, mar. 1558
+07-28|Steuen Wight, mar. 1558; Rob. Milles, mar. 1558
+07-29|Rob. Dines, mar. 1558
+07-30|Tho. Benbrick, gentleman, mar. 1558||printed across 30 and 31 July
+08-01|Leonard Keyser, mar. 1527
+08-02|James Abbes, mar. 1555
+08-03|John Denley, gentleman, mar. 1555
+08-04|John Newman, mar. 1555
+08-05|Patricke Patyngham, mar. 1555
+08-06|William Coker, mar. 1555
+08-07|William Hopper, mar. 1555
+08-08|Henry Laurence, mar. 1555
+08-09|Richard Collier, mar. 1555
+08-10|Wylliam Stere, mar. 1555
+08-11|Richard Wryght, mar. 1555
+08-12|Elizabeth Warne, mar.
+08-13|George Tankerfield, mar. 1555
+08-14|R. Smith, mar. 1555
+08-15|Stephen Horwod, mar. 1555
+08-16|Thomas Fusse, mar. 1555
+08-17|William Hail, mar. 1555
+08-18|Robert Samuell, Preacher, mar. 1555
+08-19|Jone Wast, mar. 1556
+08-20|Wylliam Bongeor, mar. 1557
+08-21|Robert Purcas, mar. 1557
+08-22|Thomas Bennold, mar. 1557
+08-23|Agnes Silversyde, alias Smith, mar. 1557
+08-25|Ellin Ewryng, mar. 1557
+08-26|Elizabeth Folkes, Mayde, mar. 1557
+08-27|Wyllyam Munt, mar. 1557
+08-28|Alice Munt, mar. 1557
+08-29|Rose Allyn, Mayde, mar. 1557
+08-30|John Johnson; George Egles, mar. 1557
+08-31|One Fryer; the sayde George Egles Sister, mar. 1557
+09-01|Father Abraham, mar. 1428
+09-02|Wyllyam Whyght, priest, mar. 1428
+09-03|John Waddon, priest, mar. 1428
+09-04|William Gardiner, mar. 1552
+09-05|W. Allen, mar. 1555
+09-06|Thomas Cob; Thomas Coo, mar. 1555
+09-07|William Androwe, confess. 1555
+09-08|T. King, confess. 1555
+09-09|Thomas Leis, confess. 1555
+09-10|George Catmer; Robert Streater; Ant. Burward, mar. 1555
+09-11|George Bradbrige, mar. 1555
+09-12|James Tutty, mar. 1555
+09-13|Thomas Hayward; John Goreway, mar. 1555
+09-14|Robert Glover; Cornel. Bungay, mar. 1555
+09-15|Edwarde Sharpe, mar. 1556
+09-16|Jhon Hart; T. Ravensdale; A Shomaker; A Corier, mar. 1556
+09-17|Tho. Horne; another woman, mar. 1556
+09-18|John Kurde, mar. 1557
+09-19|Cicily Ormes, mar. 1557; Joyce Lewis, mar. 1557
+09-20|Rafe Allerton; Richard Rothe, mar. 1557
+09-22|James Ausco; Margerye his wife, mar. 1557
+09-23|Agnes Bongeor; Mar. Turstoun, mar. 1557
+09-24|John Warren, mar. 1557
+09-25|Christian Glover; Tho. Athothe, mar. 1557
+09-26|John Mylles; Nico. Holden, mar. 1557
+09-27|John Ashdone, mar. 1557
+09-28|Thomas Spurdaunce, mar. 1557
+09-30|John Fortune, mar. 1557
+10-01|Bartholet Myllon, mar. 1534
+10-02|John de Burge, a rich marchant, mar. 1534
+10-03|The Receyuer of Naunts, mar. 1534
+10-04|Henry Poile, mar. 1534; Catelle, a Schole-Mistris, mar. 1534
+10-05|Stephen de la Foarge, a Marchant, mar. 1534
+10-06|Wyllyam Tyndall, mar. 1536||red letter
+10-07|William Leyton, mar. 1537
+10-08|Puttedew, mar. 1537
+10-09|John Lambert, alias Nicolson, mar. 1538
+10-10|Collins, mar. 1538; Cowbrige, mar. 1539
+10-11|Peter, a Germane, mar. 1539
+10-12|Launcelot, mar. 1539
+10-13|John, a Painter, mar. 1539
+10-14|Giles Germayne, mar.
+10-15|Robert Barnes, mar. 1539
+10-15|Thomas Garrard; William Hierome, mar. 1541
+10-16|Wylliam Wolsey, mar. 1555
+10-17|Robert Pigot, mar. 1555
+10-19|Nicholas Ridley, Bis. mar. 1555||red letter
+10-20|Hugh Latimer, Bis. mar. 1555||red letter
+10-21|John Web, gent.; George Roper, mar. 1555
+10-22|Gregory Packe, mar. 1555; Adam Walles, mar. 1551
+10-23|Mark Burges; William Hoker; Dauy Mylle, mar. 1560
+10-24|Simson, prist; Beverech, frier
+10-25|Keyler, black fryer; Dauy Stratton, gent.
+10-26|Norman Gorley, Vicar of Dolor
+10-27|A black Chanon, with 4 other
+10-29|Thre dyed in pryson at Cicester, confes. 1556
+10-30|Mother Seaman, confess. 1556
+10-31|Mother Bennet, confess. 1556
+11-02|Rycharde Mekings, mar. 1541
+11-03|Richard Spenser, mar. 1541
+11-04|Andrew Hewet, mar. 1541||printed 1541; also entered on 2 July (1533)
+11-05|John Porter, confes. 1542
+11-06|Thomas Barnard, mar. 1542
+11-07|James Morton, mar. 1542
+11-08|George Wyzarde, Gentleman, mar. 1546
+11-09|John Kirbye, mar. 1546
+11-10|Roger Clarke, mar. 1546
+11-11|Richard Bayfield, alias Somersam, mar. 1531
+11-12|John Clarke, confes. 1556
+11-13|Dunstone Chittenden, confes. 1556
+11-14|Wylliam Foster, mar. 1556
+11-15|Alice Potkins, confes. 1556
+11-16|John Archer, conf. 1556
+11-17|Hooke, mar. 1556
+11-18|John Hallingdale, mar. 1557
+11-19|Wylliam Sparow, mar. 1557
+11-20|Richarde Gybson, Gentleman, mar. 1557
+11-21|Saunder Gouche, mar. 1558
+11-22|Elizabeth Driuer, mar. 1558
+11-23|Philip Humfrey, mar. 1558
+11-24|John Dauye, mar. 1558
+11-25|Henry Dauye, mar. 1558
+11-26|John Corneforth, mar. 1558
+11-27|Christopher Broun, mar. 1558
+11-28|John Herste, mar. 1558
+11-29|Alice Snothe; Kathe. Knight, mar. 1558
+12-01|Wylliam Tracy, Esquier, confes. 1534
+12-02|Peter Sapience, mar. 1545
+12-03|George Bucker, alias Adam Damlip, mar.
+12-04|An olde man of Buckinghamshire, mar. 1531
+12-05|Two gray Fryers, mar. 1581||printed 1581
+12-06|Jhon Hilton, confes. 1513
+12-07|John Coygnes, confes. 1517
+12-08|Robert Warde, confes. 1517
+12-09|A Scholer of Abbevile, mar. 1522
+12-10|A Jew, mar. 1528
+12-11|Richard Hun, mar. 1515
+12-12|John Tewxbery, mar. 1531
+12-13|James Gore, confes. 1555
+12-14|Wylliam Wyseman, confessor, 1555
+12-15|John Philpot, Preacher, mar. 1557||printed 1557; he was burned on 18 December 1555
+12-16|John Rough, Preacher, mar. 1557
+12-17|Margaret Mering, mar. 1558
+12-18|Thomas Tyler, confes. 1558
+12-19|Mathew Withers, confes. 1558
+12-20|Dale, confes. 1550
+12-22|Wylliam Playn
+12-23|Elizabeth Lawson, confes. 1550; J. Glover, confes.
+12-24|Nicholas Burton, mar. 1562
+12-29|Thomas Rhedonensis, an Erle, mar. 1436
+12-30|Picus Mirandula; Erasmus Roterodam; Mar. Bucer; Pau. Phagius; Philip Melancton; Peter Martir, cofrs.
+12-31|Kyng Edwarde the Sixt, confessour, 1553||red letter

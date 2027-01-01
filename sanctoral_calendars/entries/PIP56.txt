@@ -1,0 +1,145 @@
+01-09|Catharina Zell|
+01-12|Joh. Chastellain|
+01-15|Johann von Laski|
+01-16|Georg Spalatin|
+01-18|Joh. Blackader|
+01-30|Johann Freder|
+01-31|Hans Sachs|
+02-05|Ph.J.Spener|
+02-07|Georg Wagner|
+02-08|Maria Andreä|
+02-09|Johann Hooper|
+02-10|Friedr.Ch.Oetinger|
+02-12|Johanna Grey|
+02-13|Chr.Fr.Schwarz|
+02-15|Jacob vom Loh|
+02-16|Matth.Desübas|
+02-17|Patricius Hamilton|
+02-23|Barth.Ziegenbalg|
+02-26|Casp.Olevianus|
+02-27|Berthold Haller|
+02-28|Martin Butzer|
+03-02|Wesley|
+03-04|Wishart|
+03-08|Zach.Ursinus|
+03-11|Wilhelm Hoseus|
+03-15|Cranmer|
+03-23|Wolfgang||printed "Ostersonntag. Wolfgang"; taken as Wolfgang of Anhalt, who died 23 March 1566
+03-28|Joh. v. Goch|
+03-30|Joh.Heermann|
+03-31|Ernst der Fromme|
+04-03|Tersteegen|
+04-05|Scriver|
+04-06|Dürer|
+04-07|Olaus Peterson|
+04-08|Chemnitz|
+04-09|Thomas von Westen|
+04-14|Johann Eccart|
+04-15|Simon Dach|
+04-16|Petrus Waldus|
+04-18|Luther zu Worms|event
+04-19|Melanchthon|
+04-20|Bugenhagen|
+04-27|Otto Catelin|
+04-28|Friedr.Myconius|
+04-29|Ludw.v.Berquin|
+04-30|Georg Calixt|
+05-05|Friedrich d.Weise|
+05-10|Johann Heuglin|
+05-11|Joh.Arndt|
+05-16|5 Märt.von Laus.|
+05-20|Val.Herberger|
+05-23|Hieron. Savonarola|
+05-24|Aug.Cazalla|
+05-27|Calvin|
+05-29|Wilhelm Penn|
+05-30|Hieronym. v. Prag|
+05-31|Joachim Neander|
+06-01|J.F.Oberlin|
+06-07|Paul Gerhard|
+06-08|A.H.Francke|
+06-12|Renata v.Ferrara|
+06-13|Isaac le Febre|
+06-15|Wilberforce|
+06-20|27 Märt.in Prag|
+06-21|Matth.Claudius|
+06-23|Gottfr.Arnold|
+06-25|Augsb.Conf.Uebg.|event
+06-26|Joh.Val.Andreä|
+07-01|Voes u.Esch|
+07-05|J. Oldcastle L. Cobh.|
+07-06|Johann Huß|
+07-10|Wilh.v.Oranien|
+07-16|Anna Askew|
+07-19|Luise Henriette|
+07-20|Richard le Feure|
+07-23|Gottfried v.Hamelle|
+07-28|J.S.Bach|
+07-30|Johann Wessel|
+07-31|Caspar Schade|
+08-03|Wilhelm Thorp|
+08-04|Leonhard Käser|
+08-05|Evang.Salzburger|
+08-13|Zinzendorf|
+08-14|Jacob Guthrie|
+08-16|Joh.d.Beständige|
+08-17|Johann Gerhard|
+08-18|Hugo Grotius|
+08-21|Miss.d.ev.Brüderun.|event
+08-23|Coligny|
+09-05|Johann Malleus|
+09-06|Matthias Weibel|
+09-07|Lazarus Spengler|
+09-09|Ludw.Paschali|
+09-10|Paul Speratus|
+09-11|Johann Brenz|
+09-12|Dionysius Peloquin|
+09-13|Farel|
+09-15|Argula v.Grumbach|
+09-18|A.G.Spangenberg|
+09-20|Magdalena Luther|
+09-23|5 Märt.v.Genf|
+09-24|Joh.Jac.Moser|
+09-25|P.Rabaut/A.Rel.Fr.|
+09-27|Philippina Graveron|
+09-28|Pet.Flyst.u.A.Clar.|
+10-05|Petrus Carnesecchi|
+10-06|Heinrich Albert|
+10-07|Beza|
+10-10|Justus Jonas|
+10-11|Zwingli|
+10-12|Bullinger|
+10-13|Elisabeth Fry|
+10-14|Ridley|
+10-17|Aufh.d.Ed.v.Nantes|event
+10-19|Christ.Schmid|
+10-20|F.Lamb.v.Avignon|
+10-23|Henry Martyn|
+10-24|West.Fr.|event
+10-25|Johann Heß|
+10-26|Friedr.III.v.d.Pfalz|
+10-30|Jacob Sturm|
+10-31|Reformationsf.|event
+11-04|Bengel|
+11-05|Hans Egede|
+11-06|Gustav Adolf|
+11-09|Staupitz|
+11-10|Martin Luther|
+11-14|Vermigli|
+11-15|Kepler|
+11-16|Casp.Creuziger|
+11-20|John Williams|
+11-22|Oecolampad|
+11-24|Knox|
+11-27|Margar.Blaarer|
+11-28|Alexander Roussel|
+12-07|Phil.Friedr.Hiller|
+12-08|Rinkart|
+12-09|Schmolck|
+12-10|Paul Eber|
+12-11|Heinr.v.Zütphen|
+12-18|Veit L.v.Seckendorf|
+12-22|Hugh M'Kail|
+12-23|Anna du Bourg|
+12-30|Christ.v.Württemb.|
+12-31|Joh. Wycliffe|

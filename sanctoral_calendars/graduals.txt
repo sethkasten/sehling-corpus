@@ -1,0 +1,42 @@
+# The Czech graduals in Žůrek's table: status|title|date. 1 = the office of Hus is in the book; A = torn out by the censors.
+1|Husitský graduál (Prague, Národní muzeum, V B 5)|c. 1530
+1|Krolmusův kancionál (Prague, Národní muzeum, IV B 9)|c. 1530
+1|Sedlčany gradual (Sedlčany museum, M 4)|c. 1530–50
+1|Older Litoměřice gradual (Prague, Strahov, DA I 6)|1542–44
+1|Žíželice gradual (Hradec Králové, Hr 57)|1550–53
+1|Český Brod gradual (Prague, National Library, XVII B 20)|1557
+1|Čáslav gradual (Vienna, ÖNB 15503)|1557
+1|Žlutice gradual|1558–59
+1|Gradual from St Valentine's, Prague (National Library, XVIII A 6–7)|1559
+1|Poděbrady gradual|1559
+1|Třebechovice gradual|1559
+1|Klatovy gradual (Ms 1)|1560
+1|Teplice gradual|1560
+1|Louny gradual (I G 9)|1561–63
+1|Old Town of Prague gradual (National Library, XVII A 40)|1561
+1|Litomyšl gradual|1561–63
+1|Česká Skalice gradual|1567
+1|Rybářovský gradual (Vienna, ÖNB 15509)|1568
+1|Malá Strana gradual (National Library, XVII A 3)|1569–72
+1|Třebenice gradual|1574–75
+1|Jakub Sklenář's gradual (National Library, XVII B 21)|1574
+1|St Gall's gradual, Prague (National Library)|1576
+1|Kukleny, St Anne gradual (Hr 16)|c. 1580
+1|Nový Bydžov gradual|c. 1583
+1|Lochenice gradual (Hr 42)|1586–97
+1|Dačice gradual|1586–87
+1|Ústí nad Orlicí gradual|1588
+1|Kostelec nad Orlicí gradual (Rychnov)|1589
+1|Rakovník gradual|1594–96
+1|Neděliště gradual (Hr 43)|c. 1600
+1|Písně svaté (Prague, Národní muzeum, II B 4)|c. 1600
+1|Nové Město nad Metují gradual (National Library, XVII A 42)|1604
+1|Závorka, Písně chval božských|1602/06
+A|Solnice gradual (Prague, Národní muzeum, I A 17)|before 1558
+A|Holy Spirit gradual, Hradec Králové (Hr 8)|1564
+A|New Town of Prague butchers' gradual (National Library, XVII A 31, 32, 39)|1567–74
+A|Mladá Boleslav gradual (II A 2)|1571–72
+A|Lomnice nad Popelkou gradual (National Library, XVII A 53)|1578
+A|Příbram gradual|1579
+A|Krčín's gradual (Sedlčany, M 1)|1582–96
+A|Holy Spirit gradual, Hradec Králové (Hr 13–14)|1584–1604

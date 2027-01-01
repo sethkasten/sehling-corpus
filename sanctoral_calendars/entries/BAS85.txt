@@ -1,0 +1,63 @@
+01-10|William Laud, Abp of Canterbury, 1645||rank: Commemoration
+01-12|Marguerite Bourgeoys, Educator, 1700||rank: Commemoration
+01-12|John Horden, Bishop, Missionary, 1893||rank: Commemoration
+01-15|Richard Meux Benson, Religious, 1915||rank: Commemoration
+01-24|Francis de Sales, Bishop, Teacher of the Faith, 1622||rank: Commemoration
+01-30|Charles Stuart, King of England and Scotland, Martyr, 1649||rank: Commemoration
+02-05|Martyrs of Japan, 1597||rank: Mem
+02-09|Hannah Grier Coome, Religious, 1921||rank: Com
+02-15|Thomas Bray, Priest, Missionary, 1730||rank: Mem
+02-24|Philip Lindel Tsen, Bishop, 1954||rank: Com
+02-24|Paul Shinji Sasaki, Bishop, 1946||rank: Com
+02-26|Florence Li Tim Oi, Priest, 1992||rank: Mem
+02-27|George Herbert, Priest, Poet, 1633||rank: Com
+03-03|John and Charles Wesley, Priests, Evangelists, 1791, 1788||rank: Com
+03-08|Edward King, Bishop, Teacher of the Faith, 1910||rank: Com
+03-10|Robert Machray, Archbishop, 1904||rank: Com
+03-21|Thomas Cranmer, Abp of Canterbury, Martyr, 1556||rank: Com
+03-22|Thomas Ken, Bishop, 1711||rank: Com
+03-27|Charles Henry Brent, Bishop, 1929||rank: Com
+03-29|John Keble, Priest, 1866||rank: Com
+03-31|John Donne, Priest, Poet, 1631||rank: Com
+04-01|Frederick Denison Maurice, Priest, 1872||rank: Com
+04-02|Henry Budd, Priest, 1875||rank: Com
+04-04|Reginald Heber, Bishop, 1826||rank: Com
+04-05|Emily Ayckbowm, Religious, 1900||rank: Mem
+04-09|William Law, Priest, 1761||rank: Com
+04-11|George Augustus Selwyn, Bishop, Missionary, 1878||rank: Com
+04-16|Mollie Brant, Matron, 1796||rank: Com
+04-30|Marie of the Incarnation, Religious, Educator, 1672||rank: Com
+05-12|Florence Nightingale, Nurse, Social Reformer, 1910||rank: Com
+05-27|John Charles Roper, Bishop, 1940||rank: Com
+05-30|Roberta Elizabeth Tilton, Founder of the Anglican Church Women, 1925||rank: Com
+06-03|Martyrs of Uganda and Janani Luwum, Archbishop, Martyr, 1886, 1977||rank: Mem
+06-04|St. John XXIII, Bishop, Reformer, 1963||rank: Com
+06-06|William Grant Broughton, Bishop, 1853||rank: Com
+06-16|Joseph Butler, Bishop, Teacher of the Faith, 1752||rank: Com
+06-18|Bernard Mizeki, Catechist, Martyr, 1896||rank: Mem
+07-06|Thomas More, 1535||rank: Com
+07-29|William Wilberforce, Social Reformer, 1833||rank: Com
+08-07|John Mason Neale, Priest, 1866||rank: Com
+08-12|The Consecration of Charles Inglis (1787)|event|rank: Com
+08-13|Jeremy Taylor, Bishop, Spiritual Teacher, 1667||rank: Mem
+08-14|Dietrich Bonhoeffer and Maximilian Kolbe, Martyrs, 1945, 1941||rank: Com
+08-17|John Stuart, Priest, Missionary, 1811||rank: Com
+08-30|Robert McDonald, Priest, Missionary, 1913||rank: Com
+09-02|Martyrs of New Guinea, 1942||rank: Mem
+09-04|First Anglican Eucharist in Canada (1578)|event|rank: Com
+09-10|Edmund James Peck, Priest, Missionary, 1924||rank: Mem
+09-20|John Coleridge Patteson (Bishop) and His Companions, Martyrs, 1871||rank: Com
+09-26|Lancelot Andrewes, Bishop, 1626||rank: Com
+10-15|St. Teresa of Avila, Religious, Spiritual Teacher, Reformer, 1582||rank: Com
+10-15|St. John of the Cross, Priest, Spiritual Teacher, 1591||rank: Com
+10-19|Jean de Brébeuf, Isaac Jogues and Their Companions, Missionaries and Martyrs, 1642–1649||rank: Mem
+10-29|James Hannington (Bishop) and His Companions, Martyrs, 1885||rank: Com
+10-30|John Wyclyf, Priest, Reformer, 1384||rank: Com
+10-30|Jan Hus, Priest, Reformer, 1415||rank: Com
+11-03|Richard Hooker, Priest, Teacher of the Faith, 1600||rank: Com
+11-12|Charles Simeon, Priest, 1836||rank: Com
+11-14|The Consecration of Samuel Seabury (1784)|event|rank: Com
+12-03|Francis Xavier, Missionary, 1552||rank: Com
+12-04|Nicholas Ferrar, Deacon and the Community of Little Gidding, 1637||rank: Com
+12-14|Simon Gibbons, Priest, Missionary, 1896||rank: Com
+12-31|John West, Priest, Missionary, 1845||rank: Com

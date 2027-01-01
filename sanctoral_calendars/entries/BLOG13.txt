@@ -1,0 +1,66 @@
+01-02|J. K. Wilhelm Löhe, Pastor
+01-09|William Laud, Archbishop of Canterbury and Martyr
+01-11|Duke Ernst the Confessor
+01-12|Jakob Andreae, Confessor
+01-16|George Spalatin, Reformer
+01-31|Claus Harms, Pastor and Reformer
+02-08|George Wagner Carpentarius, Pastor and Martyr
+02-11|Augustus, Elector of Saxony
+02-16|Philip Melanchthon, Confessor
+02-18|Martin Luther, Doctor and Confessor
+02-22|Johann Crüger, Kantor
+02-27|George Herbert, Pastor and Poet
+03-21|Thomas Cranmer, Bishop and Martyr
+04-06|Lucas Cranach the Elder; Albrecht Dürer; Matthias Grünewald, Artists
+04-07|Friedrich Myconius, Reformer
+04-09|Dietrich Bonhoeffer, Theologian and Martyr
+04-11|Nikolaus Hunnius, Theologian
+04-19|Olavus Petri; Laurentius Petri, Pastors and Reformers
+04-20|Johannes Bugenhagen, Pastor and Reformer
+04-24|Johann Walter, Kantor
+05-03|Friedrich August Crämer, Pastor and Missionary
+05-04|Friedrich Wyneken, Pastor and Missionary
+05-05|Frederick the Wise, Christian Ruler
+05-07|C. F. W. Walther, Pastor
+05-10|Johann Arndt, Pastor and Theologian
+05-14|Nikolaus von Amsdorf, Reformer
+06-03|Franz A. O. Pieper, Theologian
+06-15|G. K. Chesterton; C. S. Lewis; J. R. R. Tolkien, Authors
+06-23|David Chytraeus, Confessor
+06-25|Presentation of the Augsburg Confession|event
+07-01|Hendrick DeVoes; Jan Van Esschen, Martyrs
+07-05|Jan Huss, Reformer and Martyr
+07-12|Bo Giertz, Bishop and Theologian
+07-28|Johann Sebastian Bach, Kantor
+07-30|Robert Barnes, Confessor and Martyr
+08-07|John Mason Neale; Catherine Winkworth; John Kelly, Hymn Translators
+08-09|Herman of Alaska; Innocent of Alaska, Missionaries to the Aleut
+08-12|Paul Speratus, Pastor and Hymnwriter
+08-17|Johann Gerhard, Theologian
+08-21|The Formula of Concord Signed at Gotha|event
+09-09|Nikolai Grundtvig, Bishop and Hymnwriter
+09-11|Johann Brenz, Reformer
+09-15|Catherine of Genoa, Widow|skip|d. 1510
+09-18|Edward Bouverie Pusey; John Henry Newman, Theologians
+09-20|Magdalena Luther
+09-27|Vincent de Paul, Reformer
+10-06|William Tyndale; Miles Coverdale, Translators of Holy Scripture
+10-07|Henry Melchior Muhlenberg, Pastor
+10-10|Justas Jonas, Confessor
+10-15|Teresa of Avila
+10-16|Hugh Latimer; Nicholas Ridley, Bishops and Martyrs
+10-24|Peace of Westphalia (Thirty Years' War ended)|event
+10-26|Philipp Nicolai; Johann Heermann; Paul Gerhardt, Pastors and Hymnwriters
+10-31|Reformation Day|event
+11-03|Richard Hooker, Pastor and Theologian
+11-05|Hans Egede, Missionary to Greenland
+11-06|Bartolomäus Ziegenbalg; Christian Frederick Schwartz; John Christian Frederick Heyer, Missionaries to India
+11-08|Johannes von Staupitz, Luther's Father Confessor
+11-09|Martin Chemnitz, Pastor and Confessor
+11-13|Caspar Aquila, Pastor and Reformer
+11-21|Thomas Tallis; William Byrd, Church Musicians
+11-28|Paul Henkel; David Henkel
+12-03|Francis Xavier, Missionary
+12-08|Martin Rinckart, Hymnwriter
+12-14|John of the Cross, Poet and Theologian
+12-20|Katharina von Bora Luther

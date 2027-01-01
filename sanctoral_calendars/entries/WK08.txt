@@ -1,0 +1,285 @@
+01-02|Chr. Scriver geb., 1620|H
+01-02|W. Löhe †, 1872|H
+01-03|M. Ratzeberger, Luthers Hausarzt, † 1559|H
+01-06|Joh. Heß † 1547; Balth. Mentzer † 1627|H
+01-07|J. Andreä, Mitverf. d. Konkordienf., † 1590|H
+01-08|Albrecht v. Brandenburg-Kulmbach † 1557|H
+01-09|Sebastian Schmidt, luth. Theolog, † 1696|H
+01-11|Herz. Ernst d. Bekenner von Braunschw. † 1546|H
+01-12|Luthers 2. Disputation wider Agricola, 1538|event H
+01-15|K. H. Rieger d. Jüngere zu Stuttgart † 1791|H
+01-16|Georg Spalatin, Luthers Freund, † 1545|H
+01-17|Luthers letzte Predigt in Wittenberg, 1546|event H
+01-19|Hans Sachs, luth. Meistersänger, † 1576|H
+01-20|Nik. v. Amsdorf wird luth. Bischof, 1542|H
+01-21|M. Klaudius, der Wandsbecker Bote, † 1815|H
+01-22|Joh. Tarnov † 1629|H
+01-23|J. Chr. F. Schneider, Kirchenkomp., geb. 1786|H
+01-25|J. Deinzer † 1897|H
+01-26|J. M. Mayfart † 1644; Mich. Neander † 1595|H|printed 1644; Meyfart died in 1642
+01-29|Kath. v. Bora, Luthers Gattin, geb. 1499|H
+01-31|Hans Egede, luth. Miss. in Grönl., geb. 1686|H
+02-01|K. Harms † 1855|H
+02-05|Philipp Jakob Spener † 1705|H
+02-06|Die Papisten verbrennen d. Gebeine Bucers, 1556|H
+02-07|Tag zu Schmalkalden, 1537|event H
+02-08|Georg Wagner, luth. Märtyrer, † 1527|H
+02-09|Mich. Walther, luth. Theolog, † 1662|H
+02-10|Cyriakus Spangenberg † 1604|H
+02-11|Kurf. Aug. v. S., Bef. d. Konkordienf., 1586|H
+02-12|Val. Ernst Löscher † 1749|H
+02-13|C. F. Schwarz
+02-13|Tim. Kirchner, luth. Theolog, † 1587|H
+02-14|Luthers letzte Predigt zu Eisleben, 1546|event H
+02-15|Unterzeichnung d. Schmalkald. Artikel, 1537|event H
+02-16|Phil. Melanchthon geb. 1497|H
+02-18|Martin Luther † 1546|H
+02-19|J. Jonas hält Luther die 1. Leichenrede, 1546|event H
+02-20|Beisetzung der Leiche Luthers, 1546|event H
+02-21|B. Crasselius, luth. Liederdichter, geb. 1677|H
+02-22|Polykarp Leyser, luth. Theolog, † 1610|H
+02-23|Barth. Ziegenbalg †
+02-23|G. Rörer, Luthers Freund, † 1557|H
+02-24|J. Jak. Rambach geb. 1693|H
+02-25|Abraham Calov, luth. Dogmatiker, † 1686|H
+02-26|Luther verläßt Schmalkalden krank, 1537|event H
+02-27|Johann Hermann, luth. Liederdichter, † 1647|H
+03-01|Joh. Balth. Schuppius geb. 1610|H
+03-02|Luther verläßt die Wartburg, 1522|event H
+03-03|Joh. Friedrich, Kurfürst von Sachsen, † 1554|H
+03-04|M. Hoe von Hoenegg, luth. Theolog, † 1645|H
+03-06|Luther kommt in Wittenberg an, 1522|event H
+03-08|J. Rist, luth. Liederdichter, geb. 1607|H
+03-09|Kasp. Sagittarius † 1694|H
+03-11|Matth. Flacius † 1545|H|printed 1545; Flacius died in 1575
+03-12|Wenzeslaus Link in Nürnberg † 1547|H
+03-13|L. Spengler, Luthers Freund, geb. 1479|H
+03-16|G. Neumark, luth. Liederdichter, geb. 1621|H
+03-17|Joh. Marbach in Straßburg † 1581|H
+03-18|C. Körner, Mitverf. der Konkordienf., † 1594|H
+03-19|Sam. Rodigast, luth. Liederdichter, † 1708|H
+03-20|Hieronymus Weller, luth. Theolog, † 1572|H
+03-21|Joh. Seb. Bach geb. 1685|H
+03-23|Wolfgang
+03-23|Wolfgang, Fürst zu Anhalt, † 1566|H
+03-24|V. Dietrich, luth. Pastor zu Nürnberg, † 1549|H
+03-25|Jakob Andreä geb. 1528|H
+03-26|Ernst d. Fromme, Herzog zu Sachsen, † 1675|H
+03-27|Melanchthon zu Torgau, 1530|H
+03-28|J. Amos Comenius, Pädagog, † 1592|H|printed as died 1592, which is the year of his birth
+03-29|Schmalkaldischer Bund geschlossen, 1531|event H
+03-30|Oberlin zieht in Waldbach ein, 1767|H
+03-31|Landgraf Philipp von Hessen † 1567|H
+04-01|David Denike, luth. Liederdichter, † 1680|H
+04-02|P. Flemming, Dichter, † 1640|H
+04-03|Melanchthon beginnt die Verabf. d. Augsb. Konf., 1530|event H
+04-05|Chr. Scriver † 1693; Ant. Corvinus † 1553|H
+04-06|Wilhelm Bidembach, luth. Theolog, † 1572|H
+04-07|Fr. Myconius † 1546; L. Hemboldt † 1598|H
+04-08|Martin Chemnitz
+04-08|M. Chemnitz † 1586; J. M. Dilherr † 1669|H
+04-09|Thomas v. Westen, luth. Missionar, † 1727|H
+04-12|Nik. Hunnius † 1643|H
+04-14|Joh. Olearius II., luth. Liederdichter, † 1684|H
+04-15|Sim. Dach, luth. Liederdichter, † 1659|H
+04-16|G. K. Rieger † 1743|H
+04-17|Luther vor dem Reichstag zu Worms, 1521|event H
+04-18|Luthers Bekenntnis: "Hie stehe ich" 2c., 1521|event H
+04-19|Protest z. Speyer, 1529|event H
+04-19|Melanchthon † 1560|H
+04-20|Johann Bugenhagen † 1558|H
+04-21|Valerius Herberger geb. 1562|H
+04-22|Louis v. Berquin, Märtyrer zu Paris, 1529|H
+04-23|Martin Rinkhart, luth. Liederdichter, geb. 1586|H
+04-25|Veit Dietrich † 1549|H
+04-26|Dr. S. Fritschel † 1900|H
+04-27|Regensburger Religionsgespräch, 1541|event H
+04-28|G. v. Polenz, luth. Bisch. v. Samland, † 1550|H
+04-29|J. Graumann, luth. Liederdichter, † 1541|H
+04-30|Chr. Weise, luth. Liederdichter, geb. 1642|H
+05-02|Luther zum Priester geweiht, 1507|event H
+05-03|Nik. Hermann, luth. Liederdichter, † 1561|H
+05-04|Luther auf der Wartburg, 1521|event H
+05-05|Kurf. Friedrich der Weise von Sachsen † 1525|H
+05-07|Franz von Sickingen † 1523|H
+05-11|Johann Arndt † 1621|H
+05-13|Erasmus Alber, luth. Theolog, † 1553|H
+05-14|Dr. J. Deindörfer † 1907|H
+05-15|Luther billigt die Augsb. Konfession, 1530|event H
+05-18|Valerius Herberger † 1627|H
+05-19|Erster deutscher Gottesd. in Wittenberg, 1525|event H
+05-20|Albrecht Dürer, Maler, geb. 1471|H
+05-21|Johann Gottfried Olearius † 1711|H
+05-22|J. Heerbrand † 1600; J. A. Quenstedt † 1688|H
+05-23|U. Regius † 1541; Joach. Mörlin † 1571|H
+05-24|N. Selnecker, Mitverf. d. Konkordienf., † 1592|H
+05-25|Wittenberger Konkordia, 1536|event H
+05-28|Vollendung der Konkordienformel, 1577|event H
+05-29|Konkordienformel unterschrieben, 1577|event H
+05-30|Hieronymus von Prag verbrannt, 1416|H
+05-31|Joachim Neander, Liederdichter, † 1680|H
+06-01|Johann Friedrich Oberlin † 1826|H
+06-02|Eröffnung des Waisenhauses in Halle, 1694|event H
+06-03|Joh. Wiclef, Vorläufer der Reform., geb. 1324|H
+06-05|Justus Jonas geb. 1493|H
+06-06|Hus vor dem Konzil in Konstanz, 1415|H
+06-07|Paul Gerhardt
+06-07|Paul Gerhardt † 1676|H
+06-08|Aug. Herm. Francke
+06-08|Todestag A. H. Franckes, 1727|H
+06-10|Chr. A. Crusius geb. 1715|H
+06-11|Sal. Frank, luth. Liederdichter, † 1725|H
+06-12|Joh. Hülsemann † 1661|H
+06-13|Luther tritt in den Ehestand, 1525|event H
+06-15|Bannbulle gegen Luther, 1520|event H
+06-17|Cyriakus Spangenberg geb. 1528|H
+06-18|Joh. Quirsfeld † 1686|H
+06-20|Beginn des Augsb. Reichstages, 1530|event H
+06-21|Prager Blutgericht, 1621|H
+06-22|Chr. Vischer, luth. Theolog, † 1600|H
+06-23|Die Augsb. Konf. wird unterschrieben, 1530|event H
+06-24|J. Brenz geb. 1499; J. Mathesius geb. 1504|H
+06-25|Augsb. Konf. 1530; Konkordienbuch 1580|event H
+06-27|Joh. Val. Andreä † 1654|H
+06-28|Jakob Reineccius, luth. Gelehrter, † 1613|H
+06-29|Pr. Truber, eifr. Förderer der Reform., † 1586|H
+06-30|Joh. Friedrich der Großmütige geb. 1503|H
+07-01|H. Voes u. J. Esch, d. ersten luth. Märt., 1522|H|printed 1522; they were burned in 1523
+07-02|Ernst C. Homburg, luth. Liederdichter, † 1681|H
+07-03|Aonio Paleario, italienischer Märtyrer, 1570|H
+07-04|Luther disputiert mit Eck, 1519|event H
+07-05|J. Steuerlein, Liederdichter, † 1546|H|printed as died 1546, which is the year of his birth
+07-06|Joh. Hus geb. 1369, 1415 verbrannt|H
+07-08|G. Neumark, Liederdichter, † 1681|H
+07-09|L. Bacmeister, luth. Theol. zu Rostock, † 1608|H
+07-11|Simon Musäus, luth. Theolog, † 1582|H
+07-12|Konfutation der Augsb. Konfession, 1530|event H
+07-13|Dr. G. Fritschel † 1889|H
+07-16|J. H. Callenberg † 1760|H
+07-17|Luther tritt ins Kloster, 1505|event H
+07-22|Indianermiss. M. Bräuninger ermordet, 1860|H
+07-23|Nürnberger Religionsfriede, 1532|event H
+07-24|Joh. Bugenhagen geb. 1485|H
+07-27|Sal. Glassius † 1656|H
+07-28|Joh. Sebastian Bach † 1750|H
+07-29|Simon Dach geb. 1605|H
+07-30|Joh. Wessel, Vorläufer der Reform., † 1489|H
+07-31|Stuttgarter Konkordia, 1534|event H
+08-01|Magdeburger Protest gegen d. Interim, 1548|event H
+08-02|Passauer Vertrag, 1552|event H
+08-02|Gustav
+08-03|Josua Stegmann, luth. Liederdichter, † 1632|H
+08-04|Leonh. Kayser, luth. Märtyrer, † 1727|H|printed 1727; he was burned in 1527
+08-07|Kaspar Aquila geb. 1488|H
+08-08|Luther erhält die Zitation nach Rom, 1518|event H
+08-09|Gützlaff, Missionar in China, † 1851|H
+08-12|Paul Speratus † 1554|H|printed 1554; Speratus died in 1551
+08-13|J. A. Quenstedt, luth. Theolog, geb. 1617|H
+08-15|M. Chemnitz w. Doktor der Theologie, 1567|H
+08-16|Johann der Beständige, Kurfürst v. Sachsen, † 1532|H
+08-17|Johann Gerhard † 1637|H
+08-18|Erdmann Neumeister, Liederdichter, † 1756|H
+08-19|Karl H. von Kanstein † 1719|H
+08-20|M. Opitz, Dichter, † 1639|H
+08-21|Die Gothaischen Pred. unterz. d. K.-F., 1577|event H
+08-22|Luthers Kolloquium mit Karlstadt, 1524|event H
+08-23|A. Fritsch, luth. Liederdichter, † 1701|H
+08-24|G. Großmann † 1897|H
+08-29|Ulrich von Hutten † 1523|H
+08-30|J. Gerhard begibt sich nach Heldburg, 1606|H
+08-31|J. Rist † 1667|H
+09-05|Hieronymus Weller geb. 1499|H
+09-06|M. Weibel von den Papisten ermordet, 1525|H
+09-07|Lukas Osiander, der Aeltere, † 1604|H
+09-08|G. W. Sacer, luth. Liederdichter, † 1699|H
+09-09|L. Paschali, Märtyrer, 1560|H
+09-10|G. König, luth. Theolog, † 1654|H
+09-11|Joh. Brenz † 1570|H
+09-12|K. Melissander, luth. Liederdichter, † 1591|H
+09-13|K. Ziegler, luth. Liederdichter, † 1621|H
+09-16|M. Behemb, luth. Liederdichter, geb. 1557|H
+09-17|Kasp. Tauber, luth. Märtyrer, 1524|H
+09-18|Justus Gesenius † 1671|H|printed 1671; Gesenius died in 1673
+09-19|Ernst Sal. Cyprian, luth. Theolog, † 1745|H
+09-20|Luthers Töchterlein Magdalena † 1542|H
+09-21|Luthers Uebersetzung d. N. T. ausgegeben, 1522|event H
+09-22|1. Entwurf d. Apologie d. Augsb. Konf., 1530|event H
+09-23|Heinrich Müller † 1675|H
+09-24|Mich. Frank, luth. Liederdichter, † 1667|H
+09-25|Augsb. Religionsfr., 1555|event H
+09-25|T. Heßhus † 1588|H
+09-28|Klorenbach u. Flysteden, luth. Märtyrer, 1529|H
+09-29|Gustav Wasa, König von Schweden, † 1560|H
+10-01|Kurf. Anna v. S., "Mutter Anna", † 1585|H
+10-02|J. Schaitberger, Salzburger Emigrant, † 1733|H
+10-03|Marburger Art. zw. Luther u. Zwingli, 1529|event H
+10-04|Vergerius, päpstl. Legat, Lutheraner, † 1565|H
+10-05|Chr. Fr. Richter, Arzt und Dichter, † 1711|H
+10-06|Heinr. Albert, luth. Liederdichter, † 1651|H
+10-07|Heinr. Melch. Mühlenberg † 1787|H
+10-08|Joh. Mathesius † 1565|H
+10-09|Justus Jonas † zu Eisfeld, 1555|H
+10-10|Dr. Wilh. Pröhl † 1903|H
+10-11|Ulrich Zwingli fällt in der Schlacht bei Kappel, 1531|H
+10-12|Luthers Verhör vor Cajetan, 1518|event H
+10-14|J. M. Dillherr geb. 1604|H
+10-15|Vorlegung der Schwabacher Artikel, 1529|event H
+10-16|Lukas Kranach, der Aeltere, Maler, † 1553|H
+10-17|Joh. Gerhard geb. 1582|H
+10-18|Joach. Lütkemann † 1655|H
+10-19|Luther wird Doktor der Heiligen Schrift, 1512|event H
+10-20|Georg von Frundsberg † 1528|H
+10-21|Joh. Wigand, luth. Theolog, † 1587|H
+10-22|M. Hafenreffer, luth. Theolog, † 1619|H
+10-23|Leonh. Hutter, luth. Theolog, † 1616|H
+10-24|Westfälischer Friede, 1648|event H
+10-26|Phil. Nikolai, luth. Liederdichter, † 1608|H
+10-28|Joh. Ben. Carpzov, luth. Theolog, † 1657|H
+10-30|Jak. Sturm, luth. Stättmeister zu Straßburg, † 1553|H
+10-31|Reformationsfest|event
+11-01|Erh. Schnepf geb. 1495, 1558 †|H
+11-02|Joh. Saubert † 1646; J. A. Bengel † 1751|H|printed 1751; Bengel died in 1752
+11-03|N. Hausmann, Luthers int. Freund, † 1538|H
+11-04|L. Scheppler, Oberlins fr. Magd, geb. 1763|H
+11-05|Hans Sachs geb. 1494|H
+11-06|Gustav Adolph †
+11-07|Konr. Dannhauer, luth. Theolog, † 1666|H
+11-08|Paul Eber geb. 1511|H
+11-09|Martin Chemnitz geb. 1522|H
+11-10|Luther
+11-10|Dr. Martin Luther geb. 1483|H
+11-11|J. W. Baier, luth. Theolog, geb. 1647|H
+11-12|Kaspar Aquila † 1560|H
+11-14|L. Harms, Gründ. d. Hermannsb. Miss., † 1865|H
+11-16|K. Cruciger † 1548|H
+11-18|J. Aurifaber † 1575|H
+11-20|Georg Nitsch † 1729|H
+11-23|Jesuit J. Reihing tritt zur luth. K. über, 1621|H
+11-24|Elf Missionare von Indianern ermordet, 1755|H
+11-25|Anna, Kurfürstin von Sachsen, geb. 1532|H
+11-27|Marg. Blaurer † 1541|H
+11-28|Er. Sarcerius, luth. Theolog, † 1559|H
+11-30|A. Roussel, Märtyrer, 1528|H|printed 1528; Roussel was executed in 1728
+12-02|Anastasius Freylinghausen geb. 1670|H
+12-03|A. Juliane, Gräfin von Schaumberg, † 1706|H|printed "Schaumberg"; she was Countess of Schwarzburg-Rudolstadt
+12-04|M. Alber, Vork. d. Ref. in Süddeutschland, geb. 1495|H
+12-05|D. Habermann, luth. Theolog, † 1590|H
+12-06|Nik. Selnecker geb. 1530|H
+12-07|Paul Odontius, luth. Bekenner, † 1605|H
+12-08|M. Rinkart, luth. Liederdichter, † 1649|H
+12-09|Joh. Ch. Olearius † 1699|H
+12-10|Luther verbrennt die päpstliche Bulle, 1520|event H
+12-11|Heinr. v. Zütphen, luth. Märtyrer, 1524|H
+12-13|Inspektor Bauer † 1874|H
+12-16|L. Osiander, der Aeltere, geb. 1534|H
+12-17|Ernst G. Woltersdorf, luth. Dichter, † 1761|H
+12-18|V. L. v. Seckendorf, luth. Staatsmann, † 1692|H
+12-19|Gustav Adolf, König v. Schweden, geb. 1594|H
+12-20|Katharina, Luthers Gattin, † 1552|H
+12-23|Ehrenfried Liebich † 1780|H
+12-25|Herz. E. d. Fromme geb. 1601|H
+12-26|E. M. Arndt geb. 1769; F. Miconius geb. 1490|H
+12-27|Joh. Arndt geb. 1555; F. Wucherer † 1881|H
+12-28|Joh. von Staupitz † 1524|H
+12-29|Balth. Meisner, luth. Theolog, † 1626|H
+12-31|J. Wiclef, Vorläufer der Reformation, † 1384|H

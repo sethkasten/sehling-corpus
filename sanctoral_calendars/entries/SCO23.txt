@@ -1,0 +1,54 @@
+01-02|Seraphim of Sarov, 1833||category 6
+01-10|William Laud, Bishop, 1645||category 6
+01-19|Commemoration of Scottish Saints and Martyrs of the Reformation Period|event|category 6
+01-24|Francis de Sales, Bishop, 1622||category 6
+01-30|Charles I, King, 1649||category 6
+01-31|Charles Mackenzie of Central Africa, Bishop, Missionary, Martyr, 1862||category 6
+02-06|Paul Miki, Priest, and the Martyrs of Japan, 1597||category 6
+02-15|Thomas Bray, Priest and Missionary, 1730||category 6
+02-19|Martin Luther, 1546||category 6
+02-21|Eric Liddell, Minister and Missionary, 1945||category 6
+03-03|John and Charles Wesley, Priests, 1791, 1788||category 6
+03-21|Thomas Cranmer, Bishop, 1556||category 6
+03-22|Thomas Ken, Bishop, 1711||category 6
+03-24|Paul Couturier, Priest, 1953||category 6
+03-28|Patrick Forbes, Bishop, 1635, and the Aberdeen Doctors, Teachers of the Faith||category 6
+03-29|John Keble, Priest, 1866||category 6
+04-09|Dietrich Bonhoeffer, Theologian and Martyr, 1945||category 6
+04-10|William Law, Priest, 1761||category 6
+04-11|George Augustus Selwyn, Bishop and Missionary, 1878||category 6
+04-12|William Forbes, Bishop, 1634||category 6
+04-26|Albert Ernest Laurie, Priest, 1937||category 6
+05-12|Thomas Rattray, Bishop, 1743||category 6
+06-03|Charles Lwanga and his companions, 1886, Janani Luwum, Bishop, 1977, Martyrs of Uganda||category 6
+06-04|John XXIII, Bishop of Rome, Reformer, 1963||category 6
+06-12|John Skinner, Priest, 1807, and John Skinner, Bishop, 1816||category 6
+06-15|Commemoration of Members of the Church who suffered under the Penal Laws||category 6
+06-18|Bernard Mizeki, Martyr, 1896||category 6
+06-26|Robert Leighton, Bishop, 1684||category 6
+06-27|Alexander Jolly, Bishop, 1838||category 6
+07-17|Jane Haining, Missionary, 1944||category 6
+07-21|William Wilberforce, 1833||category 6
+07-27|John Comper, Priest, 1903||category 6
+07-31|Ignatius Loyola, Priest and Religious, 1556||category 6
+08-07|John Mason Neale, Priest, 1866||category 6
+08-13|Jeremy Taylor, Bishop, 1667||category 6
+08-14|Maximilien Kolbe, Priest and Martyr, 1941||category 6
+09-02|The Martyrs of New Guinea, 1942||category 6
+09-20|John Coleridge Patteson, Bishop and Martyr, 1871||category 6
+09-27|Vincent de Paul, Priest, 1660||category 6
+10-08|Alexander Penrose Forbes, Bishop, 1875||category 6
+10-12|Elizabeth Fry, 1845||category 6
+10-15|Teresa of Avila, Teacher of the Faith, 1582||category 6
+10-19|Henry Martyn, Priest and Missionary, 1812||category 6
+10-29|James Hannington, Bishop, and Companions, Martyrs, 1885||category 6
+11-03|Richard Hooker, Priest and Teacher of the Faith, 1600||category 6
+11-09|George Hay Forbes, Priest, 1875||category 6
+11-24|Lucy Menzies, 1954||category 6
+12-01|Charles de Foucauld, Priest and Hermit, 1916||category 6
+12-02|Nicholas Ferrar, Deacon, 1637||category 6
+12-03|Francis Xavier, Priest and Missionary, 1552||category 6
+12-14|John of the Cross, Priest, Teacher of the Faith, 1591||category 6
+12-30|Josephine Butler, 1906||category 6
+12-31|John Wycliffe, Priest, 1384||category 6
+11-14|Consecration of Samuel Seabury, Bishop, 1784|event|printed as a note to 14 November

@@ -1,0 +1,84 @@
+# Printed name (after titles and dates are removed)|name used|died|own church|role
+Frank|Franz Hermann Reinhold Frank|1894|L|theologian
+Grossmann|Christian Gottlob Leberecht Großmann|1857|L|theologian
+Gronau|Israel Christian Gronau|1745|L|pastor
+Mann|William Julius Mann|1892|L|theologian
+W. J. Mann|William Julius Mann|1892|L|theologian
+M. Reu|Johann Michael Reu|1943|L|theologian
+K. Hilty|Carl Hilty|1909|R|writer
+M. Behemb|Martin Behm|1622|L|hymn writer
+K. Bienemann|Kaspar Bienemann (Melissander)|1591|L|hymn writer
+K. Melissander|Kaspar Bienemann (Melissander)|1591|L|hymn writer
+C. Ziegler|Kaspar Ziegler|1690|L|hymn writer
+K. Ziegler|Kaspar Ziegler|1690|L|hymn writer
+D. Habermann|Johann Habermann|1590|L|writer
+M. Ratzeberger|Matthäus Ratzeberger|1559|L|layperson
+W. Walther|Michael Walther|1662|L|theologian
+G. Koenig|Georg König|1654|L|theologian
+G. König|Georg König|1654|L|theologian
+S. Fritschel|Sigmund Fritschel|1900|L|theologian
+Thorwalden|Bertel Thorvaldsen|1844|L|artist
+Palestrina|Giovanni Pierluigi da Palestrina|1594|C|composer
+K. Neumann|Kaspar Neumann|1715|L|hymn writer
+Joh. Mentzer|Johann Mentzer|1734|L|hymn writer
+Joh. Piscator|Johannes Piscator|1625|R|theologian
+John Eck|Johann Eck|1543|C|theologian
+Tim. Kirchner|Timotheus Kirchner|1587|L|theologian
+W. Hey|Wilhelm Hey|1854|L|hymn writer
+Ph. Wackernagel|Philipp Wackernagel|1877|L|scholar
+T. Schmalenbach|Theodor Schmalenbach|1901|L|preacher
+E. Rietschel|Ernst Rietschel|1861|L|artist
+A. Harless|Adolf Harless|1879|L|theologian
+Ad. Schlatter|Adolf Schlatter|1938|R|theologian
+Ad. Monod|Adolphe Monod|1856|R|preacher
+Chr. Riggenbach|Christoph Riggenbach|1890|R|theologian
+Chr. Vischer|Christoph Vischer|1597/1600|L|theologian
+Geo. Müller|George Müller of Bristol|1898|X|preacher
+H. Drummond|Henry Drummond|1897|R|writer
+B. Crasselius|Bartholomäus Crasselius|1724|L|hymn writer
+F. Bente|Friedrich Bente|1930|L|theologian
+F. Pfotenhauer|Friedrich Pfotenhauer|1939|L|pastor
+L. Fürbringer|Ludwig Fürbringer|1947|L|theologian
+J. Kilian|Jan Kilian|1884|L|pastor
+J. Deinzer|Johannes Deinzer|1897|L|pastor
+J. Schaller|Johannes Schaller|1920|L|theologian
+Joh. Blackader|John Blackadder|1685|R|martyr
+J. Fawcett|John Fawcett|1817|B|hymn writer
+Wm. Paley|William Paley|1805|A|theologian
+J. Lange|Joachim Lange|1744|L|theologian
+Joach. Lange|Joachim Lange|1744|L|theologian
+J. Boehm|Jakob Böhme|1624|L|writer
+F. Wucherer|Friedrich Wucherer|1881|L|pastor
+L. Bacmeister|Lukas Bacmeister|1608|L|theologian
+B. Münter|Balthasar Münter||L|hymn writer
+C. F. Spittler|Christian Friedrich Spittler|1867|L|layperson
+F. A. Krummacher|Friedrich Adolf Krummacher|1845|R|writer
+O. v. Gerlach|Otto von Gerlach|1849|L|preacher
+Zumbi|Zumbi|1695|X|layperson
+Esther|Mother Esther (Community of the Holy Name)|1931|A|monastic
+Edith|Mother Edith (Community of the Sacred Name)|1922|A|monastic
+Mother Esther|Mother Esther (Community of the Holy Name)|1931|A|monastic
+Mother Edith|Mother Edith (Community of the Sacred Name)|1922|A|monastic
+Sister Emma|Sister Emma (Society of the Sacred Advent)|1939|A|monastic
+Pope of Eay|Pope of Eay (Foxe)|1512|K|martyr
+Seraphim|Seraphim of Sarov|1833|O|monastic
+Johann Hermann|Johann Heermann|1647|L|hymn writer
+Aug. v. S|August of Saxony|1586|L|ruler
+R. Morrison in China|Robert Morrison|1834|R|missionary
+Josenhans|Joseph Josenhans|1884|L|missionary
+Bauer|Friedrich Bauer|1874|L|theologian
+Martyrs of the Sudan|Martyrs of the Sudan|2011|X|martyr
+Twenty-one Martyrs of Libya|Twenty-one Martyrs of Libya|2015|O|martyr
+William "Billy" Graham|Billy Graham|2018|B|preacher
+Märtyrer auf Borneo|Missionaries killed on Borneo (1859)|1859|L|missionary
+Jerome of Prague suffers martyrdom|Jerome of Prague|1416|H|martyr
+Paule Craws|Pavel Kravař (Paul Craws)|1433|H|martyr
+Thomas Rhedonensis|Thomas Rhedon|1436|C|martyr
+Thomas Rhedon|Thomas Rhedon|1436|C|martyr
+Dominick|Domenico da Pescia ("Dominick")|1498|C|martyr
+Siluester|Silvestro Maruffi ("Siluester")|1498|C|martyr
+Swinderby a Priest|William Swinderby||K|martyr
+Elenor Cobham|Eleanor Cobham|1452|K|confessor
+Raynolde Pecocke|Reginald Pecock|1457|C|confessor
+her Child not one hower olde|Child of Paratine Massye||E|martyr
+Thomas Norvice|Thomas Norvice|1507|K|martyr

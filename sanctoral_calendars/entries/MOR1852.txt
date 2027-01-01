@@ -1,0 +1,12 @@
+01-19|Mission unter die Heiden in Grönland, 1733|event|
+03-01|Anfang der Brüder-Unität, 1457|event|
+05-12|Grundlegung des ersten Betsaals der Gemeine in Herrnhut, 1724; Einverständniß zu den ersten Gemein-Ordnungen, 1727|event|
+06-17|Anfang des Anbaues in Herrnhut durch die ersten Emigranten aus Mähren, 1722|event|
+06-25|Uebergabe der Augsburgischen Confession, 1530|event|
+07-06|Johann Hussens Märtyrertod, 1415||
+08-13|Besondere Gnadenheimsuchung der Gemeine in Herrnhut, 1727|event|
+08-21|Erste Mission der Brüder unter die Heiden, in St. Thomas, 1732|event|
+08-27|Anfang des Stundengebets, 1727|event|
+09-16|Besonderer Gedenktag für die Diener der Gemeine, 1741|event|
+10-31|Anfang der Reformation Lutheri, 1517|event|
+11-13|Selige Erfahrung des Aeltesten-Amtes Jesu, 1741|event|

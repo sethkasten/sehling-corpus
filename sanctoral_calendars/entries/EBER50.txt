@@ -1,0 +1,12 @@
+02-18|Martin Luther, death
+02-22|Martin Luther, burial|event
+10-31|Martin Luther, the theses on indulgences|event
+11-10|Martin Luther, birth
+02-16|Philipp Melanchthon, birth
+06-24|Johannes Bugenhagen, birth
+06-24|Johannes Brenz, birth
+06-05|Justus Jonas, birth
+01-01|Caspar Cruciger, birth
+12-03|Nikolaus von Amsdorf, birth
+02-19|Nicolaus Copernicus, birth
+07-12|Erasmus of Rotterdam, death
